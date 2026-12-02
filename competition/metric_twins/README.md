@@ -46,7 +46,7 @@ The grader accepts a single query or one clarification question. Clarifications 
 
 ## Use competition credits for a smoke run
 
-If you choose Modal, use the competition claim instructions for your account and check its credit balance before launching. The optional Modal launcher uses one H100, two training steps, zero retries and a 900-second function timeout. It mounts the generator, its recipe builder and the official base recipe into the pinned Hopper image. It keeps the checkpoint on a private volume named `metric-twins-smoke`. A cold model download consumes some of the time allowance.
+If you choose Modal, use the competition claim instructions for your account and check its credit balance before launching. The optional Modal launcher uses one H100, two training steps, zero retries and a 900-second function timeout. It mounts the generator and recipe builder into the pinned Hopper image, which contains the same official base recipe as the checkout. It keeps the checkpoint on a private volume named `metric-twins-smoke`. A cold model download consumes some of the time allowance.
 
 After separate approval for a paid launch, use the following commands from the checkout on your Mac. The CLI prints the adapter path on success. The Linux-host commands below are an alternative way to run the same smoke.
 

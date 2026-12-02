@@ -22,8 +22,6 @@ if modal.is_local():
         image = image.add_local_file(
             Path(__file__).with_name(filename), f"/workspace/competition/metric_twins/{filename}"
         )
-    recipe = "examples/sft/qwen3/qwen3-4b-ultrachat-lora.yaml"
-    image = image.add_local_file(Path(__file__).resolve().parents[2] / recipe, f"/workspace/{recipe}")
 
 
 @app.function(image=image, gpu="H100", volumes={str(storage): volume}, retries=0, timeout=900, max_containers=1)
