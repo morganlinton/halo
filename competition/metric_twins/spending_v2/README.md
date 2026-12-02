@@ -21,3 +21,9 @@ python3 -m competition.metric_twins.muse.train paired 41 /tmp/rendered-v2/varied
 python3 -m competition.metric_twins.muse.score /tmp/spending-v2 /tmp/base-score --split test
 python3 -m competition.metric_twins.muse.score /tmp/spending-v2 /tmp/paired-score --split test --adapter /tmp/varied-paired-41/checkpoint-8
 ```
+
+## One practice pair
+
+In the January 2070 mixed-basket fixture, “Include only charges for covers” gives **$566.86**. “Include every charge on orders with covers” gives **$827.28**. Both questions ask for a sum. The second includes the other products on those purchases. The first varied answer filters to the product before summing. The second uses a correlated `EXISTS` check to include every line on each qualifying purchase. The model answers in SQL and the evaluator checks integer cents.
+
+To rescore the saved predictions without a GPU, rebuild the corpus and run `python3 -m competition.metric_twins.spending_v2.report /tmp/spending-v2 <results-directory>` with Python 3.12 on native Linux or macOS. Each score file lists the databases where the query failed.
