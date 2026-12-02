@@ -86,6 +86,18 @@ result:
     - {label: "inference seed 41, original vs paired-41", baseline: 13, value: 0}
     - {label: "inference seed 42, original vs paired-41", baseline: 13, value: 0}
     - {label: "inference seed 43, original vs paired-41", baseline: 13, value: 0}
+    - {label: "v2 original vs uniform-vanilla-41", baseline: 2, value: 12}
+    - {label: "v2 original vs uniform-paired-41", baseline: 2, value: 0}
+    - {label: "v2 original vs varied-vanilla-41", baseline: 2, value: 5}
+    - {label: "v2 original vs varied-paired-41", baseline: 2, value: 10}
+    - {label: "v2 original vs uniform-vanilla-42", baseline: 2, value: 12}
+    - {label: "v2 original vs uniform-paired-42", baseline: 2, value: 0}
+    - {label: "v2 original vs varied-vanilla-42", baseline: 2, value: 0}
+    - {label: "v2 original vs varied-paired-42", baseline: 2, value: 8}
+    - {label: "v2 original vs uniform-vanilla-43", baseline: 2, value: 8}
+    - {label: "v2 original vs uniform-paired-43", baseline: 2, value: 1}
+    - {label: "v2 original vs varied-vanilla-43", baseline: 2, value: 6}
+    - {label: "v2 original vs varied-paired-43", baseline: 2, value: 0}
   # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
 
 # ------------------------------------------------------------------------------------------------------------
@@ -162,10 +174,10 @@ writeup: ""         # address of your writeup on your HuggingFace Space or on Lo
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: ["competition/metric_twins/muse/", "competition/metric_twins/results/base-probe.json", "competition/metric_twins/results/base-probe.jsonl", "competition/metric_twins/results/base-dev.json", "competition/metric_twins/results/base-dev.jsonl", "competition/metric_twins/results/hf-smoke/", "competition/metric_twins/results/harder-practice/", "competition/metric_twins/spending_v1/"]       # paths with logs, traces or profiles
+artifacts: ["competition/metric_twins/spending_v2/", "competition/metric_twins/muse/", "competition/metric_twins/results/base-probe.json", "competition/metric_twins/results/base-probe.jsonl", "competition/metric_twins/results/base-dev.json", "competition/metric_twins/results/base-dev.jsonl", "competition/metric_twins/results/hf-smoke/", "competition/metric_twins/results/harder-practice/", "competition/metric_twins/spending_v1/"]       # paths with logs, traces or profiles
 agents: [{name: "Codex", model: "GPT-6"}]          # coding agents used: - {name: "Claude Code", model: "..."}
-notes: ""           # free form: anything else the judges should know
-limitations: "Glimmer regressed after both training methods. The quiz covers one spending distinction, two held-out schema layouts and three wording families."     # free form: where it does not help, what it costs, what you did not test
+notes: "The headline records the first spending quiz. V2 points compare original Glimmer with all 12 adapters on a fresh quiz. Both experiments are in artifacts."           # free form: anything else the judges should know
+limitations: "The first experiment regressed. On the fresh v2 quiz the effect depended on training seed and layout. Both quizzes cover one spending distinction."     # free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.

@@ -1,0 +1,50 @@
+{
+  "uniform-vanilla-41": {
+    "answer": 11574,
+    "attended": 41586.0
+  },
+  "uniform-paired-41": {
+    "answer": 11574,
+    "attended": 41514.0
+  },
+  "varied-vanilla-41": {
+    "answer": 12354,
+    "attended": 42366.0
+  },
+  "varied-paired-41": {
+    "answer": 12354,
+    "attended": 42294.0
+  },
+  "uniform-vanilla-42": {
+    "answer": 11574,
+    "attended": 41586.0
+  },
+  "uniform-paired-42": {
+    "answer": 11574,
+    "attended": 41514.0
+  },
+  "varied-vanilla-42": {
+    "answer": 12354,
+    "attended": 42366.0
+  },
+  "varied-paired-42": {
+    "answer": 12354,
+    "attended": 42294.0
+  },
+  "uniform-vanilla-43": {
+    "answer": 11574,
+    "attended": 41586.0
+  },
+  "uniform-paired-43": {
+    "answer": 11574,
+    "attended": 41514.0
+  },
+  "varied-vanilla-43": {
+    "answer": 12354,
+    "attended": 42366.0
+  },
+  "varied-paired-43": {
+    "answer": 12354,
+    "attended": 42294.0
+  }
+}
