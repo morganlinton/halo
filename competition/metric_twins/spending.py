@@ -139,21 +139,21 @@ def records(rng, start, stop, item, other):
     return (single, mixed, cutoff, none)
 
 
-def store_case(root, split, idx, rng):
-    _, year, layouts, products = SPLITS[split]
+def store_case(root, split, idx, rng, *, splits=SPLITS, wording_sets=WORDING, layout_specs=LAYOUTS, tag=""):
+    _, year, layouts, products = splits[split]
     layout = layouts[idx % len(layouts)]
-    wording = (idx // len(layouts)) % len(WORDING[split])
+    wording = (idx // len(layouts)) % len(wording_sets[split])
     start = date(year + idx // 12, idx % 12 + 1, 1)
     stop = (start + timedelta(days=32)).replace(day=1)
     item, other = rng.sample(products, 2)
-    stem, scopes = WORDING[split][wording]
-    ddl, load, projection = LAYOUTS[layout]
+    stem, scopes = wording_sets[split][wording]
+    ddl, load, projection = layout_specs[layout]
     prefix = (
         f"WITH period AS ({projection}) SELECT COALESCE(SUM(cents),0) FROM period "
         f"WHERE day >= '{start}' AND day < '{stop}' AND "
     )
     queries = [prefix + f"product='{item}'", prefix + f"ticket IN (SELECT ticket FROM period WHERE product='{item}')"]
-    group = f"{split}-{idx:03d}"
+    group = f"{tag}{split}-{idx:03d}"
     folder = root / split / group
     folder.mkdir(parents=True)
     fixtures = []
@@ -187,7 +187,7 @@ def store_case(root, split, idx, rng):
                 "slot": None,
                 "ordered": False,
                 "schema_family": layout,
-                "template_family": f"{split}-{wording}",
+                "template_family": f"{tag}{split}-{wording}",
                 "schema": ddl + NOTES,
                 "question": question,
                 "sql": sql,

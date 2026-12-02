@@ -16,15 +16,16 @@ from .predict import MODEL, REVISION, TEMPLATE
 DEFAULT = {"role": "system", "content": "You are a helpful AI assistant.\nKnowledge cutoff: 2026-01-04."}
 
 
-def prepare(corpus, out, snapshot):
+def prepare(corpus, out, snapshot, *, training=None, expected=None):
     out.mkdir(exist_ok=True, parents=True)
     tokenizer = AutoTokenizer.from_pretrained(snapshot or MODEL, revision=REVISION)
     tokenizer.chat_template = TEMPLATE.read_text()
     span_header = "<|start|>assistant to=user<|message|>"
-    expected = json.loads((Path(__file__).parents[1] / "spending_v1/fingerprints.json").read_text())
+    training = training or corpus
+    expected = expected or json.loads((Path(__file__).parents[1] / "spending_v1/fingerprints.json").read_text())
     stats, targets = {}, {}
     for arm in ("vanilla", "paired"):
-        source = corpus / (arm + ".jsonl")
+        source = training / (arm + ".jsonl")
         assert hashlib.sha256(source.read_bytes()).hexdigest() == expected[arm]
         lengths, answers = [], Counter()
         with (out / source.name).open("w") as dest:
