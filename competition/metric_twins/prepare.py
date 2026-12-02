@@ -30,7 +30,9 @@ def budget(path, tokenizer):
     return dict(totals, longest=longest), turns
 
 
-def prepare(corpus, out, snapshot=None):
+def prepare(corpus, out, snapshot=None, gradient_accumulation_steps=4):
+    if gradient_accumulation_steps < 1:
+        raise ValueError("gradient_accumulation_steps must be positive")
     tokenizer = AutoTokenizer.from_pretrained(snapshot or MODEL, revision=REVISION)
     stats, turns = {}, {}
     for arm in ("vanilla", "paired"):
@@ -51,7 +53,7 @@ def prepare(corpus, out, snapshot=None):
             dataset=[str(corpus / ("vanilla.jsonl" if arm == "vanilla" else "paired.jsonl"))],
             per_device_train_batch_size=1,
             per_device_eval_batch_size=1,
-            gradient_accumulation_steps=4,
+            gradient_accumulation_steps=gradient_accumulation_steps,
             warmup_steps=1,
             max_length=1024,
             eval_strategy="no",
@@ -77,5 +79,6 @@ if __name__ == "__main__":
     parser.add_argument("corpus", type=Path)
     parser.add_argument("config_dir", type=Path)
     parser.add_argument("--snapshot")
+    parser.add_argument("--gradient-accumulation-steps", type=int, default=4)
     args = parser.parse_args()
-    prepare(args.corpus.resolve(), args.config_dir.resolve(), args.snapshot)
+    prepare(args.corpus.resolve(), args.config_dir.resolve(), args.snapshot, args.gradient_accumulation_steps)

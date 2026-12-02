@@ -1,0 +1,14 @@
+{
+  "vanilla": {
+    "packed_rows": 37,
+    "input_tokens": 36148,
+    "supervised_tokens": 12416,
+    "updates_per_epoch": 8
+  },
+  "paired": {
+    "packed_rows": 36,
+    "input_tokens": 36148,
+    "supervised_tokens": 12416,
+    "updates_per_epoch": 8
+  }
+}
