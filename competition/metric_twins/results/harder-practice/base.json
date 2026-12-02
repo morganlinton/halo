@@ -1,0 +1,138 @@
+{
+  "summary": {
+    "answerable_pair_accuracy": {
+      "correct": 1,
+      "total": 4,
+      "rate": 0.25
+    },
+    "answerable_single_accuracy": {
+      "correct": 3,
+      "total": 8,
+      "rate": 0.375
+    },
+    "clarification_accuracy": {
+      "correct": 0,
+      "total": 0,
+      "rate": null
+    },
+    "false_clarifications": {
+      "correct": 0,
+      "total": 8,
+      "rate": 0.0
+    },
+    "valid_sql_per_answerable": {
+      "correct": 8,
+      "total": 8,
+      "rate": 1.0
+    },
+    "valid_sql_per_attempt": {
+      "correct": 8,
+      "total": 8,
+      "rate": 1.0
+    },
+    "failures": {
+      "wrong_result": 5
+    }
+  },
+  "details": [
+    {
+      "id": "hard-basket_value-0",
+      "topic": "basket_value",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "boundary",
+        "empty_april"
+      ]
+    },
+    {
+      "id": "hard-basket_value-1",
+      "topic": "basket_value",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "empty_april"
+      ]
+    },
+    {
+      "id": "hard-first_day-0",
+      "topic": "first_day",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "hard-first_day-1",
+      "topic": "first_day",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "hard-daily_spend-0",
+      "topic": "daily_spend",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "boundary"
+      ]
+    },
+    {
+      "id": "hard-daily_spend-1",
+      "topic": "daily_spend",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "hard-refund_value-0",
+      "topic": "refund_value",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "boundary",
+        "empty_april"
+      ]
+    },
+    {
+      "id": "hard-refund_value-1",
+      "topic": "refund_value",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "boundary",
+        "empty_april"
+      ]
+    }
+  ],
+  "conditions": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "adapter": null,
+    "device": "mps",
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "max_new_tokens": 256,
+    "decoding": "greedy",
+    "seed": 41,
+    "data_seed": 41,
+    "split": "dev",
+    "torch": "2.10.0"
+  }
+}

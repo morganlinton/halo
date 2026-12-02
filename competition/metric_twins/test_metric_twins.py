@@ -10,6 +10,7 @@ from pathlib import Path
 
 from .evaluate import cohort, equivalent, execute, grade, score
 from .generate import generate, make_case
+from .harder_practice import build as build_harder_practice
 from .questions import CLARIFICATIONS
 
 
@@ -95,6 +96,13 @@ class MetricTwinsTests(unittest.TestCase):
             )
         self.assertEqual(*exposure)
         self.assertEqual(sum(exposure[0].values()), len(splits[0]))
+
+    def test_whole_receipts_include_nonboot_items(self):
+        root = self.root / "harder"
+        build_harder_practice(root)
+        whole, boots = cohort(root, "dev")[:2]
+        self.assertEqual(grade(root, whole, boots["sql"]), ("wrong_result", "sql", True, ["boundary"]))
+        self.assertEqual(grade(root, whole, whole["sql"])[0], "correct")
 
     def test_reproducible_seed(self):
         for name in ("a", "b"):
