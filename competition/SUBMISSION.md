@@ -1,10 +1,10 @@
 # Metric Twins
 
-Metric Twins tests whether showing a small model pairs of similar retail questions helps it choose the correct SQL on an unfamiliar database. An order placed in December and returned in January counts toward January returns. Counting by the sale date drops that order.
+Metric Twins tests whether training on two similar retail questions together helps a model choose the right SQL on an unfamiliar database. A $22 purchase with $15 of boots counts as $15 in boot sales and $22 in spending on purchases containing boots.
 
-We use the Hugging Face post-training track (`ft-hf`) and `Qwen/Qwen3-4B-Instruct-2507`. The ordinary and paired training sets contain the same questions and answers. The paired set presents the two meanings in one conversation. The evaluator gives a pair credit when both queries return the correct rows on every fixture. It also checks whether a clarification asks for the missing business definition.
+We use Meta's post-training track (`ft-meta`) with `meta-models/Muse-Glimmer-30B` and the December 2 Halo LoRA recipe. Each training method sees the same questions and correct SQL. The paired method puts the twins together in one conversation. The frozen quiz scores both questions separately across four databases. A pair earns credit only when both answers work on all four.
 
-The development probe and its raw outputs are in [results](metric_twins/results). A paired adapter completed the Halo smoke run on a Hugging Face H200 using the [original retail generator](metric_twins/generate.py). The [harder practice quiz](metric_twins/results/harder-practice/README.md) caught both models counting only boots when asked for the full value of the receipts. The [spending comparison](metric_twins/spending_v1/README.md) has matched training files and a frozen quiz. Head-to-head training and final evaluation are pending. The [experiment instructions](metric_twins/README.md) cover reproduction and the upstream Qwen and Halo LoRA recipe. The private work is on branch `work`. The public submission branch is pending.
+The [Glimmer comparison](metric_twins/muse/README.md) records the method, limits and reproduction commands. Headline results are pending. Earlier [Qwen practice results](metric_twins/results) motivated the spending quiz. The private branch is `codex/metric-twins-muse`. The public branch is pending.
 
 ## Acknowledgment
 
