@@ -4,7 +4,7 @@ Metric Twins tests whether showing a small model pairs of similar retail questio
 
 We use the Hugging Face post-training track (`ft-hf`) and `Qwen/Qwen3-4B-Instruct-2507`. The ordinary and paired training sets contain the same questions and answers. The paired set presents the two meanings in one conversation. The evaluator gives a pair credit when both queries return the correct rows on every fixture. It also checks whether a clarification asks for the missing business definition.
 
-The development probe and its raw outputs are in [results](metric_twins/results). Adapter training and final evaluation are pending. The [experiment instructions](metric_twins/README.md) cover reproduction and the upstream Qwen and Halo LoRA recipe. The private work is on branch `work`. The public submission branch is pending.
+The development probe and its raw outputs are in [results](metric_twins/results). A paired adapter completed the Halo smoke run on a Hugging Face H200. The full training comparison and final evaluation are pending. The [experiment instructions](metric_twins/README.md) cover reproduction and the upstream Qwen and Halo LoRA recipe. The private work is on branch `work`. The public submission branch is pending.
 
 ## Acknowledgment
 

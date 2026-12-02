@@ -44,11 +44,15 @@ The candidate SQL runs in its own Python process against in-memory copies. The w
 
 The grader accepts a single query or one clarification question. Clarifications use an English rule for date basis or denominator population. Inspect unmatched wording before interpreting that score. Valid SQL per attempt includes guesses on ambiguous prompts. False clarifications use all answerable prompts as their denominator. An executable wrong answer is a behavioral proxy for an unqualified guess. This version does not estimate model confidence.
 
+## First Hugging Face run
+
+One H200 completed two training steps in 57 seconds of job runtime on December 2. The trainer reported 4.817 seconds in its training loop. The downloaded adapter matched the SHA-256 digest in the job log. On the same Mac and eight-question probe as the base model, it scored 2/3 pairs, 4/6 answerable questions and 0/2 clarifications, matching the base on each measure. The [run record](results/hf-smoke) includes the recipe, losses, predictions and scores. [Hugging Face job](https://huggingface.co/jobs/morganlinton/6b10694d219d723235d4a6e8)
+
 ## Use competition credits for a smoke run
 
 If you choose Modal, use the competition claim instructions for your account and check its credit balance before launching. The optional Modal launcher uses one H100, two training steps, zero retries and a 900-second function timeout. It mounts the generator and recipe builder into the pinned Hopper image, which contains the same official base recipe as the checkout. It keeps the checkpoint on a private volume named `metric-twins-smoke`. A cold model download consumes some of the time allowance.
 
-After separate approval for a paid launch, use the following commands from the checkout on your Mac. The CLI prints the adapter path on success. The Linux-host commands below are an alternative way to run the same smoke.
+To repeat the smoke on Modal with an approved compute allowance, use the following commands from the checkout on your Mac. The CLI prints the adapter path on success. The Linux-host commands below are an alternative way to run the same smoke.
 
 ```bash
 uv tool install --python 3.12 modal==1.7.0
@@ -74,7 +78,7 @@ whitehalo shell --scratch "$D" --env-file none -- python -m competition.metric_t
 whitehalo launch sft "$D/recipes/smoke.yaml" -n 1 --gpus 0 --scratch "$D" --env-file none --dry-run
 ```
 
-The first paid experiment is two optimizer steps of paired SFT. Budget one H100 for 15 warm minutes (0.25 GPU-hours), plus cold image or model staging time if the provider bills for it. This is a planning estimate. Check the actual credit balance and provider rate before launch.
+To repeat the two-step paired SFT run on a Linux GPU host, allow one H100 for 15 warm minutes (0.25 GPU-hours), plus cold image or model staging time if the provider bills for it. This is a planning estimate. Check the actual credit balance and provider rate before launch.
 
 ```bash
 whitehalo launch sft "$D/recipes/smoke.yaml" -n 1 --gpus 0 --scratch "$D" --env-file none

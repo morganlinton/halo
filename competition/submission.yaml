@@ -155,10 +155,10 @@ writeup: ""         # address of your writeup on your HuggingFace Space or on Lo
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: ["competition/metric_twins/results/base-probe.json", "competition/metric_twins/results/base-probe.jsonl", "competition/metric_twins/results/base-dev.json", "competition/metric_twins/results/base-dev.jsonl"]       # paths with logs, traces or profiles
+artifacts: ["competition/metric_twins/results/base-probe.json", "competition/metric_twins/results/base-probe.jsonl", "competition/metric_twins/results/base-dev.json", "competition/metric_twins/results/base-dev.jsonl", "competition/metric_twins/results/hf-smoke/"]       # paths with logs, traces or profiles
 agents: [{name: "Codex", model: "GPT-6"}]          # coding agents used: - {name: "Claude Code", model: "..."}
 notes: ""           # free form: anything else the judges should know
-limitations: "Development results only. Adapter training and final evaluation are pending."     # free form: where it does not help, what it costs, what you did not test
+limitations: "Development results only. The paired adapter passed a training smoke test. Full training and final evaluation are pending."     # free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
