@@ -30,6 +30,12 @@ The regular training file contains 144 single-question conversations in shuffled
 
 The [fingerprints](fingerprints.json) fix both training exports, the split questions and reference SQL, and the logical contents of the fixtures. The quiz is reserved by protocol. The files are readable for reproducibility. Gold-SQL fixture validation runs during generation without model inference.
 
+## Competition judging checks (December 2, before final training or quiz inference)
+
+Keep the seed-41 comparison above as the primary experiment. For the judges' reproducibility check, run the same scoring command on the base and the submitted checkpoint with evaluation seeds 41, 42 and 43, holding the prompt, GPU and greedy decoding fixed. Save every score and prediction. Greedy decoding can give identical outputs on all three runs. These reruns are separate from the three training seeds.
+
+The reserved corpus is fingerprinted. The judges also score independently created questions, screen for exact and near duplicates, and check instruction following, knowledge, math and tool use. Before release, audit overlap beyond exact wording and check for regressions against the original base. A gain on the reserved spending quiz covers only the task and layouts it measures. Keep the full dataset, recipe, seed and training command so the judges can retrain a finalist. [Post-training judging guide](https://whitecircle.notion.site/p/Post-training-426c3dbe9790812fb3bdc4af48a98549)
+
 ## Rebuild or verify
 
 From the checkout root, use Python 3.12. The first two commands use the standard library. The recipe builder also needs the pinned model's tokenizer and the baseline environment described in the [project instructions](../README.md).
