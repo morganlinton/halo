@@ -55,3 +55,7 @@ In one mixed fixture, chalk sticks accounted for $94.41, and the full invoices c
 All 12 models finished eight updates. Both training methods saw 11,574 supervised tokens with uniform SQL and 12,354 with varied SQL, a 6.7% difference between styles. The job occupied one H200 for 3,556 seconds, giving an estimated $4.94 at $5 per hour. The [job record](results/job-status.json), compressed logs, configs and training states are private. This is a research comparison. The general regression check and a release decision remain open.
 
 All 16 project tests passed on native macOS and native Linux. The four spending-generator tests and Ruff passed in the Halo image. The Halo conventions suite had 765 passes, four skips and the same GPT-OSS routing failure previously reproduced on the unmodified upstream revision.
+
+## Modal CPU practice check
+
+Run `modal run -m competition.metric_twins.modal_practice` from the checkout root using an authenticated Modal 1.7.0 client. One ephemeral CPU worker rebuilds the 72 practice pairs and checks the proposed same-style answers against the original reference in 576 query executions across the practice databases. The function returns the counts and releases the temporary databases when it finishes. The function requests one CPU, 512 MiB of memory, a 120-second execution timeout and zero retries.
