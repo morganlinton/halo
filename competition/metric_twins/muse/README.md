@@ -24,3 +24,29 @@ python3 -m competition.metric_twins.muse.score /tmp/spending /tmp/base-score --s
 ```
 
 The seed-41 paired adapter is the designated entry checkpoint for the additional judging reruns. Repeat inference with seeds 42 and 43 on it and the original base after the primary comparisons. Save all predictions, even when greedy decoding gives identical SQL.
+
+## Held-out results
+
+Original Glimmer solved 13 of 24 pairs. Paired training lost four pairs to regular training at each of seeds 41 and 42. Both arms scored zero at seed 43. No seed produced a pair that only the twin-trained model solved.
+
+| Model | Training seed | Correct pairs / 24 | Correct answers / 48 | Executable wrong answers | Invalid SQL |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original Glimmer | — | 13 | 36 | 12 | 0 |
+| Regular | 41 | 4 | 15 | 13 | 20 |
+| Twins | 41 | 0 | 0 | 0 | 48 |
+| Regular | 42 | 4 | 10 | 11 | 27 |
+| Twins | 42 | 0 | 0 | 6 | 42 |
+| Regular | 43 | 0 | 0 | 10 | 38 |
+| Twins | 43 | 0 | 0 | 5 | 43 |
+
+Every model attempted SQL on all 48 answerable questions. No model asked for clarification. Each correct or executable wrong answer counts toward the valid SQL rate. The [machine-readable comparison](results/comparison.json) contains exact denominators, changes by pair, trainer counters and repeat scores.
+
+On the first quiz question, the mixed January 2030 database contained $404.82 of platters. Original Glimmer returned $404.82. The regular seed-41 adapter summed every journal entry and returned $930.96. The paired adapter used an ambiguous join column and SQLite rejected the query. The prompt specified the schema and the requested unit of integer cents.
+
+All 144 training targets began with `WITH period AS`. Both seed-41 adapters used that opening on every quiz question. Original Glimmer used it zero times. This suggests the models learned a repeated SQL form that transferred poorly to unfamiliar tables. The experiment cannot isolate the cause. Future changes need a new held-out quiz.
+
+The base and seed-41 paired adapter produced byte-identical predictions on inference seeds 41, 42 and 43. All six training runs logged eight updates and 11,284 supervised answer tokens. The first smoke job stopped before training because the launcher put its config in the checkpoint directory. Moving the config beside that directory fixed the error. The second smoke job saved and reloaded a checkpoint and solved the dev pair. Its single warm-up step used a learning rate of zero.
+
+The [job records](results/jobs.json) total 2,128 H200 running seconds across both smoke attempts and the comparison. At $5 per hour the estimated compute charge is $2.96. The checkpoints are held in the participant's private Hugging Face bucket; the results directory contains logs, predictions, configs and scores.
+
+All 15 project tests passed on native macOS and native ARM Linux. Ruff passed in the Hopper image. The full Halo conventions suite in that image on Docker Desktop had 765 passes, four skips and one GPT-OSS routing failure. The same failure reproduced on the unmodified December 2 Halo base. The emulated x86 image on macOS could not install the SQLite worker's seccomp filter. The scores reported here used the native macOS sandbox.

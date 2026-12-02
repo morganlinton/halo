@@ -57,7 +57,7 @@ run:
   command: ""       # ONE command that reproduces your result
   config: ""        # path of the configuration it uses, if any
   gpus: 1           # GPUs it needs, 1 to 8, on one node
-  hardware: ""      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
+  hardware: "H200"      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
   minutes: null     # how long the command takes on that hardware
 
 # ------------------------------------------------------------------------------------------------------------
@@ -68,18 +68,25 @@ run:
 # and the same data. With a reference row, python scripts/benchmarks/reference/compare.py run measures both,
 # and compare.py report prints the block for this section (README, "Measuring an optimization").
 result:
-  metric: ""        # what you measured, for example "tokens per second per GPU" or "task success"
-  unit: ""
-  baseline: null    # headline number WITHOUT your change (base commit, or the base model)
-  value: null       # the same WITH it
-  repeats: null     # how many times you measured each side. At least 3.
-  seed: null
-  conditions: ""    # anything else that fixes the measurement: batch size, context length, sampling settings
+  metric: "Answerable pairs correct on all four fixtures"        # what you measured, for example "tokens per second per GPU" or "task success"
+  unit: "pairs out of 24"
+  baseline: 13    # headline number WITHOUT your change (base commit, or the base model)
+  value: 0       # the same WITH it
+  repeats: 3     # how many times you measured each side. At least 3.
+  seed: 41
+  conditions: "Original Glimmer vs seed-41 paired adapter. One H200, BF16, greedy, 256 generated tokens, one question per conversation, four fixtures per question. Fixed quiz and corpus seed 41."    # anything else that fixes the measurement: batch size, context length, sampling settings
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
-  points: []        # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
+  points:
+    - {label: "training seed 41, regular vs paired", baseline: 4, value: 0}
+    - {label: "training seed 42, regular vs paired", baseline: 4, value: 0}
+    - {label: "training seed 43, regular vs paired", baseline: 0, value: 0}
+    - {label: "inference seed 41, original vs paired-41", baseline: 13, value: 0}
+    - {label: "inference seed 42, original vs paired-41", baseline: 13, value: 0}
+    - {label: "inference seed 43, original vs paired-41", baseline: 13, value: 0}
+  # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -104,12 +111,12 @@ optimization:
 finetune:
   checkpoint: ""        # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
-  recipe: ""            # path of the Halo config you trained with
+  recipe: "competition/metric_twins/muse/results/paired-41/paired-41.yaml"            # path of the Halo config you trained with
   command: ""           # the training command you ran. Its seed goes in result.seed.
   dataset: ""           # where your FULL training dataset is, on HuggingFace
   dataset_code: "competition/metric_twins/spending.py"      # path of the code that generated it
   generated_with: []    # models that generated the data, each as "<service>: <model>"
-  eval_command: ""      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
+  eval_command: "python3 -m competition.metric_twins.muse.score /tmp/spending /tmp/score --split test"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
   eval_data: ""         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
@@ -158,7 +165,7 @@ writeup: ""         # address of your writeup on your HuggingFace Space or on Lo
 artifacts: ["competition/metric_twins/muse/", "competition/metric_twins/results/base-probe.json", "competition/metric_twins/results/base-probe.jsonl", "competition/metric_twins/results/base-dev.json", "competition/metric_twins/results/base-dev.jsonl", "competition/metric_twins/results/hf-smoke/", "competition/metric_twins/results/harder-practice/", "competition/metric_twins/spending_v1/"]       # paths with logs, traces or profiles
 agents: [{name: "Codex", model: "GPT-6"}]          # coding agents used: - {name: "Claude Code", model: "..."}
 notes: ""           # free form: anything else the judges should know
-limitations: "Earlier development results used Qwen. The Glimmer comparison is pending."     # free form: where it does not help, what it costs, what you did not test
+limitations: "Glimmer regressed after both training methods. The quiz covers one spending distinction, two held-out schema layouts and three wording families."     # free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
