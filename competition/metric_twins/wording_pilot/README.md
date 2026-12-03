@@ -56,3 +56,5 @@ The [score breakdown](results/comparison.json) includes single-question accuracy
 ## A receipt example from the quiz
 
 The March 2100 rivet case asks how much customers paid at checkouts involving rivets. On its mixed fixture, Glimmer's original SQL filtered every other product out before adding the charges. It returned 21,805 cents, the correct answer to the item-only twin. The complete receipts totaled 29,349 cents. Both seed-43 adapters trained with reviewed wording solved both questions on all four fixtures. This case illustrates the spending error the quiz catches. The table above compares methods across the whole quiz.
+
+All 16 local Metric Twins tests passed. The Halo Hopper image reproduced the frozen quiz and training files on CPU and passed Ruff. Across the Halo conventions checks and their retry, 765 passed and four were skipped. Nine needed an online retry for missing Ling configuration files. One GPT-OSS routing check still failed under emulation, as it did on the unmodified Halo base in the earlier comparison.
