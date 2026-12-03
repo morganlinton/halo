@@ -9,7 +9,7 @@ from ..spending import fingerprint
 from ..wording_control.quiz import summarize
 
 
-def reports(dev, predictions, output):
+def reports(dev, predictions, output, seed=41):
     seal = json.loads(Path(__file__).with_name("seal.json").read_text())["dev"]
     if (dev / "test.jsonl").read_bytes() != (dev / "dev.jsonl").read_bytes():
         raise ValueError("Development task export differs from the sealed records")
@@ -20,7 +20,7 @@ def reports(dev, predictions, output):
         raise ValueError("Development inputs differ from the frozen study")
     models = [
         "base",
-        *(f"{exposure}-{arm}-41" for exposure in ("repeat", "rephrase") for arm in ("vanilla", "paired")),
+        *(f"{exposure}-{arm}-{seed}" for exposure in ("repeat", "rephrase") for arm in ("vanilla", "paired")),
     ]
     results = {name: summarize(dev, predictions / (name + ".jsonl")) for name in models}
     output.mkdir(parents=True, exist_ok=False)
@@ -33,5 +33,6 @@ if __name__ == "__main__":
     parser.add_argument("dev", type=Path)
     parser.add_argument("predictions", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--seed", type=int, default=41)
     args = parser.parse_args()
-    reports(args.dev, args.predictions, args.output)
+    reports(args.dev, args.predictions, args.output, args.seed)

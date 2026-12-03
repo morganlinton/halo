@@ -29,6 +29,8 @@ The scope gap appeared on every quiz. On the third quiz, 17 of 18 wrong whole-pu
 
 On [identical receipts with four phrasings](../wording_control/README.md), original Glimmer solved 7 of 32 whole-purchase questions. Regular training solved 20, 21 and 22 at seeds 41–43. Twins solved 9, 14 and 22. All seven models missed the bottom-line wording on every case.
 
+The [Modal pilot](../paraphrases/README.md) tested whether giving each training case four phrasings helped. At seed 41 the repeated-wording twin solved 13 of 32 development pairs and the varied-wording twin solved one. Both regular controls scored zero. All four adapters struggled with table and column selection. We kept the earlier release candidate and reserved the new final quiz.
+
 ## Rebuild and score
 
 From the root of a clean checkout in the pinned Halo Hopper image on one H200, train the candidate and score base plus adapter with one command. The script creates and prints a temporary output directory by default. Pass a new path to choose the output location.

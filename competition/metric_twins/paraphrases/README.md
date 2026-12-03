@@ -23,3 +23,19 @@ After downloading the five prediction files, score them on a CPU machine with th
 ```bash
 python3 -m competition.metric_twins.paraphrases.score /tmp/paraphrase-study/dev /tmp/modal-predictions /tmp/modal-scores
 ```
+
+## Modal pilot results
+
+The [private Halo run](https://modal.com/apps/morgan-6065/main/ap-Wfe8vlp8zdnjgjv5NFonAU) used one H200. The app ran for 34 minutes 5 seconds, including model loading and inference. Each adapter took 22 updates with 32,952 supervised tokens. See the [raw predictions, scores and training logs](results/). Use `--seed` on the launcher and scorer for a new training repeat. Each launch uses a separate seed directory and incurs compute charges.
+
+| Glimmer, seed 41 for training | Both meanings correct under all phrasings / 8 | Correct pairs / 32 | Individual answers / 64 | Runnable SQL / 64 |
+|---|---:|---:|---:|---:|
+| Original | 0 | 7 | 32 | 64 |
+| Regular, repeated wording | 0 | 0 | 0 | 0 |
+| Twins, repeated wording | 1 | 13 | 29 | 30 |
+| Regular, varied wording | 0 | 0 | 0 | 0 |
+| Twins, varied wording | 0 | 1 | 14 | 29 |
+
+The pilot missed the criterion for advancing paraphrase training. Repeating the same wording with twins improved pair accuracy on one layout, but its individual accuracy fell below base. All four adapters failed every question on the layout that separates unit prices from quantities. In one prediction, the regular adapter looked for `unit_cents` on the units table. The schema puts that column on marks and the quantity on units.
+
+We replayed the 197 invalid predictions in the same isolated worker with SQLite 3.45.1, recording the exception category for each query. The first error was a missing column in 142 cases, a missing table in 53 and syntax in two. This extra diagnostic leaves every original score intact. It motivates testing whether more varied table layouts help the model select columns correctly. These results cover one seed and two development layouts. The reserved final quiz has had no model inference.

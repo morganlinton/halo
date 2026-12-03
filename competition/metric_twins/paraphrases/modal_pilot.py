@@ -77,24 +77,24 @@ if modal.is_local():
     serialized=True,
     include_source=False,
 )
-def pilot():
+def pilot(seed: int = 41):
     source = Path("/tmp/pilot-src")
     source.mkdir()
     with tarfile.open("/pilot-input/halo-base.tar.gz") as archive:
         archive.extractall(source, filter="data")
-    destination = Path("/results/seed-41")
+    destination = Path("/results") / f"seed-{seed}"
     destination.mkdir(exist_ok=False)
     subprocess.run(["nvidia-smi", "--query-gpu=name,memory.total", "--format=csv"], check=True)
     checkpoints = {}
     for exposure in ("repeat", "rephrase"):
         for arm in ("vanilla", "paired"):
-            name = f"{exposure}-{arm}-41"
+            name = f"{exposure}-{arm}-{seed}"
             run = Path("/tmp") / name
             saved = destination / name
             saved.mkdir()
             with (saved / "train.log").open("w") as log:
                 subprocess.run(
-                    ["python3", "-u", "/pilot-input/train.py", arm, "41", "/pilot-input/" + exposure, str(run)],
+                    ["python3", "-u", "/pilot-input/train.py", arm, str(seed), "/pilot-input/" + exposure, str(run)],
                     cwd=source,
                     stdout=log,
                     stderr=subprocess.STDOUT,
