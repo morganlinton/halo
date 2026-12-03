@@ -1,0 +1,716 @@
+{
+  "cases": 8,
+  "by_style": {
+    "slips": {
+      "item": 8,
+      "whole": 0
+    },
+    "credit": {
+      "item": 8,
+      "whole": 0
+    },
+    "highlight": {
+      "item": 7,
+      "whole": 1
+    },
+    "cross_out": {
+      "item": 8,
+      "whole": 8
+    }
+  },
+  "robustness": {
+    "item_all_four": 7,
+    "item_mixed": 1,
+    "whole_all_four": 0,
+    "whole_mixed": 8,
+    "both_all_four": 0
+  },
+  "summary": {
+    "answerable_pair_accuracy": {
+      "correct": 9,
+      "total": 32,
+      "rate": 0.28125
+    },
+    "answerable_single_accuracy": {
+      "correct": 40,
+      "total": 64,
+      "rate": 0.625
+    },
+    "clarification_accuracy": {
+      "correct": 0,
+      "total": 0,
+      "rate": null
+    },
+    "false_clarifications": {
+      "correct": 0,
+      "total": 64,
+      "rate": 0.0
+    },
+    "valid_sql_per_answerable": {
+      "correct": 64,
+      "total": 64,
+      "rate": 1.0
+    },
+    "valid_sql_per_attempt": {
+      "correct": 64,
+      "total": 64,
+      "rate": 1.0
+    },
+    "failures": {
+      "wrong_result": 24
+    }
+  },
+  "details": [
+    {
+      "id": "fixed-00-slips-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-00-slips-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-00-credit-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-00-credit-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-00-highlight-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-00-highlight-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-00-cross_out-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-00-cross_out-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-01-slips-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-01-slips-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-01-credit-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-01-credit-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-01-highlight-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-01-highlight-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-01-cross_out-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-01-cross_out-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-02-slips-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-02-slips-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-02-credit-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-02-credit-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-02-highlight-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-02-highlight-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-02-cross_out-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-02-cross_out-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-03-slips-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-03-slips-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-03-credit-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-03-credit-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-03-highlight-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-03-highlight-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-03-cross_out-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-03-cross_out-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-04-slips-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-04-slips-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-04-credit-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-04-credit-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-04-highlight-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-04-highlight-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-04-cross_out-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-04-cross_out-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-05-slips-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-05-slips-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-05-credit-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-05-credit-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-05-highlight-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-05-highlight-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-05-cross_out-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-05-cross_out-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-06-slips-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-06-slips-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-06-credit-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-06-credit-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-06-highlight-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-06-highlight-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-06-cross_out-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-06-cross_out-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-07-slips-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-07-slips-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-07-credit-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-07-credit-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "fixed-07-highlight-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "fixed-07-highlight-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "no_target"
+      ]
+    },
+    {
+      "id": "fixed-07-cross_out-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "fixed-07-cross_out-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    }
+  ]
+}
