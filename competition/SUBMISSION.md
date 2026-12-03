@@ -6,7 +6,7 @@ We used Halo's Glimmer LoRA recipe for Meta post-training (`ft-meta`) with `meta
 
 [Full comparison and methods](metric_twins/wording_pilot/README.md) · [First Glimmer experiment](metric_twins/muse/README.md) · [Second experiment](metric_twins/spending_v2/README.md). Nebius generated draft wording. Modal ran CPU fixture checks. Hugging Face provided the training GPU. The synthetic records and SQLite reference queries were generated locally.
 
-From the checkout root in the pinned Halo Hopper image, run `bash competition/metric_twins/release/reproduce.sh`. The [release notes](metric_twins/release/README.md) also cover evaluating a downloaded adapter. The private branch is `codex/metric-twins-muse`. The public fork branch and publication links are pending.
+From the checkout root in the pinned Halo Hopper image, run `bash competition/metric_twins/release/reproduce.sh`. The [release notes](metric_twins/release/README.md) also cover evaluating a downloaded adapter. The public fork branch and publication links are pending.
 
 ## Acknowledgment
 
