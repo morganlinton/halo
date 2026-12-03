@@ -1,8 +1,10 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
 
 from ..evaluate import execute, reference
+from .compare import SEEDS, compare
 from .prepare import cases
 
 
@@ -30,3 +32,29 @@ class LayoutTests(unittest.TestCase):
                 ("SELECT * FROM absent_table", "missing_table"),
             ):
                 self.assertEqual(execute([db], sql), [{"error": "invalid_sql", "reason": reason}])
+
+    def test_incomplete_or_unmatched_training_is_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for seed in SEEDS:
+                folder = root / f"seed-{seed}"
+                folder.mkdir()
+                arms = [f"{a}-{b}-{seed}" for a in ("fixed", "rotate") for b in ("paired", "vanilla")]
+                scores = {
+                    a: {"pairs": 1, "consistent": 0, "item": 2, "whole": 1, "valid": 64} for a in ["base", *arms]
+                }
+                scores[f"rotate-paired-{seed}"]["pairs"] = 2
+                logs = {
+                    a: {"steps": 22, "epoch": 1, "training": {"num_unmasked_output_tokens_seen": 100}} for a in arms
+                }
+                (folder / "comparison.json").write_text(json.dumps(scores))
+                (folder / "training-counts.json").write_text(json.dumps(logs))
+            self.assertEqual(compare(root)["pair_differences"]["rotate-paired minus rotate-vanilla"], [1, 1, 1])
+            logs[arms[0]]["training"]["num_unmasked_output_tokens_seen"] = 99
+            (folder / "training-counts.json").write_text(json.dumps(logs))
+            with self.assertRaisesRegex(ValueError, "Unequal supervised"):
+                compare(root)
+            del logs[arms[0]]
+            (folder / "training-counts.json").write_text(json.dumps(logs))
+            with self.assertRaisesRegex(ValueError, "Missing"):
+                compare(root)

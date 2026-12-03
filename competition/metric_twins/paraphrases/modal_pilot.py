@@ -17,7 +17,9 @@ STUDY = os.environ.get("METRIC_TWINS_DESIGN", "paraphrase")
 EXPOSURES = {"paraphrase": ("repeat", "rephrase"), "layout": ("fixed", "rotate")}[STUDY]
 SEALS = HERE if STUDY == "paraphrase" else HERE.parent / "schema_practice"
 app = modal.App(f"metric-twins-{STUDY}-pilot")
-volume = modal.Volume.from_name(f"metric-twins-{STUDY}-results", create_if_missing=True, version=2)
+volume = modal.Volume.from_name(
+    os.environ.get("METRIC_TWINS_VOLUME", f"metric-twins-{STUDY}-results"), create_if_missing=True, version=2
+)
 image = (
     modal.Image.from_registry(HOPPER)
     .entrypoint([])

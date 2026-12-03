@@ -2,11 +2,10 @@
 
 import argparse
 import json
-import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from ..evaluate import execute
+from ..evaluate import execute, grade, unwrap
 from ..paraphrases.score import reports
 
 
@@ -15,16 +14,22 @@ def compact(dev, predictions, report):
     outputs = {r["id"]: r["output"] for r in map(json.loads, predictions.read_text().splitlines())}
     by_layout = defaultdict(Counter)
     errors = Counter()
+    items = {t["pair"]: t for t in tasks if t["contract"]["metric"] == "item"}
+    passed = {d["id"] for d in report["details"] if d["status"] == "correct"}
     for t, d in zip(tasks, report["details"], strict=True):
         if t["id"] != d["id"]:
             raise ValueError("Misaligned score")
         counts = by_layout[t["schema_family"]]
         counts["valid"] += int(d["valid_sql"])
         counts[t["contract"]["metric"]] += int(d["status"] == "correct")
+        if t["contract"]["metric"] == "whole":
+            item = items[t["pair"]]
+            counts["pairs"] += int(t["id"] in passed and item["id"] in passed)
+            counts["whole_answered_as_item"] += int(
+                d["status"] == "wrong_result" and grade(dev, item, outputs[t["id"]])[0] == "correct"
+            )
         if d["status"] == "invalid_sql":
-            sql = outputs[t["id"]].strip()
-            fence = re.fullmatch(r"```(?:sqlite|sql)?\s*\n(.*?)\n```", sql, re.I | re.S)
-            result = execute([dev / t["fixtures"][0]], fence.group(1).strip() if fence else sql)[0]
+            result = execute([dev / t["fixtures"][0]], unwrap(outputs[t["id"]]))[0]
             errors[result.get("reason", "other_invalid")] += 1
         elif d["status"] != "correct":
             errors[d["status"]] += 1

@@ -75,11 +75,16 @@ def targeted(text, slot):
     )
 
 
-def grade(root, task, response):
+def unwrap(response):
     text = response.strip()
     fence = re.fullmatch(r"```(?:sqlite|sql)?\s*\n(.*?)\n```", text, re.I | re.S)
     if fence:
         text = fence.group(1).strip()
+    return text
+
+
+def grade(root, task, response):
+    text = unwrap(response)
     # Comments preceding a single statement are ordinary SQLite syntax.
     sql_start = re.sub(r"^(?:(?:--[^\n]*(?:\n|$)|/\*.*?\*/)\s*)+", "", text, flags=re.S)
     if re.match(r"^(?:select|with|values)\b", sql_start, re.I):
