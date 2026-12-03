@@ -11,9 +11,9 @@ Morgan Linton is the team lead. The entry is in Meta post-training (`ft-meta`). 
 
 The [release rehearsal](rehearsal/results.json) reloaded the exact checkpoint on a fresh H200. All 96 SQL predictions reproduced. Both models scored 32/32 on the general check. The [scope audit](scope-audit.json) records exact item-twin matches and paired gains and losses. To regenerate it on CPU, run `python3 -m competition.metric_twins.release.scope_audit /tmp/metric-twins-run/frozen/quiz`.
 
-The packaged-model evaluation has run from a clean checkout. The new train-from-scratch wrapper combines the already executed frozen data, training and evaluation commands. A fresh end-to-end invocation of that wrapper is still unverified. Verify public URLs, access from a signed-out browser, and the judges' clean-start path after release approval.
+The packaged-model evaluation has run from a clean checkout. The new train-from-scratch wrapper combines the already executed frozen data, training and evaluation commands. A fresh end-to-end invocation of that wrapper is still unverified. The upstream base commit also lacks the entry’s reproduce script. Before final review, make the pinned entry code and adapter available to a base checkout, set the manifest evaluation command to the public adapter, and test both clean-start paths without credentials.
 
-The official cutoff is December 10 at 22:59 UTC. The public fork and public model, dataset, writeup, and X post are outstanding until their links work without signing in. Run the final limits and history checks after inserting those links. Keep the existing private repository private. The competition setup script is the supported way to create the public fork.
+The official cutoff is December 10 at 22:59 UTC. The public fork and public model, dataset, writeup, and X post are outstanding until their links work without signing in. Run the final limits and history checks after inserting those links. Morgan also reviews the redacted coding-session excerpt before any trajectory is shared. Keep the existing private repository private. The competition setup script is the supported way to create the public fork.
 
 ## Does Glimmer struggle with this?
 
