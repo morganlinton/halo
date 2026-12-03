@@ -15,6 +15,16 @@ The packaged-model evaluation has run from a clean checkout. The new train-from-
 
 The official cutoff is December 10 at 22:59 UTC. The public fork and public model, dataset, writeup, and X post are outstanding until their links work without signing in. Run the final limits and history checks after inserting those links. Keep the existing private repository private. The competition setup script is the supported way to create the public fork.
 
+## Does Glimmer struggle with this?
+
+| Original Glimmer, correct out of 24 | Item only | Whole purchase |
+|---|---:|---:|
+| [First spending quiz](../muse/results/base-score.json) | 21 | 15 |
+| [Second quiz](../spending_v2/results/base-score.json) | 21 | 2 |
+| [Third quiz](../wording_pilot/results/base-score.json) | 23 | 6 |
+
+The scope gap appeared on every quiz. On the third quiz, 17 of 18 wrong whole-purchase queries matched the item-only answer on all four fixtures. With the reviewed wording, whole-purchase accuracy rose from 6 to 8, 16 and 17 under paired training and to 9, 20 and 15 under regular training. The shipped candidate fixed three whole-purchase questions and lost one. All three fixes concerned whistles on one layout. The larger gains at seeds 42 and 43 spanned both layouts. These are repeated training runs on the same quiz.
+
 ## Rebuild and score
 
 From the root of a clean checkout in the pinned Halo Hopper image on one H200, train the candidate and score base plus adapter with one command. Use an output directory that does not yet exist.
