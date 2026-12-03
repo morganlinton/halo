@@ -12,7 +12,7 @@ How many coding tickets passed tests? How many did reviewers approve? Glimmer ca
 
 **Reproduce.** For the saved result, run `python -m competition.metric_twins.effort.reserved /tmp/mt-eval --adapter /path/to/checkpoint --seed 41`. Replace the adapter option and path with `--base` for original Glimmer. Fresh training uses `bash competition/metric_twins/effort/reproduce.sh /tmp/mt-reproduce`. Use fresh directories in the pinned Halo image.
 
-We reused Halo's Glimmer recipe and our SQLite evaluator. Hugging Face Jobs ran this comparison. Modal and Nebius supported earlier experiments. A [clean scoring replay](metric_twins/effort/held_out/verification.json) matched every prediction. The evaluator comes from this entry. Public artifacts and the public fork branch remain pending.
+We reused Halo's Glimmer recipe and our SQLite evaluator. Hugging Face Jobs ran this comparison. Modal and Nebius supported [earlier experiments](metric_twins/effort/PLATFORMS.md). A [clean scoring replay](metric_twins/effort/held_out/verification.json) matched every prediction. The evaluator comes from this entry. Public artifacts and the public fork branch remain pending.
 
 ## Acknowledgment
 

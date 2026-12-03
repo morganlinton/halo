@@ -1,0 +1,25 @@
+# Platforms used
+
+## Coding workflow comparison
+
+Halo trained the adapters with its Muse Glimmer LoRA recipe. The [experiment instructions](README.md) pin the base model, Halo revision and Hopper image. The [generator](workflows.py) creates fictional logs, question templates and reference SQL locally. No hosted text generator supplied the final training rows.
+
+Hugging Face Jobs ran seven single-H200 jobs for this experiment. The durations below are provider running seconds, including setup. They total 8,833 seconds. Some jobs only evaluated models. The [held-out report](held_out/README.md) and [clean replay](held_out/verification.json) contain the final evidence.
+
+| Job | Seconds | Purpose |
+|---|---:|---|
+| coding-workflows-v1 | 1,281 | Train and compare ordinary and paired adapters |
+| coding-wording-v1 | 790 | Change wording while keeping logs fixed |
+| coding-keys-v2 | 2,911 | Test identifier practice |
+| coding-fields-v2 | 1,149 | Check field descriptions |
+| coding-release-rehearsal-v1 | 494 | Reload, retrain and check ARC-Easy |
+| coding-reserved-v1 | 1,435 | Score the frozen comparison |
+| coding-clean-verification-v1 | 773 | Repeat scoring from clean source files |
+
+## Earlier experiments
+
+These experiments informed the design. Their adapters, generated wording and development scores are separate from the coding workflow result.
+
+- **Nebius Token Factory.** One Playground request to `zai-org/GLM-5.4` drafted six pairs of spending questions. We edited four of the twelve questions. SQLite supplied the answers. The [wording pilot](../wording_pilot/README.md) records the prompt, draft, edits and comparison. The service model identifier is the most specific version recorded.
+- **Modal.** One CPU check passed 576 fixture comparisons on 72 practice pairs. The workspace records also show an image build and 12 apps across four H200 studies. The [paraphrase pilot](../paraphrases/README.md) trained four adapters. The layout study trained twelve across three completed jobs and stopped one download. The [column study](../columns/README.md) trained six across three jobs. The [units study](../units/README.md) trained nine across three completed jobs and stopped one download. That makes 31 adapters across ten completed training jobs. The image build and stopped attempts are excluded from that training count.
+- **Hugging Face Jobs.** Nine earlier jobs recorded 12,095 running seconds in total, including a failed smoke attempt and the transfer evaluation.
