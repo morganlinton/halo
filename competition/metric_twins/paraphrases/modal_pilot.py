@@ -13,8 +13,11 @@ import modal
 HERE = Path(__file__).resolve().parent
 BASE = "db5cca3f2f529557a50dc9c76d116469dfbbdb32"
 HOPPER = "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5"
-app = modal.App("metric-twins-paraphrase-pilot")
-volume = modal.Volume.from_name("metric-twins-paraphrase-results", create_if_missing=True, version=2)
+STUDY = os.environ.get("METRIC_TWINS_DESIGN", "paraphrase")
+EXPOSURES = {"paraphrase": ("repeat", "rephrase"), "layout": ("fixed", "rotate")}[STUDY]
+SEALS = HERE if STUDY == "paraphrase" else HERE.parent / "schema_practice"
+app = modal.App(f"metric-twins-{STUDY}-pilot")
+volume = modal.Volume.from_name(f"metric-twins-{STUDY}-results", create_if_missing=True, version=2)
 image = (
     modal.Image.from_registry(HOPPER)
     .entrypoint([])
@@ -33,7 +36,7 @@ image = (
 )
 if modal.is_local():
     study = Path(os.environ["METRIC_TWINS_STUDY"]).resolve()
-    seal = json.loads((HERE / "seal.json").read_text())
+    seal = json.loads((SEALS / "seal.json").read_text())
     archive = study / "halo-base.tar.gz"
     subprocess.run(
         [
@@ -86,7 +89,7 @@ def pilot(seed: int = 41):
     destination.mkdir(exist_ok=False)
     subprocess.run(["nvidia-smi", "--query-gpu=name,memory.total", "--format=csv"], check=True)
     checkpoints = {}
-    for exposure in ("repeat", "rephrase"):
+    for exposure in EXPOSURES:
         for arm in ("vanilla", "paired"):
             name = f"{exposure}-{arm}-{seed}"
             run = Path("/tmp") / name
