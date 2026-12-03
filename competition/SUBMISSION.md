@@ -1,20 +1,18 @@
-# Metric Twins
+# Metric Twins · Teaching AI to measure AI
 
-**Teaching AI to measure AI**
+Meta post-training (`ft-meta`) · `meta-models/Muse-Glimmer-30B` · Private draft
 
-Meta post-training (`ft-meta`) · `meta-models/Muse-Glimmer-30B` · Development draft
+How many coding tickets passed tests? How many did reviewers approve? Glimmer can return plausible numbers for both while counting first attempts twice. We built synthetic logs where that shortcut sometimes works. A pair earns one point only when both SQL answers match on every log.
 
-How many issues passed tests on the first attempt? How many passed after retries? An analyst can write valid SQL for the wrong question. We use Halo LoRA to teach Glimmer to measure coding-agent workflows from synthetic logs. SQLite checks both answers across logs that expose different mistakes.
+**Held-out result.** Original Glimmer solved 4 of 24 pairs. The Halo LoRA adapter selected before evaluation solved 14. Repeating greedy inference gave identical predictions. The [evidence](metric_twins/effort/held_out/README.md) includes every run, failure and replay command.
 
-Original Glimmer solved 4 of 16 development pairs. Ordinary training solved 14, 14 and 12. Training on the same answers in paired conversations solved 14, 16 and 8. Both methods improved on this quiz. We found no consistent advantage for pairing. The [evidence](metric_twins/effort/results/README.md) includes every run, a wording check and a replayable error analysis.
+**Does pairing help?** We trained on the same answers in separate or paired conversations. Ordinary training led on [development](metric_twins/effort/results/README.md), so we fixed its first seed as the candidate. On unseen layouts and wording, ordinary training solved 14, 18 and 18 pairs. Twins solved 18, 18 and 20. All additional wins involved pass rates. The [walkthrough](metric_twins/effort/WALKTHROUGH.md) shows a win and a remaining cost error.
 
-Replacing repeated examples with identifier practice reduced consistency. Across both phrasings, ordinary training went from 36 to 32 correct pairs across three runs and paired training went from 34 to 24. In an exploratory check, adding field descriptions brought the earlier ordinary recipe to 44. The [full comparison](metric_twins/effort/key_results/README.md) records all seeds, losses and controls. We retain the earlier ordinary recipe for further verification.
+**Limits.** The fictional logs share metric concepts. [Identifier practice](metric_twins/effort/key_results/README.md) reduced development consistency. [Fresh training](metric_twins/effort/rehearsal/README.md) with the same seed solved 11 development pairs versus 14 for the saved adapter. All models in that check scored 32 of 32 on ARC-Easy.
 
-In a [reproduction check](metric_twins/effort/rehearsal/README.md), the saved ordinary adapter again solved 14 pairs. Retraining with the same seed solved 11. All models scored 32 of 32 on a small ARC-Easy check. The [reserved comparison plan](metric_twins/effort/FINAL_PROTOCOL.md) fixes the original adapter and prompt.
+**Reproduce.** For the saved result, run `python -m competition.metric_twins.effort.reserved /tmp/mt-eval --adapter /path/to/checkpoint --seed 41`. Replace the adapter option and path with `--base` for original Glimmer. Fresh training uses `bash competition/metric_twins/effort/reproduce.sh /tmp/mt-reproduce`. Use fresh directories in the pinned Halo image.
 
-The [experiment instructions](metric_twins/effort/README.md) cover CPU replay and the full development comparison, `bash competition/metric_twins/effort/compare.sh /tmp/mt-comparison`. We reused Halo's Glimmer recipe and the SQLite evaluator from our earlier experiments. Hugging Face Jobs ran this comparison. Modal and Nebius supported the earlier experiments.
-
-The quiz uses fictional agents and a small number of database designs. It cannot tell engineers which real model to buy. Reserved evaluation, final reproduction, public links and the public fork branch are pending.
+We reused Halo's Glimmer recipe and our SQLite evaluator. Hugging Face Jobs ran this comparison. Modal and Nebius supported earlier experiments. Public artifacts, the public fork branch and clean reproduction verification remain pending.
 
 ## Acknowledgment
 

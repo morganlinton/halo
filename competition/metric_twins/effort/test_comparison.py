@@ -23,3 +23,16 @@ class Comparison(unittest.TestCase):
         self.assertEqual(settings("base-repeat-43"), ("base", 43))
         with self.assertRaises(ValueError):
             settings("paired-43-repeat-42")
+
+    def test_same_score_can_hide_different_pairs(self):
+        from .evidence import consistency  # noqa: PLC0415
+
+        pairs = {"a": "one", "b": "one", "c": "two", "d": "two"}
+        runs = {
+            f"paired-{seed}": {"misses": [{"id": key}], "answerable_pair_accuracy": {"correct": 1}}
+            for seed, key in zip((41, 42, 43), ("a", "b", "c"), strict=True)
+        }
+        result = consistency(pairs, runs, "paired")
+        self.assertEqual(result["total_across_seeds"], 3)
+        self.assertEqual(result["solved_every_seed"], [])
+        self.assertEqual(result["missed_every_seed"], [])

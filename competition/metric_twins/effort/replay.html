@@ -22,8 +22,8 @@
 <p>Each column is one pair. A check means both answers matched on all four logs. A cross means at least one missed. Select any square to inspect the evidence.</p></section>
 <div id="examples"></div>
 <nav><label>Question pair<select id="pair"></select></label><label>Analyst<select id="model"></select></label><label>Agent log<select id="fixture"></select></label></nav>
-<p id="score" aria-live="polite"></p><main></main>
-<p id="lesson"></p><details><summary>See the database description Glimmer received</summary><pre id="schema"></pre></details><details><summary>Inspect the underlying attempts</summary><p>Only the requested project is shown. A 1 means yes. Each row costs money, including failed attempts.</p><div id="events"></div></details>
+<p id="score" aria-live="polite"></p><p id="lesson"></p><main></main>
+<details><summary>See the database description Glimmer received</summary><pre id="schema"></pre></details><details><summary>Inspect the underlying attempts</summary><p>Only the requested project is shown. A 1 means yes. Each row costs money, including failed attempts.</p><div id="events"></div></details>
 <details><summary>How did every analyst score?</summary><p>Each column counts pairs correct on all four logs.</p><div id="totals"></div></details>
 <footer>All logs are synthetic. Finch and Heron are fictional coding agents. Glimmer writes the SQL that measures their work. The reference answers were checked independently in Python. A pair earns a point only when both answers match on all four logs.</footer>
 <script>
@@ -59,7 +59,17 @@ function draw(){
  for(const [label,sql] of [['Glimmer’s SQL',m.sql],['Reference SQL',q.sql]]){const d=add(a,'details');add(d,'summary',label);add(d,'pre',sql)}
  }
  el('score').textContent=(total===8?'Pair passed':'Pair missed')+' · '+total+' of 8 answers match across all logs.';
- el('schema').textContent=qs[0].schema;el('lesson').textContent=(pair.value==='dev-outcomes-0-review' && model.value==='paired-43' && f==='mixed')?'Look at Finch low. Six different issues passed tests and five received approval. Glimmer reports two and one. Open the attempts below and compare the issue IDs with call_key. Several issues share the same outcome code.':'';el('events').replaceChildren();table(el('events'),qs[0].logs[f].events,['Model','Effort','Issue','Try','Tests passed','Accepted','Cents',qs[0].key])
+ el('schema').textContent=qs[0].schema;el('lesson').textContent=(pair.value==='dev-outcomes-0-review' && model.value==='paired-43' && f==='mixed')?'Look at Finch low. Six different issues passed tests and five received approval. Glimmer reports two and one. Open the attempts below and compare the issue IDs with call_key. Several issues share the same outcome code.':'';if(pair.value==='test-attempt_meta-0-review'&&model.value==='base'){
+  if(f==='simple')el('lesson').textContent='Finch high gets seven and seven. Open both queries. Each counts tickets with a first attempt. What happens when some changes fail tests or review?';
+  if(f==='mixed')el('lesson').textContent='Finch high still gets seven and seven from Glimmer. Only five tickets passed tests and two received approval. Switch to trained Glimmer to see which columns it used.';
+ }
+ if(pair.value==='test-attempt_meta-0-review'&&model.value==='vanilla-41'&&f==='mixed')el('lesson').textContent='The trained model checks suite_pass for the first question and human_accept for the second. Both counts now match.';
+ if(pair.value==='test-campaign-0-rate'&&f==='mixed'){
+  if(model.value==='vanilla-41')el('lesson').textContent='Finch high made 15 attempts on seven tickets. Four attempts passed, each on a different ticket. Ordinary training gets 4/15 right. Its second query sums distinct yes/no flags and reports 1/7.';
+  if(model.value==='paired-41')el('lesson').textContent='Twin training counts distinct successful tickets. The same four successes give 4/15 per attempt (26.67%) and 4/7 per ticket (57.14%). Open the attempts below to check.';
+ }
+ if(pair.value==='test-attempt_meta-0-cost'&&model.value==='vanilla-41'&&f==='mixed')el('lesson').textContent='Training still leaves costly mistakes. For Finch high, the full bill per successful ticket is 144 cents. Glimmer reports 34.4. Inspect which attempts enter the sum.';
+ el('events').replaceChildren();table(el('events'),qs[0].logs[f].events,['Model','Effort','Issue','Try','Tests passed','Accepted','Cents',qs[0].key])
 }
 const totals=[];
 for(const option of model.options){
@@ -72,6 +82,30 @@ for(const option of model.options){
 table(el('totals'),totals,['Analyst','Retries','Review','Cost','Rates','Total']);
 for(const [label,id,arm] of [['Original · counting retries','dev-issues-0-retry','base'],['Why seed 43 stumbled','dev-outcomes-0-review','paired-43'],['Regular · counting review codes','dev-outcomes-0-review','vanilla-41'],['Twins · missing failed costs','dev-issues-1-cost','paired-41']]){
  if(data[id] && Array.from(model.options).some(o=>o.value===arm))add(el('examples'),'button',label).onclick=()=>{pair.value=id;model.value=arm;fixture.value='mixed';draw()}
+}
+if(!dev){
+ const expected=['base','vanilla-41','paired-41','vanilla-42','paired-42','vanilla-43','paired-43'];
+ const recorded=Array.from(model.options).map(o=>o.value);
+ if(expected.every(k=>recorded.includes(k))){
+  const intro=add(el('matrix'),'p','Read each ordinary row against the twin row with the same training seed. The candidate was chosen on development data before this quiz. Each numbered column uses the same questions and logs for every model.');
+  el('matrix').prepend(intro);
+ }
+ const review='test-attempt_meta-0-review';
+ const steps=[
+  ['1 · Start with an easy log',review,'base','simple'],
+  ['2 · Change the log',review,'base','mixed'],
+  ['3 · Try trained Glimmer',review,'vanilla-41','mixed'],
+  ['4 · Compare ordinary training','test-campaign-0-rate','vanilla-41','mixed'],
+  ['5 · Compare twin training','test-campaign-0-rate','paired-41','mixed'],
+  ['6 · Find a remaining error','test-attempt_meta-0-cost','vanilla-41','mixed']
+ ];
+ for(const [label,id,arm,log] of steps){
+  if(!data[id]||!Array.from(model.options).some(o=>o.value===arm))continue;
+  add(el('examples'),'button',label).onclick=()=>{pair.value=id;model.value=arm;fixture.value=log;draw()};
+ }
+ if(data[review]&&Array.from(model.options).some(o=>o.value==='base')){
+  pair.value=review;model.value='base';fixture.value='simple';
+ }
 }
 const board=add(el('matrix'),'table'),head=add(board,'tr');
 add(head,'th','Analyst');add(head,'th','Pairs');

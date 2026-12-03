@@ -1,5 +1,8 @@
 # Metric Twins
 
+Start with the [held-out results](held_out/README.md), [90-second walkthrough](WALKTHROUGH.md) and [fixed comparison plan](FINAL_PROTOCOL.md). For the saved candidate, run `bash competition/metric_twins/effort/score_selected.sh /tmp/mt-reproduce /path/to/checkpoint` in the pinned image. Supply the directory containing the selected adapter files. This scores the original and selected models at all three inference seeds.
+
+
 **Teaching AI to measure AI**
 
 How often did an agent pass on the first try? How often did it pass with retries? We ask Glimmer to write one SQL query per question. Each pair covers retries, review acceptance, spending or success rates. Model and effort are grouping columns. The agents and their logs are fictional.

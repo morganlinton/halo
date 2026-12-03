@@ -6,7 +6,11 @@ Can an AI analyst measure coding-agent workflows accurately? An engineer decidin
 
 We use Halo to post-train Muse Glimmer 30B for the Meta track. Glimmer sees a question and a database schema. It writes SQL. SQLite runs that query on four versions of a synthetic agent log. A pair earns one point only if both queries return the right numbers on every version.
 
-## What the evidence supports
+## Held-out result
+
+The [frozen comparison](effort/held_out/README.md) is complete. The preselected ordinary adapter improved from the base model’s 4/24 to 14/24. Twins gained four, zero and two pairs over ordinary training across matched seeds. All gains involved pass rates. Development ranked the methods differently. Keep the original candidate and use a new independent evaluation for any future selection.
+
+## Development history
 
 On the [development comparison](effort/results/README.md), original Glimmer solved 4 of 16 pairs. Ordinary training solved 14, 14 and 12. Paired training solved 14, 16 and 8. Requiring both phrasings gave 36 of 48 opportunities for ordinary training and 34 for twins. These are repeated observations on the same questions.
 
@@ -14,7 +18,11 @@ In the weakest twin run, twelve wrong queries counted a shared outcome code wher
 
 The [identifier experiment](effort/key_results/README.md) is complete. The earlier ordinary recipe leads. Keep seed 41 as planned. The [frozen comparison](effort/FINAL_PROTOCOL.md) uses the original prompt. The [rehearsal](effort/rehearsal/README.md) verified the saved weights and found that fresh training reproduced a smaller gain.
 
-## Dec 3 · Build a fair challenge
+## Original work plan
+
+The following milestones describe the plan before the held-out run.
+
+### Dec 3 · Build a fair challenge
 
 - Construct practice examples where multiple issues share one outcome, one issue has several attempts and issue numbers repeat across projects. Vary which column identifies the issue. Sometimes the join key really is the right thing to count.
 - Include a simple log where the wrong count happens to match. Change only the grouping in another log so the mistake becomes visible. Check every answer with independent Python arithmetic.

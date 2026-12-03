@@ -54,8 +54,8 @@ base_commit: "db5cca3f2f529557a50dc9c76d116469dfbbdb32"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: "bash competition/metric_twins/effort/compare.sh /tmp/mt-comparison"  # ONE command that reproduces your result
-  config: ""  # path of the configuration it uses, if any
+  command: "bash competition/metric_twins/effort/score_selected.sh /tmp/mt-reproduce /path/to/checkpoint"  # ONE command that reproduces your result
+  config: "competition/metric_twins/effort/results/training/vanilla-41/vanilla-41.yaml"  # path of the configuration it uses, if any
   gpus: 1  # GPUs it needs, 1 to 8, on one node
   hardware: "H200"  # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
   minutes: null  # how long the command takes on that hardware
@@ -68,18 +68,26 @@ run:
 # and the same data. With a reference row, python scripts/benchmarks/reference/compare.py run measures both,
 # and compare.py report prints the block for this section (README, "Measuring an optimization").
 result:
-  metric: "Development pairs correct across four logs"  # what you measured, for example "tokens per second per GPU" or "task success"
-  unit: "pairs out of 16"
-  baseline: null  # headline number WITHOUT your change (base commit, or the base model)
-  value: null  # the same WITH it
-  repeats: null  # how many times you measured each side. At least 3.
-  seed: null
-  conditions: "One original Glimmer pass and three separately trained adapters per method. Greedy decoding, 256 generated tokens, one question per conversation. Final evaluation pending."  # anything else that fixes the measurement: batch size, context length, sampling settings
+  metric: "Held-out pairs correct on all four logs"  # what you measured, for example "tokens per second per GPU" or "task success"
+  unit: "pairs out of 24"
+  baseline: 4  # headline number WITHOUT your change (base commit, or the base model)
+  value: 14  # the same WITH it
+  repeats: 3  # how many times you measured each side. At least 3.
+  seed: 41
+  conditions: "Saved ordinary adapter selected before evaluation. Three greedy inference passes per side with seeds 41, 42 and 43 gave identical outputs. Training seeds are a separate comparison. Earlier points explicitly refer to development or ARC."  # anything else that fixes the measurement: batch size, context length, sampling settings
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
   points:
+    - {"label": "Held-out pairs /24, vanilla-41", "baseline": 4, "value": 14}
+    - {"label": "Held-out pairs /24, paired-41", "baseline": 4, "value": 18}
+    - {"label": "Held-out pairs /24, vanilla-42", "baseline": 4, "value": 18}
+    - {"label": "Held-out pairs /24, paired-42", "baseline": 4, "value": 18}
+    - {"label": "Held-out pairs /24, vanilla-43", "baseline": 4, "value": 18}
+    - {"label": "Held-out pairs /24, paired-43", "baseline": 4, "value": 20}
+    - {"label": "Held-out pairs /24, vanilla-41-repeat-42", "baseline": 4, "value": 14}
+    - {"label": "Held-out pairs /24, vanilla-41-repeat-43", "baseline": 4, "value": 14}
     - {"label": "Development rehearsal, reloaded ordinary 41, pairs /16", "baseline": 4, "value": 14}
     - {"label": "Development rehearsal, retrained ordinary 41, pairs /16", "baseline": 4, "value": 11}
     - {"label": "ARC-Easy validation probe, reloaded ordinary 41, questions /32", "baseline": 32, "value": 32}
@@ -216,12 +224,12 @@ optimization:
 finetune:
   checkpoint: ""  # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
-  recipe: ""  # path of the Halo config you trained with
-  command: ""  # the training command you ran. Its seed goes in result.seed.
+  recipe: "competition/metric_twins/effort/results/training/vanilla-41/vanilla-41.yaml"  # path of the Halo config you trained with
+  command: "python -m competition.metric_twins.effort.prepare /tmp/mt-build && python -m competition.metric_twins.muse.train vanilla 41 /tmp/mt-build/inputs /tmp/vanilla-41"  # the training command you ran. Its seed goes in result.seed.
   dataset: ""  # where your FULL training dataset is, on HuggingFace
   dataset_code: "competition/metric_twins/effort/workflows.py"  # path of the code that generated it
   generated_with: []  # models that generated the data, each as "<service>: <model>"
-  eval_command: "bash competition/metric_twins/effort/evaluate.sh /tmp/mt-eval --adapter /path/to/checkpoint"  # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
+  eval_command: "python -m competition.metric_twins.effort.reserved /tmp/mt-eval --adapter /path/to/checkpoint --seed 41"  # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
   eval_data: ""  # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""  # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
@@ -269,8 +277,8 @@ writeup: ""  # address of your writeup on your HuggingFace Space or on Lovable, 
                     # a "Platforms used" section.
 artifacts: ["competition/metric_twins/effort/", "competition/metric_twins/muse/"]  # paths with logs, traces or profiles
 agents: [{"name": "Codex", "model": "GPT-6"}]  # coding agents used: - {name: "Claude Code", model: "..."}
-notes: "Development draft. Earlier ordinary training, seed 41, leads on development. The final headline, public links and clean reproduction check are pending. The earlier retail experiments and their manifest remain in private revision 982560ff. Modal and Nebius supported that earlier development. Hugging Face Jobs ran the coding workflow comparison."  # free form: anything else the judges should know
-limitations: "Synthetic logs, two development layouts and repeated wording. Alternate wording, explicit cents and field descriptions are exploratory development checks. No final quiz or general regression result yet for these adapters."  # free form: where it does not help, what it costs, what you did not test
+notes: "Private draft. See effort/held_out for every final prediction and the frozen comparison. For base evaluation replace --adapter and its path with --base. Use fresh output paths for repeats. Public links and clean reproduction verification remain pending. Earlier experiments used Modal and Nebius."  # free form: anything else the judges should know
+limitations: "Synthetic logs, two held-out layouts, shared metric concepts. The paired advantage was confined to pass rates and reversed the development ranking. Retraining with the same seed changed development scores. The small science check saturated. No calibrated confidence measurement."  # free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
