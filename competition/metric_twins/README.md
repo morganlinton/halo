@@ -1,5 +1,7 @@
 # Metric Twins
 
+Start with the [competition plan](CONTEST.md), [current Glimmer candidate](release/README.md) and [three-way experiment](units/README.md). The original CPU examples follow.
+
 Run the commands from the repository root. The fixture builder, grader and CPU tests use Python 3.12 and its standard library. The Linux grader also needs the system library `libseccomp.so.2`. macOS uses its system sandbox.
 
 ## Run the hoodie demo
