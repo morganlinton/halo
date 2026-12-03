@@ -17,3 +17,9 @@ METRIC_TWINS_STUDY=/tmp/paraphrase-study modal run -d competition/metric_twins/p
 ```
 
 The first two commands prepare data. The last requests one billed Modal H200 for up to 45 minutes and writes four adapters and five sets of development predictions to a private Modal volume. It only mounts training files and development prompts from the study. The original base, training recipe and chat template use the same revisions as the earlier Glimmer runs.
+
+After downloading the five prediction files, score them on a CPU machine with the SQLite sandbox.
+
+```bash
+python3 -m competition.metric_twins.paraphrases.score /tmp/paraphrase-study/dev /tmp/modal-predictions /tmp/modal-scores
+```

@@ -1,0 +1,37 @@
+"""Score all pilot arms against the frozen development data."""
+
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+from ..spending import fingerprint
+from ..wording_control.quiz import summarize
+
+
+def reports(dev, predictions, output):
+    seal = json.loads(Path(__file__).with_name("seal.json").read_text())["dev"]
+    if (dev / "test.jsonl").read_bytes() != (dev / "dev.jsonl").read_bytes():
+        raise ValueError("Development task export differs from the sealed records")
+    if (
+        fingerprint(dev, "dev") != seal["quiz"]
+        or hashlib.sha256((dev / "prompts.jsonl").read_bytes()).hexdigest() != seal["prompts"]
+    ):
+        raise ValueError("Development inputs differ from the frozen study")
+    models = [
+        "base",
+        *(f"{exposure}-{arm}-41" for exposure in ("repeat", "rephrase") for arm in ("vanilla", "paired")),
+    ]
+    results = {name: summarize(dev, predictions / (name + ".jsonl")) for name in models}
+    output.mkdir(parents=True, exist_ok=False)
+    for name, report in results.items():
+        (output / f"{name}-score.json").write_text(json.dumps(report, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("dev", type=Path)
+    parser.add_argument("predictions", type=Path)
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
+    reports(args.dev, args.predictions, args.output)
