@@ -1,0 +1,44 @@
+# December 6 release
+
+Morgan Linton is the team lead. The entry is in Meta post-training (`ft-meta`). The release candidate is the reviewed-wording twin adapter from seed 41, the first scheduled training repeat. This decision was made after seeing the results. All three repeats and the regular-training controls stay in the entry.
+
+| Milestone | Evidence of completion | Owner |
+|---|---|---|
+| Freeze the claim and release candidate | Third quiz and training data match the frozen hashes. Both checkpoint files match the seed-41 artifact. | Codex |
+| Rehearse judging | A clean checkout reloads the candidate, scores both models on all SQL fixtures, and runs a separately scored general reasoning sample. | Codex |
+| Assemble private release | Model card, full training and evaluation data, static writeup, SQL demo and manifest agree with the score files. Open each artifact before public release. | Codex |
+| Release by December 6 | Morgan approves the public destinations and wording. Publish the model, dataset and Space, then verify anonymous access. Install the competition App on the direct public Halo fork. Add the actual links and approved X post to the manifest. Review section 7 with Morgan before setting final review and pushing the final branch. | Morgan approves; Codex verifies |
+
+The [release rehearsal](rehearsal/results.json) reloaded the exact checkpoint on a fresh H200. All 96 SQL predictions reproduced. Both models scored 32/32 on the general check. The [scope audit](scope-audit.json) records exact item-twin matches and paired gains and losses. To regenerate it on CPU, run `python3 -m competition.metric_twins.release.scope_audit /tmp/metric-twins-run/frozen/quiz`.
+
+The packaged-model evaluation has run from a clean checkout. The new train-from-scratch wrapper combines the already executed frozen data, training and evaluation commands. A fresh end-to-end invocation of that wrapper is still unverified. Verify public URLs, access from a signed-out browser, and the judges' clean-start path after release approval.
+
+The official cutoff is December 10 at 22:59 UTC. The public fork and public model, dataset, writeup, and X post are outstanding until their links work without signing in. Run the final limits and history checks after inserting those links. Keep the existing private repository private. The competition setup script is the supported way to create the public fork.
+
+## Rebuild and score
+
+From the root of a clean checkout in the pinned Halo Hopper image on one H200, train the candidate and score base plus adapter with one command. Use an output directory that does not yet exist.
+
+```bash
+bash competition/metric_twins/release/reproduce.sh /tmp/metric-twins-run
+```
+
+For a downloaded adapter, use the following command. The optional ARC-Easy check uses 32 validation records, the first 32 sorted by SHA-256 of record ID from revision `210d026faf9955653af8916fad021475a3f00453` of AllenAI's dataset. Both models get identical messages. An answer earns a point only when its trimmed text equals the choice label. This is a small regression probe.
+
+```bash
+python3 -m competition.metric_twins.release.evaluate /tmp/metric-twins-eval --adapter /path/to/adapter --with-arc
+```
+
+## Stage files for publication
+
+Place the original Glimmer LICENSE alongside the downloaded checkpoint files. Use the practice and frozen experiment folders produced by the reproduce command, or matching folders from the frozen training run. The staging command verifies the inputs and writes three directories plus a checksum file outside Git.
+
+```bash
+python3 -m competition.metric_twins.release.stage /tmp/metric-twins-run/practice /tmp/metric-twins-run/frozen /path/to/seed-41-checkpoint /tmp/metric-twins-release
+```
+
+For the 90-second demo, open the [Space writeup](space/index.html) and use the October whistle case. First reveal the item total of $228.41. Ask for the bottom-line totals on those same receipts. Base Glimmer again returns $228.41, while the released adapter returns the verified $483.96. Finish with the three-seed regular-training control. The release candidate still misses the March rivet example.
+
+## X draft for Morgan's review
+
+I tested whether Halo could teach Glimmer to tell "sales of rivets" from "sales on receipts containing rivets." Base Glimmer solved 6/24 whole-receipt questions. After paired training it solved 8, 16 and 17. Regular training helped too. [Writeup link]
