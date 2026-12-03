@@ -2,12 +2,12 @@
 
 Morgan Linton is the team lead. The entry is in Meta post-training (`ft-meta`). The release candidate is the reviewed-wording twin adapter from seed 41, the first scheduled training repeat. This decision was made after seeing the results. All three repeats and the regular-training controls stay in the entry.
 
-| Milestone | Evidence of completion | Owner |
-|---|---|---|
-| Freeze the claim and release candidate | Third quiz and training data match the frozen hashes. Both checkpoint files match the seed-41 artifact. | Codex |
-| Rehearse judging | A clean checkout reloads the candidate, scores both models on all SQL fixtures, and runs a separately scored general reasoning sample. | Codex |
-| Assemble private release | Model card, full training and evaluation data, static writeup, SQL demo and manifest agree with the score files. Open each artifact before public release. | Codex |
-| Target submission date (December 6) | Morgan approves the public destinations and wording. Publish the model, dataset and Space, then verify anonymous access. Install the competition App on the direct public Halo fork. Add the actual links and approved X post to the manifest. Review section 7 with Morgan before setting final review and pushing the final branch. | Morgan approves; Codex verifies |
+| Milestone | Evidence of completion |
+|---|---|
+| Freeze the claim and release candidate | Third quiz and training data match the frozen hashes. Both checkpoint files match the seed-41 artifact. |
+| Rehearse judging | A clean checkout reloads the candidate, scores both models on all SQL fixtures, and runs a separately scored general reasoning sample. |
+| Assemble private release | Model card, full training and evaluation data, static writeup, SQL demo and manifest agree with the score files. Open each artifact before public release. |
+| Target submission date (December 6) | Morgan approves the public destinations and wording. Publish the model, dataset and Space, then verify anonymous access. Install the competition App on the direct public Halo fork. Add the actual links and approved X post to the manifest. Review section 7 with Morgan before setting final review and pushing the final branch. |
 
 The [release rehearsal](rehearsal/results.json) reloaded the exact checkpoint on a fresh H200. All 96 SQL predictions reproduced. Both models scored 32/32 on the general check. The [scope audit](scope-audit.json) records exact item-twin matches and paired gains and losses. To regenerate it on CPU, run `python3 -m competition.metric_twins.release.scope_audit /tmp/metric-twins-run/frozen/quiz`.
 
