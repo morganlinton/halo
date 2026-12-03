@@ -80,6 +80,10 @@ result:
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
   points:
+    - {"label": "Development rehearsal, reloaded ordinary 41, pairs /16", "baseline": 4, "value": 14}
+    - {"label": "Development rehearsal, retrained ordinary 41, pairs /16", "baseline": 4, "value": 11}
+    - {"label": "ARC-Easy validation probe, reloaded ordinary 41, questions /32", "baseline": 32, "value": 32}
+    - {"label": "ARC-Easy validation probe, retrained ordinary 41, questions /32", "baseline": 32, "value": 32}
     - {"label": "Identifier study, vanilla-41, original", "baseline": 4, "value": 11}
     - {"label": "Identifier study, vanilla-41, alternate", "baseline": 4, "value": 11}
     - {"label": "Identifier study, vanilla-41, both", "baseline": 4, "value": 8}

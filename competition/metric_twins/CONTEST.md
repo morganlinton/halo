@@ -10,9 +10,9 @@ We use Halo to post-train Muse Glimmer 30B for the Meta track. Glimmer sees a qu
 
 On the [development comparison](effort/results/README.md), original Glimmer solved 4 of 16 pairs. Ordinary training solved 14, 14 and 12. Paired training solved 14, 16 and 8. Requiring both phrasings gave 36 of 48 opportunities for ordinary training and 34 for twins. These are repeated observations on the same questions.
 
-In the weakest twin run, twelve wrong queries counted a shared outcome code where the analyst needed an issue ID. Changing the counted column fixed those twelve queries in a diagnostic replay. The next experiment asks whether Glimmer can learn that distinction on new logs.
+In the weakest twin run, twelve wrong queries counted a shared outcome code where the analyst needed an issue ID. Changing the counted column fixed those twelve queries in a diagnostic replay. We tested whether targeted practice could prevent that mistake.
 
-The [identifier experiment](effort/key_results/README.md) is complete. The earlier ordinary recipe leads. Keep seed 41 as planned. Before the final quiz, decide whether the evaluation supplies a field dictionary, define that dictionary consistently for all models and freeze the comparison. Verify that the package uses the actual selected weights.
+The [identifier experiment](effort/key_results/README.md) is complete. The earlier ordinary recipe leads. Keep seed 41 as planned. The [frozen comparison](effort/FINAL_PROTOCOL.md) uses the original prompt. The [rehearsal](effort/rehearsal/README.md) verified the saved weights and found that fresh training reproduced a smaller gain.
 
 ## Dec 3 · Build a fair challenge
 

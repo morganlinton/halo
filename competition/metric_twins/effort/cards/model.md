@@ -16,6 +16,6 @@ Use PEFT with Muse Glimmer 30B at revision `1297fd7dfeac4598948a5d15886968435c81
 
 Halo trained this rank-64 LoRA adapter for one epoch on 192 single-question conversations, with seed 41. We chose ordinary training by consistency across development phrasings and used the first scheduled seed. Pairing questions in one conversation gave mixed results across seeds.
 
-On the original 16 development pairs, base Glimmer solved four and this adapter solved fourteen. Both answers had to match on all four logs. We used development results to select the method. Independent evaluation is pending.
+On the original 16 development pairs, base Glimmer solved four and this adapter solved fourteen. Both answers had to match on all four logs. We used development results to select the method. A fresh training run with the same seed solved eleven pairs. Reloading the saved adapter reproduced all original SQL predictions. All three models answered the same 32 ARC-Easy questions correctly. This small check cannot establish general reasoning parity. Independent evaluation is pending.
 
 The logs are synthetic. This exercise cannot rank real coding tools. A valid query can silently count the wrong identifier or omit failed attempts. Inspect the metric definition and execute generated SQL only in an isolated read-only environment with resource limits.

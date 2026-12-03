@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import sys
+import tempfile
 from pathlib import Path
 
 from ..generate import dump_rows
@@ -56,9 +57,18 @@ def summarize(root):
     probe = json.loads((root / "probe.json").read_text())
     if prompts[: len(dev)] != dev or [p["id"] for p in prompts[len(dev) :]] != list(probe["answers"]):
         raise ValueError("Prompt order changed")
+    return {
+        "arc_revision": probe["revision"],
+        "prompts_sha256": digest(root / "prompts.jsonl"),
+        "scores": score_predictions(root, root, dev, probe),
+    }
+
+
+def score_predictions(source, root, dev, probe):
+    prompts = dev + [{"id": key} for key in probe["answers"]]
     result = {}
     for label in ("base", "selected", "retrained"):
-        predictions = rows(root / f"{label}.jsonl")
+        predictions = rows(source / f"{label}.jsonl")
         outputs = verify(prompts, predictions)
         path = root / f"{label}-sql.jsonl"
         dump_rows(path, predictions[: len(dev)])
@@ -72,16 +82,31 @@ def summarize(root):
         before = set(result["base"]["arc"]["missed"])
         after = set(result[label]["arc"]["missed"])
         result[label]["arc"].update(gained=sorted(before - after), lost=sorted(after - before))
-    return {"arc_revision": probe["revision"], "prompts_sha256": digest(root / "prompts.jsonl"), "scores": result}
+    return result
+
+
+def replay(source):
+    """Recompute scores offline from saved predictions and labels, without ARC question text."""
+    report = json.loads((source / "report.json").read_text())
+    probe = json.loads((source / "probe.json").read_text())
+    if probe["revision"] != report["arc_revision"] or len(probe["answers"]) != 32:
+        raise ValueError("Changed ARC cohort")
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        generate(root / "dev", "dev")
+        scores = score_predictions(source, root, rows(root / "dev/prompts.jsonl"), probe)
+    if scores != report["scores"]:
+        raise ValueError("Replayed scores differ from the archived report")
+    return scores
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("action", choices=("verify", "prepare", "score"))
+    parser.add_argument("action", choices=("verify", "prepare", "score", "replay"))
     parser.add_argument("path", type=Path)
     args = parser.parse_args()
     if args.action == "prepare":
         prepare(args.path)
     else:
-        value = (check_adapter if args.action == "verify" else summarize)(args.path)
+        value = {"verify": check_adapter, "score": summarize, "replay": replay}[args.action](args.path)
         sys.stdout.write(json.dumps(value, indent=2) + "\n")
