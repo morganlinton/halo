@@ -56,3 +56,18 @@ python -m competition.metric_twins.effort.wording /tmp/mt-dev --predictions /tmp
 ```
 
 For each trained model add `--adapter /path/to/checkpoint` to prediction and use a separate output file.
+
+## Replay the evidence without a GPU
+
+The [development results](results/README.md) include every prediction. From the repository root, use a fresh directory and run the following commands on native Linux or macOS. The demo opens offline in a browser.
+
+```bash
+D=$(mktemp -d)
+R=competition/metric_twins/effort/results
+python -m competition.metric_twins.effort.workflows "$D/dev" dev
+python -m competition.metric_twins.effort.report "$D/dev" "$R" > "$D/report.json"
+diff "$R/report.json" "$D/report.json"
+python -m competition.metric_twins.effort.replay "$D/dev" "$D/demo.html" "$R"/original/*.jsonl
+```
+
+To evaluate a new adapter in the Halo image on native Linux, run `bash competition/metric_twins/effort/evaluate.sh /tmp/fresh-eval --adapter /path/to/checkpoint`. Omit the adapter argument to evaluate the original model. The SQLite worker stops if the operating system cannot enforce its sandbox, as can happen under x86 emulation on an ARM Mac.

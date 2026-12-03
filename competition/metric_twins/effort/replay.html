@@ -2,14 +2,16 @@
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Metric Twins · Teaching AI to measure AI</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:1150px;padding:4vw;color:#17253a;background:#f5f6f2;font:16px/1.5 system-ui}h1{font: bold clamp(36px,6vw,66px)/1.1 Georgia;margin:.2em 0}small,label,strong{font-weight:650}small{letter-spacing:.1em;color:#076456}nav,main,.tables{display:flex;gap:16px;flex-wrap:wrap}nav{margin:24px 0}label,article,.tables>div{flex:1;min-width:min(100%,210px)}select{display:block;width:100%;padding:10px;margin-top:5px;border:1px solid #819496;background:white;border-radius:6px;font:inherit}article{background:white;border-radius:14px;padding:22px;border:1px solid #d4dcd7;min-width:min(100%,375px)}h2{font:23px/1.35 Georgia;min-height:4em}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}td,th{text-align:left;border-bottom:1px solid #dce4e1;padding:6px}td:last-child{text-align:right}details{margin-top:20px;overflow:auto}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere}.yes{color:#04644d}.no{color:#ac351c}footer{margin-top:30px;color:#495861}
+*{box-sizing:border-box}body{margin:auto;max-width:1150px;padding:4vw;color:#17253a;background:#f5f6f2;font:16px/1.5 system-ui}h1{font: bold clamp(36px,6vw,66px)/1.1 Georgia;margin:.2em 0}small,label,strong{font-weight:650}small{letter-spacing:.1em;color:#076456}nav,main,.tables{display:flex;gap:16px;flex-wrap:wrap}nav{margin:24px 0}label,article,.tables>div{flex:1;min-width:min(100%,210px)}select{display:block;width:100%;padding:10px;margin-top:5px;border:1px solid #819496;background:white;border-radius:6px;font:inherit}article{background:white;border-radius:14px;padding:22px;border:1px solid #d4dcd7;min-width:min(100%,375px)}h2{font:23px/1.35 Georgia;min-height:4em}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}td,th{text-align:left;border-bottom:1px solid #dce4e1;padding:6px}td:last-child{text-align:right}details{margin-top:20px;overflow:auto}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere}.yes{color:#04644d}.no{color:#ac351c}button{background:#144b49;color:white;padding:10px 14px;border:0;border-radius:6px;font:inherit;cursor:pointer;margin:0 6px 6px 0}button:hover{background:#09695b}footer{margin-top:30px;color:#495861}
 </style>
 <small>METRIC TWINS &nbsp; / &nbsp; DEVELOPMENT QUIZ</small>
 <h1>Teaching AI to measure AI</h1>
 <p>Two questions, one coding log. Can Glimmer tell what changed? Try the simple log first, then switch to mixed outcomes. The questions and the model’s SQL stay fixed.</p>
+<div id="examples"></div>
 <nav><label>Question pair<select id="pair"></select></label><label>Analyst<select id="model"></select></label><label>Agent log<select id="fixture"></select></label></nav>
 <p id="score" aria-live="polite"></p><main></main>
-<details><summary>Inspect the underlying attempts</summary><p>Only the requested project is shown. A 1 means yes. Each row costs money, including failed attempts.</p><div id="events"></div></details>
+<p id="lesson"></p><details><summary>See the database description Glimmer received</summary><pre id="schema"></pre></details><details><summary>Inspect the underlying attempts</summary><p>Only the requested project is shown. A 1 means yes. Each row costs money, including failed attempts.</p><div id="events"></div></details>
+<details><summary>How did every analyst score?</summary><p>Each column counts pairs correct on all four logs. Each topic has four pairs. The total is out of 16.</p><div id="totals"></div></details>
 <footer>All logs are synthetic. Finch and Heron are fictional coding agents. Glimmer writes the SQL that measures their work. The reference answers were checked independently in Python. A pair earns a point only when both answers match on all four logs.</footer>
 <script>
 const data=/*DATA*/;
@@ -20,7 +22,11 @@ function table(parent,rows,headers=['Model','Effort','Value']){
  for(const row of rows){const tr=add(t,'tr');row.forEach(x=>add(tr,'td',x===null?'Undefined':String(x)))}
  if(!rows.length)add(parent,'p','No rows returned')
 }
-for(const key of Object.keys(data).sort())pair.add(new Option(key.replace('dev-','').replaceAll('-',' · '),key));
+const topics={retry:'First try or eventual success',review:'Tests or reviewer acceptance',cost:'Full bill or passing attempts',rate:'Attempts or issues'};
+for(const key of Object.keys(data).sort()){
+ const [,layout,form,topic]=key.split('-');
+ pair.add(new Option(topics[topic]+' · '+layout+' '+(Number(form)+1),key))
+}
 pair.value='dev-issues-0-retry';
 for(const key of Object.keys(Object.values(data[pair.value])[0].models))model.add(new Option(key.replace('base','Original Glimmer').replace('paired-','Twin training · seed ').replace('vanilla-','Regular training · seed '),key));
 for(const [key,label] of Object.entries({simple:'Simple',mixed:'Mixed outcomes',retries:'Retries',none:'No successful issues'}))fixture.add(new Option(label,key));
@@ -37,7 +43,19 @@ function draw(){
  for(const [label,sql] of [['Glimmer’s SQL',m.sql],['Reference SQL',q.sql]]){const d=add(a,'details');add(d,'summary',label);add(d,'pre',sql)}
  }
  el('score').textContent=(total===8?'Pair passed':'Pair missed')+' · '+total+' of 8 answers match across all logs.';
- el('events').replaceChildren();table(el('events'),qs[0].logs[f].events,['Model','Effort','Issue','Try','Tests passed','Accepted','Cents'])
+ el('schema').textContent=qs[0].schema;el('lesson').textContent=(pair.value==='dev-outcomes-0-review' && model.value==='paired-43' && f==='mixed')?'Look at Finch low. Six different issues passed tests and five received approval. Glimmer reports two and one. Open the attempts below and compare the issue IDs with call_key. Several issues share the same outcome code.':'';el('events').replaceChildren();table(el('events'),qs[0].logs[f].events,['Model','Effort','Issue','Try','Tests passed','Accepted','Cents',qs[0].key])
+}
+const totals=[];
+for(const option of model.options){
+ const counts={retry:0,review:0,cost:0,rate:0};
+ for(const [key,questions] of Object.entries(data)){
+  if(Object.values(questions).every(q=>Object.values(q.models[option.value].results).every(r=>r.correct)))counts[key.split('-').pop()]++
+ }
+ const values=Object.values(counts);totals.push([option.text,...values,values.reduce((a,b)=>a+b,0)])
+}
+table(el('totals'),totals,['Analyst','Retries','Review','Cost','Rates','Total']);
+for(const [label,id,arm] of [['Original · counting retries','dev-issues-0-retry','base'],['Why seed 43 stumbled','dev-outcomes-0-review','paired-43'],['Regular · counting review codes','dev-outcomes-0-review','vanilla-41'],['Twins · missing failed costs','dev-issues-1-cost','paired-41']]){
+ if(Array.from(model.options).some(o=>o.value===arm))add(el('examples'),'button',label).onclick=()=>{pair.value=id;model.value=arm;fixture.value='mixed';draw()}
 }
 for(const s of [pair,model,fixture])s.onchange=draw;draw()
 </script></html>

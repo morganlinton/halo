@@ -13,4 +13,4 @@ We use Halo to post-train Muse Glimmer 30B for the Meta track. Glimmer sees a qu
 3. Freeze the recipe and evaluate on fresh schemas. Check general reasoning and rehearse from a clean checkout. Report ordinary training if pairing adds no reliable benefit.
 4. Aim for a Dec 6 review. Publication and submission need Morgan's approval.
 
-The [earlier experiments](units/earlier-plan.md) explain where the method came from. Their scores and release package apply only to those experiments. The submission files still describe that earlier candidate until a replacement is verified.
+The [earlier experiments](units/earlier-plan.md) explain where the method came from. Their scores and release package apply only to those experiments. The submission draft tracks the coding experiment. The earlier manifest and description remain available in revision `982560ff`.

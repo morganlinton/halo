@@ -2,7 +2,7 @@
 
 **Teaching AI to measure AI**
 
-Can an AI analyst measure coding-agent workflows accurately? Start with the [coding workflow experiment](effort/README.md) and [contest plan](CONTEST.md).
+Can an AI analyst measure coding-agent workflows accurately? Start with the [measured results](effort/results/README.md), [coding workflow experiment](effort/README.md) and [contest plan](CONTEST.md).
 
 ## Earlier experiments
 

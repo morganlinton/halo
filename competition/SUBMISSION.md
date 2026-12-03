@@ -1,14 +1,16 @@
 # Metric Twins
 
-Metric Twins tests whether training on two similar retail questions together helps a model choose the right SQL on an unfamiliar database. A $22 purchase with $15 of boots counts as $15 in boot sales and $22 in spending on purchases containing boots.
+**Teaching AI to measure AI**
 
-We used Halo's Glimmer LoRA recipe for Meta post-training (`ft-meta`) with `meta-models/Muse-Glimmer-30B`. The release candidate is the reviewed-wording twin adapter from seed 41, the first scheduled seed. We made the release choice after scoring. On the third quiz, base Glimmer solved 6 of 24 pairs. This adapter solved 8. The regular controls solved 6, 15 and 13 at seeds 41–43. The twin adapters solved 8, 13 and 14. Pairing had mixed effects. Earlier comparisons regressed or varied by seed. The quiz covers one spending distinction on two unseen layouts.
+Meta post-training (`ft-meta`) · `meta-models/Muse-Glimmer-30B` · Development draft
 
-The [layout experiment](metric_twins/schema_practice/README.md) found that varying practice layouts helped on average. Pairing still varied by seed, and gains concentrated on one layout. In the [column experiment](metric_twins/columns/README.md), regular training led on average. Most wrong totals on the quantity layout matched counting each line once. We kept the release candidate unchanged.
+How many issues passed tests on the first attempt? How many passed after retries? An analyst can write valid SQL for the wrong question. We use Halo LoRA to teach Glimmer to measure coding-agent workflows from synthetic logs. SQLite checks both answers across logs that expose different mistakes.
 
-[Modal development pilot](metric_twins/paraphrases/README.md) · [Fixed-receipt wording test](metric_twins/wording_control/README.md) · [Full comparison and methods](metric_twins/wording_pilot/README.md) · [First Glimmer experiment](metric_twins/muse/README.md) · [Second experiment](metric_twins/spending_v2/README.md). Nebius generated draft wording. Modal ran the CPU checks and the later training experiments. Hugging Face supplied the release training GPU. The synthetic records and SQLite reference queries were generated locally.
+Original Glimmer solved 4 of 16 development pairs. Ordinary training solved 14, 14 and 12. Training on the same answers in paired conversations solved 14, 16 and 8. Both methods improved on this quiz. We found no consistent advantage for pairing. The [evidence](metric_twins/effort/results/README.md) includes every run, a wording check and a replayable error analysis.
 
-From the checkout root in the pinned Halo Hopper image, run `bash competition/metric_twins/release/reproduce.sh`. The [release notes](metric_twins/release/README.md) also cover evaluating a downloaded adapter. The public fork branch and publication links are pending.
+The [experiment instructions](metric_twins/effort/README.md) cover CPU replay and the full development comparison, `bash competition/metric_twins/effort/compare.sh /tmp/mt-comparison`. We reused Halo's Glimmer recipe and the SQLite evaluator from our earlier experiments. Hugging Face Jobs ran this comparison. Modal and Nebius supported the earlier experiments.
+
+The quiz uses fictional agents and a small number of database designs. It cannot tell engineers which real model to buy. Final evaluation, general regression checks, release reproduction, public links and the public fork branch are pending.
 
 ## Acknowledgment
 
