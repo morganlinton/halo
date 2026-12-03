@@ -98,6 +98,18 @@ result:
     - {label: "v2 original vs uniform-paired-43", baseline: 2, value: 1}
     - {label: "v2 original vs varied-vanilla-43", baseline: 2, value: 6}
     - {label: "v2 original vs varied-paired-43", baseline: 2, value: 0}
+    - {label: "wording quiz, base vs balanced_original-vanilla-41", baseline: 6, value: 10}
+    - {label: "wording quiz, base vs balanced_original-paired-41", baseline: 6, value: 6}
+    - {label: "wording quiz, base vs balanced_new-vanilla-41", baseline: 6, value: 6}
+    - {label: "wording quiz, base vs balanced_new-paired-41", baseline: 6, value: 8}
+    - {label: "wording quiz, base vs balanced_original-vanilla-42", baseline: 6, value: 4}
+    - {label: "wording quiz, base vs balanced_original-paired-42", baseline: 6, value: 3}
+    - {label: "wording quiz, base vs balanced_new-vanilla-42", baseline: 6, value: 15}
+    - {label: "wording quiz, base vs balanced_new-paired-42", baseline: 6, value: 13}
+    - {label: "wording quiz, base vs balanced_original-vanilla-43", baseline: 6, value: 4}
+    - {label: "wording quiz, base vs balanced_original-paired-43", baseline: 6, value: 0}
+    - {label: "wording quiz, base vs balanced_new-vanilla-43", baseline: 6, value: 13}
+    - {label: "wording quiz, base vs balanced_new-paired-43", baseline: 6, value: 14}
   # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
 
 # ------------------------------------------------------------------------------------------------------------
@@ -176,8 +188,8 @@ writeup: ""         # address of your writeup on your HuggingFace Space or on Lo
                     # a "Platforms used" section.
 artifacts: ["competition/metric_twins/wording_pilot/", "competition/metric_twins/spending_v2/", "competition/metric_twins/muse/", "competition/metric_twins/results/base-probe.json", "competition/metric_twins/results/base-probe.jsonl", "competition/metric_twins/results/base-dev.json", "competition/metric_twins/results/base-dev.jsonl", "competition/metric_twins/results/hf-smoke/", "competition/metric_twins/results/harder-practice/", "competition/metric_twins/spending_v1/"]       # paths with logs, traces or profiles
 agents: [{name: "Codex", model: "GPT-6"}]          # coding agents used: - {name: "Claude Code", model: "..."}
-notes: "The headline records the first spending quiz. V2 points compare original Glimmer with all 12 adapters on a fresh quiz. Both experiments are in artifacts."           # free form: anything else the judges should know
-limitations: "The first experiment regressed. On the fresh v2 quiz the effect depended on training seed and layout. Both quizzes cover one spending distinction."     # free form: where it does not help, what it costs, what you did not test
+notes: "The headline records the first spending quiz. V2 points compare original Glimmer with all 12 adapters on a fresh quiz. The wording quiz adds all 12 adapters on a third held-out set. All three experiments are in artifacts."           # free form: anything else the judges should know
+limitations: "The first experiment regressed. On the fresh v2 quiz the effect depended on training seed and layout. All three quizzes cover one spending distinction. Reviewed wording helped most at seeds 42 and 43. Pairing had mixed effects."     # free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.

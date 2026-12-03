@@ -15,7 +15,7 @@ The second command reads only training records and their fixtures. It exports 72
 
 In the first January 2070 practice case, covers account for $566.86 on the mixed receipts. The full value of those receipts is $827.28. On the coincidence fixture both answers are $3.10.
 
-This pilot prepares data for a new experiment. The Glimmer scores from the earlier comparisons used the original practice sets. A new, independently worded quiz and a matched Glimmer training comparison are still needed to measure the effect.
+The earlier Glimmer studies used different practice sets and quizzes. Compare the four groups below on their shared quiz.
 
 ## Frozen Glimmer comparison
 
@@ -35,3 +35,20 @@ Score the saved predictions on CPU after the job finishes.
 ```bash
 python3 -m competition.metric_twins.wording_pilot.report /tmp/wording-experiment/quiz /tmp/wording-results
 ```
+
+## Results on the fresh quiz
+
+Untrained Glimmer solved 6 of 24 pairs. Each entry below is a count of pairs with both SQL answers correct on every fixture.
+
+| Training questions | Teaching method | Seed 41 | Seed 42 | Seed 43 |
+|---|---|---:|---:|---:|
+| Original | Regular | 10 | 4 | 4 |
+| Original | Twins | 6 | 3 | 0 |
+| Reviewed Nebius | Regular | 6 | 15 | 13 |
+| Reviewed Nebius | Twins | 8 | 13 | 14 |
+
+With reviewed questions, twins gained two pairs over regular training at seed 41, lost two at seed 42 and gained one at seed 43. With original wording, regular training led at every seed. All twelve adapters trained for eight updates on precisely 12,354 supervised answer tokens. Across the four groups, total input and answer tokens differed by at most 1.2%.
+
+With seed 43 held fixed, the twin adapter answered 1 of 24 whole-purchase questions correctly with original wording and 17 with reviewed wording. Executable queries rose from 21 to 48 out of 48, while item-only answers rose from 11 to 21. The reviewed-wording adapter still returned a wrong number on 10 questions. The study has three training seeds, four quiz wording families, two layouts and one spending distinction. All seeds used the same 24 pairs. The grader measured SQL correctness, without estimating model confidence.
+
+The [score breakdown](results/comparison.json) includes single-question accuracy, pass counts by spending scope, false clarifications, invalid SQL, wrong results, and exactly which pairs each comparison gained or lost. The [trainer counts](results/token-counts.json) and [private Hugging Face job](https://huggingface.co/jobs/morganlinton/6b10bd5b2568543f63de4780) record the run. The H200 ran for 2,936 seconds, about $4.08 at $5 per hour. The adapters are in the private job bucket.
