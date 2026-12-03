@@ -16,8 +16,9 @@ const data=/*DATA*/null;
 function add(p,t,s){const e=document.createElement(t);if(s!==undefined)e.textContent=s;p.append(e);return e}
 function pick(title,options,i=0){const s=add(add(document.querySelector('nav'),'label',title),'select');for(const v of options)add(s,'option',v);s.selectedIndex=i;s.onchange=draw;return s}
 const cases=Object.keys(data.cases),fixtures=Object.keys(data.cases[cases[0]]);
-const c=pick('Shopping scenario',cases.map((_,i)=>i+1)),w=pick('Wording',[1,2,3,4]),f=pick('Store version',fixtures,1),seed=pick('Training seed',[41,42,43]),layout=pick('Practice layouts',['rotate','fixed']);
-document.getElementById('demo').onclick=()=>{c.selectedIndex=0;w.selectedIndex=3;f.selectedIndex=1;seed.value='43';layout.value='rotate';draw()};
+const c=pick('Shopping scenario',cases.map((_,i)=>i+1)),w=pick('Wording',[1,2,3,4]),f=pick('Store version',fixtures,1),seed=pick('Training seed',[41,42,43]),layout=data.columns?{value:'columns'}:pick('Practice layouts',['rotate','fixed']);
+document.getElementById('demo').onclick=()=>{c.selectedIndex=0;w.selectedIndex=3;f.selectedIndex=1;seed.value='43';if(!data.columns)layout.value='rotate';draw()};
+if(data.columns)document.getElementById('demo').parentElement.textContent='Column practice • Compare the same question across training seeds. The rows marked prior in the table below come from the earlier rotating-layout experiment.';
 function money(rows){return rows?.length===1&&rows[0].length===1&&typeof rows[0][0]==='number'?(rows[0][0]/100).toLocaleString('en-US',{style:'currency',currency:'USD'}):JSON.stringify(rows)}
 function draw(){
  const v=document.querySelector('#view');v.replaceChildren();const g=cases[c.selectedIndex],j=f.selectedIndex;
@@ -34,6 +35,6 @@ function draw(){
  add(v,'h2','Average across the three training seeds');const a=add(v,'article'),table=add(a,'table');
  const tr=add(table,'tr');for(const s of ['Training','Pairs / 32','All wordings / 8','Runnable / 64'])add(tr,'th',s);
  for(const [k,r] of Object.entries(data.summary.mean_counts)){const row=add(table,'tr');add(row,'td',k.replace('vanilla','regular'));for(const n of ['pairs','consistent','valid'])add(row,'td',r[n].toFixed(2))}
- add(v,'p','Fixed repeats one layout per scenario. Rotate shows four. A seed changes the randomness during training. The same eight scenarios appear in every run.')}
+ add(v,'p',(data.columns?'':'Fixed repeats one layout per scenario. Rotate shows four. ')+'A seed changes the randomness during training. The same eight scenarios appear in every run.')}
 draw()
 </script></html>

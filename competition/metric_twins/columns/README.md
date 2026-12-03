@@ -10,6 +10,28 @@ Use Halo on one Modal H200 per seed, with seeds 41, 42 and 43. Evaluate original
 
 Compare descriptively with the previous rotating-layout arms. The new data changes wording, layouts and price supervision together. The development quiz measures transfer to spending questions. It has no dedicated advertised-price slice. Its eight scenarios share two layouts. Keep the separate final quiz sealed and the existing candidate unchanged during tuning.
 
+## Results
+
+Original Glimmer gave identical predictions in all three jobs. Each adapter saw 35,632 supervised tokens over 22 Halo updates. The previous controls reproduced exactly when rescored. Modal reported about $5.06 across the three H200 jobs.
+
+| Seed | Method | Pairs / 32 | All wordings / 8 | Item / 32 | Whole / 32 | Runnable / 64 | Wrong numbers / 64 | Missing names / 64 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| All | Original | 7 | 0 | 25 | 7 | 64 | 32 | 0 |
+| 41 | Regular | 11 | 0 | 16 | 23 | 51 | 12 | 13 |
+| 41 | Twin | 12 | 0 | 12 | 16 | 54 | 26 | 10 |
+| 42 | Regular | 14 | 2 | 14 | 16 | 64 | 34 | 0 |
+| 42 | Twin | 12 | 0 | 12 | 16 | 64 | 36 | 0 |
+| 43 | Regular | 16 | 4 | 16 | 16 | 58 | 26 | 6 |
+| 43 | Twin | 11 | 0 | 16 | 11 | 64 | 37 | 0 |
+
+Regular training averaged 13.67 pairs and twins averaged 11.67. The earlier rotating-layout averages were 11 and 10. Both new methods produced fewer missing-name errors than their earlier versions, but more queries ran and returned wrong results. The twin average was 33 wrong results per 64 questions, compared with 32 for original Glimmer. We did not measure confidence.
+
+Every trained pair success came from the ledger layout. On the quantity layout the six adapters together returned 12 correct answers, 29 invalid queries and 151 runnable wrong answers across 192 attempts. In an exploratory follow-up, we compared each wrong answer against alternative totals on all four stores. Of the 151, 114 matched summing unit prices once per line, and 19 more matched doing that while answering the opposite scope. These are repeated observations on the same questions. Matching totals do not establish a model's internal reasoning.
+
+For example, select scenario 2, wording 1, mixed store and seed 43 in the comparison page. The twin joins the quantity table but never uses its count. It returns $68.87 for clasps instead of $101.55. A useful next experiment would contrast extended line totals with unit prices times quantity while holding the underlying sales fixed.
+
+See the [summary](results/summary.json), [diagnostic counts](results/scope.json) and [Modal runs](results/runs.json). Each seed directory includes all predictions, scores, Halo configs, trainer states and compressed logs. This development study leaves the release candidate unchanged.
+
 ## Reproduction
 
 Run from the repository root with the pinned tokenizer available. Preparation accepts an optional local tokenizer directory through `--snapshot`. Each Modal launch incurs charges. Set a fresh private volume name when repeating the experiment.
@@ -24,3 +46,23 @@ for seed in 41 42 43; do
   modal run -d competition/metric_twins/paraphrases/modal_pilot.py::pilot --seed "$seed"
 done
 ```
+
+After each job completes, collect its evidence with the Modal SDK. Review and scan the files before sharing. Score on Linux with SQLite 3.45.1, which matches the earlier evaluation. For an offline replay, copy the prediction JSONL files and training counts from each saved seed directory into a fresh results directory and skip collection.
+
+```bash
+out=$(mktemp -d)
+for seed in 41 42 43; do
+  python -m competition.metric_twins.columns.collect "$out" "$seed"
+  python -m competition.metric_twins.schema_practice.score "$METRIC_TWINS_STUDY/dev" "$out/seed-$seed" "$seed" --columns
+done
+python -m competition.metric_twins.columns.compare "$out"
+```
+
+Generate two offline pages with the following commands. The first shows checked training examples. The second replays the actual model answers after scoring. Use the same SQLite environment as the scorer.
+
+```bash
+python -m competition.metric_twins.columns.sample "$METRIC_TWINS_STUDY" "$out/practice.html"
+python -m competition.metric_twins.schema_practice.explore "$METRIC_TWINS_STUDY/dev" "$out" "$out/comparison.html" --columns
+```
+
+Recompute the exploratory error counts with `python -m competition.metric_twins.columns.scope "$METRIC_TWINS_STUDY/dev" "$out"`.

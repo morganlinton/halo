@@ -1,8 +1,12 @@
+import json
+import random
 import tempfile
 import unittest
+from collections import Counter
 from pathlib import Path
 
 from ..evaluate import reference
+from ..generate import export_training
 from .prepare import examples
 
 
@@ -33,3 +37,21 @@ class ColumnTests(unittest.TestCase):
             self.assertIn("a.paid_line_cents AS cents", rows[0]["sql"])
             self.assertIn("a.units_sold*b.paid_each_cents AS cents", rows[4]["sql"])
             self.assertIn("b.line_id=a.line_id", rows[4]["sql"])
+
+    def test_same_questions_and_answers_in_both_arms(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            rows = list(examples(root, 7))
+            export_training(root, rows, random.Random(362))
+
+            def dialogs(arm):
+                return [json.loads(line)["messages"] for line in (root / f"{arm}.jsonl").read_text().splitlines()]
+
+            singles = dialogs("vanilla")
+            pairs = dialogs("paired")
+            self.assertEqual(len(singles), 8)
+            self.assertEqual(len(pairs), 4)
+            self.assertEqual(
+                Counter(map(json.dumps, singles)),
+                Counter(json.dumps(pair[i : i + 2]) for pair in pairs for i in (0, 2)),
+            )

@@ -1,0 +1,257 @@
+{
+  "seeds": {
+    "41": {
+      "base": {
+        "pairs": 7,
+        "consistent": 0,
+        "valid": 64,
+        "item": 25,
+        "whole": 7,
+        "missing_names": 0,
+        "wrong_result": 32,
+        "whole_as_item": 19,
+        "sku_ledger_pairs": 5,
+        "quantity_book_pairs": 2
+      },
+      "prior-vanilla": {
+        "pairs": 14,
+        "consistent": 2,
+        "valid": 52,
+        "item": 25,
+        "whole": 14,
+        "missing_names": 12,
+        "wrong_result": 13,
+        "whole_as_item": 13,
+        "sku_ledger_pairs": 14,
+        "quantity_book_pairs": 0
+      },
+      "vanilla": {
+        "pairs": 11,
+        "consistent": 0,
+        "valid": 51,
+        "item": 16,
+        "whole": 23,
+        "missing_names": 13,
+        "wrong_result": 12,
+        "whole_as_item": 0,
+        "sku_ledger_pairs": 11,
+        "quantity_book_pairs": 0
+      },
+      "prior-paired": {
+        "pairs": 14,
+        "consistent": 3,
+        "valid": 48,
+        "item": 20,
+        "whole": 15,
+        "missing_names": 16,
+        "wrong_result": 13,
+        "whole_as_item": 13,
+        "sku_ledger_pairs": 14,
+        "quantity_book_pairs": 0
+      },
+      "paired": {
+        "pairs": 12,
+        "consistent": 0,
+        "valid": 54,
+        "item": 12,
+        "whole": 16,
+        "missing_names": 10,
+        "wrong_result": 26,
+        "whole_as_item": 0,
+        "sku_ledger_pairs": 12,
+        "quantity_book_pairs": 0
+      }
+    },
+    "42": {
+      "base": {
+        "pairs": 7,
+        "consistent": 0,
+        "valid": 64,
+        "item": 25,
+        "whole": 7,
+        "missing_names": 0,
+        "wrong_result": 32,
+        "whole_as_item": 19,
+        "sku_ledger_pairs": 5,
+        "quantity_book_pairs": 2
+      },
+      "prior-vanilla": {
+        "pairs": 8,
+        "consistent": 0,
+        "valid": 32,
+        "item": 16,
+        "whole": 8,
+        "missing_names": 32,
+        "wrong_result": 8,
+        "whole_as_item": 8,
+        "sku_ledger_pairs": 8,
+        "quantity_book_pairs": 0
+      },
+      "vanilla": {
+        "pairs": 14,
+        "consistent": 2,
+        "valid": 64,
+        "item": 14,
+        "whole": 16,
+        "missing_names": 0,
+        "wrong_result": 34,
+        "whole_as_item": 0,
+        "sku_ledger_pairs": 14,
+        "quantity_book_pairs": 0
+      },
+      "prior-paired": {
+        "pairs": 0,
+        "consistent": 0,
+        "valid": 43,
+        "item": 12,
+        "whole": 0,
+        "missing_names": 21,
+        "wrong_result": 31,
+        "whole_as_item": 12,
+        "sku_ledger_pairs": 0,
+        "quantity_book_pairs": 0
+      },
+      "paired": {
+        "pairs": 12,
+        "consistent": 0,
+        "valid": 64,
+        "item": 12,
+        "whole": 16,
+        "missing_names": 0,
+        "wrong_result": 36,
+        "whole_as_item": 0,
+        "sku_ledger_pairs": 12,
+        "quantity_book_pairs": 0
+      }
+    },
+    "43": {
+      "base": {
+        "pairs": 7,
+        "consistent": 0,
+        "valid": 64,
+        "item": 25,
+        "whole": 7,
+        "missing_names": 0,
+        "wrong_result": 32,
+        "whole_as_item": 19,
+        "sku_ledger_pairs": 5,
+        "quantity_book_pairs": 2
+      },
+      "prior-vanilla": {
+        "pairs": 11,
+        "consistent": 0,
+        "valid": 64,
+        "item": 32,
+        "whole": 11,
+        "missing_names": 0,
+        "wrong_result": 21,
+        "whole_as_item": 21,
+        "sku_ledger_pairs": 11,
+        "quantity_book_pairs": 0
+      },
+      "vanilla": {
+        "pairs": 16,
+        "consistent": 4,
+        "valid": 58,
+        "item": 16,
+        "whole": 16,
+        "missing_names": 6,
+        "wrong_result": 26,
+        "whole_as_item": 0,
+        "sku_ledger_pairs": 16,
+        "quantity_book_pairs": 0
+      },
+      "prior-paired": {
+        "pairs": 16,
+        "consistent": 3,
+        "valid": 63,
+        "item": 30,
+        "whole": 16,
+        "missing_names": 1,
+        "wrong_result": 17,
+        "whole_as_item": 12,
+        "sku_ledger_pairs": 15,
+        "quantity_book_pairs": 1
+      },
+      "paired": {
+        "pairs": 11,
+        "consistent": 0,
+        "valid": 64,
+        "item": 16,
+        "whole": 11,
+        "missing_names": 0,
+        "wrong_result": 37,
+        "whole_as_item": 5,
+        "sku_ledger_pairs": 11,
+        "quantity_book_pairs": 0
+      }
+    }
+  },
+  "means": {
+    "base": {
+      "pairs": 7,
+      "consistent": 0,
+      "valid": 64,
+      "item": 25,
+      "whole": 7,
+      "missing_names": 0,
+      "wrong_result": 32,
+      "whole_as_item": 19,
+      "sku_ledger_pairs": 5,
+      "quantity_book_pairs": 2
+    },
+    "prior-vanilla": {
+      "pairs": 11,
+      "consistent": 0.6666666666666666,
+      "valid": 49.333333333333336,
+      "item": 24.333333333333332,
+      "whole": 11,
+      "missing_names": 14.666666666666666,
+      "wrong_result": 14,
+      "whole_as_item": 14,
+      "sku_ledger_pairs": 11,
+      "quantity_book_pairs": 0
+    },
+    "vanilla": {
+      "pairs": 13.666666666666666,
+      "consistent": 2,
+      "valid": 57.666666666666664,
+      "item": 15.333333333333334,
+      "whole": 18.333333333333332,
+      "missing_names": 6.333333333333333,
+      "wrong_result": 24,
+      "whole_as_item": 0,
+      "sku_ledger_pairs": 13.666666666666666,
+      "quantity_book_pairs": 0
+    },
+    "prior-paired": {
+      "pairs": 10,
+      "consistent": 2,
+      "valid": 51.333333333333336,
+      "item": 20.666666666666668,
+      "whole": 10.333333333333334,
+      "missing_names": 12.666666666666666,
+      "wrong_result": 20.333333333333332,
+      "whole_as_item": 12.333333333333334,
+      "sku_ledger_pairs": 9.666666666666666,
+      "quantity_book_pairs": 0.3333333333333333
+    },
+    "paired": {
+      "pairs": 11.666666666666666,
+      "consistent": 0,
+      "valid": 60.666666666666664,
+      "item": 13.333333333333334,
+      "whole": 14.333333333333334,
+      "missing_names": 3.3333333333333335,
+      "wrong_result": 33,
+      "whole_as_item": 1.6666666666666667,
+      "sku_ledger_pairs": 11.666666666666666,
+      "quantity_book_pairs": 0
+    }
+  },
+  "paired_minus_regular": [
+    1,
+    -2,
+    -5
+  ]
+}

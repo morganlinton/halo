@@ -1,0 +1,81 @@
+{
+  "base": {
+    "sku_ledger": {
+      "correct": 21,
+      "whole_as_item": 8,
+      "wrong_result": 3
+    },
+    "quantity_book": {
+      "correct": 11,
+      "whole_as_item": 11,
+      "unit_price_only": 8,
+      "wrong_result": 2
+    }
+  },
+  "columns-vanilla-41": {
+    "sku_ledger": {
+      "correct": 27,
+      "item_as_whole": 2,
+      "wrong_result": 3
+    },
+    "quantity_book": {
+      "correct": 12,
+      "wrong_result": 3,
+      "invalid_sql": 13,
+      "item_as_whole": 4
+    }
+  },
+  "columns-paired-41": {
+    "sku_ledger": {
+      "correct": 28,
+      "item_as_whole": 4
+    },
+    "quantity_book": {
+      "unit_price_only": 9,
+      "wrong_result": 10,
+      "invalid_sql": 10,
+      "unit_price_and_swapped_scope": 3
+    }
+  },
+  "columns-vanilla-42": {
+    "sku_ledger": {
+      "correct": 30,
+      "item_as_whole": 2
+    },
+    "quantity_book": {
+      "unit_price_only": 28,
+      "unit_price_and_swapped_scope": 3,
+      "wrong_result": 1
+    }
+  },
+  "columns-paired-42": {
+    "sku_ledger": {
+      "correct": 28,
+      "item_as_whole": 4
+    },
+    "quantity_book": {
+      "unit_price_only": 28,
+      "unit_price_and_swapped_scope": 4
+    }
+  },
+  "columns-vanilla-43": {
+    "sku_ledger": {
+      "correct": 32
+    },
+    "quantity_book": {
+      "unit_price_only": 23,
+      "invalid_sql": 6,
+      "unit_price_and_swapped_scope": 3
+    }
+  },
+  "columns-paired-43": {
+    "sku_ledger": {
+      "correct": 27,
+      "whole_as_item": 5
+    },
+    "quantity_book": {
+      "unit_price_only": 26,
+      "unit_price_and_swapped_scope": 6
+    }
+  }
+}

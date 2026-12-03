@@ -6,6 +6,7 @@ import sqlite3
 from contextlib import closing
 from pathlib import Path
 
+from ..columns.compare import compare as compare_columns
 from ..evaluate import execute, reference, unwrap
 from .compare import SEEDS, compare
 
@@ -19,8 +20,9 @@ def tables(path):
         return result
 
 
-def build(dev, root, out):
-    data = {"summary": compare(root), "cases": {}, "tasks": {}}
+def build(dev, root, out, columns=False):
+    summary = {"mean_counts": compare_columns(root)["means"]} if columns else compare(root)
+    data = {"summary": summary, "columns": columns, "cases": {}, "tasks": {}}
     tasks = data["tasks"]
     paths = {}
     for t in map(json.loads, (dev / "dev.jsonl").read_text().splitlines()):
@@ -63,4 +65,5 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     for name in ("dev", "root", "out"):
         p.add_argument(name, type=Path)
+    p.add_argument("--columns", action="store_true")
     build(**vars(p.parse_args()))
