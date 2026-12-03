@@ -112,6 +112,10 @@ def build(root, snapshot):
     for key in ("question", "schema", "template_family"):
         if Counter(t[key] for t in rows["fixed"]) != Counter(t[key] for t in rows["rotate"]):
             raise ValueError(key)
+    return render_study(root, snapshot, rows)
+
+
+def render_study(root, snapshot, rows):
     hashes, stats = {}, {}
     for name, tasks in rows.items():
         data = root / name

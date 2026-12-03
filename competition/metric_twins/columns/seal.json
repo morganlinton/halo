@@ -1,0 +1,10 @@
+{
+  "training": {
+    "columns/paired.jsonl": "87ffd97f452405f2d936a6a7b30edba3209816b9319883bc72b2172a5cadf75a",
+    "columns/vanilla.jsonl": "3f00a4f006060073546f12ed3a8af37d377bb223125694ff67e8480c77757b83"
+  },
+  "dev": {
+    "quiz": "9dd7d82b99bbab3a368225ee98b01147e167f393183eea3d92d5193d585f5e1b",
+    "prompts": "842a730507ccded577e11b7eefff2a34379ae9bc162e953d0be1f93a31b3c56e"
+  }
+}

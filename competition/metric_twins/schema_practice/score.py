@@ -43,9 +43,9 @@ def compact(dev, predictions, report):
     }
 
 
-def replay(dev, folder, seed):
+def replay(dev, folder, seed, exposures=("fixed", "rotate")):
     out = folder / "scores"
-    reports(dev, folder, out, seed, ("fixed", "rotate"))
+    reports(dev, folder, out, seed, exposures)
     rows = {}
     for path in sorted(out.glob("*-score.json")):
         name = path.name.removesuffix("-score.json")
@@ -58,5 +58,6 @@ if __name__ == "__main__":
     parser.add_argument("dev", type=Path)
     parser.add_argument("folder", type=Path)
     parser.add_argument("seed", type=int)
+    parser.add_argument("--columns", action="store_true")
     args = parser.parse_args()
-    replay(args.dev, args.folder, args.seed)
+    replay(args.dev, args.folder, args.seed, ("columns",) if args.columns else ("fixed", "rotate"))
