@@ -42,6 +42,7 @@ def build(root, files, output, split="dev"):
                     question["logs"][db.stem] = {"gold": gold["rows"], "events": reference(db, query)["rows"]}
     template = (HERE / "replay.html").read_text()
     output.write_text(template.replace("/*DATA*/", json.dumps(pairs).replace("<", r"\u003c")))
+    return pairs
 
 
 if __name__ == "__main__":

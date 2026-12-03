@@ -10,6 +10,7 @@
 #matrix button{margin:0;padding:0;width:26px;height:30px;font-weight:bold}
 #matrix button.miss{background:#f7dbcc;color:#803213}
 #matrix button[aria-pressed=true]{outline:3px solid #152037;outline-offset:1px}
+#matrix button.hiddenMiss{background:#f9da87;color:#503713}
 #matrix button:focus-visible{outline:3px solid #236ed5}
 #matrix p{margin:.4rem 0}#matrix h2{margin:0}
 #events{overflow:auto}select{max-width:100%}
@@ -19,7 +20,7 @@
 <h1>Teaching AI to measure AI</h1>
 <p>Two questions, one coding log. Can Glimmer tell what changed? Try the simple log first, then switch to mixed outcomes. The questions and the model’s SQL stay fixed.</p>
 <section id="matrix"><h2>Which pairs did each model solve?</h2>
-<p>Each column is one pair. A check means both answers matched on all four logs. A cross means at least one missed. Select any square to inspect the evidence.</p></section>
+<p>Compare the easy log alone with the official score across all four logs. Each numbered square is one pair. ✓ passed all four. ! looked right on the easy log and failed elsewhere. × already failed on the easy log. Select a square to inspect it.</p></section>
 <div id="examples"></div>
 <nav><label>Question pair<select id="pair"></select></label><label>Analyst<select id="model"></select></label><label>Agent log<select id="fixture"></select></label></nav>
 <p id="score" aria-live="polite"></p><p id="lesson"></p><main></main>
@@ -108,22 +109,25 @@ if(!dev){
  }
 }
 const board=add(el('matrix'),'table'),head=add(board,'tr');
-add(head,'th','Analyst');add(head,'th','Pairs');
+add(head,'th','Analyst');add(head,'th','Easy only');add(head,'th','All four');
 const columns=Array.from(pair.options);
 columns.forEach((opt,i)=>{add(head,'th',String(i+1)).title=opt.text});
 for(const arm of model.options){
- const row=add(board,'tr');add(row,'th',arm.text);const score=add(row,'td');let count=0;
+ const row=add(board,'tr');add(row,'th',arm.text);const easy=add(row,'td'),score=add(row,'td');let count=0,easyCount=0;
  for(const [i,opt] of columns.entries()){
   const questions=Object.values(data[opt.value]);
   const failed=Object.keys(questions[0].logs).find(f=>questions.some(q=>!q.models[arm.value].results[f].correct));
+  const easyPass=questions.every(q=>q.models[arm.value].results.simple.correct);
+  if(easyPass)easyCount++;
   if(!failed)count++;
-  const b=add(add(row,'td'),'button',failed?'×':'✓');
-  if(failed)b.className='miss';
+  const b=add(add(row,'td'),'button',failed?(easyPass?'!':'×'):'✓');
+  if(failed)b.className=easyPass?'hiddenMiss':'miss';
   b.dataset.arm=arm.value;b.dataset.pair=opt.value;
-  b.title=arm.text+' · '+(i+1)+' · '+opt.text+' · '+(failed?'missed':'passed');
+  b.title=arm.text+' · '+(i+1)+' · '+opt.text+' · '+(failed?(easyPass?'passed easy log, missed full check':'missed'):'passed');
   b.setAttribute('aria-label',b.title);
   b.onclick=()=>{pair.value=opt.value;model.value=arm.value;fixture.value=failed||'mixed';draw();el('score').scrollIntoView({block:'center'})};
  }
+ easy.textContent=easyCount+'/'+columns.length;
  score.textContent=count+'/'+columns.length;
 }
 for(const s of [pair,model,fixture])s.onchange=draw;draw()

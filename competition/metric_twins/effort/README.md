@@ -97,3 +97,7 @@ Add `--include-evaluation` to the staging command to create a separate evaluatio
 The [reserved protocol](FINAL_PROTOCOL.md) distinguishes scoring a saved adapter from retraining. Inside the pinned image, `bash competition/metric_twins/effort/reproduce.sh /tmp/fresh-run` trains the ordinary seed 41 recipe and evaluates the original and fresh models. It opens the reserved split. Use the development commands above for experimentation. Fresh training can produce different results, as the [rehearsal](rehearsal/README.md) shows.
 
 The offline explorer also accepts held-out predictions. Supply the generated quiz folder, an HTML destination and complete prediction files to `effort.replay` with `--split test`. Select a square to inspect both questions. A missed square opens the first log that exposed an error. Switch logs to find cases where a wrong query happens to return the right answer.
+
+## Build the interactive evidence preview
+
+Run `python -m competition.metric_twins.effort.show /tmp/metric-twins-preview` from the repository root. Choose a fresh destination. Open `index.html` and toggle between attempts and tickets. Follow the link to inspect every pair, including examples that only looked correct on the easy log. The builder reads the recorded predictions, runs SQLite locally and checks each displayed total against the held-out report. The preview is a supporting exhibit for the participant’s writeup.

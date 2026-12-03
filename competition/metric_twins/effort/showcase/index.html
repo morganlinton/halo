@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metric Twins · Teaching AI to measure AI</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#132e37;background:#f7f6ef;font:17px/1.55 system-ui}
+main{max-width:1050px;margin:auto;padding:32px clamp(18px,5vw,64px) 56px}
+header,footer{display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;font-size:.86rem}
+header{padding-bottom:18px;border-bottom:1px solid #acbcb8}header b,small{letter-spacing:.12em}
+h1,h2{font-family:Georgia,serif;line-height:1.07;font-weight:normal;text-wrap:balance}
+h1{font-size:clamp(42px,7vw,79px);max-width:850px;margin:48px 0 16px}
+h2{font-size:clamp(30px,4vw,45px);margin:15px 0}
+p{max-width:72ch}a{color:#075c56;text-underline-offset:4px}
+section{margin:36px 0;padding:30px 0;border-top:1px solid #acbcb8}
+.lab{background:#143640;color:white;padding:clamp(18px,4vw,38px);border-radius:16px}
+.lab small{color:#9ee2c4}button,.cta{font:inherit;font-weight:650;cursor:pointer;border-radius:7px;padding:10px 16px;display:inline-block}
+button{color:white;border:1px solid #8fb5b5;background:transparent;margin:5px 5px 5px 0}
+button[aria-pressed=true]{color:#102d31;background:#a8eac6;border-color:#a8eac6}
+button:focus-visible,a:focus-visible{outline:4px solid #f5ad41;outline-offset:4px}
+#answer{font:clamp(36px,6vw,60px) Georgia;margin:20px 0 4px}
+#tickets{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.ticket{background:#204852;border:1px solid #648891;border-radius:8px;padding:10px;min-width:94px}
+.ticket b{display:block;font-size:13px}.mark{display:inline-block;text-align:center;width:24px;margin:6px 2px 0 0;border-radius:4px;color:#142e38;background:#f3b99a;font-weight:bold}
+.pass{background:#a8eac6}.cta{background:#075c56;color:white;text-decoration:none}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:12px 6px;text-align:right;border-bottom:1px solid #ccd3cd}th:first-child{text-align:left}
+footer{padding-top:20px;border-top:1px solid #acbcb8}small{font-size:.75rem;font-weight:700;color:#075c56}
+</style>
+<main>
+<header><b>METRIC TWINS</b><span>White Circle Halo Competition · Meta post-training</span></header>
+<h1>Did the coding agent succeed 27% or 57% of the time?</h1>
+<p>Both numbers are right. It depends on what you count. We trained Muse Glimmer 30B with Halo to answer questions about coding agents, then checked its SQL against synthetic logs.</p>
+<section class="lab">
+<small>TRY THE HELD-OUT EXAMPLE · FINCH · HIGH EFFORT</small>
+<h2>What counts as one opportunity?</h2>
+<button id="attempt" aria-pressed="true">One attempt</button>
+<button id="issue" aria-pressed="false">One ticket</button>
+<div id="answer" aria-live="polite"></div>
+<div id="tickets"></div>
+<p id="explain"></p>
+<p>✓ passed tests &nbsp; × failed tests. Each ticket stops after success or three attempts.</p>
+</section>
+<p>With training seed 41, both models got the attempt rate right. On the ticket question, ordinary training produced SQL that summed distinct zeroes and ones. It counted just one success. Twin training counted distinct successful ticket IDs and got four.</p>
+<a class="cta" href="explorer.html">Inspect the SQL and all 24 pairs →</a>
+<section><small>THE HELD-OUT COMPARISON</small><h2>Pairing helped on pass rates.</h2>
+<p>We used the same 192 answers in both training methods. Ordinary training showed one question at a time. Twin training grouped related questions in one conversation. At evaluation, every model saw one question at a time.</p>
+<table><thead><tr><th>Training seed</th><th>Ordinary</th><th>Twins</th><th>Change</th></tr></thead><tbody id="scores"></tbody></table>
+<p>Each score is out of 24 pairs. Both answers must work on four versions of the log. Original Glimmer solved four pairs. We selected ordinary seed 41 before opening this quiz because ordinary training led on development consistency. That adapter solved fourteen.</p>
+<p>Twins averaged two more pairs than ordinary training on the held-out quiz. Every extra win involved pass rates. Four cost pairs defeated every adapter. These runs share questions and just two database layouts, so the result needs an independent replication.</p>
+</section>
+<section><small>WHY FOUR LOGS?</small><h2>A query can run and still be wrong.</h2>
+<p>On the easy log alone, original Glimmer appeared to solve 14 pairs. Ten of those fell apart when we changed the data. In the explorer, choose a yellow square to see a mistake the easy log concealed.</p>
+<p>We checked reference SQL against independent Python calculations. We measured whether each answer ran and returned the right rows. We did not measure confidence. Finch and Heron are fictional agents.</p>
+<a href="explorer.html">Explore every recorded answer</a>
+</section>
+<footer><span>Team lead: @morganlinton</span><span>Private evidence preview · December 2026</span></footer>
+</main>
+<script>
+const data=/*EVIDENCE*/;
+const el=id=>document.getElementById(id);
+function add(parent,tag,value){const node=document.createElement(tag);node.textContent=value;parent.append(node);return node}
+function draw(byTicket){
+ el('issue').setAttribute('aria-pressed',String(byTicket));el('attempt').setAttribute('aria-pressed',String(!byTicket));
+ const grid=el('tickets');grid.replaceChildren();let passed=0,total=0;
+ for(const [id,attempts] of Object.entries(data.tickets)){
+  const card=add(grid,'div','');card.className='ticket';add(card,'b','Ticket '+id);
+  for(const ok of byTicket?[attempts.some(Boolean)]:attempts){
+   const mark=add(card,'span',ok?'✓':'×');mark.className='mark'+(ok?' pass':'');mark.setAttribute('aria-label',ok?'Passed':'Failed');
+   passed+=Number(ok);total++;
+  }
+ }
+ el('answer').textContent=passed+' / '+total+' = '+(100*passed/total).toFixed(2)+'%';
+ el('explain').textContent=byTicket?'Each ticket counts once. Any passing attempt makes that ticket a success.':'Each execution counts once. Failed retries stay in the denominator.';
+}
+el('attempt').onclick=()=>draw(false);el('issue').onclick=()=>draw(true);draw(false);
+for(const [seed,ordinary,paired] of data.scores){
+ const row=add(el('scores'),'tr','');add(row,'th',seed);add(row,'td',ordinary);add(row,'td',paired);add(row,'td',(paired>ordinary?'+':'')+(paired-ordinary));
+}
+</script></html>
