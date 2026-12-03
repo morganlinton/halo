@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metric Twins · Teaching AI to measure AI</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1150px;padding:4vw;color:#17253a;background:#f5f6f2;font:16px/1.5 system-ui}h1{font: bold clamp(36px,6vw,66px)/1.1 Georgia;margin:.2em 0}small,label,strong{font-weight:650}small{letter-spacing:.1em;color:#076456}nav,main,.tables{display:flex;gap:16px;flex-wrap:wrap}nav{margin:24px 0}label,article,.tables>div{flex:1;min-width:min(100%,210px)}select{display:block;width:100%;padding:10px;margin-top:5px;border:1px solid #819496;background:white;border-radius:6px;font:inherit}article{background:white;border-radius:14px;padding:22px;border:1px solid #d4dcd7;min-width:min(100%,375px)}h2{font:23px/1.35 Georgia;min-height:4em}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}td,th{text-align:left;border-bottom:1px solid #dce4e1;padding:6px}td:last-child{text-align:right}details{margin-top:20px;overflow:auto}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere}.yes{color:#04644d}.no{color:#ac351c}footer{margin-top:30px;color:#495861}
+</style>
+<small>METRIC TWINS &nbsp; / &nbsp; DEVELOPMENT QUIZ</small>
+<h1>Teaching AI to measure AI</h1>
+<p>Two questions, one coding log. Can Glimmer tell what changed? Try the simple log first, then switch to mixed outcomes. The questions and the model’s SQL stay fixed.</p>
+<nav><label>Question pair<select id="pair"></select></label><label>Analyst<select id="model"></select></label><label>Agent log<select id="fixture"></select></label></nav>
+<p id="score" aria-live="polite"></p><main></main>
+<details><summary>Inspect the underlying attempts</summary><p>Only the requested project is shown. A 1 means yes. Each row costs money, including failed attempts.</p><div id="events"></div></details>
+<footer>All logs are synthetic. Finch and Heron are fictional coding agents. Glimmer writes the SQL that measures their work. The reference answers were checked independently in Python. A pair earns a point only when both answers match on all four logs.</footer>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id),pair=el('pair'),model=el('model'),fixture=el('fixture');
+function add(parent,tag,text){const n=document.createElement(tag);n.textContent=text??'';parent.append(n);return n}
+function table(parent,rows,headers=['Model','Effort','Value']){
+ const t=add(parent,'table'),h=add(t,'tr');headers.forEach(x=>add(h,'th',x));
+ for(const row of rows){const tr=add(t,'tr');row.forEach(x=>add(tr,'td',x===null?'Undefined':String(x)))}
+ if(!rows.length)add(parent,'p','No rows returned')
+}
+for(const key of Object.keys(data).sort())pair.add(new Option(key.replace('dev-','').replaceAll('-',' · '),key));
+pair.value='dev-issues-0-retry';
+for(const key of Object.keys(Object.values(data[pair.value])[0].models))model.add(new Option(key.replace('base','Original Glimmer').replace('paired-','Twin training · seed ').replace('vanilla-','Regular training · seed '),key));
+for(const [key,label] of Object.entries({simple:'Simple',mixed:'Mixed outcomes',retries:'Retries',none:'No successful issues'}))fixture.add(new Option(label,key));
+fixture.value='mixed';
+function draw(){
+ const main=document.querySelector('main'),qs=Object.values(data[pair.value]),f=fixture.value;main.replaceChildren();let total=0;
+ for(const [i,q] of qs.entries()){
+ const a=add(main,'article'),m=q.models[model.value],r=m.results[f],n=Object.values(m.results).filter(x=>x.correct).length;total+=n;
+ add(a,'small','QUESTION '+(i+1));add(a,'h2',q.question);
+ add(a,'strong',(r.correct?'Matches':'Misses')+' this log · '+n+'/4 logs correct').className=r.correct?'yes':'no';
+ const grid=add(a,'div');grid.className='tables';const gold=add(grid,'div'),actual=add(grid,'div');
+ add(gold,'h3','Reference');table(gold,q.logs[f].gold);add(actual,'h3','Glimmer');
+ if(r.actual.rows)table(actual,r.actual.rows);else add(actual,'p',r.actual.error);
+ for(const [label,sql] of [['Glimmer’s SQL',m.sql],['Reference SQL',q.sql]]){const d=add(a,'details');add(d,'summary',label);add(d,'pre',sql)}
+ }
+ el('score').textContent=(total===8?'Pair passed':'Pair missed')+' · '+total+' of 8 answers match across all logs.';
+ el('events').replaceChildren();table(el('events'),qs[0].logs[f].events,['Model','Effort','Issue','Try','Tests passed','Accepted','Cents'])
+}
+for(const s of [pair,model,fixture])s.onchange=draw;draw()
+</script></html>

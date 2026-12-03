@@ -22,3 +22,37 @@ python -m unittest competition.metric_twins.effort.test_trials
 Open the HTML file locally. All trial data are synthetic. Finch and Heron are fictional. The calculator has no learned component. It gives a checkable answer for each policy on this fixed set of ten issues.
 
 With one attempt and an 80% pass requirement, Finch high passes eight issues for 80 cents. Allow one retry and Finch low passes eight for 42 cents. At 90% with retries, Heron low wins. A tight deadline can leave no qualifying setting. The calculator charges failed work, stops after success, counts each issue once, keeps ties and rejects unmatched issue sets.
+
+## Reproduce the coding workflow comparison
+
+Run from the repository root. The CPU commands use Python 3.12 and the existing SQLite sandbox. Linux needs libseccomp. Choose a fresh output directory.
+
+```bash
+python -m unittest competition.metric_twins.effort.test_workflows
+python -m competition.metric_twins.effort.workflows /tmp/mt-dev dev
+```
+
+Inside the Halo Hopper image on one H200, the following command builds training and development data, runs the original model, trains six adapters and scores each one. It uses the Glimmer recipe from Halo revision `db5cca3f2f529557a50dc9c76d116469dfbbdb32`, model revision `1297fd7dfeac4598948a5d15886968435c81c2b7` and image digest `public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5`. This is the full development experiment. The original job separated GPU prediction and local CPU scoring.
+
+```bash
+bash competition/metric_twins/effort/compare.sh /tmp/mt-comparison
+```
+
+To score a saved prediction file, pass the generated development directory and the JSONL file. To build the offline demo, pass one or more prediction files after the output path.
+
+```bash
+python -m competition.metric_twins.effort.grade /tmp/mt-dev /tmp/mt-comparison/base.jsonl
+python -m competition.metric_twins.effort.replay /tmp/mt-dev /tmp/metric-twins.html /tmp/mt-comparison/{base,vanilla-41,paired-41}.jsonl
+```
+
+## Wording check
+
+After inspecting original Glimmer's development errors, we added two exploratory checks. First, swap the two development phrasings for each metric while keeping each database fixed. Count pairs correct under both phrasings, out of 16. Second, append “Report the answer in cents.” to the eight original cost prompts. Compare with the four original cost pairs. Some original questions leave the output unit implicit. Both checks reuse development data and leave the original scores intact.
+
+```bash
+python -m competition.metric_twins.effort.wording /tmp/mt-dev --export /tmp/wording.jsonl
+python -m competition.metric_twins.muse.predict /tmp/wording.jsonl /tmp/base-wording.jsonl
+python -m competition.metric_twins.effort.wording /tmp/mt-dev --predictions /tmp/base-wording.jsonl
+```
+
+For each trained model add `--adapter /path/to/checkpoint` to prediction and use a separate output file.

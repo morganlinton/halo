@@ -34,7 +34,7 @@ The [coding agent effort prototype](../effort/README.md) moves the same measurem
 
 ## Publication remains a separate decision
 
-The private repository records progress. Before publication, review third-party credits, team membership, licenses, secret scans, file sizes and any optional redacted session material. Confirm the direct public fork and App. Review the model and dataset cards, Space, demo, X draft and destination links. After approval, verify anonymous access and add the real links to the manifest. Read section 7 together before marking the submission for final review. Follow the [participant rules](../../AGENTS.md) and [competition terms](https://whitecircle.com/halo/competition/terms.md).
+The private repository records progress. Before publication, review third-party credits, team membership, licenses, secret scans, file sizes and any optional redacted session material. Confirm the direct public fork and App. Review the model and dataset cards, Space, demo, X draft and destination links. After approval, verify anonymous access and add the real links to the manifest. Read section 7 together before marking the submission for final review. Follow the [participant rules](../../../AGENTS.md) and [competition terms](https://whitecircle.com/halo/competition/terms.md).
 
 ## Release checks
 
