@@ -71,3 +71,7 @@ python -m competition.metric_twins.effort.replay "$D/dev" "$D/demo.html" "$R"/or
 ```
 
 To evaluate a new adapter in the Halo image on native Linux, run `bash competition/metric_twins/effort/evaluate.sh /tmp/fresh-eval --adapter /path/to/checkpoint`. Omit the adapter argument to evaluate the original model. The SQLite worker stops if the operating system cannot enforce its sandbox, as can happen under x86 emulation on an ARM Mac.
+
+## Practice counting the right thing
+
+Run `python -m competition.metric_twins.effort.keys /tmp/key-practice` to build a separate training supplement. It asks how many work items passed and how many build environments saw a pass. Two issues can pass in one environment. One issue can also pass in two environments. The catalog key identifies the work item in half the examples and the environment in the rest. A field description explains both IDs. The generator emits separate and paired conversations with the same answers. These examples were created after the first comparison and have no model scores yet.
