@@ -127,7 +127,7 @@ finetune:
   command: ""           # the training command you ran. Its seed goes in result.seed.
   dataset: ""           # where your FULL training dataset is, on HuggingFace
   dataset_code: "competition/metric_twins/spending.py"      # path of the code that generated it
-  generated_with: []    # models that generated the data, each as "<service>: <model>"
+  generated_with: ["Nebius Token Factory: zai-org/GLM-5.4"]    # models that generated the data, each as "<service>: <model>"
   eval_command: "python3 -m competition.metric_twins.muse.score /tmp/spending /tmp/score --split test"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
   eval_data: ""         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
@@ -174,7 +174,7 @@ writeup: ""         # address of your writeup on your HuggingFace Space or on Lo
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: ["competition/metric_twins/spending_v2/", "competition/metric_twins/muse/", "competition/metric_twins/results/base-probe.json", "competition/metric_twins/results/base-probe.jsonl", "competition/metric_twins/results/base-dev.json", "competition/metric_twins/results/base-dev.jsonl", "competition/metric_twins/results/hf-smoke/", "competition/metric_twins/results/harder-practice/", "competition/metric_twins/spending_v1/"]       # paths with logs, traces or profiles
+artifacts: ["competition/metric_twins/wording_pilot/", "competition/metric_twins/spending_v2/", "competition/metric_twins/muse/", "competition/metric_twins/results/base-probe.json", "competition/metric_twins/results/base-probe.jsonl", "competition/metric_twins/results/base-dev.json", "competition/metric_twins/results/base-dev.jsonl", "competition/metric_twins/results/hf-smoke/", "competition/metric_twins/results/harder-practice/", "competition/metric_twins/spending_v1/"]       # paths with logs, traces or profiles
 agents: [{name: "Codex", model: "GPT-6"}]          # coding agents used: - {name: "Claude Code", model: "..."}
 notes: "The headline records the first spending quiz. V2 points compare original Glimmer with all 12 adapters on a fresh quiz. Both experiments are in artifacts."           # free form: anything else the judges should know
 limitations: "The first experiment regressed. On the fresh v2 quiz the effect depended on training seed and layout. Both quizzes cover one spending distinction."     # free form: where it does not help, what it costs, what you did not test
