@@ -43,9 +43,9 @@ def compact(dev, predictions, report):
     }
 
 
-def replay(dev, folder, seed, exposures=("fixed", "rotate")):
+def replay(dev, folder, seed, exposures=("fixed", "rotate"), *, arms=None):
     out = folder / "scores"
-    reports(dev, folder, out, seed, exposures)
+    reports(dev, folder, out, seed, exposures, arms=arms)
     rows = {}
     for path in sorted(out.glob("*-score.json")):
         name = path.name.removesuffix("-score.json")

@@ -14,8 +14,18 @@ HERE = Path(__file__).resolve().parent
 BASE = "db5cca3f2f529557a50dc9c76d116469dfbbdb32"
 HOPPER = "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5"
 STUDY = os.environ.get("METRIC_TWINS_DESIGN", "paraphrase")
-EXPOSURES = {"paraphrase": ("repeat", "rephrase"), "layout": ("fixed", "rotate"), "columns": ("columns",)}[STUDY]
-SEALS = {"paraphrase": HERE, "layout": HERE.parent / "schema_practice", "columns": HERE.parent / "columns"}[STUDY]
+EXPOSURES = {
+    "paraphrase": ("repeat", "rephrase"),
+    "layout": ("fixed", "rotate"),
+    "columns": ("columns",),
+    "units": ("scope", "units"),
+}[STUDY]
+SEALS = {
+    "paraphrase": HERE,
+    "layout": HERE.parent / "schema_practice",
+    "columns": HERE.parent / "columns",
+    "units": HERE.parent / "units",
+}[STUDY]
 app = modal.App(f"metric-twins-{STUDY}-pilot")
 volume = modal.Volume.from_name(
     os.environ.get("METRIC_TWINS_VOLUME", f"metric-twins-{STUDY}-results"), create_if_missing=True, version=2
@@ -75,7 +85,7 @@ if modal.is_local():
     cpu=(2, 4),
     memory=(32768, 81920),
     volumes={"/results": volume},
-    timeout=(32 if STUDY == "columns" else 45) * 60,
+    timeout={"columns": 32, "units": 35}.get(STUDY, 45) * 60,
     startup_timeout=180,
     retries=0,
     max_containers=1,
@@ -94,6 +104,8 @@ def pilot(seed: int = 41):
     checkpoints = {}
     for exposure in EXPOSURES:
         for arm in ("vanilla", "paired"):
+            if STUDY == "units" and exposure == "units" and arm == "vanilla":
+                continue  # Same independent examples as scope-vanilla.
             name = f"{exposure}-{arm}-{seed}"
             run = Path("/tmp") / name
             saved = destination / name

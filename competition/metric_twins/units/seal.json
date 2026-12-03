@@ -1,0 +1,12 @@
+{
+  "training": {
+    "scope/paired.jsonl": "eb1185da0283c81ced6ad208ff71d0618cf363c4d780f002e723f4a28c3fad73",
+    "scope/vanilla.jsonl": "0b69638ef2bba09be4c818ceddc93828534c785eb19e5292226c91c6aa1a7f2b",
+    "units/paired.jsonl": "07a3dab9766c57afe2b4e489f6ff2a0417d358889d79a5d09e6b24427a1f5bdb",
+    "units/vanilla.jsonl": "b48a18a35b5e3fbac0640309804183d56ebdf9f88946cef4810b7995dd716d5a"
+  },
+  "dev": {
+    "quiz": "9dd7d82b99bbab3a368225ee98b01147e167f393183eea3d92d5193d585f5e1b",
+    "prompts": "842a730507ccded577e11b7eefff2a34379ae9bc162e953d0be1f93a31b3c56e"
+  }
+}
