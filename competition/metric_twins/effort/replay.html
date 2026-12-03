@@ -15,6 +15,14 @@
 #matrix p{margin:.4rem 0}#matrix h2{margin:0}
 #events{overflow:auto}select{max-width:100%}
 @media(max-width:680px){main,.tables,nav{display:block}article{margin-bottom:1rem}label{display:block}}
+#board{overflow:auto;scroll-padding-left:195px}
+#board:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #236ed5;outline-offset:2px}
+@media(max-width:680px){
+ #matrix{padding:10px}#matrix th:first-child{white-space:normal;min-width:76px;max-width:76px;overflow-wrap:anywhere}
+ #board{scroll-padding-left:90px}#matrix button{width:40px;height:44px}
+ #matrix h2,h2{min-height:0}select,button,summary{min-height:44px}
+ article{padding:14px}#totals{overflow:auto}
+}
 </style>
 <small>METRIC TWINS &nbsp; / &nbsp; <span id="split"></span></small>
 <h1>Teaching AI to measure AI</h1>
@@ -23,7 +31,7 @@
 <p>Compare the easy log alone with the official score across all four logs. Each numbered square is one pair. ✓ passed all four. ! looked right on the easy log and failed elsewhere. × already failed on the easy log. Select a square to inspect it.</p></section>
 <div id="examples"></div>
 <nav><label>Question pair<select id="pair"></select></label><label>Analyst<select id="model"></select></label><label>Agent log<select id="fixture"></select></label></nav>
-<p id="score" aria-live="polite"></p><p id="lesson"></p><main></main>
+<p id="score" tabindex="-1" aria-live="polite"></p><p id="lesson"></p><main></main>
 <details><summary>See the database description Glimmer received</summary><pre id="schema"></pre></details><details><summary>Inspect the underlying attempts</summary><p>Only the requested project is shown. A 1 means yes. Each row costs money, including failed attempts.</p><div id="events"></div></details>
 <details><summary>How did every analyst score?</summary><p>Each column counts pairs correct on all four logs.</p><div id="totals"></div></details>
 <footer>All logs are synthetic. Finch and Heron are fictional coding agents. Glimmer writes the SQL that measures their work. The reference answers were checked independently in Python. A pair earns a point only when both answers match on all four logs.</footer>
@@ -108,7 +116,9 @@ if(!dev){
   pair.value=review;model.value='base';fixture.value='simple';
  }
 }
-const board=add(el('matrix'),'table'),head=add(board,'tr');
+const scroller=add(el('matrix'),'div');scroller.id='board';scroller.tabIndex=0;
+scroller.setAttribute('role','region');scroller.setAttribute('aria-label','Pair scores. Scroll sideways for more questions.');
+const board=add(scroller,'table'),head=add(board,'tr');
 add(head,'th','Analyst');add(head,'th','Easy only');add(head,'th','All four');
 const columns=Array.from(pair.options);
 columns.forEach((opt,i)=>{add(head,'th',String(i+1)).title=opt.text});
@@ -125,7 +135,7 @@ for(const arm of model.options){
   b.dataset.arm=arm.value;b.dataset.pair=opt.value;
   b.title=arm.text+' · '+(i+1)+' · '+opt.text+' · '+(failed?(easyPass?'passed easy log, missed full check':'missed'):'passed');
   b.setAttribute('aria-label',b.title);
-  b.onclick=()=>{pair.value=opt.value;model.value=arm.value;fixture.value=failed||'mixed';draw();el('score').scrollIntoView({block:'center'})};
+  b.onclick=()=>{pair.value=opt.value;model.value=arm.value;fixture.value=failed||'mixed';draw();el('score').focus({preventScroll:true});el('score').scrollIntoView({block:'center'})};
  }
  easy.textContent=easyCount+'/'+columns.length;
  score.textContent=count+'/'+columns.length;

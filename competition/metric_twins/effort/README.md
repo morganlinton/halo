@@ -101,3 +101,7 @@ The offline explorer also accepts held-out predictions. Supply the generated qui
 ## Build the interactive evidence preview
 
 Run `python -m competition.metric_twins.effort.show /tmp/metric-twins-preview` from the repository root. Choose a fresh destination. Open `index.html` and toggle between attempts and tickets. Follow the link to inspect every pair, including examples that only looked correct on the easy log. The builder reads the recorded predictions, runs SQLite locally and checks each displayed total against the held-out report. The preview is a supporting exhibit for the participant’s writeup.
+
+## Check the staged files
+
+Run `python -m competition.metric_twins.effort.preflight /tmp/candidate` after staging with `--include-evaluation`. It checks the file inventory, hashes, cards, selected adapter, training inputs, sealed prompts and logical SQLite contents. It reports incomplete publication fields and exits with status 1 while those remain. A private draft should have outstanding fields. The check reads local files only. Verify public access, licensing, branch selection and the submission checklist separately.
