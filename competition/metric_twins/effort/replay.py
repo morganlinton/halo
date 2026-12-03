@@ -1,4 +1,4 @@
-"""Build an offline explorer from recorded development predictions."""
+"""Build an offline explorer from recorded workflow predictions."""
 
 import argparse
 import json
@@ -9,10 +9,10 @@ from .grade import load
 from .workflows import HERE, LAYOUTS, schema
 
 
-def build(root, files, output):
+def build(root, files, output, split="dev"):
     pairs = {}
     for path in files:
-        tasks, predictions = load(root, path)
+        tasks, predictions = load(root, path, split)
         for task in tasks:
             pair = pairs.setdefault(task["pair"], {})
             paths = [root / f for f in task["fixtures"]]
@@ -46,8 +46,9 @@ def build(root, files, output):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("dev", type=Path)
+    parser.add_argument("--split", choices=("dev", "test"), default="dev")
+    parser.add_argument("root", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("files", nargs="+", type=Path)
     args = parser.parse_args()
-    build(args.dev, args.files, args.output)
+    build(args.root, args.files, args.output, args.split)

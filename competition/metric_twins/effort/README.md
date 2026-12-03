@@ -86,3 +86,11 @@ Stage the selected weights and both original training formats outside the checko
 python -m competition.metric_twins.effort.stage /tmp/selected /tmp/mt-comparison/inputs /tmp/candidate
 (cd /tmp/candidate && sha256sum -c SHA256SUMS)
 ```
+
+## Assemble the contest materials
+
+Add `--include-evaluation` to the staging command to create a separate evaluation dataset. Its archive holds the reference SQL and databases. Only the prompt file goes to the analyst. The checksum list covers all three folders.
+
+The [reserved protocol](FINAL_PROTOCOL.md) distinguishes scoring a saved adapter from retraining. Inside the pinned image, `bash competition/metric_twins/effort/reproduce.sh /tmp/fresh-run` trains the ordinary seed 41 recipe and evaluates the original and fresh models. It opens the reserved split. Use the development commands above for experimentation. Fresh training can produce different results, as the [rehearsal](rehearsal/README.md) shows.
+
+The offline explorer also accepts held-out predictions. Supply the generated quiz folder, an HTML destination and complete prediction files to `effort.replay` with `--split test`. Select a square to inspect both questions. A missed square opens the first log that exposed an error. Switch logs to find cases where a wrong query happens to return the right answer.
