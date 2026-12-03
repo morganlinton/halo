@@ -13,13 +13,13 @@ from ..schema_practice.score import replay
 ARMS = ("scope-vanilla", "scope-paired", "units-paired")
 
 
-def decision(trials):
+def decision(trials, arms=ARMS):
     if set(trials) != set(SEEDS):
         raise ValueError("All scheduled seeds are required")
-    means = {arm: {k: mean(t[arm][k] for t in trials.values()) for k in trials[41][arm]} for arm in ("base", *ARMS)}
+    means = {arm: {k: mean(t[arm][k] for t in trials.values()) for k in trials[41][arm]} for arm in ("base", *arms)}
     base = means["base"]
     checks = {}
-    for arm in ARMS:
+    for arm in arms:
         m = means[arm]
         checks[arm] = {
             "pair_gain": m["pairs"] > base["pairs"],
@@ -30,31 +30,31 @@ def decision(trials):
             "fewer_wrong_results": m["wrong_result"] < base["wrong_result"],
             "single_accuracy_preserved": m["item"] + m["whole"] >= base["item"] + base["whole"],
         }
-    eligible = [arm for arm in ARMS if all(checks[arm].values())]
+    eligible = [arm for arm in arms if all(checks[arm].values())]
     selected = max(
-        eligible, key=lambda arm: (means[arm]["pairs"], means[arm]["valid"], arm == "scope-vanilla"), default=None
+        eligible, key=lambda arm: (means[arm]["pairs"], means[arm]["valid"], arm.endswith("-vanilla")), default=None
     )
     return {"seeds": trials, "means": means, "checks": checks, "advance_to_validation": selected}
 
 
-def compare(root):
+def compare(root, arms=ARMS, steps=22):
     trials = {}
     tokens = set()
     for seed in SEEDS:
         folder = root / f"seed-{seed}"
         scores = json.loads((folder / "comparison.json").read_text())
         logs = json.loads((folder / "training-counts.json").read_text())
-        names = {f"{arm}-{seed}" for arm in ARMS}
+        names = {f"{arm}-{seed}" for arm in arms}
         if set(logs) != names or set(scores) != names | {"base"}:
             raise ValueError("Incomplete study")
         for log in logs.values():
-            if log["steps"] != 22 or float(log["epoch"]) != 1:
+            if log["steps"] != steps or float(log["epoch"]) != 1:
                 raise ValueError("Incomplete training")
             tokens.add(log["training"]["num_unmasked_output_tokens_seen"])
         trials[seed] = {name.removesuffix(f"-{seed}"): measures(row) for name, row in scores.items()}
     if len(tokens) != 1 or min(tokens) <= 0:
         raise ValueError("Unequal supervised budgets")
-    return {"supervised_tokens": tokens.pop(), **decision(trials)}
+    return {"supervised_tokens": tokens.pop(), **decision(trials, arms)}
 
 
 if __name__ == "__main__":

@@ -1,5 +1,11 @@
 # Metric Twins competition plan
 
+## Proposed direction
+
+The [coding agent effort prototype](effort/README.md) moves the same measurement problem to software engineering. Its calculator works locally. No model has been trained on these examples. The earlier project below remains available as a fallback while the direction is decided.
+
+## Earlier experiment
+
 **Can Halo teach Glimmer to return the right sales number when the question or database changes?** A query can run perfectly and still give a business the wrong answer. Show how often training prevents that mistake, how often it introduces one, and whether pairing adds anything beyond ordinary training.
 
 ## Schedule
@@ -29,3 +35,7 @@
 ## Publication remains a separate decision
 
 The private repository records progress. Before publication, review third-party credits, team membership, licenses, secret scans, file sizes and any optional redacted session material. Confirm the direct public fork and App. Review the model and dataset cards, Space, demo, X draft and destination links. After approval, verify anonymous access and add the real links to the manifest. Read section 7 together before marking the submission for final review. Follow the [participant rules](../../AGENTS.md) and [competition terms](https://whitecircle.com/halo/competition/terms.md).
+
+## Release checks
+
+Run `git fetch halo competition` and then `python -m competition.metric_twins.release.check /path/to/staged-package` from the checkout. This reads the current template, verifies ancestry and staged checksums, checks referenced files and counts committed history bytes. It lists open fields. It cannot confirm anonymous access, permissions, or that the organizers recorded a push.

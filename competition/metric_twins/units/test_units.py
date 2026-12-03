@@ -6,6 +6,7 @@ from pathlib import Path
 from ..evaluate import reference
 from .prepare import HERE, cases
 from .score import ARMS, SEEDS, decision
+from .transfer import differences
 from .validation import generate, seal
 
 
@@ -72,3 +73,9 @@ class UnitTests(unittest.TestCase):
         for seed in SEEDS[:2]:
             trials[seed]["units-paired"].update(sku_ledger_pairs=10, quantity_book_pairs=2)
         self.assertEqual(decision(trials)["advance_to_validation"], "units-paired")
+
+    def test_case_resampling_keeps_four_wordings_together(self):
+        result = differences([1] * 24)
+        self.assertEqual(result["won"], 24)
+        self.assertEqual(result["scenario_bootstrap_95"], [0.25, 0.25])
+        self.assertEqual(differences([-4, 0, 4])["pair_rate_difference"], 0)
