@@ -26,3 +26,7 @@ python -m competition.metric_twins.effort.key_demo "$D/dev" "$D/report.json" "$D
 ```
 
 For a fresh training comparison on one H200 in the pinned Halo image, run `bash competition/metric_twins/effort/key_compare.sh /tmp/mt-keys`. This uses archived predictions for the previous adapters. To repeat their field-description check too, supply a second argument pointing to a directory containing the six earlier adapter folders named vanilla-41 through paired-43. The script checks their weight hashes. The actual job reloaded those six adapters and scored the predictions separately on a native Linux CPU.
+
+## Exploratory follow-up
+
+After seeing the first seed improve with field descriptions on the original wording, we specified a separate check. Append the identical descriptions to the alternate wording. Keep databases, adapters, decoding and reference answers unchanged. Count pairs that pass both phrasings with descriptions and compare with the original consistency score. Report gains and losses for every model. Keep the original comparison intact. This follow-up uses development data.

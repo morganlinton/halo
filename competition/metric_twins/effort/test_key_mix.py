@@ -3,6 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from .field_check import alternate
 from .grade import rows
 from .key_mix import HERE, build, cohorts, digest
 from .key_report import combine, verify, verify_prompts
@@ -17,7 +18,15 @@ class MatchedMix(unittest.TestCase):
             hashes = json.loads((HERE / "key_mix.json").read_text())["sha256"]
             for name in ("prompts.jsonl", "glossary.jsonl", "mix/ids.jsonl"):
                 self.assertEqual(digest(root / name), hashes[name])
-            verify_prompts(cohorts(root / "dev"))
+            groups = cohorts(root / "dev")
+            verify_prompts(groups)
+            glossary = {t["id"].split("/")[1]: t["schema"] for t in groups["glossary"]}
+            changed = alternate(root / "dev")
+            self.assertEqual(len(changed), 32)
+            for before, after in zip(
+                [t for t in groups["wording"] if t["id"].startswith("alternate/")], changed, strict=True
+            ):
+                self.assertEqual(after, dict(before, schema=glossary[before["id"].split("/")[1]]))
             prompts = rows(root / "prompts.jsonl")
             self.assertEqual(len({p["id"] for p in prompts}), 104)
             self.assertEqual(prompts[:32], rows(root / "dev/prompts.jsonl"))
