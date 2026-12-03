@@ -1,4 +1,4 @@
-# December 6 release
+# Metric Twins Competition Release
 
 Morgan Linton is the team lead. The entry is in Meta post-training (`ft-meta`). The release candidate is the reviewed-wording twin adapter from seed 41, the first scheduled training repeat. This decision was made after seeing the results. All three repeats and the regular-training controls stay in the entry.
 
@@ -7,7 +7,7 @@ Morgan Linton is the team lead. The entry is in Meta post-training (`ft-meta`). 
 | Freeze the claim and release candidate | Third quiz and training data match the frozen hashes. Both checkpoint files match the seed-41 artifact. | Codex |
 | Rehearse judging | A clean checkout reloads the candidate, scores both models on all SQL fixtures, and runs a separately scored general reasoning sample. | Codex |
 | Assemble private release | Model card, full training and evaluation data, static writeup, SQL demo and manifest agree with the score files. Open each artifact before public release. | Codex |
-| Release by December 6 | Morgan approves the public destinations and wording. Publish the model, dataset and Space, then verify anonymous access. Install the competition App on the direct public Halo fork. Add the actual links and approved X post to the manifest. Review section 7 with Morgan before setting final review and pushing the final branch. | Morgan approves; Codex verifies |
+| Target submission date (December 6) | Morgan approves the public destinations and wording. Publish the model, dataset and Space, then verify anonymous access. Install the competition App on the direct public Halo fork. Add the actual links and approved X post to the manifest. Review section 7 with Morgan before setting final review and pushing the final branch. | Morgan approves; Codex verifies |
 
 The [release rehearsal](rehearsal/results.json) reloaded the exact checkpoint on a fresh H200. All 96 SQL predictions reproduced. Both models scored 32/32 on the general check. The [scope audit](scope-audit.json) records exact item-twin matches and paired gains and losses. To regenerate it on CPU, run `python3 -m competition.metric_twins.release.scope_audit /tmp/metric-twins-run/frozen/quiz`.
 
@@ -22,6 +22,8 @@ The official cutoff is December 10 at 22:59 UTC. The public fork and public mode
 | [First spending quiz](../muse/results/base-score.json) | 21 | 15 |
 | [Second quiz](../spending_v2/results/base-score.json) | 21 | 2 |
 | [Third quiz](../wording_pilot/results/base-score.json) | 23 | 6 |
+
+Each quiz used different questions and table layouts with the same base model. On the first quiz, Glimmer got 11 of 12 whole-purchase questions right on one layout and 4 of 12 on the other. On the second, it missed all 12 questions that combined web and shop sales. Nine of those queries failed to run. On the third, it got all six questions phrased as “cross out every sale where nobody bought” the product right and missed all 18 phrased the other three ways. The quizzes changed both wording and layout, so the scores alone cannot tell us how much each contributed.
 
 The scope gap appeared on every quiz. On the third quiz, 17 of 18 wrong whole-purchase queries matched the item-only answer on all four fixtures. With the reviewed wording, whole-purchase accuracy rose from 6 to 8, 16 and 17 under paired training and to 9, 20 and 15 under regular training. The shipped candidate fixed three whole-purchase questions and lost one. All three fixes concerned whistles on one layout. The larger gains at seeds 42 and 43 spanned both layouts. These are repeated training runs on the same quiz.
 
