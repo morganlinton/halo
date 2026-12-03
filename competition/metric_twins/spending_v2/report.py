@@ -29,8 +29,12 @@ def changes(before, after):
 def summarize(corpus, directory):
     if hashes(corpus) != json.loads((HERE / "fingerprints.json").read_text()):
         raise ValueError("Corpus differs from the v2 seal")
+    score_grid(corpus, directory, STYLES, "sql", "variety")
+
+
+def score_grid(corpus, directory, conditions, axis, contrast):
     tasks = cohort(corpus, "test")
-    names = ["base", *(f"{style}-{arm}-{seed}" for seed in SEEDS for style in STYLES for arm in ARMS)]
+    names = ["base", *(f"{style}-{arm}-{seed}" for seed in SEEDS for style in conditions for arm in ARMS)]
     totals, solved = {}, {}
     for name in names:
         rows = [json.loads(s) for s in (directory / (name + ".jsonl")).read_text().splitlines()]
@@ -43,13 +47,13 @@ def summarize(corpus, directory):
     contrasts = {}
     for seed in SEEDS:
         contrasts[seed] = {}
-        for fixed in STYLES:
-            contrasts[seed][f"pairing_with_{fixed}_sql"] = changes(
+        for fixed in conditions:
+            contrasts[seed][f"pairing_with_{fixed}_{axis}"] = changes(
                 solved[f"{fixed}-vanilla-{seed}"], solved[f"{fixed}-paired-{seed}"]
             )
         for fixed in ARMS:
-            contrasts[seed][f"variety_with_{fixed}_training"] = changes(
-                solved[f"uniform-{fixed}-{seed}"], solved[f"varied-{fixed}-{seed}"]
+            contrasts[seed][f"{contrast}_with_{fixed}_training"] = changes(
+                solved[f"{conditions[0]}-{fixed}-{seed}"], solved[f"{conditions[1]}-{fixed}-{seed}"]
             )
     (directory / "comparison.json").write_text(json.dumps({"scores": totals, "contrasts": contrasts}, indent=2) + "\n")
 

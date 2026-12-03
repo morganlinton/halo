@@ -12,10 +12,9 @@ from ..generate import dump_rows
 from ..muse.prepare import render_training
 from ..questions import messages
 from ..spending import fingerprint, store_case
-from .pilot import build
+from .pilot import CONDITIONS, build
 
 HERE = Path(__file__).resolve().parent
-CONDITIONS = ("balanced_original", "balanced_new")
 LAYOUTS = {
     "charge_postings": (
         "CREATE TABLE tags(tag_no INTEGER PRIMARY KEY, receipt_no INTEGER, bought_on TEXT, item_name TEXT); "

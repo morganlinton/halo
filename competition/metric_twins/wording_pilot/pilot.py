@@ -17,6 +17,7 @@ from ..spending import fingerprint
 from ..spending_v2.data import HERE, SPLITS, WORDING, varied_sql
 
 PROMPT = Path(__file__).with_name("prompt.txt")
+CONDITIONS = ("balanced_original", "balanced_new")
 SCOPES = ("item_only", "whole_purchase")
 
 

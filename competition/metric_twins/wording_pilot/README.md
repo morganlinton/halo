@@ -29,3 +29,9 @@ Rebuild the experiment on CPU, then run the comparison in the pinned Halo image 
 python3 -m competition.metric_twins.wording_pilot.quiz /tmp/metric-twins-v2 /tmp/wording-experiment
 bash competition/metric_twins/spending_v2/run.sh /tmp/wording-experiment/inputs /tmp/wording-results /tmp/wording-scratch balanced_original balanced_new
 ```
+
+Score the saved predictions on CPU after the job finishes.
+
+```bash
+python3 -m competition.metric_twins.wording_pilot.report /tmp/wording-experiment/quiz /tmp/wording-results
+```
