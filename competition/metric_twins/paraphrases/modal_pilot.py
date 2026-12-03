@@ -68,7 +68,6 @@ if modal.is_local():
     gpu="H200",
     cpu=(2, 4),
     memory=(32768, 81920),
-    ephemeral_disk=204800,
     volumes={"/results": volume},
     timeout=45 * 60,
     startup_timeout=180,
