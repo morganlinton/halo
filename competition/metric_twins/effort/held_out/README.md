@@ -53,3 +53,9 @@ diff "$d/consistency.json" /tmp/consistency.json
 python -m competition.metric_twins.effort.workflows /tmp/held-out test
 python -m competition.metric_twins.effort.replay --split test /tmp/held-out /tmp/Metric-Twins.html "$d"/{base,vanilla-41,paired-41,vanilla-42,paired-42,vanilla-43,paired-43}.jsonl
 ```
+
+## Clean scoring replay
+
+A separate [verification job](verification.json) ran the manifest scoring command on one H200 using the evaluator and template from a fresh clone at `1c2415d1`. We supplied the original adapter locally. Each of the six files matched the corresponding archived predictions byte for byte. The job ran for 773 seconds including setup. The manifest rounds that time up to 13 minutes. This checks inference with the saved weights. The separate training rehearsal above measures variation from retraining.
+
+The entry adds its own evaluator. A bare upstream checkout lacks that command. The Halo library, training entry points, Glimmer recipe and chat templates match the pinned upstream revision. Use the entry checkout to score both original Glimmer and the adapter.
