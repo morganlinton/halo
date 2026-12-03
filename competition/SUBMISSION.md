@@ -8,6 +8,8 @@ How many issues passed tests on the first attempt? How many passed after retries
 
 Original Glimmer solved 4 of 16 development pairs. Ordinary training solved 14, 14 and 12. Training on the same answers in paired conversations solved 14, 16 and 8. Both methods improved on this quiz. We found no consistent advantage for pairing. The [evidence](metric_twins/effort/results/README.md) includes every run, a wording check and a replayable error analysis.
 
+Replacing repeated examples with identifier practice reduced consistency. Across both phrasings, ordinary training went from 36 to 32 correct pairs across three runs and paired training went from 34 to 24. In an exploratory check, adding field descriptions brought the earlier ordinary recipe to 44. The [full comparison](metric_twins/effort/key_results/README.md) records all seeds, losses and controls. We retain the earlier ordinary recipe for further verification.
+
 The [experiment instructions](metric_twins/effort/README.md) cover CPU replay and the full development comparison, `bash competition/metric_twins/effort/compare.sh /tmp/mt-comparison`. We reused Halo's Glimmer recipe and the SQLite evaluator from our earlier experiments. Hugging Face Jobs ran this comparison. Modal and Nebius supported the earlier experiments.
 
 The quiz uses fictional agents and a small number of database designs. It cannot tell engineers which real model to buy. Final evaluation, general regression checks, release reproduction, public links and the public fork branch are pending.

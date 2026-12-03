@@ -12,6 +12,8 @@ On the [development comparison](effort/results/README.md), original Glimmer solv
 
 In the weakest twin run, twelve wrong queries counted a shared outcome code where the analyst needed an issue ID. Changing the counted column fixed those twelve queries in a diagnostic replay. The next experiment asks whether Glimmer can learn that distinction on new logs.
 
+The [identifier experiment](effort/key_results/README.md) is complete. The earlier ordinary recipe leads. Keep seed 41 as planned. Before the final quiz, decide whether the evaluation supplies a field dictionary, define that dictionary consistently for all models and freeze the comparison. Verify that the package uses the actual selected weights.
+
 ## Dec 3 · Build a fair challenge
 
 - Construct practice examples where multiple issues share one outcome, one issue has several attempts and issue numbers repeat across projects. Vary which column identifies the issue. Sometimes the join key really is the right thing to count.

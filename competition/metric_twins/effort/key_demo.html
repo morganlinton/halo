@@ -11,7 +11,7 @@
 <section><b>Pick a square to inspect a question pair.</b> A check means both answers matched on every required database. A dash means at least one missed.
 <div class="scroll"><table id="grid"></table></div></section>
 <section id="detail" aria-live="polite"></section>
-<footer>Development results on synthetic logs. Each topic has four cases across two database layouts. The same cases recur across seeds. Field definitions were tested only with the original wording. The reserved quiz is separate.</footer>
+<footer>Development results on synthetic logs. Each topic has four cases across two database layouts. The same cases recur across seeds. The field-description check is exploratory. The reserved quiz is separate.</footer>
 <script>
 const data=/*DATA*/;
 const el=id=>document.getElementById(id),keys=Object.keys(data.questions).sort((a,b)=>a.split('-').pop().localeCompare(b.split('-').pop())||a.localeCompare(b));
@@ -22,7 +22,7 @@ function draw(){
  const table=el('grid'),metric=el('metric').value;table.replaceChildren();
  const h=add(table,'tr');add(h,'th','Training');for(const topic of ['Cost','Rates','Retries','Review'])add(h,'th',topic).colSpan=4;add(h,'th','/16');
  for(const name of data.names){
-  const row=add(table,'tr'),r=data.runs[name],hits=metric==='robust'?r.robust:r[metric].pairs;
+  const row=add(table,'tr'),r=data.runs[name],hits=['robust','defined'].includes(metric)?r[metric]:r[metric].pairs;
   add(row,'th',label(name));
   for(const k of keys){
    const ok=hits.includes(k),b=add(add(row,'td'),'button',ok?'✓':'–');
@@ -33,15 +33,16 @@ function draw(){
   add(row,'td',hits.length)
  }
  const d=el('detail');d.replaceChildren();add(d,'b',label(selected)+' · '+pair.replace('dev-','').replaceAll('-',' / '));
- for(const variant of (metric==='robust'?['original','alternate']:[metric])){
-  const r=data.runs[selected][variant],ok=r.pairs.includes(pair);
-  add(d,'p',variant+' · '+(ok?'Both answers correct':'Pair missed'));
+ for(const variant of (metric==='robust'?['original','alternate']:metric==='defined'?['glossary','defined_alternate']:[metric])){
+  const r=data.runs[selected][variant],ok=r.pairs.includes(pair),alt=variant.endsWith('alternate');
+  add(d,'p',variant.replace('_',' ')+' · '+(ok?'Both answers correct':'Pair missed'));
   const list=add(d,'ol');
-  data.questions[pair][variant==='alternate'?'alternate':'original'].forEach((q,i)=>{
-   const id=(variant==='original'?'':variant+'/')+pair+'-'+i;
+  data.questions[pair][alt?'alternate':'original'].forEach((q,i)=>{
+   const id=(variant==='original'?'':alt?'alternate/':'glossary/')+pair+'-'+i;
    add(list,'li',q+' — '+(r.misses[id]||'correct').replaceAll('_',' '))
   })
  }
 }
+if(data.runs.base.defined)el('metric').add(new Option('Both phrasings with field definitions','defined'));
 el('metric').onchange=draw;draw()
 </script></html>

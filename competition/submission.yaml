@@ -80,6 +80,90 @@ result:
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
   points:
+    - {"label": "Identifier study, vanilla-41, original", "baseline": 4, "value": 11}
+    - {"label": "Identifier study, vanilla-41, alternate", "baseline": 4, "value": 11}
+    - {"label": "Identifier study, vanilla-41, both", "baseline": 4, "value": 8}
+    - {"label": "Identifier study, vanilla-41, explicit cents /4", "baseline": 0, "value": 3}
+    - {"label": "Identifier study, vanilla-41, definitions original", "baseline": 3, "value": 14}
+    - {"label": "Identifier study, vanilla-41, definitions alternate", "baseline": 2, "value": 14}
+    - {"label": "Identifier study, vanilla-41, definitions both", "baseline": 1, "value": 12}
+    - {"label": "Identifier study, paired-41, original", "baseline": 4, "value": 9}
+    - {"label": "Identifier study, paired-41, alternate", "baseline": 4, "value": 9}
+    - {"label": "Identifier study, paired-41, both", "baseline": 4, "value": 8}
+    - {"label": "Identifier study, paired-41, explicit cents /4", "baseline": 0, "value": 2}
+    - {"label": "Identifier study, paired-41, definitions original", "baseline": 3, "value": 15}
+    - {"label": "Identifier study, paired-41, definitions alternate", "baseline": 2, "value": 15}
+    - {"label": "Identifier study, paired-41, definitions both", "baseline": 1, "value": 14}
+    - {"label": "Identifier study, vanilla-42, original", "baseline": 4, "value": 14}
+    - {"label": "Identifier study, vanilla-42, alternate", "baseline": 4, "value": 14}
+    - {"label": "Identifier study, vanilla-42, both", "baseline": 4, "value": 12}
+    - {"label": "Identifier study, vanilla-42, explicit cents /4", "baseline": 0, "value": 2}
+    - {"label": "Identifier study, vanilla-42, definitions original", "baseline": 3, "value": 14}
+    - {"label": "Identifier study, vanilla-42, definitions alternate", "baseline": 2, "value": 14}
+    - {"label": "Identifier study, vanilla-42, definitions both", "baseline": 1, "value": 12}
+    - {"label": "Identifier study, paired-42, original", "baseline": 4, "value": 12}
+    - {"label": "Identifier study, paired-42, alternate", "baseline": 4, "value": 12}
+    - {"label": "Identifier study, paired-42, both", "baseline": 4, "value": 10}
+    - {"label": "Identifier study, paired-42, explicit cents /4", "baseline": 0, "value": 4}
+    - {"label": "Identifier study, paired-42, definitions original", "baseline": 3, "value": 16}
+    - {"label": "Identifier study, paired-42, definitions alternate", "baseline": 2, "value": 16}
+    - {"label": "Identifier study, paired-42, definitions both", "baseline": 1, "value": 16}
+    - {"label": "Identifier study, vanilla-43, original", "baseline": 4, "value": 12}
+    - {"label": "Identifier study, vanilla-43, alternate", "baseline": 4, "value": 12}
+    - {"label": "Identifier study, vanilla-43, both", "baseline": 4, "value": 12}
+    - {"label": "Identifier study, vanilla-43, explicit cents /4", "baseline": 0, "value": 1}
+    - {"label": "Identifier study, vanilla-43, definitions original", "baseline": 3, "value": 12}
+    - {"label": "Identifier study, vanilla-43, definitions alternate", "baseline": 2, "value": 12}
+    - {"label": "Identifier study, vanilla-43, definitions both", "baseline": 1, "value": 12}
+    - {"label": "Identifier study, paired-43, original", "baseline": 4, "value": 7}
+    - {"label": "Identifier study, paired-43, alternate", "baseline": 4, "value": 7}
+    - {"label": "Identifier study, paired-43, both", "baseline": 4, "value": 6}
+    - {"label": "Identifier study, paired-43, explicit cents /4", "baseline": 0, "value": 1}
+    - {"label": "Identifier study, paired-43, definitions original", "baseline": 3, "value": 11}
+    - {"label": "Identifier study, paired-43, definitions alternate", "baseline": 2, "value": 11}
+    - {"label": "Identifier study, paired-43, definitions both", "baseline": 1, "value": 8}
+    - {"label": "Identifier study, old-vanilla-41, original", "baseline": 4, "value": 14}
+    - {"label": "Identifier study, old-vanilla-41, alternate", "baseline": 4, "value": 14}
+    - {"label": "Identifier study, old-vanilla-41, both", "baseline": 4, "value": 14}
+    - {"label": "Identifier study, old-vanilla-41, explicit cents /4", "baseline": 0, "value": 4}
+    - {"label": "Identifier study, old-vanilla-41, definitions original", "baseline": 3, "value": 16}
+    - {"label": "Identifier study, old-vanilla-41, definitions alternate", "baseline": 2, "value": 16}
+    - {"label": "Identifier study, old-vanilla-41, definitions both", "baseline": 1, "value": 16}
+    - {"label": "Identifier study, old-paired-41, original", "baseline": 4, "value": 14}
+    - {"label": "Identifier study, old-paired-41, alternate", "baseline": 4, "value": 14}
+    - {"label": "Identifier study, old-paired-41, both", "baseline": 4, "value": 12}
+    - {"label": "Identifier study, old-paired-41, explicit cents /4", "baseline": 0, "value": 2}
+    - {"label": "Identifier study, old-paired-41, definitions original", "baseline": 3, "value": 13}
+    - {"label": "Identifier study, old-paired-41, definitions alternate", "baseline": 2, "value": 13}
+    - {"label": "Identifier study, old-paired-41, definitions both", "baseline": 1, "value": 12}
+    - {"label": "Identifier study, old-vanilla-42, original", "baseline": 4, "value": 14}
+    - {"label": "Identifier study, old-vanilla-42, alternate", "baseline": 4, "value": 14}
+    - {"label": "Identifier study, old-vanilla-42, both", "baseline": 4, "value": 12}
+    - {"label": "Identifier study, old-vanilla-42, explicit cents /4", "baseline": 0, "value": 4}
+    - {"label": "Identifier study, old-vanilla-42, definitions original", "baseline": 3, "value": 16}
+    - {"label": "Identifier study, old-vanilla-42, definitions alternate", "baseline": 2, "value": 16}
+    - {"label": "Identifier study, old-vanilla-42, definitions both", "baseline": 1, "value": 16}
+    - {"label": "Identifier study, old-paired-42, original", "baseline": 4, "value": 16}
+    - {"label": "Identifier study, old-paired-42, alternate", "baseline": 4, "value": 16}
+    - {"label": "Identifier study, old-paired-42, both", "baseline": 4, "value": 16}
+    - {"label": "Identifier study, old-paired-42, explicit cents /4", "baseline": 0, "value": 4}
+    - {"label": "Identifier study, old-paired-42, definitions original", "baseline": 3, "value": 16}
+    - {"label": "Identifier study, old-paired-42, definitions alternate", "baseline": 2, "value": 16}
+    - {"label": "Identifier study, old-paired-42, definitions both", "baseline": 1, "value": 16}
+    - {"label": "Identifier study, old-vanilla-43, original", "baseline": 4, "value": 12}
+    - {"label": "Identifier study, old-vanilla-43, alternate", "baseline": 4, "value": 12}
+    - {"label": "Identifier study, old-vanilla-43, both", "baseline": 4, "value": 10}
+    - {"label": "Identifier study, old-vanilla-43, explicit cents /4", "baseline": 0, "value": 1}
+    - {"label": "Identifier study, old-vanilla-43, definitions original", "baseline": 3, "value": 12}
+    - {"label": "Identifier study, old-vanilla-43, definitions alternate", "baseline": 2, "value": 12}
+    - {"label": "Identifier study, old-vanilla-43, definitions both", "baseline": 1, "value": 12}
+    - {"label": "Identifier study, old-paired-43, original", "baseline": 4, "value": 8}
+    - {"label": "Identifier study, old-paired-43, alternate", "baseline": 4, "value": 8}
+    - {"label": "Identifier study, old-paired-43, both", "baseline": 4, "value": 6}
+    - {"label": "Identifier study, old-paired-43, explicit cents /4", "baseline": 0, "value": 1}
+    - {"label": "Identifier study, old-paired-43, definitions original", "baseline": 3, "value": 15}
+    - {"label": "Identifier study, old-paired-43, definitions alternate", "baseline": 2, "value": 15}
+    - {"label": "Identifier study, old-paired-43, definitions both", "baseline": 1, "value": 14}
     - {"label": "vanilla-41 original /16", "baseline": 4, "value": 14}
     - {"label": "vanilla-41 alternate /16", "baseline": 4, "value": 14}
     - {"label": "vanilla-41 both /16", "baseline": 4, "value": 14}
@@ -181,8 +265,8 @@ writeup: ""  # address of your writeup on your HuggingFace Space or on Lovable, 
                     # a "Platforms used" section.
 artifacts: ["competition/metric_twins/effort/", "competition/metric_twins/muse/"]  # paths with logs, traces or profiles
 agents: [{"name": "Codex", "model": "GPT-6"}]  # coding agents used: - {name: "Claude Code", model: "..."}
-notes: "Development draft. The headline, selected recipe, public links and clean reproduction check are pending. The earlier retail experiments and their manifest remain in private revision 982560ff. Modal and Nebius supported that earlier development. Hugging Face Jobs ran the coding workflow comparison."  # free form: anything else the judges should know
-limitations: "Synthetic logs, two development layouts and repeated wording. The alternate wording and explicit cents checks were designed after inspecting original development errors. No final quiz or general regression result yet for these adapters."  # free form: where it does not help, what it costs, what you did not test
+notes: "Development draft. Earlier ordinary training, seed 41, leads on development. The final headline, public links and clean reproduction check are pending. The earlier retail experiments and their manifest remain in private revision 982560ff. Modal and Nebius supported that earlier development. Hugging Face Jobs ran the coding workflow comparison."  # free form: anything else the judges should know
+limitations: "Synthetic logs, two development layouts and repeated wording. Alternate wording, explicit cents and field descriptions are exploratory development checks. No final quiz or general regression result yet for these adapters."  # free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.

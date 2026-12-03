@@ -30,3 +30,13 @@ For a fresh training comparison on one H200 in the pinned Halo image, run `bash 
 ## Exploratory follow-up
 
 After seeing the first seed improve with field descriptions on the original wording, we specified a separate check. Append the identical descriptions to the alternate wording. Keep databases, adapters, decoding and reference answers unchanged. Count pairs that pass both phrasings with descriptions and compare with the original consistency score. Report gains and losses for every model. Keep the original comparison intact. This follow-up uses development data.
+
+Replay the field check and add it to the interactive comparison using the same paths as above.
+
+```bash
+python -m competition.metric_twins.effort.field_check "$D/dev" --predictions "$R/fields" --report "$D/report.json" > "$D/fields.json"
+diff "$R/fields.json" "$D/fields.json"
+python -m competition.metric_twins.effort.key_demo "$D/dev" "$D/report.json" "$D/consistency.html" --fields "$D/fields.json"
+```
+
+To regenerate the follow-up predictions, export the prompts with `python -m competition.metric_twins.effort.field_check "$D/dev" --export "$D/fields.jsonl"`. Use the same Glimmer prediction command on each saved adapter and the original model, naming files as in the fields directory.
