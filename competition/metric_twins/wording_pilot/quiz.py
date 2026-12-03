@@ -62,6 +62,19 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def generate_quiz(quiz):
+    rng = random.Random("metric-twins/wording-quiz/2026-12-02")
+    tasks = []
+    for idx in range(SPLIT["test"][0]):
+        tasks.extend(
+            store_case(
+                quiz, "test", idx, rng, splits=SPLIT, wording_sets=STEMS, layout_specs=LAYOUTS, tag="wording-"
+            )
+        )
+    dump_rows(quiz / "test.jsonl", tasks)
+    return tasks
+
+
 def assemble(practice, out, snapshot):
     if out.exists():
         raise FileExistsError(out)
@@ -71,15 +84,7 @@ def assemble(practice, out, snapshot):
         root.mkdir()
         checks = build(practice, HERE / "reviewed.json", root / "training")
         quiz = root / "quiz"
-        rng = random.Random("metric-twins/wording-quiz/2026-12-02")
-        tasks = []
-        for idx in range(SPLIT["test"][0]):
-            tasks.extend(
-                store_case(
-                    quiz, "test", idx, rng, splits=SPLIT, wording_sets=STEMS, layout_specs=LAYOUTS, tag="wording-"
-                )
-            )
-        dump_rows(quiz / "test.jsonl", tasks)
+        tasks = generate_quiz(quiz)
         inputs = root / "inputs"
         inputs.mkdir()
         dump_rows(inputs / "quiz.jsonl", [{"id": t["id"], "messages": messages(t)} for t in tasks])
