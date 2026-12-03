@@ -8,7 +8,8 @@ from pathlib import Path
 
 from .evaluate import cohort, reference
 from .questions import messages
-from .spending import generate, verify
+from .spending import fingerprint, generate, verify
+from .wording_pilot.quiz_data import generate_quiz
 
 
 class SpendingTests(unittest.TestCase):
@@ -21,6 +22,25 @@ class SpendingTests(unittest.TestCase):
     @classmethod
     def tearDownClass(cls):
         cls.temp.cleanup()
+
+    def test_judging_quiz_seeds(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            hashes, products, starts = [], [], []
+            for idx, seed in enumerate((None, 104, 104, 105)):
+                root = Path(tmp) / str(idx)
+                tasks = generate_quiz(root, fresh_seed=seed)
+                self.assertEqual(len(tasks), 48)
+                self.assertEqual(len(list(root.rglob("*.sqlite"))), 96)
+                hashes.append(fingerprint(root, "test"))
+                products.append({row["contract"]["product"] for row in tasks})
+                starts.append({row["contract"]["start_inclusive"] for row in tasks})
+            self.assertEqual(
+                hashes[0], json.loads((Path(__file__).with_name("wording_pilot") / "seal.json").read_text())["test"]
+            )
+            self.assertEqual(hashes[1], hashes[2])
+            self.assertEqual(len(set(hashes)), 3)
+            self.assertTrue(products[0].isdisjoint(products[1]))
+            self.assertTrue(starts[0].isdisjoint(starts[1]))
 
     def test_partitions_and_chat_exposure(self):
         train, dev, test = [cohort(self.root, name) for name in ("train", "dev", "test")]

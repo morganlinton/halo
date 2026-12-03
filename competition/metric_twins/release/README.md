@@ -27,7 +27,7 @@ The scope gap appeared on every quiz. On the third quiz, 17 of 18 wrong whole-pu
 
 ## Rebuild and score
 
-From the root of a clean checkout in the pinned Halo Hopper image on one H200, train the candidate and score base plus adapter with one command. Use an output directory that does not yet exist.
+From the root of a clean checkout in the pinned Halo Hopper image on one H200, train the candidate and score base plus adapter with one command. The script creates and prints a temporary output directory by default. Pass a new path to choose the output location.
 
 ```bash
 bash competition/metric_twins/release/reproduce.sh /tmp/metric-twins-run
@@ -38,6 +38,8 @@ For a downloaded adapter, use the following command. The optional ARC-Easy check
 ```bash
 python3 -m competition.metric_twins.release.evaluate /tmp/metric-twins-eval --adapter /path/to/adapter --with-arc
 ```
+
+For a new quiz, append `--fresh-seed 104` to the evaluation command and choose a new output path. Each integer generates 24 pairs with new receipt contents, dates and products using the same two layouts and four question patterns. The generator checks every reference against the source records. The evaluator records the seed and quiz hashes in `cohort.json`. Use `--seed` separately to control the inference seed for both models. The published scores in this packet refer to the frozen quiz.
 
 ## Stage files for publication
 

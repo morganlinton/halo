@@ -1,4 +1,4 @@
-"""Run base Glimmer and a LoRA adapter on the frozen quiz, with an optional ARC-Easy check."""
+"""Run base Glimmer and a LoRA adapter on a spending quiz, with an optional ARC-Easy check."""
 
 import argparse
 import hashlib
@@ -14,7 +14,8 @@ from ..evaluate import score
 from ..generate import dump_rows
 from ..questions import messages
 from ..spending import fingerprint
-from ..wording_pilot.quiz import HERE, generate_quiz, sha
+from ..wording_pilot.quiz import HERE, sha
+from ..wording_pilot.quiz_data import generate_quiz
 
 ARC_REVISION = "210d026faf9955653af8916fad021475a3f00453"
 
@@ -36,16 +37,19 @@ def science_questions():
     return prompts, answers
 
 
-def evaluate(output, adapter, with_arc):
+def evaluate(output, adapter, with_arc, fresh_seed, inference_seed):
     output.mkdir(parents=True, exist_ok=False)
     root = output / "quiz"
-    tasks = generate_quiz(root)
+    tasks = generate_quiz(root, fresh_seed=fresh_seed)
     seal = json.loads((HERE / "seal.json").read_text())
     prompts = [{"id": t["id"], "messages": messages(t)} for t in tasks]
     prompt_path = output / "prompts.jsonl"
     dump_rows(prompt_path, prompts)
-    if fingerprint(root, "test") != seal["test"] or sha(prompt_path) != seal["prompts"]:
+    cohort = {"test": fingerprint(root, "test"), "prompts": sha(prompt_path)}
+    if fresh_seed is None and any(cohort[key] != seal[key] for key in cohort):
         raise ValueError("Quiz or inference prompts differ from the frozen experiment")
+    cohort.update(fresh_seed=fresh_seed, inference_seed=inference_seed, sql_questions=len(tasks))
+    (output / "cohort.json").write_text(json.dumps(cohort, indent=2) + "\n")
     answers = {}
     if with_arc:
         extra, answers = science_questions()
@@ -58,6 +62,8 @@ def evaluate(output, adapter, with_arc):
             "competition.metric_twins.muse.predict",
             str(prompt_path),
             str(output / f"{arm}.jsonl"),
+            "--seed",
+            str(inference_seed),
         ]
         if arm == "adapter":
             cmd.extend(["--adapter", adapter])
@@ -84,5 +90,7 @@ if __name__ == "__main__":
     parser.add_argument("output", type=Path)
     parser.add_argument("--adapter", required=True, help="Local PEFT directory or Hugging Face adapter repository")
     parser.add_argument("--with-arc", action="store_true")
+    parser.add_argument("--fresh-seed", type=int, help="Generate new receipts, products and dates")
+    parser.add_argument("--seed", type=int, default=41, help="Inference seed for both models")
     args = parser.parse_args()
-    evaluate(args.output, args.adapter, args.with_arc)
+    evaluate(args.output, args.adapter, args.with_arc, args.fresh_seed, args.seed)
