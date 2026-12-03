@@ -63,4 +63,9 @@ CLARIFICATIONS = {
 
 
 def messages(task):
-    return [{"role": "user", "content": SYSTEM + "\n\n" + task["schema"] + "\n\n" + task["question"]}]
+    return [
+        {
+            "role": "user",
+            "content": task.get("instruction", SYSTEM) + "\n\n" + task["schema"] + "\n\n" + task["question"],
+        }
+    ]
