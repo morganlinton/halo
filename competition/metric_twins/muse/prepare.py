@@ -16,13 +16,11 @@ from .predict import MODEL, REVISION, TEMPLATE
 DEFAULT = {"role": "system", "content": "You are a helpful AI assistant.\nKnowledge cutoff: 2026-01-04."}
 
 
-def prepare(corpus, out, snapshot, *, training=None, expected=None):
+def render_training(training, out, snapshot, expected):
     out.mkdir(exist_ok=True, parents=True)
     tokenizer = AutoTokenizer.from_pretrained(snapshot or MODEL, revision=REVISION)
     tokenizer.chat_template = TEMPLATE.read_text()
     span_header = "<|start|>assistant to=user<|message|>"
-    training = training or corpus
-    expected = expected or json.loads((Path(__file__).parents[1] / "spending_v1/fingerprints.json").read_text())
     stats, targets = {}, {}
     for arm in ("vanilla", "paired"):
         source = training / (arm + ".jsonl")
@@ -49,6 +47,13 @@ def prepare(corpus, out, snapshot, *, training=None, expected=None):
     assert targets["vanilla"] == targets["paired"]
     assert max(v["longest"] for v in stats.values()) <= 1024
     assert abs(stats["paired"]["tokens"] / stats["vanilla"]["tokens"] - 1) < 0.02
+    return stats
+
+
+def prepare(corpus, out, snapshot, *, training=None, expected=None):
+    training = training or corpus
+    expected = expected or json.loads((Path(__file__).parents[1] / "spending_v1/fingerprints.json").read_text())
+    stats = render_training(training, out, snapshot, expected)
     for split, limit, name in (("dev", 2, "dev"), ("test", 48, "quiz")):
         rows = [json.loads(line) for line in (corpus / (split + ".jsonl")).read_text().splitlines()][:limit]
         assert len(rows) == limit

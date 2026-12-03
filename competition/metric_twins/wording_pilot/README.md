@@ -16,3 +16,16 @@ The second command reads only training records and their fixtures. It exports 72
 In the first January 2070 practice case, covers account for $566.86 on the mixed receipts. The full value of those receipts is $827.28. On the coincidence fixture both answers are $3.10.
 
 This pilot prepares data for a new experiment. The Glimmer scores from the earlier comparisons used the original practice sets. A new, independently worded quiz and a matched Glimmer training comparison are still needed to measure the effect.
+
+## Frozen Glimmer comparison
+
+The December 2 follow-up compares original and reviewed wording under both regular and twin training, with a fresh adapter per group and seed (41, 42, 43). All four groups train on the same 144 questions in meaning and the same SQL targets. Each takes eight updates. Each model answers individual questions using the same prompt, greedy decoding and a 256-token limit.
+
+The new quiz crosses two unseen database layouts with four independently written question families, with three pairs per combination. It uses new products and months. Each of the 24 pairs has four fixtures. The primary score counts pairs where both answers pass on all four fixtures. Compare twins with regular training within each wording group at every seed. Compare reviewed with original wording within each training method. Report both spending scopes separately, including whole purchases at seed 43. Score the untrained model once on the same quiz.
+
+Rebuild the experiment on CPU, then run the comparison in the pinned Halo image on one H200. The GPU runner verifies the rendered inputs, trains all twelve adapters before quiz inference and saves each set of predictions. Use absolute paths to new output and scratch directories.
+
+```bash
+python3 -m competition.metric_twins.wording_pilot.quiz /tmp/metric-twins-v2 /tmp/wording-experiment
+bash competition/metric_twins/spending_v2/run.sh /tmp/wording-experiment/inputs /tmp/wording-results /tmp/wording-scratch balanced_original balanced_new
+```
