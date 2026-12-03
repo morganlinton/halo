@@ -15,3 +15,15 @@ The candidate is the original ordinary adapter from seed 41. Ordinary training l
 - Preserve predictions and errors. Reject incomplete files. Resume only missing work after infrastructure failure with identical inputs and settings. If a scoring defect appears, preserve and disclose the original result and label any corrected analysis separately.
 
 The observations share schemas, templates and fixtures. Give raw counts and descriptive differences. Avoid treating repeated seeds as independent questions. This experiment tests familiar metric distinctions in new layouts and words. It does not measure confidence calibration or the performance of real coding agents.
+
+## Commands
+
+Run from the repository root in the pinned Halo image. Each inference command requires a fresh output directory and opens the reserved evaluation. Keep these commands out of development tests. The full comparison expects six adapter directories named `vanilla-41` through `vanilla-43` and `paired-41` through `paired-43`. It verifies the original files before prediction. The single-model commands accept a fresh reproduction. Repeat with the indicated inference seeds for the organizer check.
+
+```bash
+python -m competition.metric_twins.effort.reserved /tmp/full --comparison /tmp/adapters
+python -m competition.metric_twins.effort.reserved /tmp/base --base --seed 41
+python -m competition.metric_twins.effort.reserved /tmp/model --adapter /tmp/selected --seed 41
+```
+
+Replay all saved predictions on CPU with `python -m competition.metric_twins.effort.comparison /tmp/full /tmp/full --split test`. The grader verifies the sealed task and fixture hash, the independently recorded prompt order and complete IDs. The same arithmetic can be tested on development predictions with `--split dev`.

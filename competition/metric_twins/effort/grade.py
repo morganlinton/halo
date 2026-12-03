@@ -1,4 +1,4 @@
-"""Replay complete development predictions using isolated SQLite workers."""
+"""Replay complete workflow predictions using isolated SQLite workers."""
 
 import argparse
 import hashlib
@@ -16,15 +16,18 @@ def rows(path):
     return list(map(json.loads, path.read_text().splitlines()))
 
 
-def load(root, path):
-    if fingerprint(root, "dev") != json.loads((HERE / "seal.json").read_text())["dev"]:
-        raise ValueError("Development data changed")
-    tasks = rows(root / "dev.jsonl")
+def load(root, path, split="dev"):
+    if split not in ("dev", "test"):
+        raise ValueError("Unknown evaluation split")
+    if fingerprint(root, split) != json.loads((HERE / "seal.json").read_text())[split]:
+        raise ValueError("Frozen workflow data changed")
+    tasks = rows(root / f"{split}.jsonl")
     predictions = rows(path)
     prompts = root / "prompts.jsonl"
-    expected = dict(line.split()[::-1] for line in (HERE / "inputs.sha256").read_text().splitlines())
+    hashes = HERE / ("inputs.sha256" if split == "dev" else "reserved.sha256")
+    expected = dict(line.split()[::-1] for line in hashes.read_text().splitlines())
     if hashlib.sha256(prompts.read_bytes()).hexdigest() != expected["prompts.jsonl"]:
-        raise ValueError("Changed development prompts")
+        raise ValueError("Changed evaluation prompts")
     ids = [t["id"] for t in rows(prompts)]
     if set(ids) != {t["id"] for t in tasks}:
         raise ValueError("Prompt IDs differ from tasks")
@@ -33,8 +36,8 @@ def load(root, path):
     return tasks, {r["id"]: r["output"] for r in predictions}
 
 
-def grade(root, path):
-    tasks, predictions = load(root, path)
+def grade(root, path, split="dev"):
+    tasks, predictions = load(root, path, split)
     result = score(root, tasks, predictions)
     for key in ("topic", "schema_family"):
         groups = defaultdict(lambda: defaultdict(list))
@@ -46,7 +49,8 @@ def grade(root, path):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("dev", type=Path)
+    parser.add_argument("root", type=Path)
     parser.add_argument("predictions", type=Path)
+    parser.add_argument("--split", choices=("dev", "test"), default="dev")
     args = parser.parse_args()
-    sys.stdout.write(json.dumps(grade(args.dev, args.predictions), indent=2) + "\n")
+    sys.stdout.write(json.dumps(grade(args.root, args.predictions, args.split), indent=2) + "\n")
