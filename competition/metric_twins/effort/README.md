@@ -75,3 +75,14 @@ To evaluate a new adapter in the Halo image on native Linux, run `bash competiti
 ## Practice counting the right thing
 
 Run `python -m competition.metric_twins.effort.keys /tmp/key-practice` to build a separate training supplement. It asks how many work items passed and how many build environments saw a pass. Two issues can pass in one environment. One issue can also pass in two environments. The catalog key identifies the work item in half the examples and the environment in the rest. A field description explains both IDs. The generator emits separate and paired conversations with the same answers. These examples were created after the first comparison and have no model scores yet.
+
+## Check separation and stage the candidate
+
+Run `python -m competition.metric_twins.effort.overlap` to reproduce the [template comparison](overlap.json). It compares the original generator's schema declarations, sentence frames, metric phrases and full questions without running a model. It replaces repository names with a common word, folds case and ignores punctuation. No normalized item matches across splits. The closest training and reserved question share about 17% of the distinct adjacent word pairs in their union. The 80% flag is a diagnostic. Similar meanings and SQL operations recur by design. This check covers the selected training corpus and original question forms. It cannot rule out semantic similarity.
+
+Stage the selected weights and both original training formats outside the checkout. Supply the adapter directory with the pinned base model's LICENSE, and the inputs directory produced by `effort.prepare`. The command checks every training file and adapter hash, includes only named files and refuses to overwrite an existing package. Review the draft cards before publication. Evaluation data and the writeup are separate.
+
+```bash
+python -m competition.metric_twins.effort.stage /tmp/selected /tmp/mt-comparison/inputs /tmp/candidate
+(cd /tmp/candidate && sha256sum -c SHA256SUMS)
+```

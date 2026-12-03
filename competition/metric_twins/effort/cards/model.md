@@ -1,0 +1,21 @@
+---
+base_model: meta-models/Muse-Glimmer-30B
+library_name: peft
+license: apache-2.0
+language: [en]
+tags: [sql, lora]
+---
+
+# Metric Twins · Coding workflow analyst
+
+Private candidate for the White Circle Halo Competition, Meta post-training track.
+
+Given a SQLite schema and a question about coding agents, this adapter writes a query. For example, counting issues that passed on the first try and counting issues that eventually passed require different filters. The caller supplies the schema and runs the query separately.
+
+Use PEFT with Muse Glimmer 30B at revision `1297fd7dfeac4598948a5d15886968435c81c2b7`. The adapter requires the base weights. The competition repository's `competition/metric_twins/muse/predict.py` applies the pinned chat template and greedy decoding.
+
+Halo trained this rank-64 LoRA adapter for one epoch on 192 single-question conversations, with seed 41. We chose ordinary training by consistency across development phrasings and used the first scheduled seed. Pairing questions in one conversation gave mixed results across seeds.
+
+On the original 16 development pairs, base Glimmer solved four and this adapter solved fourteen. Both answers had to match on all four logs. We used development results to select the method. Independent evaluation is pending.
+
+The logs are synthetic. This exercise cannot rank real coding tools. A valid query can silently count the wrong identifier or omit failed attempts. Inspect the metric definition and execute generated SQL only in an isolated read-only environment with resource limits.
