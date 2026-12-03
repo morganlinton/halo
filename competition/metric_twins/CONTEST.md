@@ -6,6 +6,8 @@ Can an AI analyst measure coding-agent workflows accurately? An engineer decidin
 
 We use Halo to post-train Muse Glimmer 30B for the Meta track. Glimmer sees a question and a database schema. It writes SQL. SQLite runs that query on four versions of a synthetic agent log. A pair earns one point only if both queries return the right numbers on every version.
 
+The [repeated execution test](effort/decisions/results/README.md) found no average advantage for twins. The [next study](effort/decisions/NEXT.md) asks when a recommendation should change.
+
 ## Held-out result
 
 The [frozen comparison](effort/held_out/README.md) is complete. The preselected ordinary adapter improved from the base model’s 4/24 to 14/24. Twins gained four, zero and two pairs over ordinary training across matched seeds. All gains involved pass rates. Development ranked the methods differently. Keep the original candidate and use a new independent evaluation for any future selection.

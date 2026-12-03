@@ -203,6 +203,15 @@ result:
     - {"label": "paired-43 alternate /16", "baseline": 4, "value": 8}
     - {"label": "paired-43 both /16", "baseline": 4, "value": 6}
     - {"label": "paired-43 explicit cents /4", "baseline": 0, "value": 1}
+    - {"label": "Repeated-execution transfer, robust /6, vanilla-41", "baseline": 2, "value": 3}
+    - {"label": "Repeated-execution transfer, robust /6, paired-41", "baseline": 2, "value": 2}
+    - {"label": "Repeated-execution transfer, robust /6, shuffled-41", "baseline": 2, "value": 1}
+    - {"label": "Repeated-execution transfer, robust /6, vanilla-42", "baseline": 2, "value": 0}
+    - {"label": "Repeated-execution transfer, robust /6, paired-42", "baseline": 2, "value": 2}
+    - {"label": "Repeated-execution transfer, robust /6, shuffled-42", "baseline": 2, "value": 2}
+    - {"label": "Repeated-execution transfer, robust /6, vanilla-43", "baseline": 2, "value": 3}
+    - {"label": "Repeated-execution transfer, robust /6, paired-43", "baseline": 2, "value": 2}
+    - {"label": "Repeated-execution transfer, robust /6, shuffled-43", "baseline": 2, "value": 3}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -272,7 +281,7 @@ final_review: false
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
 trajectories: []
-builds_on: ["Nebius Token Factory, zai-org/GLM-5.4 (earlier wording pilot only)", "https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453", "https://huggingface.co/meta-models/Muse-Glimmer-30B/tree/1297fd7dfeac4598948a5d15886968435c81c2b7", "examples/sft/muse_glimmer/muse-glimmer-30b-ultrachat-lora.yaml", "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554", "examples/sft/qwen3/qwen3-4b-ultrachat-lora.yaml"]  # anyone else's published work you reused. You only get credit for what you add on top.
+builds_on: ["METR public evaluation logs, descriptive context only, https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2", "Nebius Token Factory, zai-org/GLM-5.4 (earlier wording pilot only)", "https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453", "https://huggingface.co/meta-models/Muse-Glimmer-30B/tree/1297fd7dfeac4598948a5d15886968435c81c2b7", "examples/sft/muse_glimmer/muse-glimmer-30b-ultrachat-lora.yaml", "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554", "examples/sft/qwen3/qwen3-4b-ultrachat-lora.yaml"]  # anyone else's published work you reused. You only get credit for what you add on top.
 writeup: ""  # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to

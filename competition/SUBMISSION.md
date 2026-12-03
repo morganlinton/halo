@@ -8,6 +8,8 @@ How many coding tickets passed tests? How many did reviewers approve? Glimmer ca
 
 **Does pairing help?** We trained on the same answers in separate or paired conversations. Ordinary training led on [development](metric_twins/effort/results/README.md), so we fixed its first seed as the candidate. On unseen layouts and wording, ordinary training solved 14, 18 and 18 pairs. Twins solved 18, 18 and 20. All additional wins involved pass rates. The [walkthrough](metric_twins/effort/WALKTHROUGH.md) shows a win and a remaining cost error.
 
+On [repeated executions](metric_twins/effort/decisions/results/README.md), twins, shuffled pairs and ordinary training tied on average with original Glimmer.
+
 **Limits.** The fictional logs share metric concepts. [Identifier practice](metric_twins/effort/key_results/README.md) reduced development consistency. [Fresh training](metric_twins/effort/rehearsal/README.md) with the same seed solved 11 development pairs versus 14 for the saved adapter. All models in that check scored 32 of 32 on ARC-Easy.
 
 **Reproduce.** For the saved result, run `python -m competition.metric_twins.effort.reserved /tmp/mt-eval --adapter /path/to/checkpoint --seed 41`. Replace the adapter option and path with `--base` for original Glimmer. Fresh training uses `bash competition/metric_twins/effort/reproduce.sh /tmp/mt-reproduce`. Use fresh directories in the pinned Halo image.
