@@ -4,7 +4,9 @@ import unittest
 from pathlib import Path
 
 from .grade import rows
-from .key_mix import HERE, build, digest
+from .key_mix import HERE, build, cohorts, digest
+from .key_report import combine, verify, verify_prompts
+from .report import ARMS
 
 
 class MatchedMix(unittest.TestCase):
@@ -15,6 +17,7 @@ class MatchedMix(unittest.TestCase):
             hashes = json.loads((HERE / "key_mix.json").read_text())["sha256"]
             for name in ("prompts.jsonl", "glossary.jsonl", "mix/ids.jsonl"):
                 self.assertEqual(digest(root / name), hashes[name])
+            verify_prompts(cohorts(root / "dev"))
             prompts = rows(root / "prompts.jsonl")
             self.assertEqual(len({p["id"] for p in prompts}), 104)
             self.assertEqual(prompts[:32], rows(root / "dev/prompts.jsonl"))
@@ -30,3 +33,18 @@ class MatchedMix(unittest.TestCase):
             self.assertEqual(len(turns("vanilla")), 192)
             self.assertEqual(turns("vanilla"), turns("paired"))
             self.assertFalse((root / "test").exists())
+
+    def test_reject_incomplete_or_shuffled(self):
+        tasks = [{"id": "a"}, {"id": "b"}]
+        predictions = [dict(t, output="SELECT 1") for t in tasks]
+        self.assertEqual(len(verify(tasks, predictions)), 2)
+        for invalid in (predictions[:1], predictions[::-1], predictions * 2):
+            with self.assertRaises(ValueError):
+                verify(tasks, invalid)
+
+    def test_consistency_requires_same_pairs(self):
+        runs = {prefix + arm: {"robust": ["a", "b"]} for arm in ARMS[1:] for prefix in ("", "old-")}
+        runs["paired-43"] = {"robust": ["b", "c"]}
+        report = combine(runs)
+        self.assertEqual(report["aggregate"]["paired"]["all_seeds"], ["b"])
+        self.assertEqual(report["changes"]["paired-43"], {"gained": ["c"], "lost": ["a"]})

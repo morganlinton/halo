@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metric Twins · Does the answer hold up?</title>
+<style>
+*{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:4vw;background:#f6f7f3;color:#192a37;font:16px/1.5 system-ui}h1{font:clamp(32px,5vw,58px)/1.1 Georgia;margin:12px 0}small{letter-spacing:.1em;color:#006b61;font-weight:700}section{background:white;border:1px solid #d1dbd5;border-radius:12px;padding:18px;margin:18px 0}select{padding:9px;font:inherit;max-width:100%}.scroll{overflow:auto}table{width:100%;border-spacing:3px;font-variant-numeric:tabular-nums}th{text-align:left;white-space:nowrap;font-size:14px}td{text-align:center}button{min-width:30px;width:100%;padding:7px 2px;border:1px solid transparent;border-radius:4px;cursor:pointer;font-weight:bold}button:hover,button:focus{outline:2px solid #263542}.pass{background:#b2ebdc;color:#004c47}.miss{background:#f3dfd6;color:#792f25}.chosen{border:2px solid #182335}#detail{border-left:5px solid #147264}li{margin-bottom:8px}footer{font-size:14px;color:#455961}
+</style>
+<small>METRIC TWINS / TEACHING AI TO MEASURE AI</small>
+<h1>Does the answer hold up?</h1>
+<p>We replaced 12 repeated practice pairs with questions about which ID to count. Compare the earlier training mix with the new one. Each numbered run starts training with a different random seed.</p>
+<label>Score <select id="metric"><option value="robust">Both phrasings correct</option><option value="original">Original wording</option><option value="alternate">Alternate wording</option><option value="glossary">Original wording with field definitions</option></select></label>
+<section><b>Pick a square to inspect a question pair.</b> A check means both answers matched on every required database. A dash means at least one missed.
+<div class="scroll"><table id="grid"></table></div></section>
+<section id="detail" aria-live="polite"></section>
+<footer>Development results on synthetic logs. Each topic has four cases across two database layouts. The same cases recur across seeds. Field definitions were tested only with the original wording. The reserved quiz is separate.</footer>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id),keys=Object.keys(data.questions).sort((a,b)=>a.split('-').pop().localeCompare(b.split('-').pop())||a.localeCompare(b));
+let selected='base',pair=keys[0];
+function add(p,tag,text){const n=document.createElement(tag);n.textContent=text??'';p.append(n);return n}
+function label(n){return n==='base'?'Original Glimmer':(n.startsWith('old-')?'Earlier · ':'New · ')+n.replace('old-','').replace('vanilla-','regular ').replace('paired-','twins ')}
+function draw(){
+ const table=el('grid'),metric=el('metric').value;table.replaceChildren();
+ const h=add(table,'tr');add(h,'th','Training');for(const topic of ['Cost','Rates','Retries','Review'])add(h,'th',topic).colSpan=4;add(h,'th','/16');
+ for(const name of data.names){
+  const row=add(table,'tr'),r=data.runs[name],hits=metric==='robust'?r.robust:r[metric].pairs;
+  add(row,'th',label(name));
+  for(const k of keys){
+   const ok=hits.includes(k),b=add(add(row,'td'),'button',ok?'✓':'–');
+   b.className=(ok?'pass':'miss')+(name===selected&&pair===k?' chosen':'');
+   b.title=label(name)+' / '+k+' / '+(ok?'correct':'missed');b.setAttribute('aria-label',b.title);
+   b.onclick=()=>{selected=name;pair=k;draw();table.querySelector('.chosen').focus({preventScroll:true})}
+  }
+  add(row,'td',hits.length)
+ }
+ const d=el('detail');d.replaceChildren();add(d,'b',label(selected)+' · '+pair.replace('dev-','').replaceAll('-',' / '));
+ for(const variant of (metric==='robust'?['original','alternate']:[metric])){
+  const r=data.runs[selected][variant],ok=r.pairs.includes(pair);
+  add(d,'p',variant+' · '+(ok?'Both answers correct':'Pair missed'));
+  const list=add(d,'ol');
+  data.questions[pair][variant==='alternate'?'alternate':'original'].forEach((q,i)=>{
+   const id=(variant==='original'?'':variant+'/')+pair+'-'+i;
+   add(list,'li',q+' — '+(r.misses[id]||'correct').replaceAll('_',' '))
+  })
+ }
+}
+el('metric').onchange=draw;draw()
+</script></html>

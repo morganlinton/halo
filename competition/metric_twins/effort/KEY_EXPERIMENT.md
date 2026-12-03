@@ -11,3 +11,18 @@ Rerun original Glimmer. Use archived predictions for the earlier six adapters on
 ## Inputs
 
 From the repository root run `python -m competition.metric_twins.effort.key_mix /tmp/key-run` with the pinned Glimmer tokenizer available. The command checks the rendered files against key_mix.json. Only training conversations and development prompts go to the GPU. The earlier recipe, pinned revisions and image are in the [experiment guide](README.md).
+
+## Reproduction
+
+Run from the checkout root. For a CPU replay, use Python 3.12 on native Linux with libseccomp or on macOS. The HTML comparison opens offline. Each square shows the two questions and which answers missed.
+
+```bash
+D=$(mktemp -d)
+R=competition/metric_twins/effort/key_results
+python -m competition.metric_twins.effort.workflows "$D/dev" dev
+python -m competition.metric_twins.effort.key_report "$D/dev" "$R/predictions" > "$D/report.json"
+diff "$R/report.json" "$D/report.json"
+python -m competition.metric_twins.effort.key_demo "$D/dev" "$D/report.json" "$D/consistency.html"
+```
+
+For a fresh training comparison on one H200 in the pinned Halo image, run `bash competition/metric_twins/effort/key_compare.sh /tmp/mt-keys`. This uses archived predictions for the previous adapters. To repeat their field-description check too, supply a second argument pointing to a directory containing the six earlier adapter folders named vanilla-41 through paired-43. The script checks their weight hashes. The actual job reloaded those six adapters and scored the predictions separately on a native Linux CPU.
