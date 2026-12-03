@@ -23,6 +23,7 @@ image = (
     .entrypoint([])
     .env(
         {
+            "METRIC_TWINS_DESIGN": STUDY,
             "PYTHONPATH": "/tmp/pilot-src",
             "HF_HOME": "/tmp/pilot-model",
             "WANDB_DISABLED": "true",

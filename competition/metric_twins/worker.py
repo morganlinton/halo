@@ -118,7 +118,13 @@ def query(conn, sql):
             rows.append(row)
         return {"rows": rows, "columns": len(cursor.description)}
     except (sqlite3.Error, MemoryError, ValueError, OverflowError) as exc:
-        return {"error": "query_limit" if ticks > 1000 or isinstance(exc, MemoryError) else "invalid_sql"}
+        if ticks > 1000 or isinstance(exc, MemoryError):
+            return {"error": "query_limit"}
+        # Keep raw SQLite messages and identifiers inside the worker.
+        for prefix, category in (("no such column:", "missing_column"), ("no such table:", "missing_table")):
+            if str(exc).startswith(prefix):
+                return {"error": "invalid_sql", "reason": category}
+        return {"error": "invalid_sql"}
 
 
 if __name__ == "__main__":
