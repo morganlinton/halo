@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metric Twins · Can we account for every ticket?</title>
+<style>
+:root{--ink:#142f39;--teal:#075c51;--line:#d4dcd9;--rust:#983c1f;--paper:#f5f5f0}
+*{box-sizing:border-box}body{margin:auto;max-width:1130px;padding:26px 4%;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui}
+header,.row,nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:12px;font-size:13px;letter-spacing:.06em}
+h1{font:clamp(34px,5vw,58px)/1.07 Georgia;margin:28px 0 10px}h2{font-size:21px;margin:0 0 10px}p{max-width:82ch}
+button,select{font:inherit;background:white;color:inherit;border:1px solid #819793;border-radius:9px;padding:9px 12px;max-width:100%;cursor:pointer}
+button:hover,.primary,button[aria-pressed=true]{background:var(--teal);color:white}
+section,article{background:white;border-radius:16px;padding:21px;margin:16px 0;border:1px solid var(--line)}
+small{font-size:13px;letter-spacing:.03em}label{display:block}label>select{display:block;margin-top:5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid article{min-width:0}
+code{font:15px/1.45 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.ids{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 14px}.id{padding:3px 7px;border-radius:5px;background:#e9eeef;font:15px ui-monospace,monospace}
+.ok{color:var(--teal)}.bad{color:var(--rust)}.id.bad,.warn{background:#ffeadb}.id.ok,.good{background:#dff2e9}
+.note{padding:12px;border-radius:9px;margin:12px 0}.feed{border-top:1px solid var(--line);padding-top:11px}.muted,footer{color:#506369;font-size:14px}
+table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}td,th{padding:9px;border-bottom:1px solid var(--line)}.scroll{overflow:auto}
+@media(max-width:720px){.grid{display:block}body{padding:15px}section,article{padding:16px}nav{align-items:stretch;flex-direction:column}select{width:100%}}
+</style>
+<header><b>METRIC TWINS</b><span>Halo · Muse Glimmer 30B · Private experiment</span></header>
+<h1>Can we account for every ticket?</h1>
+<p>Each ID needs a known yes or no for the requested outcome. An ID can appear in several places. Decide whether each report has enough evidence to calculate the rate for the entire group.</p>
+<nav><label>Study<select id="study"><option>Change the records</option><option>Change the question</option></select></label><label>Case<select id="case"></select></label><label>Presentation<select id="view"><option>First</option><option>Alternate</option></select></label><button id="next">Next pair →</button></nav>
+<div class="grid" id="pair"></div>
+<button class="primary" id="reveal">Reveal the evidence and model answers</button>
+<section id="results" hidden></section>
+<footer>All records are synthetic. This page replays saved predictions. The calculator receives the IDs and the sources selected by Glimmer. It removes duplicates and lists roster IDs still missing. It has no answer key. A correct final decision can still come from the wrong sources.</footer>
+<script>
+const studies=/*DATA*/null,$=id=>document.getElementById(id);
+const names={direct:'Direct answer',witness:'Name missing IDs',sources:'Choose sources',paired:'Matched twins',shuffled:'Shuffled pairs'};
+const kinds={identity:'IDs move between sources',meaning:'The source meanings change',stable_complete:'Only irrelevant records change',stable_missing:'Only irrelevant records change',switch:'The requested outcome changes',stable:'The requested outcome changes'};
+const title=n=>n.startsWith('base-')?'Original · '+names[n.slice(5)]:names[n.split('-')[0]]+' · '+n.split('-')[1];
+const add=(p,t,s='',c='')=>{const e=document.createElement(t);e.textContent=s;e.className=c;p.append(e);return e};
+const join=a=>a.length?a.join(', '):'none',verdict=x=>x==='COMPLETE'?'Complete':x==='MISSING'?'Missing evidence':'Invalid answer';
+let data,shown=false,picks=['',''],model='sources-41';
+function init(){data=studies[$('study').selectedIndex];$('case').replaceChildren();data.cases.forEach((c,i)=>$('case').add(new Option((i+1)+' · '+Object.values(c)[0].noun,i)));reset()}
+function reset(){shown=false;picks=['',''];draw()}
+$('study').onchange=init;$('case').onchange=reset;$('view').onchange=reset;$('next').onclick=()=>{$('case').selectedIndex=($('case').selectedIndex+1)%data.cases.length;reset()};
+$('reveal').onclick=()=>{shown=!shown;draw()};
+function ids(p,values,gaps){let bar=add(p,'div','','ids');for(let id of values){let missing=gaps?.includes(id);add(bar,'span',String(id)+(missing?' ?':''),'id '+(gaps?(missing?'bad':'ok'):''))}}
+function draw(){
+ const idx=$('case').selectedIndex,view=$('view').selectedIndex,group=data.cases[idx],rows=Object.values(group).filter(r=>r.id.endsWith('/'+view)).sort((a,b)=>a.id.localeCompare(b.id));
+ $('pair').replaceChildren();$('reveal').textContent=shown?'Hide results':'Reveal the evidence and model answers';
+ rows.forEach((r,j)=>{
+  let card=add($('pair'),'article');add(card,'small','REPORT '+(j+1)+' · '+r.noun.toUpperCase());add(card,'h2',r.goal);
+  add(card,'b','Assigned IDs');ids(card,r.roster,shown?r.gaps:null);
+  let entries=Object.entries(r.feeds).sort(([a],[b])=>a.localeCompare(b));if(view&&!$('study').selectedIndex)entries.reverse();
+  for(let [key,v] of entries){let box=add(card,'div','','feed');add(box,'b',key+' · '+v.field);if(shown)add(box,'div',v.valid?'Counts toward this outcome':'Does not establish this outcome',v.valid?'ok':'muted');ids(box,v.ids)}
+  let choices=add(card,'div','','row');for(let label of ['COMPLETE','MISSING']){let b=add(choices,'button',verdict(label));b.setAttribute('aria-pressed',picks[j]===label);b.onclick=()=>{picks[j]=label;draw()}}
+  if(shown){let expected=r.gaps.length?'MISSING':'COMPLETE';add(card,'p','Reference · '+verdict(expected),'note '+(r.gaps.length?'warn':'good'));add(card,'p','Eligible sources: '+join(r.valid)+'. Missing IDs: '+join(r.gaps)+'.');if(picks[j])add(card,'b',picks[j]===expected?'You got it.':'Your choice differs.')}
+ });
+ const out=$('results');out.hidden=!shown;out.replaceChildren();if(!shown)return;
+ add(out,'h2',kinds[rows[0].kind]);let select=add(out,'select');select.setAttribute('aria-label','Inspect model');for(let n of Object.keys(data.models))select.add(new Option(title(n),n));select.value=model;select.onchange=()=>{model=select.value;draw()};
+ let grid=add(out,'div','','grid');
+ rows.forEach((r,j)=>{let box=add(grid,'article'),[raw,label,gaps,selected]=data.models[model].predictions[r.id];add(box,'small','REPORT '+(j+1)+' · SAVED MODEL OUTPUT');add(box,'p');add(box,'code',raw||'(empty)');add(box,'h3',verdict(label),label===(r.gaps.length?'MISSING':'COMPLETE')?'ok':'bad');if(selected!==null)add(box,'p','Selected sources: '+join(selected)+'. '+(join(selected)===join(r.valid)?'Exact source match.':'Source choice differs from the reference.'));if(gaps!==null)add(box,'p',(selected===null?'Reported':'Calculated')+' missing IDs: '+join(gaps)+'.')});
+ add(out,'h2','All runs');add(out,'p','A pair passes only when both decisions are right in both presentations. False complete counts individual incomplete reports called complete. Lower is better in that column.');
+ let table=add(add(out,'div','','scroll'),'table'),head=add(table,'tr');for(let h of ['Model · training seed','Report 1','Report 2','This pair','Pairs /'+data.cases.length,'False complete'])add(head,'th',h);
+ for(let [n,v] of Object.entries(data.models)){let tr=add(table,'tr');add(tr,'td',title(n));for(let r of rows){let label=v.predictions[r.id][1];add(tr,'td',verdict(label),label===(r.gaps.length?'MISSING':'COMPLETE')?'ok':'bad')}add(tr,'td',v.passed.includes(String(idx))?'Passed':'Missed');add(tr,'td',v.passed.length);add(tr,'td',v.falseComplete)}
+ add(out,'p','Direct and missing-ID models work without a calculator. Source selection, matched twins and shuffled pairs all use the same calculator. Each training seed repeats the experiment with different randomness.','muted');
+}
+init();
+</script></html>

@@ -33,3 +33,18 @@ python -m "$m.switch" /tmp/switch
 bash competition/metric_twins/effort/choices/coverage/switch.sh /tmp/switch /tmp/coverage-results /tmp/switch-results
 python -m "$m.switch" /tmp/switch-results --score
 ```
+
+## Worked examples as a prompt control
+
+After the original model copied sample IDs outside the roster, we added a separate prompt check on both studies. Four complete demonstrations come only from training. They include two complete reports and two incomplete reports. We replace the short output example with explicit formatting instructions. This changes the prompt and context length. All models in a given arm receive the same demonstrations. Keep the original scores visible. Compare each trained model to the original with the same interface. The additional check is exploratory.
+
+The second job bundles the unchanged question change test and both controls. Use the same switch.sh command with the bundled inputs, then split its outputs.
+
+```bash
+python -m "$m.controls" /tmp/bundle
+bash competition/metric_twins/effort/choices/coverage/switch.sh /tmp/bundle /tmp/coverage-results /tmp/bundle-results
+python -m "$m.controls" /tmp/bundle-results --unpack-to /tmp/groups
+python -m "$m.switch" /tmp/groups/switch --score
+python -m "$m.score" /tmp/groups/examples
+python -m "$m.switch" /tmp/groups/switch-examples --score
+```

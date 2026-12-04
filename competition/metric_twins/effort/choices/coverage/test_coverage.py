@@ -75,8 +75,10 @@ class SwitchTests(unittest.TestCase):
         rows = switch.records()
         for i in range(0, len(rows), 4):
             a, b, c, d = rows[i : i + 4]
+
             def visible(x):
                 return {k: (v["field"], v["ids"]) for k, v in x["feeds"].items()}
+
             self.assertEqual(visible(a), visible(c))
             self.assertEqual(visible(b), visible(d))
             self.assertEqual(truth(a)[1], truth(b)[1])
