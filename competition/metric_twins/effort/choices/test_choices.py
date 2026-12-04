@@ -7,8 +7,11 @@ import unittest
 from decimal import Decimal
 from pathlib import Path
 
+from .audit import audit, paired
 from .build import build, generate
+from .routing import from_display, optimize
 from .score import grade, parse
+from .tools import execute, swap, target
 
 
 def numbers(text):
@@ -103,3 +106,38 @@ class ChoiceTests(unittest.TestCase):
         self.assertFalse(parse("A NaN 1"))
         self.assertFalse(parse("B 1 2 extra"))
         self.assertEqual(parse("t 0 0.00"), ("T", 0, 0))
+
+
+class AuditTests(unittest.TestCase):
+    def test_diagnostic_does_not_rescore(self):
+        data = dict(generate())["dev"]
+        gold = [{"id": x["id"], "output": x["answer"]} for x in data]
+        bad = [{"id": x["id"], "output": "T 61 39"} for x in data]
+        self.assertEqual(audit(data, bad)["choice_conflicts_with_displayed_scores"], 54)
+        self.assertEqual(len(paired(data, gold, bad)["left_only"]), 30)
+        self.assertEqual(audit(data, gold)["recommended_unaffordable"], 0)
+
+
+class RoutingTests(unittest.TestCase):
+    def test_split_and_boundary(self):
+        plans = (((3, 90), (3, 60)), ((1, 50), (1, 55)))
+        self.assertIsNone(optimize((2, 2), plans, 3))
+        self.assertEqual(optimize((2, 2), plans, 6), {"A": (1, 0), "B": (1, 2), "cost": 6, "expected": 2.5})
+        self.assertEqual(optimize((2, 2), plans, 4)["A"], (0, 0))
+
+    def test_dominates_affordable_fixed_plans(self):
+        for row in dict(generate())["dev"]:
+            if row["family"] == "budget" and row["id"].endswith("-1"):
+                route = from_display(row["body"].splitlines()[-4:-1])
+                self.assertGreaterEqual(Decimal(str(route["expected"])), max(parse(row["answer"])[1:]))
+
+
+class MenuTests(unittest.TestCase):
+    def test_calculator(self):
+        for arm, data in generate():
+            if arm == "sealed":
+                continue
+            for row in data:
+                self.assertEqual(swap(swap(row["body"])), row["body"])
+                self.assertEqual(execute(target(row), row["body"].splitlines()[-4:-1]), row["answer"])
+                self.assertEqual(execute("UNKNOWN", row["body"].splitlines()[-4:-1]), "")
