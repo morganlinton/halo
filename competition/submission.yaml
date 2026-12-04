@@ -212,6 +212,31 @@ result:
     - {"label": "Repeated-execution transfer, robust /6, vanilla-43", "baseline": 2, "value": 3}
     - {"label": "Repeated-execution transfer, robust /6, paired-43", "baseline": 2, "value": 2}
     - {"label": "Repeated-execution transfer, robust /6, shuffled-43", "baseline": 2, "value": 3}
+    - {"label": "Decision pilot development exact pairs /30, plain vs strong", "baseline": 1, "value": 0}
+    - {"label": "Decision pilot development exact pairs /30, strong vs strong", "baseline": 1, "value": 1}
+    - {"label": "Decision pilot development exact pairs /30, ordinary vs strong", "baseline": 1, "value": 5}
+    - {"label": "Decision pilot development exact pairs /30, contrast vs strong", "baseline": 1, "value": 8}
+    - {"label": "Decision pilot development exact pairs /30, examples vs strong", "baseline": 1, "value": 2}
+    - {"label": "Decision pilot development exact pairs /30, ordinary-examples vs examples", "baseline": 2, "value": 4}
+    - {"label": "Decision pilot development exact pairs /30, contrast-examples vs examples", "baseline": 2, "value": 7}
+    - {"label": "Calculator development pairs /30, base, first", "baseline": 18, "value": 18}
+    - {"label": "Calculator development pairs /30, base, alternate", "baseline": 13, "value": 13}
+    - {"label": "Calculator development pairs /30, base, both", "baseline": 12, "value": 12}
+    - {"label": "Calculator development pairs /30, ordinary, first", "baseline": 18, "value": 20}
+    - {"label": "Calculator development pairs /30, ordinary, alternate", "baseline": 13, "value": 12}
+    - {"label": "Calculator development pairs /30, ordinary, both", "baseline": 12, "value": 11}
+    - {"label": "Calculator development pairs /30, contrast, first", "baseline": 18, "value": 23}
+    - {"label": "Calculator development pairs /30, contrast, alternate", "baseline": 13, "value": 21}
+    - {"label": "Calculator development pairs /30, contrast, both", "baseline": 12, "value": 15}
+    - {"label": "Direct swap development /48, strong", "baseline": 0, "value": 0}
+    - {"label": "Direct swap development /48, ordinary", "baseline": 0, "value": 4}
+    - {"label": "Direct swap development /48, contrast", "baseline": 0, "value": 3}
+    - {"label": "Hypothetical rescoring only /30, base, pooled_aliases", "baseline": 15, "value": 15}
+    - {"label": "Hypothetical rescoring only /30, base, also_randomized_estimates", "baseline": 18, "value": 18}
+    - {"label": "Hypothetical rescoring only /30, ordinary, pooled_aliases", "baseline": 15, "value": 12}
+    - {"label": "Hypothetical rescoring only /30, ordinary, also_randomized_estimates", "baseline": 18, "value": 15}
+    - {"label": "Hypothetical rescoring only /30, contrast, pooled_aliases", "baseline": 15, "value": 23}
+    - {"label": "Hypothetical rescoring only /30, contrast, also_randomized_estimates", "baseline": 18, "value": 26}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)

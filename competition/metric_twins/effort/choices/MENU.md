@@ -16,3 +16,7 @@ python -m "$m.tools" /tmp/menu
 bash competition/metric_twins/effort/choices/menu.sh /tmp/menu /tmp/direct-adapters /tmp/menu-results
 python -m "$m.tools" /tmp/menu-results --original /tmp/choice-results
 ```
+
+For an exploratory text-only baseline, run `python -m competition.metric_twins.effort.choices.retrieval`. It chooses the nearest training prompt by cosine similarity over word counts weighted by inverse document frequency. It ignores numeric values, single letters and shared instructions. The selected training action goes through the same calculator. This baseline was added after launch, before seeing the calculator predictions. It is sensitive to wording and is only one simple comparison.
+
+See [all results and limitations](menu-results/README.md). The combined wording count and sensitivity analysis are exploratory. The GPU inputs were fixed at 8971bc58. The menu experiment uses new adapters for tool selection. The label swap uses the earlier direct adapters.

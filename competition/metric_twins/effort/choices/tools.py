@@ -4,6 +4,7 @@ import argparse
 import json
 import re
 import sys
+from collections import Counter
 from fractions import Fraction
 from pathlib import Path
 
@@ -170,13 +171,25 @@ def evaluate(original, results):
             raise ValueError("Bad menu IDs")
         for tag in ("menu", "alt"):
             predictions = []
+            mistakes = Counter()
             for x in data:
                 action = out[tag + "/" + x["id"]].strip().upper()
                 value = execute(action, x["body"].splitlines()[-4:-1])
                 if action != target(x):
+                    mistakes[target(x) + " -> " + action] += 1
                     value = ""
                 predictions.append({"id": x["id"], "output": value})
             report[name + "-" + tag] = grade(data, predictions)
+            report[name + "-" + tag]["wrong_operations"] = dict(mistakes)
+        failed = {
+            x["id"].rsplit("-", 1)[0]
+            for x in data
+            if any(out[tag + "/" + x["id"]].strip().upper() != target(x) for tag in ("menu", "alt"))
+        }
+        report[name + "-both-wordings"] = {
+            "correct_pairs": len(data) // 2 - len(failed),
+            "failed_pairs": sorted(failed),
+        }
     return report
 
 

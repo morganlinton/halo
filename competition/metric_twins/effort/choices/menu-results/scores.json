@@ -1,0 +1,531 @@
+{
+  "strong-swap": {
+    "unique_winners": 48,
+    "flipped_choice": 0,
+    "both_correct": 0
+  },
+  "ordinary-swap": {
+    "unique_winners": 48,
+    "flipped_choice": 5,
+    "both_correct": 4
+  },
+  "contrast-swap": {
+    "unique_winners": 48,
+    "flipped_choice": 3,
+    "both_correct": 3
+  },
+  "base-menu": {
+    "all": {
+      "correct": 45,
+      "questions": 60,
+      "decision": 45,
+      "unsupported_numeric": 0,
+      "format": 15,
+      "pairs": 30,
+      "both_exact": 18,
+      "both_choices": 18,
+      "reversals": 9,
+      "reversal_choices": 6
+    },
+    "budget": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "mix": {
+      "format": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "correct": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0,
+      "reversals": 3,
+      "reversal_choices": 0
+    },
+    "cause": {
+      "format": 9,
+      "questions": 12,
+      "decision": 3,
+      "unsupported_numeric": 0,
+      "correct": 3,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "missing": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6
+    },
+    "retry": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "wrong_operations": {
+      "POOL -> RUN": 5,
+      "OBSERVED -> RUN": 3,
+      "DESIGN -> EFFECT": 2,
+      "OBSERVED -> EFFECT": 3,
+      "POOL -> WHAT PERCENT PASSED IN THE ACTUAL WORKLOAD?\n\nPOOL": 1,
+      "DESIGN -> EQUAL": 1
+    }
+  },
+  "base-alt": {
+    "all": {
+      "correct": 38,
+      "questions": 60,
+      "decision": 38,
+      "unsupported_numeric": 0,
+      "format": 22,
+      "pairs": 30,
+      "both_exact": 13,
+      "both_choices": 13,
+      "reversals": 9,
+      "reversal_choices": 7
+    },
+    "budget": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "mix": {
+      "format": 5,
+      "questions": 12,
+      "decision": 7,
+      "unsupported_numeric": 0,
+      "correct": 7,
+      "pairs": 6,
+      "both_exact": 1,
+      "both_choices": 1,
+      "reversals": 3,
+      "reversal_choices": 1
+    },
+    "cause": {
+      "format": 8,
+      "questions": 12,
+      "decision": 4,
+      "unsupported_numeric": 0,
+      "correct": 4,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "missing": {
+      "format": 9,
+      "questions": 12,
+      "decision": 3,
+      "unsupported_numeric": 0,
+      "correct": 3,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "retry": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "wrong_operations": {
+      "POOL -> RUN": 3,
+      "OBSERVED -> EFFECT": 5,
+      "DESIGN -> EFFECT": 3,
+      "LINK -> BOTH": 3,
+      "POOL -> EQUAL": 2,
+      "RUN -> POOL": 3,
+      "BOTH -> ANY": 2,
+      "BOTH -> WHICH FRACTION OF THE BACKLOG STAYED GREEN ACROSS THE TWO CHECKS?\n\nANY": 1
+    }
+  },
+  "base-both-wordings": {
+    "correct_pairs": 12,
+    "failed_pairs": [
+      "cause-0",
+      "cause-1",
+      "cause-2",
+      "cause-3",
+      "cause-4",
+      "cause-5",
+      "missing-0",
+      "missing-1",
+      "missing-2",
+      "missing-3",
+      "missing-4",
+      "missing-5",
+      "mix-0",
+      "mix-1",
+      "mix-2",
+      "mix-3",
+      "mix-4",
+      "mix-5"
+    ]
+  },
+  "ordinary-menu": {
+    "all": {
+      "correct": 50,
+      "questions": 60,
+      "decision": 50,
+      "unsupported_numeric": 0,
+      "format": 10,
+      "pairs": 30,
+      "both_exact": 20,
+      "both_choices": 20,
+      "reversals": 9,
+      "reversal_choices": 7
+    },
+    "budget": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "mix": {
+      "format": 4,
+      "questions": 12,
+      "decision": 8,
+      "unsupported_numeric": 0,
+      "correct": 8,
+      "pairs": 6,
+      "both_exact": 2,
+      "both_choices": 2,
+      "reversals": 3,
+      "reversal_choices": 1
+    },
+    "cause": {
+      "format": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "correct": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "missing": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6
+    },
+    "retry": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "wrong_operations": {
+      "POOL -> RUN": 4,
+      "OBSERVED -> DESIGN": 3,
+      "OBSERVED -> EFFECT": 3
+    }
+  },
+  "ordinary-alt": {
+    "all": {
+      "correct": 38,
+      "questions": 60,
+      "decision": 38,
+      "unsupported_numeric": 0,
+      "format": 22,
+      "pairs": 30,
+      "both_exact": 12,
+      "both_choices": 12,
+      "reversals": 9,
+      "reversal_choices": 3
+    },
+    "budget": {
+      "correct": 11,
+      "questions": 12,
+      "decision": 11,
+      "unsupported_numeric": 0,
+      "format": 1,
+      "pairs": 6,
+      "both_exact": 5,
+      "both_choices": 5,
+      "reversals": 3,
+      "reversal_choices": 2
+    },
+    "mix": {
+      "format": 3,
+      "questions": 12,
+      "decision": 9,
+      "unsupported_numeric": 0,
+      "correct": 9,
+      "pairs": 6,
+      "both_exact": 3,
+      "both_choices": 3,
+      "reversals": 3,
+      "reversal_choices": 1
+    },
+    "cause": {
+      "format": 9,
+      "questions": 12,
+      "decision": 3,
+      "unsupported_numeric": 0,
+      "correct": 3,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "missing": {
+      "correct": 9,
+      "questions": 12,
+      "decision": 9,
+      "unsupported_numeric": 0,
+      "format": 3,
+      "pairs": 6,
+      "both_exact": 3,
+      "both_choices": 3
+    },
+    "retry": {
+      "correct": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "format": 6,
+      "pairs": 6,
+      "both_exact": 1,
+      "both_choices": 1,
+      "reversals": 3,
+      "reversal_choices": 0
+    },
+    "wrong_operations": {
+      "POOL -> LINK": 3,
+      "OBSERVED -> EFFECT": 6,
+      "DESIGN -> EFFECT": 3,
+      "BOTH -> LINK": 8,
+      "ANY -> LINK": 1,
+      "YIELD -> CAP": 1
+    }
+  },
+  "ordinary-both-wordings": {
+    "correct_pairs": 11,
+    "failed_pairs": [
+      "budget-4",
+      "cause-0",
+      "cause-1",
+      "cause-2",
+      "cause-3",
+      "cause-4",
+      "cause-5",
+      "missing-0",
+      "missing-2",
+      "missing-4",
+      "mix-0",
+      "mix-2",
+      "mix-3",
+      "mix-5",
+      "retry-0",
+      "retry-1",
+      "retry-2",
+      "retry-4",
+      "retry-5"
+    ]
+  },
+  "contrast-menu": {
+    "all": {
+      "correct": 53,
+      "questions": 60,
+      "decision": 53,
+      "unsupported_numeric": 0,
+      "format": 7,
+      "pairs": 30,
+      "both_exact": 23,
+      "both_choices": 23,
+      "reversals": 9,
+      "reversal_choices": 6
+    },
+    "budget": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "mix": {
+      "format": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "correct": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0,
+      "reversals": 3,
+      "reversal_choices": 0
+    },
+    "cause": {
+      "correct": 11,
+      "questions": 12,
+      "decision": 11,
+      "unsupported_numeric": 0,
+      "format": 1,
+      "pairs": 6,
+      "both_exact": 5,
+      "both_choices": 5
+    },
+    "missing": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6
+    },
+    "retry": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "wrong_operations": {
+      "POOL -> OBSERVED": 6,
+      "OBSERVED -> EFFECT": 1
+    }
+  },
+  "contrast-alt": {
+    "all": {
+      "correct": 50,
+      "questions": 60,
+      "decision": 50,
+      "unsupported_numeric": 0,
+      "format": 10,
+      "pairs": 30,
+      "both_exact": 21,
+      "both_choices": 21,
+      "reversals": 9,
+      "reversal_choices": 9
+    },
+    "budget": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "mix": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "cause": {
+      "correct": 9,
+      "questions": 12,
+      "decision": 9,
+      "unsupported_numeric": 0,
+      "format": 3,
+      "pairs": 6,
+      "both_exact": 3,
+      "both_choices": 3
+    },
+    "missing": {
+      "correct": 5,
+      "questions": 12,
+      "decision": 5,
+      "unsupported_numeric": 0,
+      "format": 7,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "retry": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "wrong_operations": {
+      "RUN -> POOL": 3,
+      "BOTH -> LINK": 3,
+      "EFFECT -> OBSERVED": 3,
+      "LINK -> POOL": 1
+    }
+  },
+  "contrast-both-wordings": {
+    "correct_pairs": 15,
+    "failed_pairs": [
+      "cause-0",
+      "cause-2",
+      "cause-4",
+      "missing-0",
+      "missing-1",
+      "missing-2",
+      "missing-3",
+      "missing-4",
+      "missing-5",
+      "mix-0",
+      "mix-1",
+      "mix-2",
+      "mix-3",
+      "mix-4",
+      "mix-5"
+    ]
+  }
+}

@@ -8,6 +8,8 @@ We use Halo to post-train Muse Glimmer 30B for the Meta track. Glimmer sees a qu
 
 The [repeated execution test](effort/decisions/results/README.md) found no average advantage for twins. The [next study](effort/decisions/NEXT.md) asks when a recommendation should change.
 
+The [agent decision pilot](effort/choices/README.md) tests whether Glimmer can select a calculation or ask for evidence. The [calculator results](effort/choices/menu-results/README.md) include the direct label swap, all failed pairs and a check on the scoring rules. These development studies leave the original candidate fixed.
+
 ## Held-out result
 
 The [frozen comparison](effort/held_out/README.md) is complete. The preselected ordinary adapter improved from the base model’s 4/24 to 14/24. Twins gained four, zero and two pairs over ordinary training across matched seeds. All gains involved pass rates. Development ranked the methods differently. Keep the original candidate and use a new independent evaluation for any future selection.

@@ -1,0 +1,14 @@
+{
+  "base": {
+    "pooled_aliases": 15,
+    "also_randomized_estimates": 18
+  },
+  "ordinary": {
+    "pooled_aliases": 12,
+    "also_randomized_estimates": 15
+  },
+  "contrast": {
+    "pooled_aliases": 23,
+    "also_randomized_estimates": 26
+  }
+}
