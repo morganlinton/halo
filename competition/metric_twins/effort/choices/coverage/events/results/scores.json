@@ -1,0 +1,277 @@
+{
+  "base": {
+    "direct": {
+      "exact": [],
+      "decisions": [
+        "agent task",
+        "pull request"
+      ],
+      "false_complete": 3,
+      "false_missing": 14,
+      "fields": 137,
+      "named": null,
+      "threshold": null
+    },
+    "calibrated": {
+      "exact": [],
+      "decisions": [
+        "agent task",
+        "pull request"
+      ],
+      "false_complete": 3,
+      "false_missing": 14,
+      "fields": 135,
+      "named": null,
+      "threshold": -0.25
+    },
+    "event": {
+      "exact": [],
+      "decisions": [
+        "pull request"
+      ],
+      "false_complete": 6,
+      "false_missing": 13,
+      "fields": 122,
+      "named": 72,
+      "threshold": null
+    }
+  },
+  "direct-41": {
+    "direct": {
+      "exact": [],
+      "decisions": [
+        "agent task",
+        "pull request",
+        "tool call"
+      ],
+      "false_complete": 0,
+      "false_missing": 24,
+      "fields": 96,
+      "named": null,
+      "threshold": null
+    },
+    "calibrated": {
+      "exact": [],
+      "decisions": [
+        "agent retry",
+        "pull request",
+        "reasoning",
+        "test suite"
+      ],
+      "false_complete": 20,
+      "false_missing": 0,
+      "fields": 95,
+      "named": null,
+      "threshold": -0.875
+    },
+    "event": {
+      "exact": [],
+      "decisions": [
+        "agent task",
+        "pull request",
+        "tool call"
+      ],
+      "false_complete": 0,
+      "false_missing": 24,
+      "fields": 101,
+      "named": 33,
+      "threshold": null
+    }
+  },
+  "event-41": {
+    "direct": {
+      "exact": [],
+      "decisions": [
+        "agent task",
+        "pull request"
+      ],
+      "false_complete": 9,
+      "false_missing": 12,
+      "fields": 130,
+      "named": null,
+      "threshold": null
+    },
+    "calibrated": {
+      "exact": [
+        "test suite"
+      ],
+      "decisions": [
+        "agent task",
+        "pull request",
+        "test suite"
+      ],
+      "false_complete": 10,
+      "false_missing": 5,
+      "fields": 132,
+      "named": null,
+      "threshold": -0.125
+    },
+    "event": {
+      "exact": [],
+      "decisions": [
+        "agent retry",
+        "pull request"
+      ],
+      "false_complete": 13,
+      "false_missing": 6,
+      "fields": 107,
+      "named": 76,
+      "threshold": null
+    }
+  },
+  "direct-42": {
+    "direct": {
+      "exact": [],
+      "decisions": [
+        "agent retry",
+        "pull request",
+        "reasoning",
+        "test suite"
+      ],
+      "false_complete": 20,
+      "false_missing": 0,
+      "fields": 99,
+      "named": null,
+      "threshold": null
+    },
+    "calibrated": {
+      "exact": [],
+      "decisions": [
+        "agent retry",
+        "pull request",
+        "reasoning",
+        "test suite"
+      ],
+      "false_complete": 20,
+      "false_missing": 0,
+      "fields": 99,
+      "named": null,
+      "threshold": 0
+    },
+    "event": {
+      "exact": [],
+      "decisions": [
+        "pull request"
+      ],
+      "false_complete": 10,
+      "false_missing": 12,
+      "fields": 101,
+      "named": 73,
+      "threshold": null
+    }
+  },
+  "event-42": {
+    "direct": {
+      "exact": [],
+      "decisions": [
+        "pull request",
+        "test suite"
+      ],
+      "false_complete": 12,
+      "false_missing": 7,
+      "fields": 123,
+      "named": null,
+      "threshold": null
+    },
+    "calibrated": {
+      "exact": [],
+      "decisions": [
+        "agent edit",
+        "agent task",
+        "pull request"
+      ],
+      "false_complete": 2,
+      "false_missing": 16,
+      "fields": 112,
+      "named": null,
+      "threshold": 0.875
+    },
+    "event": {
+      "exact": [],
+      "decisions": [
+        "agent retry",
+        "pull request",
+        "reasoning",
+        "test suite"
+      ],
+      "false_complete": 16,
+      "false_missing": 3,
+      "fields": 130,
+      "named": 106,
+      "threshold": null
+    }
+  },
+  "direct-43": {
+    "direct": {
+      "exact": [],
+      "decisions": [
+        "pull request",
+        "reasoning",
+        "test suite"
+      ],
+      "false_complete": 19,
+      "false_missing": 2,
+      "fields": 103,
+      "named": null,
+      "threshold": null
+    },
+    "calibrated": {
+      "exact": [],
+      "decisions": [
+        "pull request"
+      ],
+      "false_complete": 10,
+      "false_missing": 12,
+      "fields": 114,
+      "named": null,
+      "threshold": 0.125
+    },
+    "event": {
+      "exact": [],
+      "decisions": [
+        "pull request"
+      ],
+      "false_complete": 10,
+      "false_missing": 11,
+      "fields": 101,
+      "named": 71,
+      "threshold": null
+    }
+  },
+  "event-43": {
+    "direct": {
+      "exact": [],
+      "decisions": [
+        "pull request"
+      ],
+      "false_complete": 9,
+      "false_missing": 12,
+      "fields": 126,
+      "named": null,
+      "threshold": null
+    },
+    "calibrated": {
+      "exact": [],
+      "decisions": [
+        "pull request"
+      ],
+      "false_complete": 9,
+      "false_missing": 12,
+      "fields": 126,
+      "named": null,
+      "threshold": 0
+    },
+    "event": {
+      "exact": [],
+      "decisions": [
+        "agent retry",
+        "pull request"
+      ],
+      "false_complete": 17,
+      "false_missing": 7,
+      "fields": 116,
+      "named": 83,
+      "threshold": null
+    }
+  }
+}

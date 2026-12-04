@@ -383,6 +383,93 @@ result:
     - {"label": "Eligibility decision /32, shuffled-43", "baseline": 12, "value": 13}
     - {"label": "Eligibility stopped job original exact sources /32", "baseline": 0, "value": 0}
     - {"label": "Eligibility stopped job original decisions /32", "baseline": 12, "value": 12}
+    - {"label": "Events exact, base, direct", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, base, direct", "baseline": 2, "value": 2}
+    - {"label": "Events false_complete, base, direct", "baseline": 3, "value": 3}
+    - {"label": "Events exact, base, calibrated", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, base, calibrated", "baseline": 2, "value": 2}
+    - {"label": "Events false_complete, base, calibrated", "baseline": 3, "value": 3}
+    - {"label": "Events exact, base, event", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, base, event", "baseline": 1, "value": 1}
+    - {"label": "Events false_complete, base, event", "baseline": 6, "value": 6}
+    - {"label": "Events exact, direct-41, direct", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, direct-41, direct", "baseline": 2, "value": 3}
+    - {"label": "Events false_complete, direct-41, direct", "baseline": 3, "value": 0}
+    - {"label": "Events exact, direct-41, calibrated", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, direct-41, calibrated", "baseline": 2, "value": 4}
+    - {"label": "Events false_complete, direct-41, calibrated", "baseline": 3, "value": 20}
+    - {"label": "Events exact, direct-41, event", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, direct-41, event", "baseline": 1, "value": 3}
+    - {"label": "Events false_complete, direct-41, event", "baseline": 6, "value": 0}
+    - {"label": "Events exact, event-41, direct", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, event-41, direct", "baseline": 2, "value": 2}
+    - {"label": "Events false_complete, event-41, direct", "baseline": 3, "value": 9}
+    - {"label": "Events exact, event-41, calibrated", "baseline": 0, "value": 1}
+    - {"label": "Events decisions, event-41, calibrated", "baseline": 2, "value": 3}
+    - {"label": "Events false_complete, event-41, calibrated", "baseline": 3, "value": 10}
+    - {"label": "Events exact, event-41, event", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, event-41, event", "baseline": 1, "value": 2}
+    - {"label": "Events false_complete, event-41, event", "baseline": 6, "value": 13}
+    - {"label": "Events exact, direct-42, direct", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, direct-42, direct", "baseline": 2, "value": 4}
+    - {"label": "Events false_complete, direct-42, direct", "baseline": 3, "value": 20}
+    - {"label": "Events exact, direct-42, calibrated", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, direct-42, calibrated", "baseline": 2, "value": 4}
+    - {"label": "Events false_complete, direct-42, calibrated", "baseline": 3, "value": 20}
+    - {"label": "Events exact, direct-42, event", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, direct-42, event", "baseline": 1, "value": 1}
+    - {"label": "Events false_complete, direct-42, event", "baseline": 6, "value": 10}
+    - {"label": "Events exact, event-42, direct", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, event-42, direct", "baseline": 2, "value": 2}
+    - {"label": "Events false_complete, event-42, direct", "baseline": 3, "value": 12}
+    - {"label": "Events exact, event-42, calibrated", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, event-42, calibrated", "baseline": 2, "value": 3}
+    - {"label": "Events false_complete, event-42, calibrated", "baseline": 3, "value": 2}
+    - {"label": "Events exact, event-42, event", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, event-42, event", "baseline": 1, "value": 4}
+    - {"label": "Events false_complete, event-42, event", "baseline": 6, "value": 16}
+    - {"label": "Events exact, direct-43, direct", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, direct-43, direct", "baseline": 2, "value": 3}
+    - {"label": "Events false_complete, direct-43, direct", "baseline": 3, "value": 19}
+    - {"label": "Events exact, direct-43, calibrated", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, direct-43, calibrated", "baseline": 2, "value": 1}
+    - {"label": "Events false_complete, direct-43, calibrated", "baseline": 3, "value": 10}
+    - {"label": "Events exact, direct-43, event", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, direct-43, event", "baseline": 1, "value": 1}
+    - {"label": "Events false_complete, direct-43, event", "baseline": 6, "value": 10}
+    - {"label": "Events exact, event-43, direct", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, event-43, direct", "baseline": 2, "value": 1}
+    - {"label": "Events false_complete, event-43, direct", "baseline": 3, "value": 9}
+    - {"label": "Events exact, event-43, calibrated", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, event-43, calibrated", "baseline": 2, "value": 1}
+    - {"label": "Events false_complete, event-43, calibrated", "baseline": 3, "value": 9}
+    - {"label": "Events exact, event-43, event", "baseline": 0, "value": 0}
+    - {"label": "Events decisions, event-43, event", "baseline": 1, "value": 2}
+    - {"label": "Events false_complete, event-43, event", "baseline": 6, "value": 17}
+    - {"label": "Hidden goal study exact, base, visible", "baseline": 0, "value": 0}
+    - {"label": "Hidden goal study decisions, base, visible", "baseline": 0, "value": 0}
+    - {"label": "Hidden goal study false_complete, base, visible", "baseline": 6, "value": 6}
+    - {"label": "Hidden goal study exact, base, hidden", "baseline": 2, "value": 2}
+    - {"label": "Hidden goal study decisions, base, hidden", "baseline": 6, "value": 6}
+    - {"label": "Hidden goal study false_complete, base, hidden", "baseline": 1, "value": 1}
+    - {"label": "Hidden goal study exact, event-41, visible", "baseline": 0, "value": 0}
+    - {"label": "Hidden goal study decisions, event-41, visible", "baseline": 0, "value": 1}
+    - {"label": "Hidden goal study false_complete, event-41, visible", "baseline": 6, "value": 9}
+    - {"label": "Hidden goal study exact, event-41, hidden", "baseline": 2, "value": 3}
+    - {"label": "Hidden goal study decisions, event-41, hidden", "baseline": 6, "value": 5}
+    - {"label": "Hidden goal study false_complete, event-41, hidden", "baseline": 1, "value": 6}
+    - {"label": "Hidden goal study exact, event-42, visible", "baseline": 0, "value": 2}
+    - {"label": "Hidden goal study decisions, event-42, visible", "baseline": 0, "value": 5}
+    - {"label": "Hidden goal study false_complete, event-42, visible", "baseline": 6, "value": 5}
+    - {"label": "Hidden goal study exact, event-42, hidden", "baseline": 2, "value": 3}
+    - {"label": "Hidden goal study decisions, event-42, hidden", "baseline": 6, "value": 5}
+    - {"label": "Hidden goal study false_complete, event-42, hidden", "baseline": 1, "value": 3}
+    - {"label": "Hidden goal study exact, event-43, visible", "baseline": 0, "value": 0}
+    - {"label": "Hidden goal study decisions, event-43, visible", "baseline": 0, "value": 3}
+    - {"label": "Hidden goal study false_complete, event-43, visible", "baseline": 6, "value": 11}
+    - {"label": "Hidden goal study exact, event-43, hidden", "baseline": 2, "value": 2}
+    - {"label": "Hidden goal study decisions, event-43, hidden", "baseline": 6, "value": 5}
+    - {"label": "Hidden goal study false_complete, event-43, hidden", "baseline": 1, "value": 5}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)

@@ -4,7 +4,7 @@
 
 Halo trained the adapters with its Muse Glimmer LoRA recipe. The [experiment instructions](README.md) pin the base model, Halo revision and Hopper image. The [generator](workflows.py) creates fictional logs, question templates and reference SQL locally. No hosted text generator supplied the final training rows.
 
-Hugging Face Jobs ran seventeen single-H200 jobs for this experiment. The [decision pilot](choices/README.md) is exploratory and separate from the original held-out result. The durations below are provider running seconds, including setup. They total 18,889 seconds. Some jobs only evaluated models. The [held-out report](held_out/README.md) and [clean replay](held_out/verification.json) contain the final evidence.
+Hugging Face Jobs ran nineteen single-H200 jobs for this experiment. The [decision pilot](choices/README.md) is exploratory and separate from the original held-out result. The durations below are provider running seconds, including setup. They total 20,284 seconds. Some jobs only evaluated models. The [held-out report](held_out/README.md) and [clean replay](held_out/verification.json) contain the final evidence.
 
 | Job | Seconds | Purpose |
 |---|---:|---|
@@ -25,6 +25,8 @@ Hugging Face Jobs ran seventeen single-H200 jobs for this experiment. The [decis
 | coding-coverage-switch-v1 | 1,738 | Reload all 15 and test changed questions, worked examples and the build illustration |
 | coding-eligibility-v1 | 195 | Score original Glimmer and train one adapter before an argument error |
 | coding-eligibility-v2 | 1,461 | Repeat the baseline, train nine adapters and score [field eligibility](choices/coverage/eligibility/results/README.md) |
+| coding-events-v1 | 1,189 | Train six adapters and compare [event naming](choices/coverage/events/results/README.md) with direct decisions |
+| coding-events-hidden-v1 | 206 | Reload three event adapters and compare visible and hidden goals with original Glimmer |
 
 ## Earlier experiments
 

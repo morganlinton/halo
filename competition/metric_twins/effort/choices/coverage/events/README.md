@@ -33,3 +33,16 @@ python -m "$m.blind" /tmp/hidden.jsonl
 bash competition/metric_twins/effort/choices/coverage/events/blind.sh /tmp/hidden.jsonl /tmp/event-results /tmp/hidden-results
 python -m "$m.blind" /tmp/hidden-results
 ```
+
+## Replay
+
+Read the [findings](results/README.md). From the checkout root, use the module name above. The audit rebuilds the frozen inputs, checks training metadata, applies the decision rule and independently computes coverage with SQLite.
+
+```bash
+r=competition/metric_twins/effort/choices/coverage/events/results
+python -m "$m.score" "$r" | diff - "$r/scores.json"
+python -m "$m.audit" "$r" | diff - "$r/tables.md"
+python -m "$m.blind" "$r/hidden" | diff - "$r/hidden/scores.json"
+python -m "$m.followup" "$r" | diff - "$r/hidden/tables.md"
+python -m "$m.view" "$r" /tmp/events.html
+```

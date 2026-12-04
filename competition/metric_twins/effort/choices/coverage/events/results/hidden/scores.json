@@ -1,0 +1,136 @@
+{
+  "base": {
+    "visible": {
+      "exact": [],
+      "decisions": [],
+      "false_complete": 6,
+      "false_missing": 6,
+      "fields": 85,
+      "named": 64,
+      "threshold": null
+    },
+    "hidden": {
+      "exact": [
+        "agent output",
+        "agent plan"
+      ],
+      "decisions": [
+        "agent output",
+        "agent plan",
+        "assistant session",
+        "background task",
+        "change request",
+        "editor"
+      ],
+      "false_complete": 1,
+      "false_missing": 2,
+      "fields": 114,
+      "named": 106,
+      "threshold": null
+    }
+  },
+  "event-41": {
+    "visible": {
+      "exact": [],
+      "decisions": [
+        "agent output"
+      ],
+      "false_complete": 9,
+      "false_missing": 4,
+      "fields": 79,
+      "named": 70,
+      "threshold": null
+    },
+    "hidden": {
+      "exact": [
+        "build artifact",
+        "editor",
+        "experiment"
+      ],
+      "decisions": [
+        "agent output",
+        "agent plan",
+        "build artifact",
+        "editor",
+        "experiment"
+      ],
+      "false_complete": 6,
+      "false_missing": 0,
+      "fields": 111,
+      "named": 102,
+      "threshold": null
+    }
+  },
+  "event-42": {
+    "visible": {
+      "exact": [
+        "build artifact",
+        "change request"
+      ],
+      "decisions": [
+        "agent output",
+        "agent plan",
+        "build artifact",
+        "change request",
+        "experiment"
+      ],
+      "false_complete": 5,
+      "false_missing": 0,
+      "fields": 115,
+      "named": 110,
+      "threshold": null
+    },
+    "hidden": {
+      "exact": [
+        "agent plan",
+        "assistant session",
+        "change request"
+      ],
+      "decisions": [
+        "agent output",
+        "agent plan",
+        "assistant session",
+        "build artifact",
+        "change request"
+      ],
+      "false_complete": 3,
+      "false_missing": 0,
+      "fields": 118,
+      "named": 112,
+      "threshold": null
+    }
+  },
+  "event-43": {
+    "visible": {
+      "exact": [],
+      "decisions": [
+        "agent output",
+        "agent plan",
+        "build artifact"
+      ],
+      "false_complete": 11,
+      "false_missing": 0,
+      "fields": 98,
+      "named": 92,
+      "threshold": null
+    },
+    "hidden": {
+      "exact": [
+        "agent plan",
+        "editor"
+      ],
+      "decisions": [
+        "agent output",
+        "agent plan",
+        "build artifact",
+        "change request",
+        "editor"
+      ],
+      "false_complete": 5,
+      "false_missing": 0,
+      "fields": 112,
+      "named": 106,
+      "threshold": null
+    }
+  }
+}
