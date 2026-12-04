@@ -1,0 +1,20 @@
+# When does a coding-agent comparison support a rollout?
+
+This private follow-up isolates evidence selection. Describe observed rates, estimate under independent assignment, request a credible assignment design, or recover missing outcomes. The task asks which analysis is justified under stated assumptions. It does not estimate effect sizes or uncertainty.
+
+## Protocol fixed before inference
+
+Twelve fictional cases have two sides and two wordings per side. Six pairs change the goal. Six change the evidence. A lottery can concern assignment or a dashboard. A missing field can be irrelevant or essential. We wrote these narratives separately from the practice generator. They lack outside validation. Do not tune on them. The earlier reserved quiz stays separate.
+
+The primary comparison subtracts shuffled from paired within each seed. A case passes only if all four actions are correct. Also report individual accuracy, each case, unsupported rollout estimates and unnecessary requests. Compare original Glimmer, ordinary single-turn training, shuffled two-turn conversations and matched two-turn conversations. All training arms use the same 144 supervised examples, eight updates and seeds 41–43. Shuffling rotates second turns between projects. It changes target order. Matched conversations always switch actions. Test prompts are single-turn with identical examples and greedy decoding. Report every seed even when worse. Three seeds and twelve dependent scenarios cannot establish broad superiority.
+
+Spark 1.3 is a separate hosted reference. Four fresh playground batches each contain one item per case in shuffled order. Spark sees the same decision rules but has different inference settings and cross-item context. Treat the comparison as descriptive. Use only fictional cases and no reference answers. Keep hosted outputs out of training. Request a separate critique after prediction.
+
+From the checkout root use Python 3.12 and the pinned Glimmer environment for training. Compare build output with frozen.json. Upload only the four JSONL inputs to the private training job. The model sees message content only.
+
+```bash
+m=competition.metric_twins.effort.choices.evidence
+python -m "$m.build" /tmp/evidence
+bash competition/metric_twins/effort/choices/evidence/run.sh /tmp/evidence /tmp/evidence-out
+python -m "$m.score" /tmp/evidence-out
+```
