@@ -21,6 +21,7 @@ table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:t
 <header><b>METRIC TWINS</b><span>Halo · Muse Glimmer 30B · Private experiment</span></header>
 <h1>Can we account for every ticket?</h1>
 <p>Each ID needs a known yes or no for the requested outcome. An ID can appear in several places. Decide whether each report has enough evidence to calculate the rate for the entire group.</p>
+<p><button id="incident">Try incident 702</button> <button id="builds">Try the 80 builds</button></p>
 <p><label><input type="checkbox" id="examples"> Use predictions with four worked examples</label></p><nav><label>Study<select id="study"><option>Change the records</option><option>Change the question</option><option>80-build illustration</option></select></label><label>Case<select id="case"></select></label><label>Presentation<select id="view"><option>First</option><option>Alternate</option></select></label><button id="next">Next pair →</button></nav>
 <div class="grid" id="pair"></div>
 <button class="primary" id="reveal">Reveal the evidence and model answers</button>
@@ -37,6 +38,11 @@ let data,shown=false,picks=['',''],model='sources-41';
 function init(){data=studies[$('study').selectedIndex===2?4+Number($('examples').checked):$('study').selectedIndex+($('examples').checked?2:0)];$('case').replaceChildren();data.cases.forEach((c,i)=>$('case').add(new Option((i+1)+' · '+Object.values(c)[0].noun,i)));reset()}
 function reset(){shown=false;picks=['',''];draw()}
 $('examples').onchange=()=>{data=studies[$('study').selectedIndex===2?4+Number($('examples').checked):$('study').selectedIndex+($('examples').checked?2:0)];draw()};$('study').onchange=init;$('case').onchange=reset;$('view').onchange=reset;$('next').onclick=()=>{$('case').selectedIndex=($('case').selectedIndex+1)%data.cases.length;reset()};
+function example(study,index,worked){
+ $('study').selectedIndex=study;$('view').selectedIndex=0;$('examples').checked=worked;model='sources-41';init();$('case').selectedIndex=index;reset();
+}
+$('incident').onclick=()=>example(1,5,true);
+$('builds').onclick=()=>example(2,0,false);
 $('reveal').onclick=()=>{shown=!shown;draw()};
 function ids(p,values,gaps){let bar=add(p,'div','','ids');for(let id of values){let missing=gaps?.includes(id);add(bar,'span',String(id)+(missing?' ?':''),'id '+(gaps?(missing?'bad':'ok'):''))}}
 function draw(){

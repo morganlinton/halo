@@ -2,6 +2,8 @@
 
 The [previous ledger case](../evidence/results/README.md) exposed a repeated mistake. A backup that fills five gaps and one that duplicates five known records received the same answer from every trained adapter. This study tests whether separating source selection from ID matching fixes that error.
 
+See [all measured results](results/README.md) and [which pairs survived retraining](results/consistency.md). The offline viewer below includes a shortcut to incident 702, where all three ordinary source selectors used the wrong event.
+
 ## Protocol before inference
 
 Every prompt supplies the roster, source descriptions and IDs. We assume authoritative records agree and that missing verdicts cannot be inferred. Each ID denotes one assigned item. The primary score counts a pair only when both decisions are correct in both presentations. Report all 36 pairs, false declarations of completeness on 72 incomplete prompts, unnecessary requests on 72 complete prompts and invalid outputs. Also score exact missing IDs and exact source selection where applicable. A correct decision can hide a wrong source choice.

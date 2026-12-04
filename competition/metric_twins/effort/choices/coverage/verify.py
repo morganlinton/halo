@@ -6,7 +6,7 @@ import tempfile
 from contextlib import closing
 from pathlib import Path
 
-from . import build, controls, ledger, reference, switch
+from . import build, consistency, controls, ledger, reference, switch
 from .score import interpret, read, report
 
 HERE = Path(__file__).parent
@@ -38,6 +38,7 @@ def sql_check(rows):
 
 def verify():
     root = HERE / "results"
+    require(consistency.table(root) == (root / "consistency.md").read_text(), "consistency")
     with tempfile.TemporaryDirectory() as tmp:
         p = Path(tmp)
         for name, fn in [("frozen", build.build), ("switch", switch.build), ("combined", controls.prepare)]:

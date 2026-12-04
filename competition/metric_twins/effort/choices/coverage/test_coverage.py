@@ -4,12 +4,29 @@ import unittest
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from . import controls, ledger, switch
+from . import consistency, controls, ledger, switch
 from .build import ARMS, TEST, TRAIN, build, corpus, target, truth
 from .score import interpret, reconcile, score
 
 
 class CoverageTests(unittest.TestCase):
+    def test_consistency_requires_same_pairs(self):
+        runs = {
+            f"sources-{seed}": {"pairs": {"decision": {"passed": ["shared", str(seed)]}}}
+            for seed in (41, 42, 43)
+        }
+        self.assertEqual(consistency.passed(runs, "sources", "decision"), {"shared"})
+        del runs["sources-43"]
+        with self.assertRaises(KeyError):
+            consistency.passed(runs, "sources", "decision")
+
+    def test_format_ceiling_keeps_valid_errors(self):
+        rows = ledger.records()
+        predictions = {r["id"]: "invalid" for r in rows}
+        self.assertEqual(consistency.ceiling(rows, predictions), 1)
+        predictions["0/0/0"] = "NONE"
+        self.assertEqual(consistency.ceiling(rows, predictions), 0)
+
     def test_pairs(self):
         for split in (False, True):
             groups = defaultdict(list)
