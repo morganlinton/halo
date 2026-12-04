@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metric Twins · What does this record prove?</title>
+<style>
+*{box-sizing:border-box}body{max-width:1150px;margin:3em auto;padding:0 4%;font:17px/1.5 system-ui;background:#f6f6f1;color:#17333c}
+header{font-size:13px;letter-spacing:.1em;border-bottom:1px solid #becac4;padding-bottom:13px}
+h1{font:clamp(32px,5vw,60px)/1.1 Georgia;margin:24px 0}h2{font-size:23px}p{max-width:78ch}
+nav,main{display:flex;flex-wrap:wrap;gap:16px}label,small{font-size:14px;color:#52666e}select,button{display:block;padding:10px;font:inherit;background:white;border:1px solid #678081;border-radius:9px;color:inherit;cursor:pointer}
+article{flex:1 1 365px;background:white;border:1px solid #d1dbd6;border-radius:15px;padding:20px;margin:18px 0}
+section{padding:13px 0;border-top:1px solid #d1dbd6}small{display:block}.bad{color:#9b3417}.ok{color:#00644d}
+button{margin-top:18px;background:#075b53;color:white}.out{background:#edf3ef;padding:12px;border-radius:8px}
+</style>
+<header>METRIC TWINS &nbsp; / &nbsp; HALO · MUSE GLIMMER 30B</header>
+<h1>What does this record prove?</h1>
+<p>One set of records, two questions. We need a verdict for every assigned ID. Choose a model and see whether it counts the right evidence when the question changes.</p>
+<nav>
+<label>Workflow<select id="case"></select></label>
+<label>Training<select id="model"></select></label>
+<label>How to decide<select id="mode"><option value="event">Name the events</option><option value="direct">Answer yes or no</option><option value="calibrated">Use the development cutoff</option></select></label>
+<label>Wording<select id="view"><option>First</option><option>Alternate</option></select></label>
+</nav>
+<p id="summary"></p><button id="toggle">Reveal model answers</button><main></main>
+<small>Private replay of synthetic records. Glimmer reads one field description and two possible event names at a time. Code checks which IDs the selected fields cover. The model never sees the IDs. The reference defines what each field measures in this exercise.</small>
+<script>
+const [rows,scores,votes]=/*DATA*/null,by=id=>document.getElementById(id);
+function add(p,tag,s,c=''){let n=document.createElement(tag);n.textContent=s;n.className=c;p.append(n);return n}
+rows.filter((_,i)=>i%16===0).forEach((r,i)=>by('case').add(new Option(r.domain,i)));
+Object.keys(scores).forEach(n=>by('model').add(new Option(n==='base'?'Original Glimmer':n,n)));
+by('case').value='1';by('model').value='event-41';let show=false;
+function draw(){
+ const name=by('model').value,mode=by('mode').value,v=scores[name][mode],start=16*by('case').selectedIndex+8*by('view').selectedIndex;
+ by('summary').textContent='Across 12 workflows, this combination chose exactly the right evidence on '+v.exact.length+' and got every coverage decision right on '+v.decisions.length+'. It called '+v.false_complete+' of 24 incomplete reports complete.';
+ by('toggle').textContent=show?'Hide answers':'Reveal model answers';
+ let main=document.querySelector('main');main.replaceChildren();
+ for(let i of [start,start+4]){
+  let r=rows[i],card=add(main,'article',''),gold=new Set(r.roster),guess=new Set(r.roster);
+  add(card,'small','REQUESTED EVENT');add(card,'h2',r.goals[r.target-1]);add(card,'p','Assigned IDs · '+r.roster.join(', '));
+  let meaning=['neither',...r.goals,'both events'];
+  for(let k=i;k<i+4;k++){
+   let f=rows[k],box=add(card,'section',''),[keep,code]=votes[name][mode][k],valid=Boolean(f.code&f.target);
+   add(box,'strong',f.field);add(box,'small',f.ids.join(', '));
+   f.ids.forEach(id=>{if(keep)guess.delete(id);if(valid)gold.delete(id)});
+   if(show){
+    if(code!==null)add(box,'div','Glimmer says it measures '+meaning[code],code===f.code?'ok':'bad');
+    add(box,'div','Reference · '+meaning[f.code]);
+    add(box,'div','Glimmer '+(keep?'includes':'excludes')+' this field · '+(keep===valid?'correct':'incorrect'),keep===valid?'ok':'bad');
+   }
+  }
+  if(show){let label=s=>s.size?'Missing '+[...s].join(', '):'Complete',out=add(card,'div','','out');add(out,'strong','Reference · '+label(gold));add(out,'div','Model + code · '+label(guess),label(gold)===label(guess)?'ok':'bad')}
+ }
+}
+for(let id of ['case','model','mode','view'])by(id).onchange=draw;
+by('toggle').onclick=()=>{show=!show;draw()};draw();
+</script></html>

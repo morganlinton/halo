@@ -23,3 +23,13 @@ bash competition/metric_twins/effort/choices/coverage/events/run.sh /tmp/events 
 python -m "$m.score" /tmp/event-results
 python -m unittest "$m.test_events"
 ```
+
+## Exploratory follow-up
+
+After the first training seed, we saw that the event label sometimes changed when only the requested goal changed. We wrote eight additional workflows. On these fresh examples, compare revealing the goal with withholding it in both the demonstrations and the query. Use the same template in both conditions, closer to practice wording than the main quiz. Reverse event order in the second presentation. Reuse each hidden prediction for both goals. This guarantees consistency across goals but does not guarantee correctness. Compare the two conditions within this follow-up only. Report exact selection, coverage errors and event labels for the original and all three event adapters. Do not retrain.
+
+```bash
+python -m "$m.blind" /tmp/hidden.jsonl
+bash competition/metric_twins/effort/choices/coverage/events/blind.sh /tmp/hidden.jsonl /tmp/event-results /tmp/hidden-results
+python -m "$m.blind" /tmp/hidden-results
+```

@@ -3,11 +3,38 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from . import blind
+from .audit import beats, check_sql
 from .build import DEV, TEST, TRAIN, answer, prepare, records
 from .score import evaluate, threshold
 
 
 class EventTests(unittest.TestCase):
+    def test_advance_requires_two_wins_and_fewer_false_claims(self):
+        def row(n, errors):
+            return {"exact": list(range(n)), "false_complete": errors}
+
+        control = [row(1, 1)] * 3
+        self.assertTrue(beats([row(2, 0)] * 3, control))
+        self.assertFalse(beats([row(2, 1)] * 3, control))
+        self.assertFalse(beats([row(4, 0), row(1, 0), row(0, 0)], control))
+
+    def test_hidden(self):
+        self.assertFalse({d[0] for d in blind.DOMAINS} & {d[0] for d in TRAIN + DEV + TEST})
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "probe"
+            self.assertEqual(blind.prepare(path), Path(__file__).with_name("blind.sha256").read_text().strip())
+            items = [json.loads(s) for s in path.read_text().splitlines()]
+            self.assertEqual(len(items), 192)
+            for item in items:
+                self.assertEqual("Requested:" in str(item["messages"]), "/shared/" not in item["id"])
+            labels = {blind.key(r, b): answer(r, "event") for r in blind.rows() for b in (True, False)}
+            path.write_text(
+                "\n".join(json.dumps({"id": k, **{x: int(x == v) for x in "ABCD"}}) for k, v in labels.items())
+            )
+            for v in blind.evaluate(path).values():
+                self.assertEqual((len(v["exact"]), v["false_complete"], v["named"]), (8, 0, 128))
+
     def test_freeze(self):
         self.assertEqual(len({x[0] for x in TRAIN + DEV + TEST}), 34)
         with tempfile.TemporaryDirectory() as tmp:
@@ -43,6 +70,7 @@ class EventTests(unittest.TestCase):
                     pred[arm + "/" + r["id"]] = {k: int(k == answer(r, arm)) for k in "NYABCD"}
         for mode in ("direct", "event", "calibrated"):
             v = evaluate(pred, mode)
+            check_sql(pred, mode, v)
             self.assertEqual((len(v["exact"]), len(v["decisions"]), v["false_complete"]), (12, 12, 0))
         before = threshold(pred)
         for key, v in pred.items():

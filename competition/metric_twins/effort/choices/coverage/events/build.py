@@ -174,7 +174,11 @@ LABELS = "DABC"
 
 def records(split):
     rng = random.Random({"train": 141, "dev": 142, "test": 143}[split])
-    for i, (domain, a, b, x, y, z) in enumerate({"train": TRAIN, "dev": DEV, "test": TEST}[split]):
+    yield from generate(split, {"train": TRAIN, "dev": DEV, "test": TEST}[split], rng)
+
+
+def generate(split, domains, rng):
+    for i, (domain, a, b, x, y, z) in enumerate(domains):
         roster = rng.sample(range(100, 999), 8)
         fields = [(x, 1), (y, 2), (f"separate verdicts for {x} and {y}", 3), (z, 0)]
         if split != "train" and i % 3 == 1:
@@ -239,11 +243,16 @@ def turn(r, arm):
     ]
 
 
-def prepare(root):
-    root.mkdir(parents=True, exist_ok=False)
+def practice():
     train = list(records("train"))
     random.Random(170).shuffle(train)
     demos = [next(r for r in train if r["code"] == c and r["target"] == (2 if c == 3 else 1)) for c in range(4)]
+    return train, demos
+
+
+def prepare(root):
+    root.mkdir(parents=True, exist_ok=False)
+    train, demos = practice()
     probe = []
     for arm, instruction in INSTRUCTIONS.items():
         system = [{"role": "system", "content": SYSTEM + " " + RULE + " " + instruction + " Reply with one letter."}]

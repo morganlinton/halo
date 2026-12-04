@@ -40,8 +40,12 @@ def decide(r, pred, mode, t):
 
 def evaluate(pred, mode):
     t = threshold(pred)
+    return measure(pred, mode, t, records("test"))
+
+
+def measure(pred, mode, t, data):
     groups = defaultdict(list)
-    for r in records("test"):
+    for r in data:
         groups[r["id"].rsplit("/", 1)[0]].append(r)
     pairs = defaultdict(list)
     false_complete = false_missing = correct = names = 0
