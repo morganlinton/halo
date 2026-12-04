@@ -10,7 +10,7 @@ In the [record coverage study](effort/choices/coverage/results/README.md), Halo 
 
 The [field selection follow-up](effort/choices/coverage/eligibility/results/README.md) removes formatting errors by requiring a yes or no for each field. Training still produced inconsistent answers across seeds.
 
-The [event study](effort/choices/coverage/events/results/README.md) tests what each field proves. Hiding the requested goal helped original Glimmer on a small follow-up. We have yet to show that training adds a reliable gain over that prompt.
+The [event study](effort/choices/coverage/events/results/README.md) tests what each field proves. Hiding the requested goal helped original Glimmer on a small follow-up. On the [larger quiz](effort/choices/coverage/events/independent/results/README.md), reversing the event order in practice improved consistency but increased false claims of completeness.
 
 The [repeated execution test](effort/decisions/results/README.md) found no average advantage for twins. The [next study](effort/decisions/NEXT.md) asks when a recommendation should change.
 

@@ -470,6 +470,66 @@ result:
     - {"label": "Hidden goal study exact, event-43, hidden", "baseline": 2, "value": 2}
     - {"label": "Hidden goal study decisions, event-43, hidden", "baseline": 6, "value": 5}
     - {"label": "Hidden goal study false_complete, event-43, hidden", "baseline": 1, "value": 5}
+    - {"label": "Independent exact /48, base", "baseline": 9, "value": 9}
+    - {"label": "Independent decisions /48, base", "baseline": 23, "value": 23}
+    - {"label": "Independent named /384, base", "baseline": 290, "value": 290}
+    - {"label": "Independent false_complete /96, base", "baseline": 22, "value": 22}
+    - {"label": "Independent false_missing /96, base", "baseline": 18, "value": 18}
+    - {"label": "Independent order_disagreements /192, base", "baseline": 70, "value": 70}
+    - {"label": "Independent exact /48, visible-41", "baseline": 9, "value": 5}
+    - {"label": "Independent decisions /48, visible-41", "baseline": 23, "value": 19}
+    - {"label": "Independent named /384, visible-41", "baseline": 290, "value": 278}
+    - {"label": "Independent false_complete /96, visible-41", "baseline": 22, "value": 35}
+    - {"label": "Independent false_missing /96, visible-41", "baseline": 18, "value": 12}
+    - {"label": "Independent order_disagreements /192, visible-41", "baseline": 70, "value": 81}
+    - {"label": "Independent exact /48, hidden-41", "baseline": 9, "value": 8}
+    - {"label": "Independent decisions /48, hidden-41", "baseline": 23, "value": 21}
+    - {"label": "Independent named /384, hidden-41", "baseline": 290, "value": 300}
+    - {"label": "Independent false_complete /96, hidden-41", "baseline": 22, "value": 33}
+    - {"label": "Independent false_missing /96, hidden-41", "baseline": 18, "value": 10}
+    - {"label": "Independent order_disagreements /192, hidden-41", "baseline": 70, "value": 62}
+    - {"label": "Independent exact /48, reversed-41", "baseline": 9, "value": 15}
+    - {"label": "Independent decisions /48, reversed-41", "baseline": 23, "value": 27}
+    - {"label": "Independent named /384, reversed-41", "baseline": 290, "value": 318}
+    - {"label": "Independent false_complete /96, reversed-41", "baseline": 22, "value": 33}
+    - {"label": "Independent false_missing /96, reversed-41", "baseline": 18, "value": 2}
+    - {"label": "Independent order_disagreements /192, reversed-41", "baseline": 70, "value": 34}
+    - {"label": "Independent exact /48, visible-42", "baseline": 9, "value": 26}
+    - {"label": "Independent decisions /48, visible-42", "baseline": 23, "value": 34}
+    - {"label": "Independent named /384, visible-42", "baseline": 290, "value": 340}
+    - {"label": "Independent false_complete /96, visible-42", "baseline": 22, "value": 22}
+    - {"label": "Independent false_missing /96, visible-42", "baseline": 18, "value": 3}
+    - {"label": "Independent order_disagreements /192, visible-42", "baseline": 70, "value": 26}
+    - {"label": "Independent exact /48, hidden-42", "baseline": 9, "value": 0}
+    - {"label": "Independent decisions /48, hidden-42", "baseline": 23, "value": 4}
+    - {"label": "Independent named /384, hidden-42", "baseline": 290, "value": 190}
+    - {"label": "Independent false_complete /96, hidden-42", "baseline": 22, "value": 40}
+    - {"label": "Independent false_missing /96, hidden-42", "baseline": 18, "value": 44}
+    - {"label": "Independent order_disagreements /192, hidden-42", "baseline": 70, "value": 158}
+    - {"label": "Independent exact /48, reversed-42", "baseline": 9, "value": 21}
+    - {"label": "Independent decisions /48, reversed-42", "baseline": 23, "value": 30}
+    - {"label": "Independent named /384, reversed-42", "baseline": 290, "value": 327}
+    - {"label": "Independent false_complete /96, reversed-42", "baseline": 22, "value": 35}
+    - {"label": "Independent false_missing /96, reversed-42", "baseline": 18, "value": 2}
+    - {"label": "Independent order_disagreements /192, reversed-42", "baseline": 70, "value": 22}
+    - {"label": "Independent exact /48, visible-43", "baseline": 9, "value": 17}
+    - {"label": "Independent decisions /48, visible-43", "baseline": 23, "value": 26}
+    - {"label": "Independent named /384, visible-43", "baseline": 290, "value": 318}
+    - {"label": "Independent false_complete /96, visible-43", "baseline": 22, "value": 20}
+    - {"label": "Independent false_missing /96, visible-43", "baseline": 18, "value": 14}
+    - {"label": "Independent order_disagreements /192, visible-43", "baseline": 70, "value": 39}
+    - {"label": "Independent exact /48, hidden-43", "baseline": 9, "value": 11}
+    - {"label": "Independent decisions /48, hidden-43", "baseline": 23, "value": 28}
+    - {"label": "Independent named /384, hidden-43", "baseline": 290, "value": 313}
+    - {"label": "Independent false_complete /96, hidden-43", "baseline": 22, "value": 26}
+    - {"label": "Independent false_missing /96, hidden-43", "baseline": 18, "value": 4}
+    - {"label": "Independent order_disagreements /192, hidden-43", "baseline": 70, "value": 48}
+    - {"label": "Independent exact /48, reversed-43", "baseline": 9, "value": 5}
+    - {"label": "Independent decisions /48, reversed-43", "baseline": 23, "value": 21}
+    - {"label": "Independent named /384, reversed-43", "baseline": 290, "value": 281}
+    - {"label": "Independent false_complete /96, reversed-43", "baseline": 22, "value": 39}
+    - {"label": "Independent false_missing /96, reversed-43", "baseline": 18, "value": 7}
+    - {"label": "Independent order_disagreements /192, reversed-43", "baseline": 70, "value": 61}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)

@@ -31,3 +31,14 @@ bash competition/metric_twins/effort/choices/coverage/events/independent/run.sh 
 python -m "$m.score" /tmp/independent-results
 python -m unittest "$m.test_independent"
 ```
+
+## Results and CPU replay
+
+Read the [findings](results/README.md) and [full comparison](results/tables.md). The audit regenerates input digests, checks training records, verifies roster decisions independently in SQLite and reproduces the paired analysis. The viewer works offline.
+
+```bash
+r=competition/metric_twins/effort/choices/coverage/events/independent/results
+python -m "$m.score" "$r" | diff - "$r/scores.json"
+python -m "$m.audit" "$r" | diff - "$r/tables.md"
+python -m "$m.view" "$r" /tmp/independent.html
+```
