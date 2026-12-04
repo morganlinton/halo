@@ -8,6 +8,8 @@ We use Halo to post-train Muse Glimmer 30B for the Meta track. Glimmer sees a qu
 
 In the [record coverage study](effort/choices/coverage/results/README.md), Halo teaches Glimmer to choose the records that answer an engineering question. Code checks which IDs those records cover. This works best when the records change. Changing the requested outcome still fools the model. The study is exploratory and uses a separate evaluation.
 
+The [field selection follow-up](effort/choices/coverage/eligibility/results/README.md) removes formatting errors by requiring a yes or no for each field. Training still produced inconsistent answers across seeds.
+
 The [repeated execution test](effort/decisions/results/README.md) found no average advantage for twins. The [next study](effort/decisions/NEXT.md) asks when a recommendation should change.
 
 The [agent decision pilot](effort/choices/README.md) tests whether Glimmer can select a calculation or ask for evidence. The [calculator results](effort/choices/menu-results/README.md) include the direct label swap, all failed pairs and a check on the scoring rules. These development studies leave the original candidate fixed.

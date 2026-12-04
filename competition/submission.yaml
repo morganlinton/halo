@@ -359,6 +359,30 @@ result:
     - {"label": "Coverage switch-examples decisions /16, sources-43", "baseline": 5, "value": 9}
     - {"label": "Coverage switch-examples decisions /16, paired-43", "baseline": 5, "value": 11}
     - {"label": "Coverage switch-examples decisions /16, shuffled-43", "baseline": 5, "value": 11}
+    - {"label": "Eligibility exact_sources /32, overlap", "baseline": 0, "value": 0}
+    - {"label": "Eligibility decision /32, overlap", "baseline": 12, "value": 8}
+    - {"label": "Eligibility exact_sources /32, base", "baseline": 0, "value": 0}
+    - {"label": "Eligibility decision /32, base", "baseline": 12, "value": 12}
+    - {"label": "Eligibility exact_sources /32, ordinary-41", "baseline": 0, "value": 0}
+    - {"label": "Eligibility decision /32, ordinary-41", "baseline": 12, "value": 8}
+    - {"label": "Eligibility exact_sources /32, matched-41", "baseline": 0, "value": 0}
+    - {"label": "Eligibility decision /32, matched-41", "baseline": 12, "value": 11}
+    - {"label": "Eligibility exact_sources /32, shuffled-41", "baseline": 0, "value": 0}
+    - {"label": "Eligibility decision /32, shuffled-41", "baseline": 12, "value": 9}
+    - {"label": "Eligibility exact_sources /32, ordinary-42", "baseline": 0, "value": 0}
+    - {"label": "Eligibility decision /32, ordinary-42", "baseline": 12, "value": 8}
+    - {"label": "Eligibility exact_sources /32, matched-42", "baseline": 0, "value": 0}
+    - {"label": "Eligibility decision /32, matched-42", "baseline": 12, "value": 8}
+    - {"label": "Eligibility exact_sources /32, shuffled-42", "baseline": 0, "value": 0}
+    - {"label": "Eligibility decision /32, shuffled-42", "baseline": 12, "value": 6}
+    - {"label": "Eligibility exact_sources /32, ordinary-43", "baseline": 0, "value": 0}
+    - {"label": "Eligibility decision /32, ordinary-43", "baseline": 12, "value": 12}
+    - {"label": "Eligibility exact_sources /32, matched-43", "baseline": 0, "value": 0}
+    - {"label": "Eligibility decision /32, matched-43", "baseline": 12, "value": 9}
+    - {"label": "Eligibility exact_sources /32, shuffled-43", "baseline": 0, "value": 0}
+    - {"label": "Eligibility decision /32, shuffled-43", "baseline": 12, "value": 13}
+    - {"label": "Eligibility stopped job original exact sources /32", "baseline": 0, "value": 0}
+    - {"label": "Eligibility stopped job original decisions /32", "baseline": 12, "value": 12}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)

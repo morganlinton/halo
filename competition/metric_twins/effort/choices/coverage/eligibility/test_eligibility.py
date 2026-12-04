@@ -6,12 +6,28 @@ from pathlib import Path
 
 from ..build import truth
 from ..verify import sql_check
+from .audit import detail, qualifies, ranking
 from .build import TEST, TRAIN, cases, prepare
 from .cli import arguments
 from .score import evaluate
 
 
 class EligibilityTests(unittest.TestCase):
+    def test_advance_rule(self):
+        def run(n, errors=0):
+            return {"pairs": {"exact_sources": {"count": n}}, "questions": {"false_complete": errors}}
+
+        runs = {"base": run(1)}
+        for seed in (41, 42, 43):
+            for arm in ("ordinary", "matched", "shuffled"):
+                runs[f"{arm}-{seed}"] = run(3 if arm == "matched" else 2)
+        self.assertTrue(qualifies(runs))
+        runs["matched-42"] = run(3, 1)
+        self.assertFalse(qualifies(runs))
+        runs["matched-42"] = run(2)
+        runs["matched-43"] = run(2)
+        self.assertFalse(qualifies(runs))
+
     def test_launch_arguments(self):
         self.assertIsNone(arguments(["probe", "output"]).adapter)
         self.assertEqual(arguments(["probe", "output", "--adapter", "/tmp/checkpoint-8"]).adapter, "/tmp/checkpoint-8")
@@ -52,6 +68,8 @@ class EligibilityTests(unittest.TestCase):
                 for k, v in r["feeds"].items()
             ]
             p.write_text("\n".join(lines))
+            self.assertEqual(ranking(p), [160, 0])
+            self.assertEqual(detail(p), [512, 0, 0, 160, 96])
             self.assertEqual(evaluate(p)["pairs"]["exact_sources"]["count"], 32)
             p.write_text("\n".join(lines + [lines[0]]))
             with self.assertRaises(ValueError):
