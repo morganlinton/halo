@@ -1,0 +1,51 @@
+"""Restrict each independent field judgment to the same two single-token options."""
+
+import json
+import sys
+from pathlib import Path
+
+import torch
+from peft import PeftModel
+from transformers import AutoModelForImageTextToText, AutoTokenizer
+
+from competition.metric_twins.muse.predict import MODEL, REVISION, TEMPLATE
+
+
+def main():
+    source, dest, *adapter = sys.argv[1:]
+    tok = AutoTokenizer.from_pretrained(MODEL, revision=REVISION, padding_side="left")
+    tok.chat_template = TEMPLATE.read_text()
+    ids = [tok.encode(x, add_special_tokens=False) for x in ("N", "Y")]
+    if any(len(x) != 1 for x in ids) or ids[0] == ids[1]:
+        raise ValueError(ids)
+    model = AutoModelForImageTextToText.from_pretrained(
+        MODEL, revision=REVISION, dtype=torch.bfloat16, device_map={"": "cuda:0"}, attn_implementation="sdpa"
+    )
+    if adapter:
+        model = PeftModel.from_pretrained(model, adapter[0])
+    model.eval()
+    rows = [json.loads(x) for x in Path(source).read_text().splitlines()]
+    with Path(dest).open("x") as out, torch.inference_mode():
+        for i in range(0, len(rows), 8):
+            batch = rows[i : i + 8]
+            prompts = [
+                tok.apply_chat_template(r["messages"], tokenize=False, add_generation_prompt=True)
+                + " to=user<|message|>"
+                for r in batch
+            ]
+            inputs = tok(prompts, padding=True, add_special_tokens=False, return_tensors="pt").to("cuda")
+            logits = model.generate(
+                **inputs,
+                max_new_tokens=1,
+                do_sample=False,
+                return_dict_in_generate=True,
+                output_logits=True,
+                pad_token_id=tok.pad_token_id,
+            ).logits[0]
+            values = logits[:, [x[0] for x in ids]].float().tolist()
+            for row, (no, yes) in zip(batch, values, strict=True):
+                out.write(json.dumps({"id": row["id"], "no": no, "yes": yes}, allow_nan=False) + "\n")
+
+
+if __name__ == "__main__":
+    main()
