@@ -12,13 +12,13 @@ from competition.metric_twins.muse.predict import MODEL, REVISION, TEMPLATE
 from .cli import arguments
 
 
-def main():
+def predict(labels="NY"):
     args = arguments()
     source, dest, adapter = args.source, args.dest, args.adapter
     tok = AutoTokenizer.from_pretrained(MODEL, revision=REVISION, padding_side="left")
     tok.chat_template = TEMPLATE.read_text()
-    ids = [tok.encode(x, add_special_tokens=False) for x in ("N", "Y")]
-    if any(len(x) != 1 for x in ids) or ids[0] == ids[1]:
+    ids = [tok.encode(x, add_special_tokens=False) for x in labels]
+    if any(len(x) != 1 for x in ids) or len({x[0] for x in ids}) != len(ids):
         raise ValueError(ids)
     model = AutoModelForImageTextToText.from_pretrained(
         MODEL, revision=REVISION, dtype=torch.bfloat16, device_map={"": "cuda:0"}, attn_implementation="sdpa"
@@ -45,9 +45,12 @@ def main():
                 pad_token_id=tok.pad_token_id,
             ).logits[0]
             values = logits[:, [x[0] for x in ids]].float().tolist()
-            for row, (no, yes) in zip(batch, values, strict=True):
-                out.write(json.dumps({"id": row["id"], "no": no, "yes": yes}, allow_nan=False) + "\n")
+            for row, scores in zip(batch, values, strict=True):
+                result = (
+                    dict(zip(labels, scores, strict=True)) if labels != "NY" else {"no": scores[0], "yes": scores[1]}
+                )
+                out.write(json.dumps({"id": row["id"], **result}, allow_nan=False) + "\n")
 
 
 if __name__ == "__main__":
-    main()
+    predict()
