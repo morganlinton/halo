@@ -23,3 +23,13 @@ bash competition/metric_twins/effort/choices/coverage/run.sh /tmp/coverage /tmp/
 python -m "$m.score" /tmp/coverage-results
 python -m unittest "$m.test_coverage"
 ```
+
+## Secondary question change test
+
+After launching training and before reading any predictions, we wrote 16 additional pairs by hand. Keep the full record collection fixed. Change which outcome the engineer needs, such as initial approval versus actual merge. Repeat with source letters reassigned. Twelve pairs require a changed decision. Four keep the same decision. Some fields establish two outcomes. One question has no eligible source. The primary study never includes these cases. Apply the same scoring to every saved adapter without further training. Require correct decisions for both goals under both assignments. Also check the exact source set because an incorrect source can yield the right decision.
+
+```bash
+python -m "$m.switch" /tmp/switch
+bash competition/metric_twins/effort/choices/coverage/switch.sh /tmp/switch /tmp/coverage-results /tmp/switch-results
+python -m "$m.switch" /tmp/switch-results --score
+```

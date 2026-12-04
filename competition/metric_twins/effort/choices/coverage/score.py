@@ -62,8 +62,9 @@ def assess(row, arm, raw):
     }
 
 
-def score(arm, pred):
-    data = corpus(True)
+def score(arm, pred, data=None):
+    if data is None:
+        data = corpus(True)
     if set(pred) != {row["id"] for row in data}:
         raise ValueError("Wrong prediction IDs")
     totals = Counter()
@@ -91,12 +92,12 @@ def score(arm, pred):
     return {"questions": dict(totals), "pairs": pairs}
 
 
-def report(root):
-    runs = {f"base-{arm}": score(arm, read(root / f"base-{arm}.jsonl")) for arm in ARMS}
+def report(root, data=None):
+    runs = {f"base-{arm}": score(arm, read(root / f"base-{arm}.jsonl"), data) for arm in ARMS}
     for seed in SEEDS:
         for arm in (*ARMS, "paired", "shuffled"):
             name = f"{arm}-{seed}"
-            runs[name] = score(arm, read(root / (name + ".jsonl")))
+            runs[name] = score(arm, read(root / (name + ".jsonl")), data)
     return runs
 
 

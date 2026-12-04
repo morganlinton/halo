@@ -4,6 +4,7 @@ import unittest
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from . import switch
 from .build import ARMS, TEST, TRAIN, build, corpus, target, truth
 from .score import interpret, reconcile, score
 
@@ -28,8 +29,10 @@ class CoverageTests(unittest.TestCase):
                 )
                 self.assertEqual(bool(truth(a)[1]) != bool(truth(b)[1]), a["kind"] in ("meaning", "identity"))
                 if a["kind"] == "identity":
+
                     def hist(x):
                         return Counter(i for v in x["feeds"].values() for i in v["ids"])
+
                     self.assertEqual(hist(a), hist(b))
 
     def test_duplicates(self):
@@ -65,3 +68,23 @@ class CoverageTests(unittest.TestCase):
                 bags.append(bag)
             self.assertEqual(bags[0], bags[1])
             self.assertEqual(bags[1], bags[2])
+
+
+class SwitchTests(unittest.TestCase):
+    def test_switch(self):
+        rows = switch.records()
+        for i in range(0, len(rows), 4):
+            a, b, c, d = rows[i : i + 4]
+            def visible(x):
+                return {k: (v["field"], v["ids"]) for k, v in x["feeds"].items()}
+            self.assertEqual(visible(a), visible(c))
+            self.assertEqual(visible(b), visible(d))
+            self.assertEqual(truth(a)[1], truth(b)[1])
+            self.assertEqual(truth(c)[1], truth(d)[1])
+        for arm in ARMS:
+            oracle = {r["id"]: target(r, arm) for r in rows}
+            self.assertEqual(score(arm, oracle, rows)["pairs"]["decision"]["count"], 16)
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(
+                switch.build(Path(tmp) / "data"), json.loads(Path(__file__).with_name("switch.json").read_text())
+            )
