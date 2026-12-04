@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
+test -f scripts/training/sft.py && test -f halo/__init__.py || exit 1
 inputs=$(realpath "$1")
 out=$(realpath "$2")
 mkdir "$out"
@@ -23,3 +24,9 @@ for arm in ordinary contrast; do
  sha256sum "$ckpt/adapter_model.safetensors" >"$out/$arm/adapter.sha256"
  predict "$arm" strong --adapter "$ckpt"
 done
+if [[ -f "$inputs/examples.jsonl" ]]; then
+ predict examples examples
+ for arm in ordinary contrast; do
+  predict "$arm-examples" examples --adapter "/tmp/$arm/model/checkpoint-10"
+ done
+fi

@@ -22,3 +22,7 @@ python -m "$m.score" /tmp/choices/gold.jsonl /tmp/choice-results/*.jsonl
 ```
 
 Compare the generator output with frozen.json. Only the four training and prompt files are needed on the GPU. The scorer rejects missing or duplicate IDs. Responses must give the choice and scores in A,B order, or the requested evidence code. Numeric equality permits equivalent decimal formatting. The stricter pair score penalizes arithmetic errors even when the choice is correct.
+
+## Additional prompt check
+
+The first job returned both original-model predictions and then stopped because the uploaded source archive omitted the Halo training script. Guided Glimmer returned T on 59 of 60 items. Before retrying training we added a separate exploratory check. Run `python -m "$m.examples" /tmp/choices` before the GPU command to include it. All three models receive identical answer examples. The original comparison stays fixed. Package the Halo source and training entry point with the recipe, chat template and experiment scripts. The check uses direct answers with greedy decoding. It cannot establish performance with tools or longer reasoning.
