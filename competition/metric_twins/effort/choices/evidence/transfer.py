@@ -6,6 +6,7 @@ import re
 import sys
 from pathlib import Path
 
+from .audit_cases import prompts, records
 from .build import RULES, SYSTEM, encode, evaluation
 from .score import ARMS, SEEDS, action, read, score
 
@@ -31,7 +32,7 @@ def prepare(path):
                     ],
                 }
             )
-    path.write_bytes(encode(rows))
+    path.write_bytes(encode(rows) + prompts())
 
 
 def decode(raw, mapping):
@@ -44,7 +45,9 @@ def compare(first, second):
     for name in ["base"] + [f"{arm}-{s}" for s in SEEDS for arm in ARMS]:
         original = read(first / (name + ".jsonl"))
         out = read(second / (name + ".jsonl"))
-        if set(out) != {tag + "/" + k for tag in ("rotated", "words") for k in original}:
+        if set(out) != (
+            {tag + "/" + k for tag in ("rotated", "words") for k in original} | {x["id"] for x in records()}
+        ):
             raise ValueError("Missing transfer outputs")
         reports = [score(original)]
         detail = {}
@@ -60,6 +63,13 @@ def compare(first, second):
             detail[tag] = report
             reports.append(report)
         detail["passed_all"] = sorted(set.intersection(*(set(r["passed"]) for r in reports)))
+        wrong = [x["id"] for x in records() if action(out[x["id"]]) != x["answer"]]
+        detail["reconciliation"] = {
+            "wrong": wrong,
+            "correct": len(records()) - len(wrong),
+            "pairs": len(records()) // 2 - len({k.split("/")[0] for k in wrong}),
+            "unsupported_estimate": sum(action(out[x["id"]]) == "E" and x["answer"] in ("S", "M") for x in records()),
+        }
         results[name] = detail
     return results
 

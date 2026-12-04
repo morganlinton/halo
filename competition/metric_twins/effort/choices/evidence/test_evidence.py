@@ -1,11 +1,14 @@
+import hashlib
 import json
 import tempfile
 import unittest
 from collections import Counter
 from pathlib import Path
 
+from .audit_cases import records
 from .build import batches, build, evaluation, practice
 from .score import read, score, spark_import
+from .transfer import CODES, WORDS, decode, prepare
 
 
 class EvidenceTests(unittest.TestCase):
@@ -61,3 +64,30 @@ class EvidenceTests(unittest.TestCase):
                 (root / f"spark-{i}.txt").write_text("\n".join(f"{j}. {x['answer']}" for j, x in enumerate(group, 1)))
             spark_import(root, root / "mapped.jsonl")
             self.assertEqual(score(read(root / "mapped.jsonl"))["counts"]["correct"], 48)
+
+
+class TransferTests(unittest.TestCase):
+    def test_remapping(self):
+        for mapping in (CODES, WORDS):
+            for label, code in mapping.items():
+                self.assertEqual(decode(code, mapping), label)
+        self.assertTrue(all(k != v for k, v in CODES.items()))
+        self.assertEqual(decode("D", WORDS), "?")
+
+    def test_inventory(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "input"
+            prepare(path)
+            lines = path.read_bytes().splitlines(keepends=True)
+            self.assertEqual(len(lines), 128)
+            self.assertEqual(
+                hashlib.sha256(b"".join(lines[:96])).hexdigest(),
+                Path(__file__).with_name("transfer.sha256").read_text().strip(),
+            )
+            self.assertEqual(
+                hashlib.sha256(path.read_bytes()).hexdigest(),
+                Path(__file__).with_name("combined.sha256").read_text().strip(),
+            )
+            self.assertEqual(len({json.loads(x)["id"] for x in lines}), 128)
+            for a, b in zip(records()[::2], records()[1::2], strict=True):
+                self.assertNotEqual(a["answer"], b["answer"])

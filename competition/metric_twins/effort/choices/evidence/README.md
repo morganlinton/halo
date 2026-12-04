@@ -28,3 +28,9 @@ python -m "$m.transfer" /tmp/transfer.jsonl
 bash competition/metric_twins/effort/choices/evidence/transfer.sh /tmp/transfer.jsonl /tmp/evidence-out /tmp/transfer-out
 python -m "$m.transfer" /tmp/transfer-out --original /tmp/evidence-out
 ```
+
+## Additional record checks
+
+After ordinary seed 41 passed every original case, we added 16 pairs requiring reconciliation of assignment rules or records. Examples include duplicate IDs, overlapping exports, changes in endpoint definition and whether a hidden severity flag alters assignment probabilities. This exploratory challenge uses the original letters. Score both sides correct, individual accuracy and unjustified estimates. Each case has a rationale in audit_cases.py. No additional training or checkpoint selection uses these cases.
+
+The transfer command now appends 32 new items after the unchanged 96 vocabulary prompts. The prefix matches transfer.sha256 and the complete input matches combined.sha256. The labels are our judgments under the stated assumptions. This closed task cannot establish general causal reasoning.
