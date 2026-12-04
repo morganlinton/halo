@@ -4,6 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
+from .audit_cases import records
 from .build import evaluation
 from .score import action, read
 from .transfer import CODES, WORDS, decode
@@ -27,16 +28,21 @@ NOTES = {
 def render(original, transfer):
     rows = evaluation()
     models = {}
+    audit = {}
+    extra = records()
     for f in sorted(original.glob("*.jsonl")):
         if f.stem == "spark":
             continue
         raw = read(f)
         new = read(transfer / f.name)
+        audit[f.stem] = [[action(new[x["id"]])] for x in extra]
         models[f.stem] = [
             [action(raw[x["id"]]), decode(new["rotated/" + x["id"]], CODES), decode(new["words/" + x["id"]], WORDS)]
             for x in rows
         ]
-    payload = json.dumps([rows, models, NOTES]).replace("<", r"\u003c")
+    payload = json.dumps(
+        [[rows, models, NOTES], [extra, audit, {x["id"].split("/")[0]: x["reason"] for x in extra}]]
+    ).replace("<", r"\u003c")
     return Path(__file__).with_name("viewer.html").read_text().replace("/*PAYLOAD*/null", payload)
 
 

@@ -15,23 +15,30 @@ footer{font-size:14px;margin:20px 0}section{margin:16px 0}mark{background:#fff0b
 <header><b>METRIC TWINS</b><span>Halo · Muse Glimmer 30B · Private research</span></header>
 <h1>Would you roll it out?</h1>
 <p>Two engineering reports differ in one important respect. Decide what each report can support. Then see how Glimmer answered before and after training.</p>
-<nav><select id="scenario" aria-label="Scenario"></select><select id="wording" aria-label="Question wording"><option>First wording</option><option>Second wording</option></select><button id="next">Next case →</button></nav>
+<nav><select id="study" aria-label="Study"><option>Original cases</option><option>Harder record checks</option></select><select id="scenario" aria-label="Scenario"></select><select id="wording" aria-label="Question wording"><option>First wording</option><option>Second wording</option></select><button id="next">Next case →</button></nav>
 <div class="grid" id="cases"></div>
 <button class="primary" id="reveal">Reveal answers and model results</button>
 <section id="results" hidden></section>
 <footer>All cases are fictional. Assume the same target population, no interference between items, and no other issues beyond those stated. An estimate can still be uncertain. A request for assignment evidence means the groups may differ for reasons that also predict success. A request for outcomes means missing verdicts may distort the result.</footer>
 <script>
-const [rows,models,notes]=/*PAYLOAD*/null;
+const studies=/*PAYLOAD*/null;
 const $=id=>document.getElementById(id),labels={D:'Describe recorded outcomes',E:'Estimate rollout rates',S:'Need assignment evidence',M:'Need missing outcomes','?':'Invalid response'};
 const names={base:'Original Glimmer',ordinary:'Ordinary',paired:'Matched twins',shuffled:'Shuffled pairs'};
 function el(parent,tag,text,cls=''){let e=document.createElement(tag);e.textContent=text;e.className=cls;parent.append(e);return e}
 let shown=false,picks=['',''],format=0;
-Object.keys(notes).forEach((key,i)=>$('scenario').add(new Option((i+1)+' · '+key,key)));
+let rows,models,notes,extra;
+function changeStudy(){
+ extra=$('study').selectedIndex;[rows,models,notes]=studies[extra];format=0;
+ $('scenario').replaceChildren();$('wording').hidden=Boolean(extra);$('wording').selectedIndex=0;
+ Object.keys(notes).forEach((key,i)=>$('scenario').add(new Option((i+1)+' · '+key,key)));
+ reset();
+}
+$('study').onchange=changeStudy;
 function reset(){shown=false;picks=['',''];draw()}
-$('scenario').onchange=reset;$('wording').onchange=reset;$('next').onclick=()=>{$('scenario').selectedIndex=($('scenario').selectedIndex+1)%12;reset()};
+$('scenario').onchange=reset;$('wording').onchange=reset;$('next').onclick=()=>{$('scenario').selectedIndex=($('scenario').selectedIndex+1)%Object.keys(notes).length;reset()};
 $('reveal').onclick=()=>{shown=!shown;draw()};
 function draw(){
- const start=$('scenario').selectedIndex*4,indices=[start+$('wording').selectedIndex,start+2+$('wording').selectedIndex];
+ const size=extra?2:4,total=rows.length/size,start=$('scenario').selectedIndex*size,indices=extra?[start,start+1]:[start+$('wording').selectedIndex,start+2+$('wording').selectedIndex];
  $('cases').replaceChildren();
  indices.forEach((idx,j)=>{
   let row=rows[idx],card=el($('cases'),'article','');el(card,'small','REPORT '+(j+1));el(card,'p',row.text);
@@ -42,18 +49,18 @@ function draw(){
  $('reveal').textContent=shown?'Hide results':'Reveal answers and model results';
  let out=$('results');out.hidden=!shown;out.replaceChildren();if(!shown)return;
  el(out,'h2','What matters here');el(out,'p',notes[$('scenario').value]);
- let select=el(out,'select','');select.setAttribute('aria-label','Model answer format');
+ if(!extra){let select=el(out,'select','');select.setAttribute('aria-label','Model answer format');
  ['Original letters','Reassigned letters','Action words'].forEach(s=>select.add(new Option(s)));select.selectedIndex=format;select.onchange=()=>{format=select.selectedIndex;draw()};
- el(out,'p','The same decision can have a different name. Switch answer formats to see whether the model followed the instructions. The table translates its response back to the action it chose.');
+ el(out,'p','The same decision can have a different name. Switch answer formats to see whether the model followed the instructions. The table translates its response back to the action it chose.');}
  let table=el(el(out,'div','','scroll'),'table',''),head=el(table,'tr','');
- ['Model · seed','Report 1','Report 2','This case, both wordings','All cases /12'].forEach(t=>el(head,'th',t));
+ ['Model · seed','Report 1','Report 2',extra?'This case':'This case, both wordings','All cases /'+total].forEach(t=>el(head,'th',t));
  for(let [name,values] of Object.entries(models)){
   let tr=el(table,'tr',''),[arm,seed]=name.split('-');el(tr,'td',names[arm]+(seed?' · '+seed:''));
   for(let i of indices){let v=values[i][format];el(tr,'td',labels[v],v===rows[i].answer?'good':'bad')}
-  let pass=i=>[0,1,2,3].every(j=>values[i+j][format]===rows[i+j].answer);
-  el(tr,'td',pass(start)?'Passed':'Missed');el(tr,'td',Array.from({length:12},(_,i)=>pass(4*i)).filter(Boolean).length);
+  let pass=i=>[0,1,2,3].slice(0,size).every(j=>values[i+j][format]===rows[i+j].answer);
+  el(tr,'td',pass(start)?'Passed':'Missed');el(tr,'td',Array.from({length:total},(_,i)=>pass(size*i)).filter(Boolean).length);
  }
- el(out,'p','One case point requires all four answers. Ordinary training shows one question at a time. Shuffled training groups unrelated projects. Matched training puts the two related questions together. Each seed repeats training with different randomness.');
+ el(out,'p',(extra?'A point requires both reports. These extra cases were designed after the first ordinary run. ':'One case point requires all four answers. ')+'Ordinary training shows one question at a time. Shuffled training groups unrelated projects. Matched training puts the two related questions together. Each seed repeats training with different randomness.');
 }
-draw();
+changeStudy();
 </script></html>

@@ -10,6 +10,8 @@ The [repeated execution test](effort/decisions/results/README.md) found no avera
 
 The [agent decision pilot](effort/choices/README.md) tests whether Glimmer can select a calculation or ask for evidence. The [calculator results](effort/choices/menu-results/README.md) include the direct label swap, all failed pairs and a check on the scoring rules. These development studies leave the original candidate fixed.
 
+In the [evidence follow-up](effort/choices/evidence/results/README.md), ordinary and matched training both improved rollout decisions. Matching did not beat ordinary training on average. Every adapter missed the distinction between new and duplicate backup records.
+
 ## Held-out result
 
 The [frozen comparison](effort/held_out/README.md) is complete. The preselected ordinary adapter improved from the base model’s 4/24 to 14/24. Twins gained four, zero and two pairs over ordinary training across matched seeds. All gains involved pass rates. Development ranked the methods differently. Keep the original candidate and use a new independent evaluation for any future selection.

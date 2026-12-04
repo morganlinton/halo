@@ -34,3 +34,20 @@ python -m "$m.transfer" /tmp/transfer-out --original /tmp/evidence-out
 After ordinary seed 41 passed every original case, we added 16 pairs requiring reconciliation of assignment rules or records. Examples include duplicate IDs, overlapping exports, changes in endpoint definition and whether a hidden severity flag alters assignment probabilities. This exploratory challenge uses the original letters. Score both sides correct, individual accuracy and unjustified estimates. Each case has a rationale in audit_cases.py. No additional training or checkpoint selection uses these cases.
 
 The transfer command now appends 32 new items after the unchanged 96 vocabulary prompts. The prefix matches transfer.sha256 and the complete input matches combined.sha256. The labels are our judgments under the stated assumptions. This closed task cannot establish general causal reasoning.
+
+## Inspect the completed private runs
+
+See [the full results](results/README.md). From the checkout root, rebuild the generated inputs and scores and open a standalone viewer of every Glimmer decision.
+
+```bash
+m=competition.metric_twins.effort.choices.evidence
+d=competition/metric_twins/effort/choices/evidence/results
+python -m "$m.verify"
+python -m "$m.demo" "$d/original" "$d/transfer" /tmp/rollout-decisions.html
+```
+
+The CPU replay checks archived predictions and training metadata. It does not regenerate predictions or download weights. Reproducing training requires the pinned Halo image and Glimmer recipe in the parent project. For a remote job include the Halo source, scripts/training/sft.py, the Glimmer recipe and chat template, the existing Muse prediction and training entry points and the experiment scripts. Save outputs outside the checkout.
+
+## Hosted reference status
+
+Spark is pending. No hosted predictions or critique entered this experiment. To complete the reference, use four fresh Spark 1.3 sessions with the generated spark-1.txt through spark-4.txt prompts. Record settings and preserve each numbered response under the matching name in a separate directory. Run the scorer on a working copy of the original results with `--import-spark /path/to/responses`. This keeps the frozen Glimmer scores intact. Record any malformed responses and do not retry based on correctness. Request an independent review of ambiguous assumptions only after prediction. Keep that critique separate from the scoring key and training corpus.

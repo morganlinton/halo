@@ -4,7 +4,7 @@
 
 Halo trained the adapters with its Muse Glimmer LoRA recipe. The [experiment instructions](README.md) pin the base model, Halo revision and Hopper image. The [generator](workflows.py) creates fictional logs, question templates and reference SQL locally. No hosted text generator supplied the final training rows.
 
-Hugging Face Jobs ran eleven single-H200 jobs for this experiment. The [decision pilot](choices/README.md) is exploratory and separate from the original held-out result. The durations below are provider running seconds, including setup. They total 11,156 seconds. Some jobs only evaluated models. The [held-out report](held_out/README.md) and [clean replay](held_out/verification.json) contain the final evidence.
+Hugging Face Jobs ran thirteen single-H200 jobs for this experiment. The [decision pilot](choices/README.md) is exploratory and separate from the original held-out result. The durations below are provider running seconds, including setup. They total 12,917 seconds. Some jobs only evaluated models. The [held-out report](held_out/README.md) and [clean replay](held_out/verification.json) contain the final evidence.
 
 | Job | Seconds | Purpose |
 |---|---:|---|
@@ -19,6 +19,8 @@ Hugging Face Jobs ran eleven single-H200 jobs for this experiment. The [decision
 | coding-agent-choices-v1 | 104 | Original predictions, then stopped on missing training entry point |
 | coding-agent-choices-v2 | 661 | Repeat original predictions, train two direct adapters and check answer examples |
 | coding-agent-menu-v1 | 617 | Exchange labels, train two calculator adapters and evaluate both wordings |
+| coding-evidence-v1 | 1,290 | Train nine Glimmer adapters and score the [evidence study](choices/evidence/results/README.md) |
+| coding-evidence-transfer-v1 | 471 | Reload all nine and change the decision vocabulary and records |
 
 ## Earlier experiments
 

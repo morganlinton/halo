@@ -8,7 +8,7 @@ How many coding tickets passed tests? How many did reviewers approve? Glimmer ca
 
 **Does pairing help?** We trained on the same answers in separate or paired conversations. Ordinary training led on [development](metric_twins/effort/results/README.md), so we fixed its first seed as the candidate. On unseen layouts and wording, ordinary training solved 14, 18 and 18 pairs. Twins solved 18, 18 and 20. All additional wins involved pass rates. The [walkthrough](metric_twins/effort/WALKTHROUGH.md) shows a win and a remaining cost error.
 
-A separate [decision pilot](metric_twins/effort/choices/MENU.md) found that training helped Glimmer select calculator operations on familiar tasks. The gains across both wordings over original Glimmer came from one observational template.
+The [calculator pilot](metric_twins/effort/choices/MENU.md) and [rollout study](metric_twins/effort/choices/evidence/results/README.md) are exploratory. Training improved rollout decisions. Matching did not beat ordinary training on average.
 
 On [repeated executions](metric_twins/effort/decisions/results/README.md), twins, shuffled pairs and ordinary training tied on average with original Glimmer.
 

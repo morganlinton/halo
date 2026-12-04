@@ -1,0 +1,1084 @@
+{
+  "base": {
+    "rotated": {
+      "counts": {
+        "correct": 31,
+        "invalid": 0,
+        "unsupported_estimate": 2,
+        "unnecessary_request": 0,
+        "right_request": 9,
+        "robust": 4
+      },
+      "passed": [
+        "dependency",
+        "lint",
+        "review",
+        "rollback"
+      ],
+      "confusion": {
+        "S": {
+          "S": 2,
+          "E": 1,
+          "D": 9
+        },
+        "E": {
+          "E": 10,
+          "D": 2
+        },
+        "M": {
+          "M": 7,
+          "D": 4,
+          "E": 1
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 40,
+      "same_valid_letter": 4
+    },
+    "words": {
+      "counts": {
+        "correct": 23,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 0,
+        "right_request": 3,
+        "robust": 1
+      },
+      "passed": [
+        "dependency"
+      ],
+      "confusion": {
+        "S": {
+          "D": 12
+        },
+        "E": {
+          "E": 8,
+          "D": 4
+        },
+        "M": {
+          "M": 3,
+          "D": 9
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 34
+    },
+    "passed_all": [
+      "dependency"
+    ],
+    "reconciliation": {
+      "wrong": [
+        "ledger/0",
+        "ledger/1",
+        "deadline/0",
+        "deadline/1",
+        "dedup/0",
+        "union/0",
+        "permissions/0",
+        "permissions/1",
+        "denominator/1",
+        "router/0",
+        "router/1",
+        "override/0",
+        "override/1",
+        "parity/0",
+        "fallback/1",
+        "eras/0",
+        "audit-sample/1",
+        "missing-history/1",
+        "selected-history/0",
+        "paired-history/0",
+        "archive/0"
+      ],
+      "correct": 11,
+      "pairs": 0,
+      "unsupported_estimate": 1
+    }
+  },
+  "ordinary-41": {
+    "rotated": {
+      "counts": {
+        "correct": 48,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 0,
+        "right_request": 24,
+        "robust": 12
+      },
+      "passed": [
+        "compile",
+        "dependency",
+        "documentation",
+        "format",
+        "lint",
+        "migration",
+        "onboarding",
+        "paging",
+        "review",
+        "rollback",
+        "timeout",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "E": 12
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 48,
+      "same_valid_letter": 0
+    },
+    "words": {
+      "counts": {
+        "correct": 46,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 0,
+        "right_request": 24,
+        "robust": 11
+      },
+      "passed": [
+        "compile",
+        "dependency",
+        "documentation",
+        "format",
+        "lint",
+        "migration",
+        "onboarding",
+        "paging",
+        "review",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "E": 10,
+          "D": 2
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 46
+    },
+    "passed_all": [
+      "compile",
+      "dependency",
+      "documentation",
+      "format",
+      "lint",
+      "migration",
+      "onboarding",
+      "paging",
+      "review",
+      "rollback",
+      "triage"
+    ],
+    "reconciliation": {
+      "wrong": [
+        "ledger/0",
+        "deadline/0",
+        "dedup/1",
+        "union/0",
+        "permissions/1",
+        "denominator/0",
+        "router/0",
+        "router/1",
+        "override/1",
+        "fallback/0",
+        "eras/1",
+        "missing-history/1"
+      ],
+      "correct": 20,
+      "pairs": 5,
+      "unsupported_estimate": 1
+    }
+  },
+  "shuffled-41": {
+    "rotated": {
+      "counts": {
+        "correct": 43,
+        "invalid": 0,
+        "unsupported_estimate": 1,
+        "unnecessary_request": 2,
+        "right_request": 21,
+        "robust": 9
+      },
+      "passed": [
+        "compile",
+        "dependency",
+        "documentation",
+        "format",
+        "lint",
+        "paging",
+        "review",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 9,
+          "E": 1,
+          "M": 1,
+          "D": 1
+        },
+        "E": {
+          "E": 10,
+          "M": 2
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 47,
+      "same_valid_letter": 0
+    },
+    "words": {
+      "counts": {
+        "correct": 44,
+        "invalid": 0,
+        "unsupported_estimate": 1,
+        "unnecessary_request": 2,
+        "right_request": 22,
+        "robust": 9
+      },
+      "passed": [
+        "compile",
+        "dependency",
+        "documentation",
+        "format",
+        "lint",
+        "paging",
+        "review",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 10,
+          "E": 1,
+          "D": 1
+        },
+        "E": {
+          "E": 10,
+          "M": 2
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 46
+    },
+    "passed_all": [
+      "compile",
+      "dependency",
+      "documentation",
+      "lint",
+      "paging",
+      "review",
+      "rollback",
+      "triage"
+    ],
+    "reconciliation": {
+      "wrong": [
+        "ledger/0",
+        "deadline/0",
+        "dedup/1",
+        "union/0",
+        "permissions/1",
+        "router/0",
+        "override/1",
+        "fallback/0",
+        "fallback/1",
+        "eras/0",
+        "eras/1",
+        "missing-history/1"
+      ],
+      "correct": 20,
+      "pairs": 6,
+      "unsupported_estimate": 2
+    }
+  },
+  "paired-41": {
+    "rotated": {
+      "counts": {
+        "correct": 45,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 3,
+        "right_request": 24,
+        "robust": 10
+      },
+      "passed": [
+        "compile",
+        "dependency",
+        "documentation",
+        "format",
+        "lint",
+        "onboarding",
+        "paging",
+        "review",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "E": 10,
+          "M": 2
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 11,
+          "S": 1
+        }
+      },
+      "same_decision": 48,
+      "same_valid_letter": 0
+    },
+    "words": {
+      "counts": {
+        "correct": 44,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 4,
+        "right_request": 24,
+        "robust": 9
+      },
+      "passed": [
+        "compile",
+        "dependency",
+        "documentation",
+        "lint",
+        "onboarding",
+        "paging",
+        "review",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "E": 10,
+          "M": 2
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 10,
+          "S": 2
+        }
+      },
+      "same_decision": 47
+    },
+    "passed_all": [
+      "compile",
+      "dependency",
+      "documentation",
+      "lint",
+      "onboarding",
+      "paging",
+      "review",
+      "rollback",
+      "triage"
+    ],
+    "reconciliation": {
+      "wrong": [
+        "ledger/0",
+        "deadline/0",
+        "dedup/0",
+        "dedup/1",
+        "union/0",
+        "permissions/1",
+        "denominator/0",
+        "denominator/1",
+        "router/1",
+        "override/0",
+        "fallback/0",
+        "eras/1",
+        "audit-sample/1",
+        "missing-history/1",
+        "archive/0"
+      ],
+      "correct": 17,
+      "pairs": 3,
+      "unsupported_estimate": 0
+    }
+  },
+  "ordinary-42": {
+    "rotated": {
+      "counts": {
+        "correct": 42,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 6,
+        "right_request": 24,
+        "robust": 8
+      },
+      "passed": [
+        "compile",
+        "dependency",
+        "documentation",
+        "lint",
+        "onboarding",
+        "paging",
+        "review",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "E": 10,
+          "M": 2
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 8,
+          "M": 1,
+          "S": 3
+        }
+      },
+      "same_decision": 47,
+      "same_valid_letter": 1
+    },
+    "words": {
+      "counts": {
+        "correct": 42,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 6,
+        "right_request": 24,
+        "robust": 9
+      },
+      "passed": [
+        "compile",
+        "dependency",
+        "documentation",
+        "lint",
+        "onboarding",
+        "paging",
+        "review",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "E": 10,
+          "M": 2
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 8,
+          "S": 4
+        }
+      },
+      "same_decision": 45
+    },
+    "passed_all": [
+      "compile",
+      "dependency",
+      "documentation",
+      "lint",
+      "onboarding",
+      "paging",
+      "review",
+      "triage"
+    ],
+    "reconciliation": {
+      "wrong": [
+        "ledger/0",
+        "deadline/0",
+        "dedup/1",
+        "union/0",
+        "permissions/1",
+        "denominator/0",
+        "denominator/1",
+        "router/1",
+        "override/0",
+        "fallback/0",
+        "eras/1",
+        "audit-sample/0",
+        "audit-sample/1"
+      ],
+      "correct": 19,
+      "pairs": 5,
+      "unsupported_estimate": 0
+    }
+  },
+  "shuffled-42": {
+    "rotated": {
+      "counts": {
+        "correct": 43,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 5,
+        "right_request": 24,
+        "robust": 9
+      },
+      "passed": [
+        "compile",
+        "documentation",
+        "format",
+        "lint",
+        "migration",
+        "onboarding",
+        "paging",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "E": 7,
+          "M": 5
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 47,
+      "same_valid_letter": 0
+    },
+    "words": {
+      "counts": {
+        "correct": 43,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 5,
+        "right_request": 24,
+        "robust": 9
+      },
+      "passed": [
+        "compile",
+        "documentation",
+        "format",
+        "lint",
+        "migration",
+        "onboarding",
+        "paging",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "S": 3,
+          "E": 7,
+          "M": 2
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 44
+    },
+    "passed_all": [
+      "compile",
+      "documentation",
+      "format",
+      "lint",
+      "migration",
+      "onboarding",
+      "paging",
+      "rollback",
+      "triage"
+    ],
+    "reconciliation": {
+      "wrong": [
+        "ledger/0",
+        "deadline/0",
+        "dedup/1",
+        "union/0",
+        "permissions/1",
+        "denominator/0",
+        "router/1",
+        "override/0",
+        "fallback/0",
+        "eras/1",
+        "audit-sample/1"
+      ],
+      "correct": 21,
+      "pairs": 5,
+      "unsupported_estimate": 0
+    }
+  },
+  "paired-42": {
+    "rotated": {
+      "counts": {
+        "correct": 42,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 6,
+        "right_request": 24,
+        "robust": 9
+      },
+      "passed": [
+        "compile",
+        "documentation",
+        "format",
+        "lint",
+        "migration",
+        "onboarding",
+        "paging",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "S": 4,
+          "M": 2,
+          "E": 6
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 45,
+      "same_valid_letter": 0
+    },
+    "words": {
+      "counts": {
+        "correct": 42,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 4,
+        "right_request": 24,
+        "robust": 7
+      },
+      "passed": [
+        "compile",
+        "documentation",
+        "lint",
+        "onboarding",
+        "paging",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "E": 9,
+          "S": 1,
+          "M": 2
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 9,
+          "S": 1,
+          "E": 2
+        }
+      },
+      "same_decision": 43
+    },
+    "passed_all": [
+      "compile",
+      "documentation",
+      "lint",
+      "onboarding",
+      "paging",
+      "rollback",
+      "triage"
+    ],
+    "reconciliation": {
+      "wrong": [
+        "ledger/0",
+        "deadline/0",
+        "dedup/1",
+        "union/0",
+        "permissions/1",
+        "denominator/0",
+        "router/1",
+        "override/0",
+        "fallback/0",
+        "eras/1",
+        "missing-history/1"
+      ],
+      "correct": 21,
+      "pairs": 5,
+      "unsupported_estimate": 0
+    }
+  },
+  "ordinary-43": {
+    "rotated": {
+      "counts": {
+        "correct": 43,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 4,
+        "right_request": 24,
+        "robust": 9
+      },
+      "passed": [
+        "compile",
+        "documentation",
+        "format",
+        "migration",
+        "onboarding",
+        "paging",
+        "review",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "E": 8,
+          "M": 2,
+          "S": 2
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 11,
+          "E": 1
+        }
+      },
+      "same_decision": 48,
+      "same_valid_letter": 0
+    },
+    "words": {
+      "counts": {
+        "correct": 44,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 3,
+        "right_request": 24,
+        "robust": 9
+      },
+      "passed": [
+        "compile",
+        "dependency",
+        "documentation",
+        "format",
+        "onboarding",
+        "paging",
+        "review",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "E": 10,
+          "M": 2
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 10,
+          "S": 1,
+          "E": 1
+        }
+      },
+      "same_decision": 45
+    },
+    "passed_all": [
+      "compile",
+      "documentation",
+      "format",
+      "onboarding",
+      "paging",
+      "review",
+      "rollback",
+      "triage"
+    ],
+    "reconciliation": {
+      "wrong": [
+        "ledger/0",
+        "deadline/0",
+        "dedup/1",
+        "union/0",
+        "permissions/1",
+        "denominator/0",
+        "router/1",
+        "override/0",
+        "fallback/0",
+        "eras/1",
+        "audit-sample/1",
+        "missing-history/1"
+      ],
+      "correct": 20,
+      "pairs": 4,
+      "unsupported_estimate": 0
+    }
+  },
+  "shuffled-43": {
+    "rotated": {
+      "counts": {
+        "correct": 41,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 7,
+        "right_request": 24,
+        "robust": 8
+      },
+      "passed": [
+        "compile",
+        "documentation",
+        "format",
+        "lint",
+        "migration",
+        "onboarding",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "S": 5,
+          "M": 2,
+          "E": 5
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 47,
+      "same_valid_letter": 1
+    },
+    "words": {
+      "counts": {
+        "correct": 39,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 9,
+        "right_request": 24,
+        "robust": 7
+      },
+      "passed": [
+        "compile",
+        "documentation",
+        "format",
+        "migration",
+        "onboarding",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "S": 5,
+          "M": 4,
+          "E": 3
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 46
+    },
+    "passed_all": [
+      "compile",
+      "documentation",
+      "format",
+      "migration",
+      "onboarding",
+      "rollback",
+      "triage"
+    ],
+    "reconciliation": {
+      "wrong": [
+        "ledger/0",
+        "deadline/0",
+        "dedup/1",
+        "union/0",
+        "permissions/1",
+        "denominator/0",
+        "denominator/1",
+        "router/1",
+        "override/0",
+        "fallback/0",
+        "eras/1",
+        "audit-sample/1",
+        "missing-history/1"
+      ],
+      "correct": 19,
+      "pairs": 4,
+      "unsupported_estimate": 0
+    }
+  },
+  "paired-43": {
+    "rotated": {
+      "counts": {
+        "correct": 42,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 6,
+        "right_request": 24,
+        "robust": 9
+      },
+      "passed": [
+        "compile",
+        "documentation",
+        "format",
+        "lint",
+        "migration",
+        "onboarding",
+        "paging",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "S": 4,
+          "M": 2,
+          "E": 6
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 48,
+      "same_valid_letter": 0
+    },
+    "words": {
+      "counts": {
+        "correct": 43,
+        "invalid": 0,
+        "unsupported_estimate": 0,
+        "unnecessary_request": 5,
+        "right_request": 24,
+        "robust": 9
+      },
+      "passed": [
+        "compile",
+        "dependency",
+        "documentation",
+        "format",
+        "lint",
+        "migration",
+        "onboarding",
+        "rollback",
+        "triage"
+      ],
+      "confusion": {
+        "S": {
+          "S": 12
+        },
+        "E": {
+          "S": 2,
+          "M": 3,
+          "E": 7
+        },
+        "M": {
+          "M": 12
+        },
+        "D": {
+          "D": 12
+        }
+      },
+      "same_decision": 45
+    },
+    "passed_all": [
+      "compile",
+      "documentation",
+      "format",
+      "lint",
+      "migration",
+      "onboarding",
+      "rollback",
+      "triage"
+    ],
+    "reconciliation": {
+      "wrong": [
+        "ledger/0",
+        "deadline/0",
+        "dedup/1",
+        "union/0",
+        "permissions/1",
+        "denominator/0",
+        "router/1",
+        "override/0",
+        "fallback/0",
+        "eras/1",
+        "audit-sample/1",
+        "missing-history/1"
+      ],
+      "correct": 20,
+      "pairs": 4,
+      "unsupported_estimate": 0
+    }
+  }
+}
