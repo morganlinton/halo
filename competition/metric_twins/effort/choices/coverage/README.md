@@ -1,0 +1,25 @@
+# Can Glimmer verify that every assigned item has a verdict?
+
+The [previous ledger case](../evidence/results/README.md) exposed a repeated mistake. A backup that fills five gaps and one that duplicates five known records received the same answer from every trained adapter. This study tests whether separating source selection from ID matching fixes that error.
+
+## Protocol before inference
+
+Every prompt supplies the roster, source descriptions and IDs. We assume authoritative records agree and that missing verdicts cannot be inferred. Each ID denotes one assigned item. The primary score counts a pair only when both decisions are correct in both presentations. Report all 36 pairs, false declarations of completeness on 72 incomplete prompts, unnecessary requests on 72 complete prompts and invalid outputs. Also score exact missing IDs and exact source selection where applicable. A correct decision can hide a wrong source choice.
+
+We hold out six domains, their descriptions and both presentation templates. The 144 test prompts share 36 underlying pairs and the generator with training. Twelve identity pairs move IDs between a valid and irrelevant source while preserving the pooled histogram. Twelve meaning pairs exchange source descriptions while preserving ID lists. Twelve stability pairs change only irrelevant records, half complete. Never select a seed on these results. The older reserved quiz remains sealed.
+
+Each arm gets the same 144 practice records, eight Halo LoRA updates and three seeds. Original Glimmer gets each of the three inference prompts. Decoding is greedy with the existing 256-token ceiling. The primary intervention compares ordinary source selection plus deterministic reconciliation with direct decisions. The untrained source selector isolates the added value of training. Naming missing IDs before answering tests whether explicit output alone suffices. Compare paired and shuffled source training within seed to isolate matching. Also report ordinary source training. Only the two conversation arms exactly match rendered tokens and answer inventory together. Direct, witness, source, shuffled and paired use 33,098, 35,668, 36,770, 33,962 and 33,962 tokens respectively.
+
+The calculator gets the visible roster, a mapping of letters to ID lists and the model's chosen letters. It computes the roster minus their union. It receives no source validity flags. The model must decide which fields establish the endpoint. A bad choice can still produce a wrong result. This tests a structured interface with supplied record boundaries. It does not parse arbitrary logs or establish which agent to deploy.
+
+## Reproduction
+
+From the checkout root use Python 3.12. The training command uses the pinned Glimmer Halo image on one H200. Use fresh directories. Compare the build digests with frozen.json. Only the eight generated JSONL files are needed as GPU inputs. Keep the repository source, training script, recipe and chat template available.
+
+```bash
+m=competition.metric_twins.effort.choices.coverage
+python -m "$m.build" /tmp/coverage
+bash competition/metric_twins/effort/choices/coverage/run.sh /tmp/coverage /tmp/coverage-results
+python -m "$m.score" /tmp/coverage-results
+python -m unittest "$m.test_coverage"
+```

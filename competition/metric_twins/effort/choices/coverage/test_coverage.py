@@ -1,0 +1,67 @@
+import json
+import tempfile
+import unittest
+from collections import Counter, defaultdict
+from pathlib import Path
+
+from .build import ARMS, TEST, TRAIN, build, corpus, target, truth
+from .score import interpret, reconcile, score
+
+
+class CoverageTests(unittest.TestCase):
+    def test_pairs(self):
+        for split in (False, True):
+            groups = defaultdict(list)
+            for x in corpus(split):
+                if not x["wording"]:
+                    groups[x["id"].split("/")[0]].append(x)
+                domain = next(t for t in (TEST if split else TRAIN) if t[0] == x["noun"])
+                eligible = {k for k, v in x["feeds"].items() if v["field"] in domain[2:4]}
+                missing = set(x["roster"])
+                for k in eligible:
+                    missing.difference_update(x["feeds"][k]["ids"])
+                self.assertEqual(truth(x), (eligible, missing))
+            for a, b in groups.values():
+                self.assertEqual(a["roster"], b["roster"])
+                self.assertEqual(
+                    [len(v["ids"]) for v in a["feeds"].values()], [len(v["ids"]) for v in b["feeds"].values()]
+                )
+                self.assertEqual(bool(truth(a)[1]) != bool(truth(b)[1]), a["kind"] in ("meaning", "identity"))
+                if a["kind"] == "identity":
+                    def hist(x):
+                        return Counter(i for v in x["feeds"].values() for i in v["ids"])
+                    self.assertEqual(hist(a), hist(b))
+
+    def test_duplicates(self):
+        feeds = {"A": [1, 1, 2], "B": [2, 3], "C": [3, 4]}
+        self.assertEqual(reconcile([1, 2, 3, 4], feeds, ["A", "B"]), {4})
+        self.assertEqual(reconcile([1, 2, 3, 4], feeds, ["A", "B", "C"]), set())
+        for bad in ("", "D", "A A", "A plus C"):
+            self.assertIsNone(interpret("sources", bad, [1, 2, 3, 4], feeds)[0])
+        self.assertIsNone(interpret("witness", "4 COMPLETE", [1, 2, 3, 4], feeds)[0])
+
+    def test_scores(self):
+        rows = corpus(True)
+        for arm in ARMS:
+            oracle = {x["id"]: target(x, arm) for x in rows}
+            self.assertEqual(score(arm, oracle)["pairs"]["decision"]["count"], 36)
+            oracle.pop(rows[0]["id"])
+            with self.assertRaises(ValueError):
+                score(arm, oracle)
+        constant = score("direct", {x["id"]: "COMPLETE" for x in rows})
+        self.assertEqual(constant["questions"]["false_complete"], 72)
+        self.assertEqual(constant["pairs"]["decision"]["count"], 6)
+
+    def test_inventory(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "inputs"
+            self.assertEqual(build(root), json.loads(Path(__file__).with_name("frozen.json").read_text()))
+            bags = []
+            for arm in ("sources", "paired", "shuffled"):
+                bag = Counter()
+                for line in (root / (arm + ".jsonl")).read_text().splitlines():
+                    turns = json.loads(line)["messages"][1:]
+                    bag.update((a["content"], b["content"]) for a, b in zip(turns[::2], turns[1::2], strict=True))
+                bags.append(bag)
+            self.assertEqual(bags[0], bags[1])
+            self.assertEqual(bags[1], bags[2])
