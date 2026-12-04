@@ -4,6 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
+from . import ledger
 from .build import corpus, truth
 from .score import interpret, read, score
 from .switch import records
@@ -34,12 +35,21 @@ def study(root, rows):
             "predictions": predictions,
             "passed": summary["pairs"]["decision"]["passed"],
             "falseComplete": summary["questions"]["false_complete"],
+            "invalid": summary["questions"]["invalid"],
+            "exact": summary["pairs"].get("exact_sources", {}).get("count"),
         }
     return {"cases": [cases[k] for k in sorted(cases)], "models": models}
 
 
 def render(root):
-    payload = [study(root / "primary", corpus(True)), study(root / "switch", records())]
+    payload = [
+        study(root / "primary", corpus(True)),
+        study(root / "switch", records()),
+        study(root / "examples", corpus(True)),
+        study(root / "switch-examples", records()),
+        study(root / "ledger", ledger.records()),
+        study(root / "ledger-examples", ledger.records()),
+    ]
     return (
         Path(__file__)
         .with_name("viewer.html")

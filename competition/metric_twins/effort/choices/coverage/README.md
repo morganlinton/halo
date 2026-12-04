@@ -48,3 +48,14 @@ python -m "$m.switch" /tmp/groups/switch --score
 python -m "$m.score" /tmp/groups/examples
 python -m "$m.switch" /tmp/groups/switch-examples --score
 ```
+
+## Replay and illustration
+
+The final bundle appends an illustration to the unchanged 272 prompts per interface. In the earlier 80-build story, the summary covers IDs 1 through 75. Give the model explicit IDs and ask only about coverage. Five backup failures either cover 76 through 80 or duplicate 71 through 75. Exchange source letters and repeat. This changes the interface and supplies structured IDs. It is an illustration outside both study scores. The first 272 prompts still match controls.json and the full files match combined.json.
+
+Run the CPU checks from the checkout root. The verifier rebuilds inputs, replays scores from archived outputs, checks training metadata and cross-checks missing IDs with SQLite. It does not repeat GPU inference. The viewer works offline.
+
+```bash
+python -m "$m.verify"
+python -m "$m.explorer" competition/metric_twins/effort/choices/coverage/results /tmp/coverage.html
+```

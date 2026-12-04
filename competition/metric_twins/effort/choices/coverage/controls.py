@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 from ..evidence.score import read
-from . import switch
+from . import ledger, switch
 from .build import ARMS, SYSTEM, corpus, encode, evidence, target, truth
 
 INSTRUCTIONS = {
@@ -66,6 +66,20 @@ def prepare(root):
         ]:
             for x in data:
                 combined.append({"id": tag + "/" + x["id"], "messages": prefix + [question(render(x))]})
+        expected = json.loads(Path(__file__).with_name("controls.json").read_text())[arm + "-probe.jsonl"]
+        if hashlib.sha256(encode(combined)).hexdigest() != expected:
+            raise ValueError("Changed prompt controls")
+        for x in ledger.records():
+            combined.append(
+                {
+                    "id": "ledger/" + x["id"],
+                    "messages": [
+                        {"role": "system", "content": SYSTEM},
+                        {"role": "user", "content": "\n".join([switch.GUIDE, switch.FORM[arm], switch.text(x)])},
+                    ],
+                }
+            )
+            combined.append({"id": "ledger-examples/" + x["id"], "messages": prefix + [question(switch.text(x))]})
         path = root / (arm + "-probe.jsonl")
         path.write_bytes(encode(combined))
         hashes[path.name] = hashlib.sha256(path.read_bytes()).hexdigest()
@@ -74,7 +88,7 @@ def prepare(root):
 
 def unpack(source, dest):
     for f in source.glob("*.jsonl"):
-        buckets = {name: [] for name in ("switch", "examples", "switch-examples")}
+        buckets = {name: [] for name in ("switch", "examples", "switch-examples", "ledger", "ledger-examples")}
         for key, value in read(f).items():
             tag, ident = key.split("/", 1)
             buckets[tag].append({"id": ident, "output": value})

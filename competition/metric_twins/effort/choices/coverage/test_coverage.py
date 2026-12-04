@@ -4,7 +4,7 @@ import unittest
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from . import switch
+from . import controls, ledger, switch
 from .build import ARMS, TEST, TRAIN, build, corpus, target, truth
 from .score import interpret, reconcile, score
 
@@ -90,3 +90,33 @@ class SwitchTests(unittest.TestCase):
             self.assertEqual(
                 switch.build(Path(tmp) / "data"), json.loads(Path(__file__).with_name("switch.json").read_text())
             )
+
+
+class ReplayTests(unittest.TestCase):
+    def test_ledger(self):
+        self.assertEqual(
+            [truth(x)[1] for x in ledger.records()], [set(), set(), set(range(76, 81)), set(range(76, 81))]
+        )
+
+    def test_pack_unpack(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self.assertEqual(
+                controls.prepare(root / "inputs"), json.loads(Path(__file__).with_name("combined.json").read_text())
+            )
+            folder = root / "outputs"
+            folder.mkdir()
+            rows = [json.loads(x) for x in (root / "inputs/direct-probe.jsonl").read_text().splitlines()]
+            self.assertEqual(len(rows), 280)
+            (folder / "model.jsonl").write_text(
+                "".join(json.dumps({"id": x["id"], "output": "MISSING"}) + "\n" for x in rows)
+            )
+            controls.unpack(folder, root / "split")
+            for name, n in [
+                ("switch", 64),
+                ("examples", 144),
+                ("switch-examples", 64),
+                ("ledger", 4),
+                ("ledger-examples", 4),
+            ]:
+                self.assertEqual(len((root / "split" / name / "model.jsonl").read_text().splitlines()), n)
