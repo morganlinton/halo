@@ -1,7 +1,6 @@
 """Restrict each independent field judgment to the same two single-token options."""
 
 import json
-import sys
 from pathlib import Path
 
 import torch
@@ -10,9 +9,12 @@ from transformers import AutoModelForImageTextToText, AutoTokenizer
 
 from competition.metric_twins.muse.predict import MODEL, REVISION, TEMPLATE
 
+from .cli import arguments
+
 
 def main():
-    source, dest, *adapter = sys.argv[1:]
+    args = arguments()
+    source, dest, adapter = args.source, args.dest, args.adapter
     tok = AutoTokenizer.from_pretrained(MODEL, revision=REVISION, padding_side="left")
     tok.chat_template = TEMPLATE.read_text()
     ids = [tok.encode(x, add_special_tokens=False) for x in ("N", "Y")]
@@ -22,7 +24,7 @@ def main():
         MODEL, revision=REVISION, dtype=torch.bfloat16, device_map={"": "cuda:0"}, attn_implementation="sdpa"
     )
     if adapter:
-        model = PeftModel.from_pretrained(model, adapter[0])
+        model = PeftModel.from_pretrained(model, adapter)
     model.eval()
     rows = [json.loads(x) for x in Path(source).read_text().splitlines()]
     with Path(dest).open("x") as out, torch.inference_mode():

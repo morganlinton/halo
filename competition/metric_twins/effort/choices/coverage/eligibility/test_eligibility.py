@@ -7,10 +7,15 @@ from pathlib import Path
 from ..build import truth
 from ..verify import sql_check
 from .build import TEST, TRAIN, cases, prepare
+from .cli import arguments
 from .score import evaluate
 
 
 class EligibilityTests(unittest.TestCase):
+    def test_launch_arguments(self):
+        self.assertIsNone(arguments(["probe", "output"]).adapter)
+        self.assertEqual(arguments(["probe", "output", "--adapter", "/tmp/checkpoint-8"]).adapter, "/tmp/checkpoint-8")
+
     def test_inputs(self):
         self.assertFalse({d[0] for d in TRAIN} & {d[0] for d in TEST})
         with tempfile.TemporaryDirectory() as tmp:
