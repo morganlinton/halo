@@ -10,7 +10,7 @@ How many coding tickets passed tests? How many did reviewers approve? Glimmer ca
 
 The [calculator pilot](metric_twins/effort/choices/MENU.md) and [rollout study](metric_twins/effort/choices/evidence/results/README.md) are exploratory. Training improved rollout decisions. Matching did not beat ordinary training on average.
 
-In a separate [coverage study](metric_twins/effort/choices/coverage/results/README.md), training Glimmer to select records for a calculator improved completeness decisions. It still confused first response with resolution. [Event training](metric_twins/effort/choices/coverage/events/results/README.md) improved labeling but increased false claims of completeness. [Hiding the goal during training](metric_twins/effort/choices/coverage/events/independent/results/README.md) did not reliably fix this.
+In a separate [coverage study](metric_twins/effort/choices/coverage/results/README.md), training Glimmer to select records for a calculator improved completeness decisions. It still confused first response with resolution. [Event training](metric_twins/effort/choices/coverage/events/results/README.md) improved labeling but increased false claims of completeness. [Hiding the goal during training](metric_twins/effort/choices/coverage/events/independent/results/README.md) did not reliably fix this. [Extra negative examples](metric_twins/effort/choices/coverage/events/independent/neither/results/README.md) led to excessive rejection.
 
 On [repeated executions](metric_twins/effort/decisions/results/README.md), twins, shuffled pairs and ordinary training tied on average with original Glimmer.
 

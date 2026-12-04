@@ -13,41 +13,48 @@ small{display:block}.bad{color:#a03c1b}.ok{color:#006752}.field{border-top:1px s
 <h1>Can Glimmer tell what a record proves?</h1>
 <p>Glimmer sees two possible events and one field description. It labels the field before anyone picks a question. We then use the same labels to check whether every assigned ID has a verdict for each event.</p>
 <nav>
-<label>Compare original Glimmer with<select id="model"></select></label>
-<label>Show workflows<select id="filter"><option>All</option><option>Training wins</option><option>Original wins</option><option>Both miss</option><option>Both solve</option></select></label>
+<label>Left model<select id="left"></select></label>
+<label>Right model<select id="model"></select></label>
+<label>Show workflows<select id="filter"><option>All</option><option>Right wins</option><option>Left wins</option><option>Both miss</option><option>Both solve</option></select></label>
 <label>Workflow<select id="case"></select></label>
 <label>Candidate order<select id="view"><option>First</option><option>Reversed</option></select></label>
 </nav>
 <p id="stats"></p><div id="task"></div><main class="grid"></main>
 <h2>All 48 workflows</h2>
-<p>Exact requires every label under both orders. Coverage requires the right complete or missing decision for each event under both orders. A correct coverage decision can hide a wrong label. Lower is better in the last two columns.</p>
+<p>Exact requires every label under both orders. Coverage requires the right complete or missing decision for each event under both orders. A correct coverage decision can hide a wrong label. Lower is better for errors and order changes.</p>
 <div class="scroll"><table id="table"></table></div>
-<p><small>All examples are synthetic. This page replays saved answers. The seed identifies a training run. Earlier adapters saw the requested goal during training. Hidden removes it. Order practice also swaps the two candidates in half the practice examples. Every model took the same quiz without the requested goal.</small></p>
+<p><small id="about">All examples are synthetic. This page replays saved answers. The seed identifies a training run. Earlier adapters saw the requested goal during training. Hidden removes it. Order practice also swaps the two candidates in half the practice examples. Every model took the same quiz without the requested goal.</small></p>
 <script>
 const [rows,scores,votes]=/*DATA*/null,$=id=>document.getElementById(id);
 function add(p,t,s='',c=''){const e=document.createElement(t);e.textContent=s;e.className=c;p.append(e);return e}
-function title(n){if(n==='base')return 'Original Glimmer';const [a,s]=n.split('-');return ({visible:'Earlier',hidden:'Hidden',reversed:'Order practice'})[a]+' · '+s}
-const domains=rows.filter((_,i)=>i%8===0).map(r=>r.domain);
-const head=add($('table'),'tr');for(const h of ['Model','Exact /48','Coverage /48','Labels /384','False complete /96','Order changes /192'])add(head,'th',h);
-for(const [n,s] of Object.entries(scores)){
- if(n!=='base')$('model').add(new Option(title(n),n));
- const tr=add($('table'),'tr');for(const value of [title(n),s.exact.length,s.decisions.length,s.named,s.false_complete,s.order_disagreements])add(tr,'td',value)
+function title(n){if(n==='base')return 'Original Glimmer';const [a,s]=n.split('-');return ({visible:'Earlier',hidden:'Hidden',reversed:'Order practice',previous:'Previous',balanced:'Balanced',neither:'Extra neither'})[a]+' · '+s}
+const extra='neither-41' in scores;
+if(extra){
+ document.title='Metric Twins · When neither event is supported';
+ document.querySelector('h1').textContent='When should Glimmer say neither?';
+ $('about').textContent='Private replay of synthetic records. Both new methods trained on 288 answers. Balanced includes 72 neither answers. Extra neither includes 180. Previous is the shorter order practice comparison. Numbers identify training seeds. Correct rejections exclude irrelevant fields. Useful rejected counts relevant fields incorrectly labeled neither.';
 }
-$('model').value='reversed-41';
+const domains=rows.filter((_,i)=>i%8===0).map(r=>r.domain);
+const head=add($('table'),'tr');for(const h of ['Model','Exact /48','Coverage /48','Labels /384',...(extra?['Correct rejections /96','Useful rejected /288']:[]),'False complete /96','False missing /96','Order changes /192'])add(head,'th',h);
+for(const [n,s] of Object.entries(scores)){
+ for(const id of ['left','model'])$(id).add(new Option(title(n),n));
+ const tr=add($('table'),'tr');for(const value of [title(n),s.exact.length,s.decisions.length,s.named,...(extra?[s.rejected,s.useful_rejected]:[]),s.false_complete,s.false_missing,s.order_disagreements])add(tr,'td',value)
+}
+$('left').value=extra?'balanced-41':'base';$('model').value=extra?'neither-41':'reversed-41';
 function list(){
  const prev=$('case').value,n=$('model').value,f=$('filter').selectedIndex;
  $('case').replaceChildren();
- domains.forEach((d,i)=>{const a=scores.base.exact.includes(d),b=scores[n].exact.includes(d);if([true,!a&&b,a&&!b,!a&&!b,a&&b][f])$('case').add(new Option(d,i))});
+ domains.forEach((d,i)=>{const a=scores[$('left').value].exact.includes(d),b=scores[n].exact.includes(d);if([true,!a&&b,a&&!b,!a&&!b,a&&b][f])$('case').add(new Option(d,i))});
  if([...$('case').options].some(o=>o.value===prev))$('case').value=prev;draw()
 }
 function draw(){
- const n=$('model').value,s=scores[n],a=scores.base.exact,b=s.exact,w=b.filter(x=>!a.includes(x)).length,l=a.filter(x=>!b.includes(x)).length;
- $('stats').textContent=title(n)+' solved '+b.length+' exactly. Original Glimmer solved '+a.length+'. Training gained '+w+' and lost '+l+'. The filter uses exact scores across both orders.';
+ const n=$('model').value,s=scores[n],a=scores[$('left').value].exact,b=s.exact,w=b.filter(x=>!a.includes(x)).length,l=a.filter(x=>!b.includes(x)).length;
+ $('stats').textContent=title(n)+' solved '+b.length+' exactly. '+title($('left').value)+' solved '+a.length+'. The right model gained '+w+' and lost '+l+'. The filter uses exact scores across both orders.';
  const task=$('task'),main=document.querySelector('main');task.replaceChildren();main.replaceChildren();
  if(!$('case').value){add(task,'p','No workflows match this filter.');return}
  const i=8*Number($('case').value)+4*$('view').selectedIndex,r=rows[i],meaning=['Neither',...r.goals,'Both'];
  add(task,'h2',r.domain);add(task,'p','1 · '+r.goals[0]+'     /     2 · '+r.goals[1]);add(task,'small','Assigned IDs · '+r.roster.join(', ')+'. Glimmer does not see these numbers.');
- for(const model of ['base',n]){
+ for(const model of [$('left').value,n]){
   const card=add(main,'article');add(card,'h2',title(model));add(card,'p',scores[model].exact.includes(r.domain)?'Exact in both orders':'Missed at least one label across the two orders');
   const gold=[new Set(r.roster),new Set(r.roster)],guess=[new Set(r.roster),new Set(r.roster)];
   for(let k=i;k<i+4;k++){
@@ -59,5 +66,5 @@ function draw(){
   for(let j=0;j<2;j++){let box=add(card,'div','','note');add(box,'strong',r.goals[j]);add(box,'div','Reference · '+result(gold[j]));add(box,'div','Model + code · '+result(guess[j]),result(gold[j])===result(guess[j])?'ok':'bad')}
  }
 }
-$('model').onchange=$('filter').onchange=list;$('case').onchange=$('view').onchange=draw;list();$('case').value='13';draw();
+$('left').onchange=$('model').onchange=$('filter').onchange=list;$('case').onchange=$('view').onchange=draw;list();$('case').value=extra?'0':'13';draw();
 </script></html>

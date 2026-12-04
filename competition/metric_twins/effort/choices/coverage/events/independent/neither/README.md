@@ -27,3 +27,14 @@ bash competition/metric_twins/effort/choices/coverage/events/independent/neither
 python -m "$m.score" /tmp/neither-results
 python -m unittest "$m.test_neither"
 ```
+
+## CPU replay
+
+The [findings](results/README.md) link every score. The audit checks input hashes and training records, independently verifies roster decisions in SQLite and computes paired differences. The viewer lets you compare any two saved models on the same records.
+
+```bash
+r=competition/metric_twins/effort/choices/coverage/events/independent/neither/results
+python -m "$m.score" "$r" | diff - "$r/scores.json"
+python -m "$m.audit" "$r" | diff - "$r/tables.md"
+python -m "$m.view" "$r" /tmp/neither.html
+```

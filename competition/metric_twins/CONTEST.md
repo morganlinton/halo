@@ -12,6 +12,8 @@ The [field selection follow-up](effort/choices/coverage/eligibility/results/READ
 
 The [event study](effort/choices/coverage/events/results/README.md) tests what each field proves. Hiding the requested goal helped original Glimmer on a small follow-up. On the [larger quiz](effort/choices/coverage/events/independent/results/README.md), reversing the event order in practice improved consistency but increased false claims of completeness.
 
+[Extra neither practice](effort/choices/coverage/events/independent/neither/results/README.md) reduced false completeness but caused more mistakes overall. Two training runs rejected every field.
+
 The [repeated execution test](effort/decisions/results/README.md) found no average advantage for twins. The [next study](effort/decisions/NEXT.md) asks when a recommendation should change.
 
 The [agent decision pilot](effort/choices/README.md) tests whether Glimmer can select a calculation or ask for evidence. The [calculator results](effort/choices/menu-results/README.md) include the direct label swap, all failed pairs and a check on the scoring rules. These development studies leave the original candidate fixed.

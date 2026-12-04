@@ -7,11 +7,19 @@ from pathlib import Path
 from ... import blind, build
 from ..audit import check_sql
 from ..build import domains
+from .audit import passes
 from .build import HERE, lines, prepare, rows, training
 from .score import evaluate
 
 
 class NeitherTests(unittest.TestCase):
+    def test_rule_rejects_trading_one_error_for_another(self):
+        base = {"exact": [], "decisions": [], "false_complete": 10, "false_missing": 2}
+        win = {**base, "false_complete": 5}
+        self.assertTrue(passes([win, win, base], [base] * 3))
+        self.assertFalse(passes([win, base, base], [base] * 3))
+        self.assertFalse(passes([{**win, "false_missing": 7}] * 3, [base] * 3))
+
     def test_inputs(self):
         old = build.TRAIN + build.DEV + build.TEST + blind.DOMAINS + domains()
         names = {d[0] for d in lines("quiz.txt")}

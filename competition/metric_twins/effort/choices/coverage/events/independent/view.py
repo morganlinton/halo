@@ -10,8 +10,11 @@ from .score import load, report
 
 
 def render(root):
-    data = [r for r in rows() if r["id"].split("/")[3] == "1"]
-    scores = report(root)
+    return comparison(root, rows(), report(root))
+
+
+def comparison(root, records, scores):
+    data = [r for r in records if r["id"].split("/")[3] == "1"]
     votes = {}
     for name in scores:
         pred = load(root / f"{name}.jsonl", data)
