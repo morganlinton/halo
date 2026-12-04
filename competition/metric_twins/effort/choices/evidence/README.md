@@ -18,3 +18,13 @@ python -m "$m.build" /tmp/evidence
 bash competition/metric_twins/effort/choices/evidence/run.sh /tmp/evidence /tmp/evidence-out
 python -m "$m.score" /tmp/evidence-out
 ```
+
+## Vocabulary stress test
+
+We designed this secondary diagnostic while the primary job ran. It reuses all 48 decisions. First rotate every letter in the instructions, examples and answer key with no fixed points. Then replace the letters with short action names. Keep the order, evidence, decoding and adapters fixed. Report accuracy, invalid outputs, unchanged valid letters, unchanged decoded decisions and cases passed under all three formats. A drop can reflect format following or conflict with familiar mnemonic letters. It does not establish what the model internally understands. Never use this test to select among these seeds.
+
+```bash
+python -m "$m.transfer" /tmp/transfer.jsonl
+bash competition/metric_twins/effort/choices/evidence/transfer.sh /tmp/transfer.jsonl /tmp/evidence-out /tmp/transfer-out
+python -m "$m.transfer" /tmp/transfer-out --original /tmp/evidence-out
+```
