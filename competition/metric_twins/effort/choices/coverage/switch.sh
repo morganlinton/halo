@@ -17,8 +17,12 @@ for seed in 41 42 43; do
   name=$arm-$seed
   task=$arm
   if [[ $arm == paired || $arm == shuffled ]]; then task=sources; fi
-  expected=$(cut -d' ' -f1 "$saved/$name/adapter.sha256")
-  echo "$expected  $saved/$name/adapter_model.safetensors" | sha256sum -c
-  predict "$name" "$task" --adapter "$saved/$name"
+  local_copy=$(mktemp -d)
+  cp "$saved/$name"/{adapter.sha256,adapter_model.safetensors,adapter_config.json} "$local_copy/"
+  expected=$(cut -d' ' -f1 "$local_copy/adapter.sha256")
+  echo "$expected  $local_copy/adapter_model.safetensors" | sha256sum -c
+  predict "$name" "$task" --adapter "$local_copy"
+  rm "$local_copy"/{adapter.sha256,adapter_model.safetensors,adapter_config.json}
+  rmdir "$local_copy"
  done
 done
