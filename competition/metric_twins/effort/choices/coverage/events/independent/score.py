@@ -25,7 +25,10 @@ def load(path, data):
 
 
 def evaluate(path):
-    data = list(rows())
+    return score_rows(path, list(rows()))
+
+
+def score_rows(path, data):
     pred = load(path, data)
     result = measure(pred, "event", 0, data)
     result["named"] //= 2

@@ -16,8 +16,9 @@ from .build import HERE, domains, prepare, rows
 from .score import ARMS, SEEDS, load, report
 
 
-def check_sql(path, v):
-    data = list(rows())
+def check_sql(path, v, data=None):
+    if data is None:
+        data = list(rows())
     pred = load(path, data)
     with closing(sqlite3.connect(":memory:")) as db:
         db.execute("create table log(workflow,question,item,expected,selected)")
@@ -43,7 +44,7 @@ def check_sql(path, v):
     require(len(groups) == 192 and sum(g for _, _, g, _, _ in groups) == 96, "balance")
     require(sum(p > g for _, _, g, p, _ in groups) == v["false_complete"], "false complete")
     require(sum(p < g for _, _, g, p, _ in groups) == v["false_missing"], "false missing")
-    names = {d[0] for d in domains()}
+    names = {r["domain"] for r in data}
     require(sorted(names - {d for d, _, g, p, _ in groups if g != p}) == v["decisions"], "coverage")
     require(sorted(names - {d for d, _, _, _, ok in groups if not ok}) == v["exact"], "exact")
 
