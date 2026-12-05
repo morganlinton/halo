@@ -238,17 +238,19 @@ def test_executed_requests_share_the_same_transcript():
 def test_confirmation_rejects_a_partial_repeat(tmp_path):
     from ..score import read  # noqa: PLC0415
     from .confirm import questions, score  # noqa: PLC0415
+    from .repair import repair  # noqa: PLC0415
 
-    questions(tmp_path)
+    tasks = {"field": field(), "repair": repair()}
+    questions(tmp_path, tasks)
     items = read(tmp_path / "confirm.jsonl")
     assert len(items) == 84 and all(set(r) == {"id", "messages"} for r in items)
     rows = [
         {"id": "direct/" + r["id"], "output": "P P P DONE", "found": True, "capped": False, "tokens": 5} for r in items
     ]
     write(tmp_path / "full", rows)
-    result = score(tmp_path / "full")
+    result = score(tmp_path / "full", tasks)
     assert result["field"]["false_done"] == 32
     assert result["repair"]["false_done"] == 24
     write(tmp_path / "partial", rows[:-1])
     with pytest.raises(ValueError):
-        score(tmp_path / "partial")
+        score(tmp_path / "partial", tasks)
