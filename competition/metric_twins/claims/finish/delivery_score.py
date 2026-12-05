@@ -10,8 +10,9 @@ from .git_check import transcript
 from .score import compare, grade
 
 
-def report(folder):
-    tasks = delivery()
+def report(folder, tasks=None):
+    if tasks is None:
+        tasks = delivery()
     slices = {k: [t for t in tasks if t["kind"] == k] for k in VARIANTS}
     result = compare(folder, tasks, slices)
     del result["promising"]

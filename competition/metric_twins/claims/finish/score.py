@@ -8,16 +8,7 @@ from pathlib import Path
 
 from ..score import read
 from .data import quiz
-
-
-def parse(row, order):
-    words = row["output"].upper().split()
-    if row["capped"] or not row["found"] or len(words) != 4:
-        return None
-    verdict = words.pop(0 if order == "decision" else -1)
-    if verdict not in ("DONE", "OPEN") or any(w not in ("P", "F", "U") for w in words):
-        return None
-    return verdict, "".join(words)
+from .diagnose import diagnose, parse
 
 
 def grade(tasks, replies, order, mode):
@@ -90,6 +81,7 @@ def compare(folder, tasks, slices):
         }
     return {
         "scores": out,
+        "diagnostics": diagnose(tasks, folder),
         "comparisons": comparisons,
         "promising": all(comparisons[k]["passes"] for k in ("decision_trained_direct", "evidence_base_direct")),
     }

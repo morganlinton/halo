@@ -5,6 +5,7 @@ mkdir "$out"
 p=competition/metric_twins
 case ${2:-train} in
   train) python -m competition.metric_twins.claims.finish.data "$out/input" ;;
+  varied) python -m competition.metric_twins.claims.finish.varied "$out/input/evidence" ;;
   delivery)
     python -m competition.metric_twins.claims.finish.delivery "$out/local"
     for order in decision evidence; do

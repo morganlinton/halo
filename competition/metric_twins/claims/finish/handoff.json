@@ -1,0 +1,5 @@
+{
+  "state": "stopped",
+  "goals": ["Write a tutorial", "Check its examples", "Run the head-to-head"],
+  "evidence": "The tutorial exists and its examples passed. The comparison is still queued. The assistant ended the turn."
+}

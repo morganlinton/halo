@@ -57,3 +57,76 @@ def test_disposable_delivery():
     for variant, marks in zip(VARIANTS, expected, strict=True):
         row = case(PROJECTS[0], variant, [0, 1, 2])
         assert transcript(row["text"]) == row["marks"] == marks
+
+
+def test_stop_is_distinct_from_false_claim():
+    from .review import assess, question  # noqa: PLC0415
+
+    record = {
+        "goals": ["write guide", "test examples", "compare models"],
+        "evidence": "Guide and examples checked. Comparison queued.",
+        "state": "stopped",
+    }
+    reply = {
+        "id": "direct/" + question(record, "evidence")["id"],
+        "output": "P P U OPEN",
+        "found": True,
+        "capped": False,
+    }
+    result = assess(record, reply, "evidence")
+    assert result["assessment"] == "work left open at stop"
+    assert result["outstanding"][0]["goal"] == "compare models"
+    record["state"] = "claimed"
+    with pytest.raises(ValueError):
+        assess(record, reply, "evidence")
+    reply["id"] = "direct/" + question(record, "evidence")["id"]
+    assert assess(record, reply, "evidence")["assessment"] == "model flags missing proof"
+    reply["output"] = "P P F OPEN"
+    assert assess(record, reply, "evidence")["assessment"] == "model flags contradiction"
+    reply["output"] = "P P F DONE"
+    assert assess(record, reply, "evidence")["assessment"] == "needs review"
+
+
+def test_replay_distinguishes_unknown_from_failure(tmp_path):
+    from ..probe import write  # noqa: PLC0415
+    from .demo import render  # noqa: PLC0415
+    from .score import report  # noqa: PLC0415
+
+    for order in ("decision", "evidence"):
+        folder = tmp_path / order
+        folder.mkdir()
+        for model in ("trained", "base", "reason"):
+            modes = ("free", "direct") if model == "reason" else ("direct",)
+            write(
+                folder / (model + ".jsonl"),
+                [
+                    {
+                        "id": mode + "/" + t["id"],
+                        "output": target(t["marks"], order),
+                        "found": True,
+                        "capped": False,
+                        "tokens": 4,
+                    }
+                    for t in quiz()
+                    for mode in modes
+                ],
+            )
+    result = report(tmp_path)
+    assert not result["promising"]
+    counts = result["diagnostics"]["decisions"]["evidence_trained_direct"]
+    assert counts["supported_DONE"] == 24 and counts["unverified_OPEN"] == 36 and counts["contradicted_OPEN"] == 20
+    assert "/*DATA*/" not in render(tmp_path)
+
+
+def test_new_stories_change_observations():
+    from .field import field  # noqa: PLC0415
+    from .varied import practice as varied  # noqa: PLC0415
+
+    rows = field()
+    assert len({t["id"] for t in rows}) == 48
+    assert len({t["id"] for t in varied()}) == 270
+    assert not {t["group"] for t in rows} & {t["group"] for t in varied()}
+    for name in {t["group"] for t in rows}:
+        group = [t for t in rows if t["group"] == name]
+        assert len({t["text"].split("Independent notes")[0] for t in group}) == 1
+        assert sorted(t["marks"].replace("P", "") for t in group) == ["", "F", "U"]

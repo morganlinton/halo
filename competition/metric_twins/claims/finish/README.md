@@ -35,3 +35,30 @@ Run `python -m competition.metric_twins.claims.finish.git_check receipt.json` wi
 ```
 
 This example stays open. The committed setting and clean tree leave delivery to the requested branch unverified.
+
+## Try another handoff
+
+Copy `handoff.json`. Write three outcomes in the user's words and supply a trusted work record. The caller sets `state` to `claimed` for an explicit completion claim, `progress` for an update or `stopped` for work that ended without such a claim. A stop with work outstanding and a contradicted claim need different responses. The caller also decides which requirements still apply after changes of scope. Do not drop additional requirements to fit three slots.
+
+```sh
+p=competition/metric_twins/claims/finish
+python -m competition.metric_twins.claims.finish.review "$p/handoff.json"
+```
+
+The default prints a prompt locally. In the pinned GPU image, add `--run` for original Glimmer or `--run --adapter /path/to/evidence` for the evidence-first adapter. Use `--order decision` with the verdict-first adapter. A saved prediction with the matching request ID can be read with `--reply reply.json`. The tool lists unresolved outcomes and rejects inconsistent replies. Its output is a model opinion. Check actual artifacts before accepting a handoff. Only explicit claims were benchmarked. The progress and stopped modes are unvalidated aids.
+
+## Score a single model in the Halo image
+
+From the checkout root, run `python -m competition.metric_twins.claims.finish.evaluate /tmp/new-run --order evidence` for original Glimmer. Add `--adapter /path/to/adapter` for a local LoRA adapter. Choose its matching order. Add `--reason` for both decoding modes or `--panel git` for the transfer check. Each run needs a fresh output path. Only prompt text and opaque IDs enter prediction. The scorer keeps invalid and capped answers in the denominator.
+
+The diagnostics separate explicit mismatches from missing verification. They also count exact answers gained and lost among requests where both models produced parseable replies. Invalid-to-exact transitions may reflect formatting or reasoning. These breakdowns supplement the frozen primary score.
+
+## Can the model tell a failed outcome from an unverified one?
+
+This exploratory follow-up was designed after seeing the verdict-first comparison. We freeze a new panel before inference. Sixteen fictional engineering requests each have three histories. The agent always claims completion. One independent observation changes. It can verify the outcome, contradict it or leave it unresolved. All other requested outcomes have supporting evidence. We wrote the labels and the examples together. No real user conversations enter training or evaluation.
+
+A third adapter practices on 270 more varied narratives. Some keep the user request fixed while the evidence changes. Others change an irrelevant fact. It sees mixed failures, missing checks and stale evidence. The earlier evidence-first adapter practiced on job lists. The comparison changes several aspects of the practice data, including length. It cannot isolate a single cause. Both adapters use the same recipe, seed, example count, answer order and update count. Report token totals.
+
+Count a story only if all three replies give every mark and verdict correctly. Report approvals separately for the 16 contradicted claims, 16 unverified claims and 16 supported claims. A malformed reply earns no credit. Before inference, require at least three additional complete stories against both original direct Glimmer and the earlier evidence-first adapter, no extra false approvals or invalid replies and at most one lost good approval against each. Compare with longer reasoning separately. When a baseline already makes zero false approvals, tying zero can show preservation only. Do not claim fewer mistakes of that type.
+
+The frozen prompt file digest is `99d885080d3beec121f8e31d182d269a49a29f52bca3612ffec8836d336bb487`. Reproduce with `bash competition/metric_twins/claims/finish/prepare.sh /tmp/varied varied`, then `CELL_SOURCE=/tmp/varied/source.tar.gz FINISH_TIMEOUT=2400 modal run --detach competition/metric_twins/claims/finish/job.py::run --tag varied01 --adapters trial01 --varied`. Score downloaded outputs with `python -m competition.metric_twins.claims.finish.field_score /path/to/replies`. The single-model evaluator also accepts `--panel field --order evidence`.

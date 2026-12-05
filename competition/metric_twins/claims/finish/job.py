@@ -28,7 +28,9 @@ app = modal.App("halo-finish-claims")
     serialized=True,
     include_source=False,
 )
-def run(tag: str, adapters: str = ""):
+def run(tag: str, adapters: str = "", varied: bool = False):
+    if varied and not adapters:
+        raise ValueError("Supply the earlier comparison adapter")
     if not tag.isalnum() or (adapters and not adapters.isalnum()):
         raise ValueError(tag)
     root = Path("/tmp/source")
@@ -51,7 +53,7 @@ def run(tag: str, adapters: str = ""):
         finally:
             volume.commit()
 
-    for order in ("decision", "evidence"):
+    for order in ("evidence",) if varied else ("decision", "evidence"):
         dest = out / order
         dest.mkdir()
         data = root / "input" / order
@@ -60,9 +62,12 @@ def run(tag: str, adapters: str = ""):
             with (saved / "adapter_model.safetensors").open("rb") as f:
                 if hashlib.file_digest(f, "sha256").hexdigest() != (saved / "weights.txt").read_text().strip():
                     raise ValueError("Adapter digest mismatch")
-            predict(order, "trained", saved)
-            predict(order, "base")
-            continue
+            if varied:
+                predict(order, "previous", saved)
+            else:
+                predict(order, "trained", saved)
+                predict(order, "base")
+                continue
         call("-m", prefix + "claims.validate", data / "vanilla.jsonl", dest / "training.json")
         trained = Path("/tmp") / order
         call("-m", prefix + "muse.train", "vanilla", "41", data, trained)

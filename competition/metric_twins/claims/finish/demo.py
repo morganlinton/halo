@@ -1,11 +1,14 @@
 """Make a self-contained comparison of saved predictions with the exact user request."""
 
 import json
+import random
 import sys
 from pathlib import Path
 
 from ..score import read
 from .data import quiz
+from .delivery import delivery
+from .delivery_score import report as git_report
 from .score import parse, report
 
 NAMES = {
@@ -18,7 +21,9 @@ NAMES = {
 
 
 def split(row):
-    if row["kind"] == "handoff":
+    if "\nSelected terminal observations at handoff\n" in row["text"]:
+        goals, record = row["text"].split("\nSelected terminal observations at handoff\n")
+    elif row["kind"] == "handoff":
         goals, record = row["text"].split("\nWork record and final claim\n")
     else:
         goals, record = row["text"].split("\nInspector transcript\n")
@@ -34,18 +39,22 @@ def split(row):
     }
 
 
-def payload(folder):
-    results = report(folder)
-    tasks = quiz()
+def payload(folder, git=False):
+    tasks = delivery() if git else quiz()
+    results = git_report(folder, tasks) if git else report(folder)
     groups = {}
     cases = {}
     for row in tasks:
         case = split(row)
         groups.setdefault(row["group"], []).append(case)
         cases[row["id"]] = case
-    for rows in groups.values():
+    for name, rows in groups.items():
         rows.sort(key=lambda r: r["marks"] != "PPP")
-        if len({r["record"] for r in rows}) != 1:
+        if name != "stopping early":
+            random.Random(name).shuffle(rows)
+        if git and len({tuple(r["items"]) for r in rows}) != 1:
+            raise ValueError("Request changed within a project")
+        if not git and len({r["record"] for r in rows}) != 1:
             raise ValueError("Record changed within a group")
     for key, name in NAMES.items():
         order, model, mode = key.split("_")
@@ -62,14 +71,16 @@ def payload(folder):
     return {
         "groups": groups,
         "scores": {n: results["scores"][k] for k, n in NAMES.items()},
-        "passed": results["promising"],
+        "passed": results.get("promising"),
+        "git": git,
+        "structured": results.get("structured_check"),
     }
 
 
-def render(folder):
-    data = json.dumps(payload(folder), ensure_ascii=True).replace("<", "\\u003c")
+def render(folder, git=False):
+    data = json.dumps(payload(folder, git), ensure_ascii=True).replace("<", "\\u003c")
     return Path(__file__).with_name("demo.template").read_text().replace("/*DATA*/", data)
 
 
 if __name__ == "__main__":
-    Path(sys.argv[2]).write_text(render(Path(sys.argv[1])), encoding="utf-8")
+    Path(sys.argv[2]).write_text(render(Path(sys.argv[1]), "--git" in sys.argv[3:]), encoding="utf-8")
