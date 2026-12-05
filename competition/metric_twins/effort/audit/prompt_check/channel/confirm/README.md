@@ -26,3 +26,24 @@ git archive --format=tar.gz HEAD competition/metric_twins/muse/predict.py jinja-
 python -m "$m.design" "$CHECK_QUESTIONS"
 modal run --detach "$p/modal_run.py::compare"
 ```
+
+## Results
+
+The ten-row check repeated its advantage over always using long generation on this panel. The post-training advantage did not repeat. Always going long got 28 of 32 right, with two runnable errors, two unusable answers, four complete pairs and 170,716 generated tokens. Starting with the selected adapter and checking against trusted numbers got 29 right, with two runnable errors, one unusable answer, five pairs and 109,486 tokens. Starting with short original Glimmer and applying the same check also got 29 right and five pairs. It made one runnable error, left two unusable and used only 62,159 tokens. Both exact routes passed the comparison with always going long. Neither execution-only route did.
+
+The one-answer improvement is fragile. The two exact routes did better than random retries on correct answers. The original-first route needed ten retries and the selected-first route needed 21. These are simulated token totals on the same requests. Testing every option cost more. Reusing the same meanings and a trusted numerical example limits the result. There is no evidence here that training is necessary for the savings.
+
+| First | Check | Retries | Correct | Wrong | Unusable | Pairs | Gained | Lost | Tokens | Random correct | Random tokens | Meets rule |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| base | never | 0 | 21 | 10 | 1 | 1 | 0 | 0 | 4871 | 21.0 | 4871.0 | False |
+| base | execution | 1 | 22 | 10 | 0 | 2 | 1 | 0 | 9637 | 21.21875 | 10205.875 | False |
+| base | exact | 10 | 29 | 1 | 2 | 5 | 8 | 0 | 62159 | 23.1875 | 58219.75 | True |
+| selected | never | 0 | 10 | 8 | 14 | 1 | 0 | 0 | 2092 | 10.0 | 2092.0 | False |
+| selected | execution | 14 | 23 | 8 | 1 | 3 | 13 | 0 | 71435 | 17.875 | 76780.25 | False |
+| selected | exact | 21 | 29 | 2 | 1 | 5 | 19 | 0 | 109486 | 21.8125 | 114124.375 | True |
+
+The design and routing rule were frozen at b4f1200a. The scorer was implemented while inference ran. The report records the ten-row decision and every scoring outcome. A dot means match, x means mismatch and e means execution failure. To inspect the choices interactively, generate the offline explorer below. It also shows an execution-only check on the single alternative log for the earlier panel. The original earlier protocol used both logs for its execution-only comparison.
+
+```bash
+python -m competition.metric_twins.effort.audit.prompt_check.channel.confirm.demo /tmp/fallback.html
+```

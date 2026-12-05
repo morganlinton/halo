@@ -1,0 +1,320 @@
+{
+  "base": {
+    "pairs_all_32": [
+      "test-attempt_meta-1-review",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-2-retry"
+    ],
+    "tables": {
+      "correct": 755,
+      "wrong_result": 619,
+      "invalid_sql": 160,
+      "query_limit": 2
+    },
+    "winners": {
+      "exact": 915,
+      "unusable": 238,
+      "disjoint": 167,
+      "tie changed": 216
+    }
+  },
+  "paired-41": {
+    "pairs_all_32": [
+      "test-campaign-0-retry",
+      "test-campaign-0-review",
+      "test-campaign-0-rate",
+      "test-campaign-1-review",
+      "test-campaign-1-cost",
+      "test-campaign-1-rate",
+      "test-campaign-2-retry",
+      "test-campaign-2-review",
+      "test-campaign-2-rate",
+      "test-attempt_meta-0-retry",
+      "test-attempt_meta-0-review",
+      "test-attempt_meta-0-rate",
+      "test-attempt_meta-1-review",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-1-rate",
+      "test-attempt_meta-2-retry",
+      "test-attempt_meta-2-review",
+      "test-attempt_meta-2-rate"
+    ],
+    "tables": {
+      "correct": 1344,
+      "wrong_result": 192
+    },
+    "winners": {
+      "exact": 1426,
+      "disjoint": 66,
+      "tie changed": 44
+    }
+  },
+  "paired-42": {
+    "pairs_all_32": [
+      "test-campaign-0-retry",
+      "test-campaign-0-review",
+      "test-campaign-1-retry",
+      "test-campaign-1-review",
+      "test-campaign-1-cost",
+      "test-campaign-1-rate",
+      "test-campaign-2-retry",
+      "test-campaign-2-review",
+      "test-attempt_meta-0-retry",
+      "test-attempt_meta-0-review",
+      "test-attempt_meta-0-rate",
+      "test-attempt_meta-1-retry",
+      "test-attempt_meta-1-review",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-1-rate",
+      "test-attempt_meta-2-retry",
+      "test-attempt_meta-2-review",
+      "test-attempt_meta-2-rate"
+    ],
+    "tables": {
+      "correct": 1344,
+      "wrong_result": 192
+    },
+    "winners": {
+      "exact": 1426,
+      "disjoint": 46,
+      "tie changed": 64
+    }
+  },
+  "paired-43": {
+    "pairs_all_32": [
+      "test-campaign-0-retry",
+      "test-campaign-0-review",
+      "test-campaign-0-rate",
+      "test-campaign-1-retry",
+      "test-campaign-1-review",
+      "test-campaign-1-cost",
+      "test-campaign-1-rate",
+      "test-campaign-2-retry",
+      "test-campaign-2-review",
+      "test-campaign-2-rate",
+      "test-attempt_meta-0-retry",
+      "test-attempt_meta-0-review",
+      "test-attempt_meta-0-rate",
+      "test-attempt_meta-1-retry",
+      "test-attempt_meta-1-review",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-1-rate",
+      "test-attempt_meta-2-retry",
+      "test-attempt_meta-2-review",
+      "test-attempt_meta-2-rate"
+    ],
+    "tables": {
+      "correct": 1408,
+      "wrong_result": 128
+    },
+    "winners": {
+      "exact": 1490,
+      "disjoint": 46
+    }
+  },
+  "vanilla-41": {
+    "pairs_all_32": [
+      "test-campaign-0-retry",
+      "test-campaign-0-review",
+      "test-campaign-1-review",
+      "test-campaign-1-cost",
+      "test-campaign-1-rate",
+      "test-campaign-2-retry",
+      "test-campaign-2-review",
+      "test-attempt_meta-0-retry",
+      "test-attempt_meta-0-review",
+      "test-attempt_meta-1-review",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-1-rate",
+      "test-attempt_meta-2-retry",
+      "test-attempt_meta-2-review"
+    ],
+    "tables": {
+      "correct": 1153,
+      "wrong_result": 383
+    },
+    "winners": {
+      "exact": 1276,
+      "disjoint": 88,
+      "tie changed": 171,
+      "availability changed": 1
+    }
+  },
+  "vanilla-42": {
+    "pairs_all_32": [
+      "test-campaign-0-retry",
+      "test-campaign-0-review",
+      "test-campaign-1-retry",
+      "test-campaign-1-review",
+      "test-campaign-1-cost",
+      "test-campaign-1-rate",
+      "test-campaign-2-retry",
+      "test-campaign-2-review",
+      "test-attempt_meta-0-retry",
+      "test-attempt_meta-0-review",
+      "test-attempt_meta-0-rate",
+      "test-attempt_meta-1-retry",
+      "test-attempt_meta-1-review",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-1-rate",
+      "test-attempt_meta-2-retry",
+      "test-attempt_meta-2-review",
+      "test-attempt_meta-2-rate"
+    ],
+    "tables": {
+      "correct": 1344,
+      "wrong_result": 192
+    },
+    "winners": {
+      "exact": 1430,
+      "disjoint": 46,
+      "tie changed": 60
+    }
+  },
+  "vanilla-43": {
+    "pairs_all_32": [
+      "test-campaign-0-retry",
+      "test-campaign-0-review",
+      "test-campaign-1-retry",
+      "test-campaign-1-review",
+      "test-campaign-1-cost",
+      "test-campaign-1-rate",
+      "test-campaign-2-retry",
+      "test-campaign-2-review",
+      "test-attempt_meta-0-retry",
+      "test-attempt_meta-0-review",
+      "test-attempt_meta-0-rate",
+      "test-attempt_meta-1-retry",
+      "test-attempt_meta-1-review",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-1-rate",
+      "test-attempt_meta-2-retry",
+      "test-attempt_meta-2-review",
+      "test-attempt_meta-2-rate"
+    ],
+    "tables": {
+      "correct": 1347,
+      "wrong_result": 189
+    },
+    "winners": {
+      "exact": 1430,
+      "disjoint": 46,
+      "tie changed": 60
+    }
+  },
+  "original-worked-base": {
+    "pairs_all_32": [
+      "test-campaign-0-review",
+      "test-campaign-0-rate",
+      "test-campaign-1-rate",
+      "test-campaign-2-review",
+      "test-campaign-2-rate",
+      "test-attempt_meta-0-rate",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-1-rate",
+      "test-attempt_meta-2-rate"
+    ],
+    "tables": {
+      "correct": 1021,
+      "wrong_result": 504,
+      "query_limit": 11
+    },
+    "winners": {
+      "exact": 1181,
+      "tie changed": 46,
+      "unusable": 194,
+      "disjoint": 115
+    }
+  },
+  "original-worked-vanilla-41": {
+    "pairs_all_32": [
+      "test-campaign-0-review",
+      "test-campaign-0-cost",
+      "test-campaign-2-cost",
+      "test-attempt_meta-0-retry",
+      "test-attempt_meta-0-review",
+      "test-attempt_meta-0-cost",
+      "test-attempt_meta-1-review",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-1-rate",
+      "test-attempt_meta-2-retry",
+      "test-attempt_meta-2-review",
+      "test-attempt_meta-2-cost"
+    ],
+    "tables": {
+      "wrong_result": 474,
+      "correct": 1030,
+      "invalid_sql": 32
+    },
+    "winners": {
+      "unusable": 352,
+      "exact": 1032,
+      "tie changed": 142,
+      "disjoint": 10
+    }
+  },
+  "original-worked-paired-41": {
+    "pairs_all_32": [
+      "test-campaign-0-retry",
+      "test-campaign-0-review",
+      "test-campaign-0-cost",
+      "test-campaign-0-rate",
+      "test-campaign-1-review",
+      "test-campaign-1-cost",
+      "test-campaign-1-rate",
+      "test-campaign-2-retry",
+      "test-campaign-2-review",
+      "test-campaign-2-cost",
+      "test-campaign-2-rate",
+      "test-attempt_meta-0-retry",
+      "test-attempt_meta-0-review",
+      "test-attempt_meta-0-cost",
+      "test-attempt_meta-0-rate",
+      "test-attempt_meta-1-retry",
+      "test-attempt_meta-1-review",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-1-rate",
+      "test-attempt_meta-2-retry",
+      "test-attempt_meta-2-review",
+      "test-attempt_meta-2-cost",
+      "test-attempt_meta-2-rate"
+    ],
+    "tables": {
+      "correct": 1504,
+      "wrong_result": 32
+    },
+    "winners": {
+      "exact": 1504,
+      "tie changed": 22,
+      "disjoint": 10
+    }
+  },
+  "repeat-fresh-answers": {
+    "pairs_all_32": [
+      "test-campaign-0-retry",
+      "test-campaign-0-review",
+      "test-campaign-1-review",
+      "test-campaign-1-cost",
+      "test-campaign-1-rate",
+      "test-campaign-2-retry",
+      "test-campaign-2-review",
+      "test-attempt_meta-0-retry",
+      "test-attempt_meta-0-review",
+      "test-attempt_meta-1-review",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-1-rate",
+      "test-attempt_meta-2-retry",
+      "test-attempt_meta-2-review"
+    ],
+    "tables": {
+      "correct": 1185,
+      "wrong_result": 351
+    },
+    "winners": {
+      "exact": 1293,
+      "disjoint": 74,
+      "tie changed": 168,
+      "availability changed": 1
+    }
+  }
+}

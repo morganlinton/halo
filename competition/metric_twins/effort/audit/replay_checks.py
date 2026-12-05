@@ -16,6 +16,7 @@ def run():
         ("prompt_check.channel.score", "prompt_check/channel/results/report.json"),
         ("prompt_check.channel.score", "prompt_check/channel/extended/report.json"),
         ("prompt_check.channel.route", "prompt_check/channel/routing.json"),
+        ("prompt_check.channel.confirm.score", "prompt_check/channel/confirm/results/report.json"),
     ]:
         path = root / file
         args = [] if module == "log_sweep.six.score" else [path.parent]

@@ -87,3 +87,9 @@ The prespecified routing comparison went against training. Given the same two wo
 The [distinctions check](distinctions.json) is retrospective. It lists pairs where both queries ran and returned equivalent rows on all four routing logs even though the two reference answers differ somewhere. Under both prompts all six ordinary and twin adapters erased the distinction between bug tickets and calls on bug tickets. Five also erased the distinction between two signals on one call and two signals anywhere in the ticket history. A missing pair in this diagnostic can still contain errors. Original Glimmer had no such identical runnable pair.
 
 Fresh Halo training solved 14 of 24 on the original quiz. Six predictions changed relative to the saved adapter and the new model solved 37 individual questions, up from 36. Base predictions matched byte for byte. The training state and weight digest here belong to the fresh run. The original adapter remains the release candidate.
+
+## SQLite version difference in the exploratory stress replay
+
+The original macOS report uses SQLite 3.53.1. In the pinned Linux image, SQLite 3.45.1 hits the unchanged query limit once more on the worked original answer to test-campaign-0-cost-0, simulated history 6. On macOS that execution returns wrong numbers but the right winners. On Linux it returns no usable result. We identified the extra limit by matching the fixture name and query hash across replays. This changes the exact winner count from 1,182 to 1,181 of 1,536 and unusable from 193 to 194. Correct table counts, disjoint rankings and all complete pairs stay unchanged. The main held-out comparison is unaffected.
+
+Both [original](stress.json) and [Linux](stress-sqlite-3.45.1.json) reports are archived. The replay selects the exact expected report for SQLite 3.45.1 before comparing bytes. Other versions compare against the original and may fail if execution costs change. The resource limit and grading rule are identical.

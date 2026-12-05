@@ -2,6 +2,12 @@
 
 A team sees each task once on its backlog. Its log can contain many attempts at the same task. If an analyst gives every possible pair of attempts a vote, the most repeated tasks dominate the answer. That distinction changed which retries looked worth their cost.
 
+## When should the analyst spend more tokens?
+
+On the [longer SQL check](prompt_check/channel/README.md), original Glimmer got 29 of 32 changed requests right. The selected adapter got 13. A [retrospective replay](prompt_check/channel/ROUTING.md) tried the adapter first, checked the result on ten trusted rows and sent mismatches to original Glimmer with more room to think. It got 30 right and used fewer generated tokens.
+
+The [prospective repeat](prompt_check/channel/confirm/README.md) kept that rule fixed. Both short models followed by an exact check got 29 of 32 right. Always going long got 28. Starting with original Glimmer used the fewest generated tokens among these three options. This supports further study of the check. It does not establish a training advantage for routing.
+
 ## What post-training changed
 
 [Original SQL quiz](../held_out/README.md). The preselected ordinary adapter solved 14 of 24 pairs, up from four. Its 36 correct individual answers survived [26,730 more databases](log_sweep/README.md). A [ten-row log](log_sweep/six/README.md) exposed all 153 known runnable mistakes across the original and worked comparisons. The [fresh check](log_sweep/six/fresh/README.md) shows why that last result is easy to overstate. Most mistakes there were visible from missing settings or extra columns alone.

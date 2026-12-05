@@ -798,6 +798,141 @@ result:
     - {"label": "Exploratory plain, same pairs solved across all seeds, shuffled vs twins", "baseline": 3, "value": 2}
     - {"label": "Exploratory worked, same pairs solved across all seeds, vanilla vs twins", "baseline": 5, "value": 6}
     - {"label": "Exploratory worked, same pairs solved across all seeds, shuffled vs twins", "baseline": 5, "value": 6}
+    - {"label": "Linux SQLite 3.45.1 Exploratory simulated winner sets exact /1536, base vs original-worked-base", "baseline": 915, "value": 1181}
+    - {"label": "Linux SQLite 3.45.1 Exploratory simulated winner sets exact /1536, original-worked-base vs original-worked-vanilla-41", "baseline": 1181, "value": 1032}
+    - {"label": "Linux SQLite 3.45.1 Exploratory simulated winner sets exact /1536, original-worked-base vs original-worked-paired-41", "baseline": 1181, "value": 1504}
+    - {"label": "Diagnostic SQL cap 1024 free familiar /32 requests /8 pairs, original vs selected correct", "baseline": 0, "value": 25}
+    - {"label": "Diagnostic SQL cap 1024 free familiar /32 requests /8 pairs, original vs selected wrong", "baseline": 0, "value": 1}
+    - {"label": "Diagnostic SQL cap 1024 free familiar /32 requests /8 pairs, original vs selected invalid", "baseline": 32, "value": 6}
+    - {"label": "Diagnostic SQL cap 1024 free familiar /32 requests /8 pairs, original vs selected pairs", "baseline": 0, "value": 5}
+    - {"label": "Diagnostic SQL cap 1024 free changed /32 requests /8 pairs, original vs selected correct", "baseline": 0, "value": 13}
+    - {"label": "Diagnostic SQL cap 1024 free changed /32 requests /8 pairs, original vs selected wrong", "baseline": 0, "value": 9}
+    - {"label": "Diagnostic SQL cap 1024 free changed /32 requests /8 pairs, original vs selected invalid", "baseline": 32, "value": 10}
+    - {"label": "Diagnostic SQL cap 1024 free changed /32 requests /8 pairs, original vs selected pairs", "baseline": 0, "value": 2}
+    - {"label": "Diagnostic SQL cap 1024 free all requests, original vs selected tokens", "baseline": 65536, "value": 3907}
+    - {"label": "Diagnostic SQL cap 1024 free all requests, original vs selected internal_turn", "baseline": 64, "value": 0}
+    - {"label": "Diagnostic SQL cap 1024 free all requests, original vs selected found", "baseline": 0, "value": 64}
+    - {"label": "Diagnostic SQL cap 1024 free all requests, original vs selected capped", "baseline": 64, "value": 0}
+    - {"label": "Diagnostic SQL cap 1024 direct familiar /32 requests /8 pairs, original vs selected correct", "baseline": 20, "value": 26}
+    - {"label": "Diagnostic SQL cap 1024 direct familiar /32 requests /8 pairs, original vs selected wrong", "baseline": 8, "value": 2}
+    - {"label": "Diagnostic SQL cap 1024 direct familiar /32 requests /8 pairs, original vs selected invalid", "baseline": 4, "value": 4}
+    - {"label": "Diagnostic SQL cap 1024 direct familiar /32 requests /8 pairs, original vs selected pairs", "baseline": 2, "value": 4}
+    - {"label": "Diagnostic SQL cap 1024 direct changed /32 requests /8 pairs, original vs selected correct", "baseline": 13, "value": 13}
+    - {"label": "Diagnostic SQL cap 1024 direct changed /32 requests /8 pairs, original vs selected wrong", "baseline": 9, "value": 10}
+    - {"label": "Diagnostic SQL cap 1024 direct changed /32 requests /8 pairs, original vs selected invalid", "baseline": 10, "value": 9}
+    - {"label": "Diagnostic SQL cap 1024 direct changed /32 requests /8 pairs, original vs selected pairs", "baseline": 0, "value": 2}
+    - {"label": "Diagnostic SQL cap 1024 direct all requests, original vs selected tokens", "baseline": 10182, "value": 3721}
+    - {"label": "Diagnostic SQL cap 1024 direct all requests, original vs selected internal_turn", "baseline": 0, "value": 0}
+    - {"label": "Diagnostic SQL cap 1024 direct all requests, original vs selected found", "baseline": 64, "value": 64}
+    - {"label": "Diagnostic SQL cap 1024 direct all requests, original vs selected capped", "baseline": 0, "value": 0}
+    - {"label": "Diagnostic SQL cap 8192 free changed /32 requests /8 pairs, original vs selected correct", "baseline": 29, "value": 13}
+    - {"label": "Diagnostic SQL cap 8192 free changed /32 requests /8 pairs, original vs selected wrong", "baseline": 0, "value": 9}
+    - {"label": "Diagnostic SQL cap 8192 free changed /32 requests /8 pairs, original vs selected invalid", "baseline": 3, "value": 10}
+    - {"label": "Diagnostic SQL cap 8192 free changed /32 requests /8 pairs, original vs selected pairs", "baseline": 6, "value": 2}
+    - {"label": "Diagnostic SQL cap 8192 free all requests, original vs selected tokens", "baseline": 161302, "value": 2195}
+    - {"label": "Diagnostic SQL cap 8192 free all requests, original vs selected internal_turn", "baseline": 32, "value": 0}
+    - {"label": "Diagnostic SQL cap 8192 free all requests, original vs selected found", "baseline": 29, "value": 32}
+    - {"label": "Diagnostic SQL cap 8192 free all requests, original vs selected capped", "baseline": 3, "value": 0}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first never correct", "baseline": 29, "value": 13}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first never wrong", "baseline": 0, "value": 9}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first never invalid", "baseline": 3, "value": 10}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first never pairs", "baseline": 6, "value": 0}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first never tokens", "baseline": 161302, "value": 6773}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first execution correct", "baseline": 29, "value": 22}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first execution wrong", "baseline": 0, "value": 9}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first execution invalid", "baseline": 3, "value": 1}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first execution pairs", "baseline": 6, "value": 3}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first execution tokens", "baseline": 161302, "value": 48998}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first shape correct", "baseline": 29, "value": 23}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first shape wrong", "baseline": 0, "value": 8}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first shape invalid", "baseline": 3, "value": 1}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first shape pairs", "baseline": 6, "value": 3}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first shape tokens", "baseline": 161302, "value": 55434}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first invariants correct", "baseline": 29, "value": 23}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first invariants wrong", "baseline": 0, "value": 8}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first invariants invalid", "baseline": 3, "value": 1}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first invariants pairs", "baseline": 6, "value": 3}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first invariants tokens", "baseline": 161302, "value": 55434}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first original correct", "baseline": 29, "value": 26}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first original wrong", "baseline": 0, "value": 5}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first original invalid", "baseline": 3, "value": 1}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first original pairs", "baseline": 6, "value": 5}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first original tokens", "baseline": 161302, "value": 73913}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first alternative correct", "baseline": 29, "value": 28}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first alternative wrong", "baseline": 0, "value": 0}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first alternative invalid", "baseline": 3, "value": 4}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first alternative pairs", "baseline": 6, "value": 5}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first alternative tokens", "baseline": 161302, "value": 109726}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first either correct", "baseline": 29, "value": 28}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first either wrong", "baseline": 0, "value": 0}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first either invalid", "baseline": 3, "value": 4}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first either pairs", "baseline": 6, "value": 5}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs base first either tokens", "baseline": 161302, "value": 109726}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first never correct", "baseline": 29, "value": 13}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first never wrong", "baseline": 0, "value": 10}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first never invalid", "baseline": 3, "value": 9}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first never pairs", "baseline": 6, "value": 2}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first never tokens", "baseline": 161302, "value": 2134}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first execution correct", "baseline": 29, "value": 21}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first execution wrong", "baseline": 0, "value": 10}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first execution invalid", "baseline": 3, "value": 1}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first execution pairs", "baseline": 6, "value": 3}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first execution tokens", "baseline": 161302, "value": 40857}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first shape correct", "baseline": 29, "value": 21}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first shape wrong", "baseline": 0, "value": 9}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first shape invalid", "baseline": 3, "value": 2}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first shape pairs", "baseline": 6, "value": 3}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first shape tokens", "baseline": 161302, "value": 49049}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first invariants correct", "baseline": 29, "value": 21}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first invariants wrong", "baseline": 0, "value": 9}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first invariants invalid", "baseline": 3, "value": 2}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first invariants pairs", "baseline": 6, "value": 3}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first invariants tokens", "baseline": 161302, "value": 49049}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first original correct", "baseline": 29, "value": 27}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first original wrong", "baseline": 0, "value": 3}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first original invalid", "baseline": 3, "value": 2}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first original pairs", "baseline": 6, "value": 6}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first original tokens", "baseline": 161302, "value": 83968}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first alternative correct", "baseline": 29, "value": 30}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first alternative wrong", "baseline": 0, "value": 0}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first alternative invalid", "baseline": 3, "value": 2}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first alternative pairs", "baseline": 6, "value": 7}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first alternative tokens", "baseline": 161302, "value": 101988}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first either correct", "baseline": 29, "value": 30}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first either wrong", "baseline": 0, "value": 0}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first either invalid", "baseline": 3, "value": 2}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first either pairs", "baseline": 6, "value": 7}
+    - {"label": "Exploratory retry /32 requests /8 pairs, always long vs selected first either tokens", "baseline": 161302, "value": 101988}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first never correct", "baseline": 28, "value": 21}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first never wrong", "baseline": 2, "value": 10}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first never invalid", "baseline": 2, "value": 1}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first never pairs", "baseline": 4, "value": 1}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first never tokens", "baseline": 170716, "value": 4871}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first execution correct", "baseline": 28, "value": 22}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first execution wrong", "baseline": 2, "value": 10}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first execution invalid", "baseline": 2, "value": 0}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first execution pairs", "baseline": 4, "value": 2}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first execution tokens", "baseline": 170716, "value": 9637}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first exact correct", "baseline": 28, "value": 29}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first exact wrong", "baseline": 2, "value": 1}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first exact invalid", "baseline": 2, "value": 2}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first exact pairs", "baseline": 4, "value": 5}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs base first exact tokens", "baseline": 170716, "value": 62159}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first never correct", "baseline": 28, "value": 10}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first never wrong", "baseline": 2, "value": 8}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first never invalid", "baseline": 2, "value": 14}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first never pairs", "baseline": 4, "value": 1}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first never tokens", "baseline": 170716, "value": 2092}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first execution correct", "baseline": 28, "value": 23}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first execution wrong", "baseline": 2, "value": 8}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first execution invalid", "baseline": 2, "value": 1}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first execution pairs", "baseline": 4, "value": 3}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first execution tokens", "baseline": 170716, "value": 71435}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first exact correct", "baseline": 28, "value": 29}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first exact wrong", "baseline": 2, "value": 2}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first exact invalid", "baseline": 2, "value": 1}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first exact pairs", "baseline": 4, "value": 5}
+    - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first exact tokens", "baseline": 170716, "value": 109486}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -838,7 +973,7 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: "Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. Earlier work follows. One Nebius Token Factory request to zai-org/GLM-5.4 drafted six practice pairs. We edited four questions. Modal also built the pilot image. See competition/metric_twins/effort/PLATFORMS.md for the usage breakdown. One Modal CPU run verified 576 SQL fixture comparisons on 72 practice pairs. One Modal H200 app trained four adapters and evaluated five models on 64 development prompts in 34 minutes 5 seconds. Three more Modal H200 jobs trained twelve layout adapters and scored them and base Glimmer on the same 64 development questions. One additional download was stopped. Three further Modal H200 jobs trained six column-practice adapters and evaluated them against Glimmer. A fourth earlier Modal comparison trained nine adapters across three completed H200 jobs, with one stopped download attempt. Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally."  # which partner platforms you used, and for what
+  used: "Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. Earlier work follows. One Nebius Token Factory request to zai-org/GLM-5.4 drafted six practice pairs. We edited four questions. Modal also built the pilot image. See competition/metric_twins/effort/PLATFORMS.md for the usage breakdown. One Modal CPU run verified 576 SQL fixture comparisons on 72 practice pairs. One Modal H200 app trained four adapters and evaluated five models on 64 development prompts in 34 minutes 5 seconds. Three more Modal H200 jobs trained twelve layout adapters and scored them and base Glimmer on the same 64 development questions. One additional download was stopped. Three further Modal H200 jobs trained six column-practice adapters and evaluated them against Glimmer. A fourth earlier Modal comparison trained nine adapters across three completed H200 jobs, with one stopped download attempt. Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Ten CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. I also ran SQLite locally."  # which partner platforms you used, and for what
   url: ""  # where to look at what you built, for example a demo
   video: ""
 
@@ -875,7 +1010,7 @@ writeup: ""  # address of your writeup on your HuggingFace Space or on Lovable, 
                     # a "Platforms used" section.
 artifacts: ["competition/metric_twins/effort/", "competition/metric_twins/muse/"]  # paths with logs, traces or profiles
 agents: [{"name": "Codex", "model": "GPT-6"}]  # coding agents used: - {name: "Claude Code", model: "..."}
-notes: "Private draft. See effort/held_out for every final prediction and the frozen comparison. For base evaluation replace --adapter and its path with --base. Use fresh output paths for repeats. A fresh clone supplied the scoring files for a separate 773-second H200 job. All six prediction files matched. The checkpoint path is local pending publication. The evaluation code is supplied by this entry and is absent from the bare upstream commit. Modal supported earlier experiments. Nebius also supplied test logs in effort/audit/witness. See effort/audit/witness/PROSPECT.md for the separate frozen transfer comparison and its fresh directory for all predictions."  # free form: anything else the judges should know
+notes: "Private draft. See effort/held_out for every final prediction and the frozen comparison. For base evaluation replace --adapter and its path with --base. Use fresh output paths for repeats. A fresh clone supplied the scoring files for a separate 773-second H200 job. All six prediction files matched. The checkpoint path is local pending publication. The evaluation code is supplied by this entry and is absent from the bare upstream commit. Modal supported the follow-ups in effort/audit/STUDIES.md. The original headline uses direct replies. Longer reasoning reversed the comparison on changed questions. The ten-row fallback repeated its advantage over always generating long answers, but training offered no advantage over applying the same check to original Glimmer on the repeat. See effort/audit/prompt_check/channel. The exploratory winner replay differs by one execution limit in the pinned Linux image. Both results are reported in effort/audit/results. Nebius also supplied test logs in effort/audit/witness. See effort/audit/witness/PROSPECT.md for the separate frozen transfer comparison and its fresh directory for all predictions."  # free form: anything else the judges should know
 limitations: "Synthetic logs, two held-out layouts, shared metric concepts. On the original plain quiz the paired advantage was confined to pass rates. On the fresh routing quiz with examples, original Glimmer beat every ordinary and twin adapter. Retraining with the same seed changed development scores. The small science check saturated. No calibrated confidence measurement."  # free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.

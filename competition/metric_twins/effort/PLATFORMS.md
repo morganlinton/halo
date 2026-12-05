@@ -50,3 +50,7 @@ Nebius Token Factory supplied two four-call test logs through Playground, one ea
 ## Modal follow-up
 
 Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. See the [one-cell study](audit/cell/README.md) and [ranking audit](audit/cell/FIELD.md).
+
+## Further Modal comparisons
+
+After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Ten CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. SQLite also ran locally. See the [study index](audit/STUDIES.md), [fresh fallback comparison](audit/prompt_check/channel/confirm/README.md) and [image checks](audit/retry_lab/image_checks.json). The counts include both sides of each comparison. The original selected candidate was trained on Hugging Face Jobs.

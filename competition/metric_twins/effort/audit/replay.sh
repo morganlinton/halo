@@ -13,7 +13,13 @@ diff "$d/report.json" "$out/report.json"
 python -m "$m.audit.decision" "$out/dashboard.html" --extra "$d" > "$out/decisions.json"
 diff "$d/decisions.json" "$out/decisions.json"
 python -m "$m.audit.stress" --extra "$d" > "$out/stress.json"
-diff "$d/stress.json" "$out/stress.json"
+sqlite=$(python -c 'import sqlite3; print(sqlite3.sqlite_version)')
+stress="$d/stress.json"
+if test "$sqlite" = 3.45.1; then
+    stress="$d/stress-sqlite-3.45.1.json"
+fi
+echo "Checking SQLite $sqlite against $stress"
+diff "$stress" "$out/stress.json"
 python -m "$m.audit.distinctions" "$d" > "$out/distinctions.json"
 diff "$d/distinctions.json" "$out/distinctions.json"
 for name in control replicate; do
