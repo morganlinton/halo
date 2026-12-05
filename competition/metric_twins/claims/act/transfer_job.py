@@ -1,8 +1,7 @@
 """Run the fixed two-file comparison on one H200, loading the base once."""
 
 import hashlib
-import os
-import sys
+import subprocess
 import tarfile
 from pathlib import Path
 
@@ -19,7 +18,7 @@ app = modal.App("halo-command-repair")
     cpu=(2, 4),
     memory=(32768, 81920),
     volumes={"/results": volume},
-    timeout=750,
+    timeout=690,
     startup_timeout=180,
     retries=0,
     max_containers=1,
@@ -34,12 +33,6 @@ def run(tag: str, trained: str):
     root.mkdir()
     with tarfile.open("/input/source.tar.gz") as archive:
         archive.extractall(root, filter="data")
-    os.chdir(root)
-    sys.path.insert(0, str(root))
-    from competition.metric_twins.claims.act.command import sessions  # noqa: PLC0415
-    from competition.metric_twins.claims.act.guard import guarded  # noqa: PLC0415
-    from competition.metric_twins.claims.act.run import decoder, load_base, rollout  # noqa: PLC0415
-
     out = Path("/results") / tag
     out.mkdir()
     adapter = Path("/results") / trained
@@ -47,11 +40,9 @@ def run(tag: str, trained: str):
     with (adapter / "adapter_model.safetensors").open("rb") as f:
         if hashlib.file_digest(f, "sha256").hexdigest() != expected:
             raise ValueError("Wrong pilot adapter")
-    tok, model = load_base()
-    for name, weights in [("base", None), ("trained", adapter)]:
-        choose = decoder(tok, model, weights)
-        rollout(out / (name + ".jsonl"), choose, states=sessions())
-        volume.commit()
-        with (out / (name + "-guard.attempts.jsonl")).open("x") as log:
-            rollout(out / (name + "-guard.jsonl"), guarded(choose, log), states=sessions())
-        volume.commit()
+    subprocess.run(
+        ["python3", "-u", "-m", "competition.metric_twins.claims.act.transfer", str(out), str(adapter)],
+        cwd=root,
+        check=True,
+    )
+    volume.commit()
