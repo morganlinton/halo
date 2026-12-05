@@ -1,4 +1,4 @@
-"""Exploratory two-log coverage, keeping the original one-log scores separate."""
+"""Exploratory two- and three-log coverage, keeping the original one-log scores separate."""
 
 import json
 import sys
@@ -24,6 +24,14 @@ def coverage(report):
         controls = [v for k, v in hits.items() if k.startswith(group + "/")]
         counts = [len(x | y) for x, y in combinations(controls, 2)]
         result[group] = {"pairs": len(counts), "mean": mean(counts), "low": min(counts), "high": max(counts)}
+        triples = [len(x | y | z) for x, y, z in combinations(controls, 3)]
+        if triples:
+            result[group]["triples"] = {
+                "count": len(triples),
+                "mean": mean(triples),
+                "high": max(triples),
+                "all_known": triples.count(len(wrong)),
+            }
     return result
 
 

@@ -37,6 +37,7 @@ class Witness(unittest.TestCase):
                 ("designer/b", [1, 2]),
                 ("random/0", [0]),
                 ("random/1", [0]),
+                ("random/2", [0]),
                 ("search/0", [2]),
                 ("search/1", [3]),
             ]
@@ -48,6 +49,7 @@ class Witness(unittest.TestCase):
         self.assertEqual(result["missed_by_every_log"], [4])
         self.assertEqual(result["random"]["mean"], 1)
         self.assertEqual(result["search"]["mean"], 2)
+        self.assertEqual(result["random"]["triples"], {"count": 1, "mean": 1, "high": 1, "all_known": 0})
 
     def test_targeted_replay(self):
         root = Path(__file__).parent

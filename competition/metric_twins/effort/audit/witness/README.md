@@ -56,6 +56,8 @@ All 28 GLM catches also appeared under DeepSeek. Across the 496 unordered pairs 
 
 A third log catches the last two mistakes. Every call passes and neither ticket receives approval. Spending on failed calls must be zero, but query 15 returns SQL NULL. Cost per approved ticket is undefined, but query 100 returns zero. Across DeepSeek and these two targeted follow-ups, twelve synthetic calls reproduce all 42 known errors. None contradicts the 50 previously passing queries. We inspected the failures to design both follow-ups, so this measures regression coverage on the archive. It cannot predict accuracy on unseen questions.
 
+For context, I checked every three-seed combination within each control (4,960 combinations per method). Random logs averaged 35.79 catches and peaked at 41. Search logs averaged 35.72 and peaked at 40. These combinations reuse the same 32 logs. Only the targeted method saw the failures, so a fair comparison on fresh predictions remains open.
+
 Replay the saved rows without a service account. The last two commands cover the exploratory analyses. Both targeted files must stay outside designs.
 
 ```bash
