@@ -1,8 +1,6 @@
 """Replay frozen SQL on exhaustive small histories and longer synthetic histories."""
 
-import itertools
 import json
-import random
 import sqlite3
 import sys
 import tempfile
@@ -15,16 +13,7 @@ from ....evaluate import equivalent, execute, unwrap
 from ..witness import prospect
 from ..witness.scope_score import read
 from .data import ARMS, prompts
-from .design import TEST, TOPICS, check, oracle
-
-
-def histories():
-    yield []
-    for n in (1, 2):
-        yield from itertools.product(list(itertools.product((0, 1), repeat=3)), repeat=n)
-    rng = random.Random(47191)
-    for i in range(24):
-        yield [(rng.randrange(4), rng.randrange(2), rng.randrange(2)) for _ in range(3 + i % 9)]
+from .design import TEST, TOPICS, check, histories, oracle
 
 
 def combined(rows):

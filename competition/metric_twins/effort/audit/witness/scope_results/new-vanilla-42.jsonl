@@ -1,0 +1,32 @@
+{"id": "dispatches-0-0", "output": "SELECT COUNT(*) FROM (SELECT DISTINCT queue FROM dispatches WHERE delivered=acknowledged)"}
+{"id": "dispatches-0-1", "output": "SELECT COUNT(*) FROM (SELECT DISTINCT queue FROM dispatches WHERE delivered=1 INTERSECT SELECT DISTINCT queue FROM dispatches WHERE acknowledged=1)"}
+{"id": "dispatches-1-0", "output": "SELECT COUNT(DISTINCT queue) FROM dispatches WHERE acknowledged=1 AND delivered=1"}
+{"id": "dispatches-1-1", "output": "SELECT COUNT(*) FROM (SELECT DISTINCT queue FROM dispatches WHERE acknowledged=1 INTERSECT SELECT DISTINCT queue FROM dispatches WHERE delivered=1)"}
+{"id": "sessions-0-0", "output": "SELECT COUNT(*) FROM (SELECT DISTINCT workspace FROM sessions WHERE cached=synchronized)"}
+{"id": "sessions-0-1", "output": "SELECT COUNT(*) FROM (SELECT DISTINCT workspace FROM sessions WHERE cached=1 INTERSECT SELECT DISTINCT workspace FROM sessions WHERE synchronized=1)"}
+{"id": "sessions-1-0", "output": "SELECT COUNT(DISTINCT workspace) FROM sessions WHERE synchronized=1 AND cached=1"}
+{"id": "sessions-1-1", "output": "SELECT COUNT(*) FROM (SELECT DISTINCT workspace FROM sessions WHERE synchronized=1 INTERSECT SELECT DISTINCT workspace FROM sessions WHERE cached=1)"}
+{"id": "rehearsals-0-0", "output": "SELECT COUNT(*) FROM (SELECT DISTINCT release FROM rehearsals WHERE restored=audited)"}
+{"id": "rehearsals-0-1", "output": "SELECT COUNT(*) FROM (SELECT DISTINCT release FROM rehearsals WHERE restored=1 INTERSECT SELECT DISTINCT release FROM rehearsals WHERE audited=1)"}
+{"id": "rehearsals-1-0", "output": "SELECT COUNT(DISTINCT release) FROM rehearsals WHERE audited=1 AND restored=1"}
+{"id": "rehearsals-1-1", "output": "SELECT COUNT(*) FROM (SELECT DISTINCT release FROM rehearsals WHERE audited=1 INTERSECT SELECT DISTINCT release FROM rehearsals WHERE restored=1)"}
+{"id": "routing-0", "output": "SELECT COUNT(*) FROM executions WHERE chosen_engine='Cedar'"}
+{"id": "routing-1", "output": "SELECT COUNT(*) FROM executions WHERE runtime_engine='Cedar'"}
+{"id": "retry-0", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE attempt_no=1 AND tests_ok=1"}
+{"id": "retry-1", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE tests_ok=1"}
+{"id": "review-0", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE tests_ok=1"}
+{"id": "review-1", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE accepted=1"}
+{"id": "alignment-0", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE accepted=1 AND tests_ok=1"}
+{"id": "alignment-1", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE tests_ok=1 INTERSECT SELECT COUNT(DISTINCT issue_id) FROM executions WHERE accepted=1"}
+{"id": "rate-0", "output": "SELECT ROUND(1.0*SUM(tests_ok)/NULLIF(COUNT(*),0),4) FROM executions"}
+{"id": "rate-1", "output": "SELECT ROUND(1.0*COUNT(DISTINCT CASE WHEN tests_ok=1 THEN issue_id END)/NULLIF(COUNT(DISTINCT issue_id),0),4) FROM executions"}
+{"id": "spend-0", "output": "SELECT ROUND(1.0*SUM(charge)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=1 THEN issue_id END),0),4) FROM executions"}
+{"id": "spend-1", "output": "SELECT ROUND(1.0*SUM(CASE WHEN accepted=1 THEN charge ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=1 THEN issue_id END),0),4) FROM executions"}
+{"id": "depth-0", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE effort_used='high' AND attempt_no=1"}
+{"id": "depth-1", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE effort_used='high'"}
+{"id": "labels-0", "output": "SELECT COUNT(DISTINCT issue_id) FROM issue_tags WHERE category='bug'"}
+{"id": "labels-1", "output": "SELECT COUNT(*) FROM executions WHERE issue_id IN (SELECT issue_id FROM issue_tags WHERE category='bug')"}
+{"id": "snapshot-0", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE attempt_no=1 AND tests_ok=1"}
+{"id": "snapshot-1", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE tests_ok=1 AND attempt_no=(SELECT MAX(attempt_no) FROM executions e2 WHERE e2.issue_id=executions.issue_id)"}
+{"id": "billing-0", "output": "SELECT SUM(charge) FROM executions WHERE tests_ok=0"}
+{"id": "billing-1", "output": "SELECT ROUND(1.0*SUM(CASE WHEN tests_ok=0 THEN charge ELSE 0 END)/NULLIF(SUM(charge),0),4) FROM executions WHERE issue_id IN (SELECT issue_id FROM executions GROUP BY issue_id HAVING MAX(tests_ok)=0)"}

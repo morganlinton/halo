@@ -33,3 +33,5 @@ m=competition.metric_twins.effort.audit.cell
 python -m "$m.score" /tmp/cell > /tmp/cell.json
 python -m "$m.demo" /tmp/cell.json /tmp/one-cell.html
 ```
+
+For a dashboard integration, [check a query in CI](CHECK.md). The checker runs locally with no model or external service.

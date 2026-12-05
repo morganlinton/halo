@@ -1,0 +1,19 @@
+{
+  "sources": {
+    "vanilla": "1cd57bba11c69f6e6585243a7433212376091cbab224f088ddd2610248ae5dc0",
+    "paired": "cf9bebe8ea05870d145aa3c49f5a265303f8296806ade4c8e6247e5ba48db796"
+  },
+  "training": {
+    "vanilla": {
+      "rows": 192,
+      "tokens": 59932,
+      "longest": 372
+    },
+    "paired": {
+      "rows": 96,
+      "tokens": 59836,
+      "longest": 736
+    }
+  },
+  "prompts": "b1a05849d75cd2da8303bc090ad75dbcebdd36391a1e7f18530b4498e4c46f55"
+}

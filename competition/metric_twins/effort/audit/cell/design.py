@@ -1,6 +1,7 @@
 """Construct matched training examples whose inputs differ in one binary cell."""
 
 import itertools
+import random
 import sqlite3
 from collections import defaultdict
 from contextlib import closing
@@ -156,3 +157,12 @@ def prompt(domain, topic, side, test=False, joined=False):
         + "\n"
         + question
     )
+
+
+def histories():
+    yield []
+    for n in (1, 2):
+        yield from itertools.product(list(itertools.product((0, 1), repeat=3)), repeat=n)
+    rng = random.Random(47191)
+    for i in range(24):
+        yield [(rng.randrange(4), rng.randrange(2), rng.randrange(2)) for _ in range(3 + i % 9)]
