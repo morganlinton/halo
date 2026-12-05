@@ -222,3 +222,14 @@ def test_general_probe_keeps_invalid_answers(tmp_path):
     for name in MODELS:
         write(tmp_path / (name + ".jsonl"), rows)
     assert regression_report(tmp_path)["base"]["format"]["correct"] == 30
+
+
+def test_executed_requests_share_the_same_transcript():
+    from .repair import repair  # noqa: PLC0415
+
+    rows = repair()
+    assert len({r["id"] for r in rows}) == 36
+    for name in {r["group"] for r in rows}:
+        cases = [r for r in rows if r["group"] == name]
+        assert len({r["text"].split("Observed on the submitted program")[1] for r in cases}) == 1
+        assert sorted(r["marks"].replace("P", "") for r in cases) == ["", "F", "U"]

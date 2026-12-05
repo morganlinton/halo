@@ -9,6 +9,7 @@ from ..score import read
 from .data import ORDERS, prompt, quiz
 from .delivery import delivery
 from .field import field
+from .repair import repair
 from .score import grade
 
 
@@ -17,12 +18,12 @@ def main():
     parser.add_argument("out", type=Path)
     parser.add_argument("--order", choices=ORDERS, required=True)
     parser.add_argument("--adapter", type=Path)
-    parser.add_argument("--panel", choices=("scope", "git", "field"), default="scope")
+    parser.add_argument("--panel", choices=("scope", "git", "field", "repair"), default="scope")
     parser.add_argument("--reason", action="store_true", help="Also allow internal reasoning before the answer")
     args = parser.parse_args()
     from ...effort.audit.prompt_check.channel.predict import main as predict  # noqa: PLC0415
 
-    tasks = {"git": delivery, "scope": quiz, "field": field}[args.panel]()
+    tasks = {"git": delivery, "scope": quiz, "field": field, "repair": repair}[args.panel]()
     args.out.mkdir(parents=True)
     questions = args.out / "questions.jsonl"
     answers = args.out / "answers.jsonl"
