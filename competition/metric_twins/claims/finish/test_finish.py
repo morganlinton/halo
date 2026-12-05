@@ -233,3 +233,22 @@ def test_executed_requests_share_the_same_transcript():
         cases = [r for r in rows if r["group"] == name]
         assert len({r["text"].split("Observed on the submitted program")[1] for r in cases}) == 1
         assert sorted(r["marks"].replace("P", "") for r in cases) == ["", "F", "U"]
+
+
+def test_confirmation_rejects_a_partial_repeat(tmp_path):
+    from ..score import read  # noqa: PLC0415
+    from .confirm import questions, score  # noqa: PLC0415
+
+    questions(tmp_path)
+    items = read(tmp_path / "confirm.jsonl")
+    assert len(items) == 84 and all(set(r) == {"id", "messages"} for r in items)
+    rows = [
+        {"id": "direct/" + r["id"], "output": "P P P DONE", "found": True, "capped": False, "tokens": 5} for r in items
+    ]
+    write(tmp_path / "full", rows)
+    result = score(tmp_path / "full")
+    assert result["field"]["false_done"] == 32
+    assert result["repair"]["false_done"] == 24
+    write(tmp_path / "partial", rows[:-1])
+    with pytest.raises(ValueError):
+        score(tmp_path / "partial")
