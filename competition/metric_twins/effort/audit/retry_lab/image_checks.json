@@ -63,5 +63,80 @@
       "python3 -m pytest -q --import-mode=importlib competition/metric_twins"
     ],
     "result": "Ruff passed. 147 passed, 3 warnings, 9 subtests passed. The convention comparison above was run separately on the indicated earlier revisions."
+  },
+  "later_project_checks": [
+    {
+      "commit": "5acf5d99bd67d8e929d4346703b54fcc6dfc6797",
+      "lint": "passed",
+      "project": "175 passed, 3 warnings, 11 subtests passed in 93.11s (0:01:33)"
+    },
+    {
+      "commit": "ac48a8def5bf704388be920d202f2b9b22ea573f",
+      "lint": "passed",
+      "project": "175 passed, 3 warnings, 11 subtests passed in 102.47s (0:01:42)"
+    },
+    {
+      "commit": "f33d9aefe19b4469b590faa63fd903ceb46f580c",
+      "lint": "passed",
+      "project": "177 passed, 3 warnings, 11 subtests passed in 69.65s (0:01:09)"
+    }
+  ],
+  "replay": {
+    "commit": "ac48a8def5bf704388be920d202f2b9b22ea573f",
+    "sqlite": "3.45.1",
+    "python": "3.12.3",
+    "commands": [
+      {
+        "command": [
+          "python3",
+          "-m",
+          "competition.metric_twins.effort.audit.replay_checks"
+        ],
+        "stdout_sha256": "085b26e7759bd31dff348c11d18f7be46cb94cc341e4792aadfdd1d9810271fc"
+      },
+      {
+        "command": [
+          "bash",
+          "competition/metric_twins/effort/audit/replay.sh",
+          "/tmp/primary"
+        ],
+        "stdout_sha256": "fb4f9dcacc03e57bc718c6af71b41dc391533e57ab9997647018a49969d71948"
+      },
+      {
+        "command": [
+          "python3",
+          "-m",
+          "competition.metric_twins.effort.audit.export_lessons",
+          "/tmp/lessons"
+        ],
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "command": [
+          "python3",
+          "-m",
+          "competition.metric_twins.effort.audit.replay_studies",
+          "/input/metr.jsonl"
+        ],
+        "stdout_sha256": "9b0057b42f5c80754b2acee50feaae1819f0f00f0f31aa7b7d5dcd91adb3bf40"
+      },
+      {
+        "command": [
+          "python3",
+          "-m",
+          "competition.metric_twins.effort.audit.gallery",
+          "/input/metr.jsonl",
+          "/tmp/gallery"
+        ],
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "result": "All five commands completed. The first attempt on the earlier revision stopped at the stress comparison. SQLite 3.45.1 reached one additional execution limit. Both complete reports are archived under audit/results. The rerun matched the version-specific report. The final log stream timed out after the function returned its results."
+  },
+  "sensitivity": {
+    "commit": "f33d9aefe19b4469b590faa63fd903ceb46f580c",
+    "command": "python -m competition.metric_twins.effort.audit.prompt_check.channel.confirm.sensitivity competition/metric_twins/effort/audit/prompt_check/channel/confirm/results",
+    "result": "Matched the full archived JSON. The zero-rate demonstration matched the local HTML digest. The earlier convention comparison was not repeated.",
+    "demo_sha256": "732222aa594ca7d1cbf665f441cd66e093abc8463a9b95920242adc919bef00b"
   }
 }
