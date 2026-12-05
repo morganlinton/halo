@@ -28,3 +28,15 @@ export PYTHONPATH="$PWD" CELL_SOURCE=/tmp/clarify.tar.gz
 git archive --format=tar.gz HEAD competition/metric_twins jinja-templates/muse-glimmer > "$CELL_SOURCE"
 modal run --detach competition/metric_twins/effort/audit/policy_sql/clarify/transfer/modal_run.py::compare
 ```
+
+## Optional human pilot
+
+Before seeing the transfer predictions we fixed Variety seed 41 and twelve questions, one per primary distinction and routing choice. The two routes get opposite meanings. Wording alternates within each route. Order uses seed 451. This small pilot tests whether a person can supply the requested number and whether their reply changes which saved query survives. It does not estimate training gains. The original and simulated comparisons remain separate.
+
+Open the generated HTML locally. Complete it before reading the results. A skipped reply counts as a declined recommendation. A case with no usable candidate also stays in the denominator. Only after completion does the page show expected answers and the number of questions solved across every scoring history. It makes no network calls. Reloading clears the session. Saving a response file is optional. It includes prior exposure, answers and elapsed times. No name is requested. The answers are embedded in the file, so this relies on participants avoiding the source and previous results. A local receipt cannot establish independent participation. Do not commit responses.
+
+```bash
+m=competition.metric_twins.effort.audit.policy_sql.clarify.transfer.pilot
+python -m "$m" build /tmp/try-it.html
+python -m "$m" score /tmp/replies.json
+```
