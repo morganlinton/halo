@@ -13,6 +13,7 @@ from .policy_sql import demo as policy
 from .policy_sql.clarify import demo as clarify
 from .policy_sql.crossover import design
 from .policy_sql.equivalence import kit as four
+from .prompt_check import demo as anchors
 from .retry_lab import demo as retry
 from .retry_lab import kit, perfect, verify_csv
 from .witness.scope_score import read
@@ -46,6 +47,7 @@ def build(metr, dest):
     contracts.render(HERE / "contracts/results", dest / "zero.html")
     binding.render(HERE / "binding/results", dest / "columns.html")
     policy.render(HERE / "policy_sql/results", dest / "policy.html")
+    anchors.render(dest / "example.html")
     small.build(dest / "six.html")
     clarify.render(dest / "one-number.html")
     four.build(dest / "four-row.zip")

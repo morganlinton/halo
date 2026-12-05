@@ -40,3 +40,18 @@ for s in policy crossover variety transfer; do
   python -m "$m" "$s" /tmp/metric-grid-cache > "/tmp/$s-grid.json"
 done
 ```
+
+## Results
+
+The checker found no disagreement on the stated domain. It certified 1,136 of 1,137 passing predictions. These are repeated answers. Counting a reference and prediction only once within each study gives 387 certificates in 388 comparisons. This check says nothing about the many queries that failed the initial tests.
+
+Four certified answers use different individual contributions. Three reverse the win and loss when drawing twice from the same agent. The fourth charges a different run when both attempts fail. Reversing the ordered draws cancels the difference. The one unsupported expression averages the two binary outcomes with division by 2.0. Its contributions can be halves. By inspection its expected value also equals the first outcome's expectation because both draws have the same marginal distribution. We keep it outside the automated count.
+
+| Study | Passing predictions | Distinct comparisons within study | Certified comparisons | Unsupported |
+| --- | ---: | ---: | ---: | ---: |
+| Policy | 244 | 62 | 62 | 0 |
+| Interface swap | 71 | 44 | 44 | 0 |
+| Variety | 85 | 63 | 63 | 0 |
+| Equal attempts | 737 | 219 | 218 | 1 |
+
+All four [reports](results/) matched byte for byte on macOS and in the pinned Linux Halo image. See [verification](verification.json) for versions and hashes.

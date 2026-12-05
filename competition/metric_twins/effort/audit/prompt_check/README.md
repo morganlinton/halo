@@ -73,3 +73,9 @@ modal run --detach "$p/modal_run.py::compare"
 python -m "$m.switch.design" "$CHECK_QUESTIONS"
 modal run --detach "$p/modal_run.py::compare" --study switch
 ```
+
+Build the offline example explorer with the command below. It includes every question and training run. The opening example was chosen after scoring.
+
+```bash
+python -m competition.metric_twins.effort.audit.prompt_check.demo /tmp/example.html
+```
