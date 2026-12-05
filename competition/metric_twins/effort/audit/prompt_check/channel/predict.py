@@ -17,7 +17,7 @@ def visible(text, direct):
     return reply, private, found
 
 
-def main(source, out, adapter):
+def main(source, out, adapter, limit):
     import torch  # noqa: PLC0415
     from peft import PeftModel  # noqa: PLC0415
     from transformers import AutoModelForImageTextToText, AutoTokenizer, GenerationConfig  # noqa: PLC0415
@@ -38,14 +38,14 @@ def main(source, out, adapter):
     config = GenerationConfig(
         do_sample=False,
         num_beams=1,
-        max_new_tokens=1024,
+        max_new_tokens=limit,
         use_cache=True,
         eos_token_id=eos,
         pad_token_id=tok.pad_token_id,
     )
     rows = [json.loads(s) for s in Path(source).read_text().splitlines()]
     with Path(out).open("x") as f, torch.inference_mode():
-        for mode in ("free", "direct"):
+        for mode in ("free",) if limit == 8192 else ("free", "direct"):
             for i in range(0, len(rows), 4):
                 batch = rows[i : i + 4]
                 prompts = [
@@ -66,7 +66,7 @@ def main(source, out, adapter):
                         "internal_turn": private,
                         "found": found,
                         "tokens": min(stop + 1, len(ids)),
-                        "capped": stop == 1024,
+                        "capped": stop == limit,
                     }
                     f.write(json.dumps(record) + "\n")
                     f.flush()
@@ -75,4 +75,4 @@ def main(source, out, adapter):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+    main(sys.argv[1], sys.argv[2], sys.argv[4] if len(sys.argv) > 4 else None, int(sys.argv[3]))

@@ -21,7 +21,7 @@ if modal.is_local():
     cpu=(2, 4),
     memory=(32768, 81920),
     volumes={"/results": volume},
-    timeout=6000,
+    timeout=9000,
     startup_timeout=180,
     retries=0,
     max_containers=1,
@@ -29,13 +29,15 @@ if modal.is_local():
     serialized=True,
     include_source=False,
 )
-def compare():
+def compare(limit: int = 1024):
+    if limit not in (1024, 8192):
+        raise ValueError(limit)
     root = Path("/tmp/source")
     root.mkdir()
     with tarfile.open("/input/source.tar.gz") as archive:
         archive.extractall(root, filter="data")
     adapter = Path("/results/selected")
-    out = Path("/results/channel-check-v1")
+    out = Path("/results/channel-check-v1" if limit == 1024 else "/results/channel-long-v1")
     out.mkdir()
     with (adapter / "adapter_model.safetensors").open("rb") as stream:
         (out / "weights.txt").write_text(hashlib.file_digest(stream, "sha256").hexdigest() + "\n")
@@ -48,6 +50,7 @@ def compare():
                 "competition.metric_twins.effort.audit.prompt_check.channel.predict",
                 "/input/questions.jsonl",
                 out / (name + ".jsonl"),
+                str(limit),
                 *([adapter] if name == "selected" else []),
             ],
             cwd=root,

@@ -110,6 +110,8 @@ def query(conn, sql):
     size = 0
     try:
         cursor = conn.execute(sql)
+        if cursor.description is None:
+            return {"error": "invalid_sql"}
         for row in cursor:
             row = [({"blob": v.hex()} if isinstance(v, bytes) else v) for v in row]
             size += len(json.dumps(row))

@@ -72,7 +72,7 @@ def run(folder):
     return evaluate_outputs({model: load(folder / (model + ".jsonl")) for model in ("base", "selected")})
 
 
-def evaluate_outputs(predictions):
+def evaluate_outputs(predictions, *, changed_only=False):
     with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor(max_workers=4) as pool:
         paths, gold, best, chosen = build(Path(tmp))
         jobs = {}
@@ -90,7 +90,9 @@ def evaluate_outputs(predictions):
         runs = {}
         for model in ("base", "selected"):
             rows = predictions[model]
-            if [r["id"] for r in rows] != [r["id"] for r in prompts()]:
+            if [r["id"] for r in rows] != [
+                r["id"] for r in prompts() if not changed_only or int(r["id"].split("/")[1]) >= 8
+            ]:
                 raise ValueError(model)
             keys = {}
             for r in rows:
@@ -103,6 +105,7 @@ def evaluate_outputs(predictions):
             summary = {
                 name: summarize({k: v for k, v in records.items() if int(k.split("/")[1]) // 8 == i}, best)
                 for i, name in enumerate(("familiar", "changed"))
+                if not changed_only or i == 1
             }
             runs[model] = {"summary": summary, "records": records}
         return {"chosen_index": best, "rank": rank(chosen), "log": chosen, "models": runs}

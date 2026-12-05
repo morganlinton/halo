@@ -59,7 +59,7 @@ class MetricTwinsTests(unittest.TestCase):
         self.assertFalse(equivalent(empty, {"rows": [], "columns": 1}, False))
 
     def test_query_and_resource_limits(self):
-        for sql in ("DELETE FROM orders", "ATTACH ':memory:' AS scratch", "SELECT 1; SELECT 2"):
+        for sql in ("", "-- no statement", "DELETE FROM orders", "ATTACH ':memory:' AS scratch", "SELECT 1; SELECT 2"):
             with self.subTest(sql=sql):
                 self.assertEqual(execute(self.paths[:1], sql)[0]["error"], "invalid_sql")
         endless = "WITH RECURSIVE seq(n) AS (VALUES(1) UNION ALL SELECT n+1 FROM seq) SELECT SUM(n) FROM seq"
