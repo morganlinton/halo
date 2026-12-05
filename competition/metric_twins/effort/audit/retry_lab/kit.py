@@ -12,7 +12,6 @@ def build(dest):
     root = here.parents[4]
     base = root / "competition/metric_twins"
     files = [
-        root / "LICENSE",
         *(
             base / f
             for f in ("worker.py", "evaluate.py", "generate.py", "questions.py", "effort/decisions/context.py")
@@ -21,6 +20,7 @@ def build(dest):
         *(here / f for f in ("check.py", "design.py", "fixtures.py")),
     ]
     with zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED) as z:
+        z.write(root / "APACHE-2.0.txt", "LICENSE")
         for p in sorted(files):
             z.write(p, p.relative_to(root))
         z.write(here / "CHECK.md", "README.md")

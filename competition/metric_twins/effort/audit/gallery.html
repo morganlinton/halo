@@ -21,6 +21,9 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 ui-monospace,mono
 <article><small>CHANGE THE DATA</small><p><a href="zero.html">What if every attempt fails?</a></p><p><a href="columns.html">What if an old column changes?</a></p><p><a href="retry.html">Change the value of a fix</a></p></article>
 <article><small>TRY YOUR OWN LOGS</small><p><a href="retry-csv.zip">Download the CSV calculator</a></p><p><a href="retry-check.zip">Test a retry query on tiny logs</a></p>Both tools run locally. Unzip and open README.md for an example.</article>
 </div>
+<h2>Can one example settle a disagreement?</h2>
+<p><a href="one-number.html">Give Glimmer one number</a> and see which of seven proposed calculations survive. The experiment used exact simulated replies. A single ordered example can also rule out a query that gets the average right.</p>
+<p><a href="four.html">Change four attempts</a> to see why. The <a href="four-row.zip">offline comparison tool</a> can find a four-row disagreement between two short rules, or establish that their exact averages match for all histories over a finite set of token bills.</p>
 <h2>Which part should the model do?</h2>
 <p>Full SQL makes Glimmer write every step. Short SQL gives it a helper that matches attempts and weights tasks equally. Glimmer still chooses the backup and writes the rule. A person maps the columns. <a href="policy.html">See the original comparison</a>.</p>
 <p>In this separate test we swapped interfaces on the same seven models. Raw trained on full SQL. Projection trained on short SQL. The numbers in their names identify training runs. Compare down a column to see what training adds. Compare across a row to see what changes when the same model gets the helper and its instructions.</p>

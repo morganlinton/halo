@@ -13,7 +13,7 @@ python -m "$m.gallery" /tmp/metr-runs.jsonl /tmp/metric-gallery
 python -m "$m.replay_studies" /tmp/metr-runs.jsonl
 ```
 
-The gallery checks the displayed correction and both sampling rules. The longer replay runs the archived answers through SQLite again and compares all six reports and the exploratory replay byte for byte. It checks consistency of recorded adapter hashes and completion of training. It does not download weights or rerun inference. Each study links the training or prediction commands and every measured result.
+The gallery checks the displayed correction and both sampling rules. The longer replay runs the archived answers through SQLite again and compares the study reports and the exploratory replay byte for byte. It checks consistency of recorded adapter hashes and completion of training. It does not download weights or rerun inference. Each study links the training or prediction commands and every measured result.
 
 For a quick check without downloading anything, try the [CSV calculator](retry_lab/CSV.md). To test dashboard SQL directly, use the [four small histories](retry_lab/CHECK.md).
 
@@ -33,6 +33,9 @@ We chose this example and restored attempts after inspecting results. Only two q
 | Does changing temporary names in practice prevent stale reads? | 441a7c4c | [Column names](binding/README.md). Small gains across seeds. Original Glimmer still matched the strongest Varied score. |
 | What if software handles joins and task weights? | 76521e01 | [Policy SQL](policy_sql/README.md). Compare training with prompted base under each interface. |
 | Does the gain survive a change of interface? | f144eef5 | [Interface swap](policy_sql/crossover/README.md). The same seven models answer new pricing questions both ways. |
+| Can more varied practice teach new combinations? | a4c742d6 | [Variety](policy_sql/variety/README.md). Individual answers improved in every seed. Only one distinction ever passed completely. |
+| Can one exact reply select a better query? | 638a1a02 | [Clarification](policy_sql/clarify/README.md). A simulated reply helped two seven-model panels. |
+| Does training add anything with equal numbers of attempts? | b41ef9dc | [Equal budgets](policy_sql/clarify/transfer/README.md). Every checkpoint gets three attempts and at most one reply. |
 
 These are follow-ups to the [original comparison](../held_out/README.md). The selected adapter remains the ordinary seed 41 model chosen on development data. Each follow-up addresses a weakness seen earlier. Repeated development, historical and science checks are diagnostics. The project authors supplied the new questions. Similar operations, common prompts and shared histories limit independence. We make no claim of a general improvement in SQL reasoning.
 
@@ -40,7 +43,7 @@ Halo trained all new adapters on Modal using the pinned Glimmer model and image.
 
 ## Rebuild the exact lessons
 
-This CPU command writes nine training files outside the checkout and checks their hashes against all 27 training records. The original system turn is included. No tokenizer or network is required. The second command shows how to retrain one arm on an H200 in the pinned Halo image. It downloads the pinned public model, uses the official recipe and writes a new checkpoint. The trainer's vanilla argument selects the single-turn file and accumulation setting. The directory selects the actual lessons.
+This CPU command writes ten training files outside the checkout and checks their hashes against all 30 training records. The original system turn is included. No tokenizer or network is required. The second command shows how to retrain one arm on an H200 in the pinned Halo image. It downloads the pinned public model, uses the official recipe and writes a new checkpoint. The trainer's vanilla argument selects the single-turn file and accumulation setting. The directory selects the actual lessons.
 
 ```bash
 python -m competition.metric_twins.effort.audit.export_lessons /tmp/metric-lessons

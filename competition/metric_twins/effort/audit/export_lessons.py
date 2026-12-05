@@ -1,4 +1,4 @@
-"""Rebuild the nine study training files locally and check every recorded training digest."""
+"""Rebuild the ten study training files locally and check every recorded training digest."""
 
 import argparse
 import hashlib
@@ -10,6 +10,7 @@ from ..choices.build import SYSTEM
 from .binding import data as binding
 from .contracts import data as contracts
 from .policy_sql import data as policy
+from .policy_sql.variety import data as variety
 from .replay_studies import HERE, read
 from .retry_lab import data as retry
 from .witness.scope_score import read as records
@@ -22,6 +23,7 @@ def export(dest):
         ("retry_lab", retry),
         ("binding", binding),
         ("policy_sql", policy),
+        ("policy_sql/variety", variety),
     ]:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "build"

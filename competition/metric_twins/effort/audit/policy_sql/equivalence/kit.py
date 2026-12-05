@@ -10,8 +10,8 @@ def build(dest):
     root = here.parents[5]
     project = root / "competition/metric_twins"
     with zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED) as z:
+        z.write(root / "APACHE-2.0.txt", "LICENSE")
         for path in [
-            root / "LICENSE",
             *(project / n for n in ("evaluate.py", "worker.py", "generate.py", "questions.py")),
             here.parent / "language.py",
             here / "core.py",

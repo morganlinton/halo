@@ -16,3 +16,24 @@ for seed in 41 42 43; do
 done
 python -m competition.metric_twins.effort.audit.policy_sql.variety.score competition/metric_twins/effort/audit/policy_sql/variety/results > /tmp/variety.json
 ```
+
+## Results
+
+Variety solved 26, 16 and 14 of 48 individual requests across all twenty histories. The previous short-SQL adapters solved 5, 12 and 7. Original Glimmer solved three. Only eight individual successes survived all three Variety runs.
+
+On complete pairs, Variety scored 1, 0 and 1 out of twelve. Every control scored zero. This clears the directional rule by the smallest possible margin. Both wins came from the same distinction. The backup switches agents and the budget applies either to each invoice or to their sum. Training still fails on most combinations.
+
+Variety used 129,738 tokens against 126,472, about 2.6% more. Its earlier development scores ranged from six to fifteen of sixteen. Every model passed the 32 science questions. That small check cannot rule out other regressions.
+
+| Model | Complete /12 | Single /48 | Correct /960 | Unusable /960 | Dev /16 | ARC /32 |
+|---|---:|---:|---:|---:|---:|---:|
+| base | 0 | 3 | 122 | 340 | 4 | 32 |
+| selected | 0 | 2 | 91 | 420 | 14 | 32 |
+| projection-41 | 0 | 5 | 157 | 0 | 7 | 32 |
+| variety-41 | 1 | 26 | 565 | 20 | 15 | 32 |
+| projection-42 | 0 | 12 | 306 | 0 | 7 | 32 |
+| variety-42 | 0 | 16 | 369 | 0 | 12 | 32 |
+| projection-43 | 0 | 7 | 218 | 20 | 7 | 32 |
+| variety-43 | 1 | 14 | 345 | 0 | 6 | 32 |
+
+Correct and Unusable count executions on twenty histories for each of 48 requests. Dev reuses the original development quiz. One AppCreate request hit a rate limit before any worker started. The retry ran the frozen code.

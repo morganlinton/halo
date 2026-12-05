@@ -1,4 +1,4 @@
-"""Build a self-contained gallery of recorded predictions and two offline checks."""
+"""Build a self-contained gallery of recorded predictions and offline checks."""
 
 import argparse
 import html
@@ -9,7 +9,9 @@ from pathlib import Path
 from .binding import demo as binding
 from .contracts import demo as contracts
 from .policy_sql import demo as policy
+from .policy_sql.clarify import demo as clarify
 from .policy_sql.crossover import design
+from .policy_sql.equivalence import kit as four
 from .retry_lab import demo as retry
 from .retry_lab import kit, perfect, verify_csv
 from .witness.scope_score import read
@@ -43,9 +45,12 @@ def build(metr, dest):
     contracts.render(HERE / "contracts/results", dest / "zero.html")
     binding.render(HERE / "binding/results", dest / "columns.html")
     policy.render(HERE / "policy_sql/results", dest / "policy.html")
+    clarify.render(dest / "one-number.html")
+    four.build(dest / "four-row.zip")
+    (dest / "four.html").write_bytes((HERE / "policy_sql/equivalence/demo.html").read_bytes())
     kit.build(dest / "retry-check.zip")
     with zipfile.ZipFile(dest / "retry-csv.zip", "w", zipfile.ZIP_DEFLATED) as archive:
-        archive.write(HERE.parents[3] / "LICENSE", "LICENSE")
+        archive.write(HERE.parents[3] / "APACHE-2.0.txt", "LICENSE")
         for name in ["audit_csv.py", "example.csv", "CSV.md"]:
             archive.write(lab / name, "README.md" if name == "CSV.md" else name)
     rows, payload = crossover(HERE / "policy_sql/crossover/results")
