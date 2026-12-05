@@ -1,0 +1,39 @@
+# Can an AI analyst tell when another coding attempt is worth paying for?
+
+A team sees each task once on its backlog. Its log can contain many attempts at the same task. If an analyst gives every possible pair of attempts a vote, the most repeated tasks dominate the answer. That distinction changed which retries looked worth their cost.
+
+## Reproduce the example on a CPU
+
+Use Python 3.12 on macOS or Linux with libseccomp. Start at the repository root. The only download below is the pinned public METR Time Horizon 1.1 file. The replay checks its SHA-256. Use a fresh output directory. Open its index.html in a browser.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/METR/eval-analysis-public/52cb829c7a2efb2d659285c4b1768d191d97f8d2/reports/time-horizon-1-1/data/raw/runs.jsonl -o /tmp/metr-runs.jsonl
+m=competition.metric_twins.effort.audit
+python -m "$m.gallery" /tmp/metr-runs.jsonl /tmp/metric-gallery
+python -m "$m.replay_studies" /tmp/metr-runs.jsonl
+```
+
+The gallery checks the displayed correction and both sampling rules. The longer replay runs the archived answers through SQLite again and compares all six reports and the exploratory replay byte for byte. It checks consistency of recorded adapter hashes and completion of training. It does not download weights or rerun inference. Each study links the training or prediction commands and every measured result.
+
+For a quick check without downloading anything, try the [CSV calculator](retry_lab/CSV.md). To test dashboard SQL directly, use the [four small histories](retry_lab/CHECK.md).
+
+## What broke
+
+One retry model, Nested 43, made all 120 decisions correctly. Its rescue query pooled possible pairs across tasks. Our first sample capped attempts at four, and every sampled task reached the cap. That hid the mistake. Restoring all eligible attempts for those same tasks took the number of comparisons with both rescue rates correct from 60 to three. Three decisions changed from correct to wrong. A hand-written fix averaged within each task first. It returned both rates correctly in all 60 comparisons under both sampling rules.
+
+We chose this example and restored attempts after inspecting results. Only two queries drive the decisions. The 60 comparisons overlap, always stopping already gets 110 decisions right in the capped sample, and the public logs cover several domains. We simulate another random draw without feedback. These numbers cannot tell a team how much a live retry would save.
+
+## Experiments in order of the questions they address
+
+| Question | Protocol commit | Evidence |
+|---|---|---|
+| Does naming the metric in an SQL comment help? | aa0091c1 | [Aggregation](contracts/README.md). Contract solved 17 of 32 in each run. Only nine successes persisted across seeds. The advantage over plain SQL was small. |
+| Can the model price another attempt? | 82263eb8 | [Retries](retry_lab/README.md). Nested solved 4, 3 and 1 of 24 pairs. Staged solved 0, 2 and 0. A worker import fix followed in 55dd85bd. |
+| What if the backup changes agents? | 0ff0ff19 | [Handoffs](retry_lab/handoff/README.md). None of 17 analysts solved a complete pair. |
+| Does changing temporary names in practice prevent stale reads? | 441a7c4c | [Column names](binding/README.md). Small gains across seeds. Original Glimmer still matched the strongest Varied score. |
+| What if software handles joins and task weights? | 76521e01 | [Policy SQL](policy_sql/README.md). Compare training with prompted base under each interface. |
+| Does the gain survive a change of interface? | f144eef5 | [Interface swap](policy_sql/crossover/README.md). The same seven models answer new pricing questions both ways. |
+
+These are follow-ups to the [original comparison](../held_out/README.md). The selected adapter remains the ordinary seed 41 model chosen on development data. Each follow-up addresses a weakness seen earlier. Repeated development, historical and science checks are diagnostics. The project authors supplied the new questions. Similar operations, common prompts and shared histories limit independence. We make no claim of a general improvement in SQL reasoning.
+
+Halo trained all new adapters on Modal using the pinned Glimmer model and image. See [platform use](../PLATFORMS.md) and [image checks](retry_lab/image_checks.json). The [historical data notes](../decisions/CONTEXT.md) explain provenance and sampling limitations.

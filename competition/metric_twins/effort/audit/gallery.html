@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can we trust the retry dashboard? · Morgan Linton</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ed;color:#133735;font:18px/1.55 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:clamp(18px,5vw,54px)}header,small{font:600 13px/1.5 ui-monospace,monospace;letter-spacing:.04em}
+h1,h2{font:normal clamp(38px,6vw,72px)/1.04 Georgia;letter-spacing:-.025em;margin:28px 0 14px}h2{font-size:clamp(28px,4vw,40px);margin-top:46px}
+p{max-width:70ch}a{color:#006351;text-underline-offset:4px}a.go{display:inline-block;background:#09493e;color:white;padding:12px 18px;border-radius:6px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}article{background:white;border:1px solid #ced6cc;padding:20px;border-radius:8px;min-width:0}
+table{border-collapse:collapse;width:min(100%,600px);font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #bbc9bf;padding:7px}th:first-child{text-align:left}
+select{display:block;width:100%;padding:10px;font:inherit;color:inherit;background:white;margin:4px 0 16px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 ui-monospace,monospace}summary{cursor:pointer}
+.pass{color:#01663a}.miss{color:#a03917}footer{margin-top:45px;border-top:1px solid;padding-top:15px;font-size:15px}
+@media(max-width:660px){.grid{grid-template-columns:1fr}table{font-size:15px}}
+</style>
+<main><header>MORGAN LINTON &nbsp; / &nbsp; WHITE CIRCLE HALO COMPETITION &nbsp; / &nbsp; META POST-TRAINING</header>
+<h1>Should the agent try again?</h1>
+<p>A team can waste tokens if its dashboard overstates the chance that a second attempt will fix a bug. One Halo-trained Glimmer query helped make 120 correct retry decisions in a historical replay. A tiny synthetic log exposed a counting mistake. Restore more attempts for the same tasks and three decisions go wrong.</p>
+<a class="go" href="perfect.html">Break the perfect score →</a>
+<p>These pages replay saved predictions from separate experiments. The perfect run was unusual. The historical examples reuse tasks and queries, and we restored attempts after seeing the scores. Real retries can learn from earlier failures.</p>
+<div class="grid">
+<article><small>CHANGE THE DATA</small><p><a href="zero.html">What if every attempt fails?</a></p><p><a href="columns.html">What if an old column changes?</a></p><p><a href="retry.html">Change the value of a fix</a></p></article>
+<article><small>TRY YOUR OWN LOGS</small><p><a href="retry-csv.zip">Download the CSV calculator</a></p><p><a href="retry-check.zip">Test a retry query on tiny logs</a></p>Both tools run locally. Unzip and open README.md for an example.</article>
+</div>
+<h2>Which part should the model do?</h2>
+<p>Full SQL makes Glimmer write every step. Short SQL gives it a helper that matches attempts and weights tasks equally. Glimmer still chooses the backup and writes the rule. A person maps the columns. <a href="policy.html">See the original comparison</a>.</p>
+<p>In this separate test we swapped interfaces on the same seven models. Raw trained on full SQL. Projection trained on short SQL. The numbers in their names identify training runs. Compare down a column to see what training adds. Compare across a row to see what changes when the same model gets the helper and its instructions.</p>
+<table><caption>Complete pairs out of eight</caption><thead><tr><th>Glimmer</th><th>Full SQL</th><th>Short SQL</th></tr></thead><tbody><!--ROWS--></tbody></table>
+<p>Each point requires both meanings in two phrasings on all 20 histories. Four distinctions appear twice, once for each backup choice. These are project-written questions on one new layout.</p>
+<h2>Read both answers</h2>
+<div class="grid"><label>Model<select id="model"></select></label><label>Backup<select id="mode"><option value="0">Same agent</option><option value="1">Other agent</option></select></label>
+<label>Rule<select id="rule"></select></label><label>Wording<select id="wording"><option value="0">First</option><option value="1">Second</option></select></label></div>
+<p id="question"></p><div class="grid" id="answers" aria-live="polite"></div>
+<footer>Metric Twins · Meta Muse Glimmer 30B · No model calls or uploads. The original contest adapter stays separate from these follow-up models.</footer></main>
+<script>
+const data=/*DATA*/null, el=id=>document.getElementById(id)
+function make(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
+function option(id,value,text){const e=make('option',text);e.value=value;el(id).append(e)}
+for(const name of Object.keys(data.answers))option('model',name,name)
+;['Fee on launch','Fee on recovery','Failed attempts','Unresolved tickets','Budget with early stop','Budget with both runs','Pay per win','Pay only for two wins'].forEach((s,i)=>option('rule',String(i),s))
+function draw(){
+ const suffix='/0/'+el('mode').value+'/'+el('rule').value+'/'+el('wording').value
+ el('answers').replaceChildren()
+ for(const [arm,label] of [['raw','Full SQL'],['projection','Short SQL']]){
+  const key=arm+suffix,prompt=data.prompts[key],[sql,counts]=data.answers[el('model').value][key]
+  el('question').textContent=prompt.split('Now answer this request. ').pop()
+  const box=make('article',''),n=counts.correct||0,score=make('p',n+' of 20 histories correct')
+  score.className=n===20?'pass':'miss'
+  const details=make('details','');details.append(make('summary','Full prompt and outcome counts'),make('pre',prompt),make('pre',JSON.stringify(counts,null,2)))
+  box.append(make('small',label),score,make('pre',sql),details);el('answers').append(box)
+ }
+}
+for(const k of ['model','mode','rule','wording'])el(k).onchange=draw
+draw()
+</script></html>

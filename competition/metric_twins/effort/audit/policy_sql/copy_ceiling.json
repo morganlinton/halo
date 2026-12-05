@@ -1,0 +1,134 @@
+{
+  "policy": {
+    "repeat_draws/0": [
+      [
+        "repeat_draws",
+        5
+      ]
+    ],
+    "repeat_draws/1": [
+      [
+        "repeat_draws",
+        1
+      ]
+    ],
+    "repeat_draws/2": [
+      [
+        "repeat_draws",
+        3
+      ]
+    ],
+    "repeat_draws/3": [
+      [
+        "repeat_draws",
+        14
+      ]
+    ],
+    "repeat_draws/4": [
+      [
+        "repeat_draws",
+        7
+      ]
+    ],
+    "repeat_draws/5": [
+      [
+        "repeat_draws",
+        6
+      ]
+    ],
+    "repeat_draws/6": [
+      [
+        "repeat_draws",
+        4
+      ]
+    ],
+    "repeat_draws/7": [
+      [
+        "repeat_draws",
+        9
+      ]
+    ],
+    "repeat_draws/8": [],
+    "repeat_draws/9": [],
+    "repeat_draws/10": [],
+    "repeat_draws/11": [],
+    "repeat_draws/12": [],
+    "repeat_draws/13": [],
+    "repeat_draws/14": [],
+    "repeat_draws/15": [],
+    "switch_draws/0": [
+      [
+        "switch_draws",
+        5
+      ]
+    ],
+    "switch_draws/1": [
+      [
+        "switch_draws",
+        1
+      ]
+    ],
+    "switch_draws/2": [
+      [
+        "switch_draws",
+        3
+      ]
+    ],
+    "switch_draws/3": [
+      [
+        "switch_draws",
+        14
+      ]
+    ],
+    "switch_draws/4": [
+      [
+        "switch_draws",
+        7
+      ]
+    ],
+    "switch_draws/5": [
+      [
+        "switch_draws",
+        6
+      ]
+    ],
+    "switch_draws/6": [
+      [
+        "switch_draws",
+        4
+      ]
+    ],
+    "switch_draws/7": [
+      [
+        "switch_draws",
+        9
+      ]
+    ],
+    "switch_draws/8": [],
+    "switch_draws/9": [],
+    "switch_draws/10": [],
+    "switch_draws/11": [],
+    "switch_draws/12": [],
+    "switch_draws/13": [],
+    "switch_draws/14": [],
+    "switch_draws/15": []
+  },
+  "crossover": {
+    "repeat_draws/0": [],
+    "repeat_draws/1": [],
+    "repeat_draws/2": [],
+    "repeat_draws/3": [],
+    "repeat_draws/4": [],
+    "repeat_draws/5": [],
+    "repeat_draws/6": [],
+    "repeat_draws/7": [],
+    "switch_draws/0": [],
+    "switch_draws/1": [],
+    "switch_draws/2": [],
+    "switch_draws/3": [],
+    "switch_draws/4": [],
+    "switch_draws/5": [],
+    "switch_draws/6": [],
+    "switch_draws/7": []
+  }
+}

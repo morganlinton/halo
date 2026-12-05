@@ -58,3 +58,12 @@ For fresh inference in the pinned Halo image use a single H200 and choose either
 python -m "$m.benchmark" projection /tmp/metr-runs.jsonl --base --save /tmp/base-projection.jsonl
 python -m "$m.benchmark" projection /tmp/metr-runs.jsonl --adapter /path/to/projection-adapter --save /tmp/trained-projection.jsonl
 ```
+
+## How far could copying a lesson get?
+
+As a diagnostic we tried all 16 practice expressions with both backup choices on every synthetic history. We allowed an oracle to choose whichever unchanged expression worked best for each question. That can solve all 16 familiar pairs, none of the 16 new pairs and none of the eight [interface swap](crossover/README.md) pairs. This rules out copying a whole practice expression as an explanation for success on those new items. A model could still reuse fragments or familiar patterns. Several familiar questions are deliberate paraphrases. Keep them separate when discussing transfer.
+
+```bash
+python -m competition.metric_twins.effort.audit.policy_sql.copy_ceiling > /tmp/copies.json
+cmp /tmp/copies.json competition/metric_twins/effort/audit/policy_sql/copy_ceiling.json
+```
