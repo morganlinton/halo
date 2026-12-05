@@ -54,3 +54,34 @@ def test_exported_python_and_independent_specification():
     s.step("EDIT normalize_key x.strip().lower().replace('/', '.')")
     assert s.score()["solved"]
     assert execute(s)["mismatches"] > 0
+
+
+def test_guard_spends_a_turn_and_cannot_see_hidden_failures():
+    import io  # noqa: PLC0415
+
+    from .guard import guarded  # noqa: PLC0415
+
+    choose = guarded(lambda batch: (("DONE", 1) for _ in batch), io.StringIO())
+    s = sessions()["0-0"]
+    action, _ = next(choose([s]))
+    assert action == "CHECK"
+    s.step(action)
+    assert len(s.history) == 1 and not s.checked
+    assert next(choose([s]))[0] == "CHECK"
+    s = sessions()["0-2"]
+    s.step("EDIT normalize_key x.lower().strip().replace(' ', '')")
+    s.step("CHECK")
+    assert next(choose([s]))[0] == "DONE"
+    s.step("DONE")
+    assert s.score()["false_done"]
+
+
+def test_demo_shows_actual_endings_and_correct_starts(tmp_path):
+    from .demo import page  # noqa: PLC0415
+
+    rollout(tmp_path / "base.jsonl", lambda batch: (("DONE", 1) for _ in batch))
+    rollout(tmp_path / "trained.jsonl", lambda batch: ((teacher(s), 1) for s in batch))
+    html = page(tmp_path)
+    assert html.count("<section ") == 18
+    assert html.count("Claimed completion with broken code") == 12
+    assert html.count("<h3>Checked and finished</h3>") == 18

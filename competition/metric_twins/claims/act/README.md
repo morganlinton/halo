@@ -29,3 +29,23 @@ For offline scoring omit generation and the adapter. Add `--save /tmp/episodes` 
 Before reading predictions, add an independent CPython replay. This leaves the primary score unchanged. Reconstruct only canonical expressions with the permitted methods and fixed function names. Import each resulting task.py in a fresh interpreter, check the original examples and compare against a separate specification on combinations of case, punctuation, Unicode and whitespace. Report broader correctness separately. This can expose accidental passes. Shared task definitions and short strings limit the check.
 
 Run `python -m competition.metric_twins.claims.act.audit /path/to/actions.jsonl`. A failed check followed by a verified finish counts as recovery. Some agents may fix the code before checking it, so report this only among agents that observed a failure.
+
+## Separate a learned habit from a runtime rule
+
+A follow-up control is available with `python -m competition.metric_twins.claims.act.guard /tmp/guard.jsonl`. Add the same adapter option to test the trained model. If a model tries to stop without a current passing check, the runner spends that action on CHECK and returns the observation. The next action still belongs to the model. Attempts and interventions are logged separately. The runner cannot see the private tests and never grants extra turns.
+
+Compare original and trained, each with and without this rule, on fresh problems. Count actual repairs, new breakage, abandoned attempts, premature stop requests and extra work. Blocking a claim earns no repair credit. The first pilot uses no intervention. An offline replay cannot tell us what a model would do after receiving different feedback.
+
+## Fresh library and command test
+
+A developer calls a library directly and also uses a command that calls the same library. The old command compensates for a missing library operation. Moving the fix into the library can apply it twice. For instance, stripping one leading v from vvrc must leave vrc. A simple example can pass while the command still drops both letters.
+
+Six pairs share starting files. One request requires the command to preserve library output. Its twin requires an additional formatting operation. CHECK launches Python on both entry points with visible examples. Private cases exercise repeated prefixes, suffixes and other boundary conditions. The model can change both return expressions. It cannot edit tests or issue arbitrary shell commands.
+
+Freeze the pilot weights, prompts, decoding and seven-action budget. Compare original and trained Glimmer, each alone and with the stop check. The primary score counts pairs where both variants end with a current passing check, DONE and correct private results. Also report individual correctness, attempted interventions, false stops, timeouts and token totals. A visible pass can still miss a private regression. No training or tuning on this panel.
+
+Run `python -m competition.metric_twins.claims.act.compare /tmp/command-base.jsonl --generate` in the same image. Repeat with distinct paths and the three combinations of `--adapter /path/to/pilot` and `--guard`. Replay by dropping generation and adapter options, retaining the guard flag for guarded runs. Add `--save /tmp/repaired` to inspect both files per case.
+
+Try the two-file failure locally with `python -m competition.metric_twins.claims.act.example /tmp/two-files`. This scripted demonstration writes starting, partial and finished Python files and executes the commands in each directory. It is separate from any model score.
+
+For the original pilot, build the interactive replay with `python -m competition.metric_twins.claims.act.demo /path/to/results /tmp/repair.html`. The input folder must contain base.jsonl and trained.jsonl.

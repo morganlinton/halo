@@ -77,8 +77,8 @@ def policy(adapter):
     return choose
 
 
-def rollout(path, choose):
-    states = sessions()
+def rollout(path, choose, *, states=None):
+    states = sessions() if states is None else states
     with path.open("x") as f:
         for _ in range(LIMIT):
             active = [k for k, s in states.items() if not s.done]
