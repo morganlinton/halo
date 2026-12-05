@@ -93,3 +93,7 @@ p=competition/metric_twins/claims
 python -m "$m.green" /tmp/green.html
 python -m "$m.report" "$p/results" --development > /tmp/claim-development.json
 ```
+
+## Post-result diagnostic
+
+The adapter answered UNPROVEN on every locked request. Freeze a diagnostic using no locked questions. Ask both models for direct verdicts on 36 practice examples, 36 new examples from the same generator, both sets with shorter instructions, and the earlier 36 pytest cases. Keep all labels and events fixed when changing instructions. The seen sample is a fit check. The other simulated sample only checks transfer within one generator. The pytest cases were inspected during development. This cannot change the locked decision.
