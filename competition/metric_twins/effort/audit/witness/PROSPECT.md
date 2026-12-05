@@ -58,3 +58,15 @@ diff "$d/report.json" /tmp/transfer.json
 python -m "$m.breakdown" /tmp/transfer.json | diff "$d/breakdown.json" -
 python -m "$m.inspect_transfer" /tmp/transfer.json /tmp/transfer.html
 ```
+
+## Next experiment, prepared only
+
+All six adapters required both signals on one execution. To practice this distinction, the new generator uses six other domains, including builds and deployments. It exports the same 24 questions and answers in ordinary and paired conversation formats. It reserves six pairs with separate wording and three different schemas. Each pair has four checks, including split evidence and an empty table. The practice and quiz share a relational pattern. Treat this as a narrow skill check. No new weights have been trained and no model has seen these quiz prompts in this study.
+
+Generate into a new directory. Give the predictor only the quiz prompts. Score its ordered JSONL responses with the second command. Before training, match token counts and retain a broad regression check. Keep this separate from the submitted candidate and treat the completed transfer probe as development evidence for any subsequent training.
+
+```bash
+m=competition.metric_twins.effort.audit.witness
+python -m "$m.scope_practice" /tmp/scope
+python -m "$m.scope_score" /tmp/scope/quiz/tasks.jsonl /tmp/predictions.jsonl
+```
