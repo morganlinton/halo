@@ -1,7 +1,7 @@
 """Run the retry comparison in the same pinned Halo image."""
 
 import os
-import sys
+import runpy
 import tarfile
 from pathlib import Path
 
@@ -35,9 +35,9 @@ def compare(seed: int):
     root.mkdir()
     with tarfile.open("/input/source.tar.gz") as archive:
         archive.extractall(root, filter="data")
-    sys.path.insert(0, str(root))
-    from competition.metric_twins.effort.audit.contracts.runtime import train_compare  # noqa: PLC0415
-    from competition.metric_twins.effort.audit.retry_lab.data import ARMS  # noqa: PLC0415
+    train_compare = runpy.run_path(str(root / "competition/metric_twins/effort/audit/contracts/runtime.py"))[
+        "train_compare"
+    ]
 
     prior = {a + "-41": Path("/results/contracts-v1/41") / a for a in ("direct", "neutral", "contract")}
-    return train_compare(root, volume, seed, "retry-v1", "effort.audit.retry_lab.data", ARMS, prior)
+    return train_compare(root, volume, seed, "retry-v1", "effort.audit.retry_lab.data", ("nested", "staged"), prior)

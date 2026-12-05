@@ -1,6 +1,6 @@
 """Use the pinned Halo image and private volume from the one-cell study."""
 
-import sys
+import runpy
 import tarfile
 from pathlib import Path
 
@@ -33,7 +33,8 @@ def compare(seed: int):
     root.mkdir()
     with tarfile.open("/input/source.tar.gz") as archive:
         archive.extractall(root, filter="data")
-    sys.path.insert(0, str(root))
-    from competition.metric_twins.effort.audit.contracts.runtime import train_compare  # noqa: PLC0415
+    train_compare = runpy.run_path(str(root / "competition/metric_twins/effort/audit/contracts/runtime.py"))[
+        "train_compare"
+    ]
 
     return train_compare(root, volume, seed, "contracts-v1", "effort.audit.contracts.data", ARMS, {})
