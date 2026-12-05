@@ -1,6 +1,6 @@
 # How often does the choice of metric matter?
 
-The [interactive example](same-totals.html) deliberately makes the preferred setting reverse. We checked how often a similar reversal appears in recorded agent evaluations. This is a separate descriptive analysis. We never used these runs to train or score Glimmer.
+The [interactive example](same-totals.html) deliberately makes the preferred setting reverse. We checked how often a similar reversal appears in recorded agent evaluations. This is a separate descriptive analysis. We kept these runs out of training. A later [ranking audit](../audit/cell/FIELD.md) executed frozen Glimmer queries locally on aggregates of these records.
 
 We used [METR’s public Time Horizon 1.1 run records](https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2/reports/time-horizon-1-1/data/raw). For each agent alias and versioned task, choose two observed executions uniformly without replacement. What fraction of possible pairs have at least one success? What fraction have two? The gap is exactly the fraction with mixed outcomes.
 

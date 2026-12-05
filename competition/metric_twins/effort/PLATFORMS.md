@@ -46,3 +46,7 @@ These experiments informed the design. Their adapters, generated wording and dev
 ## Testing archived predictions
 
 Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. See the [protocol, retries and measured coverage](audit/witness/README.md).
+
+## Modal follow-up
+
+Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. See the [one-cell study](audit/cell/README.md) and [ranking audit](audit/cell/FIELD.md).

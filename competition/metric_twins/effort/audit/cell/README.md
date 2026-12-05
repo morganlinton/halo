@@ -35,3 +35,32 @@ python -m "$m.demo" /tmp/cell.json /tmp/one-cell.html
 ```
 
 For a dashboard integration, [check a query in CI](CHECK.md). The checker runs locally with no model or external service.
+
+## Frozen comparison
+
+Training and prediction used commit 36a1de53. Each row reports complete pairs. Flat and joined split the main score.
+
+| Model | Familiar /24 | Flat /12 | Joined /12 | Combined conditions /12 | Earlier quiz /10 |
+|---|---:|---:|---:|---:|---:|
+| base | 14 | 9 | 5 | 7 | 1 |
+| plain-41 | 13 | 7 | 6 | 8 | 6 |
+| agree-41 | 11 | 5 | 6 | 4 | 5 |
+| expose-41 | 10 | 5 | 5 | 3 | 5 |
+| plain-42 | 16 | 8 | 8 | 10 | 6 |
+| agree-42 | 16 | 7 | 9 | 10 | 6 |
+| expose-42 | 8 | 4 | 4 | 6 | 6 |
+| plain-43 | 15 | 8 | 7 | 10 | 7 |
+| agree-43 | 14 | 6 | 8 | 10 | 7 |
+| expose-43 | 10 | 6 | 4 | 7 | 6 |
+
+Showing the counterexample hurt in all three runs. Expose solved 10, 8 and 10 of 24 pairs. Agree solved 11, 16 and 14. Plain solved 13, 16 and 15. Original Glimmer solved 14. The intervention missed the rule we set before training.
+
+Ten of the thirteen lost points across seeds came from questions requiring a join. In seed 42, Expose filtered to successful receipts before asking which dispatch came first. On fixture 1-11 it counted one worker when the answer was zero. Agree got that case right. This describes a failure without establishing why training caused it. I would keep the tiny examples as dashboard tests.
+
+Replay the [archived predictions](results) without a GPU. The report includes the first failing fixture per question. The [ranking audit](FIELD.md) uses different questions.
+
+```bash
+d=competition/metric_twins/effort/audit/cell/results
+python -m competition.metric_twins.effort.audit.cell.score "$d" > /tmp/cell.json
+cmp /tmp/cell.json "$d/report.json"
+```
