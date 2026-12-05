@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who should handle the retry? · Metric Twins</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ea;color:#153b34;font:17px/1.55 system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:30px clamp(16px,5vw,56px)}header,small{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em}header{border-bottom:1px solid;padding-bottom:14px}h1,h2,strong{font:normal 34px/1.1 Georgia,serif;letter-spacing:-.03em}h1{font-size:clamp(44px,7vw,74px);margin:30px 0 12px}p{max-width:75ch}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}.panel{background:#fff;padding:18px;border-radius:12px;min-width:0;border:1px solid #c5d2ca}.controls{background:#153b34;color:#fff;padding:20px;border-radius:12px}label{display:block;min-width:0}select{display:block;font:inherit;width:100%;padding:8px;background:white;color:#153b34;border-radius:6px;margin-top:4px}summary{cursor:pointer;font-weight:600}select:focus-visible,summary:focus-visible{outline:3px solid #378bff;outline-offset:2px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.55 ui-monospace,monospace;background:#f1f3ed;padding:12px;border-radius:6px}.bad{color:#993c1a}.ok{color:#126144}strong{display:block;margin:10px 0}#question{font:normal 24px/1.4 Georgia,serif}footer{margin-top:32px;border-top:1px solid;padding-top:12px;font-size:14px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}}
+</style>
+<main><header>Morgan Linton / White Circle Halo Competition / Metric Twins</header>
+<h1>Who handles the retry?</h1>
+<p>A failed task can go back to the same agent or move to another. The analyst must figure out which runs to compare, what triggers a retry and what to count.</p>
+<p>We gave Glimmer two ways to answer. In <b>full SQL</b> it writes the entire query. In <b>short SQL</b> it chooses the backup and writes the rule for one pair of attempts. A helper connects the rows and averages the result. Both get a worked example.</p>
+<h2>What did training add?</h2>
+<p>Each score is out of 32 pairs. Both questions must work under two phrasings on all 16 histories. Compare each trained model with original Glimmer using the same interface.</p>
+<div id="overall" class="grid"></div>
+<h2>Inspect a single prediction</h2>
+<div class="controls"><label>Metric<select id="metric"></select></label><div class="grid">
+<label>Backup<select id="mode"><option value="0">Same agent</option><option value="1">Other agent</option></select></label>
+<label>Question wording<select id="word"><option value="0">First phrasing</option><option value="1">Second phrasing</option></select></label>
+<label>Database vocabulary<select id="schema"><option value="0">Traces</option><option value="1">Observed</option></select></label>
+<label>Training seed<select id="seed"><option>41</option><option>42</option><option>43</option></select></label></div></div>
+<p id="question"></p><div id="answers" class="grid"></div>
+<details><summary>Inspect the two exact prompts</summary><p>In short SQL, ok1 and ok2 mean success on the first and backup attempts. Cost1 and cost2 count their tokens. The helper receives the column mapping and the generated expression. It never sees the question or the correct answer.</p><pre id="raw"></pre><pre id="projection"></pre></details>
+<p>These are saved predictions. Each card counts histories for the one question shown. A malformed answer fails. The two approaches use different instructions and target lengths. The helper assumes two agents, matched tasks and equal weight per task. A person must supply the field mapping and check those assumptions.</p>
+<footer>128 synthetic questions · Muse Glimmer 30B · Halo LoRA · Local replay</footer></main>
+<script>
+const data=/*DATA*/null,el=id=>document.getElementById(id);
+function add(parent,tag,text,cls=''){const x=document.createElement(tag);x.textContent=text;x.className=cls;parent.append(x);return x}
+for(const [i,q] of data.questions.entries()){const o=add(el('metric'),'option',(i+1)+' · '+q[0]);o.value=i}
+for(const arm of ['raw','projection']){
+ const box=add(el('overall'),'div','','panel'),b=data.models['base-'+arm].pairs;
+ add(box,'small',arm==='raw'?'Full SQL':'Short SQL with helper');add(box,'strong','Original · '+b+'/32');
+ for(const s of [41,42,43]){const v=data.models[arm+'-'+s].pairs;add(box,'div','Seed '+s+' · '+v+'/32 ('+(v>b?'+':'')+(v-b)+')')}
+}
+function draw(){
+ const k=['policy',...['schema','mode','metric','word'].map(id=>el(id).value)].join('/');
+ el('answers').replaceChildren();
+ for(const arm of ['raw','projection'])el(arm).textContent=data.prompts[arm][k];
+ el('question').textContent=el('raw').textContent.split('Now answer this request. ').at(-1);
+ for(const trained of [false,true])for(const arm of ['raw','projection']){
+  const m=data.models[trained?arm+'-'+el('seed').value:'base-'+arm],v=m.rows[k],n=v.counts.correct||0;
+  const box=add(el('answers'),'div','','panel');
+  add(box,'small',(trained?'Halo trained':'Original')+' / '+(arm==='raw'?'Full SQL':'Short SQL'));
+  add(box,'strong',n+' of 16 histories',n===16?'ok':'bad');add(box,'pre',v.answer||'(empty answer)');
+  if(arm==='projection'){const d=add(box,'details','');add(d,'summary','What did the helper run?');add(d,'pre',v.expanded||'The answer did not fit the allowed format. No query ran.')}
+  if(v.example){const d=add(box,'details','');add(d,'summary','Inspect a failure');add(d,'pre',JSON.stringify(v.example,null,2))}
+ }
+}
+for(const id of ['schema','mode','metric','word','seed'])el(id).onchange=draw;
+draw();
+</script></html>

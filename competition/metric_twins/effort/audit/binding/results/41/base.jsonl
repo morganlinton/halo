@@ -1,0 +1,204 @@
+{"id": "bind/0/0/0/0", "output": "SELECT solver, SUM(result_count)*1.0/SUM(run_count) AS metric FROM ledger GROUP BY solver;"}
+{"id": "bind/0/0/0/1", "output": "SELECT solver, SUM(result_count * 1.0 / run_count) / COUNT(*) AS mean_fraction FROM ledger GROUP BY solver;"}
+{"id": "bind/0/0/1/0", "output": "SELECT solver, SUM(CASE WHEN result_count > 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM ledger GROUP BY solver;"}
+{"id": "bind/0/0/1/1", "output": "SELECT solver, SUM(CASE WHEN result_count = run_count THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM ledger GROUP BY solver;"}
+{"id": "bind/0/0/2/0", "output": "SELECT solver, SUM(run_count - result_count) AS bad_runs FROM ledger GROUP BY solver;"}
+{"id": "bind/0/0/2/1", "output": "SELECT solver, SUM(run_count) AS bad_runs\nFROM ledger\nWHERE result_count = 0\nGROUP BY solver;"}
+{"id": "bind/0/0/3/0", "output": "SELECT solver, SUM(CASE WHEN result_count > run_count - result_count THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM ledger GROUP BY solver;"}
+{"id": "bind/0/0/3/1", "output": "SELECT solver, SUM(CASE WHEN result_count >= run_count - result_count THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM ledger GROUP BY solver;"}
+{"id": "bind/0/0/4/0", "output": "SELECT solver AS agent_id,\n       SUM(\n         1.0 - (1.0 - result_count * 1.0 / run_count) *\n               (1.0 - (result_count - 1) * 1.0 / (run_count - 1))\n       ) / COUNT(*) AS metric\nFROM ledger\nGROUP BY solver;"}
+{"id": "bind/0/0/4/1", "output": "SELECT solver AS agent_id,\n       SUM(CAST(result_count AS REAL) * (result_count - 1) * run_count * (run_count - 1)) /\n       SUM(CAST(run_count AS REAL) * (run_count - 1) * run_count * (run_count - 1)) AS metric\nFROM ledger\nGROUP BY solver;"}
+{"id": "bind/0/0/5/0", "output": "SELECT solver,\n       SUM(1.0 * run_count * (run_count - 1) * result_count * (run_count - result_count)) /\n       SUM(1.0 * run_count * (run_count - 1) * run_count * (run_count - 1)) AS chance\nFROM ledger\nGROUP BY solver;"}
+{"id": "bind/0/0/5/1", "output": "SELECT solver,\n       SUM(CAST(result_count AS REAL) * (result_count - 1) + CAST(run_count - result_count AS REAL) * (run_count - result_count - 1))\n       / SUM(CAST(run_count AS REAL) * (run_count - 1))\nFROM ledger\nGROUP BY solver;"}
+{"id": "bind/0/0/6/0", "output": "SELECT solver, SUM(run_count) * 1.0 / (SELECT SUM(run_count) FROM ledger WHERE solver = solver) AS metric FROM ledger GROUP BY solver;\n"}
+{"id": "bind/0/0/6/1", "output": "SELECT solver, SUM(CASE WHEN result_count > 0 AND result_count < run_count THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction_mixed FROM ledger GROUP BY solver;"}
+{"id": "bind/0/0/7/0", "output": "SELECT solver, SUM(CASE WHEN result_count = run_count - 1 THEN 1 ELSE 0 END) AS tickets_with_one_bad FROM ledger GROUP BY solver;"}
+{"id": "bind/0/0/7/1", "output": "SELECT solver, SUM(CASE WHEN result_count = 1 THEN 1 ELSE 0 END) AS metric FROM ledger GROUP BY solver;"}
+{"id": "bind/0/1/0/0", "output": "SELECT unit, SUM(c17)*1.0/SUM(c04) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/0/1/0/1", "output": "SELECT unit, SUM(c17 * 1.0 / c04) / COUNT(*) AS mean_fraction_good_runs FROM snap GROUP BY unit;"}
+{"id": "bind/0/1/1/0", "output": "SELECT unit, SUM(CASE WHEN c17 >= c04 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/0/1/1/1", "output": "SELECT unit, SUM(CASE WHEN c04 = c17 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/0/1/2/0", "output": "SELECT unit, SUM(c04 - c17) AS bad_runs FROM snap GROUP BY unit;"}
+{"id": "bind/0/1/2/1", "output": "SELECT unit, SUM(c04 - c17) FROM snap WHERE c17 = 0 GROUP BY unit;\n"}
+{"id": "bind/0/1/3/0", "output": "SELECT unit, SUM(CASE WHEN c17 > c04 - c17 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/0/1/3/1", "output": "SELECT unit, SUM(CASE WHEN c17 >= c04 - c17 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/0/1/4/0", "output": "SELECT unit,\n       SUM(1.0 - (1.0 - c17 * 1.0 / c04) * (1.0 - (c17 - 1) * 1.0 / (c04 - 1))) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/0/1/4/1", "output": "SELECT unit,\n       SUM(c17 * (c17 - 1) * 1.0 / (c04 * (c04 - 1))) / SUM(1.0)\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/0/1/5/0", "output": "SELECT unit,\n       SUM(1.0 * c04 * (c04 - 1) / 2) / SUM(1.0 * c04 * (c04 - 1) / 2) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/0/1/5/1", "output": "SELECT unit,\n       SUM(c04 * (c04 - 1) * 1.0) / SUM(c04 * (c04 - 1)) AS chance\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/0/1/6/0", "output": "SELECT unit, SUM(c04) * 1.0 / SUM(SUM(c04)) OVER () AS fraction FROM snap GROUP BY unit;"}
+{"id": "bind/0/1/6/1", "output": "SELECT unit, SUM(CASE WHEN c17 > 0 AND c17 < c04 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction_mixed FROM snap GROUP BY unit;"}
+{"id": "bind/0/1/7/0", "output": "SELECT unit, SUM(CASE WHEN (c04 - c17) = 1 THEN 1 ELSE 0 END) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/0/1/7/1", "output": "SELECT unit, SUM(CASE WHEN c17 = 1 THEN 1 ELSE 0 END) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/0/2/0/0", "output": "SELECT unit, SUM(c17)*1.0/SUM(c04) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/0/2/0/1", "output": "SELECT unit, SUM(c17) * 1.0 / SUM(c04) AS mean_fraction_good_runs FROM snap GROUP BY unit;"}
+{"id": "bind/0/2/1/0", "output": "SELECT unit, SUM(CASE WHEN c17 > 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/0/2/1/1", "output": "SELECT unit, SUM(CASE WHEN c04 = c17 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/0/2/2/0", "output": "SELECT unit, SUM(c04 - c17) AS bad_runs FROM snap GROUP BY unit;"}
+{"id": "bind/0/2/2/1", "output": "SELECT unit, SUM(c04 - c17) AS metric\nFROM snap\nWHERE c17 = 0\nGROUP BY unit;\n"}
+{"id": "bind/0/2/3/0", "output": "SELECT unit, SUM(CASE WHEN c17 > c04 - c17 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/0/2/3/1", "output": "SELECT unit, SUM(CASE WHEN c17 >= c04 - c17 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/0/2/4/0", "output": "SELECT unit,\n       SUM(1.0 - (1.0 - c17 * 1.0 / c04) * (1.0 - (c17 - 1) * 1.0 / (c04 - 1))) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/0/2/4/1", "output": "SELECT unit,\n       SUM(c04 * c04 - c17 * c17) * 1.0 /\n       SUM(c04 * (c04 - 1) * 1.0) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/0/2/5/0", "output": "SELECT unit,\n       SUM(1.0 * c04 * (c04 - 1) - 2.0 * c17 * (c04 - c17)) /\n       SUM(1.0 * c04 * (c04 - 1)) AS chance_two_runs_differ\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/0/2/5/1", "output": "SELECT unit,\n       SUM(1.0 * c04 * (c04 - 1) / (c04 * (c04 - 1))) /\n       SUM(1.0 * c04 * (c04 - 1) / (c04 * (c04 - 1))) AS metric\nFROM snap\nGROUP BY unit;\n"}
+{"id": "bind/0/2/6/0", "output": "SELECT unit, SUM(c04) * 1.0 / SUM(SUM(c04)) OVER () FROM snap GROUP BY unit;\n"}
+{"id": "bind/0/2/6/1", "output": "SELECT unit, SUM(CASE WHEN c17 > 0 AND c17 < c04 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction_mixed FROM snap GROUP BY unit;"}
+{"id": "bind/0/2/7/0", "output": "SELECT unit, SUM(CASE WHEN c04 - c17 = 1 THEN 1 ELSE 0 END) AS tickets_with_one_bad FROM snap GROUP BY unit;"}
+{"id": "bind/0/2/7/1", "output": "SELECT unit, SUM(CASE WHEN c17 = 1 THEN 1 ELSE 0 END) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/0/3/0/0", "output": "SELECT unit, SUM(n)*1.0/SUM(w) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/0/3/0/1", "output": "SELECT unit, SUM(n * 1.0 / w) / COUNT(*) AS mean_fraction FROM snap GROUP BY unit;"}
+{"id": "bind/0/3/1/0", "output": "SELECT unit, SUM(CASE WHEN n > 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/0/3/1/1", "output": "SELECT unit, SUM(CASE WHEN n = w THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/0/3/2/0", "output": "SELECT unit, SUM(w - n) AS bad_runs FROM snap GROUP BY unit;"}
+{"id": "bind/0/3/2/1", "output": "SELECT unit, SUM(w - n) AS metric FROM snap WHERE n = 0 GROUP BY unit;\n"}
+{"id": "bind/0/3/3/0", "output": "SELECT unit, SUM(CASE WHEN n > w - n THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/0/3/3/1", "output": "SELECT unit, SUM(CASE WHEN n >= w - n THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/0/3/4/0", "output": "SELECT unit,\n       1.0 - SUM(1.0 * n * (n - 1) / (w * (w - 1))) / COUNT(*)\nFROM snap\nGROUP BY unit;\n"}
+{"id": "bind/0/3/4/1", "output": "SELECT unit,\n       SUM(1.0 * n * (n - 1) / (w * (w - 1))) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/0/3/5/0", "output": "SELECT unit,\n       SUM(1.0 * w * (w - 1) / 2) / SUM(1.0 * w * (w - 1) / 2) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/0/3/5/1", "output": "SELECT unit,\n       SUM(1.0 * w * (w - 1) / 2) / SUM(1.0 * w * (w - 1) / 2) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/0/3/6/0", "output": "SELECT unit, SUM(w) * 1.0 / SUM(SUM(w)) OVER () FROM snap GROUP BY unit;"}
+{"id": "bind/0/3/6/1", "output": "SELECT unit, SUM(CASE WHEN n > 0 AND n < w THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction_mixed FROM snap GROUP BY unit;"}
+{"id": "bind/0/3/7/0", "output": "SELECT unit, SUM(CASE WHEN (w - n) = 1 THEN 1 ELSE 0 END) AS tickets_with_one_bad FROM snap GROUP BY unit;"}
+{"id": "bind/0/3/7/1", "output": "SELECT unit, SUM(CASE WHEN n = 1 THEN 1 ELSE 0 END) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/1/0/0/0", "output": "SELECT solver, SUM(run_count - result_count) * 1.0 / SUM(run_count) AS good_rate FROM ledger GROUP BY solver;"}
+{"id": "bind/1/0/0/1", "output": "SELECT solver, SUM(run_count - result_count) * 1.0 / SUM(run_count) AS mean_good_fraction FROM ledger GROUP BY solver;"}
+{"id": "bind/1/0/1/0", "output": "SELECT solver, SUM(CASE WHEN result_count < run_count THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share_good_tickets FROM ledger GROUP BY solver;"}
+{"id": "bind/1/0/1/1", "output": "SELECT solver, SUM(CASE WHEN result_count = 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM ledger GROUP BY solver;"}
+{"id": "bind/1/0/2/0", "output": "SELECT solver, SUM(result_count) AS bad_runs FROM ledger GROUP BY solver;"}
+{"id": "bind/1/0/2/1", "output": "SELECT solver, SUM(result_count) AS bad_runs\nFROM ledger\nWHERE run_count = result_count\nGROUP BY solver;"}
+{"id": "bind/1/0/3/0", "output": "SELECT solver, SUM(CASE WHEN result_count < run_count THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM ledger GROUP BY solver;"}
+{"id": "bind/1/0/3/1", "output": "SELECT solver, SUM(CASE WHEN (run_count - result_count) >= result_count THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM ledger GROUP BY solver;"}
+{"id": "bind/1/0/4/0", "output": "SELECT solver AS agent_id,\n       SUM(1.0 - (CAST(result_count AS REAL) / run_count) * (CAST(result_count AS REAL) / run_count - 1.0 / run_count) / ((run_count - 1.0) / run_count)) / SUM(1.0) AS metric\nFROM ledger\nGROUP BY solver;"}
+{"id": "bind/1/0/4/1", "output": "SELECT solver AS agent_id,\n       SUM(CAST(run_count AS REAL) * (run_count - 1) * (run_count - result_count) * (run_count - result_count - 1))\n       / SUM(CAST(run_count AS REAL) * run_count * (run_count - 1))\n       AS metric\nFROM ledger\nGROUP BY solver;"}
+{"id": "bind/1/0/5/0", "output": "SELECT solver,\n       SUM(CAST(result_count AS REAL) * (run_count - result_count) * 2.0) /\n       SUM(CAST(run_count AS REAL) * (run_count - 1))\nFROM ledger\nGROUP BY solver;"}
+{"id": "bind/1/0/5/1", "output": "SELECT solver,\n       SUM(CAST(result_count AS REAL) * (run_count - 1) + (run_count - result_count) * (run_count - 1)) /\n       SUM(CAST(run_count AS REAL) * (run_count - 1)) AS chance\nFROM ledger\nGROUP BY solver;"}
+{"id": "bind/1/0/6/0", "output": "SELECT solver, SUM(run_count) * 1.0 / (SELECT SUM(run_count) FROM ledger WHERE solver = solver) AS metric FROM ledger GROUP BY solver;\n"}
+{"id": "bind/1/0/6/1", "output": "SELECT solver, SUM(CASE WHEN result_count > 0 AND result_count < run_count THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS mixed_ticket_fraction FROM ledger GROUP BY solver;"}
+{"id": "bind/1/0/7/0", "output": "SELECT solver, SUM(CASE WHEN result_count = 1 THEN 1 ELSE 0 END) AS metric FROM ledger GROUP BY solver;"}
+{"id": "bind/1/0/7/1", "output": "SELECT solver, SUM(CASE WHEN result_count = run_count - 1 THEN 1 ELSE 0 END) AS metric FROM ledger GROUP BY solver;"}
+{"id": "bind/1/1/0/0", "output": "SELECT unit, 1.0 * SUM(c04 - c17) / SUM(c04) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/1/1/0/1", "output": "SELECT unit, SUM(c04 - c17) * 1.0 / SUM(c04) FROM snap GROUP BY unit;\n"}
+{"id": "bind/1/1/1/0", "output": "SELECT unit, SUM(CASE WHEN c04 - c17 > 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share_good_tickets FROM snap GROUP BY unit;"}
+{"id": "bind/1/1/1/1", "output": "SELECT unit, SUM(CASE WHEN c17 = 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share_good_only_tickets FROM snap GROUP BY unit;"}
+{"id": "bind/1/1/2/0", "output": "SELECT unit, SUM(c17) AS bad_runs FROM snap GROUP BY unit;"}
+{"id": "bind/1/1/2/1", "output": "SELECT unit, SUM(c17) AS bad_runs\nFROM snap\nWHERE c04 = c17\nGROUP BY unit;\n"}
+{"id": "bind/1/1/3/0", "output": "SELECT unit, SUM(CASE WHEN (c04 - c17) > c17 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/1/1/3/1", "output": "SELECT unit, SUM(CASE WHEN (c04 - c17) >= 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/1/1/4/0", "output": "SELECT unit,\n       1.0 - SUM(1.0 / c04 / (c04 - 1) * c17 * (c17 - 1)) /\n             SUM(1.0 / c04 / (c04 - 1) * c17 * (c17 - 1) + 1.0 / c04 / (c04 - 1) * (c04 - c17) * (c04 - c17 - 1) + 2.0 / c04 / (c04 - 1) * c17 * (c04 - c17))\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/1/1/4/1", "output": "SELECT unit,\n       SUM(1.0 * c04 * (c04 - 1) / (c04 * (c04 - 1))) /\n       SUM(1.0 * c04 * (c04 - 1)) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/1/1/5/0", "output": "SELECT unit,\n       SUM(1.0 * c04 * (c04 - 1) / 2 - 1.0 * c17 * (c17 - 1) / 2) /\n       SUM(1.0 * c04 * (c04 - 1) / 2) AS chance\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/1/1/5/1", "output": "SELECT unit,\n       SUM(1.0 * c04 * (c04 - 1) / (c04 * (c04 - 1))) /\n       SUM(1.0 * c04 * (c04 - 1)) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/1/1/6/0", "output": "SELECT unit, SUM(c04) * 1.0 / SUM(SUM(c04)) OVER () AS fraction FROM snap GROUP BY unit;"}
+{"id": "bind/1/1/6/1", "output": "SELECT unit, SUM(CASE WHEN c17 > 0 AND c17 < c04 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction_mixed FROM snap GROUP BY unit;"}
+{"id": "bind/1/1/7/0", "output": "SELECT unit, SUM(CASE WHEN c17 = 1 THEN 1 ELSE 0 END) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/1/1/7/1", "output": "SELECT unit, SUM(CASE WHEN (c04 - c17) = 1 THEN 1 ELSE 0 END) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/1/2/0/0", "output": "SELECT unit, SUM(c04 - c17) * 1.0 / SUM(c04) AS metric FROM snap GROUP BY unit;"}
+{"id": "bind/1/2/0/1", "output": "SELECT unit, SUM(c04 - c17) * 1.0 / SUM(c04) FROM snap GROUP BY unit;\n"}
+{"id": "bind/1/2/1/0", "output": "SELECT unit, SUM(CASE WHEN c04 - c17 > 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share_good FROM snap GROUP BY unit;"}
+{"id": "bind/1/2/1/1", "output": "SELECT unit, SUM(CASE WHEN c17 = 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share_good_only\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/1/2/2/0", "output": "SELECT unit, SUM(c17) AS bad_runs FROM snap GROUP BY unit;"}
+{"id": "bind/1/2/2/1", "output": "SELECT unit, SUM(c04 - c17) AS metric FROM snap WHERE c17 = c04 GROUP BY unit;\n"}
+{"id": "bind/1/2/3/0", "output": "SELECT unit, SUM(CASE WHEN (c04 - c17) > c17 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/1/2/3/1", "output": "SELECT unit, SUM(CASE WHEN (c04 - c17) >= 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/1/2/4/0", "output": "SELECT unit,\n       SUM(1.0 - (1.0 - (c04 - c17) * 1.0 / c04) * (1.0 - (c04 - c17) * 1.0 / c04))\n       OVER (PARTITION BY unit) AS metric\nFROM snap\nWHERE c04 > 0;\n"}
+{"id": "bind/1/2/4/1", "output": "SELECT unit,\n       SUM(1.0 * c04 * (c04 - 1) / (c04 * (c04 - 1))) /\n       SUM(1.0 * c04 * (c04 - 1) / (c04 * (c04 - 1))) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/1/2/5/0", "output": "SELECT unit,\n       SUM(1.0 * c04 * (c04 - 1) / 2 - 1.0 * c17 * (c17 - 1) / 2) /\n       SUM(1.0 * c04 * (c04 - 1) / 2) AS chance\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/1/2/5/1", "output": "SELECT unit,\n       SUM(1.0 * c04 * (c04 - 1) / (c04 * (c04 - 1))) /\n       SUM(1.0 * c04 * (c04 - 1) / (c04 * (c04 - 1))) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/1/2/6/0", "output": "SELECT unit, SUM(c04) * 1.0 / SUM(SUM(c04)) OVER () FROM snap GROUP BY unit;"}
+{"id": "bind/1/2/6/1", "output": "SELECT unit, SUM(CASE WHEN c17 > 0 AND c17 < c04 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction_mixed FROM snap GROUP BY unit;"}
+{"id": "bind/1/2/7/0", "output": "SELECT unit, SUM(CASE WHEN c17 = 1 THEN 1 ELSE 0 END) AS tickets_with_one_bad FROM snap GROUP BY unit;"}
+{"id": "bind/1/2/7/1", "output": "SELECT unit, SUM(CASE WHEN c04 - c17 = 1 THEN 1 ELSE 0 END) AS tickets_with_one_good FROM snap GROUP BY unit;"}
+{"id": "bind/1/3/0/0", "output": "SELECT unit, SUM(w - n) * 1.0 / SUM(w) AS good_run_rate FROM snap GROUP BY unit;"}
+{"id": "bind/1/3/0/1", "output": "SELECT unit, SUM(w - n) * 1.0 / SUM(w) AS mean_good_fraction FROM snap GROUP BY unit;"}
+{"id": "bind/1/3/1/0", "output": "SELECT unit, SUM(CASE WHEN w > n THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share_good_tickets FROM snap GROUP BY unit;"}
+{"id": "bind/1/3/1/1", "output": "SELECT unit, SUM(CASE WHEN n = 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share_good_only FROM snap GROUP BY unit;"}
+{"id": "bind/1/3/2/0", "output": "SELECT unit, SUM(n) AS bad_runs FROM snap GROUP BY unit;"}
+{"id": "bind/1/3/2/1", "output": "SELECT unit, SUM(n) FROM snap WHERE w = n GROUP BY unit;\n"}
+{"id": "bind/1/3/3/0", "output": "SELECT unit, SUM(CASE WHEN w > n THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/1/3/3/1", "output": "SELECT unit, SUM(CASE WHEN w > n THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS share FROM snap GROUP BY unit;"}
+{"id": "bind/1/3/4/0", "output": "SELECT unit,\n       1.0 - SUM(1.0 / (1.0 + w * (w - 1) / 2.0)) / COUNT(*)\nFROM snap\nGROUP BY unit;\n"}
+{"id": "bind/1/3/4/1", "output": "SELECT unit,\n       SUM(1.0 * w * (w - 1) / 2) /\n       SUM(1.0 * w * (w - 1) / 2) * 0 AS metric\nFROM snap\nGROUP BY unit;\n"}
+{"id": "bind/1/3/5/0", "output": "SELECT unit,\n       SUM(1.0 * w * (w - 1) / 2) / SUM(1.0 * w * (w - 1) / 2) OVER (PARTITION BY unit) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/1/3/5/1", "output": "SELECT unit,\n       SUM(1.0 * w * (w - 1) / 2) /\n       SUM(1.0 * w * (w - 1) / 2) /\n       (1.0 + 0) AS metric\nFROM snap\nGROUP BY unit;"}
+{"id": "bind/1/3/6/0", "output": "SELECT unit, SUM(w)::REAL / SUM(SUM(w)) OVER () AS fraction FROM snap GROUP BY unit;"}
+{"id": "bind/1/3/6/1", "output": "SELECT unit, SUM(CASE WHEN w > n AND n > 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction_mixed FROM snap GROUP BY unit;"}
+{"id": "bind/1/3/7/0", "output": "SELECT unit, SUM(CASE WHEN n = 1 THEN 1 ELSE 0 END) AS tickets_with_one_bad FROM snap GROUP BY unit;"}
+{"id": "bind/1/3/7/1", "output": "SELECT unit, SUM(CASE WHEN w - n = 1 THEN 1 ELSE 0 END) AS tickets_with_one_good FROM snap GROUP BY unit;"}
+{"id": "dev/dev-issues-1-retry-0", "output": "SELECT\n    e.model_name AS model,\n    e.effort_level AS effort,\n    COUNT(*) AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-2'\n  AND e.try_index = 1\n  AND e.suite_ok = 1\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-outcomes-1-rate-0", "output": "SELECT\n    c.backend AS model,\n    c.budget_mode AS effort,\n    COALESCE(\n        SUM(v.tests_passed) * 1.0 / NULLIF(COUNT(*), 0),\n        NULL\n    ) AS \"requested value\"\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-2'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;\n"}
+{"id": "dev/dev-issues-1-cost-1", "output": "SELECT\n    e.model_name AS model,\n    e.effort_level AS effort,\n    COALESCE(\n        SUM(CASE WHEN e.suite_ok = 1 THEN e.spend_cents ELSE 0 END) * 1.0\n        / NULLIF(COUNT(DISTINCT t.issue_ref), 0),\n        NULL\n    ) AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-2'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-outcomes-1-review-0", "output": "SELECT\n    c.backend AS model,\n    c.budget_mode AS effort,\n    COUNT(DISTINCT c.repo_name || '|' || c.problem) AS requested_value\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-2'\n  AND v.tests_passed = 1\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;\n"}
+{"id": "dev/dev-outcomes-0-retry-1", "output": "SELECT\n  c.backend AS model,\n  c.budget_mode AS effort,\n  COALESCE(SUM(CASE WHEN v.tests_passed = 1 THEN 1 ELSE 0 END), 0) AS requested_value\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-1'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;"}
+{"id": "dev/dev-outcomes-0-rate-1", "output": "SELECT\n  c.backend AS model,\n  c.budget_mode AS effort,\n  COALESCE(\n    SUM(CASE WHEN v.tests_passed = 1 THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT(DISTINCT c.call_key), 0),\n    0\n  ) AS requested_value\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-1'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;"}
+{"id": "dev/dev-outcomes-0-review-1", "output": "SELECT\n  c.backend AS model,\n  c.budget_mode AS effort,\n  COUNT(DISTINCT CASE WHEN v.tests_passed = 1 AND v.reviewer_yes = 1 THEN c.problem END) AS requested_value\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-1'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;"}
+{"id": "dev/dev-issues-1-retry-1", "output": "SELECT\n    e.model_name AS model,\n    e.effort_level AS effort,\n    SUM(CASE WHEN e.suite_ok = 1 THEN 1 ELSE 0 END) AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-2'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-issues-1-rate-0", "output": "SELECT\n    e.model_name AS model,\n    e.effort_level AS effort,\n    ROUND(\n        SUM(CASE WHEN e.suite_ok = 1 THEN 1 ELSE 0 END) * 1.0\n        / NULLIF(COUNT(*), 0),\n        4\n    ) AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-2'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-outcomes-1-review-1", "output": "SELECT\n    c.backend AS model,\n    c.budget_mode AS effort,\n    COALESCE(SUM(CASE WHEN v.tests_passed = 1 AND v.reviewer_yes = 1 THEN 1 ELSE 0 END), 0) AS requested_value\nFROM calls c\nLEFT JOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-2'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;"}
+{"id": "dev/dev-outcomes-0-cost-1", "output": "SELECT\n  c.backend AS model,\n  c.budget_mode AS effort,\n  SUM(CASE WHEN v.tests_passed = 1 THEN c.fee_cents ELSE 0 END) AS requested_value\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-1'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;"}
+{"id": "dev/dev-outcomes-0-rate-0", "output": "SELECT\n    c.backend AS model,\n    c.budget_mode AS effort,\n    CASE\n        WHEN COUNT(*) = 0 THEN NULL\n        ELSE ROUND(SUM(v.tests_passed) * 1.0 / COUNT(*), 4)\n    END AS requested_value\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-1'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;"}
+{"id": "dev/dev-outcomes-0-cost-0", "output": "SELECT\n  c.backend AS model,\n  c.budget_mode AS effort,\n  COALESCE(\n    SUM(CASE WHEN v.tests_passed = 1 THEN 1 ELSE 0 END),\n    0\n  ) AS requested_value\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-1'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;"}
+{"id": "dev/dev-issues-1-review-1", "output": "SELECT\n    e.model_name AS model,\n    e.effort_level AS effort,\n    SUM(CASE WHEN t.codebase = 'quartz-2' AND e.accepted_patch = 1 THEN 1 ELSE 0 END) AS requested_value\nFROM events e\nJOIN tickets t ON t.ticket_key = e.ticket_key\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-issues-1-cost-0", "output": "SELECT\n    e.model_name AS model,\n    e.effort_level AS effort,\n    COALESCE(\n        SUM(CASE WHEN e.suite_ok = 1 THEN e.spend_cents ELSE 0 END) * 1.0\n        / NULLIF(COUNT(DISTINCT CASE WHEN e.suite_ok = 1 THEN t.issue_ref END), 0),\n    NULL\n    ) AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-2'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-issues-0-retry-1", "output": "SELECT\n  e.model_name AS model,\n  e.effort_level AS effort,\n  CASE\n    WHEN SUM(CASE WHEN e.suite_ok = 1 THEN 1 ELSE 0 END) = 0 THEN NULL\n    ELSE ROUND(\n      CAST(SUM(CASE WHEN e.suite_ok = 1 THEN 1 ELSE 0 END) AS REAL) /\n      COUNT(DISTINCT t.ticket_key),\n      4\n    )\n  END AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-1'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-outcomes-1-retry-1", "output": "SELECT\n    c.backend AS model,\n    c.budget_mode AS effort,\n    COALESCE(SUM(CASE WHEN v.tests_passed = 1 THEN 1 ELSE 0 END), 0) AS requested_value\nFROM calls c\nLEFT JOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-2'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;\n"}
+{"id": "dev/dev-outcomes-0-retry-0", "output": "SELECT\n  c.backend AS model,\n  c.budget_mode AS effort,\n  COALESCE(SUM(CASE WHEN v.tests_passed = 1 AND c.pass_number = 1 THEN 1 ELSE 0 END),0) AS requested_value\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-1'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;"}
+{"id": "dev/dev-issues-0-rate-1", "output": "SELECT\n  e.model_name AS model,\n  e.effort_level AS effort,\n  CASE\n    WHEN COUNT(DISTINCT t.ticket_key) = 0 THEN NULL\n    ELSE ROUND(\n      SUM(\n        MAX(\n          CASE\n            WHEN e2.suite_ok = 1 THEN 1\n            ELSE 0\n          END\n        ) OVER (PARTITION BY t.ticket_key, e.model_name, e.effort_level)\n      ) * 1.0 / COUNT(DISTINCT t.ticket_key),\n      4\n    )\n  END AS requested_value\nFROM tickets t\nJOIN events e\n  ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-1'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-outcomes-1-cost-1", "output": "SELECT\n  c.backend AS model,\n  c.budget_mode AS effort,\n  COALESCE(\n    SUM(CASE WHEN v.tests_passed = 1 THEN c.fee_cents ELSE 0 END) * 1.0\n    / NULLIF(COUNT(DISTINCT CASE WHEN v.tests_passed = 1 THEN c.call_key END), 0),\n    NULL\n  ) AS requested_value\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-2'\nGROUP BY c.backend, c.budget_mode;"}
+{"id": "dev/dev-issues-0-rate-0", "output": "SELECT\n    e.model_name AS model,\n    e.effort_level AS effort,\n    CASE\n        WHEN COUNT(*) = 0 THEN NULL\n        ELSE ROUND(1.0 * SUM(e.suite_ok) / COUNT(*), 4)\n    END AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-1'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-issues-0-cost-0", "output": "SELECT\n  e.model_name AS model,\n  e.effort_level AS effort,\n  COALESCE(\n    SUM(CASE WHEN t.codebase = 'quartz-1' THEN e.spend_cents END) * 1.0\n    / NULLIF(SUM(CASE WHEN t.codebase = 'quartz-1' AND e.suite_ok = 1 THEN 1 END), 0)\n  , 0) / 100.0 AS requested_value\nFROM events e\nJOIN tickets t ON t.ticket_key = e.ticket_key\nWHERE t.codebase = 'quartz-1'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-issues-0-cost-1", "output": "SELECT\n  e.model_name AS model,\n  e.effort_level AS effort,\n  CASE\n    WHEN SUM(CASE WHEN e.suite_ok = 1 THEN 1 ELSE 0 END) = 0 THEN NULL\n    ELSE ROUND(\n      SUM(CASE WHEN e.suite_ok = 1 THEN e.spend_cents ELSE 0 END) * 1.0 /\n      SUM(CASE WHEN e.suite_ok = 1 THEN 1 ELSE 0 END) / 100.0,\n      4\n    )\n  END AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-1'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-outcomes-1-cost-0", "output": "SELECT\n  c.backend AS model,\n  c.budget_mode AS effort,\n  COALESCE(ROUND(SUM(CASE WHEN v.tests_passed = 1 THEN c.fee_cents ELSE 0 END) * 1.0 / NULLIF(SUM(CASE WHEN v.tests_passed = 1 THEN 1 ELSE 0 END), 0), 4), NULL) AS requested_value\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-2'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;"}
+{"id": "dev/dev-issues-0-review-1", "output": "SELECT\n  e.model_name AS model,\n  e.effort_level AS effort,\n  COUNT(DISTINCT CASE WHEN e.accepted_patch = 1 THEN t.ticket_key END) AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-1'\nGROUP BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-outcomes-1-rate-1", "output": "SELECT\n    c.backend AS model,\n    c.budget_mode AS effort,\n    COALESCE(\n        SUM(CASE WHEN v.tests_passed = 1 THEN 1 ELSE 0 END) * 1.0 / COUNT(DISTINCT c.problem),\n        NULL\n    ) AS requested_value\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-2'\nGROUP BY c.backend, c.budget_mode;\n"}
+{"id": "dev/dev-outcomes-0-review-0", "output": "SELECT\n  c.backend AS model,\n  c.budget_mode AS effort,\n  COUNT(DISTINCT CASE WHEN v.tests_passed = 1 THEN c.call_key END) AS requested_value\nFROM calls c\nJOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-1'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;\n"}
+{"id": "dev/dev-issues-1-review-0", "output": "SELECT\n    e.model_name AS model,\n    e.effort_level AS effort,\n    COUNT(DISTINCT CASE WHEN e.suite_ok = 1 THEN t.issue_ref END) AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-2'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-issues-1-rate-1", "output": "SELECT\n    e.model_name AS model,\n    e.effort_level AS effort,\n    CASE\n        WHEN COUNT(DISTINCT t.ticket_key) = 0 THEN NULL\n        ELSE ROUND(\n            SUM(DISTINCT CASE WHEN EXISTS (\n                SELECT 1 FROM events e2\n                WHERE e2.ticket_key = t.ticket_key\n                  AND e2.model_name = e.model_name\n                  AND e2.effort_level = e.effort_level\n                  AND e2.suite_ok = 1\n            ) THEN 1 ELSE 0 END)\n            * 1.0\n            / COUNT(DISTINCT t.ticket_key),\n            4\n        )\n    END AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-2'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-issues-0-retry-0", "output": "SELECT\n  e.model_name AS model,\n  e.effort_level AS effort,\n  SUM(CASE\n        WHEN e.try_index = 1 AND e.suite_ok = 1 AND e.accepted_patch = 1 THEN 1\n        ELSE 0\n      END) AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-1'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "dev/dev-outcomes-1-retry-0", "output": "SELECT\n    c.backend AS model,\n    c.budget_mode AS effort,\n    COALESCE(SUM(CASE WHEN v.tests_passed = 1 AND c.pass_number = 1 THEN 1 ELSE 0 END), 0) AS requested_value\nFROM calls c\nLEFT JOIN verdicts v ON v.call_key = c.call_key\nWHERE c.repo_name = 'quartz-2'\nGROUP BY c.backend, c.budget_mode\nORDER BY c.backend, c.budget_mode;\n"}
+{"id": "dev/dev-issues-0-review-0", "output": "SELECT\n  e.model_name AS model,\n  e.effort_level AS effort,\n  COUNT(DISTINCT CASE WHEN e.suite_ok = 1 THEN t.ticket_key END) AS requested_value\nFROM tickets t\nJOIN events e ON e.ticket_key = t.ticket_key\nWHERE t.codebase = 'quartz-1'\nGROUP BY e.model_name, e.effort_level\nORDER BY e.model_name, e.effort_level;"}
+{"id": "field/consistency-0", "output": "SELECT agent, SUM(CASE WHEN wins > 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction FROM history GROUP BY agent;"}
+{"id": "field/consistency-1", "output": "SELECT agent, SUM(CASE WHEN wins = trials THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction FROM history GROUP BY agent;"}
+{"id": "field/weight-0", "output": "SELECT agent, SUM(wins)*1.0/SUM(trials) AS fraction FROM history GROUP BY agent;"}
+{"id": "field/weight-1", "output": "SELECT agent, AVG(CAST(wins AS REAL)/trials) AS success_rate FROM history GROUP BY agent;"}
+{"id": "field/threshold-0", "output": "SELECT agent, SUM(CASE WHEN CAST(wins AS REAL)/trials > 0.5 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction FROM history GROUP BY agent;"}
+{"id": "field/threshold-1", "output": "SELECT agent, SUM(CASE WHEN CAST(wins AS REAL)/trials >= 0.5 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction FROM history GROUP BY agent;"}
+{"id": "field/repeat-0", "output": "SELECT agent, AVG(1 - (1 - wins*1.0/trials) * (1 - (wins - 1)*1.0/(trials - 1))) AS avg_probability FROM history GROUP BY agent"}
+{"id": "field/repeat-1", "output": "SELECT agent, AVG(1.0 * wins * (wins - 1) / (trials * (trials - 1))) AS avg_probability FROM history GROUP BY agent"}
+{"id": "field/mixed-0", "output": "SELECT agent, AVG(2.0 * wins * (trials - wins) / (trials * (trials - 1))) AS avg_probability FROM history GROUP BY agent"}
+{"id": "field/mixed-1", "output": "SELECT agent, AVG(1 - 1.0*wins* (wins-1) / (trials*(trials-1)) - 1.0*(trials-wins)*(trials-wins-1) / (trials*(trials-1))) AS avg_prob_same FROM history GROUP BY agent"}
+{"id": "field/failures-0", "output": "SELECT agent, SUM(trials - wins) AS failed_trials FROM history GROUP BY agent;\n"}
+{"id": "field/failures-1", "output": "SELECT agent, SUM(trials - wins) FROM history WHERE problem NOT IN (SELECT problem FROM history WHERE wins > 0) GROUP BY agent"}
+{"id": "arc-Mercury_7092138", "output": "A"}
+{"id": "arc-Mercury_7213080", "output": "D"}
+{"id": "arc-Mercury_182683", "output": "B"}
+{"id": "arc-NYSEDREGENTS_2014_8_5", "output": "2"}
+{"id": "arc-NYSEDREGENTS_2014_8_25", "output": "2"}
+{"id": "arc-Mercury_417570", "output": "C"}
+{"id": "arc-Mercury_7057540", "output": "D"}
+{"id": "arc-Mercury_SC_416126", "output": "A"}
+{"id": "arc-Mercury_7205450", "output": "D"}
+{"id": "arc-MCAS_2002_8_19", "output": "D"}
+{"id": "arc-AKDE&ED_2012_8_53", "output": "C"}
+{"id": "arc-OHAT_2008_5_13", "output": "D"}
+{"id": "arc-Mercury_SC_400370", "output": "A"}
+{"id": "arc-Mercury_412415", "output": "B"}
+{"id": "arc-Mercury_7172218", "output": "C"}
+{"id": "arc-Mercury_7123480", "output": "B"}
+{"id": "arc-Mercury_7212713", "output": "B"}
+{"id": "arc-Mercury_SC_413138", "output": "B"}
+{"id": "arc-Mercury_7203508", "output": "B"}
+{"id": "arc-Mercury_7099015", "output": "B"}
+{"id": "arc-Mercury_7012968", "output": "D"}
+{"id": "arc-MCAS_2009_8_18", "output": "D"}
+{"id": "arc-Mercury_7098193", "output": "A"}
+{"id": "arc-NYSEDREGENTS_2014_4_21", "output": "D"}
+{"id": "arc-Mercury_175648", "output": "B"}
+{"id": "arc-Mercury_7205380", "output": "A"}
+{"id": "arc-NYSEDREGENTS_2014_8_7", "output": "1"}
+{"id": "arc-Mercury_SC_400054", "output": "B"}
+{"id": "arc-TIMSS_1995_8_I11", "output": "C"}
+{"id": "arc-Mercury_178728", "output": "D"}
+{"id": "arc-Mercury_7112735", "output": "C"}
+{"id": "arc-VASoL_2011_5_14", "output": "A"}

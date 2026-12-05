@@ -31,3 +31,30 @@ for seed in 41 42 43; do
   modal run --detach competition/metric_twins/effort/audit/policy_sql/modal_run.py::compare --seed "$seed"
 done
 ```
+
+## Try the helper without a model
+
+Supply the table name followed by the agent, ticket, unique run ID, binary win and token columns. Use simple distinct unquoted identifiers. The translator prints SQL. It does not execute it or guarantee semantic correctness. Inspect generated queries and use an isolated read-only executor. The helper assumes complete matched histories with two agents and at least two trials per ticket and agent.
+
+```bash
+m=competition.metric_twins.effort.audit.policy_sql
+echo 'SELECT cost1 + (1-ok1)*cost2 FROM switch_draws' | python -m "$m.compile" logs bot ticket run_id won tokens
+```
+
+## Score or reproduce
+
+Use the [pinned historical file](../../decisions/CONTEXT.md). Replay needs Python 3.12 on macOS or Linux with libseccomp. The archive contains SQL prompts, all predictions, references in code, training configs, trainer states and weight hashes. ARC question text is omitted. Its prompt digest is checked at preparation and collection.
+
+```bash
+d=competition/metric_twins/effort/audit/policy_sql
+m=competition.metric_twins.effort.audit.policy_sql
+python -m "$m.score" "$d/results" /tmp/metr-runs.jsonl > /tmp/policy-report.json
+cmp /tmp/policy-report.json "$d/results/report.json"
+```
+
+For fresh inference in the pinned Halo image use a single H200 and choose either interface. Supply a new output path. To grade another analyst on CPU, replace the model and save arguments with `--predictions /tmp/answers.jsonl`. Use the 128 ordered id and output entries corresponding to `design.prompts(interface)`.
+
+```bash
+python -m "$m.benchmark" projection /tmp/metr-runs.jsonl --base --save /tmp/base-projection.jsonl
+python -m "$m.benchmark" projection /tmp/metr-runs.jsonl --adapter /path/to/projection-adapter --save /tmp/trained-projection.jsonl
+```

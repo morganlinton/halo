@@ -1,0 +1,7 @@
+agent,task,attempt,passed,tokens
+Finch,parser,1,0,100
+Finch,parser,2,0,100
+Finch,cache,1,1,100
+Finch,cache,2,1,100
+Finch,cache,3,0,100
+Finch,cache,4,0,100

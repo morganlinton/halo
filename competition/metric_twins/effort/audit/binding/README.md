@@ -31,3 +31,25 @@ python -m "$m.score" "$d/results" /tmp/metr-runs.jsonl > /tmp/binding.json
 cmp /tmp/binding.json "$d/results/report.json"
 python -m "$m.demo" "$d/results" /tmp/binding.html
 ```
+
+## Results
+
+Changing temporary names during practice gave Glimmer one extra pair, one fewer and two extra across the three runs. This clears the directional rule. The absolute scores are poor. Varied solved 1, 0 and 2 of 16 pairs. Original Glimmer solved 2. Direct 41 silently changed three answers when only stale data changed. That caused 14 errors. No Varied run did this, but neither did the other two Direct runs. An answer that was wrong to begin with cannot count as a switch.
+
+Direct used 104,248 training tokens, Varied 104,250 and Bound 107,172. On the reused historical questions Varied tied Direct once and improved twice. Bound often returned unusable answers. We had already seen errors on those historical questions when we designed this test. Treat that comparison as diagnostic.
+
+| Analyst | Robust /16 | Clear | Coded | Stale | Swapped | Single /128 | Affected /64 | Switches | Initially correct /1280 | Unusable /3840 | Dev /16 | ARC /32 | METR correct /2280 | METR unusable |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| base | 2 | 3 | 3 | 2 | 3 | 35 | 0 | 0 | 400 | 242 | 4 | 32 | 1710 | 0 |
+| selected | 2 | 2 | 2 | 2 | 2 | 17 | 0 | 0 | 238 | 1165 | 14 | 32 | 190 | 760 |
+| direct-41 | 0 | 1 | 1 | 1 | 0 | 13 | 3 | 14 | 205 | 627 | 15 | 31 | 2090 | 190 |
+| varied-41 | 1 | 1 | 3 | 4 | 2 | 32 | 0 | 0 | 392 | 32 | 16 | 32 | 2090 | 0 |
+| bound-41 | 2 | 3 | 5 | 4 | 4 | 38 | 0 | 0 | 491 | 10 | 13 | 32 | 0 | 2280 |
+| direct-42 | 1 | 2 | 1 | 5 | 4 | 31 | 0 | 0 | 462 | 248 | 12 | 32 | 570 | 1710 |
+| varied-42 | 0 | 0 | 2 | 2 | 2 | 25 | 0 | 0 | 356 | 208 | 12 | 32 | 1710 | 380 |
+| bound-42 | 1 | 2 | 2 | 2 | 1 | 20 | 0 | 0 | 307 | 694 | 16 | 32 | 190 | 2090 |
+| direct-43 | 0 | 3 | 2 | 0 | 1 | 24 | 0 | 0 | 258 | 418 | 7 | 32 | 950 | 1140 |
+| varied-43 | 2 | 4 | 3 | 3 | 2 | 32 | 0 | 0 | 362 | 98 | 14 | 32 | 1520 | 570 |
+| bound-43 | 0 | 0 | 0 | 0 | 0 | 11 | 0 | 0 | 199 | 200 | 10 | 32 | 190 | 2090 |
+
+Clear, Coded, Stale and Swapped count pairs within one layout. Affected counts questions that silently changed. Switches counts individual executions. Initially correct counts opportunities for a switch. Unusable covers all layouts. Historical executions reuse twelve questions.

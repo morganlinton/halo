@@ -137,3 +137,11 @@ python -m "$m.perfect" "$d/results" /tmp/metr-runs.jsonl /tmp/perfect.html
 ```
 
 The demo selects the first wrong uncapped decision for Nested 43. We chose that model after seeing its perfect original decision score. The renderer checks the displayed correction against the reference on all 120 cohort versions.
+
+## Check your own logs
+
+The [offline CSV calculator](CSV.md) compares equal task weights with the mistake in the perfect-score example. It computes the two expectations directly from win counts and bills. It uses no model. The following command checks both numbers against the reference and the saved Nested 43 query on all 120 decisions under both sampling rules. Add `--export-demo /tmp` to write the two inputs for comparison 10A, then pass each CSV to the calculator with `--budget 250000`.
+
+```bash
+python -m competition.metric_twins.effort.audit.retry_lab.verify_csv /tmp/metr-runs.jsonl
+```

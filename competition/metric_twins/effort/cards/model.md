@@ -34,3 +34,5 @@ The command verifies the two adapter hashes and scores original and trained Glim
 ## Transfer limits
 
 A separate AI-authored routing quiz asks for single numbers. With two worked examples, original Glimmer solved 9 of 10 pairs and this adapter solved 5. The adapter sometimes counts distinct tickets when the user asks for calls. Test against a prompted baseline on the intended schema before relying on these queries. A fresh retraining run matched the original held-out score of 14 of 24 with six different SQL strings.
+
+On a harder aggregation quiz the selected adapter solved none of 32 complete pairs. Original Glimmer solved three. On twelve ranking questions run over 190 overlapping METR comparisons, the selected adapter returned both numbers correctly 190 times out of 2,280. Original Glimmer did so 1,710 times. Allowing rounding to four decimal places after inspecting errors raised the adapter count to 1,140. These executions share queries and records. The later retry and policy demonstrations use separate experimental adapters. This download contains only the original selection.
