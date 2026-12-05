@@ -69,6 +69,10 @@ def run(folder):
         or load(folder / "prompts.jsonl") != prompts()
     ):
         raise ValueError("Weights or prompts differ")
+    return evaluate_outputs({model: load(folder / (model + ".jsonl")) for model in ("base", "selected")})
+
+
+def evaluate_outputs(predictions):
     with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor(max_workers=4) as pool:
         paths, gold, best, chosen = build(Path(tmp))
         jobs = {}
@@ -85,7 +89,7 @@ def run(folder):
 
         runs = {}
         for model in ("base", "selected"):
-            rows = load(folder / (model + ".jsonl"))
+            rows = predictions[model]
             if [r["id"] for r in rows] != [r["id"] for r in prompts()]:
                 raise ValueError(model)
             keys = {}

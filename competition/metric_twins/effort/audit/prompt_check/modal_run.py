@@ -31,13 +31,15 @@ if modal.is_local():
     serialized=True,
     include_source=False,
 )
-def compare():
+def compare(study: str = "prompt"):
+    if study not in ("prompt", "switch"):
+        raise ValueError(study)
     root = Path("/tmp/source")
     root.mkdir()
     with tarfile.open("/input/source.tar.gz") as archive:
         archive.extractall(root, filter="data")
     parent = Path("/results")
-    out = parent / "prompt-check-v1"
+    out = parent / ("prompt-check-v1" if study == "prompt" else "switch-check-v1")
     out.mkdir()
     rows = Path("/input/questions.jsonl").read_text().splitlines()
     paths = {
@@ -49,6 +51,8 @@ def compare():
             for arm in ("single", "twin", "shuffled")
         },
     }
+    if study == "switch":
+        del paths["selected"]
     hashes = {}
     for name, p in paths.items():
         if p:
