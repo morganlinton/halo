@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The routing quiz · Morgan Linton</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5ef;color:#153837;font:17px/1.48 system-ui;margin:32px auto;padding:0 20px;max-width:960px}
+h1,h2{font:normal clamp(36px,5vw,60px)/1.05 Georgia}h2{font-size:27px}small{font:600 13px monospace;letter-spacing:.08em}
+.flex{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}label,article{flex:1 1 200px;min-width:0}
+button,select{background:white;border:1px solid #56736b;color:#163633;border-radius:7px;padding:10px;font:inherit;cursor:pointer}select{display:block;width:100%}button{background:#15433d;color:white;margin:5px 0}
+article,section{padding:18px;background:white;border-radius:12px;border:1px solid #cdd9d3}article strong{display:block;font:42px Georgia;margin:12px 0;overflow-wrap:anywhere}
+summary{cursor:pointer;padding:8px 0}pre{font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:7px;text-align:left;border-bottom:1px solid #ccd8cd}.scroll{overflow:auto}.yes{color:#076041}.no{color:#a03310}
+</style><main><small>MORGAN LINTON / HALO COMPETITION</small>
+<h1>What did the routing log actually say?</h1>
+<p>Try 20 newly written questions on four synthetic logs. Change the wording, the log, or the examples in the prompt. Every answer comes from an archived Glimmer query. No live model runs here.</p>
+<div class="flex"><label>Question pair<select id="pair"></select></label><label>Log<select id="log"></select></label><label>Prompt<select id="mode"></select></label><label>Halo adapter<select id="arm"></select></label></div>
+<section><small id="side"></small><h2 id="question"></h2><button id="swap">Ask the twin question</button><details><summary>Read the full model input</summary><pre id="prompt"></pre></details></section>
+<div id="cards" class="flex"></div>
+<button id="reveal" aria-controls="truth" aria-expanded="false">Reveal the answer</button><section id="truth" hidden aria-live="polite"></section>
+<h2>Count it yourself</h2><p>Position counts attempts within a ticket. Green means tests passed. Signed means a reviewer approved the change. The two signals can occur separately. Each call has its own cost in cents.</p>
+<div class="scroll" id="calls"></div><h2>Ticket labels</h2><div id="labels"></div>
+<h2>Every pair on all four logs</h2><p>Each cell requires both questions to work on every log. The selected adapter column follows the menu above. Each model receives the same prompt within a comparison.</p><div class="scroll" id="scores"></div>
+<p>This AI-authored quiz tests transfer to a different schema and single-number answers. Its author had seen results from the original experiment. It contains no independent human questions.</p></main>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id);
+function n(tag,text){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;return el}
+function table(head,rows){const t=n('table'),h=t.createTHead().insertRow();head.forEach(x=>h.append(n('th',x)));let b=t.createTBody();for(let r of rows){let tr=b.insertRow();for(let x of r)tr.insertCell().textContent=x}return t}
+function add(id,v,t){$(id).add(new Option(t,v))}
+const pairs=data.tasks.filter((_,i)=>i%2===0);
+pairs.forEach((t,i)=>add('pair',i,t.pair));
+['Easy agreement','Rerouting','Reversals','No approvals'].forEach((t,i)=>add('log',i,t));
+add('mode','plain','Plain');add('mode','worked','Worked examples');
+for(let a of ['vanilla','paired'])for(let i of [41,42,43])add('arm',a+'-'+i,(a==='paired'?'Twins ':'Ordinary ')+i);
+let side=0,reveal=false;
+function value(r){return r.error||((r.rows.length===1&&r.columns===1)?(r.rows[0][0]??'NULL'):JSON.stringify(r.rows))}
+function ok(t,m,i){let r=t.models[m].actual[i];return !r.error&&r.columns===1&&r.rows.length===1&&r.rows[0][0]===t.answers[i]}
+function draw(){
+ const i=Number($('log').value),t=data.tasks[2*Number($('pair').value)+side],mode=$('mode').value,arm=$('arm').value;
+ $('side').textContent=side?'QUESTION B':'QUESTION A';$('question').textContent=t.question;
+ $('prompt').textContent=(mode==='worked'?data.guide+'\n\n':'')+data.rules+'\n'+data.schema+'\n'+t.question;
+ $('cards').replaceChildren();$('truth').replaceChildren(n('h2','Verified answer · '+(t.answers[i]??'NULL')),n('pre',t.sql));
+ for(let [key,title] of [['base','Original Glimmer'],[arm,$('arm').selectedOptions[0].text]]){
+ const m=mode+'-'+key,r=t.models[m],a=n('article'),d=n('details');d.append(n('summary','Inspect SQL'),n('pre',r.sql));a.append(n('small',title.toUpperCase()),n('strong',value(r.actual[i])),d);$('cards').append(a);
+ let p=n('p',title+' · '+(ok(t,m,i)?'Correct here':'Wrong here')+' · '+t.answers.filter((_,j)=>ok(t,m,j)).length+'/4 logs correct');p.className=ok(t,m,i)?'yes':'no';$('truth').append(p)}
+ $('truth').hidden=!reveal;$('reveal').ariaExpanded=String(reveal);$('reveal').textContent=reveal?'Hide the answer':'Reveal the answer';
+ $('calls').replaceChildren(table(['Ticket','Position','Asked','Served','Depth','Green','Signed','Cents'],data.logs[i].calls));$('labels').replaceChildren(table(['Ticket','Tag'],data.logs[i].labels));
+ const keys=['plain-base','plain-'+arm,'worked-base','worked-'+arm];
+ const rows=pairs.map((q,k)=>[q.pair,...keys.map(m=>data.tasks.slice(2*k,2*k+2).every(t=>t.answers.every((_,j)=>ok(t,m,j)))?'Pass':'Miss')]);
+ rows.push(['Total',...keys.map((_,j)=>rows.filter(r=>r[j+1]==='Pass').length+'/10')]);
+ $('scores').replaceChildren(table(['Pair','Plain original','Plain adapter','Worked original','Worked adapter'],rows))
+}
+for(let id of ['pair','log','arm','mode'])$(id).onchange=()=>{if(id==='pair')side=0;reveal=false;draw()};
+$('swap').onclick=()=>{side=1-side;reveal=false;draw()};$('reveal').onclick=()=>{reveal=!reveal;draw()};draw();
+</script></html>

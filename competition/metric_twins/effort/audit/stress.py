@@ -9,11 +9,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from ...evaluate import equivalent, execute, reference, unwrap
-from ..grade import rows
+from ..grade import load, rows
 from ..reserved import prepare
 from ..workflows import TOPICS, oracle, write_db
 from .decision import classify
-from .report import HELD, answers
+from .report import HELD
 
 
 def simulate(repo, index):
@@ -64,7 +64,7 @@ def run(extra):
                     "repeat-fresh-answers",
                 )
             )
-        models = {p.stem: answers(tasks, p) for p in paths}
+        models = {p.stem: load(root / "original", p, "test")[1] for p in paths}
         counts = {m: Counter() for m in models}
         decisions = {m: Counter() for m in models}
         solved = {m: defaultdict(list) for m in models}

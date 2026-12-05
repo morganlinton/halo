@@ -33,3 +33,5 @@ python -m "$m.evaluate" /tmp/trained --prompt worked --adapter /path/to/checkpoi
 ```
 
 The [full experiment](run.py) also needs all six exact historical adapters in directories named by method and seed. Only the selected adapter is planned for standalone distribution. Use the archived outputs for the other five comparisons. The [training loop](../compare.sh) can produce new replicates whose weights may differ.
+
+The complete CPU check runs with `bash competition/metric_twins/effort/audit/replay.sh /tmp/checked` on a fresh path. Build the second interactive page with `python -m competition.metric_twins.effort.audit.explore competition/metric_twins/effort/audit/results /tmp/routing.html`. Both pages work offline. The question collection form stores nothing until the author requests a local download.

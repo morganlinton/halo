@@ -5,11 +5,10 @@ import hashlib
 import json
 import sys
 import tempfile
-from collections import Counter
 from pathlib import Path
 
 from ...evaluate import score
-from ..grade import grade, rows
+from ..grade import grade, load, rows
 from ..reserved import prepare
 from .quiz import build
 
@@ -88,16 +87,9 @@ def compare(folder):
         group = result["original"] = {name: summarize(tasks, grade(old, p, "test")) for name, p in paths.items()}
         result["original_stability"] = stability(group)
         result["base_identical"] = paths["base"].read_bytes() == paths["repeat-base"].read_bytes()
-        result["fresh_changes"] = dict(
-            Counter(
-                (a == b)
-                for a, b in zip(
-                    answers(tasks, paths["vanilla-41"]).values(),
-                    answers(tasks, paths["repeat-fresh"]).values(),
-                    strict=True,
-                )
-            )
-        )
+        saved = load(old, paths["vanilla-41"], "test")[1]
+        fresh = load(old, paths["repeat-fresh"], "test")[1]
+        result["changed_sql_ids"] = [key for key in saved if saved[key] != fresh[key]]
     return result
 
 
