@@ -36,3 +36,24 @@ def test_scores(order):
     assert len(result["complete"]) == 23
     with pytest.raises(ValueError):
         grade(tasks, rows + rows[:1], order, "direct")
+
+
+def test_receipts_require_target_branch_and_current_content():
+    from .git_check import check  # noqa: PLC0415
+
+    head = "a" * 40
+    refs = head + "\trefs/heads/preview"
+    assert check(head, "main", refs, "v1", "v2", "") == {"branch": "U", "content": "F", "clean": "P"}
+    assert check(head, "preview", refs, "v2", "v2", None) == {"branch": "P", "content": "P", "clean": "U"}
+    with pytest.raises(ValueError):
+        check(head, "preview", refs + "\n" + refs, "v2", "v2", "")
+
+
+def test_disposable_delivery():
+    from .delivery import PROJECTS, VARIANTS, case  # noqa: PLC0415
+    from .git_check import transcript  # noqa: PLC0415
+
+    expected = ["PPP", "PFP", "PPF", "FPP", "PUP", "PFF"]
+    for variant, marks in zip(VARIANTS, expected, strict=True):
+        row = case(PROJECTS[0], variant, [0, 1, 2])
+        assert transcript(row["text"]) == row["marks"] == marks

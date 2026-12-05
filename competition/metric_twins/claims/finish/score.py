@@ -59,8 +59,7 @@ def grade(tasks, replies, order, mode):
     return {**stats, "complete": complete, "groups": len(groups), "errors": errors}
 
 
-def report(folder):
-    tasks = quiz()
+def compare(folder, tasks, slices):
     out = {}
     for order, name, mode in [
         ("decision", "base", "direct"),
@@ -72,8 +71,7 @@ def report(folder):
     ]:
         replies = [r for r in read(folder / order / (name + ".jsonl")) if r["id"].startswith(mode + "/")]
         scores = {"all": grade(tasks, replies, order, mode)}
-        for kind in ("handoffs", "packages"):
-            subset = [t for t in tasks if (t["kind"] == "handoff") == (kind == "handoffs")]
+        for kind, subset in slices.items():
             ids = {mode + "/" + t["id"] for t in subset}
             scores[kind] = grade(subset, [r for r in replies if r["id"] in ids], order, mode)
         out[order + "_" + name + "_" + mode] = scores
@@ -95,6 +93,15 @@ def report(folder):
         "comparisons": comparisons,
         "promising": all(comparisons[k]["passes"] for k in ("decision_trained_direct", "evidence_base_direct")),
     }
+
+
+def report(folder):
+    tasks = quiz()
+    return compare(
+        folder,
+        tasks,
+        {k: [t for t in tasks if (t["kind"] == "handoff") == (k == "handoffs")] for k in ("handoffs", "packages")},
+    )
 
 
 if __name__ == "__main__":

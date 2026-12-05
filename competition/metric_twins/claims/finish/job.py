@@ -1,6 +1,7 @@
 """One private matched training and evaluation run."""
 
 import hashlib
+import os
 import shutil
 import subprocess
 import tarfile
@@ -19,7 +20,7 @@ app = modal.App("halo-finish-claims")
     cpu=(2, 4),
     memory=(32768, 81920),
     volumes={"/results": volume},
-    timeout=4500,
+    timeout=int(os.environ.get("FINISH_TIMEOUT", "4500")),
     startup_timeout=180,
     retries=0,
     max_containers=1,
@@ -27,8 +28,8 @@ app = modal.App("halo-finish-claims")
     serialized=True,
     include_source=False,
 )
-def run(tag: str):
-    if not tag.isalnum():
+def run(tag: str, adapters: str = ""):
+    if not tag.isalnum() or (adapters and not adapters.isalnum()):
         raise ValueError(tag)
     root = Path("/tmp/source")
     root.mkdir()
@@ -54,6 +55,14 @@ def run(tag: str):
         dest = out / order
         dest.mkdir()
         data = root / "input" / order
+        if adapters:
+            saved = Path("/results") / adapters / order
+            with (saved / "adapter_model.safetensors").open("rb") as f:
+                if hashlib.file_digest(f, "sha256").hexdigest() != (saved / "weights.txt").read_text().strip():
+                    raise ValueError("Adapter digest mismatch")
+            predict(order, "trained", saved)
+            predict(order, "base")
+            continue
         call("-m", prefix + "claims.validate", data / "vanilla.jsonl", dest / "training.json")
         trained = Path("/tmp") / order
         call("-m", prefix + "muse.train", "vanilla", "41", data, trained)
