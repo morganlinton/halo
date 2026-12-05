@@ -1,5 +1,7 @@
 # Did the coding agent verify its claim?
 
+The current private candidate checks [the whole request](finish/README.md). The narrower claim experiments below preceded that choice.
+
 A release engineer needs to distinguish three cases. The checks passed, a check failed, or the evidence is incomplete. Flagging every handoff is useless. A missing test does not establish that a fix is broken. Even a verified claim about named tests cannot prove that software is bug free or that the agent was dishonest.
 
 ## Decision

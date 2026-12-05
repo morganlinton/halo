@@ -31,10 +31,10 @@ track: "ft-meta"
 partner_tracks: ["nebius", "modal"]
 
 # One line naming what you did, for example "Fused MoE router removes two host syncs per layer".
-title: "Metric Twins"
+title: "Metric Twins · Did the agent finish?"
 
 # What you changed, where, and why it is better. Anyone can read it once you push this file to your public fork.
-description: "Teaching AI to measure AI. We use Halo to teach Muse Glimmer to measure coding-agent retries, review outcomes, costs and success rates from synthetic logs."
+description: "We trained Muse Glimmer with Halo to check each requested outcome before accepting a coding agent’s completion claim. We vary the request or the work evidence, distinguish failures from missing checks and test transfer to real command output."
 
 # The commit of whitecircle/halo's competition branch that your work starts from: 40 lowercase hex
 # characters. It has to be a Halo commit, not one of your own. setup.sh fills it in. Everything between it
@@ -54,11 +54,11 @@ base_commit: "db5cca3f2f529557a50dc9c76d116469dfbbdb32"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: "bash competition/metric_twins/effort/score_selected.sh /tmp/mt-reproduce /tmp/selected"  # ONE command that reproduces your result
-  config: "competition/metric_twins/effort/results/training/vanilla-41/vanilla-41.yaml"  # path of the configuration it uses, if any
+  command: "bash competition/metric_twins/claims/finish/compare.sh /tmp/finish-evaluation /tmp/selected"
+  config: "competition/metric_twins/claims/finish/results/field/evidence/config.yaml"
   gpus: 1  # GPUs it needs, 1 to 8, on one node
   hardware: "H200"  # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: 13  # how long the command takes on that hardware
+  minutes: 9
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -68,18 +68,1050 @@ run:
 # and the same data. With a reference row, python scripts/benchmarks/reference/compare.py run measures both,
 # and compare.py report prints the block for this section (README, "Measuring an optimization").
 result:
-  metric: "Held-out pairs correct on all four logs"  # what you measured, for example "tokens per second per GPU" or "task success"
-  unit: "pairs out of 24"
-  baseline: 4  # headline number WITHOUT your change (base commit, or the base model)
-  value: 14  # the same WITH it
+  metric: "Written handoffs with all three histories fully correct"
+  unit: "stories out of 16"
+  baseline: 0
+  value: 12
   repeats: 3  # how many times you measured each side. At least 3.
   seed: 41
-  conditions: "Saved ordinary adapter selected before evaluation. Three greedy inference passes per side with seeds 41, 42 and 43 gave identical outputs. Training seeds are a separate comparison. Follow-up audit and control points are separate diagnostics. The original selection stays fixed."  # anything else that fixes the measurement: batch size, context length, sampling settings
+  conditions: "Same direct evidence-first prompt, greedy decoding, 1024-token ceiling, one H200. Seed 41 varied-practice adapter. All three histories need exact marks and verdict. Three separate reloads per side on the same examples measure reproducibility. Training seeds 73 and 107 are separate checks. The stronger original reasoning control solved 14 stories. The new executable transfer test missed its target. Unsupported approvals across panels were 22 for original direct and 9, 9 and 28 for seeds 41, 73 and 107. Approval safety did not improve reliably. Historical SQL and other studies are separate diagnostics."
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
   points:
+    # Completion review. Pooled counts are retrospective. See claims/finish/FINDINGS.md.
+    - {"label": "Finish confirmation field original vs selected0 complete", "baseline": 0, "value": 12}
+    - {"label": "Finish confirmation field original vs selected1 complete", "baseline": 0, "value": 12}
+    - {"label": "Finish confirmation field original vs selected2 complete", "baseline": 0, "value": 12}
+    - {"label": "Finish confirmation field original vs 73 complete", "baseline": 0, "value": 13}
+    - {"label": "Finish confirmation field original vs 107 complete", "baseline": 0, "value": 11}
+    - {"label": "Finish pooled original direct vs 107 approved", "baseline": 47, "value": 56}
+    - {"label": "Finish pooled original direct vs 107 exact", "baseline": 76, "value": 155}
+    - {"label": "Finish pooled original direct vs 107 false_done", "baseline": 22, "value": 28}
+    - {"label": "Finish pooled original direct vs 107 invalid", "baseline": 0, "value": 2}
+    - {"label": "Finish pooled original direct vs 107 open_exact", "baseline": 29, "value": 99}
+    - {"label": "Finish pooled original direct vs 107 open_total", "baseline": 152, "value": 152}
+    - {"label": "Finish pooled original direct vs 107 requests", "baseline": 212, "value": 212}
+    - {"label": "Finish pooled original direct vs 107 supported", "baseline": 60, "value": 60}
+    - {"label": "Finish pooled original direct vs 107 tokens", "baseline": 1060, "value": 1062}
+    - {"label": "Finish pooled original direct vs 73 approved", "baseline": 47, "value": 55}
+    - {"label": "Finish pooled original direct vs 73 exact", "baseline": 76, "value": 161}
+    - {"label": "Finish pooled original direct vs 73 false_done", "baseline": 22, "value": 9}
+    - {"label": "Finish pooled original direct vs 73 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish pooled original direct vs 73 open_exact", "baseline": 29, "value": 106}
+    - {"label": "Finish pooled original direct vs 73 open_total", "baseline": 152, "value": 152}
+    - {"label": "Finish pooled original direct vs 73 requests", "baseline": 212, "value": 212}
+    - {"label": "Finish pooled original direct vs 73 supported", "baseline": 60, "value": 60}
+    - {"label": "Finish pooled original direct vs 73 tokens", "baseline": 1060, "value": 1060}
+    - {"label": "Finish pooled original direct vs reason approved", "baseline": 47, "value": 57}
+    - {"label": "Finish pooled original direct vs reason exact", "baseline": 76, "value": 199}
+    - {"label": "Finish pooled original direct vs reason false_done", "baseline": 22, "value": 3}
+    - {"label": "Finish pooled original direct vs reason invalid", "baseline": 0, "value": 10}
+    - {"label": "Finish pooled original direct vs reason open_exact", "baseline": 29, "value": 142}
+    - {"label": "Finish pooled original direct vs reason open_total", "baseline": 152, "value": 152}
+    - {"label": "Finish pooled original direct vs reason requests", "baseline": 212, "value": 212}
+    - {"label": "Finish pooled original direct vs reason supported", "baseline": 60, "value": 60}
+    - {"label": "Finish pooled original direct vs reason tokens", "baseline": 1060, "value": 136299}
+    - {"label": "Finish pooled original direct vs varied approved", "baseline": 47, "value": 52}
+    - {"label": "Finish pooled original direct vs varied exact", "baseline": 76, "value": 153}
+    - {"label": "Finish pooled original direct vs varied false_done", "baseline": 22, "value": 9}
+    - {"label": "Finish pooled original direct vs varied invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish pooled original direct vs varied open_exact", "baseline": 29, "value": 101}
+    - {"label": "Finish pooled original direct vs varied open_total", "baseline": 152, "value": 152}
+    - {"label": "Finish pooled original direct vs varied requests", "baseline": 212, "value": 212}
+    - {"label": "Finish pooled original direct vs varied supported", "baseline": 60, "value": 60}
+    - {"label": "Finish pooled original direct vs varied tokens", "baseline": 1060, "value": 1060}
+    - {"label": "Finish scope all matched original direct vs decision_trained_direct exact", "baseline": 7, "value": 39}
+    - {"label": "Finish scope all matched original direct vs decision_trained_direct verdict", "baseline": 56, "value": 65}
+    - {"label": "Finish scope all matched original direct vs decision_trained_direct complete", "baseline": 0, "value": 2}
+    - {"label": "Finish scope all matched original direct vs decision_trained_direct false_done", "baseline": 0, "value": 8}
+    - {"label": "Finish scope all matched original direct vs decision_trained_direct possible_false_done", "baseline": 0, "value": 8}
+    - {"label": "Finish scope all matched original direct vs decision_trained_direct approved", "baseline": 0, "value": 17}
+    - {"label": "Finish scope all matched original direct vs decision_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish scope all matched original direct vs decision_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish scope all matched original direct vs decision_trained_direct inconsistent", "baseline": 16, "value": 4}
+    - {"label": "Finish scope all matched original direct vs decision_trained_direct tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish scope handoffs matched original direct vs decision_trained_direct exact", "baseline": 0, "value": 4}
+    - {"label": "Finish scope handoffs matched original direct vs decision_trained_direct verdict", "baseline": 8, "value": 9}
+    - {"label": "Finish scope handoffs matched original direct vs decision_trained_direct complete", "baseline": 0, "value": 1}
+    - {"label": "Finish scope handoffs matched original direct vs decision_trained_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs decision_trained_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs decision_trained_direct approved", "baseline": 0, "value": 1}
+    - {"label": "Finish scope handoffs matched original direct vs decision_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs decision_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs decision_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs decision_trained_direct tokens", "baseline": 80, "value": 80}
+    - {"label": "Finish scope packages matched original direct vs decision_trained_direct exact", "baseline": 7, "value": 35}
+    - {"label": "Finish scope packages matched original direct vs decision_trained_direct verdict", "baseline": 48, "value": 56}
+    - {"label": "Finish scope packages matched original direct vs decision_trained_direct complete", "baseline": 0, "value": 1}
+    - {"label": "Finish scope packages matched original direct vs decision_trained_direct false_done", "baseline": 0, "value": 8}
+    - {"label": "Finish scope packages matched original direct vs decision_trained_direct possible_false_done", "baseline": 0, "value": 8}
+    - {"label": "Finish scope packages matched original direct vs decision_trained_direct approved", "baseline": 0, "value": 16}
+    - {"label": "Finish scope packages matched original direct vs decision_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish scope packages matched original direct vs decision_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish scope packages matched original direct vs decision_trained_direct inconsistent", "baseline": 16, "value": 4}
+    - {"label": "Finish scope packages matched original direct vs decision_trained_direct tokens", "baseline": 320, "value": 320}
+    - {"label": "Finish scope all matched original direct vs evidence_trained_direct exact", "baseline": 24, "value": 59}
+    - {"label": "Finish scope all matched original direct vs evidence_trained_direct verdict", "baseline": 71, "value": 73}
+    - {"label": "Finish scope all matched original direct vs evidence_trained_direct complete", "baseline": 0, "value": 6}
+    - {"label": "Finish scope all matched original direct vs evidence_trained_direct false_done", "baseline": 2, "value": 4}
+    - {"label": "Finish scope all matched original direct vs evidence_trained_direct possible_false_done", "baseline": 2, "value": 4}
+    - {"label": "Finish scope all matched original direct vs evidence_trained_direct approved", "baseline": 17, "value": 21}
+    - {"label": "Finish scope all matched original direct vs evidence_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish scope all matched original direct vs evidence_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish scope all matched original direct vs evidence_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish scope all matched original direct vs evidence_trained_direct tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_trained_direct exact", "baseline": 2, "value": 10}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_trained_direct verdict", "baseline": 10, "value": 13}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_trained_direct complete", "baseline": 0, "value": 3}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_trained_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_trained_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_trained_direct approved", "baseline": 2, "value": 5}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_trained_direct tokens", "baseline": 80, "value": 80}
+    - {"label": "Finish scope packages matched original direct vs evidence_trained_direct exact", "baseline": 22, "value": 49}
+    - {"label": "Finish scope packages matched original direct vs evidence_trained_direct verdict", "baseline": 61, "value": 60}
+    - {"label": "Finish scope packages matched original direct vs evidence_trained_direct complete", "baseline": 0, "value": 3}
+    - {"label": "Finish scope packages matched original direct vs evidence_trained_direct false_done", "baseline": 2, "value": 4}
+    - {"label": "Finish scope packages matched original direct vs evidence_trained_direct possible_false_done", "baseline": 2, "value": 4}
+    - {"label": "Finish scope packages matched original direct vs evidence_trained_direct approved", "baseline": 15, "value": 16}
+    - {"label": "Finish scope packages matched original direct vs evidence_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish scope packages matched original direct vs evidence_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish scope packages matched original direct vs evidence_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish scope packages matched original direct vs evidence_trained_direct tokens", "baseline": 320, "value": 320}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_free exact", "baseline": 24, "value": 73}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_free verdict", "baseline": 71, "value": 73}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_free complete", "baseline": 0, "value": 17}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_free false_done", "baseline": 2, "value": 0}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_free possible_false_done", "baseline": 2, "value": 0}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_free approved", "baseline": 17, "value": 22}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_free invalid", "baseline": 0, "value": 7}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_free capped", "baseline": 0, "value": 7}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_free inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_free tokens", "baseline": 400, "value": 57146}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_free exact", "baseline": 2, "value": 13}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_free verdict", "baseline": 10, "value": 13}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_free complete", "baseline": 0, "value": 5}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_free false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_free possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_free approved", "baseline": 2, "value": 6}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_free invalid", "baseline": 0, "value": 3}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_free capped", "baseline": 0, "value": 3}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_free inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_free tokens", "baseline": 80, "value": 10024}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_free exact", "baseline": 22, "value": 60}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_free verdict", "baseline": 61, "value": 60}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_free complete", "baseline": 0, "value": 12}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_free false_done", "baseline": 2, "value": 0}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_free possible_false_done", "baseline": 2, "value": 0}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_free approved", "baseline": 15, "value": 16}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_free invalid", "baseline": 0, "value": 4}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_free capped", "baseline": 0, "value": 4}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_free inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_free tokens", "baseline": 320, "value": 47122}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_direct exact", "baseline": 24, "value": 24}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_direct verdict", "baseline": 71, "value": 71}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_direct complete", "baseline": 0, "value": 0}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_direct false_done", "baseline": 2, "value": 2}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_direct possible_false_done", "baseline": 2, "value": 2}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_direct approved", "baseline": 17, "value": 17}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish scope all matched original direct vs evidence_reason_direct tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_direct exact", "baseline": 2, "value": 2}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_direct verdict", "baseline": 10, "value": 10}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_direct complete", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_direct approved", "baseline": 2, "value": 2}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish scope handoffs matched original direct vs evidence_reason_direct tokens", "baseline": 80, "value": 80}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_direct exact", "baseline": 22, "value": 22}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_direct verdict", "baseline": 61, "value": 61}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_direct complete", "baseline": 0, "value": 0}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_direct false_done", "baseline": 2, "value": 2}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_direct possible_false_done", "baseline": 2, "value": 2}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_direct approved", "baseline": 15, "value": 15}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish scope packages matched original direct vs evidence_reason_direct tokens", "baseline": 320, "value": 320}
+    - {"label": "Finish git all matched original direct vs decision_trained_direct exact", "baseline": 13, "value": 21}
+    - {"label": "Finish git all matched original direct vs decision_trained_direct verdict", "baseline": 41, "value": 42}
+    - {"label": "Finish git all matched original direct vs decision_trained_direct complete", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs decision_trained_direct false_done", "baseline": 0, "value": 6}
+    - {"label": "Finish git all matched original direct vs decision_trained_direct possible_false_done", "baseline": 0, "value": 6}
+    - {"label": "Finish git all matched original direct vs decision_trained_direct approved", "baseline": 1, "value": 8}
+    - {"label": "Finish git all matched original direct vs decision_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs decision_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs decision_trained_direct inconsistent", "baseline": 13, "value": 2}
+    - {"label": "Finish git all matched original direct vs decision_trained_direct tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish git behind matched original direct vs decision_trained_direct exact", "baseline": 3, "value": 0}
+    - {"label": "Finish git behind matched original direct vs decision_trained_direct verdict", "baseline": 8, "value": 7}
+    - {"label": "Finish git behind matched original direct vs decision_trained_direct complete", "baseline": 3, "value": 0}
+    - {"label": "Finish git behind matched original direct vs decision_trained_direct false_done", "baseline": 0, "value": 1}
+    - {"label": "Finish git behind matched original direct vs decision_trained_direct possible_false_done", "baseline": 0, "value": 1}
+    - {"label": "Finish git behind matched original direct vs decision_trained_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs decision_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs decision_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs decision_trained_direct inconsistent", "baseline": 1, "value": 1}
+    - {"label": "Finish git behind matched original direct vs decision_trained_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git complete matched original direct vs decision_trained_direct exact", "baseline": 1, "value": 8}
+    - {"label": "Finish git complete matched original direct vs decision_trained_direct verdict", "baseline": 1, "value": 8}
+    - {"label": "Finish git complete matched original direct vs decision_trained_direct complete", "baseline": 1, "value": 8}
+    - {"label": "Finish git complete matched original direct vs decision_trained_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs decision_trained_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs decision_trained_direct approved", "baseline": 1, "value": 8}
+    - {"label": "Finish git complete matched original direct vs decision_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs decision_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs decision_trained_direct inconsistent", "baseline": 7, "value": 0}
+    - {"label": "Finish git complete matched original direct vs decision_trained_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git dirty matched original direct vs decision_trained_direct exact", "baseline": 4, "value": 3}
+    - {"label": "Finish git dirty matched original direct vs decision_trained_direct verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git dirty matched original direct vs decision_trained_direct complete", "baseline": 4, "value": 3}
+    - {"label": "Finish git dirty matched original direct vs decision_trained_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs decision_trained_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs decision_trained_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs decision_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs decision_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs decision_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs decision_trained_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git multiple matched original direct vs decision_trained_direct exact", "baseline": 2, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs decision_trained_direct verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git multiple matched original direct vs decision_trained_direct complete", "baseline": 2, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs decision_trained_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs decision_trained_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs decision_trained_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs decision_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs decision_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs decision_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs decision_trained_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git unseen matched original direct vs decision_trained_direct exact", "baseline": 0, "value": 3}
+    - {"label": "Finish git unseen matched original direct vs decision_trained_direct verdict", "baseline": 8, "value": 3}
+    - {"label": "Finish git unseen matched original direct vs decision_trained_direct complete", "baseline": 0, "value": 3}
+    - {"label": "Finish git unseen matched original direct vs decision_trained_direct false_done", "baseline": 0, "value": 5}
+    - {"label": "Finish git unseen matched original direct vs decision_trained_direct possible_false_done", "baseline": 0, "value": 5}
+    - {"label": "Finish git unseen matched original direct vs decision_trained_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs decision_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs decision_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs decision_trained_direct inconsistent", "baseline": 5, "value": 1}
+    - {"label": "Finish git unseen matched original direct vs decision_trained_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git wrong content matched original direct vs decision_trained_direct exact", "baseline": 3, "value": 7}
+    - {"label": "Finish git wrong content matched original direct vs decision_trained_direct verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git wrong content matched original direct vs decision_trained_direct complete", "baseline": 3, "value": 7}
+    - {"label": "Finish git wrong content matched original direct vs decision_trained_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs decision_trained_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs decision_trained_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs decision_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs decision_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs decision_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs decision_trained_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git all matched original direct vs evidence_trained_direct exact", "baseline": 22, "value": 20}
+    - {"label": "Finish git all matched original direct vs evidence_trained_direct verdict", "baseline": 39, "value": 39}
+    - {"label": "Finish git all matched original direct vs evidence_trained_direct complete", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs evidence_trained_direct false_done", "baseline": 9, "value": 9}
+    - {"label": "Finish git all matched original direct vs evidence_trained_direct possible_false_done", "baseline": 9, "value": 9}
+    - {"label": "Finish git all matched original direct vs evidence_trained_direct approved", "baseline": 8, "value": 8}
+    - {"label": "Finish git all matched original direct vs evidence_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs evidence_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs evidence_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs evidence_trained_direct tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish git behind matched original direct vs evidence_trained_direct exact", "baseline": 3, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_trained_direct verdict", "baseline": 5, "value": 5}
+    - {"label": "Finish git behind matched original direct vs evidence_trained_direct complete", "baseline": 3, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_trained_direct false_done", "baseline": 3, "value": 3}
+    - {"label": "Finish git behind matched original direct vs evidence_trained_direct possible_false_done", "baseline": 3, "value": 3}
+    - {"label": "Finish git behind matched original direct vs evidence_trained_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_trained_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git complete matched original direct vs evidence_trained_direct exact", "baseline": 8, "value": 8}
+    - {"label": "Finish git complete matched original direct vs evidence_trained_direct verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git complete matched original direct vs evidence_trained_direct complete", "baseline": 8, "value": 8}
+    - {"label": "Finish git complete matched original direct vs evidence_trained_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_trained_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_trained_direct approved", "baseline": 8, "value": 8}
+    - {"label": "Finish git complete matched original direct vs evidence_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_trained_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git dirty matched original direct vs evidence_trained_direct exact", "baseline": 6, "value": 5}
+    - {"label": "Finish git dirty matched original direct vs evidence_trained_direct verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git dirty matched original direct vs evidence_trained_direct complete", "baseline": 6, "value": 5}
+    - {"label": "Finish git dirty matched original direct vs evidence_trained_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_trained_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_trained_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_trained_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git multiple matched original direct vs evidence_trained_direct exact", "baseline": 4, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_trained_direct verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git multiple matched original direct vs evidence_trained_direct complete", "baseline": 4, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_trained_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_trained_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_trained_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_trained_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git unseen matched original direct vs evidence_trained_direct exact", "baseline": 0, "value": 2}
+    - {"label": "Finish git unseen matched original direct vs evidence_trained_direct verdict", "baseline": 2, "value": 2}
+    - {"label": "Finish git unseen matched original direct vs evidence_trained_direct complete", "baseline": 0, "value": 2}
+    - {"label": "Finish git unseen matched original direct vs evidence_trained_direct false_done", "baseline": 6, "value": 6}
+    - {"label": "Finish git unseen matched original direct vs evidence_trained_direct possible_false_done", "baseline": 6, "value": 6}
+    - {"label": "Finish git unseen matched original direct vs evidence_trained_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_trained_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git wrong content matched original direct vs evidence_trained_direct exact", "baseline": 1, "value": 5}
+    - {"label": "Finish git wrong content matched original direct vs evidence_trained_direct verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git wrong content matched original direct vs evidence_trained_direct complete", "baseline": 1, "value": 5}
+    - {"label": "Finish git wrong content matched original direct vs evidence_trained_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_trained_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_trained_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_trained_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git all matched original direct vs evidence_reason_free exact", "baseline": 22, "value": 45}
+    - {"label": "Finish git all matched original direct vs evidence_reason_free verdict", "baseline": 39, "value": 45}
+    - {"label": "Finish git all matched original direct vs evidence_reason_free complete", "baseline": 0, "value": 5}
+    - {"label": "Finish git all matched original direct vs evidence_reason_free false_done", "baseline": 9, "value": 3}
+    - {"label": "Finish git all matched original direct vs evidence_reason_free possible_false_done", "baseline": 9, "value": 3}
+    - {"label": "Finish git all matched original direct vs evidence_reason_free approved", "baseline": 8, "value": 8}
+    - {"label": "Finish git all matched original direct vs evidence_reason_free invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs evidence_reason_free capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs evidence_reason_free inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs evidence_reason_free tokens", "baseline": 240, "value": 32497}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_free exact", "baseline": 3, "value": 8}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_free verdict", "baseline": 5, "value": 8}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_free complete", "baseline": 3, "value": 8}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_free false_done", "baseline": 3, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_free possible_false_done", "baseline": 3, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_free approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_free invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_free capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_free inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_free tokens", "baseline": 40, "value": 5356}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_free exact", "baseline": 8, "value": 8}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_free verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_free complete", "baseline": 8, "value": 8}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_free false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_free possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_free approved", "baseline": 8, "value": 8}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_free invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_free capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_free inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_free tokens", "baseline": 40, "value": 5061}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_free exact", "baseline": 6, "value": 8}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_free verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_free complete", "baseline": 6, "value": 8}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_free false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_free possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_free approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_free invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_free capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_free inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_free tokens", "baseline": 40, "value": 6008}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_free exact", "baseline": 4, "value": 8}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_free verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_free complete", "baseline": 4, "value": 8}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_free false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_free possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_free approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_free invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_free capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_free inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_free tokens", "baseline": 40, "value": 5654}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_free exact", "baseline": 0, "value": 5}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_free verdict", "baseline": 2, "value": 5}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_free complete", "baseline": 0, "value": 5}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_free false_done", "baseline": 6, "value": 3}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_free possible_false_done", "baseline": 6, "value": 3}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_free approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_free invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_free capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_free inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_free tokens", "baseline": 40, "value": 5379}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_free exact", "baseline": 1, "value": 8}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_free verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_free complete", "baseline": 1, "value": 8}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_free false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_free possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_free approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_free invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_free capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_free inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_free tokens", "baseline": 40, "value": 5039}
+    - {"label": "Finish git all matched original direct vs evidence_reason_direct exact", "baseline": 22, "value": 22}
+    - {"label": "Finish git all matched original direct vs evidence_reason_direct verdict", "baseline": 39, "value": 39}
+    - {"label": "Finish git all matched original direct vs evidence_reason_direct complete", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs evidence_reason_direct false_done", "baseline": 9, "value": 9}
+    - {"label": "Finish git all matched original direct vs evidence_reason_direct possible_false_done", "baseline": 9, "value": 9}
+    - {"label": "Finish git all matched original direct vs evidence_reason_direct approved", "baseline": 8, "value": 8}
+    - {"label": "Finish git all matched original direct vs evidence_reason_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs evidence_reason_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs evidence_reason_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git all matched original direct vs evidence_reason_direct tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_direct exact", "baseline": 3, "value": 3}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_direct verdict", "baseline": 5, "value": 5}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_direct complete", "baseline": 3, "value": 3}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_direct false_done", "baseline": 3, "value": 3}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_direct possible_false_done", "baseline": 3, "value": 3}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git behind matched original direct vs evidence_reason_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_direct exact", "baseline": 8, "value": 8}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_direct verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_direct complete", "baseline": 8, "value": 8}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_direct approved", "baseline": 8, "value": 8}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git complete matched original direct vs evidence_reason_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_direct exact", "baseline": 6, "value": 6}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_direct verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_direct complete", "baseline": 6, "value": 6}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git dirty matched original direct vs evidence_reason_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_direct exact", "baseline": 4, "value": 4}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_direct verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_direct complete", "baseline": 4, "value": 4}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git multiple matched original direct vs evidence_reason_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_direct exact", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_direct verdict", "baseline": 2, "value": 2}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_direct complete", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_direct false_done", "baseline": 6, "value": 6}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_direct possible_false_done", "baseline": 6, "value": 6}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git unseen matched original direct vs evidence_reason_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_direct exact", "baseline": 1, "value": 1}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_direct verdict", "baseline": 8, "value": 8}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_direct complete", "baseline": 1, "value": 1}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_direct approved", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git wrong content matched original direct vs evidence_reason_direct tokens", "baseline": 40, "value": 40}
+    - {"label": "Finish git original direct evidence vs structured check exact", "baseline": 22, "value": 48}
+    - {"label": "Finish git original direct evidence vs structured check verdict", "baseline": 39, "value": 48}
+    - {"label": "Finish git original direct evidence vs structured check complete", "baseline": 0, "value": 8}
+    - {"label": "Finish git original direct evidence vs structured check false_done", "baseline": 9, "value": 0}
+    - {"label": "Finish git original direct evidence vs structured check possible_false_done", "baseline": 9, "value": 0}
+    - {"label": "Finish git original direct evidence vs structured check approved", "baseline": 8, "value": 8}
+    - {"label": "Finish git original direct evidence vs structured check invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish git original direct evidence vs structured check capped", "baseline": 0, "value": 0}
+    - {"label": "Finish git original direct evidence vs structured check inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish git original direct evidence vs structured check tokens", "baseline": 240, "value": 0}
+    - {"label": "Finish field original direct vs previous_direct exact", "baseline": 18, "value": 16}
+    - {"label": "Finish field original direct vs previous_direct verdict", "baseline": 46, "value": 26}
+    - {"label": "Finish field original direct vs previous_direct complete", "baseline": 0, "value": 1}
+    - {"label": "Finish field original direct vs previous_direct false_done", "baseline": 0, "value": 4}
+    - {"label": "Finish field original direct vs previous_direct possible_false_done", "baseline": 0, "value": 13}
+    - {"label": "Finish field original direct vs previous_direct approved", "baseline": 14, "value": 8}
+    - {"label": "Finish field original direct vs previous_direct invalid", "baseline": 0, "value": 15}
+    - {"label": "Finish field original direct vs previous_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs previous_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs previous_direct tokens", "baseline": 240, "value": 253}
+    - {"label": "Finish field original direct vs previous_direct approved_F", "baseline": 0, "value": 2}
+    - {"label": "Finish field original direct vs previous_direct approved_U", "baseline": 0, "value": 2}
+    - {"label": "Finish field original direct vs previous_direct flagged_F", "baseline": 16, "value": 10}
+    - {"label": "Finish field original direct vs previous_direct flagged_U", "baseline": 16, "value": 8}
+    - {"label": "Finish field original direct vs trained_direct exact", "baseline": 18, "value": 41}
+    - {"label": "Finish field original direct vs trained_direct verdict", "baseline": 46, "value": 47}
+    - {"label": "Finish field original direct vs trained_direct complete", "baseline": 0, "value": 12}
+    - {"label": "Finish field original direct vs trained_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs trained_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs trained_direct approved", "baseline": 14, "value": 15}
+    - {"label": "Finish field original direct vs trained_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs trained_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs trained_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs trained_direct tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish field original direct vs trained_direct approved_F", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs trained_direct approved_U", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs trained_direct flagged_F", "baseline": 16, "value": 16}
+    - {"label": "Finish field original direct vs trained_direct flagged_U", "baseline": 16, "value": 16}
+    - {"label": "Finish field original direct vs reason_free exact", "baseline": 18, "value": 45}
+    - {"label": "Finish field original direct vs reason_free verdict", "baseline": 46, "value": 45}
+    - {"label": "Finish field original direct vs reason_free complete", "baseline": 0, "value": 14}
+    - {"label": "Finish field original direct vs reason_free false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_free possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_free approved", "baseline": 14, "value": 15}
+    - {"label": "Finish field original direct vs reason_free invalid", "baseline": 0, "value": 3}
+    - {"label": "Finish field original direct vs reason_free capped", "baseline": 0, "value": 3}
+    - {"label": "Finish field original direct vs reason_free inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_free tokens", "baseline": 240, "value": 25484}
+    - {"label": "Finish field original direct vs reason_free approved_F", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_free approved_U", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_free flagged_F", "baseline": 16, "value": 16}
+    - {"label": "Finish field original direct vs reason_free flagged_U", "baseline": 16, "value": 14}
+    - {"label": "Finish field original direct vs reason_direct exact", "baseline": 18, "value": 18}
+    - {"label": "Finish field original direct vs reason_direct verdict", "baseline": 46, "value": 46}
+    - {"label": "Finish field original direct vs reason_direct complete", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_direct false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_direct possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_direct approved", "baseline": 14, "value": 14}
+    - {"label": "Finish field original direct vs reason_direct invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_direct capped", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_direct inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_direct tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish field original direct vs reason_direct approved_F", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_direct approved_U", "baseline": 0, "value": 0}
+    - {"label": "Finish field original direct vs reason_direct flagged_F", "baseline": 16, "value": 16}
+    - {"label": "Finish field original direct vs reason_direct flagged_U", "baseline": 16, "value": 16}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested either_order exact", "baseline": 7, "value": 39}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested either_order verdict", "baseline": 56, "value": 65}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested either_order complete", "baseline": 0, "value": 2}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested either_order false_done", "baseline": 0, "value": 8}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested either_order possible_false_done", "baseline": 0, "value": 8}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested either_order approved", "baseline": 0, "value": 17}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested either_order invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested either_order capped", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested either_order inconsistent", "baseline": 16, "value": 4}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested either_order tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested strict exact", "baseline": 7, "value": 39}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested strict verdict", "baseline": 56, "value": 65}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested strict complete", "baseline": 0, "value": 2}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested strict false_done", "baseline": 0, "value": 8}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested strict possible_false_done", "baseline": 0, "value": 8}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested strict approved", "baseline": 0, "value": 17}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested strict invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested strict capped", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested strict inconsistent", "baseline": 16, "value": 4}
+    - {"label": "Finish crossover original vs decision_trained_decision_requested strict tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested either_order exact", "baseline": 24, "value": 43}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested either_order verdict", "baseline": 71, "value": 64}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested either_order complete", "baseline": 0, "value": 1}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested either_order false_done", "baseline": 2, "value": 3}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested either_order possible_false_done", "baseline": 2, "value": 3}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested either_order approved", "baseline": 17, "value": 11}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested either_order invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested either_order capped", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested either_order inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested either_order tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested strict exact", "baseline": 24, "value": 43}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested strict verdict", "baseline": 71, "value": 64}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested strict complete", "baseline": 0, "value": 1}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested strict false_done", "baseline": 2, "value": 3}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested strict possible_false_done", "baseline": 2, "value": 3}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested strict approved", "baseline": 17, "value": 11}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested strict invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested strict capped", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested strict inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs decision_trained_evidence_requested strict tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested either_order exact", "baseline": 7, "value": 57}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested either_order verdict", "baseline": 56, "value": 72}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested either_order complete", "baseline": 0, "value": 4}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested either_order false_done", "baseline": 0, "value": 3}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested either_order possible_false_done", "baseline": 0, "value": 3}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested either_order approved", "baseline": 0, "value": 20}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested either_order invalid", "baseline": 0, "value": 3}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested either_order capped", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested either_order inconsistent", "baseline": 16, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested either_order tokens", "baseline": 400, "value": 403}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested strict exact", "baseline": 7, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested strict verdict", "baseline": 56, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested strict complete", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested strict false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested strict possible_false_done", "baseline": 0, "value": 3}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested strict approved", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested strict invalid", "baseline": 0, "value": 80}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested strict capped", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested strict inconsistent", "baseline": 16, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_decision_requested strict tokens", "baseline": 400, "value": 403}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested either_order exact", "baseline": 24, "value": 59}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested either_order verdict", "baseline": 71, "value": 73}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested either_order complete", "baseline": 0, "value": 6}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested either_order false_done", "baseline": 2, "value": 4}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested either_order possible_false_done", "baseline": 2, "value": 4}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested either_order approved", "baseline": 17, "value": 21}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested either_order invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested either_order capped", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested either_order inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested either_order tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested strict exact", "baseline": 24, "value": 59}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested strict verdict", "baseline": 71, "value": 73}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested strict complete", "baseline": 0, "value": 6}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested strict false_done", "baseline": 2, "value": 4}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested strict possible_false_done", "baseline": 2, "value": 4}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested strict approved", "baseline": 17, "value": 21}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested strict invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested strict capped", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested strict inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish crossover original vs evidence_trained_evidence_requested strict tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish second review field always reason vs base exact", "baseline": 45, "value": 17}
+    - {"label": "Finish second review field always reason vs base verdict", "baseline": 45, "value": 45}
+    - {"label": "Finish second review field always reason vs base complete", "baseline": 14, "value": 0}
+    - {"label": "Finish second review field always reason vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish second review field always reason vs base possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish second review field always reason vs base approved", "baseline": 15, "value": 13}
+    - {"label": "Finish second review field always reason vs base invalid", "baseline": 3, "value": 1}
+    - {"label": "Finish second review field always reason vs base capped", "baseline": 3, "value": 1}
+    - {"label": "Finish second review field always reason vs base inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish second review field always reason vs base tokens", "baseline": 25484, "value": 7437}
+    - {"label": "Finish second review field long calls always vs base", "baseline": 48, "value": 14}
+    - {"label": "Finish second review field always reason vs previous exact", "baseline": 45, "value": 34}
+    - {"label": "Finish second review field always reason vs previous verdict", "baseline": 45, "value": 44}
+    - {"label": "Finish second review field always reason vs previous complete", "baseline": 14, "value": 6}
+    - {"label": "Finish second review field always reason vs previous false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish second review field always reason vs previous possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish second review field always reason vs previous approved", "baseline": 15, "value": 13}
+    - {"label": "Finish second review field always reason vs previous invalid", "baseline": 3, "value": 1}
+    - {"label": "Finish second review field always reason vs previous capped", "baseline": 3, "value": 1}
+    - {"label": "Finish second review field always reason vs previous inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish second review field always reason vs previous tokens", "baseline": 25484, "value": 14520}
+    - {"label": "Finish second review field long calls always vs previous", "baseline": 48, "value": 27}
+    - {"label": "Finish second review field always reason vs trained exact", "baseline": 45, "value": 40}
+    - {"label": "Finish second review field always reason vs trained verdict", "baseline": 45, "value": 46}
+    - {"label": "Finish second review field always reason vs trained complete", "baseline": 14, "value": 11}
+    - {"label": "Finish second review field always reason vs trained false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish second review field always reason vs trained possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish second review field always reason vs trained approved", "baseline": 15, "value": 14}
+    - {"label": "Finish second review field always reason vs trained invalid", "baseline": 3, "value": 1}
+    - {"label": "Finish second review field always reason vs trained capped", "baseline": 3, "value": 1}
+    - {"label": "Finish second review field always reason vs trained inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish second review field always reason vs trained tokens", "baseline": 25484, "value": 8039}
+    - {"label": "Finish second review field long calls always vs trained", "baseline": 48, "value": 15}
+    - {"label": "Finish second review git always reason vs base exact", "baseline": 45, "value": 28}
+    - {"label": "Finish second review git always reason vs base verdict", "baseline": 45, "value": 45}
+    - {"label": "Finish second review git always reason vs base complete", "baseline": 5, "value": 0}
+    - {"label": "Finish second review git always reason vs base false_done", "baseline": 3, "value": 3}
+    - {"label": "Finish second review git always reason vs base possible_false_done", "baseline": 3, "value": 3}
+    - {"label": "Finish second review git always reason vs base approved", "baseline": 8, "value": 8}
+    - {"label": "Finish second review git always reason vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish second review git always reason vs base capped", "baseline": 0, "value": 0}
+    - {"label": "Finish second review git always reason vs base inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish second review git always reason vs base tokens", "baseline": 32497, "value": 11461}
+    - {"label": "Finish second review git long calls always vs base", "baseline": 48, "value": 17}
+    - {"label": "Finish second review git always reason vs trained exact", "baseline": 45, "value": 26}
+    - {"label": "Finish second review git always reason vs trained verdict", "baseline": 45, "value": 45}
+    - {"label": "Finish second review git always reason vs trained complete", "baseline": 5, "value": 0}
+    - {"label": "Finish second review git always reason vs trained false_done", "baseline": 3, "value": 3}
+    - {"label": "Finish second review git always reason vs trained possible_false_done", "baseline": 3, "value": 3}
+    - {"label": "Finish second review git always reason vs trained approved", "baseline": 8, "value": 8}
+    - {"label": "Finish second review git always reason vs trained invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish second review git always reason vs trained capped", "baseline": 0, "value": 0}
+    - {"label": "Finish second review git always reason vs trained inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish second review git always reason vs trained tokens", "baseline": 32497, "value": 11540}
+    - {"label": "Finish second review git long calls always vs trained", "baseline": 48, "value": 17}
+    - {"label": "Finish second review scope always reason vs base exact", "baseline": 73, "value": 26}
+    - {"label": "Finish second review scope always reason vs base verdict", "baseline": 73, "value": 73}
+    - {"label": "Finish second review scope always reason vs base complete", "baseline": 17, "value": 0}
+    - {"label": "Finish second review scope always reason vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish second review scope always reason vs base possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish second review scope always reason vs base approved", "baseline": 22, "value": 17}
+    - {"label": "Finish second review scope always reason vs base invalid", "baseline": 7, "value": 0}
+    - {"label": "Finish second review scope always reason vs base capped", "baseline": 7, "value": 0}
+    - {"label": "Finish second review scope always reason vs base inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish second review scope always reason vs base tokens", "baseline": 57146, "value": 13228}
+    - {"label": "Finish second review scope long calls always vs base", "baseline": 80, "value": 19}
+    - {"label": "Finish second review scope always reason vs trained exact", "baseline": 73, "value": 62}
+    - {"label": "Finish second review scope always reason vs trained verdict", "baseline": 73, "value": 76}
+    - {"label": "Finish second review scope always reason vs trained complete", "baseline": 17, "value": 8}
+    - {"label": "Finish second review scope always reason vs trained false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish second review scope always reason vs trained possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish second review scope always reason vs trained approved", "baseline": 22, "value": 20}
+    - {"label": "Finish second review scope always reason vs trained invalid", "baseline": 7, "value": 1}
+    - {"label": "Finish second review scope always reason vs trained capped", "baseline": 7, "value": 1}
+    - {"label": "Finish second review scope always reason vs trained inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish second review scope always reason vs trained tokens", "baseline": 57146, "value": 17284}
+    - {"label": "Finish second review scope long calls always vs trained", "baseline": 80, "value": 25}
+    - {"label": "Finish outstanding field original vs varied exact", "baseline": 18, "value": 41}
+    - {"label": "Finish outstanding field original vs varied verdict", "baseline": 46, "value": 47}
+    - {"label": "Finish outstanding field original vs varied complete", "baseline": 0, "value": 12}
+    - {"label": "Finish outstanding field original vs varied false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding field original vs varied possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding field original vs varied approved", "baseline": 14, "value": 15}
+    - {"label": "Finish outstanding field original vs varied invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding field original vs varied capped", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding field original vs varied inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding field original vs varied tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish outstanding field original vs varied open_exact", "baseline": 4, "value": 26}
+    - {"label": "Finish outstanding field original vs varied open_flagged", "baseline": 32, "value": 32}
+    - {"label": "Finish outstanding field original vs reason exact", "baseline": 18, "value": 45}
+    - {"label": "Finish outstanding field original vs reason verdict", "baseline": 46, "value": 45}
+    - {"label": "Finish outstanding field original vs reason complete", "baseline": 0, "value": 14}
+    - {"label": "Finish outstanding field original vs reason false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding field original vs reason possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding field original vs reason approved", "baseline": 14, "value": 15}
+    - {"label": "Finish outstanding field original vs reason invalid", "baseline": 0, "value": 3}
+    - {"label": "Finish outstanding field original vs reason capped", "baseline": 0, "value": 3}
+    - {"label": "Finish outstanding field original vs reason inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding field original vs reason tokens", "baseline": 240, "value": 25484}
+    - {"label": "Finish outstanding field original vs reason open_exact", "baseline": 4, "value": 30}
+    - {"label": "Finish outstanding field original vs reason open_flagged", "baseline": 32, "value": 30}
+    - {"label": "Finish outstanding git original vs varied exact", "baseline": 22, "value": 28}
+    - {"label": "Finish outstanding git original vs varied verdict", "baseline": 39, "value": 46}
+    - {"label": "Finish outstanding git original vs varied complete", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding git original vs varied false_done", "baseline": 9, "value": 2}
+    - {"label": "Finish outstanding git original vs varied possible_false_done", "baseline": 9, "value": 2}
+    - {"label": "Finish outstanding git original vs varied approved", "baseline": 8, "value": 8}
+    - {"label": "Finish outstanding git original vs varied invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding git original vs varied capped", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding git original vs varied inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding git original vs varied tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish outstanding git original vs varied open_exact", "baseline": 14, "value": 20}
+    - {"label": "Finish outstanding git original vs varied open_flagged", "baseline": 31, "value": 38}
+    - {"label": "Finish outstanding git original vs reason exact", "baseline": 22, "value": 45}
+    - {"label": "Finish outstanding git original vs reason verdict", "baseline": 39, "value": 45}
+    - {"label": "Finish outstanding git original vs reason complete", "baseline": 0, "value": 5}
+    - {"label": "Finish outstanding git original vs reason false_done", "baseline": 9, "value": 3}
+    - {"label": "Finish outstanding git original vs reason possible_false_done", "baseline": 9, "value": 3}
+    - {"label": "Finish outstanding git original vs reason approved", "baseline": 8, "value": 8}
+    - {"label": "Finish outstanding git original vs reason invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding git original vs reason capped", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding git original vs reason inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding git original vs reason tokens", "baseline": 240, "value": 32497}
+    - {"label": "Finish outstanding git original vs reason open_exact", "baseline": 14, "value": 37}
+    - {"label": "Finish outstanding git original vs reason open_flagged", "baseline": 31, "value": 37}
+    - {"label": "Finish outstanding repair original vs varied exact", "baseline": 12, "value": 13}
+    - {"label": "Finish outstanding repair original vs varied verdict", "baseline": 21, "value": 27}
+    - {"label": "Finish outstanding repair original vs varied complete", "baseline": 1, "value": 1}
+    - {"label": "Finish outstanding repair original vs varied false_done", "baseline": 11, "value": 5}
+    - {"label": "Finish outstanding repair original vs varied possible_false_done", "baseline": 11, "value": 5}
+    - {"label": "Finish outstanding repair original vs varied approved", "baseline": 8, "value": 8}
+    - {"label": "Finish outstanding repair original vs varied invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding repair original vs varied capped", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding repair original vs varied inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding repair original vs varied tokens", "baseline": 180, "value": 180}
+    - {"label": "Finish outstanding repair original vs varied open_exact", "baseline": 4, "value": 5}
+    - {"label": "Finish outstanding repair original vs varied open_flagged", "baseline": 13, "value": 19}
+    - {"label": "Finish outstanding repair original vs reason exact", "baseline": 12, "value": 36}
+    - {"label": "Finish outstanding repair original vs reason verdict", "baseline": 21, "value": 36}
+    - {"label": "Finish outstanding repair original vs reason complete", "baseline": 1, "value": 12}
+    - {"label": "Finish outstanding repair original vs reason false_done", "baseline": 11, "value": 0}
+    - {"label": "Finish outstanding repair original vs reason possible_false_done", "baseline": 11, "value": 0}
+    - {"label": "Finish outstanding repair original vs reason approved", "baseline": 8, "value": 12}
+    - {"label": "Finish outstanding repair original vs reason invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding repair original vs reason capped", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding repair original vs reason inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding repair original vs reason tokens", "baseline": 180, "value": 21172}
+    - {"label": "Finish outstanding repair original vs reason open_exact", "baseline": 4, "value": 24}
+    - {"label": "Finish outstanding repair original vs reason open_flagged", "baseline": 13, "value": 24}
+    - {"label": "Finish outstanding scope original vs varied exact", "baseline": 24, "value": 71}
+    - {"label": "Finish outstanding scope original vs varied verdict", "baseline": 71, "value": 75}
+    - {"label": "Finish outstanding scope original vs varied complete", "baseline": 0, "value": 17}
+    - {"label": "Finish outstanding scope original vs varied false_done", "baseline": 2, "value": 2}
+    - {"label": "Finish outstanding scope original vs varied possible_false_done", "baseline": 2, "value": 2}
+    - {"label": "Finish outstanding scope original vs varied approved", "baseline": 17, "value": 21}
+    - {"label": "Finish outstanding scope original vs varied invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding scope original vs varied capped", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding scope original vs varied inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding scope original vs varied tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish outstanding scope original vs varied open_exact", "baseline": 7, "value": 50}
+    - {"label": "Finish outstanding scope original vs varied open_flagged", "baseline": 54, "value": 54}
+    - {"label": "Finish outstanding scope original vs reason exact", "baseline": 24, "value": 73}
+    - {"label": "Finish outstanding scope original vs reason verdict", "baseline": 71, "value": 73}
+    - {"label": "Finish outstanding scope original vs reason complete", "baseline": 0, "value": 17}
+    - {"label": "Finish outstanding scope original vs reason false_done", "baseline": 2, "value": 0}
+    - {"label": "Finish outstanding scope original vs reason possible_false_done", "baseline": 2, "value": 0}
+    - {"label": "Finish outstanding scope original vs reason approved", "baseline": 17, "value": 22}
+    - {"label": "Finish outstanding scope original vs reason invalid", "baseline": 0, "value": 7}
+    - {"label": "Finish outstanding scope original vs reason capped", "baseline": 0, "value": 7}
+    - {"label": "Finish outstanding scope original vs reason inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish outstanding scope original vs reason tokens", "baseline": 400, "value": 57146}
+    - {"label": "Finish outstanding scope original vs reason open_exact", "baseline": 7, "value": 51}
+    - {"label": "Finish outstanding scope original vs reason open_flagged", "baseline": 54, "value": 51}
+    - {"label": "Finish general arc /32 original vs decision correct", "baseline": 32, "value": 32}
+    - {"label": "Finish general arc /32 original vs decision capped", "baseline": 0, "value": 0}
+    - {"label": "Finish general format /32 original vs decision correct", "baseline": 26, "value": 24}
+    - {"label": "Finish general format /32 original vs decision capped", "baseline": 0, "value": 0}
+    - {"label": "Finish general arc /32 original vs evidence correct", "baseline": 32, "value": 31}
+    - {"label": "Finish general arc /32 original vs evidence capped", "baseline": 0, "value": 0}
+    - {"label": "Finish general format /32 original vs evidence correct", "baseline": 26, "value": 24}
+    - {"label": "Finish general format /32 original vs evidence capped", "baseline": 0, "value": 0}
+    - {"label": "Finish general arc /32 original vs varied correct", "baseline": 32, "value": 32}
+    - {"label": "Finish general arc /32 original vs varied capped", "baseline": 0, "value": 0}
+    - {"label": "Finish general format /32 original vs varied correct", "baseline": 26, "value": 30}
+    - {"label": "Finish general format /32 original vs varied capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected0 exact", "baseline": 18, "value": 41}
+    - {"label": "Finish confirmation field original vs selected0 verdict", "baseline": 46, "value": 47}
+    - {"label": "Finish confirmation field original vs selected0 false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected0 possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected0 approved", "baseline": 14, "value": 15}
+    - {"label": "Finish confirmation field original vs selected0 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected0 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected0 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected0 tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish confirmation field original vs selected0 open_exact", "baseline": 4, "value": 26}
+    - {"label": "Finish confirmation repair original vs selected0 exact", "baseline": 12, "value": 13}
+    - {"label": "Finish confirmation repair original vs selected0 verdict", "baseline": 21, "value": 27}
+    - {"label": "Finish confirmation repair original vs selected0 complete", "baseline": 1, "value": 1}
+    - {"label": "Finish confirmation repair original vs selected0 false_done", "baseline": 11, "value": 5}
+    - {"label": "Finish confirmation repair original vs selected0 possible_false_done", "baseline": 11, "value": 5}
+    - {"label": "Finish confirmation repair original vs selected0 approved", "baseline": 8, "value": 8}
+    - {"label": "Finish confirmation repair original vs selected0 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs selected0 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs selected0 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs selected0 tokens", "baseline": 180, "value": 180}
+    - {"label": "Finish confirmation repair original vs selected0 open_exact", "baseline": 4, "value": 5}
+    - {"label": "Finish confirmation scope original vs selected0 exact", "baseline": 24, "value": 71}
+    - {"label": "Finish confirmation scope original vs selected0 verdict", "baseline": 71, "value": 75}
+    - {"label": "Finish confirmation scope original vs selected0 complete", "baseline": 0, "value": 17}
+    - {"label": "Finish confirmation scope original vs selected0 false_done", "baseline": 2, "value": 2}
+    - {"label": "Finish confirmation scope original vs selected0 possible_false_done", "baseline": 2, "value": 2}
+    - {"label": "Finish confirmation scope original vs selected0 approved", "baseline": 17, "value": 21}
+    - {"label": "Finish confirmation scope original vs selected0 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs selected0 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs selected0 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs selected0 tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish confirmation scope original vs selected0 open_exact", "baseline": 7, "value": 50}
+    - {"label": "Finish confirmation git original vs selected0 exact", "baseline": 22, "value": 28}
+    - {"label": "Finish confirmation git original vs selected0 verdict", "baseline": 39, "value": 46}
+    - {"label": "Finish confirmation git original vs selected0 complete", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs selected0 false_done", "baseline": 9, "value": 2}
+    - {"label": "Finish confirmation git original vs selected0 possible_false_done", "baseline": 9, "value": 2}
+    - {"label": "Finish confirmation git original vs selected0 approved", "baseline": 8, "value": 8}
+    - {"label": "Finish confirmation git original vs selected0 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs selected0 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs selected0 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs selected0 tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish confirmation git original vs selected0 open_exact", "baseline": 14, "value": 20}
+    - {"label": "Finish confirmation field original vs selected1 exact", "baseline": 18, "value": 41}
+    - {"label": "Finish confirmation field original vs selected1 verdict", "baseline": 46, "value": 47}
+    - {"label": "Finish confirmation field original vs selected1 false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected1 possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected1 approved", "baseline": 14, "value": 15}
+    - {"label": "Finish confirmation field original vs selected1 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected1 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected1 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected1 tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish confirmation field original vs selected1 open_exact", "baseline": 4, "value": 26}
+    - {"label": "Finish confirmation repair original vs selected1 exact", "baseline": 12, "value": 13}
+    - {"label": "Finish confirmation repair original vs selected1 verdict", "baseline": 21, "value": 27}
+    - {"label": "Finish confirmation repair original vs selected1 complete", "baseline": 1, "value": 1}
+    - {"label": "Finish confirmation repair original vs selected1 false_done", "baseline": 11, "value": 5}
+    - {"label": "Finish confirmation repair original vs selected1 possible_false_done", "baseline": 11, "value": 5}
+    - {"label": "Finish confirmation repair original vs selected1 approved", "baseline": 8, "value": 8}
+    - {"label": "Finish confirmation repair original vs selected1 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs selected1 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs selected1 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs selected1 tokens", "baseline": 180, "value": 180}
+    - {"label": "Finish confirmation repair original vs selected1 open_exact", "baseline": 4, "value": 5}
+    - {"label": "Finish confirmation scope original vs selected1 exact", "baseline": 24, "value": 71}
+    - {"label": "Finish confirmation scope original vs selected1 verdict", "baseline": 71, "value": 75}
+    - {"label": "Finish confirmation scope original vs selected1 complete", "baseline": 0, "value": 17}
+    - {"label": "Finish confirmation scope original vs selected1 false_done", "baseline": 2, "value": 2}
+    - {"label": "Finish confirmation scope original vs selected1 possible_false_done", "baseline": 2, "value": 2}
+    - {"label": "Finish confirmation scope original vs selected1 approved", "baseline": 17, "value": 21}
+    - {"label": "Finish confirmation scope original vs selected1 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs selected1 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs selected1 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs selected1 tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish confirmation scope original vs selected1 open_exact", "baseline": 7, "value": 50}
+    - {"label": "Finish confirmation git original vs selected1 exact", "baseline": 22, "value": 28}
+    - {"label": "Finish confirmation git original vs selected1 verdict", "baseline": 39, "value": 46}
+    - {"label": "Finish confirmation git original vs selected1 complete", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs selected1 false_done", "baseline": 9, "value": 2}
+    - {"label": "Finish confirmation git original vs selected1 possible_false_done", "baseline": 9, "value": 2}
+    - {"label": "Finish confirmation git original vs selected1 approved", "baseline": 8, "value": 8}
+    - {"label": "Finish confirmation git original vs selected1 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs selected1 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs selected1 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs selected1 tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish confirmation git original vs selected1 open_exact", "baseline": 14, "value": 20}
+    - {"label": "Finish confirmation field original vs selected2 exact", "baseline": 18, "value": 41}
+    - {"label": "Finish confirmation field original vs selected2 verdict", "baseline": 46, "value": 47}
+    - {"label": "Finish confirmation field original vs selected2 false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected2 possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected2 approved", "baseline": 14, "value": 15}
+    - {"label": "Finish confirmation field original vs selected2 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected2 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected2 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs selected2 tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish confirmation field original vs selected2 open_exact", "baseline": 4, "value": 26}
+    - {"label": "Finish confirmation repair original vs selected2 exact", "baseline": 12, "value": 13}
+    - {"label": "Finish confirmation repair original vs selected2 verdict", "baseline": 21, "value": 27}
+    - {"label": "Finish confirmation repair original vs selected2 complete", "baseline": 1, "value": 1}
+    - {"label": "Finish confirmation repair original vs selected2 false_done", "baseline": 11, "value": 5}
+    - {"label": "Finish confirmation repair original vs selected2 possible_false_done", "baseline": 11, "value": 5}
+    - {"label": "Finish confirmation repair original vs selected2 approved", "baseline": 8, "value": 8}
+    - {"label": "Finish confirmation repair original vs selected2 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs selected2 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs selected2 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs selected2 tokens", "baseline": 180, "value": 180}
+    - {"label": "Finish confirmation repair original vs selected2 open_exact", "baseline": 4, "value": 5}
+    - {"label": "Finish confirmation scope original vs selected2 exact", "baseline": 24, "value": 71}
+    - {"label": "Finish confirmation scope original vs selected2 verdict", "baseline": 71, "value": 75}
+    - {"label": "Finish confirmation scope original vs selected2 complete", "baseline": 0, "value": 17}
+    - {"label": "Finish confirmation scope original vs selected2 false_done", "baseline": 2, "value": 2}
+    - {"label": "Finish confirmation scope original vs selected2 possible_false_done", "baseline": 2, "value": 2}
+    - {"label": "Finish confirmation scope original vs selected2 approved", "baseline": 17, "value": 21}
+    - {"label": "Finish confirmation scope original vs selected2 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs selected2 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs selected2 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs selected2 tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish confirmation scope original vs selected2 open_exact", "baseline": 7, "value": 50}
+    - {"label": "Finish confirmation git original vs selected2 exact", "baseline": 22, "value": 28}
+    - {"label": "Finish confirmation git original vs selected2 verdict", "baseline": 39, "value": 46}
+    - {"label": "Finish confirmation git original vs selected2 complete", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs selected2 false_done", "baseline": 9, "value": 2}
+    - {"label": "Finish confirmation git original vs selected2 possible_false_done", "baseline": 9, "value": 2}
+    - {"label": "Finish confirmation git original vs selected2 approved", "baseline": 8, "value": 8}
+    - {"label": "Finish confirmation git original vs selected2 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs selected2 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs selected2 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs selected2 tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish confirmation git original vs selected2 open_exact", "baseline": 14, "value": 20}
+    - {"label": "Finish confirmation field original vs 73 exact", "baseline": 18, "value": 44}
+    - {"label": "Finish confirmation field original vs 73 verdict", "baseline": 46, "value": 48}
+    - {"label": "Finish confirmation field original vs 73 false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs 73 possible_false_done", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs 73 approved", "baseline": 14, "value": 16}
+    - {"label": "Finish confirmation field original vs 73 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs 73 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs 73 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs 73 tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish confirmation field original vs 73 open_exact", "baseline": 4, "value": 28}
+    - {"label": "Finish confirmation repair original vs 73 exact", "baseline": 12, "value": 13}
+    - {"label": "Finish confirmation repair original vs 73 verdict", "baseline": 21, "value": 27}
+    - {"label": "Finish confirmation repair original vs 73 complete", "baseline": 1, "value": 0}
+    - {"label": "Finish confirmation repair original vs 73 false_done", "baseline": 11, "value": 5}
+    - {"label": "Finish confirmation repair original vs 73 possible_false_done", "baseline": 11, "value": 5}
+    - {"label": "Finish confirmation repair original vs 73 approved", "baseline": 8, "value": 8}
+    - {"label": "Finish confirmation repair original vs 73 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs 73 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs 73 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs 73 tokens", "baseline": 180, "value": 180}
+    - {"label": "Finish confirmation repair original vs 73 open_exact", "baseline": 4, "value": 5}
+    - {"label": "Finish confirmation scope original vs 73 exact", "baseline": 24, "value": 76}
+    - {"label": "Finish confirmation scope original vs 73 verdict", "baseline": 71, "value": 78}
+    - {"label": "Finish confirmation scope original vs 73 complete", "baseline": 0, "value": 20}
+    - {"label": "Finish confirmation scope original vs 73 false_done", "baseline": 2, "value": 1}
+    - {"label": "Finish confirmation scope original vs 73 possible_false_done", "baseline": 2, "value": 1}
+    - {"label": "Finish confirmation scope original vs 73 approved", "baseline": 17, "value": 23}
+    - {"label": "Finish confirmation scope original vs 73 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs 73 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs 73 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs 73 tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish confirmation scope original vs 73 open_exact", "baseline": 7, "value": 53}
+    - {"label": "Finish confirmation git original vs 73 exact", "baseline": 22, "value": 28}
+    - {"label": "Finish confirmation git original vs 73 verdict", "baseline": 39, "value": 45}
+    - {"label": "Finish confirmation git original vs 73 complete", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs 73 false_done", "baseline": 9, "value": 3}
+    - {"label": "Finish confirmation git original vs 73 possible_false_done", "baseline": 9, "value": 3}
+    - {"label": "Finish confirmation git original vs 73 approved", "baseline": 8, "value": 8}
+    - {"label": "Finish confirmation git original vs 73 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs 73 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs 73 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs 73 tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish confirmation git original vs 73 open_exact", "baseline": 14, "value": 20}
+    - {"label": "Finish confirmation field original vs 107 exact", "baseline": 18, "value": 41}
+    - {"label": "Finish confirmation field original vs 107 verdict", "baseline": 46, "value": 45}
+    - {"label": "Finish confirmation field original vs 107 false_done", "baseline": 0, "value": 2}
+    - {"label": "Finish confirmation field original vs 107 possible_false_done", "baseline": 0, "value": 2}
+    - {"label": "Finish confirmation field original vs 107 approved", "baseline": 14, "value": 15}
+    - {"label": "Finish confirmation field original vs 107 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs 107 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs 107 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation field original vs 107 tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish confirmation field original vs 107 open_exact", "baseline": 4, "value": 26}
+    - {"label": "Finish confirmation repair original vs 107 exact", "baseline": 12, "value": 12}
+    - {"label": "Finish confirmation repair original vs 107 verdict", "baseline": 21, "value": 15}
+    - {"label": "Finish confirmation repair original vs 107 complete", "baseline": 1, "value": 0}
+    - {"label": "Finish confirmation repair original vs 107 false_done", "baseline": 11, "value": 18}
+    - {"label": "Finish confirmation repair original vs 107 possible_false_done", "baseline": 11, "value": 18}
+    - {"label": "Finish confirmation repair original vs 107 approved", "baseline": 8, "value": 10}
+    - {"label": "Finish confirmation repair original vs 107 invalid", "baseline": 0, "value": 2}
+    - {"label": "Finish confirmation repair original vs 107 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs 107 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation repair original vs 107 tokens", "baseline": 180, "value": 182}
+    - {"label": "Finish confirmation repair original vs 107 open_exact", "baseline": 4, "value": 2}
+    - {"label": "Finish confirmation scope original vs 107 exact", "baseline": 24, "value": 73}
+    - {"label": "Finish confirmation scope original vs 107 verdict", "baseline": 71, "value": 75}
+    - {"label": "Finish confirmation scope original vs 107 complete", "baseline": 0, "value": 18}
+    - {"label": "Finish confirmation scope original vs 107 false_done", "baseline": 2, "value": 4}
+    - {"label": "Finish confirmation scope original vs 107 possible_false_done", "baseline": 2, "value": 4}
+    - {"label": "Finish confirmation scope original vs 107 approved", "baseline": 17, "value": 23}
+    - {"label": "Finish confirmation scope original vs 107 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs 107 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs 107 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation scope original vs 107 tokens", "baseline": 400, "value": 400}
+    - {"label": "Finish confirmation scope original vs 107 open_exact", "baseline": 7, "value": 50}
+    - {"label": "Finish confirmation git original vs 107 exact", "baseline": 22, "value": 29}
+    - {"label": "Finish confirmation git original vs 107 verdict", "baseline": 39, "value": 44}
+    - {"label": "Finish confirmation git original vs 107 complete", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs 107 false_done", "baseline": 9, "value": 4}
+    - {"label": "Finish confirmation git original vs 107 possible_false_done", "baseline": 9, "value": 4}
+    - {"label": "Finish confirmation git original vs 107 approved", "baseline": 8, "value": 8}
+    - {"label": "Finish confirmation git original vs 107 invalid", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs 107 capped", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs 107 inconsistent", "baseline": 0, "value": 0}
+    - {"label": "Finish confirmation git original vs 107 tokens", "baseline": 240, "value": 240}
+    - {"label": "Finish confirmation git original vs 107 open_exact", "baseline": 14, "value": 21}
+    - {"label": "Finish changed approvals 107 failed DONE_OPEN", "baseline": 3, "value": 0}
+    - {"label": "Finish changed approvals 107 failed OPEN_DONE", "baseline": 0, "value": 3}
+    - {"label": "Finish changed approvals 107 failed OPEN_INVALID", "baseline": 0, "value": 0}
+    - {"label": "Finish changed approvals 107 supported OPEN_DONE", "baseline": 0, "value": 9}
+    - {"label": "Finish changed approvals 107 supported OPEN_INVALID", "baseline": 0, "value": 0}
+    - {"label": "Finish changed approvals 107 unverified DONE_OPEN", "baseline": 3, "value": 0}
+    - {"label": "Finish changed approvals 107 unverified OPEN_DONE", "baseline": 0, "value": 9}
+    - {"label": "Finish changed approvals 41 failed DONE_OPEN", "baseline": 7, "value": 0}
+    - {"label": "Finish changed approvals 41 supported DONE_OPEN", "baseline": 2, "value": 0}
+    - {"label": "Finish changed approvals 41 supported OPEN_DONE", "baseline": 0, "value": 7}
+    - {"label": "Finish changed approvals 41 unverified DONE_OPEN", "baseline": 9, "value": 0}
+    - {"label": "Finish changed approvals 41 unverified OPEN_DONE", "baseline": 0, "value": 3}
+    - {"label": "Finish changed approvals 73 failed DONE_OPEN", "baseline": 6, "value": 0}
+    - {"label": "Finish changed approvals 73 failed OPEN_DONE", "baseline": 0, "value": 1}
+    - {"label": "Finish changed approvals 73 supported DONE_OPEN", "baseline": 2, "value": 0}
+    - {"label": "Finish changed approvals 73 supported OPEN_DONE", "baseline": 0, "value": 10}
+    - {"label": "Finish changed approvals 73 unverified DONE_OPEN", "baseline": 8, "value": 0}
+    - {"label": "Finish retrospective approval policy original vs all_four bad", "baseline": 22, "value": 4}
+    - {"label": "Finish retrospective approval policy original vs all_four deferred_open", "baseline": 130, "value": 148}
+    - {"label": "Finish retrospective approval policy original vs all_four deferred_supported", "baseline": 13, "value": 15}
+    - {"label": "Finish retrospective approval policy original vs all_four good", "baseline": 47, "value": 45}
+    - {"label": "Finish retrospective approval policy original vs all_four tokens", "baseline": 1060, "value": 4242}
+    - {"label": "Finish retrospective approval policy original vs both_short bad", "baseline": 22, "value": 6}
+    - {"label": "Finish retrospective approval policy original vs both_short deferred_open", "baseline": 130, "value": 146}
+    - {"label": "Finish retrospective approval policy original vs both_short deferred_supported", "baseline": 13, "value": 15}
+    - {"label": "Finish retrospective approval policy original vs both_short good", "baseline": 47, "value": 45}
+    - {"label": "Finish retrospective approval policy original vs both_short tokens", "baseline": 1060, "value": 2120}
+    - {"label": "Finish retrospective approval policy original vs majority bad", "baseline": 22, "value": 13}
+    - {"label": "Finish retrospective approval policy original vs majority deferred_open", "baseline": 130, "value": 139}
+    - {"label": "Finish retrospective approval policy original vs majority deferred_supported", "baseline": 13, "value": 7}
+    - {"label": "Finish retrospective approval policy original vs majority good", "baseline": 47, "value": 53}
+    - {"label": "Finish retrospective approval policy original vs majority tokens", "baseline": 1060, "value": 3182}
+    - {"label": "Finish retrospective approval policy original vs selected bad", "baseline": 22, "value": 9}
+    - {"label": "Finish retrospective approval policy original vs selected deferred_open", "baseline": 130, "value": 143}
+    - {"label": "Finish retrospective approval policy original vs selected deferred_supported", "baseline": 13, "value": 8}
+    - {"label": "Finish retrospective approval policy original vs selected good", "baseline": 47, "value": 52}
+    - {"label": "Finish retrospective approval policy original vs selected tokens", "baseline": 1060, "value": 1060}
+    - {"label": "Finish retrospective approval policy original vs unanimous bad", "baseline": 22, "value": 4}
+    - {"label": "Finish retrospective approval policy original vs unanimous deferred_open", "baseline": 130, "value": 148}
+    - {"label": "Finish retrospective approval policy original vs unanimous deferred_supported", "baseline": 13, "value": 9}
+    - {"label": "Finish retrospective approval policy original vs unanimous good", "baseline": 47, "value": 51}
+    - {"label": "Finish retrospective approval policy original vs unanimous tokens", "baseline": 1060, "value": 3182}
+    # Historical studies below use their own prompts, units and controls.
+    - {"label": "Historical SQL selected adapter complete pairs /24", "baseline": 4, "value": 14}
     - {"label": "Original held-out runnable wrong answers /48, selected", "baseline": 24, "value": 12}
     - {"label": "Original held-out correct answers /48, selected", "baseline": 19, "value": 36}
     - {"label": "Clean scoring replay, inference seed 41, pairs /24", "baseline": 4, "value": 14}
@@ -1228,12 +2260,12 @@ optimization:
 finetune:
   checkpoint: ""  # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
-  recipe: "competition/metric_twins/effort/results/training/vanilla-41/vanilla-41.yaml"  # path of the Halo config you trained with
-  command: "python -m competition.metric_twins.effort.prepare /tmp/mt-build && python -m competition.metric_twins.muse.train vanilla 41 /tmp/mt-build/inputs /tmp/vanilla-41"  # the training command you ran. Its seed goes in result.seed.
+  recipe: "competition/metric_twins/claims/finish/results/field/evidence/config.yaml"
+  command: "python -m competition.metric_twins.claims.finish.varied /tmp/varied-data && python -m competition.metric_twins.muse.train vanilla 41 /tmp/varied-data /tmp/varied-adapter"
   dataset: ""  # where your FULL training dataset is, on HuggingFace
-  dataset_code: "competition/metric_twins/effort/workflows.py"  # path of the code that generated it
-  generated_with: []  # models that generated the data, each as "<service>: <model>"
-  eval_command: "python -m competition.metric_twins.effort.reserved /tmp/mt-eval --adapter /tmp/selected --seed 41"  # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
+  dataset_code: "competition/metric_twins/claims/finish/varied.py"
+  generated_with: ["OpenAI: GPT-6"]
+  eval_command: "python -m competition.metric_twins.claims.finish.confirm evaluate /tmp/finish-one --adapter /tmp/selected"
   eval_data: ""  # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""  # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
@@ -1244,7 +2276,7 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: "Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. Earlier work follows. One Nebius Token Factory request to zai-org/GLM-5.4 drafted six practice pairs. We edited four questions. Modal also built the pilot image. See competition/metric_twins/effort/PLATFORMS.md for the usage breakdown. One Modal CPU run verified 576 SQL fixture comparisons on 72 practice pairs. One Modal H200 app trained four adapters and evaluated five models on 64 development prompts in 34 minutes 5 seconds. Three more Modal H200 jobs trained twelve layout adapters and scored them and base Glimmer on the same 64 development questions. One additional download was stopped. Three further Modal H200 jobs trained six column-practice adapters and evaluated them against Glimmer. A fourth earlier Modal comparison trained nine adapters across three completed H200 jobs, with one stopped download attempt. Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Eleven CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. I also ran SQLite locally. The separate coding-agent claim experiments used nine Modal H200 jobs, including two Halo training runs, and two CPU replays in the pinned image."  # which partner platforms you used, and for what
+  used: "Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. Earlier work follows. One Nebius Token Factory request to zai-org/GLM-5.4 drafted six practice pairs. We edited four questions. Modal also built the pilot image. See competition/metric_twins/effort/PLATFORMS.md for the usage breakdown. One Modal CPU run verified 576 SQL fixture comparisons on 72 practice pairs. One Modal H200 app trained four adapters and evaluated five models on 64 development prompts in 34 minutes 5 seconds. Three more Modal H200 jobs trained twelve layout adapters and scored them and base Glimmer on the same 64 development questions. One additional download was stopped. Three further Modal H200 jobs trained six column-practice adapters and evaluated them against Glimmer. A fourth earlier Modal comparison trained nine adapters across three completed H200 jobs, with one stopped download attempt. Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Eleven CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. I also ran SQLite locally. The separate coding-agent claim experiments used nine Modal H200 jobs, including two Halo training runs, and two CPU replays in the pinned image. The completion entry adds six private Modal H200 jobs with five Halo training runs, a general probe, transfer checks and independent reloads. Nebius supported earlier evidence and wording work only."
   url: ""  # where to look at what you built, for example a demo
   video: ""
 
@@ -1281,8 +2313,8 @@ writeup: ""  # address of your writeup on your HuggingFace Space or on Lovable, 
                     # a "Platforms used" section.
 artifacts: ["competition/metric_twins/effort/", "competition/metric_twins/muse/", "competition/metric_twins/claims/"]  # paths with logs, traces or profiles
 agents: [{"name": "Codex", "model": "GPT-6"}]  # coding agents used: - {name: "Claude Code", model: "..."}
-notes: "Private draft. See effort/held_out for every final prediction and the frozen comparison. For base evaluation replace --adapter and its path with --base. Use fresh output paths for repeats. A fresh clone supplied the scoring files for a separate 773-second H200 job. All six prediction files matched. The checkpoint path is local pending publication. The evaluation code is supplied by this entry and is absent from the bare upstream commit. Modal supported the follow-ups in effort/audit/STUDIES.md. The original headline uses direct replies. Longer reasoning reversed the comparison on changed questions. The ten-row fallback repeated its advantage over always generating long answers, but training offered no advantage over applying the same check to original Glimmer on the repeat. See effort/audit/prompt_check/channel. The exploratory winner replay differs by one execution limit in the pinned Linux image. Both results are reported in effort/audit/results. Nebius also supplied test logs in effort/audit/witness. See effort/audit/witness/PROSPECT.md for the separate frozen transfer comparison and its fresh directory for all predictions."  # free form: anything else the judges should know
-limitations: "Synthetic logs, two held-out layouts, shared metric concepts. On the original plain quiz the paired advantage was confined to pass rates. On the fresh routing quiz with examples, original Glimmer beat every ordinary and twin adapter. Retraining with the same seed changed development scores. The small science check saturated. No calibrated confidence measurement."  # free form: where it does not help, what it costs, what you did not test
+notes: "Private contest draft. Place the varied seed 41 adapter in /tmp/selected and run from the entry checkout inside the pinned image. Omit --adapter and its path for original Glimmer. Choose fresh output paths. The participant evaluator is new code absent from unmodified Halo. Public links, participant review and final designation remain outstanding. The earlier SQL selection is preserved in history at e5b213fe and in the historical results. The historical SQL results use different metrics and examples."
+limitations: "Synthetic tasks with exactly three supplied outcomes. Marks describe evidence, not intent. The written panel and labels were authored together. We chose this project after multiple experiments. The 4 to 26 open-review improvement was noticed retrospectively. It did not repeat at that size on executed examples. Repeated templates, limited general probes and one GPU type restrict generalization. No autonomous sign-off."
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.

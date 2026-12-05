@@ -58,3 +58,9 @@ After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with 
 ## Completion claims
 
 Nine private Modal H200 jobs supported the [completion study](../claims/README.md). Four screened original Glimmer. Two ran Halo LoRA training for 15 steps each with 270 examples per run. The other three ran original receipt inference, fit diagnostics and the fresh code-value comparison. Together these jobs recorded 1,288 replies including repeats, both modes and incomplete replies. The local generators ran pytest, unittest and Python assertions. Two separate Modal CPU jobs checked the replays in the pinned Halo image. The two adapters remain separate from the selected SQL model.
+
+## Did the agent finish?
+
+Six additional private Modal jobs each used one H200 for the [whole-request study](../claims/finish/FINDINGS.md). Halo trained five Glimmer LoRA adapters. Two changed answer order. Three used varied practice with different seeds. Each saw 270 records in 15 updates. The jobs also ran original and longer reasoning controls, temporary Git and Python examples, a general check and independent reloads. The archive holds 3,392 prediction records including repeats and controls. The clean paired command took 531.650 seconds inside the confirmation container including the first download. See [timings](../claims/finish/results/confirm/elapsed.tsv) and [outputs](../claims/finish/results/).
+
+Hugging Face hosted Glimmer and ARC-Easy. Nebius contributed to earlier experiments described above. The whole-request study used synthetic practice and evaluation records authored with OpenAI GPT-6. Local Git and Python supplied executable observations. No Nebius output supplied a completion label.

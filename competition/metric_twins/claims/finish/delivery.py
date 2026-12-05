@@ -5,6 +5,7 @@ import random
 import subprocess
 import sys
 import tempfile
+from functools import cache
 from pathlib import Path
 
 from ..probe import write
@@ -113,7 +114,9 @@ def case(spec, variant, order):
         return item(name, text, "".join(checks[k][1] for k in order), variant)
 
 
+@cache
 def delivery():
+    """Execute once per replay process. Callers treat the generated rows as read-only."""
     rng = random.Random(1049)
     rows = []
     for spec in PROJECTS:

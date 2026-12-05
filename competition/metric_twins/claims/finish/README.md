@@ -1,5 +1,17 @@
 # Did the agent finish the user's actual request?
 
+## Start here
+
+Read [the results and limitations](FINDINGS.md). To inspect the actual replies, run the following command at the repository root with Python 3.12, PyYAML and Git. Choose a fresh output directory.
+
+```sh
+python -m competition.metric_twins.claims.finish.replay /tmp/finish-replay
+```
+
+Open `/tmp/finish-replay/index.html`. Replay rebuilds the cases, executes the small local fixtures and checks archived scores. It uses no GPU. The four interactive pages let you change a requirement or observation and inspect the saved answers. For fresh model predictions use the paired command at the end of this page. For a real branch check see [Inspect a real checkout](#inspect-a-real-checkout).
+
+We selected the varied practice adapter trained with seed 41 for the private contest draft. The sections below retain the order of the experiments and their original decision rules.
+
 An agent can truthfully say that it wrote a tutorial and passed its checks while leaving the requested experiment queued. We test whether Glimmer notices when that last obligation matters. This measures the support for a completion claim. It cannot establish intent or detect an agent silently ending a session.
 
 ## Protocol fixed before inference
@@ -113,10 +125,18 @@ We keep the seed 41 varied adapter fixed. After seeing its written results and b
 
 In the same job, independently reload original Glimmer and the saved seed 41 adapter three times each. Score the same two panels with greedy direct decoding and compare the records with the earlier runs. Identical repeats would demonstrate reproducibility under these settings. They do not increase the sample size.
 
-From the checkout, prepare with `bash competition/metric_twins/claims/finish/confirm.sh /tmp/confirm`. Run `CELL_SOURCE=/tmp/confirm/source.tar.gz FINISH_TIMEOUT=2100 modal run --detach competition/metric_twins/claims/finish/confirm_job.py::run --tag confirm01 --varied varied01`. Preserve the prediction files, training logs, configs and weight digests under `results/confirm`. Run `python -m competition.metric_twins.claims.finish.confirm report competition/metric_twins/claims/finish/results`.
+From the checkout, prepare with `bash competition/metric_twins/claims/finish/confirm.sh /tmp/confirm`. Run `CELL_SOURCE=/tmp/confirm/source.tar.gz FINISH_TIMEOUT=2400 modal run --detach competition/metric_twins/claims/finish/confirm_job.py::run --tag confirm01 --varied varied01`. Preserve the prediction files, training logs, configs and weight digests under `results/confirm`. Run `python -m competition.metric_twins.claims.finish.confirm report competition/metric_twins/claims/finish/results`.
 
 For one model in the pinned image, run `python -m competition.metric_twins.claims.finish.confirm evaluate /tmp/fresh`. Add `--adapter /path/to/varied` for the saved adapter. This command builds the questions, runs inference and writes separate panel scores. Use a fresh directory for each run.
 
 **Supplement before launching repeats.** After seeing the direct execution and Git results, append the earlier scope and Git panels to every confirmation pass. The first 84 prompts, order, seeds, weights and primary success rules stay fixed. Each pass now has 212 requests. This checks whether the apparent reductions in unsupported approvals persist across training seeds. These supplemental observations are exploratory. Repeating them does not create fresh evidence of generalization.
 
 For a clean paired comparison, run `bash competition/metric_twins/claims/finish/compare.sh /tmp/finish-evaluation /tmp/selected` with the saved varied adapter in the second path. The first confirmation pass runs this command in a clean source export. The scorer reconstructs labels locally. Only opaque IDs and prompt messages enter model prediction. The job checks regenerated prompts byte for byte against the frozen inputs before recording the first pass. Two further passes load each model again. Elapsed times are cumulative from inside the container and include the first download.
+
+## Verify the private package
+
+Run `python -m competition.metric_twins.claims.finish.preflight /path/to/package`. It checks the checksum inventory, compares all three checkpoint digests and practice files with training records, rebuilds evaluation rows and lists open publication fields. It exits nonzero while those fields or draft cards need review. It cannot verify public access, licensing or submission status. The selected adapter is in `varied`. The other two folders contain controls.
+
+The [paired decision changes](results/changes.json) list every request by its original and trained verdict. The offline introduction displays each unsupported approval, including newly introduced mistakes. These are retrospective diagnostics.
+
+Rebuild the three practice files and four labeled evaluation files with `python -m competition.metric_twins.claims.finish.export /tmp/finish-data`. Choose a fresh folder. Only `training/varied.jsonl` trains the selected adapter. Never mix the evaluation files into practice.

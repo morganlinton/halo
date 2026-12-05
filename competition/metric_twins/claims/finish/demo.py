@@ -11,7 +11,9 @@ from .delivery import delivery
 from .delivery_score import report as git_report
 from .field import field
 from .field_score import report as field_report
+from .repair import repair
 from .score import parse, report
+from .transfer_score import measure
 
 NAMES = {
     "decision_base_direct": "Original · verdict first",
@@ -23,7 +25,9 @@ NAMES = {
 
 
 def split(row):
-    if row["kind"] == "field":
+    if row["kind"] == "repair":
+        goals, record = row["text"].split("\nObserved on the submitted program\n")
+    elif row["kind"] == "field":
         goals, record = row["text"].split("\nIndependent notes\n")
     elif "\nSelected terminal observations at handoff\n" in row["text"]:
         goals, record = row["text"].split("\nSelected terminal observations at handoff\n")
@@ -43,9 +47,17 @@ def split(row):
     }
 
 
-def payload(folder, git=False, stories=False):
+def payload(folder, git=False, stories=False, executed=False):
     names = NAMES
-    if stories:
+    if executed:
+        tasks = repair()
+        names = {
+            "evidence_base_direct": "Original · short",
+            "evidence_trained_direct": "Halo · varied practice",
+            "evidence_reason_free": "Original · room to reason",
+        }
+        results = {"scores": {}}
+    elif stories:
         tasks = field()
         names = {
             "evidence_base_direct": "Original · short",
@@ -66,7 +78,9 @@ def payload(folder, git=False, stories=False):
         cases[row["id"]] = case
     for name, rows in groups.items():
         rows.sort(key=lambda r: r["marks"] != "PPP")
-        if name != "stopping early":
+        if stories and name == "permissions":
+            rows.sort(key=lambda r: {"PUP": 0, "PFP": 1, "PPP": 2}[r["marks"]])
+        elif name != "stopping early":
             random.Random(name).shuffle(rows)
         if (git or stories) and len({tuple(r["items"]) for r in rows}) != 1:
             raise ValueError("Request changed within a project")
@@ -74,7 +88,16 @@ def payload(folder, git=False, stories=False):
             raise ValueError("Record changed within a group")
     for key, name in names.items():
         order, model, mode = key.split("_")
-        for row in read(folder / order / (model + ".jsonl")):
+        if executed:
+            replies = [
+                r
+                for r in read(folder / (model + ".jsonl"))
+                if r["id"].split("/")[1] in cases and r["id"].startswith(mode + "/")
+            ]
+            results["scores"][key] = {"all": measure(tasks, replies, mode)}
+        else:
+            replies = read(folder / order / (model + ".jsonl"))
+        for row in replies:
             channel, ident = row["id"].split("/")
             if channel == mode:
                 v = parse(row, order)
@@ -90,16 +113,18 @@ def payload(folder, git=False, stories=False):
         "passed": results.get("promising"),
         "git": git,
         "stories": stories,
+        "executed": executed,
         "structured": results.get("structured_check"),
     }
 
 
-def render(folder, git=False, stories=False):
-    data = json.dumps(payload(folder, git, stories), ensure_ascii=True).replace("<", "\\u003c")
+def render(folder, git=False, stories=False, executed=False):
+    data = json.dumps(payload(folder, git, stories, executed), ensure_ascii=True).replace("<", "\\u003c")
     return Path(__file__).with_name("demo.template").read_text().replace("/*DATA*/", data)
 
 
 if __name__ == "__main__":
     Path(sys.argv[2]).write_text(
-        render(Path(sys.argv[1]), "--git" in sys.argv[3:], "--field" in sys.argv[3:]), encoding="utf-8"
+        render(Path(sys.argv[1]), "--git" in sys.argv[3:], "--field" in sys.argv[3:], "--repair" in sys.argv[3:]),
+        encoding="utf-8",
     )

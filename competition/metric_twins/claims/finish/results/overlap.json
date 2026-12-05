@@ -1,0 +1,48 @@
+{
+  "job_lists": {
+    "field": {
+      "comparisons": 12960,
+      "evaluation_id": "218de3942bd6390c",
+      "identical_gram_sets": 0,
+      "max_jaccard": 0.06986899563318777,
+      "practice_id": "a10fe65833509523"
+    },
+    "git": {
+      "comparisons": 12960,
+      "evaluation_id": "8c0673144367e1b8",
+      "identical_gram_sets": 0,
+      "max_jaccard": 0.046511627906976744,
+      "practice_id": "817a8502659d4ed1"
+    },
+    "scope": {
+      "comparisons": 21600,
+      "evaluation_id": "0e960b5588823894",
+      "identical_gram_sets": 0,
+      "max_jaccard": 0.05763688760806916,
+      "practice_id": "d736eead01eae681"
+    }
+  },
+  "varied": {
+    "field": {
+      "comparisons": 12960,
+      "evaluation_id": "cfb4df12b8464655",
+      "identical_gram_sets": 0,
+      "max_jaccard": 0.10126582278481013,
+      "practice_id": "fb8bedccc4fc98b2"
+    },
+    "git": {
+      "comparisons": 12960,
+      "evaluation_id": "34729b02d62c615a",
+      "identical_gram_sets": 0,
+      "max_jaccard": 0.06394557823129252,
+      "practice_id": "6cf3ae53f1665b93"
+    },
+    "scope": {
+      "comparisons": 21600,
+      "evaluation_id": "6f0450633e4fd1a7",
+      "identical_gram_sets": 0,
+      "max_jaccard": 0.09071274298056156,
+      "practice_id": "3269a5876b2f6030"
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # Metric Twins
 
+The private contest candidate asks [whether a coding agent finished the requested work](claims/finish/README.md). Start with [the evidence and limitations](claims/finish/FINDINGS.md). The earlier SQL selection below records a previous stage of the project.
+
 **Teaching AI to measure AI**
 
 Can an AI analyst measure coding-agent workflows accurately? Start with the [latest consistency comparison](effort/key_results/README.md), [initial results](effort/results/README.md), [coding workflow experiment](effort/README.md) and [contest plan](CONTEST.md).
