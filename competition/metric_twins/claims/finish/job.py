@@ -45,11 +45,11 @@ def run(tag: str, adapters: str = "", varied: bool = False):
     def call(*args):
         subprocess.run(["python3", "-u", *args], cwd=root, check=True)
 
-    def predict(order, name, weights="", reason=False):
+    def predict(order, name, weights="", reason=False, source=None):
         dest = out / order / (name + ".jsonl")
         code = f"from {predictor} import main; import sys; main(sys.argv[1],sys.argv[2],sys.argv[3] or None,1024,direct_only={not reason})"
         try:
-            call("-c", code, root / "input" / order / "questions.jsonl", dest, weights)
+            call("-c", code, source or root / "input" / order / "questions.jsonl", dest, weights)
         finally:
             volume.commit()
 
@@ -65,6 +65,10 @@ def run(tag: str, adapters: str = "", varied: bool = False):
             if varied:
                 predict(order, "previous", saved)
             else:
+                other = "decision" if order == "evidence" else "evidence"
+                cross = root / "input" / other / "cross.jsonl"
+                if cross.exists():
+                    predict(order, "cross", saved, source=cross)
                 predict(order, "trained", saved)
                 predict(order, "base")
                 continue

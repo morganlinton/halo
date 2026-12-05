@@ -130,3 +130,11 @@ def test_new_stories_change_observations():
         group = [t for t in rows if t["group"] == name]
         assert len({t["text"].split("Independent notes")[0] for t in group}) == 1
         assert sorted(t["marks"].replace("P", "") for t in group) == ["", "F", "U"]
+
+
+def test_order_normalization_never_repairs_the_verdict():
+    from .crossover import normalize  # noqa: PLC0415
+
+    row = {"output": "DONE P U P", "capped": False, "found": True}
+    assert normalize(row, "evidence")["output"] == "P U P DONE"
+    assert normalize({**row, "capped": True}, "evidence")["output"] == row["output"]
