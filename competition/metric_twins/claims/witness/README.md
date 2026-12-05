@@ -88,3 +88,17 @@ The shortcut failed. It used fewer generated tokens but accepted seven weak test
 Both original free misses reached the token ceiling. The direct comparison counts eight unparseable original answers as wrong. Ten trained direct replies had the right verdict with incorrect supporting numbers. No inference about intent follows from these checks. Where executing both versions is feasible, run the test directly.
 
 The [full record](transfer_results/routes.json) includes both readers, every retry and every error ID. Generate the comparison page with `python -m competition.metric_twins.claims.witness.overview /tmp/comparison.html`.
+
+### Can the answer contradict its own numbers?
+
+We designed this check after inspecting both panels. It replays saved replies and cannot establish a gain on unseen cases. Run it locally with Python from the repository root.
+
+```sh
+python -m competition.metric_twins.claims.witness.consistency 'assert actual > 1' 4 2 CAUGHT
+python -m competition.metric_twins.claims.witness.audit
+python -m competition.metric_twins.claims.witness.lesson /tmp/lesson.html
+```
+
+The first command exits 1 because both values pass. The checker handles integer comparisons and optional positive modulus without executing input. The replay keeps a direct approval only when the claimed values fail before and pass after. Otherwise it substitutes the original model’s saved longer reply. It counts both calls’ generated tokens. The answer key enters only when scoring.
+
+On the second panel this caught four of seven false approvals from the adapter and flagged no correct approvals. The remaining three rested on wrong values. The replay with the last complete answer reached 40 fully correct out of 48, with three false approvals and 29,293 generated tokens. Letting original Glimmer reason on every item reached 46, with zero false approvals and 42,542 tokens. The first panel gained nothing from the extra check. See [both readers and both starting models](results/consistency.json). A fresh evaluation would need new code families and a frozen decision rule.

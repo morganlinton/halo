@@ -1148,6 +1148,62 @@ result:
     - {"label": "Claim code values /48 strict first original vs trained verdict_pairs", "baseline": 16, "value": 15}
     - {"label": "Claim code values /48 strict first original vs trained right_verdict_wrong_values", "baseline": 3, "value": 3}
     - {"label": "Claim code values /48 strict first original vs trained retries", "baseline": 30, "value": 21}
+    - {"label": "Retrospective assertion check first last original vs trained first capped", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check first last original vs trained first complete", "baseline": 17, "value": 20}
+    - {"label": "Retrospective assertion check first last original vs trained first correct", "baseline": 37, "value": 40}
+    - {"label": "Retrospective assertion check first last original vs trained first false_approval", "baseline": 1, "value": 0}
+    - {"label": "Retrospective assertion check first last original vs trained first flagged_good", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check first last original vs trained first flagged_weak", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check first last original vs trained first invalid", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check first last original vs trained first missed_approval", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check first last original vs trained first retried", "baseline": 26, "value": 26}
+    - {"label": "Retrospective assertion check first last original vs trained first right_verdict_wrong_values", "baseline": 2, "value": 0}
+    - {"label": "Retrospective assertion check first last original vs trained first tokens", "baseline": 21513, "value": 16926}
+    - {"label": "Retrospective assertion check first last original vs trained first values", "baseline": 37, "value": 40}
+    - {"label": "Retrospective assertion check first last original vs trained first verdict", "baseline": 39, "value": 40}
+    - {"label": "Retrospective assertion check first last original vs trained first verdict_pairs", "baseline": 19, "value": 20}
+    - {"label": "Retrospective assertion check first strict original vs trained first capped", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check first strict original vs trained first complete", "baseline": 19, "value": 20}
+    - {"label": "Retrospective assertion check first strict original vs trained first correct", "baseline": 39, "value": 40}
+    - {"label": "Retrospective assertion check first strict original vs trained first false_approval", "baseline": 1, "value": 0}
+    - {"label": "Retrospective assertion check first strict original vs trained first flagged_good", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check first strict original vs trained first flagged_weak", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check first strict original vs trained first invalid", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check first strict original vs trained first missed_approval", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check first strict original vs trained first retried", "baseline": 38, "value": 26}
+    - {"label": "Retrospective assertion check first strict original vs trained first right_verdict_wrong_values", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check first strict original vs trained first tokens", "baseline": 27007, "value": 16926}
+    - {"label": "Retrospective assertion check first strict original vs trained first values", "baseline": 39, "value": 40}
+    - {"label": "Retrospective assertion check first strict original vs trained first verdict", "baseline": 39, "value": 40}
+    - {"label": "Retrospective assertion check first strict original vs trained first verdict_pairs", "baseline": 19, "value": 20}
+    - {"label": "Retrospective assertion check transfer last original vs trained first capped", "baseline": 1, "value": 2}
+    - {"label": "Retrospective assertion check transfer last original vs trained first complete", "baseline": 15, "value": 18}
+    - {"label": "Retrospective assertion check transfer last original vs trained first correct", "baseline": 37, "value": 40}
+    - {"label": "Retrospective assertion check transfer last original vs trained first false_approval", "baseline": 7, "value": 3}
+    - {"label": "Retrospective assertion check transfer last original vs trained first flagged_good", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check transfer last original vs trained first flagged_weak", "baseline": 0, "value": 4}
+    - {"label": "Retrospective assertion check transfer last original vs trained first invalid", "baseline": 1, "value": 2}
+    - {"label": "Retrospective assertion check transfer last original vs trained first missed_approval", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check transfer last original vs trained first retried", "baseline": 29, "value": 25}
+    - {"label": "Retrospective assertion check transfer last original vs trained first right_verdict_wrong_values", "baseline": 3, "value": 3}
+    - {"label": "Retrospective assertion check transfer last original vs trained first tokens", "baseline": 39066, "value": 29293}
+    - {"label": "Retrospective assertion check transfer last original vs trained first values", "baseline": 37, "value": 40}
+    - {"label": "Retrospective assertion check transfer last original vs trained first verdict", "baseline": 40, "value": 43}
+    - {"label": "Retrospective assertion check transfer last original vs trained first verdict_pairs", "baseline": 16, "value": 19}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first capped", "baseline": 1, "value": 2}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first complete", "baseline": 15, "value": 18}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first correct", "baseline": 37, "value": 40}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first false_approval", "baseline": 7, "value": 3}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first flagged_good", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first flagged_weak", "baseline": 0, "value": 4}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first invalid", "baseline": 1, "value": 2}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first missed_approval", "baseline": 0, "value": 0}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first retried", "baseline": 30, "value": 25}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first right_verdict_wrong_values", "baseline": 3, "value": 3}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first tokens", "baseline": 39628, "value": 29293}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first values", "baseline": 37, "value": 40}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first verdict", "baseline": 40, "value": 43}
+    - {"label": "Retrospective assertion check transfer strict original vs trained first verdict_pairs", "baseline": 16, "value": 19}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)

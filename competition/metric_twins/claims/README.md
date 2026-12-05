@@ -6,7 +6,7 @@ A release engineer needs to distinguish three cases. The checks passed, a check 
 
 Neither new adapter replaces the SQL candidate. Original Glimmer solved all 72 receipt cases with room to reason. The receipt adapter withheld every approval, even on its practice sample. A separate [code-value adapter](witness/README.md) improved immediate verdicts but accepted just as many weak tests on transfer. The original reasoning baseline was stronger.
 
-See the [clean replay record](verification.json). Run `bash competition/metric_twins/claims/replay.sh /tmp/claim-replay` from the project root with Python 3.12 and pytest. Choose a fresh output directory. This CPU replay regenerates executed labels, checks five reports and builds four offline pages. The archived outputs contain user-facing replies and token counts. Both adapters remain private diagnostics.
+See the [clean replay record](verification.json). Run `bash competition/metric_twins/claims/replay.sh /tmp/claim-replay` from the project root with Python 3.12 and pytest. Choose a fresh output directory. This CPU replay regenerates executed labels, checks six reports and builds five offline pages, including a walkthrough of the training run in `lesson.html`. The archived outputs contain user-facing replies and token counts. Both adapters remain private diagnostics.
 
 ## Development screen
 

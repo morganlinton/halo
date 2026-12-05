@@ -19,4 +19,7 @@ cmp "$out/routes.json" "$p/witness/results/routes.json"
 python -m "$m.witness.route" "$p/witness/transfer_results" --transfer > "$out/transfer.json"
 cmp "$out/transfer.json" "$p/witness/transfer_results/routes.json"
 python -m "$m.witness.overview" "$out/comparison.html"
-echo 'All five reports matched. Open receipts.html, green.html and values.html in the output directory.'
+python -m "$m.witness.audit" > "$out/consistency.json"
+cmp "$out/consistency.json" "$p/witness/results/consistency.json"
+python -m "$m.witness.lesson" "$out/lesson.html"
+echo 'All six reports matched. Open lesson.html for the training walkthrough.'
