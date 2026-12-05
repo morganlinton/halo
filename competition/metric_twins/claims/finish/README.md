@@ -2,7 +2,7 @@
 
 ## Start here
 
-Read [the results and limitations](FINDINGS.md). To inspect the actual replies, run the following command at the repository root with Python 3.12, PyYAML and Git. Choose a fresh output directory.
+Read [the results and limitations](FINDINGS.md) and [what we verified](verification.json). To inspect the actual replies, run the following command at the repository root with Python 3.12, PyYAML and Git. Choose a fresh output directory.
 
 ```sh
 python -m competition.metric_twins.claims.finish.replay /tmp/finish-replay

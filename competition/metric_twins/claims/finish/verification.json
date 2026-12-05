@@ -1,0 +1,26 @@
+{
+  "base_overlay": "A separate export of the pinned upstream base with the participant evaluator added regenerated the same 212 prompts byte for byte. This CPU check did not repeat GPU inference.",
+  "conventions": "The nonpassing test IDs match the earlier unmodified base run recorded in competition/metric_twins/effort/audit/retry_lab/image_checks.json. The conventions suite remains red.",
+  "gpu": "The clean paired command ran from the e5b213fe source export using unchanged Halo training code. It regenerated the frozen prompts. Repeated inference and training records are in results/confirm. Untouched upstream lacks this participant evaluator. No public artifact reload or submission is certified here.",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "local_clean_clone": "213 passed, 11 subtests passed in 80.11s (0:01:20)",
+  "local_lint": "ruff check . passed",
+  "local_replays": "Historical claim replay and full completion replay passed. The five completion HTML hashes matched the image. Local Chrome exercised 212 cases and the overview at widths 390 and 1150.",
+  "modal_cpu": {
+    "arc_rebuilt": true,
+    "conventions_exit": 1,
+    "conventions_summary": "24 failed, 723 passed, 4 skipped, 38 warnings, 19 errors, 4148 subtests passed in 432.10s (0:07:12)",
+    "pages": {
+      "field.html": "fa1cac5caf6b5f3fd362f6c638e53a6f568a1b7841c3eeda17ab5d4e4b22f99a",
+      "git.html": "3ad5077c4d1308f8a7f84da509d6500f2f7a9eaeccfa07995e0f51be2e6d9b4e",
+      "index.html": "0f7e4dd420d98aae7474c5fdfe86b7adb29656d0fdccb68dee0e370f151695f0",
+      "repair.html": "cc9efd97a12b5908c8b5750a22a15d314e9d2759e2897c3abd07250642ebe68b",
+      "scope.html": "ca28fccabd2889bcd77d2a17764cf55dd70a72bbae6460063b482a376bf33e80"
+    },
+    "python3 -m competition.metric_twins.claims.finish.replay /tmp/replay": "field matched. Original direct replies differing on repeat = 0",
+    "python3 -m pytest -q --import-mode=importlib competition/metric_twins": "213 passed, 3 warnings, 11 subtests passed in 121.17s (0:02:01)",
+    "ruff check .": "All checks passed!"
+  },
+  "package": "All seven exported data files matched the private package. The offline preflight verified 25 local files and reported pending publication fields and draft cards. No public download was checked.",
+  "source": "61ecd27677cd0e811ac514d614294c380f91fb5d"
+}
