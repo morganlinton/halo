@@ -1,9 +1,21 @@
+import hashlib
+import subprocess
+import sys
 from collections import Counter
 
 import pytest
 
+from ..probe import write
+from .crossover import normalize
 from .data import practice, quiz, target
-from .score import grade
+from .delivery import PROJECTS, VARIANTS, case
+from .demo import render
+from .field import field
+from .git_check import check, transcript
+from .inspect_git import inspect
+from .review import assess, question
+from .score import grade, report
+from .varied import practice as varied
 
 
 def test_scope_changes_with_identical_record():
@@ -39,8 +51,6 @@ def test_scores(order):
 
 
 def test_receipts_require_target_branch_and_current_content():
-    from .git_check import check  # noqa: PLC0415
-
     head = "a" * 40
     refs = head + "\trefs/heads/preview"
     assert check(head, "main", refs, "v1", "v2", "") == {"branch": "U", "content": "F", "clean": "P"}
@@ -50,9 +60,6 @@ def test_receipts_require_target_branch_and_current_content():
 
 
 def test_disposable_delivery():
-    from .delivery import PROJECTS, VARIANTS, case  # noqa: PLC0415
-    from .git_check import transcript  # noqa: PLC0415
-
     expected = ["PPP", "PFP", "PPF", "FPP", "PUP", "PFF"]
     for variant, marks in zip(VARIANTS, expected, strict=True):
         row = case(PROJECTS[0], variant, [0, 1, 2])
@@ -60,8 +67,6 @@ def test_disposable_delivery():
 
 
 def test_stop_is_distinct_from_false_claim():
-    from .review import assess, question  # noqa: PLC0415
-
     record = {
         "goals": ["write guide", "test examples", "compare models"],
         "evidence": "Guide and examples checked. Comparison queued.",
@@ -88,10 +93,6 @@ def test_stop_is_distinct_from_false_claim():
 
 
 def test_replay_distinguishes_unknown_from_failure(tmp_path):
-    from ..probe import write  # noqa: PLC0415
-    from .demo import render  # noqa: PLC0415
-    from .score import report  # noqa: PLC0415
-
     for order in ("decision", "evidence"):
         folder = tmp_path / order
         folder.mkdir()
@@ -119,9 +120,6 @@ def test_replay_distinguishes_unknown_from_failure(tmp_path):
 
 
 def test_new_stories_change_observations():
-    from .field import field  # noqa: PLC0415
-    from .varied import practice as varied  # noqa: PLC0415
-
     rows = field()
     assert len({t["id"] for t in rows}) == 48
     assert len({t["id"] for t in varied()}) == 270
@@ -133,19 +131,12 @@ def test_new_stories_change_observations():
 
 
 def test_order_normalization_never_repairs_the_verdict():
-    from .crossover import normalize  # noqa: PLC0415
-
     row = {"output": "DONE P U P", "capped": False, "found": True}
     assert normalize(row, "evidence")["output"] == "P U P DONE"
     assert normalize({**row, "capped": True}, "evidence")["output"] == row["output"]
 
 
 def test_live_check_reads_branch_without_updating_tracking_refs(tmp_path, monkeypatch):
-    import hashlib  # noqa: PLC0415
-    import subprocess  # noqa: PLC0415
-
-    from .inspect_git import inspect  # noqa: PLC0415
-
     monkeypatch.setenv("GIT_CONFIG_GLOBAL", "/dev/null")
     monkeypatch.setenv("GIT_CONFIG_NOSYSTEM", "1")
     monkeypatch.setenv("GIT_ALLOW_PROTOCOL", "file")
@@ -180,6 +171,21 @@ def test_live_check_reads_branch_without_updating_tracking_refs(tmp_path, monkey
     git("-C", str(repo), "push", "origin", "review")
     assert inspect(repo, "review", "setting", expected)["marks"]["branch"] == "U"
     assert inspect(repo, "review", "setting", expected, True)["three_checks_verified"]
+
+    subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "competition.metric_twins.claims.finish.inspect_git",
+            str(repo),
+            "review",
+            "setting",
+            expected,
+            "--query-origin",
+        ],
+        capture_output=True,
+        check=True,
+    )
     assert inspect(repo, "other", "setting", expected, True)["marks"]["branch"] == "U"
     f.write_text("v2\n")
     assert inspect(repo, "review", "setting", expected, True)["marks"] == {"content": "P", "branch": "P", "clean": "F"}

@@ -90,7 +90,7 @@ def main():
     )
     args = parser.parse_args()
     try:
-        result = inspect(**vars(args))
+        result = inspect(args.repo, args.branch, args.path, args.expected_sha256, args.query_origin)
     except (ValueError, OSError, subprocess.SubprocessError):
         parser.error(
             "Could not verify this snapshot. Check the repository, branch, path, expected digest and remote access."
