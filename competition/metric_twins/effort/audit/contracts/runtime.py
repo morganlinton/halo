@@ -8,7 +8,9 @@ import sys
 from pathlib import Path
 
 
-def train_compare(root, volume, seed, study, module_name, arms, extra, *, separate=False):
+def train_compare(
+    root, volume, seed, study, module_name, arms, extra, *, separate=False, paired=(), include_selected=True
+):
     dest = Path("/results") / study / str(seed)
     dest.mkdir(parents=True)
     data = Path("/tmp/build")
@@ -35,7 +37,7 @@ def train_compare(root, volume, seed, study, module_name, arms, extra, *, separa
     volume.commit()
     for arm in arms:
         trained = Path("/tmp") / arm
-        run("train-" + arm, ["muse.train", "vanilla", str(seed), data / arm, trained])
+        run("train-" + arm, ["muse.train", "paired" if arm in paired else "vanilla", str(seed), data / arm, trained])
         (checkpoint,) = trained.glob("checkpoint-*")
         saved = dest / arm
         saved.mkdir()
@@ -48,9 +50,11 @@ def train_compare(root, volume, seed, study, module_name, arms, extra, *, separa
     models = {**extra, **{arm: dest / arm for arm in arms}}
     if seed == 41 and separate:
         models = {**{"base-" + a: None for a in arms}, **models}
-    elif seed == 41:
+    elif seed == 41 and include_selected:
         selected = Path("/results/selected")
         models = {"base": None, "selected": selected, **models}
+    elif seed == 41:
+        models = {"base": None, **models}
     hashes = {
         name: hashlib.file_digest((path / "adapter_model.safetensors").open("rb"), "sha256").hexdigest()
         for name, path in models.items()
@@ -59,6 +63,7 @@ def train_compare(root, volume, seed, study, module_name, arms, extra, *, separa
     if (
         seed == 41
         and not separate
+        and include_selected
         and hashes["selected"] != "273c938a3c92f9ccc992e12d4280e399cc976ce3bf9a6f712c581585dc0ee51e"
     ):
         raise ValueError("Selected weights changed")
