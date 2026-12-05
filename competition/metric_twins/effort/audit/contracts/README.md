@@ -53,3 +53,11 @@ We froze the lessons at aa0091c1. Three private Modal H200 jobs trained nine Hal
 Contract solved 17 of 32 pairs in every run. Only nine of those pairs were common to all three. It beat the generic note by 2, 9 and 13 pairs. Against plain SQL the differences were −1, 0 and +3. This meets the modest rule we set in advance. The advantage over ordinary training is small. Original Glimmer solved three pairs and the earlier selected adapter solved none on this quiz.
 
 All three training conditions fell below the selected adapter on average on the earlier development quiz. On the separate historical replay, Direct 41 returned both numbers correctly in 2,090 of 2,280 executions. Contract 42 produced no usable answers. In one query it read a column called w from a table that only supplied wins. The model had learned to write w as a temporary name during training. That observation motivated a separate test of column naming.
+
+## Zero wins demonstration
+
+```bash
+python -m competition.metric_twins.effort.audit.contracts.demo competition/metric_twins/effort/audit/contracts/results /tmp/zero-wins.html
+```
+
+The script chooses the first question with a numerical base error from the sorted pairs all three Contract runs solved and base missed. It executes the archived predictions again on fixture 0-0 and three variations. The example illustrates a success. It does not estimate average improvement.

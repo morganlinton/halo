@@ -55,3 +55,18 @@ class Binding(unittest.TestCase):
                                     sql = mapping[prior.query(layout, rule, "direct")]
                                     result = {"columns": 2, "rows": db.execute(sql).fetchall()}
                                     self.assertEqual(grade(result, truth[2 * j + side]), ("correct", "same_rank"))
+
+    def test_silent_switch(self):
+        from .score import evaluate  # noqa: PLC0415
+
+        with tempfile.TemporaryDirectory() as tmp:
+            suites = {(0, 2): design.suite(Path(tmp), 0, 2)}
+            key = "bind/0/2/0/0"
+            wrong = evaluate(suites, (key, "SELECT unit,1.0*SUM(w)/SUM(n) FROM snap GROUP BY unit"))
+            self.assertEqual(wrong["counts"]["initial_correct"], 20)
+            self.assertGreater(wrong["counts"]["silent_switch"], 0)
+            self.assertFalse(wrong["passed"])
+            right = evaluate(suites, (key, design.reference(0, 2, 0)))
+            self.assertTrue(right["passed"])
+            broken = evaluate(suites, (key, "SELECT missing FROM snap"))
+            self.assertEqual(broken["counts"], {"execution_failure": 40})

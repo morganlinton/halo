@@ -19,3 +19,15 @@ for seed in 41 42 43; do
   modal run --detach competition/metric_twins/effort/audit/binding/modal_run.py::compare --seed "$seed"
 done
 ```
+
+## Replay
+
+Use Python 3.12 on macOS or Linux with libseccomp and the [pinned METR download](../../decisions/CONTEXT.md). The archive omits ARC question text. The preparation and collection steps verify the digest of the original prompts. The replay uses the saved responses and pinned answer labels. The HTML displays actual before and after outputs and recreates the exact synthetic rows locally.
+
+```bash
+d=competition/metric_twins/effort/audit/binding
+m=competition.metric_twins.effort.audit.binding
+python -m "$m.score" "$d/results" /tmp/metr-runs.jsonl > /tmp/binding.json
+cmp /tmp/binding.json "$d/results/report.json"
+python -m "$m.demo" "$d/results" /tmp/binding.html
+```
