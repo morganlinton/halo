@@ -55,5 +55,13 @@
     "FAILED tests/cpu/conventions/test_routed_first_step.py::test_a_halved_combine_fails_the_outputs_and_the_gradients_a_clear_factor_past[etp2]",
     "FAILED tests/cpu/conventions/test_routed_first_step.py::test_the_clean_path_passes_every_routed_check_a_clear_factor_inside[ep1]",
     "FAILED tests/cpu/conventions/test_routed_first_step.py::test_the_clean_path_passes_every_routed_check_a_clear_factor_inside[etp2]"
-  ]
+  ],
+  "follow_up": {
+    "commit": "eeee85de62a719c346453b42ce726e0fdce0edd1",
+    "commands": [
+      "ruff check .",
+      "python3 -m pytest -q --import-mode=importlib competition/metric_twins"
+    ],
+    "result": "Ruff passed. 147 passed, 3 warnings, 9 subtests passed. The convention comparison above was run separately on the indicated earlier revisions."
+  }
 }

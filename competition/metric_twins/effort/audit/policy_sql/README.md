@@ -67,3 +67,30 @@ As a diagnostic we tried all 16 practice expressions with both backup choices on
 python -m competition.metric_twins.effort.audit.policy_sql.copy_ceiling > /tmp/copies.json
 cmp /tmp/copies.json competition/metric_twins/effort/audit/policy_sql/copy_ceiling.json
 ```
+
+## Results
+
+Original Glimmer solved zero complete pairs with either interface. The helper alone raised individual successes from 8 to 30 of 128. With the same helper, Halo training solved 10, 5 and 11 complete pairs. Full SQL training solved 5, 2 and 4. Both comparisons cleared the rules set before inference. The short answers used 126,472 training tokens against 138,220 for full SQL, about 8.5% fewer.
+
+Every complete win came from familiar formulas. Only two of the 32 cases passed across all three short-SQL runs. Both tested two wins versus two misses with the same agent. On the 64 individual prompts combining new rules, original Glimmer with the helper solved nine. Training with it solved 8, 15 and 23. No model solved even one complete new pair.
+
+On the historical replay the trained short-SQL models returned both values correctly in 2,026 to 2,491 of 3,840 executions. Original Glimmer with the helper managed 945. The same 64 questions recur across overlapping samples. On the earlier development quiz short-SQL training lost to full SQL in every seed. All models passed the small science check.
+
+| Analyst | Robust /32 | Familiar /16 | New /16 | Strict /8 | Single /128 | History /16 | Correct /3840 | Reversed | Tie changes | Unusable | Dev /16 | ARC /32 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| base-raw | 0 | 0 | 0 | 0 | 8 | 0 | 163 | 759 | 939 | 889 | 4 | 32 |
+| raw-41 | 5 | 5 | 0 | 0 | 49 | 1 | 1451 | 434 | 303 | 0 | 14 | 32 |
+| base-projection | 0 | 0 | 0 | 0 | 30 | 0 | 945 | 366 | 464 | 780 | 4 | 32 |
+| projection-41 | 10 | 10 | 0 | 2 | 66 | 5 | 2026 | 319 | 243 | 60 | 7 | 32 |
+| raw-42 | 2 | 2 | 0 | 0 | 36 | 0 | 674 | 215 | 248 | 1860 | 15 | 32 |
+| projection-42 | 5 | 5 | 0 | 1 | 66 | 3 | 2064 | 212 | 361 | 0 | 7 | 32 |
+| raw-43 | 4 | 4 | 0 | 0 | 56 | 2 | 1598 | 246 | 253 | 780 | 9 | 32 |
+| projection-43 | 11 | 11 | 0 | 1 | 82 | 5 | 2491 | 151 | 126 | 0 | 7 | 32 |
+
+Strict counts distinctions solved under every layout and backup choice. History requires both meanings and phrasings on all historical comparisons. Correct, Reversed, Tie changes and Unusable count historical executions.
+
+Render the comparison locally with the following command.
+
+```bash
+python -m competition.metric_twins.effort.audit.policy_sql.demo competition/metric_twins/effort/audit/policy_sql/results /tmp/policy.html
+```

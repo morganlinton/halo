@@ -37,3 +37,14 @@ We chose this example and restored attempts after inspecting results. Only two q
 These are follow-ups to the [original comparison](../held_out/README.md). The selected adapter remains the ordinary seed 41 model chosen on development data. Each follow-up addresses a weakness seen earlier. Repeated development, historical and science checks are diagnostics. The project authors supplied the new questions. Similar operations, common prompts and shared histories limit independence. We make no claim of a general improvement in SQL reasoning.
 
 Halo trained all new adapters on Modal using the pinned Glimmer model and image. See [platform use](../PLATFORMS.md) and [image checks](retry_lab/image_checks.json). The [historical data notes](../decisions/CONTEXT.md) explain provenance and sampling limitations.
+
+## Rebuild the exact lessons
+
+This CPU command writes nine training files outside the checkout and checks their hashes against all 27 training records. The original system turn is included. No tokenizer or network is required. The second command shows how to retrain one arm on an H200 in the pinned Halo image. It downloads the pinned public model, uses the official recipe and writes a new checkpoint. The trainer's vanilla argument selects the single-turn file and accumulation setting. The directory selects the actual lessons.
+
+```bash
+python -m competition.metric_twins.effort.audit.export_lessons /tmp/metric-lessons
+python -m competition.metric_twins.muse.train vanilla 41 /tmp/metric-lessons/policy_sql/projection /tmp/metric-projection
+```
+
+Use the [single-model policy benchmark](policy_sql/README.md) to score a new checkpoint. Training can vary across runs. Only the archived prediction replay is expected to match byte for byte.

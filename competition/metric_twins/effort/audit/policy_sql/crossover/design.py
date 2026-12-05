@@ -82,11 +82,11 @@ def ledger(first, second):
     ]
 
 
-def truth(groups, mode):
+def truth(groups, mode, simulate=ledger):
     def start(left, right):
         def ticket(a, b):
             draws = permutations(a, 2) if mode == "repeat_draws" else product(a, b)
-            return average(ledger(x, y) for x, y in draws)
+            return average(simulate(x, y) for x, y in draws)
 
         return average(ticket(a, b) for a, b in zip(left, right, strict=True))
 
@@ -112,25 +112,25 @@ def histories():
         ]
 
 
-def suite(root):
+def suite(root, layout=LAYOUT, rules=RULES, samples=histories, simulate=ledger):
     tests = []
-    for i, groups in enumerate(histories()):
+    for i, groups in enumerate(samples()):
         path = root / f"history-{i}"
-        expected = {mode: truth(groups, mode) for mode in MODES}
+        expected = {mode: truth(groups, mode, simulate) for mode in MODES}
         with closing(sqlite3.connect(path)) as db:
-            db.execute(LAYOUT.ddl())
+            db.execute(layout.ddl())
             for agent, tasks in zip("AB", groups, strict=True):
                 for j, task in enumerate(tasks):
-                    db.executemany("INSERT INTO ci_events VALUES(?,?,NULL,?,?)", [(agent, j, *r) for r in task])
+                    db.executemany(f"INSERT INTO {layout.table} VALUES(?,?,NULL,?,?)", [(agent, j, *r) for r in task])
             db.commit()
             for mode in MODES:
-                for j, row in enumerate(RULES):
-                    rows = db.execute(target(LAYOUT, mode, row[2], "raw")).fetchall()
+                for j, row in enumerate(rules):
+                    rows = db.execute(target(layout, mode, row[2], "raw")).fetchall()
                     if grade({"columns": 2, "rows": rows}, expected[mode][j])[0] != "correct":
                         raise ValueError((mode, j, i))
         tests.append((path, expected))
     for mode in MODES:
-        for j in range(0, 8, 2):
+        for j in range(0, len(rules), 2):
             if {g[mode][j] == g[mode][j + 1] for _, g in tests} != {True, False}:
                 raise ValueError("Missing agreement or separation")
     return tests

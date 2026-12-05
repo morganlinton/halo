@@ -22,3 +22,17 @@ export PYTHONPATH="$PWD" CELL_SOURCE=/tmp/swap.tar.gz
 git archive --format=tar.gz HEAD competition/metric_twins jinja-templates/muse-glimmer > "$CELL_SOURCE"
 modal run --detach competition/metric_twins/effort/audit/policy_sql/crossover/modal_run.py::compare
 ```
+
+## Results
+
+Every model scored zero complete pairs in both interfaces. Neither training method met the transfer rule. Individual answers reveal a difference the strict score hides. Original Glimmer solved zero full-SQL questions and 12 short ones. Full-SQL training raised the first count to 12, 10 and 10, but its short scores were 15, 11 and 8. Short-SQL training solved 10, 2 and 13 short questions. Giving those same weights full SQL produced only 2, 1 and 3 successes. These results give little reason to rely on the models for new pricing rules.
+
+| Model | Full /8 | Short /8 | Full single /32 | Short single /32 | Full unusable /640 | Short unusable /640 |
+|---|---:|---:|---:|---:|---:|---:|
+| base | 0 | 0 | 0 | 12 | 101 | 0 |
+| raw-41 | 0 | 0 | 12 | 15 | 0 | 20 |
+| projection-41 | 0 | 0 | 2 | 10 | 321 | 0 |
+| raw-42 | 0 | 0 | 10 | 11 | 81 | 40 |
+| projection-42 | 0 | 0 | 1 | 2 | 182 | 80 |
+| raw-43 | 0 | 0 | 10 | 8 | 20 | 40 |
+| projection-43 | 0 | 0 | 3 | 13 | 200 | 40 |
