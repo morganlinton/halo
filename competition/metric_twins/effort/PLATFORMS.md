@@ -4,7 +4,7 @@
 
 Halo trained the adapters with its Muse Glimmer LoRA recipe. The [experiment instructions](README.md) pin the base model, Halo revision and Hopper image. The [generator](workflows.py) creates fictional logs, question templates and reference SQL locally. No hosted text generator supplied the final training rows.
 
-Hugging Face Jobs ran twenty-four single-H200 jobs for this experiment. The [decision pilot](choices/README.md) is exploratory and separate from the original held-out result. The durations below are provider running seconds, including setup. They total 25,581 seconds. Some jobs only evaluated models. The [held-out report](held_out/README.md) and [clean replay](held_out/verification.json) contain the final evidence.
+Hugging Face Jobs ran twenty-five single-H200 jobs for this experiment. The [decision pilot](choices/README.md) is exploratory and separate from the original held-out result. The durations below are provider running seconds, including setup. They total 25,975 seconds. Some jobs only evaluated models. The [held-out report](held_out/README.md) and [clean replay](held_out/verification.json) contain the final evidence.
 
 | Job | Seconds | Purpose |
 |---|---:|---|
@@ -32,6 +32,7 @@ Hugging Face Jobs ran twenty-four single-H200 jobs for this experiment. The [dec
 | coding-routing-audit-v1 | 1,133 | Compare prompts on both quizzes and retrain the selected Halo recipe. See the [audit](audit/results/README.md). |
 | coding-routing-control-v1 | 776 | Replay all three saved shuffled adapters on both quizzes with both prompts |
 | coding-routing-repeat-v1 | 507 | Complete the [worked comparison](audit/COMPARISON.md) across seeds |
+| coding-routing-prospect-v1 | 394 | Test three frozen logs on [fresh predictions](audit/witness/PROSPECT.md) |
 
 ## Earlier experiments
 

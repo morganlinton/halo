@@ -10,7 +10,7 @@
 <div class="scroll"><table><thead><tr><th>Three logs</th><th>Errors caught</th><th>Range</th></tr></thead><tbody id="coverage"></tbody></table></div>
 <p>Each control averages 4,960 combinations drawn from 32 logs. Search chooses logs that make paired questions disagree. Combinations reuse logs. The three frozen logs include one Nebius design and two follow-ups built from earlier failures.</p></section>
 <h2>Where does a query go wrong?</h2>
-<p>Choose an answer, then change the data beneath it. A query can give the right number by coincidence. The first independent failure shows exactly where it broke.</p>
+<p>Try query 3 on the DeepSeek log. All six adapters missed an issue that passed tests and received approval on different attempts. Switch to the repair log and the same mistake slips through. A query can give the right number by coincidence. The first independent failure shows exactly where it broke.</p>
 <section><label>Saved answer<select id="query"></select></label><h2 id="question"></h2><p id="models"></p><pre id="sql"></pre>
 <label>Test log<select id="log"></select></label><p id="verdict"></p>
 <div class="scroll"><table><thead><tr><th>Issue</th><th>Try</th><th>Requested</th><th>Ran</th><th>Effort</th><th>Pass</th><th>Accepted</th><th>Cents</th></tr></thead><tbody id="rows"></tbody></table></div><p id="tags"></p></section>
@@ -29,7 +29,7 @@ row('coverage',['Frozen suite',d.caught,'One suite']);
 for(const [k,x] of Object.entries(d.controls))row('coverage',[k,x.mean.toFixed(2),x.min+'–'+x.max]);
 for(const [k,x] of Object.entries(d.arms))row('arms',[k,x.pass||0,x.pairs,x.invalid||0]);
 const label=x=>missed.has(x.id)?'Missed':extra.has(x.id)?'Additional discrepancy':x.reference==='wrong'?'Caught':x.reference;
-for(const x of [...d.catalog].sort((a,b)=>Number(missed.has(b.id))-Number(missed.has(a.id))))el('query').add(new Option(label(x)+' · '+x.question+' · '+x.id,String(x.id)));
+for(const x of [...d.catalog].sort((a,b)=>Number(b.id===3)-Number(a.id===3)||Number(missed.has(b.id))-Number(missed.has(a.id))))el('query').add(new Option(label(x)+' · '+x.question+' · '+x.id,String(x.id)));
 const current=()=>d.catalog[Number(el('query').value)];
 const fmt=x=>x.error||JSON.stringify(x.rows.length===1&&x.rows[0].length===1?x.rows[0][0]:x.rows);
 function inspect(){const x=current(),k=el('log').value,[status,actual,expected]=x.fixed[k]||x.first_reference_failure.slice(1);
