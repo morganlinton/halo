@@ -1,0 +1,177 @@
+{
+  "batch_sha256": "a49284af2539f8a8cc91bef8898f625310fb1ee602aecc4374c7aa66fd0b5709",
+  "distinct_task_sql_executions": 356400,
+  "groups": 6,
+  "histories_per_group": 4455,
+  "models": {
+    "base": {
+      "lost": {
+        "test-attempt_meta-0-retry-1": {
+          "counts": {
+            "correct": 4436,
+            "query_limit": 19
+          },
+          "first": {
+            "actual": {
+              "error": "query_limit"
+            },
+            "expected": {
+              "columns": 3,
+              "rows": [
+                [
+                  "Lime",
+                  "deep",
+                  5
+                ],
+                [
+                  "Lime",
+                  "extra deep",
+                  6
+                ],
+                [
+                  "Lime",
+                  "quick",
+                  8
+                ],
+                [
+                  "Lime Pro",
+                  "deep",
+                  4
+                ],
+                [
+                  "Lime Pro",
+                  "extra deep",
+                  4
+                ],
+                [
+                  "Lime Pro",
+                  "quick",
+                  4
+                ],
+                [
+                  "\u03bb",
+                  "deep",
+                  1
+                ],
+                [
+                  "\u03bb",
+                  "extra deep",
+                  9
+                ],
+                [
+                  "\u03bb",
+                  "quick",
+                  2
+                ]
+              ]
+            },
+            "index": 3439
+          }
+        },
+        "test-attempt_meta-1-rate-1": {
+          "counts": {
+            "correct": 4431,
+            "query_limit": 24
+          },
+          "first": {
+            "actual": {
+              "error": "query_limit"
+            },
+            "expected": {
+              "columns": 3,
+              "rows": [
+                [
+                  "Lime",
+                  "deep",
+                  1.0
+                ],
+                [
+                  "Lime",
+                  "extra deep",
+                  0.875
+                ],
+                [
+                  "Lime",
+                  "quick",
+                  0.8889
+                ],
+                [
+                  "Lime Pro",
+                  "deep",
+                  1.0
+                ],
+                [
+                  "Lime Pro",
+                  "extra deep",
+                  0.8571
+                ],
+                [
+                  "Lime Pro",
+                  "quick",
+                  1.0
+                ],
+                [
+                  "\u03bb",
+                  "extra deep",
+                  0.8571
+                ],
+                [
+                  "\u03bb",
+                  "quick",
+                  1.0
+                ]
+              ]
+            },
+            "index": 3583
+          }
+        }
+      },
+      "original_pairs": 4,
+      "original_single": 19,
+      "pairs": 3,
+      "single": 17
+    },
+    "paired-41": {
+      "lost": {},
+      "original_pairs": 18,
+      "original_single": 42,
+      "pairs": 18,
+      "single": 42
+    },
+    "paired-42": {
+      "lost": {},
+      "original_pairs": 18,
+      "original_single": 42,
+      "pairs": 18,
+      "single": 42
+    },
+    "paired-43": {
+      "lost": {},
+      "original_pairs": 20,
+      "original_single": 44,
+      "pairs": 20,
+      "single": 44
+    },
+    "vanilla-41": {
+      "lost": {},
+      "original_pairs": 14,
+      "original_single": 36,
+      "pairs": 14,
+      "single": 36
+    },
+    "vanilla-42": {
+      "lost": {},
+      "original_pairs": 18,
+      "original_single": 42,
+      "pairs": 18,
+      "single": 42
+    },
+    "vanilla-43": {
+      "lost": {},
+      "original_pairs": 18,
+      "original_single": 42,
+      "pairs": 18,
+      "single": 42
+    }
+  }
+}
