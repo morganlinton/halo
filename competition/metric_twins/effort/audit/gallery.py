@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .binding import demo as binding
 from .contracts import demo as contracts
+from .log_sweep.six import demo as small
 from .policy_sql import demo as policy
 from .policy_sql.clarify import demo as clarify
 from .policy_sql.crossover import design
@@ -45,6 +46,7 @@ def build(metr, dest):
     contracts.render(HERE / "contracts/results", dest / "zero.html")
     binding.render(HERE / "binding/results", dest / "columns.html")
     policy.render(HERE / "policy_sql/results", dest / "policy.html")
+    small.build(dest / "six.html")
     clarify.render(dest / "one-number.html")
     four.build(dest / "four-row.zip")
     (dest / "four.html").write_bytes((HERE / "policy_sql/equivalence/demo.html").read_bytes())
