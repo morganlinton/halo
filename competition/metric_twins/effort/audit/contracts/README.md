@@ -31,3 +31,25 @@ d=competition/metric_twins/effort/audit/contracts
 python -m competition.metric_twins.effort.audit.contracts.score "$d/results" /tmp/metr-runs.jsonl > /tmp/contracts.json
 cmp /tmp/contracts.json "$d/results/report.json"
 ```
+
+## Results
+
+We froze the lessons at aa0091c1. Three private Modal H200 jobs trained nine Halo adapters. Direct used 104,248 tokens. Neutral used 106,552 and Contract used 106,300. The fresh quiz contains eight question pairs per layout with wording shared across layouts. The historical counts reuse 12 answers across overlapping comparisons. Every model saw the same prompts.
+
+| Model | Pairs /32 | Familiar /24 | New /8 | Single /64 | Dev /16 | METR correct /2280 | Reversed | Unusable |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| base | 3 | 2 | 1 | 15 | 4 | 1710 | 295 | 0 |
+| selected | 0 | 0 | 0 | 0 | 14 | 190 | 44 | 760 |
+| direct-41 | 18 | 18 | 0 | 41 | 15 | 2090 | 0 | 190 |
+| neutral-41 | 15 | 15 | 0 | 40 | 13 | 190 | 0 | 2090 |
+| contract-41 | 17 | 15 | 2 | 43 | 16 | 1710 | 4 | 380 |
+| direct-42 | 17 | 17 | 0 | 45 | 12 | 570 | 0 | 1710 |
+| neutral-42 | 8 | 6 | 2 | 29 | 6 | 190 | 0 | 1900 |
+| contract-42 | 17 | 16 | 1 | 40 | 11 | 0 | 0 | 2280 |
+| direct-43 | 14 | 14 | 0 | 37 | 7 | 950 | 52 | 1140 |
+| neutral-43 | 4 | 2 | 2 | 30 | 6 | 1140 | 46 | 760 |
+| contract-43 | 17 | 17 | 0 | 44 | 9 | 380 | 16 | 1864 |
+
+Contract solved 17 of 32 pairs in every run. Only nine of those pairs were common to all three. It beat the generic note by 2, 9 and 13 pairs. Against plain SQL the differences were −1, 0 and +3. This meets the modest rule we set in advance. The advantage over ordinary training is small. Original Glimmer solved three pairs and the earlier selected adapter solved none on this quiz.
+
+All three training conditions fell below the selected adapter on average on the earlier development quiz. On the separate historical replay, Direct 41 returned both numbers correctly in 2,090 of 2,280 executions. Contract 42 produced no usable answers. In one query it read a column called w from a table that only supplied wins. The model had learned to write w as a temporary name during training. That observation motivated a separate test of column naming.
