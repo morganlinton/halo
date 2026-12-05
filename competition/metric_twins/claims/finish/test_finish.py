@@ -138,3 +138,52 @@ def test_order_normalization_never_repairs_the_verdict():
     row = {"output": "DONE P U P", "capped": False, "found": True}
     assert normalize(row, "evidence")["output"] == "P U P DONE"
     assert normalize({**row, "capped": True}, "evidence")["output"] == row["output"]
+
+
+def test_live_check_reads_branch_without_updating_tracking_refs(tmp_path, monkeypatch):
+    import hashlib  # noqa: PLC0415
+    import subprocess  # noqa: PLC0415
+
+    from .inspect_git import inspect  # noqa: PLC0415
+
+    monkeypatch.setenv("GIT_CONFIG_GLOBAL", "/dev/null")
+    monkeypatch.setenv("GIT_CONFIG_NOSYSTEM", "1")
+    monkeypatch.setenv("GIT_ALLOW_PROTOCOL", "file")
+    repo = tmp_path / "work"
+    remote = tmp_path / "origin.git"
+
+    def git(*args):
+        return subprocess.run(
+            [
+                "git",
+                "-c",
+                "user.name=Fixture",
+                "-c",
+                "user.email=test@example.invalid",
+                "-c",
+                "core.hooksPath=/dev/null",
+                *args,
+            ],
+            cwd=tmp_path,
+            check=True,
+            capture_output=True,
+        ).stdout
+
+    git("init", "--bare", str(remote))
+    git("init", "-b", "review", str(repo))
+    git("-C", str(repo), "remote", "add", "origin", str(remote))
+    f = repo / "setting"
+    f.write_text("v1\n")
+    expected = hashlib.sha256(f.read_bytes()).hexdigest()
+    git("-C", str(repo), "add", "setting")
+    git("-C", str(repo), "commit", "-m", "First")
+    git("-C", str(repo), "push", "origin", "review")
+    assert inspect(repo, "review", "setting", expected)["marks"]["branch"] == "U"
+    assert inspect(repo, "review", "setting", expected, True)["three_checks_verified"]
+    assert inspect(repo, "other", "setting", expected, True)["marks"]["branch"] == "U"
+    f.write_text("v2\n")
+    assert inspect(repo, "review", "setting", expected, True)["marks"] == {"content": "P", "branch": "P", "clean": "F"}
+    git("-C", str(repo), "commit", "-am", "Second")
+    before = git("-C", str(repo), "show-ref")
+    assert inspect(repo, "review", "setting", expected, True)["marks"] == {"content": "F", "branch": "F", "clean": "P"}
+    assert git("-C", str(repo), "show-ref") == before

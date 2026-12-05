@@ -68,3 +68,19 @@ The frozen prompt file digest is `99d885080d3beec121f8e31d182d269a49a29f52bca361
 After inspecting the first short replies, we added a retrospective crossover. The delivery job also asks each frozen adapter the original 80 requests using the opposite output order. No training or primary score changes. Compare both adapters under each identical prompt. Report strict results and an additional reader that accepts either order. It only moves the verdict token. It never corrects a verdict or accepts extra text, missing answers or truncated replies. A format mismatch can itself be a consequence of training.
 
 The crossover prompt files are separate from the Git questions. The delivery archive contains no answer keys. Run `python -m competition.metric_twins.claims.finish.crossover competition/metric_twins/claims/finish/results` after obtaining both panels.
+
+### Inspect a real checkout
+
+For a trusted repository, the optional live checker collects three observations itself. Supply the intended branch, a repository-relative regular file and an independently known SHA-256 of its expected bytes. For example, set the variables below from the delivery specification and run from this competition checkout.
+
+```sh
+python -m competition.metric_twins.claims.finish.inspect_git "$checkout" "$branch" "$file" "$expected_sha256" --query-origin
+```
+
+It reads the committed file, asks origin for the named branch tip and checks porcelain status including untracked files. It never pushes, fetches tracking refs or stages edits. Omit the flag to leave remote delivery unverified. A hidden or absent remote ref stays unknown. Use a trusted, fully materialized checkout and remote with no concurrent edits. Ignored files, later changes, correctness of the specification and other user requirements remain outside these checks. Exit zero means only that these three observations matched. The benchmark's structured reader consumes saved transcripts. This live helper is separately unit-tested.
+
+### Boundaries of the data
+
+The scope panel treats the explicit list as authoritative. The tutorial story mentions a requested comparison in the agent narrative even in the version where the user lists only saving the tutorial. That wording is a potential distraction. Both versions stay in the published score calculations. The written cases and labels are authored together, without independent human annotation.
+
+The overlap check removes shared instructions, normalizes digits and whitespace, then compares character five-gram sets across practice and test bodies. It reports the closest pair in each comparison. Lexical distance cannot rule out shared concepts or shortcut learning. The Git projects repeat one workflow. The archive requests reuse one report format. Treat each panel as a separate diagnostic.
