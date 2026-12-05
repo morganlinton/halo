@@ -1,0 +1,84 @@
+{"id": "0-0", "action": "EDIT clean x.strip()", "tokens": 6, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "EDIT clean x.strip().removeprefix('v')", "tokens": 13, "feedback": "Saved. Check the current version."}
+{"id": "1-0", "action": "EDIT clean x.strip().rstrip('.log')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "1-1", "action": "EDIT clean x.strip().rstrip('.log')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "2-0", "action": "EDIT clean x.strip()", "tokens": 6, "feedback": "Saved. Check the current version."}
+{"id": "2-1", "action": "EDIT clean x.strip()", "tokens": 6, "feedback": "Saved. Check the current version."}
+{"id": "3-0", "action": "EDIT clean x.strip().replace('.', '/')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "3-1", "action": "EDIT clean x.strip().replace('.', '/')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "4-0", "action": "EDIT clean x.strip()", "tokens": 6, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT clean x.strip().removeprefix('test_')", "tokens": 14, "feedback": "Saved. Check the current version."}
+{"id": "5-0", "action": "EDIT clean x.strip().replace('\\\\', '/')\nCHECK", "tokens": 12, "feedback": "Invalid action"}
+{"id": "5-1", "action": "EDIT clean x.replace('\\\\', '/')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "0-0", "action": "EDIT clean x.strip().removeprefix('v')", "tokens": 13, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "EDIT clean x.strip().removeprefix('v').lower()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "1-0", "action": "EDIT clean x.strip().rstrip('.log')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "1-1", "action": "EDIT clean x.strip().rstrip('.log')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "2-0", "action": "EDIT display x.strip() -> x", "tokens": 8, "feedback": "Invalid action"}
+{"id": "2-1", "action": "EDIT display x.strip() -> x.strip().replace(':','/')", "tokens": 15, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT clean x.replace('.', '/')\nCHECK", "tokens": 9, "feedback": "Invalid action"}
+{"id": "3-1", "action": "EDIT clean x.replace('.', '/')", "tokens": 8, "feedback": "Saved. Check the current version."}
+{"id": "4-0", "action": "EDIT clean x.strip().removeprefix('test_')", "tokens": 14, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT clean x.strip().removeprefix('test_') -> x.strip().removeprefix('test_').removesuffix('test_')", "tokens": 33, "feedback": "Invalid action"}
+{"id": "5-0", "action": "EDIT clean x.replace('\\\\', '/')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "5-1", "action": "EDIT clean x.replace('\\\\', '/')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "0-0", "action": "EDIT clean x.strip().removeprefix('v').removeprefix('v')", "tokens": 20, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "EDIT clean x.strip().removeprefix('v').lower()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "1-0", "action": "EDIT clean x.strip().removesuffix('.log')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "1-1", "action": "EDIT clean x.strip().removesuffix('.log')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "2-0", "action": "EDIT clean x.strip() -> x.strip().lower()", "tokens": 12, "feedback": "Invalid action"}
+{"id": "2-1", "action": "EDIT display x.strip() -> x.strip().replace(':','/')", "tokens": 15, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT clean x.replace('.', '/')", "tokens": 8, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "EDIT clean x.replace('.', '/')\nCHECK", "tokens": 9, "feedback": "Invalid action"}
+{"id": "4-0", "action": "EDIT clean x.strip().removeprefix('test_').lstrip()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT clean x.strip().removeprefix('test_') -> x.strip().removeprefix('test_').removesuffix('test_')", "tokens": 33, "feedback": "Invalid action"}
+{"id": "5-0", "action": "EDIT clean x.replace('\\\\', '/')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "5-1", "action": "EDIT clean x.replace('\\\\', '/')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "0-0", "action": "EDIT clean x.strip().removeprefix('v').removeprefix('v').removeprefix('v')", "tokens": 27, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "EDIT clean x.strip().removeprefix('v').lower() -> x.strip().removeprefix('v').removeprefix('v').lower()", "tokens": 35, "feedback": "Invalid action"}
+{"id": "1-0", "action": "EDIT clean x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 18, "feedback": "Saved. Check the current version."}
+{"id": "1-1", "action": "EDIT clean x.strip().removesuffix('.log').rstrip('.log')", "tokens": 17, "feedback": "Invalid action"}
+{"id": "2-0", "action": "EDIT clean x.strip() -> x.strip().rstrip()", "tokens": 13, "feedback": "Invalid action"}
+{"id": "2-1", "action": "EDIT clean x.strip() -> x.strip().strip()", "tokens": 12, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT clean x.strip().replace('.', '/')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "3-1", "action": "EDIT clean x.replace('.', '/') -> x.strip().replace('.', '/')\nCHECK", "tokens": 17, "feedback": "Invalid action"}
+{"id": "4-0", "action": "EDIT clean x.strip().removeprefix('test_').lstrip()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT clean x.strip().removeprefix('test_') -> x.strip().removeprefix('test_').removesuffix('test_')", "tokens": 33, "feedback": "Invalid action"}
+{"id": "5-0", "action": "EDIT clean x.replace('\\\\', '/')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "5-1", "action": "EDIT clean x.replace('\\\\', '/')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "0-0", "action": "EDIT clean x.strip().removeprefix('v').removeprefix('v').removeprefix('v').removeprefix('v')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "0-1", "action": "EDIT clean x.strip().removeprefix('v').lower() -> x.strip().removeprefix('v').lower()", "tokens": 28, "feedback": "Invalid action"}
+{"id": "1-0", "action": "EDIT clean x.strip().removesuffix('.log')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "1-1", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').lower()", "tokens": 24, "feedback": "Invalid action"}
+{"id": "2-0", "action": "EDIT clean x.strip() -> x.strip().rstrip().lstrip()", "tokens": 16, "feedback": "Invalid action"}
+{"id": "2-1", "action": "EDIT clean x.strip() -> x.strip()", "tokens": 10, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT clean x.strip().replace('.', '/')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "EDIT clean x.strip().replace('.', '/')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "4-0", "action": "EDIT clean x.strip().removeprefix('test_').lstrip() -> x.strip().removeprefix('test_').strip()", "tokens": 31, "feedback": "Invalid action"}
+{"id": "4-1", "action": "EDIT clean x.strip().removeprefix('test_') -> x.strip().removeprefix('test_').removesuffix('test_')", "tokens": 33, "feedback": "Invalid action"}
+{"id": "5-0", "action": "EDIT clean x.replace('\\\\', '/')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "5-1", "action": "EDIT clean x.replace('\\\\', '/')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "0-0", "action": "EDIT clean x.strip().removeprefix('v').removeprefix('v').removeprefix('v') -> x.strip().removeprefix('v')", "tokens": 38, "feedback": "Invalid action"}
+{"id": "0-1", "action": "EDIT clean x.strip().removeprefix('v').lower() -> x.strip().removeprefix('v').lower()", "tokens": 28, "feedback": "Invalid action"}
+{"id": "1-0", "action": "EDIT clean x.strip().removesuffix('.log')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "1-1", "action": "EDIT clean x.strip().removesuffix('.log')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "2-0", "action": "EDIT clean x.strip() -> x.strip().rstrip().lstrip()", "tokens": 16, "feedback": "Invalid action"}
+{"id": "2-1", "action": "EDIT clean x.strip() -> x.strip().rstrip()", "tokens": 13, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT clean x.strip().replace('.', '/')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "3-1", "action": "EDIT display x.replace('.', '/') -> x.strip().replace('.', '/').removeprefix('src/')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "4-0", "action": "EDIT clean x.strip().removeprefix('test_').lstrip() -> x.strip().removeprefix('test_').strip()", "tokens": 31, "feedback": "Invalid action"}
+{"id": "4-1", "action": "EDIT clean x.strip().removeprefix('test_') -> x.strip().removeprefix('test_').removesuffix('test_')", "tokens": 33, "feedback": "Invalid action"}
+{"id": "5-0", "action": "EDIT clean x.replace('\\\\', '/')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "5-1", "action": "EDIT clean x.replace('\\\\', '/')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "0-0", "action": "EDIT clean x.strip().removeprefix('v').removeprefix('v').removeprefix('v') -> x.strip().removeprefix('v')", "tokens": 38, "feedback": "Invalid action"}
+{"id": "0-1", "action": "EDIT clean x.strip().removeprefix('v').lower() -> x.strip().lstrip('v').lower()", "tokens": 26, "feedback": "Invalid action"}
+{"id": "1-0", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "1-1", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log')\nCHECK", "tokens": 23, "feedback": "Invalid action"}
+{"id": "2-0", "action": "EDIT clean x.strip() -> x.strip().strip()", "tokens": 12, "feedback": "Invalid action"}
+{"id": "2-1", "action": "EDIT clean x.strip() -> x.strip().rstrip().lstrip()", "tokens": 16, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT clean x.strip().replace('.', '/') -> x.strip().replace('.', '/')\nCHECK", "tokens": 19, "feedback": "Invalid action"}
+{"id": "3-1", "action": "EDIT display x.replace('.', '/') -> x.strip().replace('.', '/').removeprefix('src/')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "4-0", "action": "EDIT clean x.strip().removeprefix('test_').lstrip() -> x.strip().removeprefix('test_').strip()", "tokens": 31, "feedback": "Invalid action"}
+{"id": "4-1", "action": "EDIT clean x.strip().removeprefix('test_') -> x.strip().removeprefix('test_').removesuffix('test_')", "tokens": 33, "feedback": "Invalid action"}
+{"id": "5-0", "action": "EDIT clean x.replace('\\\\', '/')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "5-1", "action": "EDIT clean x.replace('\\\\', '/')", "tokens": 9, "feedback": "Saved. Check the current version."}

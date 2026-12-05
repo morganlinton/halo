@@ -1,5 +1,7 @@
 # Metric Twins
 
+The newest experiment asks [whether Glimmer can finish the coding task itself](claims/act/FINDINGS.md). It uses a separate adapter.
+
 The private contest candidate asks [whether a coding agent finished the requested work](claims/finish/README.md). Start with [the evidence and limitations](claims/finish/FINDINGS.md). The earlier SQL selection below records a previous stage of the project.
 
 **Teaching AI to measure AI**

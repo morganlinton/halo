@@ -12,7 +12,7 @@ In the pinned Halo image on an H200, place the varied adapter at `/tmp/selected`
 bash competition/metric_twins/claims/finish/compare.sh /tmp/finish-evaluation /tmp/selected
 ```
 
-[Reproduction](metric_twins/claims/finish/README.md) includes offline replay. The [verification record](metric_twins/claims/finish/verification.json) lists outstanding upstream convention failures. We reused Halo, Meta’s weights and ARC-Easy for a small general check. Modal ran the comparisons. [Platform history](metric_twins/effort/PLATFORMS.md) separates earlier Nebius and Hugging Face work. Public artifacts, the writeup, the post and the public fork branch remain pending.
+[Reproduction](metric_twins/claims/finish/README.md) includes offline replay. The [verification record](metric_twins/claims/finish/verification.json) lists outstanding upstream convention failures. We reused Halo, Meta’s weights and ARC-Easy for a small general check. Modal ran the comparisons. [Platform history](metric_twins/effort/PLATFORMS.md) separates earlier Nebius and Hugging Face work. A [separate coding pilot](metric_twins/claims/act/FINDINGS.md) tests whether Glimmer can perform repairs itself. Public artifacts, the writeup, the post and the public fork branch remain pending.
 
 ## Acknowledgment
 

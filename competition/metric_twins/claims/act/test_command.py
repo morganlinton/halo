@@ -34,3 +34,28 @@ def test_blocking_every_stop_cannot_earn_repair_credit(tmp_path):
     assert result["totals"]["blocked_attempts"] == 84
     assert result["totals"]["timeout"] == 12
     assert result["totals"]["verified"] == 0
+
+
+def test_public_example_can_expose_double_application():
+    from .parity import witness  # noqa: PLC0415
+
+    s = sessions()["0-0"]
+    s.step("EDIT clean x.removeprefix('v')")
+    assert not s.failures()
+    assert witness(s.files(), "vBeta") == {"input": "vvBeta", "library": "vBeta", "command": "Beta"}
+    s.step("EDIT display x")
+    assert witness(s.files(), "vBeta") is None
+
+
+def test_counterexample_keeps_task_open_until_repaired():
+    from .retry import fresh  # noqa: PLC0415
+
+    s = fresh()["0-0"]
+    for action in ["CHECK", "EDIT clean x.removeprefix('v')", "CHECK", "DONE"]:
+        s.step(action)
+    assert not s.done and not s.checked
+    assert "vvBeta" in s.messages()[-1]["content"]
+    assert "vvrc" not in s.messages()[-1]["content"]
+    for action in ["EDIT display x", "CHECK", "DONE"]:
+        s.step(action)
+    assert s.score()["verified"] and len(s.history) == 7

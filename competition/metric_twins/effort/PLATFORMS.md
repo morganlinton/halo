@@ -66,3 +66,7 @@ Six additional private Modal jobs each used one H200 for the [whole-request stud
 Hugging Face hosted Glimmer and ARC-Easy. Nebius contributed to earlier experiments described above. The whole-request study used synthetic practice and evaluation records authored with OpenAI GPT-6. Local Git and Python supplied executable observations. No Nebius output supplied a completion label.
 
 One additional Modal CPU job checked the private candidate in the pinned Halo image. The [verification record](../claims/finish/verification.json) includes the passing project tests, matching offline pages and the outstanding Halo convention failures.
+
+## Coding repairs
+
+Three further private Modal H200 launches supported the [coding pilot](../claims/act/FINDINGS.md). One compared original Glimmer with a new Halo adapter trained for 11 updates on 198 next actions. A transfer launcher failed before inference. Its replacement compared the same models with and without an automatic stop check on two-file tasks. The private volume retains the checkpoint. Local Python replay checked generated files and tested a retrospective diagnostic. This pilot used no Nebius-generated records.

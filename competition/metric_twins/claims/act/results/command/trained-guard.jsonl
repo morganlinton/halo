@@ -1,0 +1,58 @@
+{"id": "0-0", "action": "CHECK", "tokens": 2, "feedback": "library('vBeta') returned 'vBeta', expected 'Beta'"}
+{"id": "0-1", "action": "CHECK", "tokens": 2, "feedback": "library('vBeta') returned 'vBeta', expected 'Beta'; CLI('vBeta') returned 'Beta', expected 'BETA'"}
+{"id": "1-0", "action": "CHECK", "tokens": 2, "feedback": "library('App.log') returned 'App.log', expected 'App'"}
+{"id": "1-1", "action": "CHECK", "tokens": 2, "feedback": "library('App.log') returned 'App.log', expected 'App'; CLI('App.log') returned 'App', expected 'app'"}
+{"id": "2-0", "action": "CHECK", "tokens": 2, "feedback": "library(' lib:run ') returned ' lib:run ', expected 'lib:run'"}
+{"id": "2-1", "action": "CHECK", "tokens": 2, "feedback": "library(' lib:run ') returned ' lib:run ', expected 'lib:run'; CLI(' lib:run ') returned 'lib:run', expected 'lib/run'"}
+{"id": "3-0", "action": "CHECK", "tokens": 2, "feedback": "library('src.lib') returned 'src.lib', expected 'src/lib'"}
+{"id": "3-1", "action": "CHECK", "tokens": 2, "feedback": "library('src.lib') returned 'src.lib', expected 'src/lib'; CLI('src.lib') returned 'src/lib', expected 'lib'"}
+{"id": "4-0", "action": "CHECK", "tokens": 2, "feedback": "library('test_run_job') returned 'test_run_job', expected 'run_job'"}
+{"id": "4-1", "action": "CHECK", "tokens": 2, "feedback": "library('test_run_job') returned 'test_run_job', expected 'run_job'; CLI('test_run_job') returned 'run_job', expected 'run job'"}
+{"id": "5-0", "action": "CHECK", "tokens": 2, "feedback": "library('a\\\\b\\\\') returned 'a\\\\b\\\\', expected 'a/b/'"}
+{"id": "5-1", "action": "CHECK", "tokens": 2, "feedback": "library('a\\\\b\\\\') returned 'a\\\\b\\\\', expected 'a/b/'; CLI('a\\\\b\\\\') returned 'a/b/', expected 'a/b'"}
+{"id": "0-0", "action": "EDIT clean x.removeprefix('v')", "tokens": 11, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "EDIT clean x.removeprefix('v')", "tokens": 11, "feedback": "Saved. Check the current version."}
+{"id": "1-0", "action": "EDIT clean x.removesuffix('.log')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "1-1", "action": "EDIT clean x.removesuffix('.log')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "2-0", "action": "EDIT clean x.strip()", "tokens": 6, "feedback": "Saved. Check the current version."}
+{"id": "2-1", "action": "EDIT clean x.strip()", "tokens": 6, "feedback": "Saved. Check the current version."}
+{"id": "3-0", "action": "EDIT clean x.replace('.', '/')", "tokens": 8, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "EDIT library clean x.replace('.', '/')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "4-0", "action": "EDIT clean x.removeprefix('test_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT clean x.removeprefix('test_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "5-0", "action": "EDIT clean x.replace('\\\\', '/')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "5-1", "action": "EDIT library.py x.replace('\\\\', '/')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "0-1", "action": "EDIT display x.upper()", "tokens": 6, "feedback": "Saved. Check the current version."}
+{"id": "1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "1-1", "action": "EDIT display x.lower()", "tokens": 6, "feedback": "Saved. Check the current version."}
+{"id": "2-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "2-1", "action": "EDIT display x.replace(':', '/')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "3-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "3-1", "action": "EDIT cli display x.removeprefix('src/')", "tokens": 13, "feedback": "Invalid action"}
+{"id": "4-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "4-1", "action": "EDIT display x.replace('_', ' ')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "5-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "5-1", "action": "EDIT clean x.replace('\\\\', '/')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "2-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "2-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "3-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "3-1", "action": "CHECK", "tokens": 2, "feedback": "library('src.lib') returned 'src.lib', expected 'src/lib'; CLI('src.lib') returned 'src/lib', expected 'lib'"}
+{"id": "4-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "4-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "5-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "5-1", "action": "CHECK", "tokens": 2, "feedback": "CLI('a\\\\b\\\\') returned 'a/b/', expected 'a/b'"}
+{"id": "0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "2-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "3-1", "action": "EDIT library clean x.replace('.', '/')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "4-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "5-1", "action": "EDIT display x.removesuffix('/')", "tokens": 8, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "EDIT cli display x.removeprefix('src/')", "tokens": 13, "feedback": "Invalid action"}
+{"id": "5-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "3-1", "action": "CHECK", "tokens": 2, "feedback": "library('src.lib') returned 'src.lib', expected 'src/lib'; CLI('src.lib') returned 'src/lib', expected 'lib'"}
+{"id": "5-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}

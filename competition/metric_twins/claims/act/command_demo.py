@@ -1,5 +1,6 @@
 """Show the observed two-file repairs, including every failed attempt and guard intervention."""
 
+import json
 import sys
 from html import escape
 from pathlib import Path
@@ -49,14 +50,27 @@ def page(root):
             traces.setdefault(ident, []).append(
                 f"<article><h3>{label}</h3><b>{verdict}</b><p>{errors}</p><ol>{''.join(steps[ident])}</ol><details><summary>Final files</summary><pre>{escape(s.source())}</pre></details></article>"
             )
+    checks = json.loads((root / "trained-parity.json").read_text())
     options = []
     sections = []
     for i, (ident, s) in enumerate(sessions().items()):
         pair, variant = map(int, ident.split("-"))
         options.append(f"<option>Pair {pair + 1} · {'Format the result' if variant else 'Keep the result'}</option>")
         goals = escape(s.rules["clean"].goal + ". " + s.rules["display"].goal + ".")
+        mismatch = checks.get(ident, {}).get("disagreement")
+        note = ""
+        if mismatch:
+            note = (
+                "<article><b>What a second check found after the experiment</b><p>On input <code>"
+                + escape(repr(mismatch["input"]))
+                + "</code>, the trained library returned <code>"
+                + escape(repr(mismatch["library"]))
+                + "</code>. The command returned <code>"
+                + escape(repr(mismatch["command"]))
+                + "</code>. A scripted repair removed the duplicate operation and passed the examples. Glimmer never saw this extra feedback.</p></article>"
+            )
         sections.append(
-            f"<section {'hidden' if i else ''}><h2>{goals}</h2><details><summary>Identical starting files for both variants</summary><pre>{escape(s.source())}</pre></details><div class='grid'>{''.join(traces[ident])}</div></section>"
+            f"<section {'hidden' if i else ''}><h2>{goals}</h2>{note}<details><summary>Identical starting files for both variants</summary><pre>{escape(s.source())}</pre></details><div class='grid'>{''.join(traces[ident])}</div></section>"
         )
     return f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>One fix, two entry points</title><style>
@@ -69,6 +83,7 @@ article{{min-width:0;background:white;border-radius:12px;padding:1.2em}}li,pre,c
 <p>A library and a command both have to work. Fixing one can break the other. Each pair starts with identical files and changes what the command should print.</p>
 <div class="scroll"><table><tr><th>Coding agent</th><th>Whole pairs /6</th><th>Code passes /12</th><th>Verified finishes /12</th><th>False DONE /12</th><th>Out of turns /12</th><th>Stops blocked</th></tr>{"".join(tables)}</table></div>
 <p>Each run gets seven actions per task. A verified finish requires working code on public and private examples, a passing check after the last edit and DONE. The optional runner replaces an unchecked DONE with a visible check. That costs a turn. Multiple stops can be blocked in a single task.</p>
+<p>Training improved working code from 2 to 8 of 12. It also introduced three false completion claims. Each followed a passing check. The stop rule never intervened. Select the first, second or fifth pair with unchanged output to see why.</p>
 <label>Inspect the recorded actions <select>{"".join(options)}</select></label>{"".join(sections)}
 <p>These are small synthetic repairs with restricted edits and one training seed. Every check ran the Python library and command in separate processes. Passing examples cannot establish general correctness.</p></main>
 <script>document.querySelector('select').onchange=e=>document.querySelectorAll('section').forEach((s,i)=>s.hidden=i!==e.target.selectedIndex)</script></html>"""

@@ -53,3 +53,17 @@ For the original pilot, build the interactive replay with `python -m competition
 ## Could a simple runner finish earlier?
 
 After inspecting the original rollout, add a retrospective control. Replay the observed actions and silently run the visible examples after each changed edit. Return the first version that passes. If none passes, leave the task open. Private examples grade the selected version only. This control adds test executions, supplies no feedback and cannot predict how the model would react to new feedback. It measures whether a simple runner could recover correct work already present in the trajectory. Report invalid actions and unchanged edits separately. Run `python -m competition.metric_twins.claims.act.diagnose /path/to/actions.jsonl`.
+
+## Replay the archived experiments
+
+Read [the results and limitations](FINDINGS.md). From the repository root, run the commands below with Python 3.12. The first checks the practice digest and recorded results. The other two build standalone HTML walkthroughs. No model or GPU is needed.
+
+```sh
+m=competition.metric_twins.claims.act
+r=competition/metric_twins/claims/act/results
+python -m $m.verify --command
+python -m $m.demo "$r" /tmp/pilot.html
+python -m $m.command_demo "$r/command" /tmp/command.html
+```
+
+The retrospective diagnostic in `parity.py` checks agreement only when explicitly required. The new `retry.py` runner returns a disagreement as feedback and keeps the same seven-action limit. To run it in the pinned image use `python -m competition.metric_twins.claims.act.retry /tmp/fresh-retry.jsonl --adapter /path/to/pilot`. This intervention was designed on the command results. Use new problems for independent evaluation.

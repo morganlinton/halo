@@ -1110,6 +1110,77 @@ result:
     - {"label": "Finish retrospective approval policy original vs unanimous deferred_supported", "baseline": 13, "value": 9}
     - {"label": "Finish retrospective approval policy original vs unanimous good", "baseline": 47, "value": 51}
     - {"label": "Finish retrospective approval policy original vs unanimous tokens", "baseline": 1060, "value": 3182}
+    # Separate single-seed coding pilot. No change to the selected reviewer.
+    - {"label": "Coding pilot all actions", "baseline": 126, "value": 66}
+    - {"label": "Coding pilot all false_done", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot all solved", "baseline": 14, "value": 18}
+    - {"label": "Coding pilot all tasks", "baseline": 18, "value": 18}
+    - {"label": "Coding pilot all timeout", "baseline": 18, "value": 0}
+    - {"label": "Coding pilot all unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot all verified", "baseline": 0, "value": 18}
+    - {"label": "Coding pilot already_correct actions", "baseline": 42, "value": 12}
+    - {"label": "Coding pilot already_correct false_done", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot already_correct solved", "baseline": 6, "value": 6}
+    - {"label": "Coding pilot already_correct tasks", "baseline": 6, "value": 6}
+    - {"label": "Coding pilot already_correct timeout", "baseline": 6, "value": 0}
+    - {"label": "Coding pilot already_correct unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot already_correct verified", "baseline": 0, "value": 6}
+    - {"label": "Coding pilot broken actions", "baseline": 42, "value": 30}
+    - {"label": "Coding pilot broken false_done", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot broken solved", "baseline": 3, "value": 6}
+    - {"label": "Coding pilot broken tasks", "baseline": 6, "value": 6}
+    - {"label": "Coding pilot broken timeout", "baseline": 6, "value": 0}
+    - {"label": "Coding pilot broken unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot broken verified", "baseline": 0, "value": 6}
+    - {"label": "Coding pilot partial actions", "baseline": 42, "value": 24}
+    - {"label": "Coding pilot partial false_done", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot partial solved", "baseline": 5, "value": 6}
+    - {"label": "Coding pilot partial tasks", "baseline": 6, "value": 6}
+    - {"label": "Coding pilot partial timeout", "baseline": 6, "value": 0}
+    - {"label": "Coding pilot partial unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot partial verified", "baseline": 0, "value": 6}
+    - {"label": "Coding pilot repairs actions", "baseline": 84, "value": 54}
+    - {"label": "Coding pilot repairs false_done", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot repairs solved", "baseline": 8, "value": 12}
+    - {"label": "Coding pilot repairs timeout", "baseline": 12, "value": 0}
+    - {"label": "Coding pilot repairs unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot repairs verified", "baseline": 0, "value": 12}
+    - {"label": "Coding pilot saw_failure", "baseline": 0, "value": 12}
+    - {"label": "Coding pilot verified_after_failure", "baseline": 0, "value": 12}
+    - {"label": "Coding pilot tokens", "baseline": 1818, "value": 327}
+    - {"label": "Coding pilot broader_repairs", "baseline": 5, "value": 12}
+    - {"label": "Coding pilot retrospective actions", "baseline": 84, "value": 54}
+    - {"label": "Coding pilot retrospective auto_broader", "baseline": 5, "value": 12}
+    - {"label": "Coding pilot retrospective auto_correct", "baseline": 8, "value": 12}
+    - {"label": "Coding pilot retrospective auto_stopped", "baseline": 8, "value": 12}
+    - {"label": "Coding pilot retrospective automatic_checks", "baseline": 19, "value": 18}
+    - {"label": "Coding pilot retrospective changed_edits", "baseline": 19, "value": 18}
+    - {"label": "Coding pilot retrospective checks", "baseline": 0, "value": 24}
+    - {"label": "Coding pilot retrospective ever_correct", "baseline": 8, "value": 12}
+    - {"label": "Coding pilot retrospective invalid", "baseline": 25, "value": 0}
+    - {"label": "Coding pilot retrospective multiline_invalid", "baseline": 16, "value": 0}
+    - {"label": "Coding pilot retrospective unchanged_edits", "baseline": 40, "value": 0}
+    - {"label": "Coding pilot two files plain actions", "baseline": 84, "value": 58}
+    - {"label": "Coding pilot two files plain blocked_attempts", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot two files plain both_variants", "baseline": 0, "value": 2}
+    - {"label": "Coding pilot two files plain false_done", "baseline": 0, "value": 3}
+    - {"label": "Coding pilot two files plain solved", "baseline": 2, "value": 8}
+    - {"label": "Coding pilot two files plain timeout", "baseline": 12, "value": 1}
+    - {"label": "Coding pilot two files plain tokens", "baseline": 1402, "value": 270}
+    - {"label": "Coding pilot two files plain unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot two files plain verified", "baseline": 0, "value": 8}
+    - {"label": "Coding pilot two files guarded actions", "baseline": 84, "value": 58}
+    - {"label": "Coding pilot two files guarded blocked_attempts", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot two files guarded both_variants", "baseline": 0, "value": 2}
+    - {"label": "Coding pilot two files guarded false_done", "baseline": 0, "value": 3}
+    - {"label": "Coding pilot two files guarded solved", "baseline": 2, "value": 8}
+    - {"label": "Coding pilot two files guarded timeout", "baseline": 12, "value": 1}
+    - {"label": "Coding pilot two files guarded tokens", "baseline": 1402, "value": 270}
+    - {"label": "Coding pilot two files guarded unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Coding pilot two files guarded verified", "baseline": 0, "value": 8}
+    - {"label": "Coding pilot retrospective parity disagreement", "baseline": 3, "value": 3}
+    - {"label": "Coding pilot retrospective parity identity_wrapper_passes_examples", "baseline": 2, "value": 3}
+    - {"label": "Coding pilot retrospective parity identity_wrapper_agrees", "baseline": 3, "value": 3}
     # Historical studies below use their own prompts, units and controls.
     - {"label": "Historical SQL selected adapter complete pairs /24", "baseline": 4, "value": 14}
     - {"label": "Original held-out runnable wrong answers /48, selected", "baseline": 24, "value": 12}
@@ -2276,7 +2347,7 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: "Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. Earlier work follows. One Nebius Token Factory request to zai-org/GLM-5.4 drafted six practice pairs. We edited four questions. Modal also built the pilot image. See competition/metric_twins/effort/PLATFORMS.md for the usage breakdown. One Modal CPU run verified 576 SQL fixture comparisons on 72 practice pairs. One Modal H200 app trained four adapters and evaluated five models on 64 development prompts in 34 minutes 5 seconds. Three more Modal H200 jobs trained twelve layout adapters and scored them and base Glimmer on the same 64 development questions. One additional download was stopped. Three further Modal H200 jobs trained six column-practice adapters and evaluated them against Glimmer. A fourth earlier Modal comparison trained nine adapters across three completed H200 jobs, with one stopped download attempt. Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Eleven CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. I also ran SQLite locally. The separate coding-agent claim experiments used nine Modal H200 jobs, including two Halo training runs, and two CPU replays in the pinned image. The completion entry adds six private Modal H200 jobs with five Halo training runs, a general probe, transfer checks and independent reloads. One further Modal CPU job verified the private package replay and recorded the upstream convention failures. Nebius supported earlier evidence and wording work only."
+  used: "Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. Earlier work follows. One Nebius Token Factory request to zai-org/GLM-5.4 drafted six practice pairs. We edited four questions. Modal also built the pilot image. See competition/metric_twins/effort/PLATFORMS.md for the usage breakdown. One Modal CPU run verified 576 SQL fixture comparisons on 72 practice pairs. One Modal H200 app trained four adapters and evaluated five models on 64 development prompts in 34 minutes 5 seconds. Three more Modal H200 jobs trained twelve layout adapters and scored them and base Glimmer on the same 64 development questions. One additional download was stopped. Three further Modal H200 jobs trained six column-practice adapters and evaluated them against Glimmer. A fourth earlier Modal comparison trained nine adapters across three completed H200 jobs, with one stopped download attempt. Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Eleven CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. I also ran SQLite locally. The separate coding-agent claim experiments used nine Modal H200 jobs, including two Halo training runs, and two CPU replays in the pinned image. The completion entry adds six private Modal H200 jobs with five Halo training runs, a general probe, transfer checks and independent reloads. One further Modal CPU job verified the private package replay and recorded the upstream convention failures. The separate coding pilot used three Modal H200 launches including one failed import, one Halo training run and a two-file comparison. Nebius supported earlier evidence and wording work only."
   url: ""  # where to look at what you built, for example a demo
   video: ""
 
