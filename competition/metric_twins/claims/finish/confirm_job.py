@@ -55,7 +55,17 @@ def run(tag: str, varied: str):
         volume.commit()
 
     call("-m", "competition.metric_twins.claims.validate", root / "vanilla.jsonl", out / "training.json")
-    for i in range(3):
+    fresh = Path("/tmp/finish-evaluation")
+    subprocess.run(
+        ["bash", "competition/metric_twins/claims/finish/compare.sh", fresh, selected], cwd=root, check=True
+    )
+    if (fresh / "base/confirm.jsonl").read_bytes() != (root / "confirm.jsonl").read_bytes():
+        raise ValueError("Regenerated prompts differ from frozen inputs")
+    for arm in ("base", "selected"):
+        shutil.copyfile(fresh / arm / "answers.jsonl", out / (arm + "0.jsonl"))
+    (out / "elapsed.tsv").write_text(f"clean-pair\t{time.monotonic() - start:.3f}\n")
+    volume.commit()
+    for i in range(1, 3):
         predict(out / f"base{i}.jsonl", "")
         predict(out / f"selected{i}.jsonl", selected)
     for seed in (73, 107):
