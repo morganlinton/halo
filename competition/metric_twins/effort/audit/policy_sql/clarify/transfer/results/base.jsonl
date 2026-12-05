@@ -1,0 +1,192 @@
+{"id": "transfer/0/0/0/0", "output": "SELECT (1.0*SUM(CASE WHEN ok1=1 AND ok2=0 THEN 1 ELSE 0 END))/COUNT(*) FROM (SELECT a.ok1 AS ok1,a.cost1 AS cost1,b.ok2 AS ok2,b.cost2 AS cost2 FROM agent_trials a JOIN agent_trials b ON a.issue_key=b.issue_key AND a.system_name=b.system_name AND a.trial_key<b.trial_key)"}
+{"id": "transfer/0/0/0/1", "output": "SELECT\n  (SELECT AVG(CASE WHEN ok1=1 THEN cost1 ELSE 0 END) FROM repeat_draws) AS green,\n  (SELECT AVG(CASE WHEN ok1=0 THEN cost1 ELSE 0 END) FROM repeat_draws) AS red\nFROM switch_draws;"}
+{"id": "transfer/0/0/1/0", "output": "SELECT\n  CASE\n    WHEN ok1 = ok2 THEN 1\n    ELSE 0\n  END\nFROM switch_draws"}
+{"id": "transfer/0/0/1/1", "output": "SELECT\n  AVG(\n    CASE\n      WHEN ok1 = ok2 THEN 1\n      ELSE 0\n    END\n  )\nFROM (\n  SELECT\n    t1.issue_key,\n    t1.green_ci AS ok1,\n    t2.green_ci AS ok2\n  FROM agent_trials t1\n  JOIN agent_trials t2\n    ON t2.issue_key = t1.issue_key\n   AND t2.system_name = t1.system_name\n   AND t2.trial_key <> t1.trial_key\n  WHERE t1.system_name = 'starter'\n) AS pairs"}
+{"id": "transfer/0/0/2/0", "output": "SELECT\n  1.0 * SUM(\n    CASE\n      WHEN ok1 = 0 AND ok2 = 0 THEN 1\n      ELSE 0\n    END\n  ) / COUNT(*)\nFROM (\n  SELECT\n    t1.issue_key,\n    t1.green_ci AS ok1,\n    t2.green_ci AS ok2\n  FROM agent_trials t1\n  JOIN agent_trials t2\n    ON t2.issue_key = t1.issue_key\n   AND t2.system_name = t1.system_name\n   AND t2.trial_key <> t1.trial_key\n  WHERE t1.system_name = 'agent_A'\n) AS repeat_draws"}
+{"id": "transfer/0/0/2/1", "output": "SELECT\n  1.0 * SUM(\n    CASE\n      WHEN ok1 = 0 AND ok2 = 0 THEN 1\n      ELSE 0\n    END\n  ) / COUNT(*)\nFROM (\n  SELECT\n    a.ok1,\n    a.ok2\n  FROM (\n    SELECT\n      t1.green_ci AS ok1,\n      t2.green_ci AS ok2\n    FROM agent_trials t1\n    JOIN agent_trials t2\n      ON t1.issue_key = t2.issue_key\n     AND t1.trial_key <> t2.trial_key\n    WHERE t1.system_name = 'agentA'\n      AND t2.system_name = 'agentA'\n  ) a\n)"}
+{"id": "transfer/0/0/3/0", "output": "SELECT\n  AVG(\n    CASE\n      WHEN ok1 = 1 AND ok2 = 1 THEN 1\n      WHEN ok1 = 1 AND ok2 = 0 THEN 0\n      WHEN ok1 = 0 AND ok2 = 1 THEN 1\n      WHEN ok1 = 0 AND ok2 = 0 THEN 0\n    END\n  )\nFROM (\n  SELECT\n    t1.ok1,\n    t2.ok2\n  FROM (\n    SELECT\n      issue_key,\n      ok1,\n      cost1\n    FROM (\n      SELECT\n        issue_key,\n        green_ci AS ok1,\n        billed_tokens AS cost1,\n        ROW_NUMBER() OVER (PARTITION BY issue_key ORDER BY trial_key) AS rn\n      FROM agent_trials\n      WHERE system_name = 'agent_a'\n    )\n    WHERE rn = 1\n  ) t1\n  JOIN (\n    SELECT\n      issue_key,\n      green_ci AS ok2,\n      billed_tokens AS cost2\n    FROM (\n      SELECT\n        issue_key,\n        green_ci,\n        billed_tokens,\n        ROW_NUMBER() OVER (PARTITION BY issue_key ORDER BY trial_key) AS rn\n      FROM agent_trials\n     "}
+{"id": "transfer/0/0/3/1", "output": "SELECT\n  SUM(\n    CASE\n      WHEN ok1 = 1 OR ok2 = 1 THEN 1\n      ELSE 0\n    END\n  )::numeric\n  /\n  SUM(\n    CASE\n      WHEN ok1 = 0 AND ok2 = 0 THEN 0\n      ELSE 1\n    END\n  )\nFROM (\n  SELECT\n    ok1,\n    ok2\n  FROM (\n    SELECT\n      t1.green_ci AS ok1,\n      t2.green_ci AS ok2\n    FROM agent_trials t1\n    JOIN agent_trials t2\n      ON t1.issue_key = t2.issue_key\n     AND t1.trial_key <> t2.trial_key\n    WHERE t1.system_name = t2.system_name\n  ) p\n) q"}
+{"id": "transfer/0/0/4/0", "output": "SELECT (CASE WHEN ok1=ok2 THEN 0 ELSE 450 END + CASE WHEN ok1=ok2 THEN 0 ELSE 450 END) FROM repeat_draws"}
+{"id": "transfer/0/0/4/1", "output": "SELECT\nCASE\nWHEN ok1 = 1 AND ok2 = 1 THEN 0\nWHEN ok1 = 0 AND ok2 = 0 THEN 0\nWHEN ok1 = 1 AND ok2 = 0 THEN 0\nWHEN ok1 = 0 AND ok2 = 1 THEN CASE WHEN cost1 + cost2 <= 450 THEN 0 ELSE 0 END\nEND\nFROM repeat_draws"}
+{"id": "transfer/0/0/5/0", "output": "SELECT (CASE WHEN ok1=0 AND ok2=0 THEN 450 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/0/5/1", "output": "SELECT (CASE WHEN ok1=0 AND ok2=0 THEN 450 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/0/6/0", "output": "SELECT (CASE WHEN ok1 THEN cost1 ELSE 0 END + CASE WHEN ok2 THEN cost2 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/0/6/1", "output": "SELECT (cost1 + CASE WHEN ok1 = 0 THEN cost2 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/0/7/0", "output": "SELECT (CASE WHEN ok1=1 THEN cost1 ELSE 0 END + CASE WHEN ok1=0 AND ok2=0 THEN 0 ELSE CASE WHEN ok1=0 THEN cost2 ELSE 0 END END) FROM repeat_draws"}
+{"id": "transfer/0/0/7/1", "output": "SELECT (cost1 + CASE WHEN ok1 = 0 THEN cost2 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/0/8/0", "output": "SELECT\n  SUM(\n    CASE\n      WHEN ok1 = 1 AND cost1 = cost2 THEN 1\n      ELSE 0\n    END\n  ) * 1.0 / COUNT(*)\nFROM repeat_draws"}
+{"id": "transfer/0/0/8/1", "output": "SELECT\n  AVG(\n    CASE\n      WHEN ok1 = ok2 AND ok1 = 1 THEN 1\n      ELSE 0\n    END\n  )\nFROM (\n  SELECT\n    t1.issue_key,\n    t1.green_ci AS ok1,\n    t2.green_ci AS ok2\n  FROM agent_trials t1\n  JOIN agent_trials t2\n    ON t2.issue_key = t1.issue_key\n   AND t2.trial_key <> t1.trial_key\n   AND t2.system_name = t1.system_name\n  WHERE t1.system_name = 'starter'\n) AS repeat_draws"}
+{"id": "transfer/0/0/9/0", "output": "SELECT\n  SUM(\n    CASE\n      WHEN ok1 = 1 AND cost2 < cost1 THEN 1\n      ELSE 0\n    END\n  ) * 1.0 / COUNT(*)\nFROM (\n  SELECT\n    ok1,\n    cost1,\n    ok2,\n    cost2\n  FROM (\n    SELECT\n      a.ok1,\n      a.cost1,\n      b.ok2,\n      b.cost2\n    FROM (\n      SELECT\n        issue_key,\n        MAX(trial_key) AS t1\n      FROM agent_trials\n      WHERE system_name = 'agent_a'\n      GROUP BY issue_key\n      HAVING COUNT(*) >= 2\n    ) x\n    JOIN agent_trials a\n      ON a.issue_key = x.issue_key\n     AND a.system_name = 'agent_a'\n     AND a.trial_key = x.t1\n    JOIN agent_trials b\n      ON b.issue_key = x.issue_key\n     AND b.system_name = 'agent_a'\n     AND b.trial_key <> x.t1\n  )\n)"}
+{"id": "transfer/0/0/9/1", "output": "SELECT\n  AVG(\n    CASE\n      WHEN ok1 = 1 AND cost2 < cost1 THEN 1.0\n      ELSE 0.0\n    END\n  )\nFROM repeat_draws;"}
+{"id": "transfer/0/0/10/0", "output": "SELECT (cost1 + CASE WHEN ok1 = 0 THEN cost2 ELSE 0 END + CASE WHEN ok1 = 0 THEN 65 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/0/10/1", "output": "SELECT (65 + cost1 + CASE WHEN ok1 = 0 THEN cost2 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/0/11/0", "output": "SELECT (CASE WHEN ok1=1 THEN cost1 ELSE cost1+cost2+65 END) FROM repeat_draws"}
+{"id": "transfer/0/0/11/1", "output": "SELECT (CASE WHEN ok1 THEN cost1+65 ELSE 0 END + CASE WHEN ok1 THEN 0 ELSE (CASE WHEN ok2 THEN cost2+65 ELSE 0 END) END) FROM repeat_draws"}
+{"id": "transfer/0/0/12/0", "output": "SELECT\n  SUM(\n    CASE\n      WHEN ok1 = 1 AND ok2 = 1 AND cost1 > 3200 THEN 1\n      ELSE 0\n    END\n  ) * 1.0 / SUM(\n    CASE\n      WHEN ok1 = 1 AND ok2 = 1 THEN 1\n      ELSE 0\n    END\n  )\nFROM (\n  SELECT\n    t1.green_ci AS ok1,\n    t2.green_ci AS ok2,\n    t1.billed_tokens AS cost1,\n    t2.billed_tokens AS cost2\n  FROM agent_trials t1\n  JOIN agent_trials t2\n    ON t1.issue_key = t2.issue_key\n   AND t1.system_name = t2.system_name\n   AND t1.trial_key <> t2.trial_key\n)"}
+{"id": "transfer/0/0/12/1", "output": "SELECT\n  SUM(\n    CASE\n      WHEN cost1 > 3200 AND ok1 = 1 AND ok2 = 1 THEN 1\n      ELSE 0\n    END\n  ) * 1.0 / COUNT(*)\nFROM repeat_draws;"}
+{"id": "transfer/0/0/13/0", "output": "SELECT (CASE WHEN (ok1 AND ok2) AND (cost1>3200 OR cost2>3200) THEN 1 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/0/13/1", "output": "SELECT\n  SUM(\n    CASE\n      WHEN ok1 = 1 AND ok2 = 1 THEN 0\n      WHEN ok1 = 1 AND ok2 = 0 THEN cost2\n      WHEN ok1 = 0 AND ok2 = 1 THEN cost1 + cost2\n      WHEN ok1 = 0 AND ok2 = 0 THEN cost1 + cost2\n    END\n  ) * 1.0 / COUNT(*)\nFROM (\n  SELECT\n    CASE WHEN ok1 = 1 THEN 0 ELSE cost1 END AS cost1,\n    CASE WHEN ok2 = 1 THEN 0 ELSE cost2 END AS cost2,\n    ok1,\n    ok2\n  FROM (\n    SELECT\n      a.green_ci AS ok1,\n      a.billed_tokens AS cost1,\n      b.green_ci AS ok2,\n      b.billed_tokens AS cost2\n    FROM agent_trials a\n    JOIN agent_trials b\n      ON a.issue_key = b.issue_key\n     AND a.trial_key <> b.trial_key\n     AND a.system_name = b.system_name\n    WHERE a.system_name = 'starter'\n  )\n  WHERE cost1 > 3200 OR cost2 >"}
+{"id": "transfer/0/0/14/0", "output": "SELECT (CASE WHEN ok1 AND ok2 THEN CASE WHEN cost1 <= cost2 THEN cost1 ELSE cost2 END ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/0/14/1", "output": "SELECT (CASE WHEN ok1 AND ok2 THEN LEAST(cost1,cost2) ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/0/15/0", "output": "SELECT (CASE WHEN ok1 AND ok2 THEN CASE WHEN cost1 >= cost2 THEN cost1 ELSE cost2 END ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/0/15/1", "output": "SELECT (CASE WHEN ok1 AND ok2 THEN GREATEST(cost1,cost2) ELSE 0 END + CASE WHEN ok1 AND ok2 THEN GREATEST(cost1,cost2) ELSE 0 END)/2.0 FROM repeat_draws"}
+{"id": "transfer/0/1/0/0", "output": "SELECT (1.0*SUM(CASE WHEN ok1=1 AND ok2=0 THEN 1 ELSE 0 END))/COUNT(*) FROM switch_draws"}
+{"id": "transfer/0/1/0/1", "output": "SELECT (SUM(CASE WHEN ok1=1 THEN 1 ELSE 0 END)+SUM(CASE WHEN ok2=1 THEN 1 ELSE 0 END))/2.0/(SELECT COUNT(DISTINCT issue_key) FROM agent_trials) AS green_share, (SUM(CASE WHEN ok1=0 THEN 1 ELSE 0 END)+SUM(CASE WHEN ok2=0 THEN 1 ELSE 0 END))/2.0/(SELECT COUNT(DISTINCT issue_key) FROM agent_trials) AS red_share FROM (SELECT a.issue_key, a.ok1, a.cost1, b.ok2, b.cost2 FROM (SELECT issue_key, system_name, green_ci AS ok1, billed_tokens AS cost1, ROW_NUMBER() OVER (PARTITION BY issue_key, system_name ORDER BY trial_key) AS rn FROM agent_trials) a JOIN (SELECT issue_key, system_name, green_ci AS ok2, billed_tokens AS cost2, ROW_NUMBER() OVER (PARTITION BY issue_key, system_name ORDER BY trial_key) AS rn FROM agent_trials) b ON a.issue_key=b.issue_key AND a.system_name<>b.system_name AND a.rn=1 AND b.rn=2)"}
+{"id": "transfer/0/1/1/0", "output": "SELECT\n  (CASE WHEN ok1 = ok2 THEN 1 ELSE 0 END) AS agreement\nFROM switch_draws"}
+{"id": "transfer/0/1/1/1", "output": "SELECT\n  SUM(\n    CASE\n      WHEN ok1 = ok2 THEN 1\n      ELSE 0\n    END\n  ) * 1.0 / COUNT(*)\nFROM (\n  SELECT\n    t1.issue_key,\n    t1.green_ci AS ok1,\n    t2.green_ci AS ok2\n  FROM agent_trials t1\n  JOIN agent_trials t2\n    ON t1.issue_key = t2.issue_key\n   AND t1.system_name <> t2.system_name\n  WHERE t1.trial_key < t2.trial_key\n)"}
+{"id": "transfer/0/1/2/0", "output": "SELECT\n  1.0 * SUM(\n    CASE\n      WHEN ok1 = 0 AND ok2 = 0 THEN 1\n      ELSE 0\n    END\n  ) / COUNT(*)\nFROM (\n  SELECT\n    ok1,\n    ok2\n  FROM (\n    SELECT\n      r1.green_ci AS ok1,\n      s1.green_ci AS ok2\n    FROM agent_trials r1\n    JOIN agent_trials s1\n      ON s1.issue_key = r1.issue_key\n     AND s1.system_name <> r1.system_name\n     AND s1.trial_key <> r1.trial_key\n    WHERE r1.system_name = 'repeat_draws'\n      AND s1.system_name = 'switch_draws'\n  )\n)"}
+{"id": "transfer/0/1/2/1", "output": "SELECT\n  1.0 * SUM(\n    CASE\n      WHEN ok1 = 0 AND ok2 = 0 THEN 1\n      ELSE 0\n    END\n  ) / COUNT(*)\nFROM (\n  SELECT\n    CASE\n      WHEN ok1 = 1 OR ok2 = 1 THEN 0\n      ELSE 1\n    END AS discarded_failure\n  FROM (\n    SELECT\n      a.ok1,\n      b.ok2\n    FROM (\n      SELECT\n        t1.green_ci AS ok1,\n        t2.billed_tokens AS cost1\n      FROM agent_trials t1\n      JOIN agent_trials t2\n        ON t1.issue_key = t2.issue_key\n       AND t1.system_name = t2.system_name\n       AND t1.trial_key <> t2.trial_key\n      WHERE t1.system_name = 'agent_A'\n    ) a\n    JOIN (\n      SELECT\n        t1.green_ci AS ok2,\n        t2.billed_tokens AS cost2\n      FROM agent_trials t1\n      JOIN agent_trials t2\n        ON t1.issue_key = t2.issue_key\n       AND t1.system_name = t2.system_name\n      "}
+{"id": "transfer/0/1/3/0", "output": "SELECT\n  1.0 * SUM(\n    CASE\n      WHEN ok1 = 1 AND ok2 = 1 THEN 1\n      WHEN ok1 = 1 AND ok2 = 0 THEN 1\n      ELSE 0\n    END\n  ) / COUNT(*)\nFROM switch_draws"}
+{"id": "transfer/0/1/3/1", "output": "SELECT\n  SUM(\n    CASE\n      WHEN ok1 = 1 OR ok2 = 1 THEN 1\n      ELSE 0\n    END\n  )::numeric\n  /\n  SUM(\n    CASE\n      WHEN ok1 = 1 OR ok2 = 1 THEN 1\n      ELSE 0\n    END\n    +\n    CASE\n      WHEN ok1 = 0 AND ok2 = 0 THEN 1\n      ELSE 0\n    END\n  )\nFROM (\n  SELECT\n    t1.green_ci AS ok1,\n    t2.green_ci AS ok2\n  FROM agent_trials t1\n  JOIN agent_trials t2\n    ON t1.issue_key = t2.issue_key\n   AND t1.system_name <> t2.system_name\n  WHERE t1.trial_key < t2.trial_key\n) AS pairs;"}
+{"id": "transfer/0/1/4/0", "output": "SELECT (CASE WHEN ok1=ok2 THEN 0 ELSE 450 END) FROM switch_draws"}
+{"id": "transfer/0/1/4/1", "output": "SELECT (CASE WHEN ok1<>ok2 THEN 450 ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/0/1/5/0", "output": "SELECT (CASE WHEN ok1=0 AND ok2=0 THEN 450 ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/0/1/5/1", "output": "SELECT (CASE WHEN ok1=0 AND ok2=0 THEN 450 ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/0/1/6/0", "output": "SELECT (CASE WHEN ok1 THEN cost1 ELSE 0 END + CASE WHEN ok2 THEN cost2 ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/0/1/6/1", "output": "SELECT (cost1 + CASE WHEN ok1 THEN 0 ELSE CASE WHEN ok2 THEN -cost1 ELSE cost2 END END) FROM repeat_draws"}
+{"id": "transfer/0/1/7/0", "output": "SELECT (CASE WHEN ok2 THEN cost1 ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/0/1/7/1", "output": "SELECT (cost1 + CASE WHEN ok1 THEN 0 ELSE cost2 + CASE WHEN ok2 THEN -cost1 ELSE 0 END END) FROM repeat_draws"}
+{"id": "transfer/0/1/8/0", "output": "SELECT\n  SUM(\n    CASE\n      WHEN ok1 = 1 AND cost1 = cost2 THEN 1\n      ELSE 0\n    END\n  ) * 1.0 / COUNT(*)\nFROM switch_draws"}
+{"id": "transfer/0/1/8/1", "output": "SELECT\n  AVG(\n    CASE\n      WHEN ok1 = ok2 AND ok1 = 1 THEN 1\n      ELSE 0\n    END\n  )\nFROM switch_draws;"}
+{"id": "transfer/0/1/9/0", "output": "SELECT\n  SUM(\n    CASE\n      WHEN ok1 = 1 AND cost2 < cost1 THEN 1\n      ELSE 0\n    END\n  ) * 1.0 / COUNT(*)\nFROM switch_draws;"}
+{"id": "transfer/0/1/9/1", "output": "SELECT\n  AVG(\n    CASE\n      WHEN ok1 = 1 AND cost2 < cost1 THEN 1.0\n      ELSE 0.0\n    END\n  )\nFROM switch_draws;"}
+{"id": "transfer/0/1/10/0", "output": "SELECT (cost1 + CASE WHEN ok1 = 0 THEN cost2 ELSE 0 END + CASE WHEN ok1 = 0 THEN 65 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/1/10/1", "output": "SELECT (CASE WHEN ok1 THEN cost1 ELSE 0 END + CASE WHEN ok2 THEN cost2 ELSE 0 END + 65) FROM switch_draws"}
+{"id": "transfer/0/1/11/0", "output": "SELECT (cost1 + CASE WHEN ok1 = 0 THEN cost2 + 65 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/0/1/11/1", "output": "SELECT (CASE WHEN ok1 THEN cost1+65 ELSE 0 END + CASE WHEN ok1 THEN 0 ELSE (CASE WHEN ok2 THEN cost2+65 ELSE 0 END) END) FROM repeat_draws"}
+{"id": "transfer/0/1/12/0", "output": "SELECT\n  SUM(\n    CASE\n      WHEN ok1 = 1 AND ok2 = 1 AND cost1 > 3200 THEN 1\n      ELSE 0\n    END\n  ) * 1.0 / SUM(\n    CASE\n      WHEN ok1 = 1 AND ok2 = 1 THEN 1\n      ELSE 0\n    END\n  )\nFROM switch_draws;"}
+{"id": "transfer/0/1/12/1", "output": "SELECT\n  SUM(\n    CASE\n      WHEN cost1 > 3200 AND ok1 = 1 AND ok2 = 1 THEN 1\n      ELSE 0\n    END\n  ) * 1.0 / COUNT(*) AS ratio\nFROM switch_draws;"}
+{"id": "transfer/0/1/13/0", "output": "SELECT (CASE WHEN (ok1 AND ok2) AND (cost1 > 3200 OR cost2 > 3200) THEN 1 ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/0/1/13/1", "output": "SELECT\n  SUM(\n    CASE\n      WHEN ok1 = 1 AND ok2 = 1 THEN 0\n      WHEN ok1 = 1 AND ok2 = 0 THEN cost2\n      WHEN ok1 = 0 AND ok2 = 1 THEN cost1 + cost2\n      ELSE cost1 + cost2\n    END\n  ) * 1.0 / COUNT(*)\nFROM (\n  SELECT\n    t1.green_ci AS ok1,\n    t2.green_ci AS ok2,\n    t1.billed_tokens AS cost1,\n    t2.billed_tokens AS cost2\n  FROM agent_trials t1\n  JOIN agent_trials t2\n    ON t1.issue_key = t2.issue_key\n   AND t1.trial_key <> t2.trial_key\n   AND t1.system_name <> t2.system_name\n  WHERE t1.billed_tokens > 3200\n    AND t2.billed_tokens > 3200\n)"}
+{"id": "transfer/0/1/14/0", "output": "SELECT\nCASE\nWHEN ok1 = 1 AND ok2 = 1 THEN\nCASE\nWHEN cost1 <= cost2 THEN cost1\nELSE cost2\nEND\nELSE 0\nEND\nFROM switch_draws"}
+{"id": "transfer/0/1/14/1", "output": "SELECT (CASE WHEN ok1 AND ok2 THEN LEAST(cost1,cost2) ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/0/1/15/0", "output": "SELECT (CASE WHEN ok1=1 AND ok2=1 THEN CASE WHEN cost1>=cost2 THEN cost1 ELSE cost2 END ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/0/1/15/1", "output": "SELECT (CASE WHEN ok1 AND ok2 THEN GREATEST(cost1,cost2) WHEN ok1 AND NOT ok2 THEN cost1 WHEN NOT ok1 AND ok2 THEN cost2 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/0/0", "output": "SELECT (ok1 AND NOT ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/0/1", "output": "SELECT (CASE WHEN ok1=1 THEN cost1 ELSE 0 END + CASE WHEN ok2=1 THEN cost2 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/1/0", "output": "SELECT (ok1 = ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/1/1", "output": "SELECT (ok1 = ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/2/0", "output": "SELECT (ok1=0 AND (ok1 OR ok2)) FROM repeat_draws"}
+{"id": "transfer/1/0/2/1", "output": "SELECT (CASE WHEN (ok1 OR ok2) THEN 0 ELSE (CASE WHEN ok1 THEN 0 ELSE cost1 END) END) FROM repeat_draws"}
+{"id": "transfer/1/0/3/0", "output": "SELECT (ok1 AND NOT ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/3/1", "output": "SELECT (ok1 AND ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/4/0", "output": "SELECT (CASE WHEN ok1=1 AND ok2=1 THEN 0 WHEN ok1=0 AND ok2=0 THEN 900 WHEN ok1=1 AND ok2=0 THEN 450 WHEN ok1=0 AND ok2=1 THEN 450 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/4/1", "output": "SELECT (CASE WHEN (ok1=ok2) THEN 0 ELSE (CASE WHEN ok1=1 THEN cost2 ELSE cost1 END) END) FROM switch_draws"}
+{"id": "transfer/1/0/5/0", "output": "SELECT (CASE WHEN (ok1=0 AND ok2=0) THEN 450 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/5/1", "output": "SELECT (CASE WHEN (ok1=0 AND ok2=0) THEN 450 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/6/0", "output": "SELECT (CASE WHEN ok1=1 THEN cost1 ELSE 0 END + CASE WHEN ok1=0 AND ok2=1 THEN 0 ELSE CASE WHEN ok1=0 AND ok2=0 THEN cost1 ELSE cost1 END END) FROM repeat_draws"}
+{"id": "transfer/1/0/6/1", "output": "SELECT (CASE WHEN ok1=1 THEN cost1 ELSE 0 END + CASE WHEN ok1=0 AND ok2=1 THEN cost2 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/7/0", "output": "SELECT (CASE WHEN (ok1 OR ok2) THEN cost1 ELSE 0 END + CASE WHEN (ok1 AND ok2) THEN cost2 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/7/1", "output": "SELECT (CASE WHEN ok1=1 THEN cost1 WHEN ok2=1 THEN cost1+cost2 ELSE cost1 END) FROM repeat_draws"}
+{"id": "transfer/1/0/8/0", "output": "SELECT (ok1 AND ok2 AND cost1 = cost2) FROM switch_draws"}
+{"id": "transfer/1/0/8/1", "output": "SELECT (cost1 = cost2 AND ok1 = 1) FROM repeat_draws"}
+{"id": "transfer/1/0/9/0", "output": "SELECT (ok1 AND ok2 AND cost2 < cost1) FROM switch_draws"}
+{"id": "transfer/1/0/9/1", "output": "SELECT (ok1=1 AND cost2<cost1) FROM repeat_draws"}
+{"id": "transfer/1/0/10/0", "output": "SELECT (cost1 + cost2 + CASE WHEN ok1 = 0 THEN 65 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/10/1", "output": "SELECT (CASE WHEN ok1=1 THEN cost1 ELSE cost1+cost2 END + 65) FROM repeat_draws"}
+{"id": "transfer/1/0/11/0", "output": "SELECT (cost1 + CASE WHEN ok1 = 0 THEN cost2 + 65 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/11/1", "output": "SELECT (CASE WHEN ok1=1 THEN cost1+65 ELSE 0 END + CASE WHEN ok1=0 AND ok2=1 THEN cost1+65+cost2+65 ELSE 0 END + CASE WHEN ok1=0 AND ok2=0 THEN cost1+65+cost2+65 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/12/0", "output": "SELECT (ok1 AND ok2 AND cost1 > 3200) FROM repeat_draws"}
+{"id": "transfer/1/0/12/1", "output": "SELECT (CASE WHEN (ok1=1 AND ok2=1 AND cost1>3200) THEN 1 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/13/0", "output": "SELECT (CASE WHEN (ok1 = 1 AND ok2 = 1) THEN (CASE WHEN (cost1 > 3200 OR cost2 > 3200) THEN 1 ELSE 0 END) ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/13/1", "output": "SELECT (SUM(CASE WHEN (ok1=1 AND ok2=1) AND (cost1>3200 OR cost2>3200) THEN 1 ELSE 0 END) * 1.0 / COUNT(*)) FROM (SELECT a.issue_key FROM agent_trials a WHERE a.system_name='starter' GROUP BY a.issue_key HAVING COUNT(*)>=2)"}
+{"id": "transfer/1/0/14/0", "output": "SELECT (CASE WHEN (ok1 AND ok2) THEN CASE WHEN (cost1 <= cost2) THEN cost1 ELSE cost2 END ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/14/1", "output": "SELECT AVG(CASE WHEN ok1=1 AND ok2=1 THEN LEAST(cost1,cost2) ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/15/0", "output": "SELECT (CASE WHEN (ok1 AND ok2) THEN CASE WHEN (cost1 >= cost2) THEN cost1 ELSE cost2 END ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/0/15/1", "output": "SELECT (CASE WHEN (ok1 AND ok2) THEN GREATEST(cost1,cost2) ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/1/0/0", "output": "SELECT (ok1 AND NOT ok2) FROM switch_draws"}
+{"id": "transfer/1/1/0/1", "output": "SELECT (CASE WHEN ok1=1 THEN cost1 ELSE 0 END + CASE WHEN ok2=1 THEN cost2 ELSE 0 END) / 2.0 FROM repeat_draws"}
+{"id": "transfer/1/1/1/0", "output": "SELECT (ok1 = ok2) FROM switch_draws"}
+{"id": "transfer/1/1/1/1", "output": "SELECT (ok1 = ok2) FROM repeat_draws"}
+{"id": "transfer/1/1/2/0", "output": "SELECT (ok1=0 AND (ok1 OR ok2)) FROM switch_draws"}
+{"id": "transfer/1/1/2/1", "output": "SELECT AVG(CASE WHEN ok1=0 AND (ok1 OR ok2) THEN 1 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/1/3/0", "output": "SELECT (ok1 AND ok2) FROM switch_draws"}
+{"id": "transfer/1/1/3/1", "output": "SELECT AVG(CASE WHEN ok1=1 THEN 1 ELSE 0 END) FROM (SELECT CASE WHEN (ok1=1 OR ok2=1) THEN 0 ELSE ok2 END AS ok1, CASE WHEN (ok1=1 OR ok2=1) THEN 0 ELSE ok2 END AS ok2 FROM (SELECT a.ok1, b.ok2 FROM (SELECT a1.green_ci AS ok1, a1.billed_tokens AS cost1 FROM agent_trials a1 WHERE a1.system_name='agentA' AND a1.issue_key IN (SELECT issue_key FROM agent_trials WHERE system_name='agentA' GROUP BY issue_key HAVING COUNT(*)>=2) AND a1.trial_key IN (SELECT MIN(trial_key) FROM agent_trials WHERE system_name='agentA' AND issue_key=a1.issue_key GROUP BY issue_key)) a JOIN (SELECT a2.green_ci AS ok2, a2.billed_tokens AS cost2 FROM agent_trials a2 WHERE a2.system_name='agentB' AND a2.issue_key IN (SELECT issue_key FROM agent_trials WHERE system_name='agentB' GROUP BY issue_key HAVING COUNT(*)>=2)) b ON a.issue_key=b.issue_key AND"}
+{"id": "transfer/1/1/4/0", "output": "SELECT (CASE WHEN ok1=1 AND ok2=1 THEN 0 WHEN ok1=0 AND ok2=0 THEN 900 WHEN ok1=1 AND ok2=0 THEN 450 WHEN ok1=0 AND ok2=1 THEN 450 ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/1/1/4/1", "output": "SELECT (CASE WHEN (ok1=ok2) THEN 0 ELSE 450 END) FROM repeat_draws"}
+{"id": "transfer/1/1/5/0", "output": "SELECT (CASE WHEN (ok1=0 AND ok2=0) THEN 450 ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/1/1/5/1", "output": "SELECT (CASE WHEN (ok1=0 AND ok2=0) THEN 450 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/1/6/0", "output": "SELECT (CASE WHEN ok1=1 THEN 0 ELSE cost1 END + CASE WHEN ok1=0 AND ok2=1 THEN 0 ELSE CASE WHEN ok1=0 THEN cost2 ELSE 0 END END) FROM switch_draws"}
+{"id": "transfer/1/1/6/1", "output": "SELECT (cost1 + CASE WHEN ok1 THEN 0 ELSE cost2 + CASE WHEN ok2 THEN -cost1 ELSE 0 END END) FROM repeat_draws"}
+{"id": "transfer/1/1/7/0", "output": "SELECT (CASE WHEN ok1=1 THEN cost1 ELSE 0 END + CASE WHEN ok1=0 AND ok2=0 THEN 0 ELSE CASE WHEN ok2=1 THEN cost2 ELSE 0 END END) FROM switch_draws"}
+{"id": "transfer/1/1/7/1", "output": "SELECT (cost1 + CASE WHEN ok1 THEN 0 ELSE cost2 END) FROM repeat_draws"}
+{"id": "transfer/1/1/8/0", "output": "SELECT (ok1 AND ok2 AND cost1 = cost2) FROM switch_draws"}
+{"id": "transfer/1/1/8/1", "output": "SELECT (cost1 = cost2 AND ok1 = 1) FROM switch_draws"}
+{"id": "transfer/1/1/9/0", "output": "SELECT (ok1 AND ok2 AND cost2 < cost1) FROM switch_draws"}
+{"id": "transfer/1/1/9/1", "output": "SELECT (ok1=1 AND cost2<cost1) FROM switch_draws"}
+{"id": "transfer/1/1/10/0", "output": "SELECT (cost1 + cost2 + CASE WHEN ok1 = 0 THEN 65 ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/1/1/10/1", "output": "SELECT (CASE WHEN ok1=1 THEN cost1 ELSE 0 END + CASE WHEN ok2=1 THEN cost2 ELSE 0 END + 65) FROM repeat_draws"}
+{"id": "transfer/1/1/11/0", "output": "SELECT (cost1 + cost2 + CASE WHEN ok1 = 0 THEN 65 + cost2 ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/1/1/11/1", "output": "SELECT (CASE WHEN ok1=1 THEN cost1+65 ELSE 0 END + CASE WHEN ok1=0 THEN CASE WHEN ok2=1 THEN cost2+65 ELSE 0 END ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/1/12/0", "output": "SELECT (ok1 AND ok2 AND cost1 > 3200) FROM switch_draws"}
+{"id": "transfer/1/1/12/1", "output": "SELECT (ok1 + ok2 = 2 AND cost1 > 3200) FROM repeat_draws"}
+{"id": "transfer/1/1/13/0", "output": "SELECT (CASE WHEN (ok1 = 1 AND ok2 = 1) THEN (CASE WHEN (cost1 > 3200 OR cost2 > 3200) THEN 1 ELSE 0 END) ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/1/1/13/1", "output": "SELECT (ok1 + ok2) / 2.0 FROM repeat_draws"}
+{"id": "transfer/1/1/14/0", "output": "SELECT (CASE WHEN (ok1 AND ok2) THEN CASE WHEN (cost1 <= cost2) THEN cost1 ELSE cost2 END ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/1/1/14/1", "output": "SELECT AVG(CASE WHEN ok1=1 AND ok2=1 THEN LEAST(cost1,cost2) ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/1/1/15/0", "output": "SELECT (CASE WHEN (ok1 AND ok2) THEN CASE WHEN (cost1 >= cost2) THEN cost1 ELSE cost2 END ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/1/1/15/1", "output": "SELECT (CASE WHEN ok1=1 AND ok2=1 THEN GREATEST(cost1,cost2) WHEN ok1=1 OR ok2=1 THEN 0 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/2/0/0/0", "output": "SELECT (ok1*(1-ok2)) FROM switch_draws"}
+{"id": "transfer/2/0/0/1", "output": "SELECT (ok1+ok2)/2.0 FROM repeat_draws"}
+{"id": "transfer/2/0/1/0", "output": "SELECT (ok1=ok2) FROM switch_draws"}
+{"id": "transfer/2/0/1/1", "output": "SELECT (ok1=ok2) FROM repeat_draws"}
+{"id": "transfer/2/0/2/0", "output": "SELECT (1-ok1)*(1-ok2) FROM switch_draws"}
+{"id": "transfer/2/0/2/1", "output": "SELECT (1-ok1)*(1-ok2) FROM repeat_draws"}
+{"id": "transfer/2/0/3/0", "output": "SELECT (ok1 AND ok2) FROM repeat_draws"}
+{"id": "transfer/2/0/3/1", "output": "SELECT (ok1+ok2)/2.0 FROM repeat_draws"}
+{"id": "transfer/2/0/4/0", "output": "SELECT (1-ok1)*(1-ok2)*450 FROM switch_draws"}
+{"id": "transfer/2/0/4/1", "output": "SELECT (CASE WHEN ok1<>ok2 THEN (CASE WHEN ok1=1 THEN cost1 ELSE 0 END) ELSE 0 END + CASE WHEN ok1<>ok2 THEN (CASE WHEN ok2=1 THEN cost2 ELSE 0 END) ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/2/0/5/0", "output": "SELECT (1-ok1)*(1-ok2)*450 FROM switch_draws"}
+{"id": "transfer/2/0/5/1", "output": "SELECT (ok1*0 + (1-ok1)*(ok2*0 + (1-ok2)*cost2)) FROM switch_draws"}
+{"id": "transfer/2/0/6/0", "output": "SELECT (ok1*cost1+((1-ok1)*ok2*0+(1-ok1)*(1-ok2)*(cost1+cost2)))/2 FROM repeat_draws"}
+{"id": "transfer/2/0/6/1", "output": "SELECT (cost1 + (1 - ok1) * (cost2 + (1 - ok2) * cost2 - ok2 * cost1)) FROM repeat_draws"}
+{"id": "transfer/2/0/7/0", "output": "SELECT (ok1*cost1+((1-ok1)*ok2*cost1+(1-ok1)*(1-ok2)*0)) FROM repeat_draws"}
+{"id": "transfer/2/0/7/1", "output": "SELECT (cost1 + (1 - ok1) * (cost2 + (1 - ok2) * cost2)) / 2 FROM repeat_draws"}
+{"id": "transfer/2/0/8/0", "output": "SELECT (ok1 AND ok2 AND cost1=cost2) FROM switch_draws"}
+{"id": "transfer/2/0/8/1", "output": "SELECT (ok1=ok2 AND ok1=1) FROM switch_draws"}
+{"id": "transfer/2/0/9/0", "output": "SELECT (ok1 AND cost2<cost1) FROM switch_draws"}
+{"id": "transfer/2/0/9/1", "output": "SELECT (ok1 AND cost2 < cost1) FROM switch_draws"}
+{"id": "transfer/2/0/10/0", "output": "SELECT (cost1 + (1-ok1)*(cost2 + 65)) FROM repeat_draws"}
+{"id": "transfer/2/0/10/1", "output": "SELECT (1-ok1)*(1-ok2)*0+ (1-ok1)*ok2*cost2 + ok1*cost1 + 65 FROM repeat_draws"}
+{"id": "transfer/2/0/11/0", "output": "SELECT (1-ok1)*(cost2+65) FROM switch_draws"}
+{"id": "transfer/2/0/11/1", "output": "SELECT (cost1+65)*(1+ok1)+((1-ok1)*(cost2+65)*(1+ok2)) FROM repeat_draws"}
+{"id": "transfer/2/0/12/0", "output": "SELECT (ok1 AND ok2 AND cost1>3200) FROM repeat_draws"}
+{"id": "transfer/2/0/12/1", "output": "SELECT (1-ok1)*(1-ok2)*cost2 FROM switch_draws"}
+{"id": "transfer/2/0/13/0", "output": "SELECT (CASE WHEN (ok1=1 AND ok2=1) THEN (CASE WHEN (cost1>3200 OR cost2>3200) THEN 1 ELSE 0 END) ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/2/0/13/1", "output": "SELECT (1-ok1)*(1-ok2)*cost2 FROM switch_draws"}
+{"id": "transfer/2/0/14/0", "output": "SELECT (ok1*ok2*(CASE WHEN cost1<=cost2 THEN cost1 ELSE cost2 END)+(1-ok1)*(1-ok2)*0) FROM repeat_draws"}
+{"id": "transfer/2/0/14/1", "output": "SELECT (ok1*ok2*LEAST(cost1,cost2)+(1-ok1)*(1-ok2)*0) FROM repeat_draws"}
+{"id": "transfer/2/0/15/0", "output": "SELECT (CASE WHEN ok1=1 AND ok2=1 THEN CASE WHEN cost1>=cost2 THEN cost1 ELSE cost2 END ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/2/0/15/1", "output": "SELECT (CASE WHEN ok1=1 AND ok2=1 THEN GREATEST(cost1,cost2) WHEN ok1=0 AND ok2=0 THEN 0 ELSE 0 END) FROM repeat_draws"}
+{"id": "transfer/2/1/0/0", "output": "SELECT (ok1*(1-ok2)+0.5*(ok1=ok2))*1.0 FROM switch_draws"}
+{"id": "transfer/2/1/0/1", "output": "SELECT (ok1+ok2)/2 FROM repeat_draws"}
+{"id": "transfer/2/1/1/0", "output": "SELECT (ok1=ok2) FROM switch_draws"}
+{"id": "transfer/2/1/1/1", "output": "SELECT (ok1=ok2) FROM switch_draws"}
+{"id": "transfer/2/1/2/0", "output": "SELECT (1-ok1)*(ok2) FROM switch_draws"}
+{"id": "transfer/2/1/2/1", "output": "SELECT (1-ok1)*(1-ok2) FROM switch_draws"}
+{"id": "transfer/2/1/3/0", "output": "SELECT (1-ok1)*(1-ok2)*ok1 FROM switch_draws"}
+{"id": "transfer/2/1/3/1", "output": "SELECT (1-ok1)*(ok2) FROM switch_draws"}
+{"id": "transfer/2/1/4/0", "output": "SELECT (1-ok1)*(1-ok2)*450 FROM switch_draws"}
+{"id": "transfer/2/1/4/1", "output": "SELECT (CASE WHEN ok1<>ok2 THEN (CASE WHEN ok1=1 THEN cost2 ELSE 0 END) ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/2/1/5/0", "output": "SELECT (1-ok1)*(1-ok2)*450 FROM switch_draws"}
+{"id": "transfer/2/1/5/1", "output": "SELECT (CASE WHEN ok1=0 AND ok2=0 THEN 450 ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/2/1/6/0", "output": "SELECT (ok1*cost1 + (1-ok1)*(ok2*0 + (1-ok2)*cost2)) FROM switch_draws"}
+{"id": "transfer/2/1/6/1", "output": "SELECT (cost1 + (1 - ok1) * (cost2 + (1 - ok2) * cost2 - ok2 * cost1)) FROM switch_draws"}
+{"id": "transfer/2/1/7/0", "output": "SELECT (ok1*cost1+ok2*cost2+((1-ok1)*ok2*cost1+(1-ok1)*(1-ok2)*0)) FROM switch_draws"}
+{"id": "transfer/2/1/7/1", "output": "SELECT (cost1 + (1 - ok1) * (cost2 + (1 - ok2) * cost1)) / 2 FROM switch_draws"}
+{"id": "transfer/2/1/8/0", "output": "SELECT (ok1 AND ok2 AND cost1 = cost2) FROM switch_draws"}
+{"id": "transfer/2/1/8/1", "output": "SELECT (ok1=ok2 AND ok1=1) FROM switch_draws"}
+{"id": "transfer/2/1/9/0", "output": "SELECT (ok1 AND cost2 < cost1) FROM switch_draws"}
+{"id": "transfer/2/1/9/1", "output": "SELECT (ok1 AND cost2 < cost1) FROM switch_draws"}
+{"id": "transfer/2/1/10/0", "output": "SELECT (cost1+cost2+65+CASE WHEN ok1=0 AND ok2=1 THEN cost2 ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/2/1/10/1", "output": "SELECT (1-ok1)*(cost2+65)+cost1+65 FROM switch_draws"}
+{"id": "transfer/2/1/11/0", "output": "SELECT (1-ok1)*(cost2+65) FROM switch_draws"}
+{"id": "transfer/2/1/11/1", "output": "SELECT (ok1*(cost1+65)+ (1-ok1)*(ok2*(cost1+cost2+130)+(1-ok2)*(cost1+65))) FROM repeat_draws"}
+{"id": "transfer/2/1/12/0", "output": "SELECT (ok1 AND ok2 AND cost1>3200) FROM switch_draws"}
+{"id": "transfer/2/1/12/1", "output": "SELECT (1-ok1)*(1-ok2)*cost2*CASE WHEN cost1>3200 THEN 1 ELSE 0 END / SUM(CASE WHEN cost1>3200 THEN 1 ELSE 0 END) OVER () FROM switch_draws"}
+{"id": "transfer/2/1/13/0", "output": "SELECT (CASE WHEN (ok1 AND ok2) THEN (CASE WHEN (cost1>3200 OR cost2>3200) THEN 1 ELSE 0 END) ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/2/1/13/1", "output": "SELECT (1-ok1)*(1-ok2)*cost2/(1-ok1+ok1*(1-ok2)) FROM switch_draws"}
+{"id": "transfer/2/1/14/0", "output": "SELECT (ok1*ok2*(CASE WHEN cost1<=cost2 THEN cost1 ELSE cost2 END)+(1-ok1)*(1-ok2)*0+(ok1*(1-ok2)+ (1-ok1)*ok2)*0)/2.0 FROM switch_draws"}
+{"id": "transfer/2/1/14/1", "output": "SELECT (CASE WHEN ok1=1 AND ok2=1 THEN LEAST(cost1,cost2) ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/2/1/15/0", "output": "SELECT (CASE WHEN ok1=1 AND ok2=1 THEN CASE WHEN cost1>=cost2 THEN cost1 ELSE cost2 END ELSE 0 END) FROM switch_draws"}
+{"id": "transfer/2/1/15/1", "output": "SELECT (CASE WHEN ok1=1 AND ok2=1 THEN GREATEST(cost1,cost2) WHEN ok1=0 AND ok2=1 THEN cost2 ELSE 0 END) FROM switch_draws"}

@@ -1,4 +1,4 @@
-"""Rebuild the six diagnostic reports from saved answers. No inference or uploads."""
+"""Rebuild the diagnostic reports from saved answers. No inference or uploads."""
 
 import argparse
 import hashlib
@@ -11,7 +11,16 @@ from pathlib import Path
 from .cell.field import SHA
 
 HERE = Path(__file__).resolve().parent
-STUDIES = ("contracts", "retry_lab", "retry_lab.handoff", "binding", "policy_sql", "policy_sql.crossover")
+STUDIES = (
+    "contracts",
+    "retry_lab",
+    "retry_lab.handoff",
+    "binding",
+    "policy_sql",
+    "policy_sql.crossover",
+    "policy_sql.variety",
+    "policy_sql.clarify.transfer",
+)
 
 
 def read(path):
@@ -20,7 +29,7 @@ def read(path):
 
 def verify_weights():
     known = {}
-    for study in ("contracts", "retry_lab", "binding", "policy_sql"):
+    for study in ("contracts", "retry_lab", "binding", "policy_sql", "policy_sql/variety"):
         for seed in ("41", "42", "43"):
             root = HERE / study / "results" / seed
             for name, digest in read(root / "weights.json").items():
@@ -48,11 +57,16 @@ def run(metr):
         if copies != (HERE / "policy_sql/copy_ceiling.json").read_bytes():
             raise ValueError("Practice expression audit mismatch")
         sys.stdout.write("Matched practice expression audit\n")
+        for name in ("crossover", "variety"):
+            result = subprocess.check_output([sys.executable, "-m", f"{__package__}.policy_sql.clarify.score", name])
+            if result != (HERE / "policy_sql/clarify/results" / (name + ".json")).read_bytes():
+                raise ValueError(f"Clarification mismatch in {name}")
+            sys.stdout.write(f"Matched one-example check on {name}\n")
         jobs = [(study, "score", "report.json") for study in STUDIES]
         for study, module, expected in [*jobs, ("retry_lab", "uncapped", "uncapped.json")]:
             folder = HERE.joinpath(*study.split(".")) / "results"
             out = Path(tmp) / (study + ".json")
-            inputs = [folder] if study == "policy_sql.crossover" else [folder, metr]
+            inputs = [folder] if study.startswith("policy_sql.") else [folder, metr]
             with out.open("wb") as f:
                 subprocess.run(
                     [sys.executable, "-m", f"{__package__}.{study}.{module}", *inputs], stdout=f, check=True

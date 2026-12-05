@@ -1,0 +1,192 @@
+{"id": "transfer/0/0/0/0", "output": "SELECT ok1*(1-ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/0/1", "output": "SELECT ok1*ok2 FROM repeat_draws"}
+{"id": "transfer/0/0/1/0", "output": "SELECT ok1*ok2+(1-ok1)*(1-ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/1/1", "output": "SELECT (ok1=ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/2/0", "output": "SELECT (1-ok1)*(ok1 OR ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/2/1", "output": "SELECT (1-ok1)*(ok1 OR ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/3/0", "output": "SELECT ok1*(ok1 OR ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/3/1", "output": "SELECT ok1*(ok1 OR ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/4/0", "output": "SELECT 450*(ok1<>ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/4/1", "output": "SELECT 450*(ok1<>ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/5/0", "output": "SELECT 450*(2-ok1)*(2-ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/5/1", "output": "SELECT (1-ok1)*(1-ok2)*(450-cost1-cost2) FROM repeat_draws"}
+{"id": "transfer/0/0/6/0", "output": "SELECT cost1*(1-ok1*ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/6/1", "output": "SELECT cost1+((1-ok1)*(cost2+ok2*cost1)) FROM repeat_draws"}
+{"id": "transfer/0/0/7/0", "output": "SELECT cost1*(ok1 OR ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/7/1", "output": "SELECT cost1+((1-ok1)*(cost2-ok2*cost1)) FROM repeat_draws"}
+{"id": "transfer/0/0/8/0", "output": "SELECT ok1*(cost2=cost1) FROM repeat_draws"}
+{"id": "transfer/0/0/8/1", "output": "SELECT (cost1=ok1*cost2)*(ok1=1) FROM repeat_draws"}
+{"id": "transfer/0/0/9/0", "output": "SELECT ok1*(cost2<cost1) FROM repeat_draws"}
+{"id": "transfer/0/0/9/1", "output": "SELECT ok1*(cost2<cost1) FROM repeat_draws"}
+{"id": "transfer/0/0/10/0", "output": "SELECT cost1+((1-ok1)*(cost2+65)) FROM repeat_draws"}
+{"id": "transfer/0/0/10/1", "output": "SELECT cost1+65+((1-ok1)*cost2) FROM repeat_draws"}
+{"id": "transfer/0/0/11/0", "output": "SELECT cost1+((1-ok1)*(cost2+65)) FROM repeat_draws"}
+{"id": "transfer/0/0/11/1", "output": "SELECT cost1+65*ok1+ok1*(cost2+65*ok2) FROM repeat_draws"}
+{"id": "transfer/0/0/12/0", "output": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws"}
+{"id": "transfer/0/0/12/1", "output": "SELECT (cost1>3200)*ok1*ok2 FROM repeat_draws"}
+{"id": "transfer/0/0/13/0", "output": "SELECT (ok1*ok2)*(cost1>3200 OR cost2>3200) FROM repeat_draws"}
+{"id": "transfer/0/0/13/1", "output": "SELECT (cost1>3200 OR cost2>3200) FROM repeat_draws"}
+{"id": "transfer/0/0/14/0", "output": "SELECT (ok1*ok2)*(cost1<cost2)*cost2+(ok1*ok2)*(cost1>=cost2)*cost1 FROM repeat_draws"}
+{"id": "transfer/0/0/14/1", "output": "SELECT (ok1*ok2)*(cost1<cost2)*cost1 FROM repeat_draws"}
+{"id": "transfer/0/0/15/0", "output": "SELECT (ok1*ok2)*(cost1>cost2)*cost1+(ok1*ok2)*(cost1<=cost2)*cost2 FROM repeat_draws"}
+{"id": "transfer/0/0/15/1", "output": "SELECT (ok1*ok2)*(MAX(cost1,cost2)) FROM repeat_draws"}
+{"id": "transfer/0/1/0/0", "output": "SELECT ok1*(1-ok2) FROM switch_draws"}
+{"id": "transfer/0/1/0/1", "output": "SELECT (ok1*ok2)/(cost1+cost2) FROM switch_draws"}
+{"id": "transfer/0/1/1/0", "output": "SELECT ok1=ok2 FROM switch_draws"}
+{"id": "transfer/0/1/1/1", "output": "SELECT (ok1=ok2) FROM switch_draws"}
+{"id": "transfer/0/1/2/0", "output": "SELECT (1-ok1)*(ok1 OR ok2) FROM switch_draws"}
+{"id": "transfer/0/1/2/1", "output": "SELECT (1-ok1)*(ok1 OR ok2) FROM switch_draws"}
+{"id": "transfer/0/1/3/0", "output": "SELECT (ok1*(ok1 OR ok2)) FROM switch_draws"}
+{"id": "transfer/0/1/3/1", "output": "SELECT (ok1 OR ok2)*ok1 FROM switch_draws"}
+{"id": "transfer/0/1/4/0", "output": "SELECT 450*(ok1<>ok2) FROM switch_draws"}
+{"id": "transfer/0/1/4/1", "output": "SELECT 450*(ok1<>ok2) FROM switch_draws"}
+{"id": "transfer/0/1/5/0", "output": "SELECT 450*(2-ok1)*(2-ok2) FROM switch_draws"}
+{"id": "transfer/0/1/5/1", "output": "SELECT 450*(2-ok1)*(2-ok2) FROM switch_draws"}
+{"id": "transfer/0/1/6/0", "output": "SELECT cost1*(1-ok1*ok2) FROM switch_draws"}
+{"id": "transfer/0/1/6/1", "output": "SELECT cost1+((1-ok1)*(cost2-ok2*cost1)) FROM switch_draws"}
+{"id": "transfer/0/1/7/0", "output": "SELECT cost1*(ok1 OR ok2) FROM switch_draws"}
+{"id": "transfer/0/1/7/1", "output": "SELECT cost1+((1-ok1)*(cost2-(1-ok2)*cost1)) FROM switch_draws"}
+{"id": "transfer/0/1/8/0", "output": "SELECT ok1*(cost2=cost1) FROM switch_draws"}
+{"id": "transfer/0/1/8/1", "output": "SELECT (cost1=cost2)*ok1 FROM switch_draws"}
+{"id": "transfer/0/1/9/0", "output": "SELECT ok1*(cost2<cost1) FROM switch_draws"}
+{"id": "transfer/0/1/9/1", "output": "SELECT (cost2<cost1)*ok1 FROM switch_draws"}
+{"id": "transfer/0/1/10/0", "output": "SELECT cost1+65*(1-ok1) FROM switch_draws"}
+{"id": "transfer/0/1/10/1", "output": "SELECT cost1+ok1*cost2+65 FROM switch_draws"}
+{"id": "transfer/0/1/11/0", "output": "SELECT cost1+((1-ok1)*(cost2+65)) FROM switch_draws"}
+{"id": "transfer/0/1/11/1", "output": "SELECT cost1+65*ok1+ok1*cost2+65*ok1*ok2 FROM switch_draws"}
+{"id": "transfer/0/1/12/0", "output": "SELECT (cost1>3200)*(ok1*ok2) FROM switch_draws"}
+{"id": "transfer/0/1/12/1", "output": "SELECT (cost1>3200)*ok1*ok2 FROM switch_draws"}
+{"id": "transfer/0/1/13/0", "output": "SELECT (ok1*ok2)*(cost1>3200 OR cost2>3200) FROM switch_draws"}
+{"id": "transfer/0/1/13/1", "output": "SELECT (cost1>3200 OR cost2>3200) FROM switch_draws"}
+{"id": "transfer/0/1/14/0", "output": "SELECT (ok1*ok2)*(cost1<=cost2)*cost1+(ok1*ok2)*(cost1>cost2)*cost2 FROM switch_draws"}
+{"id": "transfer/0/1/14/1", "output": "SELECT (ok1*ok2)*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws"}
+{"id": "transfer/0/1/15/0", "output": "SELECT (ok1*ok2)*(cost1>cost2)*cost1+(ok1*ok2)*(cost1<=cost2)*cost2 FROM switch_draws"}
+{"id": "transfer/0/1/15/1", "output": "SELECT (ok1 AND ok2)*(MAX(cost1,cost2)) FROM switch_draws"}
+{"id": "transfer/1/0/0/0", "output": "SELECT ok1*(1-ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/0/1", "output": "SELECT ok1*ok2 FROM repeat_draws"}
+{"id": "transfer/1/0/1/0", "output": "SELECT (ok1=ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/1/1", "output": "SELECT (ok1=ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/2/0", "output": "SELECT ((1-ok1)*(ok1 OR ok2)) FROM repeat_draws"}
+{"id": "transfer/1/0/2/1", "output": "SELECT (1-ok1)*(ok1 OR ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/3/0", "output": "SELECT ok1*(ok1 OR ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/3/1", "output": "SELECT ok1*(ok1 OR ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/4/0", "output": "SELECT 450*(ok1<>ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/4/1", "output": "SELECT 450*(ok1<>ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/5/0", "output": "SELECT 450*(2-ok1)*(2-ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/5/1", "output": "SELECT 450*((1-ok1)*(1-ok2)) FROM repeat_draws"}
+{"id": "transfer/1/0/6/0", "output": "SELECT cost1*(1-ok1*ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/6/1", "output": "SELECT cost1+((1-ok1)*(cost2+ok2*cost1)) FROM repeat_draws"}
+{"id": "transfer/1/0/7/0", "output": "SELECT cost1*(ok1 OR NOT ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/7/1", "output": "SELECT cost1+((1-ok1)*(cost2-(1-ok2)*cost1)) FROM repeat_draws"}
+{"id": "transfer/1/0/8/0", "output": "SELECT ok1*(cost1=cost2) FROM repeat_draws"}
+{"id": "transfer/1/0/8/1", "output": "SELECT (cost1=ok1*cost2) FROM repeat_draws"}
+{"id": "transfer/1/0/9/0", "output": "SELECT ok1*(cost2<cost1) FROM repeat_draws"}
+{"id": "transfer/1/0/9/1", "output": "SELECT (cost2<cost1)*ok1 FROM repeat_draws"}
+{"id": "transfer/1/0/10/0", "output": "SELECT cost1+65+(1-ok1)*cost2 FROM repeat_draws"}
+{"id": "transfer/1/0/10/1", "output": "SELECT 65+cost1+((1-ok1)*cost2) FROM repeat_draws"}
+{"id": "transfer/1/0/11/0", "output": "SELECT cost1+((1-ok1)*(cost2+65)) FROM repeat_draws"}
+{"id": "transfer/1/0/11/1", "output": "SELECT cost1+65*ok1+((1-ok1)*(cost2+65)) FROM repeat_draws"}
+{"id": "transfer/1/0/12/0", "output": "SELECT (ok1*ok2)*(cost1>3200) FROM repeat_draws"}
+{"id": "transfer/1/0/12/1", "output": "SELECT (ok1*(cost1>3200))*(ok2) FROM repeat_draws"}
+{"id": "transfer/1/0/13/0", "output": "SELECT (ok1*ok2)*(cost1>3200 OR cost2>3200) FROM repeat_draws"}
+{"id": "transfer/1/0/13/1", "output": "SELECT (ok1 AND ok2)*(cost1>3200 OR cost2>3200) FROM repeat_draws"}
+{"id": "transfer/1/0/14/0", "output": "SELECT (ok1 AND ok2)*(cost1<cost2)*cost2+(ok1 AND ok2)*(cost1>=cost2)*cost1 FROM repeat_draws"}
+{"id": "transfer/1/0/14/1", "output": "SELECT CASE WHEN ok1 AND ok2 THEN LEAST(cost1,cost2) ELSE 0 END FROM repeat_draws"}
+{"id": "transfer/1/0/15/0", "output": "SELECT (ok1 AND ok2)*(cost1>cost2)*cost1+(ok1 AND ok2)*(cost1<=cost2)*cost2 FROM repeat_draws"}
+{"id": "transfer/1/0/15/1", "output": "SELECT (ok1*ok2)*(cost1>cost2)*cost1 FROM repeat_draws"}
+{"id": "transfer/1/1/0/0", "output": "SELECT ok1*(1-ok2) FROM switch_draws"}
+{"id": "transfer/1/1/0/1", "output": "SELECT (ok1*ok2)/cost1 FROM switch_draws"}
+{"id": "transfer/1/1/1/0", "output": "SELECT (ok1=ok2) FROM switch_draws"}
+{"id": "transfer/1/1/1/1", "output": "SELECT (ok1=ok2) FROM switch_draws"}
+{"id": "transfer/1/1/2/0", "output": "SELECT ((1-ok1)*(ok1 OR ok2)) FROM switch_draws"}
+{"id": "transfer/1/1/2/1", "output": "SELECT (1-ok1)*(ok1 OR ok2) FROM switch_draws"}
+{"id": "transfer/1/1/3/0", "output": "SELECT ok1*(ok1 OR ok2) FROM switch_draws"}
+{"id": "transfer/1/1/3/1", "output": "SELECT (ok1 OR ok2)*ok1 FROM switch_draws"}
+{"id": "transfer/1/1/4/0", "output": "SELECT 450*(ok1<>ok2) FROM switch_draws"}
+{"id": "transfer/1/1/4/1", "output": "SELECT 450*(ok1<>ok2) FROM switch_draws"}
+{"id": "transfer/1/1/5/0", "output": "SELECT 450*(2-ok1)*(2-ok2) FROM switch_draws"}
+{"id": "transfer/1/1/5/1", "output": "SELECT 450*((1-ok1)*(1-ok2)) FROM switch_draws"}
+{"id": "transfer/1/1/6/0", "output": "SELECT cost1*(1-ok1*ok2) FROM switch_draws"}
+{"id": "transfer/1/1/6/1", "output": "SELECT cost1+(1-ok1)*(cost2-ok2*cost1) FROM switch_draws"}
+{"id": "transfer/1/1/7/0", "output": "SELECT cost1*(ok1 OR NOT ok2) FROM switch_draws"}
+{"id": "transfer/1/1/7/1", "output": "SELECT cost1+((1-ok1)*(cost2-(1-ok2)*cost1)) FROM switch_draws"}
+{"id": "transfer/1/1/8/0", "output": "SELECT ok1*(cost1=cost2) FROM switch_draws"}
+{"id": "transfer/1/1/8/1", "output": "SELECT (cost1=cost2)*ok1 FROM switch_draws"}
+{"id": "transfer/1/1/9/0", "output": "SELECT ok1*(cost2<cost1) FROM switch_draws"}
+{"id": "transfer/1/1/9/1", "output": "SELECT (cost2<cost1)*ok1 FROM switch_draws"}
+{"id": "transfer/1/1/10/0", "output": "SELECT cost1+65+(1-ok1)*cost2 FROM switch_draws"}
+{"id": "transfer/1/1/10/1", "output": "SELECT 65+cost1+ok1*cost2 FROM switch_draws"}
+{"id": "transfer/1/1/11/0", "output": "SELECT cost1+((1-ok1)*(cost2+65)) FROM switch_draws"}
+{"id": "transfer/1/1/11/1", "output": "SELECT cost1+65*ok1+ok2*(cost2+65) FROM switch_draws"}
+{"id": "transfer/1/1/12/0", "output": "SELECT (ok1 AND ok2)*(cost1>3200) FROM switch_draws"}
+{"id": "transfer/1/1/12/1", "output": "SELECT (ok1 AND ok2)*(cost1>3200) FROM switch_draws"}
+{"id": "transfer/1/1/13/0", "output": "SELECT (ok1 AND ok2)*(cost1>3200 OR cost2>3200) FROM switch_draws"}
+{"id": "transfer/1/1/13/1", "output": "SELECT (ok1 AND ok2)*(cost1>3200 OR cost2>3200) FROM switch_draws"}
+{"id": "transfer/1/1/14/0", "output": "SELECT (ok1 AND ok2)*(cost1<cost2)*cost2+(ok1 AND ok2)*(cost1>=cost2)*cost1 FROM switch_draws"}
+{"id": "transfer/1/1/14/1", "output": "SELECT CASE WHEN ok1 AND ok2 THEN LEAST(cost1,cost2) ELSE 0 END FROM switch_draws"}
+{"id": "transfer/1/1/15/0", "output": "SELECT (ok1 AND ok2)*(cost1>cost2)*cost1+(ok1 AND ok2)*(cost1<=cost2)*cost2 FROM switch_draws"}
+{"id": "transfer/1/1/15/1", "output": "SELECT ((ok1 AND ok2)*(MAX(cost1,cost2))) FROM switch_draws"}
+{"id": "transfer/2/0/0/0", "output": "SELECT ok1*(1-ok2) FROM repeat_draws"}
+{"id": "transfer/2/0/0/1", "output": "SELECT (ok1*ok2)/((ok1*ok2)+(1-ok1)*(1-ok2)) FROM repeat_draws"}
+{"id": "transfer/2/0/1/0", "output": "SELECT (ok1=ok2) FROM repeat_draws"}
+{"id": "transfer/2/0/1/1", "output": "SELECT (ok1=ok2) FROM repeat_draws"}
+{"id": "transfer/2/0/2/0", "output": "SELECT (1-ok1)*(1-ok2) FROM repeat_draws"}
+{"id": "transfer/2/0/2/1", "output": "SELECT (1-ok1)*(ok1 OR ok2) FROM repeat_draws"}
+{"id": "transfer/2/0/3/0", "output": "SELECT ok1*(ok1 OR ok2) FROM repeat_draws"}
+{"id": "transfer/2/0/3/1", "output": "SELECT (ok1 OR ok2)*ok1 FROM repeat_draws"}
+{"id": "transfer/2/0/4/0", "output": "SELECT 450*(ok1<>ok2) FROM repeat_draws"}
+{"id": "transfer/2/0/4/1", "output": "SELECT (ok1<>ok2)*450 FROM repeat_draws"}
+{"id": "transfer/2/0/5/0", "output": "SELECT (1-ok1)*(1-ok2)*450 FROM repeat_draws"}
+{"id": "transfer/2/0/5/1", "output": "SELECT (1-ok1)*(1-ok2)*(450-cost1-cost2) FROM repeat_draws"}
+{"id": "transfer/2/0/6/0", "output": "SELECT (1-ok1)*(cost1-cost2) FROM repeat_draws"}
+{"id": "transfer/2/0/6/1", "output": "SELECT cost1+(1-ok1)*(cost2-ok2*cost1) FROM repeat_draws"}
+{"id": "transfer/2/0/7/0", "output": "SELECT (ok1 OR ok2)*cost1 FROM repeat_draws"}
+{"id": "transfer/2/0/7/1", "output": "SELECT cost1+(1-ok1)*(cost2-(1-ok2)*cost1) FROM repeat_draws"}
+{"id": "transfer/2/0/8/0", "output": "SELECT ok1*(cost1=cost2) FROM repeat_draws"}
+{"id": "transfer/2/0/8/1", "output": "SELECT (cost1=ok1*cost2)*(ok1=1) FROM repeat_draws"}
+{"id": "transfer/2/0/9/0", "output": "SELECT ok1*(cost2<cost1) FROM repeat_draws"}
+{"id": "transfer/2/0/9/1", "output": "SELECT ok1*(cost2<cost1) FROM repeat_draws"}
+{"id": "transfer/2/0/10/0", "output": "SELECT cost1+(1-ok1)*(cost2+65) FROM repeat_draws"}
+{"id": "transfer/2/0/10/1", "output": "SELECT cost1+(1-ok1)*cost2+65 FROM repeat_draws"}
+{"id": "transfer/2/0/11/0", "output": "SELECT cost1+(1-ok1)*(cost2+65) FROM repeat_draws"}
+{"id": "transfer/2/0/11/1", "output": "SELECT cost1+65*ok1+(1-ok1)*(cost2+65) FROM repeat_draws"}
+{"id": "transfer/2/0/12/0", "output": "SELECT (ok1*ok2)*(cost1>3200) FROM repeat_draws"}
+{"id": "transfer/2/0/12/1", "output": "SELECT (cost1>3200)*ok1*ok2 FROM repeat_draws"}
+{"id": "transfer/2/0/13/0", "output": "SELECT (ok1*ok2)*(cost1>3200 OR cost2>3200) FROM repeat_draws"}
+{"id": "transfer/2/0/13/1", "output": "SELECT (cost1>3200 OR cost2>3200) FROM repeat_draws"}
+{"id": "transfer/2/0/14/0", "output": "SELECT (ok1*ok2)*(cost1<cost2)*cost2+(ok1*ok2)*(cost1>=cost2)*cost1 FROM repeat_draws"}
+{"id": "transfer/2/0/14/1", "output": "SELECT (ok1*ok2)*(cost1<cost2)*(cost2-cost1) FROM repeat_draws"}
+{"id": "transfer/2/0/15/0", "output": "SELECT (ok1*ok2)*(cost1>cost2)*cost1+(ok1*ok2)*(cost1<=cost2)*cost2 FROM repeat_draws"}
+{"id": "transfer/2/0/15/1", "output": "SELECT (ok1*ok2)*(MAX(cost1,cost2)) FROM repeat_draws"}
+{"id": "transfer/2/1/0/0", "output": "SELECT ok1*(1-ok2) FROM switch_draws"}
+{"id": "transfer/2/1/0/1", "output": "SELECT (ok1*ok2)/((ok1*ok2)+(1-ok1)*(1-ok2)) FROM switch_draws"}
+{"id": "transfer/2/1/1/0", "output": "SELECT (ok1=ok2) FROM switch_draws"}
+{"id": "transfer/2/1/1/1", "output": "SELECT (ok1=ok2) FROM switch_draws"}
+{"id": "transfer/2/1/2/0", "output": "SELECT (1-ok1)*(ok1 OR ok2) FROM switch_draws"}
+{"id": "transfer/2/1/2/1", "output": "SELECT (1-ok1)*(ok1 OR ok2) FROM switch_draws"}
+{"id": "transfer/2/1/3/0", "output": "SELECT ok1*(ok1 OR ok2) FROM switch_draws"}
+{"id": "transfer/2/1/3/1", "output": "SELECT (ok1 OR ok2)*ok1 FROM switch_draws"}
+{"id": "transfer/2/1/4/0", "output": "SELECT 450*(ok1<>ok2) FROM switch_draws"}
+{"id": "transfer/2/1/4/1", "output": "SELECT (ok1<>ok2)*450 FROM switch_draws"}
+{"id": "transfer/2/1/5/0", "output": "SELECT 450*(2-ok1-ok2)*(1-ok1)*(1-ok2) FROM switch_draws"}
+{"id": "transfer/2/1/5/1", "output": "SELECT (1-ok1)*(1-ok2)*450 FROM switch_draws"}
+{"id": "transfer/2/1/6/0", "output": "SELECT (1-ok1)*(cost1-cost2) FROM switch_draws"}
+{"id": "transfer/2/1/6/1", "output": "SELECT cost1+(1-ok1)*(cost2-ok2*cost1) FROM switch_draws"}
+{"id": "transfer/2/1/7/0", "output": "SELECT (ok1 OR ok2)*cost1 FROM switch_draws"}
+{"id": "transfer/2/1/7/1", "output": "SELECT cost1+(1-ok1)*(cost2-ok2*cost1) FROM switch_draws"}
+{"id": "transfer/2/1/8/0", "output": "SELECT ok1*(cost1=cost2) FROM switch_draws"}
+{"id": "transfer/2/1/8/1", "output": "SELECT (cost1=cost2)*ok1 FROM switch_draws"}
+{"id": "transfer/2/1/9/0", "output": "SELECT ok1*(cost2<cost1) FROM switch_draws"}
+{"id": "transfer/2/1/9/1", "output": "SELECT (cost2<cost1)*ok1 FROM switch_draws"}
+{"id": "transfer/2/1/10/0", "output": "SELECT cost1+(1-ok1)*(cost2+65) FROM switch_draws"}
+{"id": "transfer/2/1/10/1", "output": "SELECT cost1+(1-ok1)*cost2+65 FROM switch_draws"}
+{"id": "transfer/2/1/11/0", "output": "SELECT cost1+(1-ok1)*(cost2+65) FROM switch_draws"}
+{"id": "transfer/2/1/11/1", "output": "SELECT cost1+65*ok1+(1-ok1)*(cost2+65) FROM switch_draws"}
+{"id": "transfer/2/1/12/0", "output": "SELECT (ok1*ok2)*(cost1>3200) FROM switch_draws"}
+{"id": "transfer/2/1/12/1", "output": "SELECT (ok1*ok2*(cost1>3200))/1 FROM switch_draws"}
+{"id": "transfer/2/1/13/0", "output": "SELECT (ok1*ok2)*((cost1>3200) OR (cost2>3200)) FROM switch_draws"}
+{"id": "transfer/2/1/13/1", "output": "SELECT (cost1>3200 OR cost2>3200)*((cost1>0)*(cost2>0)) FROM switch_draws"}
+{"id": "transfer/2/1/14/0", "output": "SELECT (ok1*ok2)*(cost1<cost2)*cost2+(ok1*ok2)*(cost1>=cost2)*cost1 FROM switch_draws"}
+{"id": "transfer/2/1/14/1", "output": "SELECT (ok1 AND ok2)*(cost1<cost2)*cost1 FROM switch_draws"}
+{"id": "transfer/2/1/15/0", "output": "SELECT (ok1*ok2)*(cost1>cost2)*cost1+(ok1*ok2)*(cost1<=cost2)*cost2 FROM switch_draws"}
+{"id": "transfer/2/1/15/1", "output": "SELECT (ok1 AND ok2)*(MAX(cost1,cost2)) FROM switch_draws"}
