@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 
-def train_compare(root, volume, seed, study, module_name, arms, extra):
+def train_compare(root, volume, seed, study, module_name, arms, extra, *, separate=False):
     dest = Path("/results") / study / str(seed)
     dest.mkdir(parents=True)
     data = Path("/tmp/build")
@@ -30,7 +30,8 @@ def train_compare(root, volume, seed, study, module_name, arms, extra):
 
     with (dest / "training.json").open("w") as out:
         run("prepare", [module_name, data], out)
-    shutil.copyfile(data / "prompts.jsonl", dest / "prompts.jsonl")
+    for filename in [a + "-prompts.jsonl" for a in arms] if separate else ["prompts.jsonl"]:
+        shutil.copyfile(data / filename, dest / filename)
     volume.commit()
     for arm in arms:
         trained = Path("/tmp") / arm
@@ -45,7 +46,9 @@ def train_compare(root, volume, seed, study, module_name, arms, extra):
         shutil.rmtree(trained)
 
     models = {**extra, **{arm: dest / arm for arm in arms}}
-    if seed == 41:
+    if seed == 41 and separate:
+        models = {**{"base-" + a: None for a in arms}, **models}
+    elif seed == 41:
         selected = Path("/results/selected")
         models = {"base": None, "selected": selected, **models}
     hashes = {
@@ -53,7 +56,11 @@ def train_compare(root, volume, seed, study, module_name, arms, extra):
         for name, path in models.items()
         if path
     }
-    if seed == 41 and hashes["selected"] != "273c938a3c92f9ccc992e12d4280e399cc976ce3bf9a6f712c581585dc0ee51e":
+    if (
+        seed == 41
+        and not separate
+        and hashes["selected"] != "273c938a3c92f9ccc992e12d4280e399cc976ce3bf9a6f712c581585dc0ee51e"
+    ):
         raise ValueError("Selected weights changed")
     (dest / "weights.json").write_text(json.dumps(hashes, indent=2) + "\n")
     for arm, path in models.items():
@@ -61,7 +68,7 @@ def train_compare(root, volume, seed, study, module_name, arms, extra):
             "predict-" + arm,
             [
                 "muse.predict",
-                data / "prompts.jsonl",
+                data / (arm.removeprefix("base-") + "-prompts.jsonl" if separate else "prompts.jsonl"),
                 dest / (arm + ".jsonl"),
                 "--seed",
                 "41",
