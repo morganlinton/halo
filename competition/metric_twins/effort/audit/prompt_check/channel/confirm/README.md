@@ -47,3 +47,26 @@ The design and routing rule were frozen at b4f1200a. The scorer was implemented 
 ```bash
 python -m competition.metric_twins.effort.audit.prompt_check.channel.confirm.demo /tmp/fallback.html
 ```
+
+## How much does the example matter?
+
+After scoring, we held all predictions fixed and repeated the check with each of the 128 candidate ten-row examples, then with every unordered pair of distinct examples. A mismatch on either triggers the long answer. The previously chosen example stays fixed for the prospective result above. We did not choose a replacement.
+
+| Start short with | Examples checked | Choices meeting all targets | Correct out of 32, range | Generated tokens, range |
+| --- | ---: | ---: | ---: | ---: |
+| Original | 1 | 52 / 128 | 24–30 | 33,900–66,180 |
+| Selected | 1 | 31 / 128 | 25–30 | 80,493–113,344 |
+| Original | 2 | 6,208 / 8,128 | 24–30 | 33,900–66,180 |
+| Selected | 2 | 3,997 / 8,128 | 25–30 | 80,493–113,344 |
+
+The token savings survived every choice. Accuracy depended on which mistakes the example exposed. Two examples met the original rule more often, at the expense of a second trusted answer. These overlapping choices reuse exactly the same requests. They give no estimate of uncertainty on new human questions.
+
+One accepted short query returned NULL when tests passed but no issue merged. The correct rate is zero. The [demonstration](boundary.py) runs both saved queries on three small histories constructed after inspection. The [full record](results/sensitivity.json) gives every example decision in seed order from 0 to 127 and all marginal distributions. Combine its checks with the original report and prediction files to reconstruct any choice. The scorer replays the original fixed choice as a consistency check.
+
+```bash
+m=competition.metric_twins.effort.audit.prompt_check.channel.confirm
+p=competition/metric_twins/effort/audit/prompt_check/channel/confirm
+python -m "$m.sensitivity" "$p/results" > /tmp/sensitivity.json
+cmp /tmp/sensitivity.json "$p/results/sensitivity.json"
+python -m "$m.boundary" /tmp/zero-or-missing.html
+```

@@ -933,6 +933,8 @@ result:
     - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first exact invalid", "baseline": 2, "value": 1}
     - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first exact pairs", "baseline": 4, "value": 5}
     - {"label": "Prospective retry /32 requests /8 pairs, always long vs selected first exact tokens", "baseline": 170716, "value": 109486}
+    - {"label": "Retrospective example sensitivity, choices meeting all targets /128 single logs, original vs selected first", "baseline": 52, "value": 31}
+    - {"label": "Retrospective example sensitivity, choices meeting all targets /8128 log pairs, original vs selected first", "baseline": 6208, "value": 3997}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)

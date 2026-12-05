@@ -8,6 +8,8 @@ On the [longer SQL check](prompt_check/channel/README.md), original Glimmer got 
 
 The [prospective repeat](prompt_check/channel/confirm/README.md) kept that rule fixed. Both short models followed by an exact check got 29 of 32 right. Always going long got 28. Starting with original Glimmer used the fewest generated tokens among these three options. This supports further study of the check. It does not establish a training advantage for routing.
 
+Changing the trusted example affected accuracy. With original Glimmer first, 52 of 128 examples met all targets. Requiring agreement on two examples met them for 6,208 of 8,128 combinations. The [sensitivity replay and zero-rate demo](prompt_check/channel/confirm/README.md#how-much-does-the-example-matter) reuse the same predictions.
+
 ## What post-training changed
 
 [Original SQL quiz](../held_out/README.md). The preselected ordinary adapter solved 14 of 24 pairs, up from four. Its 36 correct individual answers survived [26,730 more databases](log_sweep/README.md). A [ten-row log](log_sweep/six/README.md) exposed all 153 known runnable mistakes across the original and worked comparisons. The [fresh check](log_sweep/six/fresh/README.md) shows why that last result is easy to overstate. Most mistakes there were visible from missing settings or extra columns alone.

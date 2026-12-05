@@ -1,0 +1,324 @@
+{
+  "base": {
+    "checks": {
+      "invoice/8/0": "xxxxxx...xxxxxx..xxxx.xxxxx.xxxxxxxx.xxxx.xxxxxxxxxxxxxxxxxxxx.xxxxxx...xxxxx.xx..xxx.xxxx.x.xxxxxxxxxxxxxxxx.xxxxxx..x...x.xxxx",
+      "invoice/8/1": "................................................................................................................................",
+      "invoice/9/0": "xxxx.xxxxxxxxx.xxxxxx..xxx.x.xxxxxx.x.xxxxxxxxxx..xxxx.xxx.xxxxx.x.xxxx...xxxxxxxxxxxxxxxxx.xxxxxx.x..x.x.xxxxxxxx.xxxxxxxxx.x.x",
+      "invoice/9/1": "................................................................................................................................",
+      "invoice/10/0": "................................................................................................................................",
+      "invoice/10/1": "xxxxxxxxx.xxxxxx.xxxxxxxxxxxxxx.xx.xxxxxxxxxxx.xxxxxx.xxxx.xxxxxxxxxx...xx.x..xx.xx.xxxxx..x.xx.x.xxxxxxxxxxxxxxx.xx.xxx.xxxx.xx",
+      "invoice/11/0": ".x.......x.x.....x.x....x...x.x.x.xx...x...x..x...x..xx...x..x.x.x.xx..x..x.x.......x......x..xxx.x......x..........x.......xxx.",
+      "invoice/11/1": "................................................................................................................................",
+      "invoice/12/0": "................................................................................................................................",
+      "invoice/12/1": "................................................................................................................................",
+      "invoice/13/0": "................................................................................................................................",
+      "invoice/13/1": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/14/0": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxx.xxxxx.xxxxxx.xxxx.xxxxxxxxxx.xxxxxxxxxxx.x",
+      "invoice/14/1": "................................................................................................................................",
+      "invoice/15/0": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "invoice/15/1": "x.xxx.....x.xxx..x....x...x...xx.x.x.xxxx....xx..x...xxx..x.....xx......xxxxx.........x.x......x.....x......x.x.x.....x...x.x..x",
+      "catalog/8/0": "................................................................................................................................",
+      "catalog/8/1": "................................................................................................................................",
+      "catalog/9/0": "................................................................................................................................",
+      "catalog/9/1": "................................................................................................................................",
+      "catalog/10/0": "................................................................................................................................",
+      "catalog/10/1": "................................................................................................................................",
+      "catalog/11/0": ".x.......x.x.....x.x....x...x.x.x.xx...x...x..x...x..xx...x..x.x.x.xx..x..x.x.......x......x..xxx.x......x..........x.......xxx.",
+      "catalog/11/1": "................................................................................................................................",
+      "catalog/12/0": "................................................................................................................................",
+      "catalog/12/1": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "catalog/13/0": "................................................................................................................................",
+      "catalog/13/1": "................................................................................................................................",
+      "catalog/14/0": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxxxxxxxx.xxxxxx.xxxx.xxxxxxxxxx.xxxxxxxxxxx.x",
+      "catalog/14/1": "................................................................................................................................",
+      "catalog/15/0": "................................................................................................................................",
+      "catalog/15/1": "................................................................................................................................"
+    },
+    "one": {
+      "correct": {
+        "24": 4,
+        "25": 10,
+        "26": 23,
+        "27": 39,
+        "28": 26,
+        "29": 22,
+        "30": 4
+      },
+      "wrong": {
+        "0": 4,
+        "1": 22,
+        "2": 26,
+        "3": 39,
+        "4": 23,
+        "5": 10,
+        "6": 4
+      },
+      "invalid": {
+        "2": 128
+      },
+      "pairs": {
+        "2": 4,
+        "3": 35,
+        "4": 58,
+        "5": 13,
+        "6": 18
+      },
+      "tokens": {
+        "33900": 4,
+        "42035": 1,
+        "42872": 3,
+        "43823": 1,
+        "44277": 8,
+        "47681": 1,
+        "48135": 4,
+        "48298": 14,
+        "48774": 1,
+        "52156": 27,
+        "52733": 10,
+        "53187": 1,
+        "53249": 1,
+        "56653": 2,
+        "57107": 3,
+        "57208": 20,
+        "57684": 1,
+        "61128": 14,
+        "61705": 3,
+        "62159": 5,
+        "66180": 4
+      },
+      "promising": {
+        "0": 76,
+        "1": 52
+      },
+      "retries": {
+        "5": 4,
+        "6": 10,
+        "7": 23,
+        "8": 39,
+        "9": 26,
+        "10": 22,
+        "11": 4
+      }
+    },
+    "two": {
+      "correct": {
+        "24": 6,
+        "25": 28,
+        "26": 314,
+        "27": 1572,
+        "28": 2331,
+        "29": 1841,
+        "30": 2036
+      },
+      "wrong": {
+        "0": 2036,
+        "1": 1841,
+        "2": 2331,
+        "3": 1572,
+        "4": 314,
+        "5": 28,
+        "6": 6
+      },
+      "invalid": {
+        "2": 8128
+      },
+      "pairs": {
+        "2": 6,
+        "3": 390,
+        "4": 3732,
+        "5": 400,
+        "6": 3600
+      },
+      "tokens": {
+        "33900": 6,
+        "42872": 15,
+        "44277": 28,
+        "45893": 4,
+        "47681": 9,
+        "48135": 38,
+        "48298": 248,
+        "52156": 1437,
+        "52733": 105,
+        "52795": 1,
+        "53187": 12,
+        "53249": 17,
+        "54865": 3,
+        "56653": 35,
+        "57107": 53,
+        "57208": 2208,
+        "57270": 31,
+        "57684": 1,
+        "61128": 1561,
+        "61705": 153,
+        "62159": 127,
+        "66180": 2036
+      },
+      "promising": {
+        "0": 1920,
+        "1": 6208
+      },
+      "retries": {
+        "5": 6,
+        "6": 28,
+        "7": 314,
+        "8": 1572,
+        "9": 2331,
+        "10": 1841,
+        "11": 2036
+      }
+    }
+  },
+  "selected": {
+    "checks": {
+      "invoice/8/0": ".x.......x.x.....x.x....x...x.x.x.xx...x...x..x...x..xx...x.xx.x.x.x......x.........x......x..x.x.x..x.x.x........x.........xxxx",
+      "invoice/8/1": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/9/0": "xxxxxxxxxxxxxxxxxxxxx..xxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxx.x.xx.x.x..xxxxxxxxxxxxxxxxxxx.xxxxxx.xxxx.x.xxxxxxxx.x.xxx.xxxxx.x",
+      "invoice/9/1": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/10/0": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/10/1": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/11/0": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/11/1": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/12/0": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/12/1": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/13/0": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/13/1": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/14/0": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/14/1": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/15/0": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "invoice/15/1": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "catalog/8/0": "................................................................................................................................",
+      "catalog/8/1": "................................................................................................................................",
+      "catalog/9/0": "................................................................................................................................",
+      "catalog/9/1": "................................................................................................................................",
+      "catalog/10/0": "................................................................................................................................",
+      "catalog/10/1": "................................................................................................................................",
+      "catalog/11/0": ".x.......x.x.....x.x....x...x.x.x.xx...x...x..x...x..xx...x..x.x.x.xx..x..x.x.......x......x..xxx.x......x..........x.......xxx.",
+      "catalog/11/1": ".x.......x.x.....x.x....x...x.x.x.xx...x...x..x...x..xx...x..x.x.x.xx..x..x.x.......x......x..xxx.x......x..........x.......xxx.",
+      "catalog/12/0": "................................................................................................................................",
+      "catalog/12/1": "................................................................................................................................",
+      "catalog/13/0": "xx.xxxxxxxxxxxxxxx.xxxxxxxxxxxxxx.xxxxxx.x.x.xxxxxx.xxxxxxxxxxxx.xxxxxxxxxxxxxx.xxxxxxxx.xxxx.xxxxxxxxxxxxxxxxxxxxx.xx.xxxxxxxxx",
+      "catalog/13/1": "xx.xxxxxxxxxxxxxxx.xxxxxxxxxxxxxx.xxxxxx.x.x.xxxxxx.xxxxxxxxxxxx.xxxxxxxxxxxxxx.xxxxxxxx.xxxx.xxxxxxxxxxxxxxxxxxxxx.xx.xxxxxxxxx",
+      "catalog/14/0": "xxxx.xxxxxxxxx.xxxxxxxxxxx.xxxxxxxx.x.xxxxxxxxxx..xxxx.xxxxxxxxxxx.xxxxx.xxxxxxxxxxxxxxxxxx.xxxxxx.xx.x.xxxxxxxxxx.xxxxxxxxx.x.x",
+      "catalog/14/1": "................................................................................................................................",
+      "catalog/15/0": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxx.xxxxxxxxxxxxxxxxxx.xxxxx.xxxxxx.xxxx.xxxxxxxxxx.xxxxxxxxxxx.x",
+      "catalog/15/1": "................................................................................................................................"
+    },
+    "one": {
+      "correct": {
+        "25": 15,
+        "26": 12,
+        "27": 62,
+        "28": 8,
+        "29": 8,
+        "30": 23
+      },
+      "wrong": {
+        "1": 23,
+        "2": 8,
+        "3": 8,
+        "4": 62,
+        "5": 12,
+        "6": 15
+      },
+      "invalid": {
+        "1": 128
+      },
+      "pairs": {
+        "3": 13,
+        "4": 75,
+        "5": 14,
+        "6": 26
+      },
+      "tokens": {
+        "80493": 2,
+        "84351": 2,
+        "90175": 13,
+        "91715": 6,
+        "92486": 1,
+        "94604": 3,
+        "94758": 4,
+        "95573": 1,
+        "99233": 60,
+        "103091": 2,
+        "105011": 3,
+        "105826": 3,
+        "108869": 3,
+        "109486": 2,
+        "113344": 23
+      },
+      "promising": {
+        "0": 97,
+        "1": 31
+      },
+      "retries": {
+        "16": 2,
+        "17": 15,
+        "18": 11,
+        "19": 64,
+        "20": 5,
+        "21": 8,
+        "22": 23
+      }
+    },
+    "two": {
+      "correct": {
+        "25": 79,
+        "26": 46,
+        "27": 3565,
+        "28": 441,
+        "29": 557,
+        "30": 3440
+      },
+      "wrong": {
+        "1": 3440,
+        "2": 557,
+        "3": 441,
+        "4": 3565,
+        "5": 46,
+        "6": 79
+      },
+      "invalid": {
+        "1": 8128
+      },
+      "pairs": {
+        "3": 78,
+        "4": 3590,
+        "5": 954,
+        "6": 3506
+      },
+      "tokens": {
+        "80493": 1,
+        "84351": 5,
+        "90175": 78,
+        "91715": 27,
+        "92486": 2,
+        "94604": 15,
+        "94758": 14,
+        "95573": 22,
+        "96344": 2,
+        "98616": 8,
+        "99233": 3533,
+        "103091": 403,
+        "105011": 21,
+        "105826": 66,
+        "106597": 3,
+        "108869": 72,
+        "109486": 419,
+        "113344": 3437
+      },
+      "promising": {
+        "0": 4131,
+        "1": 3997
+      },
+      "retries": {
+        "16": 1,
+        "17": 83,
+        "18": 43,
+        "19": 3580,
+        "20": 424,
+        "21": 560,
+        "22": 3437
+      }
+    }
+  }
+}
