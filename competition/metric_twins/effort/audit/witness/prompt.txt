@@ -1,0 +1,14 @@
+Design ONE tiny synthetic coding-agent log that would expose as many plausible dashboard counting mistakes as possible. You cannot see any candidate SQL. Return JSON only, a list of exactly four rows. In order they are ticket A attempts 1,2,3 and ticket B attempt 1. A has bug and urgent labels. B has feature only. Attempts may continue after passing. Each row is [requested_model,actual_model,actual_effort,passed_tests,review_approved,cents]. Model strings are Cedar or Pine. Effort is high or low. Both flags are independent integers 0 or 1. Cents is an integer from 1 through 60.
+
+Try to make these ten pairs of quantities disagree simultaneously, and expose shortcuts even when they distinguish the pair.
+1. Calls requesting Cedar vs calls actually served by Cedar.
+2. Tickets passing on their first try vs ever passing.
+3. Tickets ever passing vs tickets ever approved.
+4. Tickets passing and approved on one shared attempt vs anywhere in the ticket history.
+5. Fraction of calls passing vs fraction of tickets ever passing.
+6. Total spend vs approved-call spend, each divided by distinct tickets ever approved (NULL if none).
+7. Tickets using high effort initially vs at any point.
+8. Bug tickets vs calls on bug tickets.
+9. Tickets passing on their first vs last attempt.
+10. Spend on failed calls vs spend on tickets that never passed.
+No explanation, SQL or extra keys. Return only the four arrays inside a JSON array.
