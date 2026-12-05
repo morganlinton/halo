@@ -102,3 +102,30 @@ def pilot(seed: int):
         )
     volume.commit()
     return seed
+
+
+@app.function(
+    image=image,
+    gpu="H200",
+    cpu=(2, 4),
+    memory=(32768, 81920),
+    volumes={"/results": volume},
+    timeout=2700,
+    startup_timeout=180,
+    retries=0,
+    max_containers=1,
+    single_use_containers=True,
+    serialized=True,
+    include_source=False,
+)
+def field_test():
+    source = Path("/tmp/source")
+    source.mkdir()
+    with tarfile.open("/input/source.tar.gz") as archive:
+        archive.extractall(source, filter="data")
+    subprocess.run(
+        ["python3", "-m", "competition.metric_twins.effort.audit.cell.field_predict", "/results"],
+        cwd=source,
+        check=True,
+    )
+    volume.commit()

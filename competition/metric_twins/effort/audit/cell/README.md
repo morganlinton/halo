@@ -25,3 +25,11 @@ for seed in 41 42 43; do
   modal run --detach competition/metric_twins/effort/audit/cell/modal_run.py::pilot --seed "$seed"
 done
 ```
+
+Download each seed's prompts, training summary and prediction JSONL files into directories 41, 42 and 43 under /tmp/cell. The CPU evaluator requires macOS or Linux with libseccomp. The [public-record comparison](FIELD.md) is a separate diagnostic.
+
+```bash
+m=competition.metric_twins.effort.audit.cell
+python -m "$m.score" /tmp/cell > /tmp/cell.json
+python -m "$m.demo" /tmp/cell.json /tmp/one-cell.html
+```

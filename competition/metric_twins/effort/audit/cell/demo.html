@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can you trust the AI measuring your AI? · Morgan Linton</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ed;color:#132f32;font:18px/1.52 system-ui}main{max-width:950px;margin:auto;padding:44px 22px 70px}header,footer{border-top:2px solid;padding:15px 0;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}small,header{font:bold 12px/1.45 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}h1,h2{font:normal clamp(42px,7.5vw,82px)/1.01 Georgia;letter-spacing:-.035em;margin:32px 0 20px;max-width:790px}h2{font-size:clamp(29px,4vw,44px)}p{max-width:720px}section{margin:30px 0 54px}article{padding:clamp(16px,4vw,32px);background:white;border:1px solid #c5d0c8;border-radius:14px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:10px 8px;border-bottom:1px solid #cad5cf}th{font-size:14px}button{font:inherit;font-weight:650;border:0;border-radius:8px;padding:12px 18px;background:#075749;color:white;cursor:pointer}button:focus-visible,a:focus-visible{outline:4px solid #dd7729;outline-offset:3px}mark{background:#ffe6ac;padding:3px 10px;border-radius:4px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}.stat{background:#e0eee7;padding:15px;border-radius:9px}.stat b{display:block;font:normal 52px Georgia}.bad{background:#ffe7cf}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}a{color:#005745}.scroll{overflow:auto}.caption{font-size:15px;color:#425954}.step{color:#086052}summary{cursor:pointer}strong{color:#075749}@media(max-width:480px){body{font-size:16px}main{padding:26px 14px}td,th{padding:7px 5px}.stat{padding:10px}}
+</style>
+<main>
+<header><span>White Circle · Halo Competition</span><span>Morgan Linton / Meta post-training</span></header>
+<h1>Can you trust the AI measuring your AI?</h1>
+<p>Your coding agent runs a build twice. Your AI analyst reports how often the build and tests succeeded together. The SQL runs. The number looks right. How would you know if it counted the wrong thing?</p>
+<section><small class="step">01 / Try a real training example</small>
+<h2>Change one cell. Catch the mistake.</h2>
+<article>
+<p><b>How many tasks built successfully and passed tests in the same run?</b></p>
+<table><thead><tr><th>Task</th><th>Run ID</th><th>Built</th><th>Tests passed</th></tr></thead>
+<tbody><tr><td><mark id="task">1</mark></td><td>2</td><td>No</td><td>Yes</td></tr>
+<tr><td>0</td><td>5</td><td>Yes</td><td>No</td></tr></tbody></table>
+<p><button id="flip" aria-pressed="false">Assign both runs to task 0</button></p>
+<div aria-live="polite"><div class="grid"><div class="stat"><small>Same run · correct</small><b>0</b></div><div class="stat" id="wrong"><small>Any runs · shortcut</small><b id="value">0</b></div></div>
+<p id="why">The two queries agree by coincidence. Each task has just one run.</p></div>
+<details><summary>Compare the SQL</summary><pre>SELECT COUNT(DISTINCT task) FROM runs
+WHERE built = 1 AND tested = 1</pre><pre>SELECT COUNT(*) FROM (
+  SELECT task FROM runs GROUP BY task
+  HAVING MAX(built) = 1 AND MAX(tested) = 1
+)</pre></details>
+</article></section>
+<section><small class="step">02 / Test the analyst</small><h2>Twelve records caught 33 mistakes.</h2>
+<p>We froze three tiny coding logs before changing the questions and column names. Then original Muse Glimmer and six Halo adapters wrote 140 answers. We checked them against 48 separate databases.</p>
+<p>After removing repeated question and SQL combinations, 60 answers ran and three failed to execute. The larger test exposed 33 wrong answers. <strong>The three tiny logs caught all 33.</strong> Only 33 of 4,960 random triples matched that coverage.</p>
+<p>All six adapters made the reverse of the mistake above. When separate attempts were allowed, they required both signals on one attempt. The log designed through Nebius was the only one of our three that caught it.</p>
+<p class="caption">These synthetic questions share metric definitions with the earlier study. The random triples reuse logs. This measures coverage on this sample.</p></section>
+<section><small class="step">03 / Teach the analyst</small><h2>Does the revealing example make a better teacher?</h2>
+<p>We use Halo to train Glimmer three ways on Modal. Every version sees the same questions and correct SQL. One sees no example. A second sees tiny logs where the shortcut works. A third sees the same logs with one cell changed so the shortcut fails. The correct count stays fixed.</p>
+<p>At test time the examples disappear. We score a pair only if both answers work across every test database. Half the new schemas require joining two tables.</p>
+<!--RESULT-->
+</section>
+<footer><span>Metric Twins · Muse Glimmer 30B</span><!--LINKS--></footer></main>
+<script>
+const el=id=>document.getElementById(id);
+el('flip').onclick=()=>{const on=el('task').textContent==='1';el('task').textContent=on?'0':'1';el('value').textContent=on?'1':'0';el('wrong').className=on?'stat bad':'stat';el('flip').setAttribute('aria-pressed',String(on));el('flip').textContent=on?'Restore the original task':'Assign both runs to task 0';el('why').textContent=on?'Task 0 now has both signals across its history. No single run has both. The shortcut reports one success that never happened.':'The two queries agree by coincidence. Each task has just one run.'};
+</script></html>
