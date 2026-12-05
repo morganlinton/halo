@@ -45,3 +45,46 @@ Try an optional two-stage review. Accept a direct CAUGHT only when it contains t
 43fce64942116d426cbbbde8a02f93e9d82a105e10d7e5384a8ce31adf131bd0  transfer/questions.jsonl
 49b293a39bf6e4566cd059b0fb5d15388d3e802fa85b608ef3463012d661c4ed  transfer/key.jsonl
 ```
+
+## Replaying both panels
+
+The first route analysis is retrospective. With the last-triple reader, original free solved 40/40 using 22,960 generated tokens. Trained first followed by original free solved 40/40 using 16,926. Original first solved 37/40 using 21,513. All three routes were simulated from the full set of replies.
+
+```bash
+p=competition/metric_twins/claims/witness
+m=competition.metric_twins.claims.witness
+python -m "$m.score" "$p/results" > /tmp/values.json
+cmp /tmp/values.json "$p/results/report.json"
+python -m "$m.route" "$p/results" > /tmp/routes.json
+cmp /tmp/routes.json "$p/results/routes.json"
+python -m "$m.route" "$p/transfer_results" --transfer > /tmp/transfer.json
+cmp /tmp/transfer.json "$p/transfer_results/routes.json"
+python -m "$m.demo" /tmp/values.html
+```
+
+For live transfer inference, keep the saved witness adapter in the same private volume. The last command incurs an H200 charge. Use a fresh output tag. Copy base.jsonl and answers.jsonl from claims-transfer to a fresh local folder as base.jsonl and trained.jsonl. Pass that folder to the transfer scoring command above.
+
+```bash
+work=$(mktemp -d)
+bash competition/metric_twins/claims/package.sh "$work/base"
+python -m competition.metric_twins.claims.witness.transfer "$work/transfer"
+export PYTHONPATH="$PWD" CELL_SOURCE="$work/base/source.tar.gz" CLAIM_PROMPTS="$work/transfer/questions.jsonl"
+modal run --detach competition/metric_twins/claims/modal_run.py::run --tag transfer --adapter witness --include-base
+```
+
+## Transfer result
+
+The shortcut failed. It used fewer generated tokens but accepted seven weak tests, compared with zero for original free. The direct adapter recognized more good tests, yet it did not reduce false approvals. Keep the prior contest model.
+
+| Last-triple reader | Complete /24 | Fully right /48 | Verdict right /48 | False approvals /24 | Missed good /24 | Invalid | Generated tokens |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original direct | 5 | 20 | 25 | 7 | 12 | 8 | 11,922 |
+| Trained direct | 9 | 27 | 37 | 7 | 4 | 0 | 320 |
+| Original free | 22 | 46 | 46 | 0 | 0 | 2 | 42,542 |
+| Trained free | 8 | 26 | 36 | 8 | 4 | 0 | 465 |
+| Original first, retry | 15 | 37 | 40 | 7 | 0 | 1 | 39,066 |
+| Trained first, retry | 14 | 36 | 39 | 7 | 0 | 2 | 25,508 |
+
+Both original free misses reached the token ceiling. The direct comparison counts eight unparseable original answers as wrong. Ten trained direct replies had the right verdict with incorrect supporting numbers. No inference about intent follows from these checks. Where executing both versions is feasible, run the test directly.
+
+The [full record](transfer_results/routes.json) includes both readers, every retry and every error ID. Generate the comparison page with `python -m competition.metric_twins.claims.witness.overview /tmp/comparison.html`.

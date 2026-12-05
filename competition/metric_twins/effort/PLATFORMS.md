@@ -54,3 +54,7 @@ Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 
 ## Further Modal comparisons
 
 After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Eleven CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. SQLite also ran locally. See the [study index](audit/STUDIES.md), [fresh fallback comparison](audit/prompt_check/channel/confirm/README.md) and [image checks](audit/retry_lab/image_checks.json). The counts include both sides of each comparison. The original selected candidate was trained on Hugging Face Jobs.
+
+## Completion claims
+
+Nine private Modal H200 jobs supported the [completion study](../claims/README.md). Four screened original Glimmer. Two ran Halo LoRA training for 15 steps each with 270 examples per run. The other three ran original receipt inference, fit diagnostics and the fresh code-value comparison. Together these jobs recorded 1,288 replies including repeats, both modes and incomplete replies. The local generators ran pytest, unittest and Python assertions. A separate Modal CPU job checked the replay in the pinned Halo image. The two adapters remain separate from the selected SQL model.

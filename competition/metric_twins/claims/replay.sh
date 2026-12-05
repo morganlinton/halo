@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+out=$1
+mkdir "$out"
+m=competition.metric_twins.claims
+p=competition/metric_twins/claims
+python -m "$m.report" "$p/results" > "$out/report.json"
+cmp "$out/report.json" "$p/results/report.json"
+python -m "$m.controls_report" "$p/results" > "$out/controls.json"
+cmp "$out/controls.json" "$p/results/controls.json"
+python -m "$m.holdout" "$out/quiz"
+python -m "$m.demo" "$out/quiz/key.jsonl" "$out/receipts.html" "$p/results/original.jsonl" "$p/results/trained.jsonl"
+python -m "$m.green" "$out/green.html"
+python -m "$m.witness.score" "$p/witness/results" > "$out/values.json"
+cmp "$out/values.json" "$p/witness/results/report.json"
+python -m "$m.witness.demo" "$out/values.html"
+python -m "$m.witness.route" "$p/witness/results" > "$out/routes.json"
+cmp "$out/routes.json" "$p/witness/results/routes.json"
+python -m "$m.witness.route" "$p/witness/transfer_results" --transfer > "$out/transfer.json"
+cmp "$out/transfer.json" "$p/witness/transfer_results/routes.json"
+python -m "$m.witness.overview" "$out/comparison.html"
+echo 'All five reports matched. Open receipts.html, green.html and values.html in the output directory.'

@@ -1,7 +1,9 @@
 from collections import Counter
 
 from .data import build
-from .score import score
+from .route import choose, relaxed
+from .score import parse, score
+from .transfer import quiz
 
 
 def test_authored_programs():
@@ -31,3 +33,20 @@ def test_evidence_required():
     assert report["right_verdict_wrong_values"] == 1
     predictions[0]["capped"] = True
     assert score(quiz, predictions, "direct")["invalid"] == 1
+
+
+def test_no_reference_in_retry():
+    first = {"id": "direct/x", "tokens": 4, "output": "Result: 3 4 CAUGHT", "found": True, "capped": False}
+    fallback = {**first, "id": "free/x", "tokens": 120, "output": "1 2 CAUGHT"}
+    assert choose(first, fallback)[1]
+    assert not choose(relaxed(first), fallback)[1]
+    for answer in ("1 1 CAUGHT", "3 4 MISSED", "bad"):
+        chosen, retry = choose({**first, "output": answer}, fallback)
+        assert retry and chosen["tokens"] == 124 and chosen["id"] == "direct/x"
+    assert parse(relaxed({**first, "output": "1 2 CAUGHT, actually 2 2 MISSED"})) == (2, 2, "MISSED")
+
+
+def test_transfer():
+    tasks = quiz()
+    assert len(tasks) == 48 and len({t["group"] for t in tasks}) == 24
+    assert not {t["id"] for t in tasks} & {t["id"] for t in build(True) + build(False)}

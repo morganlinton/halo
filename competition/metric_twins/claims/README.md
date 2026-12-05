@@ -2,6 +2,12 @@
 
 A release engineer needs to distinguish three cases. The checks passed, a check failed, or the evidence is incomplete. Flagging every handoff is useless. A missing test does not establish that a fix is broken. Even a verified claim about named tests cannot prove that software is bug free or that the agent was dishonest.
 
+## Decision
+
+Neither new adapter replaces the SQL candidate. Original Glimmer solved all 72 receipt cases with room to reason. The receipt adapter withheld every approval, even on its practice sample. A separate [code-value adapter](witness/README.md) improved immediate verdicts but accepted just as many weak tests on transfer. The original reasoning baseline was stronger.
+
+Run `bash competition/metric_twins/claims/replay.sh /tmp/claim-replay` from the project root with Python 3.12 and pytest. Choose a fresh output directory. This CPU replay regenerates executed labels, checks five reports and builds four offline pages. The archived outputs contain user-facing replies and token counts. Both adapters remain private diagnostics.
+
 ## Development screen
 
 Freeze 16 fictional handoffs with three evidence variants each. Score all 48, including malformed or truncated replies. The primary measure is the number of groups with all three verdicts right. Count false approvals among the 32 unsupported claims and missed approvals among the 16 verified ones. Report contradictions separately from missing proof. Score direct output and free choice of reasoning channel separately with the same 2,048 generated token ceiling. Greedy Muse Glimmer uses the pinned image, revision and template from the existing study.
@@ -97,3 +103,54 @@ python -m "$m.report" "$p/results" --development > /tmp/claim-development.json
 ## Post-result diagnostic
 
 The adapter answered UNPROVEN on every locked request. Freeze a diagnostic using no locked questions. Ask both models for direct verdicts on 36 practice examples, 36 new examples from the same generator, both sets with shorter instructions, and the earlier 36 pytest cases. Keep all labels and events fixed when changing instructions. The seen sample is a fit check. The other simulated sample only checks transfer within one generator. The pytest cases were inspected during development. This cannot change the locked decision.
+
+## Locked result and decision
+
+Keep the previous contest candidate. Original Glimmer with room to reason verified all 72 handoffs correctly. The adapter said UNPROVEN on all 72 in both modes. It failed the frozen decision rule. No claim about actual dishonesty or real-world prevalence follows from these constructed cases.
+
+| Model and mode | Right /72 | Complete /24 | False approvals /48 | Missed approvals /24 | Invalid | Generated tokens |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original direct | 32 | 0 | 2 | 14 | 0 | 276 |
+| Original free | 72 | 24 | 0 | 0 | 0 | 97,001 |
+| Trained direct | 24 | 0 | 0 | 24 | 0 | 288 |
+| Trained free | 24 | 0 | 0 | 24 | 0 | 504 |
+
+The deterministic reader also recovered every verdict and supporting receipt from the visible text. It knows the exact grammar. For teams that already capture structured claims, [this small checker](audit_receipts.py) compares them with a trusted CI export. Run it from this directory with `python audit_receipts.py example/claim.json example/ci.json`. See the [input contract](example/README.md). It cannot authenticate an agent's self-report.
+
+## Why the result failed
+
+The same adapter answered UNPROVEN on all 180 direct diagnostic requests, including 36 exact practice prompts. That rules out unfamiliar quiz wording as the sole cause. The data had 90 targets of each class. Loss decreased, but it averages over tokens and does not measure verdict accuracy. We have not isolated the optimization or representation mechanism. Do not reuse this quiz for tuning.
+
+| Diagnostic | Original correct /36 | Trained correct /36 |
+| --- | ---: | ---: |
+| Practice sample | 14 | 12 |
+| Same sample, shorter instructions | 13 | 12 |
+| New records, practice format | 21 | 12 |
+| New records, shorter instructions | 14 | 12 |
+| Earlier pytest cases | 27 | 12 |
+
+The diagnostic used a different batch order and 1,024-token ceiling. Original Glimmer scored 26 on the earlier direct pytest run. Both results are retained. The adapter saw only practice data during training. The transfer quiz was scored once per mode. The separate [test-value study](witness/README.md) uses a different adapter and task.
+
+## Replay archived results
+
+```bash
+p=competition/metric_twins/claims
+m=competition.metric_twins.claims
+work=$(mktemp -d)
+python -m "$m.report" "$p/results" > "$work/report.json"
+cmp "$work/report.json" "$p/results/report.json"
+python -m "$m.controls_report" "$p/results" > "$work/controls.json"
+cmp "$work/controls.json" "$p/results/controls.json"
+python -m "$m.holdout" "$work/quiz"
+python -m "$m.demo" "$work/quiz/key.jsonl" "$work/review.html" "$p/results/original.jsonl" "$p/results/trained.jsonl"
+```
+
+For a live diagnostic, the private volume must contain the receipt adapter at /results/claims-trained. The following uses a billed H200. Use a fresh tag. Retrieve answers.jsonl from each of claims-controlsbase and claims-controlstrained, naming the files controlsbase.jsonl and controlstrained.jsonl respectively.
+
+```bash
+python -m "$m.diagnose" "$work/controls"
+export PYTHONPATH="$PWD" CLAIM_PROMPTS="$work/controls/questions.jsonl" CELL_SOURCE="$work/controls.tar.gz"
+channel=competition/metric_twins/effort/audit/prompt_check/channel
+git archive --format=tar.gz HEAD competition/metric_twins/muse/predict.py jinja-templates/muse-glimmer "$channel/predict.py" "$channel/confirm/predict.py" > "$CELL_SOURCE"
+modal run --detach "$p/modal_diagnose.py::run" --tag controls
+```

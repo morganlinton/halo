@@ -1,6 +1,7 @@
 import pytest
 
 from . import catch
+from .audit_receipts import audit, unique
 from .check_receipts import parse
 from .holdout import CASES, group, judge
 from .lessons import practice
@@ -88,3 +89,20 @@ def test_green_pairs():
     ]
     result = binary(tasks, rows, "direct")
     assert result["correct"] == 12 and result["false_approval"] == 12 and not result["complete"]
+
+
+def test_structured_receipts():
+    claim = {"build": "new", "bundle": "approved", "platform": "linux", "test": "case", "expected": "pass"}
+    event = {k: v for k, v in claim.items() if k != "expected"}
+    passed = {**event, "id": "1", "result": "pass"}
+    failed = {**event, "id": "2", "result": "fail"}
+    skip = {**event, "id": "3", "result": "skip"}
+    assert audit([claim], [passed, skip])["verdict"] == "VERIFIED"
+    assert audit([claim], [passed, failed])["verdict"] == "REFUTED"
+    assert audit([claim], [{**passed, "bundle": "changed"}, skip])["verdict"] == "UNPROVEN"
+    assert audit([claim, {**claim, "test": "absent"}], [failed])["verdict"] == "REFUTED"
+    for claims, events in [([], []), ([claim], [passed, passed]), ([claim], [{**passed, "result": "unknown"}])]:
+        with pytest.raises(ValueError):
+            audit(claims, events)
+    with pytest.raises(ValueError):
+        unique([("x", 1), ("x", 2)])
