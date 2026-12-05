@@ -32,3 +32,16 @@ export PYTHONPATH="$PWD" CELL_SOURCE="$work/input/source.tar.gz"
 export CLAIM_PROMPTS="$work/input/lessons/quiz/questions.jsonl"
 modal run --detach "$p/modal_run.py::run" --tag witness --train-seed 41 --include-base
 ```
+
+## First result and frozen follow-up
+
+The trained model solved 13/20 direct pairs versus 1/20 for original Glimmer. It reduced false approvals from one to zero, missing the threshold of two fewer. Original free solved all 20. Inspecting errors showed that 25 original direct replies included extra prose. A retrospective reader that takes the last integer, integer, verdict triple raised original direct to 10 pairs and 26 fully correct answers. Trained direct stayed at 13 pairs and 31 answers. Keep the strict results. The last-triple rule can also pick a number from an explanation by mistake.
+
+Freeze the same two readers for a separate 24-patch transfer panel. This changes examples, wording and presentation to diffs. Some reasoning patterns recur. Use the same models, saved weights, token ceiling and both modes. No training on either panel. Primary transfer comparison uses the last-triple reader. Report strict too.
+
+Try an optional two-stage review. Accept a direct CAUGHT only when it contains two different integers. Otherwise use original free, even if that answer is invalid. Apply the identical rule starting with original direct. Count both generations whenever escalating. Claim a useful trained shortcut only if it matches or beats both always using original free and original-first on fully correct answers and complete pairs, has no more false approvals or missed good tests, and uses at least 20% fewer generated tokens than each. No reference values enter this decision. This simulates routing and cannot establish dollar or latency savings. Report every result.
+
+```text
+43fce64942116d426cbbbde8a02f93e9d82a105e10d7e5384a8ce31adf131bd0  transfer/questions.jsonl
+49b293a39bf6e4566cd059b0fb5d15388d3e802fa85b608ef3463012d661c4ed  transfer/key.jsonl
+```
