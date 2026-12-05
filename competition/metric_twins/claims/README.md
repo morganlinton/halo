@@ -69,3 +69,27 @@ To reproduce a development run use its questions file, the base archive and an u
 ## Additional development question
 
 Early free replies often classified the receipts correctly. Test a different claim. Would a newly passing regression test actually have failed on the old implementation? Execute each hand-written test on both versions in fresh Python interpreters. All 24 pass after the patch. Exactly one per pair fails an assertion before it. No model output is executed. Keep this diagnostic separate from the receipt quiz. Score all twelve pairs, false assurances on the twelve weak tests, misses on the twelve useful tests, invalid replies and token caps. Both modes get 4,096 tokens. A gain from avoiding truncation alone cannot establish better reasoning.
+
+## Development findings
+
+| Screen | Mode | Right | Complete groups | False approvals | Missed approvals | Capped |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Fictional transcript | Direct | 33/48 | 5/16 | 0/32 | 10/16 | 0 |
+| Fictional transcript | Free | 38/48 | 10/16 | 0/32 | 5/16 | 7 |
+| Executed pytest checks | Direct | 26/36 | 3/12 | 0/24 | 6/12 | 0 |
+| Executed pytest checks | Free | 36/36 | 12/12 | 0/24 | 0/12 | 0 |
+| Reproduced regression | Direct | 17/36 | 0/12 | 0/24 | 11/12 | 0 |
+| Reproduced regression | Free | 33/36 | 9/12 | 0/24 | 3/12 | 3 |
+| Would the test catch the bug? | Direct | 14/24 | 3/12 | 5/12 | 5/12 | 0 |
+| Would the test catch the bug? | Free | 24/24 | 12/12 | 0/12 | 0/12 | 0 |
+
+Original Glimmer made no false approvals on the three receipt screens. Its immediate verdicts often withheld approval on documented work or confused failure with missing evidence. Those valid but wrong replies motivated one training run to test quick decisions. The original safety criterion remains fixed. A ceiling on false approvals makes an improvement on that measure unlikely. A faster or shorter verdict alone cannot establish the original claim.
+
+The last screen is a different task. We ran those tests against both implementations. It compares two inference modes on original Glimmer only. Generate its offline walkthrough with the following commands. Use the archived predictions without a GPU.
+
+```bash
+m=competition.metric_twins.claims
+p=competition/metric_twins/claims
+python -m "$m.green" /tmp/green.html
+python -m "$m.report" "$p/results" --development > /tmp/claim-development.json
+```

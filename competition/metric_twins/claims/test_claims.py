@@ -1,10 +1,12 @@
 import pytest
 
+from . import catch
 from .check_receipts import parse
 from .holdout import CASES, group, judge
 from .lessons import practice
 from .live import execute, verdict
 from .probe import LABELS, probe
+from .report import binary, compare
 from .score import grade
 
 
@@ -59,3 +61,30 @@ def test_missing_and_contradicted():
         judge([("one", "approved", [("case", "FAIL")])], "approved", [("one", "case", "ok"), ("two", "case", "ok")])[0]
         == "REFUTED"
     )
+
+
+def test_promotion_requires_real_errors():
+    base = {
+        "requests": 72,
+        "correct": 60,
+        "invalid": 10,
+        "false_approval": 3,
+        "missed_approval": 2,
+        "complete": list("abc"),
+    }
+    trained = {**base, "correct": 68, "invalid": 0, "false_approval": 0, "complete": list("abcdefg")}
+    a = dict.fromkeys(("free", "direct"), base)
+    b = dict.fromkeys(("free", "direct"), trained)
+    assert not compare(a, b)["meets_rule"]
+    base["invalid"] = 0
+    assert compare(a, b)["meets_rule"]
+
+
+def test_green_pairs():
+    tasks = catch.development()
+    assert len(tasks) == 24
+    rows = [
+        {"id": "direct/" + r["id"], "output": "CAUGHT", "found": True, "capped": False, "tokens": 3} for r in tasks
+    ]
+    result = binary(tasks, rows, "direct")
+    assert result["correct"] == 12 and result["false_approval"] == 12 and not result["complete"]
