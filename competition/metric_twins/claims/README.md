@@ -33,3 +33,39 @@ Frozen SHA-256 digests
 983d7c280ba4ea8f8f582e6f32dd5459b6762e415f517a13219776af7bd4659b  holdout/key.jsonl
 c5ddef30154dc410e805d61efc8ec8c3cc5e4a9d70199c1856c4e6b03d02b06c  lessons/vanilla.jsonl
 ```
+
+## Reproduction
+
+From the checkout root use Python 3.12 with pytest. Use new output directories. These commands are local and do not start a model.
+
+```bash
+p=competition/metric_twins/claims
+m=competition.metric_twins.claims
+work=$(mktemp -d)
+for split in probe live regression holdout; do
+    python -m "$m.$split" "$work/$split"
+done
+python -m pytest -q --import-mode=importlib "$p"
+bash "$p/package.sh" "$work/base"
+bash "$p/package.sh" "$work/train" train
+```
+
+The following commands incur charges. They use the existing private Modal volume and pinned Halo image. Choose unused alphanumeric tags. The development jobs used the same predictor with a 45-minute timeout. The transfer launcher allows 65 minutes. Each job runs both modes. The training job first checks the template and lesson digest, then runs Halo's Glimmer LoRA recipe for one epoch through the existing trainer. It saves the adapter privately. No evaluation keys are uploaded. The only shared material between practice and evaluation is the task definition, verdict vocabulary and general evidence concepts. Practice uses fictional authentication logs. Evaluation uses different data, programs and rendering.
+
+```bash
+export PYTHONPATH="$PWD" CLAIM_PROMPTS="$work/holdout/questions.jsonl"
+CELL_SOURCE="$work/base/source.tar.gz" modal run --detach "$p/modal_run.py::run" --tag original
+CELL_SOURCE="$work/train/source.tar.gz" modal run --detach "$p/modal_run.py::run" --tag trained --train-seed 41
+# After completion
+for tag in original trained; do
+    modal volume get halo-one-cell-v1 "/claims-$tag/answers.jsonl" "$work/$tag.jsonl"
+    python -m "$m.score" "$work/holdout/key.jsonl" "$work/$tag.jsonl" > "$work/$tag.json"
+done
+python -m "$m.demo" "$work/holdout/key.jsonl" "$work/review.html" "$work/original.jsonl" "$work/trained.jsonl"
+```
+
+To reproduce a development run use its questions file, the base archive and an unused tag. The Glimmer revision is 1297fd7dfeac4598948a5d15886968435c81c2b7. Halo starts at db5cca3f2f529557a50dc9c76d116469dfbbdb32. See the pinned image digest in the parent study's cell launcher. The known-grammar parser is a post-design check. Its four hard-coded forms cannot handle arbitrary engineering updates.
+
+## Additional development question
+
+Early free replies often classified the receipts correctly. Test a different claim. Would a newly passing regression test actually have failed on the old implementation? Execute each hand-written test on both versions in fresh Python interpreters. All 24 pass after the patch. Exactly one per pair fails an assertion before it. No model output is executed. Keep this diagnostic separate from the receipt quiz. Score all twelve pairs, false assurances on the twelve weak tests, misses on the twelve useful tests, invalid replies and token caps. Both modes get 4,096 tokens. A gain from avoiding truncation alone cannot establish better reasoning.

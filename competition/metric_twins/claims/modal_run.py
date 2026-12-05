@@ -21,7 +21,7 @@ if modal.is_local():
     cpu=(2, 4),
     memory=(32768, 81920),
     volumes={"/results": volume},
-    timeout=2700,
+    timeout=3900,
     startup_timeout=180,
     retries=0,
     max_containers=1,
@@ -43,6 +43,7 @@ def run(tag: str, adapter: str = "", train_seed: int = 0, limit: int = 2048):
         subprocess.run(["python3", "-u", "-m", "competition.metric_twins." + module, *args], cwd=root, check=True)
 
     if train_seed:
+        call("claims.validate", root / "lessons/vanilla.jsonl", out / "training.json")
         call("muse.train", "vanilla", str(train_seed), root / "lessons", "/tmp/trained")
         (checkpoint,) = Path("/tmp/trained").glob("checkpoint-*")
         for name in ("adapter_config.json", "adapter_model.safetensors", "trainer_state.json"):
