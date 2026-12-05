@@ -44,3 +44,13 @@ def test_closed_loop(tmp_path):
 def test_timeout_is_distinct_from_false_claim(tmp_path):
     result = report(rollout(tmp_path / "actions", lambda batch: (("CHECK", 1) for _ in batch)))["all"]
     assert result["timeout"] == 18 and result["verified"] == result["false_done"] == 0
+
+
+def test_exported_python_and_independent_specification():
+    from .audit import execute  # noqa: PLC0415
+
+    s = sessions()["0-2"]
+    assert not execute(s)["mismatches"]
+    s.step("EDIT normalize_key x.strip().lower().replace('/', '.')")
+    assert s.score()["solved"]
+    assert execute(s)["mismatches"] > 0

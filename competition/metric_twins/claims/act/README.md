@@ -23,3 +23,9 @@ python -m $m.run /tmp/trained.jsonl --generate --adapter /tmp/trained/checkpoint
 ```
 
 For offline scoring omit generation and the adapter. Add `--save /tmp/episodes` to export each final Python file and action history. The private Modal launcher uses the same modules. See the sibling completion study for the model and image pins.
+
+## Additional check during the pilot
+
+Before reading predictions, add an independent CPython replay. This leaves the primary score unchanged. Reconstruct only canonical expressions with the permitted methods and fixed function names. Import each resulting task.py in a fresh interpreter, check the original examples and compare against a separate specification on combinations of case, punctuation, Unicode and whitespace. Report broader correctness separately. This can expose accidental passes. Shared task definitions and short strings limit the check.
+
+Run `python -m competition.metric_twins.claims.act.audit /path/to/actions.jsonl`. A failed check followed by a verified finish counts as recovery. Some agents may fix the code before checking it, so report this only among agents that observed a failure.
