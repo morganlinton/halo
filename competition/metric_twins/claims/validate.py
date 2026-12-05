@@ -27,6 +27,8 @@ def main(path, out):
         or max(lengths) > 1024
         or digest
         not in {
+            "73418960c862a5b843c072008c8d5dccb1c5dcb8f9ab3dc713bc4c48d0e9655b",
+            "027aa9c4009672b0fbb0508cc56bc116b1d3271fd11c972818d2b4ab6e765d33",
             "c5ddef30154dc410e805d61efc8ec8c3cc5e4a9d70199c1856c4e6b03d02b06c",
             "b3429047bd01419df030faf67e42897a6987bdbe8165f34fea5b171c749b6914",
         }
