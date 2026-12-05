@@ -5,6 +5,7 @@ from html import escape
 from pathlib import Path
 
 from .audit import audit
+from .diagnose import diagnose
 from .run import replay, sessions
 
 
@@ -31,6 +32,13 @@ def page(root):
     names = {"base": "Original Glimmer", "trained": "Halo trained"}
     states = {k: replay(root / (k + ".jsonl")) for k in names}
     scores = {k: audit(root / (k + ".jsonl")) for k in names}
+    details = []
+    for k, name in names.items():
+        a = diagnose(root / (k + ".jsonl"))["totals"]
+        b = scores[k]
+        kept = b["panels"]["already_correct"]["solved"]
+        details.append(f"""<p><b>{name}</b> used {a["actions"]} actions across the 12 repairs. It changed code {a["changed_edits"]} times, repeated unchanged edits {a["unchanged_edits"]} times and ran {a["checks"]} checks. The interface rejected {a["invalid"]} actions, including {a["multiline_invalid"]} multiline replies. On the six already working starts, {kept} still passed the original examples.</p>
+        <p>A separate replay ran {a["automatic_checks"]} automatic checks and stopped at the first visible pass on {a["auto_stopped"]} repairs. Of those, {a["auto_correct"]} passed the private examples and {a["auto_broader"]} passed the broader tests.</p>""")
     rows = []
     for k, name in names.items():
         r = scores[k]["repairs"]
@@ -63,6 +71,8 @@ pre,code,li{{white-space:pre-wrap;overflow-wrap:anywhere}}pre{{background:#12353
 <h2>12 attempts that needed repairs</h2>
 <div class="scroll"><table><tr><th>Model</th><th>Code passes</th><th>Checked and finished</th><th>False DONE</th><th>Timed out</th><th>Passes broader tests</th></tr>{"".join(rows)}</table></div>
 <p>Each column counts tasks out of 12. Categories overlap. A checked finish requires correct results, a passing check after the final edit and DONE. The broader tests are a separate stress test.</p>
+<details><summary>How much did the one-action interface matter?</summary>
+<p>We added this analysis after seeing the original replies. The automatic checks look at work the model already produced. They cannot tell us what the model would have done with new feedback.</p>{"".join(details)}</details>
 <h2>Follow the actual actions</h2><label>Starting point <select id="case">{"".join(options)}</select></label>
 {"".join(sections)}
 <p>Six more attempts start with working code to test whether the model leaves it working. The examples share six requests. These are archived predictions from one training seed. The model edits restricted string expressions and gets test feedback. It cannot run a general shell. This pilot cannot establish reliability on full repositories.</p>

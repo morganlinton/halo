@@ -85,3 +85,22 @@ def test_demo_shows_actual_endings_and_correct_starts(tmp_path):
     assert html.count("<section ") == 18
     assert html.count("Claimed completion with broken code") == 12
     assert html.count("<h3>Checked and finished</h3>") == 18
+
+
+def test_automatic_stop_does_not_peek_at_private_cases(tmp_path):
+    from .diagnose import diagnose  # noqa: PLC0415
+
+    def choose(batch):
+        for s in batch:
+            action = teacher(s)
+            if len(s.history) == 2 and s.code["normalize_key"].endswith(".replace(' ', '')"):
+                action = "EDIT render_label " + s.rules["render_label"].answer
+            elif action == "EDIT normalize_key x.strip().lower()":
+                action += ".replace(' ', '')"
+            yield action, 1
+
+    # Limit the scripted run even if the deliberately bad edit repeats.
+    path = tmp_path / "actions"
+    rollout(path, choose)
+    row = diagnose(path)["cases"]["0-0"]
+    assert row["first_visible_pass"] == {"turn": 3, "solved": False, "broader": False}

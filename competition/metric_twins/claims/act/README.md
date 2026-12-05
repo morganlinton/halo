@@ -49,3 +49,7 @@ Run `python -m competition.metric_twins.claims.act.compare /tmp/command-base.jso
 Try the two-file failure locally with `python -m competition.metric_twins.claims.act.example /tmp/two-files`. This scripted demonstration writes starting, partial and finished Python files and executes the commands in each directory. It is separate from any model score.
 
 For the original pilot, build the interactive replay with `python -m competition.metric_twins.claims.act.demo /path/to/results /tmp/repair.html`. The input folder must contain base.jsonl and trained.jsonl.
+
+## Could a simple runner finish earlier?
+
+After inspecting the original rollout, add a retrospective control. Replay the observed actions and silently run the visible examples after each changed edit. Return the first version that passes. If none passes, leave the task open. Private examples grade the selected version only. This control adds test executions, supplies no feedback and cannot predict how the model would react to new feedback. It measures whether a simple runner could recover correct work already present in the trajectory. Report invalid actions and unchanged edits separately. Run `python -m competition.metric_twins.claims.act.diagnose /path/to/actions.jsonl`.

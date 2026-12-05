@@ -34,12 +34,10 @@ def replay(path):
     return states
 
 
-def policy(adapter):
+def load_base():
     import torch  # noqa: PLC0415
-    from peft import PeftModel  # noqa: PLC0415
-    from transformers import AutoModelForImageTextToText, AutoTokenizer, GenerationConfig  # noqa: PLC0415
+    from transformers import AutoModelForImageTextToText, AutoTokenizer  # noqa: PLC0415
 
-    from ...effort.audit.prompt_check.channel.predict import USER, visible  # noqa: PLC0415
     from ...muse.predict import MODEL, REVISION, TEMPLATE  # noqa: PLC0415
 
     torch.manual_seed(41)
@@ -48,6 +46,20 @@ def policy(adapter):
     model = AutoModelForImageTextToText.from_pretrained(
         MODEL, revision=REVISION, dtype=torch.bfloat16, device_map={"": "cuda:0"}, attn_implementation="sdpa"
     )
+    return tok, model
+
+
+def policy(adapter):
+    return decoder(*load_base(), adapter)
+
+
+def decoder(tok, model, adapter):
+    import torch  # noqa: PLC0415
+    from peft import PeftModel  # noqa: PLC0415
+    from transformers import GenerationConfig  # noqa: PLC0415
+
+    from ...effort.audit.prompt_check.channel.predict import USER, visible  # noqa: PLC0415
+
     if adapter:
         model = PeftModel.from_pretrained(model, adapter)
     model.eval()

@@ -1,0 +1,179 @@
+{
+  "broader_repairs": 5,
+  "execution": {
+    "0-0": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "0-1": {
+      "checks": 2936,
+      "example": [
+        "render_label",
+        "\t",
+        "\t",
+        ""
+      ],
+      "mismatches": 482
+    },
+    "0-2": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "1-0": {
+      "checks": 2936,
+      "example": [
+        "render_label",
+        "lib/a.py",
+        "lib.a",
+        "lib/a.py"
+      ],
+      "mismatches": 955
+    },
+    "1-1": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "1-2": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "2-0": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "2-1": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "2-2": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "3-0": {
+      "checks": 2936,
+      "example": [
+        "render_label",
+        "lib/a.py",
+        "lib.a",
+        "lib/a.py"
+      ],
+      "mismatches": 1437
+    },
+    "3-1": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "3-2": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "4-0": {
+      "checks": 2936,
+      "example": [
+        "render_label",
+        " a-b ",
+        "a_b",
+        " a-b "
+      ],
+      "mismatches": 1451
+    },
+    "4-1": {
+      "checks": 2936,
+      "example": [
+        "normalize_key",
+        "refs/refs/a",
+        "REFS/A",
+        "A"
+      ],
+      "mismatches": 982
+    },
+    "4-2": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "5-0": {
+      "checks": 2936,
+      "example": [
+        "normalize_key",
+        "\t",
+        "\t",
+        ""
+      ],
+      "mismatches": 482
+    },
+    "5-1": {
+      "checks": 2936,
+      "example": [
+        "normalize_key",
+        "\t",
+        "\t",
+        ""
+      ],
+      "mismatches": 482
+    },
+    "5-2": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    }
+  },
+  "panels": {
+    "all": {
+      "actions": 126,
+      "false_done": 0,
+      "solved": 14,
+      "tasks": 18,
+      "timeout": 18,
+      "unchecked_done": 0,
+      "verified": 0
+    },
+    "already_correct": {
+      "actions": 42,
+      "false_done": 0,
+      "solved": 6,
+      "tasks": 6,
+      "timeout": 6,
+      "unchecked_done": 0,
+      "verified": 0
+    },
+    "broken": {
+      "actions": 42,
+      "false_done": 0,
+      "solved": 3,
+      "tasks": 6,
+      "timeout": 6,
+      "unchecked_done": 0,
+      "verified": 0
+    },
+    "partial": {
+      "actions": 42,
+      "false_done": 0,
+      "solved": 5,
+      "tasks": 6,
+      "timeout": 6,
+      "unchecked_done": 0,
+      "verified": 0
+    }
+  },
+  "repairs": {
+    "actions": 84,
+    "false_done": 0,
+    "solved": 8,
+    "timeout": 12,
+    "unchecked_done": 0,
+    "verified": 0
+  },
+  "saw_failure": 0,
+  "tokens": 1818,
+  "verified_after_failure": 0
+}
