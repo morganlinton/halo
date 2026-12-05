@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Do the same three logs still work? · Morgan Linton</title>
+<style>
+*{box-sizing:border-box}body{margin:3rem auto;max-width:960px;padding:0 20px;background:#f7f6f1;color:#183a35;font:17px/1.55 system-ui}h1,h2{font:normal clamp(34px,6vw,62px)/1.1 Georgia;margin:.4em 0}h2{font-size:30px}small{font:bold 13px monospace;letter-spacing:.07em}section{background:white;border:1px solid #cad7d0;border-radius:12px;margin:24px 0;padding:20px}strong{color:#005d52}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:8px;text-align:left;border-bottom:1px solid #dbe2dd}.scroll{overflow:auto}select{display:block;max-width:100%;padding:10px;font:inherit;margin:8px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf2ec;padding:14px}#headline{font:normal 42px Georgia;color:#005d52}#verdict{font-weight:bold;color:#804820}p{max-width:74ch}
+</style>
+<main><small>MORGAN LINTON / HALO COMPETITION</small>
+<h1>Do the same three logs still work?</h1>
+<p>Three tiny logs exposed every known counting error in an earlier audit. We froze them, renamed the database fields and rewrote the questions. Original Glimmer and six Halo adapters each answered the same 20 questions.</p>
+<section><small>FRESH PREDICTIONS</small><p id="headline"></p><p id="scope"></p>
+<div class="scroll"><table><thead><tr><th>Three logs</th><th>Errors caught</th><th>Range</th></tr></thead><tbody id="coverage"></tbody></table></div>
+<p>Each control averages 4,960 combinations drawn from 32 logs. Search chooses logs that make paired questions disagree. Combinations reuse logs. The three frozen logs include one Nebius design and two follow-ups built from earlier failures.</p></section>
+<h2>Where does a query go wrong?</h2>
+<p>Choose an answer, then change the data beneath it. A query can give the right number by coincidence. The first independent failure shows exactly where it broke.</p>
+<section><label>Saved answer<select id="query"></select></label><h2 id="question"></h2><p id="models"></p><pre id="sql"></pre>
+<label>Test log<select id="log"></select></label><p id="verdict"></p>
+<div class="scroll"><table><thead><tr><th>Issue</th><th>Try</th><th>Requested</th><th>Ran</th><th>Effort</th><th>Pass</th><th>Accepted</th><th>Cents</th></tr></thead><tbody id="rows"></tbody></table></div><p id="tags"></p></section>
+<h2>How did each model do?</h2>
+<p>A question passes only if its answer matches on all 48 independent databases. A pair passes only if both questions pass. The final number in each adapter name identifies the training seed.</p>
+<div class="scroll"><table><thead><tr><th>Model</th><th>Questions / 20</th><th>Pairs / 10</th><th>Execution failures</th></tr></thead><tbody id="arms"></tbody></table></div>
+<p>Vanilla means ordinary supervised training. Paired means training with related questions together. This probe reuses ten metric distinctions. It tests transfer to new wording and names within that setting. Passing a finite suite cannot prove that SQL is correct everywhere.</p></main>
+<script>
+const d=/*REPORT*/;
+const el=k=>document.getElementById(k),put=(k,v)=>{el(k).textContent=v};
+function row(k,a){const r=el(k).insertRow();for(const x of a)r.insertCell().textContent=x}
+const missed=new Set(d.missed),extra=new Set(d.fixed_contradictions);
+put('headline',d.caught+' of '+(d.distinct.wrong||0)+' errors caught');
+put('scope','We counted each question and SQL combination once. '+(d.distinct.invalid||0)+' failed to execute on the reference suite. Of '+(d.distinct.pass||0)+' that passed it, the frozen logs exposed '+extra.size+' additional discrepancies.');
+row('coverage',['Frozen suite',d.caught,'One suite']);
+for(const [k,x] of Object.entries(d.controls))row('coverage',[k,x.mean.toFixed(2),x.min+'–'+x.max]);
+for(const [k,x] of Object.entries(d.arms))row('arms',[k,x.pass||0,x.pairs,x.invalid||0]);
+const label=x=>missed.has(x.id)?'Missed':extra.has(x.id)?'Additional discrepancy':x.reference==='wrong'?'Caught':x.reference;
+for(const x of [...d.catalog].sort((a,b)=>Number(missed.has(b.id))-Number(missed.has(a.id))))el('query').add(new Option(label(x)+' · '+x.question+' · '+x.id,String(x.id)));
+const current=()=>d.catalog[Number(el('query').value)];
+const fmt=x=>x.error||JSON.stringify(x.rows.length===1&&x.rows[0].length===1?x.rows[0][0]:x.rows);
+function inspect(){const x=current(),k=el('log').value,[status,actual,expected]=x.fixed[k]||x.first_reference_failure.slice(1);
+put('verdict',status+' · Returned '+fmt(actual)+' · Expected '+fmt(expected));
+const [rows,tags]=d.fixtures[k];el('rows').replaceChildren();rows.forEach(r=>row('rows',r));put('tags','Issue categories · '+(tags.map(t=>t.join(' ')).join(', ')||'none'))}
+function draw(){const x=current();put('question',d.questions[x.question]);put('models',label(x)+' · '+x.arms.join(', '));put('sql',x.sql||'(empty response)');
+el('log').replaceChildren();if(x.first_reference_failure){const k=x.first_reference_failure[0];el('log').add(new Option('First independent failure · '+k,k))}
+for(const k of Object.keys(x.fixed))el('log').add(new Option(k,k));inspect()}
+el('query').onchange=draw;el('log').onchange=inspect;draw();
+</script></html>

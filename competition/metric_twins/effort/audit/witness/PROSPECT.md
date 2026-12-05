@@ -14,3 +14,14 @@ From the checkout root run the following in the pinned Halo image with six verif
 python -m competition.metric_twins.effort.audit.witness.prospect /tmp/fresh /tmp/adapters
 python -m competition.metric_twins.effort.audit.witness.transfer /tmp/fresh
 ```
+
+## Secondary diagnostics
+
+The original comparison counts distinct question and SQL strings. A model may repeat an old solution on a reworded prompt. As an additional check, exclude exact matches to the archived SQL after replacing the old identifiers with the new schema names and stripping outer whitespace. This is a text check. Equivalent rewrites, even a capitalization change, can survive it. Also count repeated outputs and the mistakes uniquely exposed by each of the three logs. These summaries do not affect the primary decision.
+
+```bash
+m=competition.metric_twins.effort.audit.witness
+python -m "$m.transfer" /tmp/fresh > /tmp/transfer.json
+python -m "$m.breakdown" /tmp/transfer.json
+python -m "$m.inspect_transfer" /tmp/transfer.json /tmp/transfer.html
+```
