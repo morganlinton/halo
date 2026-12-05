@@ -115,30 +115,56 @@ def answers():
     return json.loads((Path(__file__).parents[2] / "rehearsal/probe.json").read_text())["answers"]
 
 
+def build_suites(root, metr):
+    suites = {
+        ("retry", str(i)): fixtures.suite(root, layout, i, fixtures.synthetic(48293 + i))
+        for i, layout in enumerate(data.TEST)
+    }
+    suites["history", "2"] = fixtures.suite(root, data.TEST[2], "historical", fixtures.historical(metr))
+    return suites
+
+
+def keys(rows):
+    items = {k: unwrap(v) for k, v in rows.items() if k.startswith(("retry/", "new/"))}
+    items.update(
+        {
+            k.replace("retry/", "history/"): v
+            for k, v in items.items()
+            if k.startswith("retry/2/") and int(k.split("/")[2]) < 4
+        }
+    )
+    return items
+
+
+def policy_report(items, results):
+    details = {k: results[k, sql][0] for k, sql in items.items()}
+    gain, cost = [results[k, items[k]][1] for k in ("history/2/3/0", "history/2/2/0")]
+    records = [{"id": k, "truth": [gain[k][0], cost[k][0]], "prediction": [gain[k][1], cost[k][1]]} for k in gain]
+    if len(records) != 120:
+        raise ValueError("Missing decisions")
+
+    def part(prefix):
+        return {k: v for k, v in details.items() if k.startswith(prefix + "/")}
+
+    return {
+        "retry": summary(part("retry"), 19),
+        "historical": summary(part("history"), 60),
+        "decision": decisions(records),
+        "checker": dashboard.verify(data.TEST[2], items["retry/2/3/0"], items["retry/2/2/0"]),
+        "records": records,
+        "details": details,
+    }
+
+
 def run(folder, metr):
     with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor(max_workers=4) as pool:
         root = Path(tmp)
         data.build(root / "build", [])
         arms, stats = load(folder, read(root / "build/prompts.jsonl"))
-        suites = {
-            ("retry", str(i)): fixtures.suite(root, layout, i, fixtures.synthetic(48293 + i))
-            for i, layout in enumerate(data.TEST)
-        }
-        suites["history", "2"] = fixtures.suite(root, data.TEST[2], "historical", fixtures.historical(metr))
+        suites = build_suites(root, metr)
         oldroot = root / "previous"
         oldroot.mkdir()
         previous = [old.fixtures.suite(oldroot, layout, i, True) for i, layout in enumerate(old.data.QUIZ)]
-
-        def keys(rows):
-            items = {k: unwrap(v) for k, v in rows.items() if k.startswith(("retry/", "new/"))}
-            items.update(
-                {
-                    k.replace("retry/", "history/"): v
-                    for k, v in items.items()
-                    if k.startswith("retry/2/") and int(k.split("/")[2]) < 4
-                }
-            )
-            return items
 
         queries = {name: keys(rows) for name, rows in arms.items()}
         jobs = sorted({item for items in queries.values() for item in items.items()})
@@ -151,30 +177,15 @@ def run(folder, metr):
         def report(name):
             rows = arms[name]
             items = queries[name]
-            details = {k: results[k, sql][0] for k, sql in items.items()}
-            gain, cost = [results[k, items[k]][1] for k in ("history/2/3/0", "history/2/2/0")]
-            records = [
-                {"id": k, "truth": [gain[k][0], cost[k][0]], "prediction": [gain[k][1], cost[k][1]]} for k in gain
-            ]
-            if len(records) != 120:
-                raise ValueError("Missing decisions")
-
-            def part(prefix):
-                return {k: v for k, v in details.items() if k.startswith(prefix + "/")}
-
+            policy = policy_report(items, results)
             path = root / (name + ".jsonl")
             dump_rows(path, old.subset(rows, "dev"))
             dev = development(root / "build/mix/dev", path)
             return {
-                "retry": summary(part("retry"), 19),
-                "historical": summary(part("history"), 60),
-                "decision": decisions(records),
-                "checker": dashboard.verify(data.TEST[2], items["retry/2/3/0"], items["retry/2/2/0"]),
-                "aggregate": old.summarize(part("new")),
+                **policy,
+                "aggregate": old.summarize({k: v for k, v in policy["details"].items() if k.startswith("new/")}),
                 "dev_pairs": dev["summary"]["answerable_pair_accuracy"]["correct"],
                 "arc": science_score(answers(), {k: rows[k] for k in answers()}),
-                "records": records,
-                "details": details,
                 "dev": dev,
             }
 

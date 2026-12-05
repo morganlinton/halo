@@ -21,3 +21,13 @@ for seed in 41 42 43; do
   modal run --detach competition/metric_twins/effort/audit/contracts/modal_run.py::compare --seed "$seed"
 done
 ```
+
+## CPU replay
+
+Use the [pinned METR download](../../decisions/CONTEXT.md). The archive includes prompts, predictions, training configs, trainer states and weight hashes. The [retry study](../retry_lab/README.md) reuses the aggregation quiz as a regression check.
+
+```bash
+d=competition/metric_twins/effort/audit/contracts
+python -m competition.metric_twins.effort.audit.contracts.score "$d/results" /tmp/metr-runs.jsonl > /tmp/contracts.json
+cmp /tmp/contracts.json "$d/results/report.json"
+```

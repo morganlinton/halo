@@ -38,3 +38,32 @@ Build the standalone examples with the following command.
 ```bash
 python -m competition.metric_twins.effort.audit.retry_lab.kit /tmp/retry-check.zip
 ```
+
+## Evaluate another analyst
+
+Use Python 3.12 on macOS or Linux with libseccomp for scoring. Download the pinned METR file as described in [the context study](../../decisions/CONTEXT.md). For fresh generation use the pinned Halo image and one H200. Run either command from the repository root. Use a new output path each time.
+
+```bash
+m=competition.metric_twins.effort.audit.retry_lab
+python -m "$m.benchmark" /tmp/metr-runs.jsonl --base --save /tmp/base-retry.jsonl > /tmp/base-score.json
+python -m "$m.benchmark" /tmp/metr-runs.jsonl --adapter /path/to/adapter --save /tmp/adapter-retry.jsonl > /tmp/adapter-score.json
+```
+
+To reuse outputs, replace the model and save arguments with `--predictions /tmp/base-retry.jsonl`. For another model, call `data.prompts()` for the 48 ordered questions. Return one JSON line with id and output per question. Scores include the synthetic quiz, historical replay, dashboard checks and the two fixed policies on the same usable subset. Archived comparisons generated these 48 questions first in identical batches of four.
+
+The reference policy recommends retrying in only 10 of 120 historical cases at the fixed budget. Always stopping gets 110 correct. We added the count of worthwhile retries found after checking this imbalance and before viewing model predictions. Keep the original budget fixed in the main results.
+
+## Replay the archived study on CPU
+
+The archive stores SQL prompts, all generated answers, training statistics, configs, trainer states and weight digests. ARC prompts stay outside the repository. Their order and canonical digest were checked against the pinned input before archiving. For each seed, copy the SQL portion of the original prompts to sql-prompts.jsonl. Keep the prediction files intact, including the ARC answer labels.
+
+```bash
+d=competition/metric_twins/effort/audit/retry_lab
+m=competition.metric_twins.effort.audit.retry_lab
+python -m "$m.score" "$d/results" /tmp/metr-runs.jsonl > /tmp/retry.json
+cmp /tmp/retry.json "$d/results/report.json"
+python -m "$m.demo" "$d/results" /tmp/retry.html /tmp/metr-runs.jsonl
+python -m "$m.kit" /tmp/retry-check.zip
+```
+
+The demo recomputes each task contribution locally and checks that its average matches the saved decision reference. It shows derived aggregates, with no raw traces. The [handoff study](handoff/README.md) tests a change to the policy itself.

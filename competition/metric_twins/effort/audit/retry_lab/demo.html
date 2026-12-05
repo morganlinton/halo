@@ -18,19 +18,23 @@ h1,h2,h3{font:normal 1em/1.07 Georgia,serif;letter-spacing:-.035em;margin:0}h1{f
 <p>Pick an AI analyst and a budget. Compare its recommendation with a calculation that tries every possible pair of recorded runs. Each decision sets a retry policy for a group of tasks before the first attempt.</p>
 <div class="controls"><label>AI analyst<select id="model"></select></label><div><label for="budget">Tokens worth spending per extra solve</label><div class="line"><output id="amount" for="budget"></output><button id="reset">Study budget</button></div><input id="budget" type="range" min="0" max="2000000" step="10000" value="250000"></div></div>
 <div class="stats" aria-live="polite"><div>Correct decisions<b id="right"></b></div><div>Wrong decisions<b id="wrong"></b></div><div>No usable decision<b id="missing"></b></div></div>
-<p><strong>120 policy decisions.</strong> Each tile represents one agent on eight tasks. The same two SQL queries drive all 120 tiles. Click a tile to see the arithmetic.</p>
+<p id="baseline"></p><p id="found"></p><p><strong>120 policy decisions.</strong> Each tile represents one agent on eight tasks. The same two SQL queries drive all 120 tiles. Click a tile to see the arithmetic.</p>
 <div class="line"><span>✓ Correct &nbsp; × Wrong &nbsp; – Unusable</span><button id="next">Find a wrong decision</button></div>
 <div id="map"></div>
 <p class="muted" id="loss"></p>
 <h2 id="case"></h2>
 <div class="cards"><div class="card"><small>Analyst’s SQL</small><div id="pred"></div></div><div class="card"><small>Recorded evidence</small><div id="truth"></div></div></div>
 <p id="why"></p>
-<details><summary>How does the decision work?</summary><p>Imagine 100 incoming tasks. If a retry rescues 10 and costs 20,000 extra tokens per incoming task on average, it costs 2 million extra tokens overall. Divide by 10 and the break-even budget is 200,000 tokens per extra solve. We retry only above that threshold. A tie means stop.</p><p>Each task gets equal weight. We sample two different recorded attempts in order and pay for the second only if the first failed. These independent replays cannot tell us how an agent would react to feedback.</p></details>
+<details><summary>See the eight tasks behind this decision</summary>
+<p>For each task, try every possible order of two different recorded attempts. A rescue happens when the first fails and the second succeeds. Charge the second attempt only when the first fails. Each task gets one vote in the average, even when it has more recorded attempts.</p>
+<div class="scroll"><table><thead><tr><th>Task</th><th>Attempts</th><th>Possible orders</th><th>Rescue rate</th><th>Extra tokens</th></tr></thead><tbody id="tasks"></tbody></table></div>
+<p class="muted">These are derived task averages. Displayed numbers are rounded. Decisions use full precision.</p></details>
+<details><summary>How does the decision work?</summary><p>Imagine 100 incoming tasks. If a retry rescues 10 and costs 20,000 extra tokens per incoming task on average, it costs 2 million extra tokens overall. Divide by 10 and the break-even budget is 200,000 tokens per extra solve. We retry only above that threshold. A tie means stop.</p><p>Each task gets equal weight. We sample two different recorded attempts in order and pay for the second only if the first failed. These historical replays cannot tell us how an agent would react to feedback.</p></details>
 <details><summary>Inspect the two questions and the SQL</summary><div id="sql"></div></details>
 <h2>How did training change the answer?</h2>
-<p>Original Glimmer and every Halo adapter received the same instructions. The first three columns below change with the slider. The quiz scores stay fixed. An unusable answer gets no credit.</p>
-<div class="scroll"><table><thead><tr><th>Analyst</th><th>Right</th><th>Wrong</th><th>Unusable</th><th>Retry pairs /24</th><th>New rules /12</th><th>Earlier quiz /16</th><th>ARC /32</th></tr></thead><tbody id="scores"></tbody></table></div>
-<p class="muted">A retry pair passes only if both questions work on all 19 synthetic histories. New rules are a subset. The earlier development quiz and small science check flag regressions. The suffix identifies the training seed.</p>
+<p>Original Glimmer and every Halo adapter received the same instructions. The first four score columns change with the slider. The quiz scores stay fixed. An unusable answer gets no credit.</p>
+<div class="scroll"><table><thead><tr><th>Analyst</th><th>Right</th><th>Wrong</th><th>Unusable</th><th>Good retries found</th><th>8 SQL checks</th><th>Retry pairs /24</th><th>New rules /12</th><th>Earlier quiz /16</th><th>ARC /32</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p class="muted">A retry pair passes only if both questions work on all 19 synthetic histories. New rules are a subset. The earlier development quiz and small science check flag regressions. The eight SQL checks test the two dashboard queries on four small synthetic logs. Passing those checks does not guarantee a correct decision. The suffix identifies the training seed.</p>
 <details><summary>Where do the numbers come from?</summary><p>The slider replays saved predictions on aggregates from <a href="https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2">METR’s historical evaluation records</a>. We sampled 60 overlapping comparisons, eight shared tasks each and up to four eligible attempts per task. Tokens must be positive and recorded. Agent labels are local to a comparison. Tasks span multiple domains. The analyst saw only the schema and questions.</p><p>The fixed study budget was 250,000 tokens. Other budgets are exploratory. Token counts are a proxy for cost. Real deployments also care about latency, prices and whether a retry can learn from the previous failure. These examples do not rank current products.</p><p>Selected refers to the original contest adapter. Direct, Neutral and Contract practiced aggregation. Nested and Staged learned to calculate retry outcomes using two different SQL structures. All trained versions use Halo LoRA on Muse Glimmer 30B.</p></details>
 <footer><span>Metric Twins / Retry study</span><span>Local replay · No live model calls</span></footer>
 </main>
@@ -40,9 +44,9 @@ const el=id=>document.getElementById(id),fmt=n=>Math.round(n).toLocaleString('en
 let selected=0;
 function choice([g,c],b){return Number.isFinite(g)&&g>=0&&g<=1&&Number.isFinite(c)&&c>=0?b*g>c:null}
 function stats(rows,b){
- let right=0,wrong=0,missing=0,loss=0;
- const marks=rows.map(r=>{const p=choice(r.prediction,b),t=choice(r.truth,b);if(p===null){missing++;return 'na'}if(p===t){right++;return 'yes'}wrong++;loss+=Math.abs(b*r.truth[0]-r.truth[1]);return 'no'});
- return {right,wrong,missing,marks,loss}
+ let right=0,wrong=0,missing=0,loss=0,worth=0,found=0,falseRetry=0;
+ const marks=rows.map(r=>{const p=choice(r.prediction,b),t=choice(r.truth,b);if(t)worth++;if(t&&p)found++;if(!t&&p)falseRetry++;if(p===null){missing++;return 'na'}if(p===t){right++;return 'yes'}wrong++;loss+=Math.abs(b*r.truth[0]-r.truth[1]);return 'no'});
+ return {right,wrong,missing,marks,loss,worth,found,falseRetry}
 }
 function card(id,p,b,bad){
  const [g,c]=p,v=choice(p,b);
@@ -57,6 +61,8 @@ function draw(){
  const name=el('model').value,m=data.models[name],b=Number(el('budget').value),s=stats(m.rows,b),r=m.rows[selected];
  el('amount').textContent=fmt(b);el('budget').setAttribute('aria-valuetext',fmt(b)+' tokens');
  for(const k of ['right','wrong','missing'])el(k).textContent=s[k];
+ el('baseline').textContent='A team that never retries gets '+(120-s.worth)+' of 120 right at this budget. Always retrying gets '+s.worth+' right.';
+ el('found').textContent=label(name)+' finds '+s.found+' of the '+s.worth+' worthwhile retries and recommends '+s.falseRetry+' that do not clear the budget. Missing answers count as missed opportunities.';
  el('next').disabled=!s.wrong;
  el('loss').textContent=s.right+s.wrong?'Average loss from wrong decisions across '+(s.right+s.wrong)+' usable cases, including correct decisions at zero loss, was '+fmt(s.loss/(s.right+s.wrong))+' token equivalents per incoming task.':'No usable decisions at this setting.';
  const titles={yes:'Correct',no:'Wrong',na:'Unusable'};
@@ -65,10 +71,12 @@ function draw(){
  card('pred',r.prediction,b,s.marks[selected]==='no');card('truth',r.truth,b,false);
  const net=b*r.truth[0]-r.truth[1];
  el('why').textContent=(s.marks[selected]==='na'?'At least one query failed to supply a usable value. ':s.marks[selected]==='no'?'The analyst chose the wrong policy. ':'The analyst chose the right policy. ')+'At this budget, retrying is '+(net>0?'worth about '+fmt(net)+' extra token equivalents':net<0?'short by about '+fmt(-net)+' token equivalents':'exactly tied with stopping')+' per incoming task on the recorded sample.';
+ el('tasks').replaceChildren();
+ data.evidence[selected].forEach(([n,g,c],i)=>{const tr=document.createElement('tr');for(const v of [i+1,n,n*(n-1),(100*g).toFixed(2)+'%',c.toLocaleString('en-US',{maximumFractionDigits:1})]){const td=document.createElement('td');td.textContent=v;tr.append(td)}el('tasks').append(tr)});
  el('sql').replaceChildren();
  data.example.forEach(([q,ref],i)=>{for(const [title,body] of [['Question '+(i+1),q],['Analyst',m.sql[i]],['Reference',ref]]){const t=document.createElement('strong'),p=document.createElement('pre');t.textContent=title;p.textContent=body;el('sql').append(t,p)}});
  el('scores').replaceChildren();
- for(const [n,a] of Object.entries(data.models)){const z=stats(a.rows,b),tr=document.createElement('tr');if(n===name)tr.className='active';for(const v of [label(n),z.right,z.wrong,z.missing,a.pairs,a.novel,a.dev,a.arc]){const td=document.createElement('td');td.textContent=v;tr.append(td)}el('scores').append(tr)}
+ for(const [n,a] of Object.entries(data.models)){const z=stats(a.rows,b),tr=document.createElement('tr');if(n===name)tr.className='active';for(const v of [label(n),z.right,z.wrong,z.missing,z.found+" / "+z.worth,a.checked?"Pass":"Fail",a.pairs,a.novel,a.dev,a.arc]){const td=document.createElement('td');td.textContent=v;tr.append(td)}el('scores').append(tr)}
 }
 for(const k of Object.keys(data.models)){const o=document.createElement('option');o.value=k;o.textContent=label(k);el('model').append(o)}
 data.models.base.rows.forEach((_,i)=>{const x=document.createElement('button');x.onclick=()=>{selected=i;draw()};el('map').append(x)});
