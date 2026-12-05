@@ -17,7 +17,7 @@ def visible(text, direct):
     return reply, private, found
 
 
-def main(source, out, adapter, limit):
+def main(source, out, adapter, limit, direct_only=False):
     import torch  # noqa: PLC0415
     from peft import PeftModel  # noqa: PLC0415
     from transformers import AutoModelForImageTextToText, AutoTokenizer, GenerationConfig  # noqa: PLC0415
@@ -45,7 +45,8 @@ def main(source, out, adapter, limit):
     )
     rows = [json.loads(s) for s in Path(source).read_text().splitlines()]
     with Path(out).open("x") as f, torch.inference_mode():
-        for mode in ("free",) if limit == 8192 else ("free", "direct"):
+        modes = ("direct",) if direct_only else (("free",) if limit == 8192 else ("free", "direct"))
+        for mode in modes:
             for i in range(0, len(rows), 4):
                 batch = rows[i : i + 4]
                 prompts = [
