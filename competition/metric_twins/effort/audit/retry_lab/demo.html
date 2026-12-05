@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Should the agent try again? · Metric Twins</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ea;color:#142f2c;font:17px/1.52 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:26px clamp(16px,4vw,52px) 56px}header,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header,footer,small,.tag{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase}header{border-bottom:1px solid;padding-bottom:16px}header b{background:#193e39;color:#fff;padding:5px 10px}
+h1,h2,h3{font:normal 1em/1.07 Georgia,serif;letter-spacing:-.035em;margin:0}h1{font-size:clamp(44px,7.4vw,84px);margin:34px 0 14px}h2{font-size:clamp(30px,4vw,44px);margin:32px 0 15px}h3{font-size:30px}p{max-width:74ch;margin:12px 0 18px}.lead{font-size:20px;max-width:64ch}
+.controls{background:#133a35;color:#f7faf3;border-radius:15px;padding:24px;margin-top:28px;display:grid;grid-template-columns:1fr 1.5fr;gap:24px}label{display:block;font-weight:600}select,button{font:inherit;color:#14362f;background:#fff;border:1px solid #879e94;padding:9px 12px;border-radius:7px;max-width:100%}button{cursor:pointer}button:disabled{opacity:.55;cursor:default}select{width:100%;margin-top:8px}input{width:100%;accent-color:#f8bf59}output{color:#ffd37e;font-size:24px;font-weight:600}a{color:#006457}summary{font-weight:600;cursor:pointer}details{border-top:1px solid #b7c5bd;padding:15px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.55 ui-monospace,monospace;background:#fff;padding:15px;border-radius:7px}
+.stats,.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:17px 0}.stats div,.card{background:#fff;border:1px solid #d5dcd3;border-radius:12px;padding:18px;min-width:0}.stats b,.decision{display:block;font:normal 38px/1.3 Georgia,serif}.cards{grid-template-columns:1fr 1fr}.card p{margin:5px 0;font-size:15px}.decision{font-size:43px;color:#136354}.bad{color:#a23c20}.unknown{color:#656963}.muted{font-size:14px;color:#455b54}
+#map{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin:14px 0}#map button{border:0;border-radius:4px;padding:0;min-height:29px;font-weight:bold}#map [aria-pressed=true]{outline:3px solid #111;outline-offset:1px}.yes{background:#146456;color:white}.no{background:#ffc6a2;color:#75220b}.na{background:#dedfd6;color:#545951}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:right}td,th{padding:9px;border-bottom:1px solid #c7d0c6;white-space:nowrap}td:first-child,th:first-child{text-align:left}th{font-size:14px}tr.active{background:#e1ebdf}footer{margin-top:32px;padding-top:16px;border-top:1px solid}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #287ddd;outline-offset:2px}
+@media(max-width:680px){.controls,.cards{grid-template-columns:1fr}.stats{gap:5px}.stats div{padding:10px 7px;font-size:13px}.stats b{font-size:27px}#map{grid-template-columns:repeat(10,1fr)}.controls{padding:17px}header,footer{font-size:10px}}
+</style>
+<main>
+<header><b>Metric Twins</b><span>Morgan Linton / White Circle Halo Competition</span></header>
+<h1>Should the agent try again?</h1>
+<p class="lead">A coding agent misses on its first try. A second attempt might save the task. How many extra tokens would you spend for one more solved task?</p>
+<p>Pick an AI analyst and a budget. Compare its recommendation with a calculation that tries every possible pair of recorded runs. Each decision sets a retry policy for a group of tasks before the first attempt.</p>
+<div class="controls"><label>AI analyst<select id="model"></select></label><div><label for="budget">Tokens worth spending per extra solve</label><div class="line"><output id="amount" for="budget"></output><button id="reset">Study budget</button></div><input id="budget" type="range" min="0" max="2000000" step="10000" value="250000"></div></div>
+<div class="stats" aria-live="polite"><div>Correct decisions<b id="right"></b></div><div>Wrong decisions<b id="wrong"></b></div><div>No usable decision<b id="missing"></b></div></div>
+<p><strong>120 policy decisions.</strong> Each tile represents one agent on eight tasks. The same two SQL queries drive all 120 tiles. Click a tile to see the arithmetic.</p>
+<div class="line"><span>✓ Correct &nbsp; × Wrong &nbsp; – Unusable</span><button id="next">Find a wrong decision</button></div>
+<div id="map"></div>
+<p class="muted" id="loss"></p>
+<h2 id="case"></h2>
+<div class="cards"><div class="card"><small>Analyst’s SQL</small><div id="pred"></div></div><div class="card"><small>Recorded evidence</small><div id="truth"></div></div></div>
+<p id="why"></p>
+<details><summary>How does the decision work?</summary><p>Imagine 100 incoming tasks. If a retry rescues 10 and costs 20,000 extra tokens per incoming task on average, it costs 2 million extra tokens overall. Divide by 10 and the break-even budget is 200,000 tokens per extra solve. We retry only above that threshold. A tie means stop.</p><p>Each task gets equal weight. We sample two different recorded attempts in order and pay for the second only if the first failed. These independent replays cannot tell us how an agent would react to feedback.</p></details>
+<details><summary>Inspect the two questions and the SQL</summary><div id="sql"></div></details>
+<h2>How did training change the answer?</h2>
+<p>Original Glimmer and every Halo adapter received the same instructions. The first three columns below change with the slider. The quiz scores stay fixed. An unusable answer gets no credit.</p>
+<div class="scroll"><table><thead><tr><th>Analyst</th><th>Right</th><th>Wrong</th><th>Unusable</th><th>Retry pairs /24</th><th>New rules /12</th><th>Earlier quiz /16</th><th>ARC /32</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p class="muted">A retry pair passes only if both questions work on all 19 synthetic histories. New rules are a subset. The earlier development quiz and small science check flag regressions. The suffix identifies the training seed.</p>
+<details><summary>Where do the numbers come from?</summary><p>The slider replays saved predictions on aggregates from <a href="https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2">METR’s historical evaluation records</a>. We sampled 60 overlapping comparisons, eight shared tasks each and up to four eligible attempts per task. Tokens must be positive and recorded. Agent labels are local to a comparison. Tasks span multiple domains. The analyst saw only the schema and questions.</p><p>The fixed study budget was 250,000 tokens. Other budgets are exploratory. Token counts are a proxy for cost. Real deployments also care about latency, prices and whether a retry can learn from the previous failure. These examples do not rank current products.</p><p>Selected refers to the original contest adapter. Direct, Neutral and Contract practiced aggregation. Nested and Staged learned to calculate retry outcomes using two different SQL structures. All trained versions use Halo LoRA on Muse Glimmer 30B.</p></details>
+<footer><span>Metric Twins / Retry study</span><span>Local replay · No live model calls</span></footer>
+</main>
+<script>
+const data=/*DATA*/null;
+const el=id=>document.getElementById(id),fmt=n=>Math.round(n).toLocaleString('en-US'),label=n=>({base:'Original Glimmer',selected:'Selected adapter'}[n]||n[0].toUpperCase()+n.slice(1).replace('-',' · '));
+let selected=0;
+function choice([g,c],b){return Number.isFinite(g)&&g>=0&&g<=1&&Number.isFinite(c)&&c>=0?b*g>c:null}
+function stats(rows,b){
+ let right=0,wrong=0,missing=0,loss=0;
+ const marks=rows.map(r=>{const p=choice(r.prediction,b),t=choice(r.truth,b);if(p===null){missing++;return 'na'}if(p===t){right++;return 'yes'}wrong++;loss+=Math.abs(b*r.truth[0]-r.truth[1]);return 'no'});
+ return {right,wrong,missing,marks,loss}
+}
+function card(id,p,b,bad){
+ const [g,c]=p,v=choice(p,b);
+ el(id).replaceChildren();
+ const add=(tag,text,cls='')=>{let x=document.createElement(tag);x.textContent=text;x.className=cls;el(id).append(x)};
+ add('div',v===null?'Unavailable':v?'Retry':'Stop','decision '+(v===null?'unknown':bad?'bad':''));
+ add('p','Rescued per 100 tasks · '+(g===null?'Unavailable':(100*g).toFixed(2)));
+ add('p','Extra tokens per incoming task · '+(c===null?'Unavailable':c.toLocaleString('en-US',{maximumFractionDigits:1})));
+ if(v!==null)add('p',g>0?'Break-even · about '+fmt(c/g)+' tokens per extra solve':'No additional solves');
+}
+function draw(){
+ const name=el('model').value,m=data.models[name],b=Number(el('budget').value),s=stats(m.rows,b),r=m.rows[selected];
+ el('amount').textContent=fmt(b);el('budget').setAttribute('aria-valuetext',fmt(b)+' tokens');
+ for(const k of ['right','wrong','missing'])el(k).textContent=s[k];
+ el('next').disabled=!s.wrong;
+ el('loss').textContent=s.right+s.wrong?'Average loss from wrong decisions across '+(s.right+s.wrong)+' usable cases, including correct decisions at zero loss, was '+fmt(s.loss/(s.right+s.wrong))+' token equivalents per incoming task.':'No usable decisions at this setting.';
+ const titles={yes:'Correct',no:'Wrong',na:'Unusable'};
+ [...el('map').children].forEach((x,i)=>{const k=s.marks[i];x.className=k;x.textContent={yes:'✓',no:'×',na:'–'}[k];x.setAttribute('aria-pressed',String(i===selected));x.title='Comparison '+(1+Math.floor(i/2))+' agent '+(i%2?'B':'A')+' · '+titles[k];x.setAttribute('aria-label',x.title)});
+ el('case').textContent='Comparison '+(1+Math.floor(selected/2))+' · Agent '+(selected%2?'B':'A');
+ card('pred',r.prediction,b,s.marks[selected]==='no');card('truth',r.truth,b,false);
+ const net=b*r.truth[0]-r.truth[1];
+ el('why').textContent=(s.marks[selected]==='na'?'At least one query failed to supply a usable value. ':s.marks[selected]==='no'?'The analyst chose the wrong policy. ':'The analyst chose the right policy. ')+'At this budget, retrying is '+(net>0?'worth about '+fmt(net)+' extra token equivalents':net<0?'short by about '+fmt(-net)+' token equivalents':'exactly tied with stopping')+' per incoming task on the recorded sample.';
+ el('sql').replaceChildren();
+ data.example.forEach(([q,ref],i)=>{for(const [title,body] of [['Question '+(i+1),q],['Analyst',m.sql[i]],['Reference',ref]]){const t=document.createElement('strong'),p=document.createElement('pre');t.textContent=title;p.textContent=body;el('sql').append(t,p)}});
+ el('scores').replaceChildren();
+ for(const [n,a] of Object.entries(data.models)){const z=stats(a.rows,b),tr=document.createElement('tr');if(n===name)tr.className='active';for(const v of [label(n),z.right,z.wrong,z.missing,a.pairs,a.novel,a.dev,a.arc]){const td=document.createElement('td');td.textContent=v;tr.append(td)}el('scores').append(tr)}
+}
+for(const k of Object.keys(data.models)){const o=document.createElement('option');o.value=k;o.textContent=label(k);el('model').append(o)}
+data.models.base.rows.forEach((_,i)=>{const x=document.createElement('button');x.onclick=()=>{selected=i;draw()};el('map').append(x)});
+el('model').onchange=el('budget').oninput=draw;
+el('reset').onclick=()=>{el('budget').value=250000;draw()};
+el('next').onclick=()=>{const marks=stats(data.models[el('model').value].rows,Number(el('budget').value)).marks;for(let i=1;i<=marks.length;i++){const j=(selected+i)%marks.length;if(marks[j]==='no'){selected=j;break}}draw()};
+draw();
+</script></html>

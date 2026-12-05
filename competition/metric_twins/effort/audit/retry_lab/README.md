@@ -28,3 +28,13 @@ for seed in 41 42 43; do
   modal run --detach competition/metric_twins/effort/audit/retry_lab/modal_run.py::compare --seed "$seed"
 done
 ```
+
+## Can small tests catch a bad recommendation?
+
+Before viewing predictions we fixed the four synthetic histories in [the dashboard checker](CHECK.md). For each analyst, accept both queries together only if all eight numerical checks pass. Report which models pass, retained decisions, errors among usable decisions and lost correct decisions against the historical replay. Rejecting everything cannot count as improvement. This is a diagnostic of two known metrics. A team with the exact same schema can use the reference SQL directly.
+
+Build the standalone examples with the following command.
+
+```bash
+python -m competition.metric_twins.effort.audit.retry_lab.kit /tmp/retry-check.zip
+```

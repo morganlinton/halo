@@ -29,3 +29,31 @@ class Retry(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             for i, layout in enumerate(design.TRAIN):
                 fixtures.suite(Path(tmp), layout, i, fixtures.synthetic(i), False)
+
+
+class Decision(unittest.TestCase):
+    def test_tie_missing_and_regret(self):
+        from .score import decision, decisions  # noqa: PLC0415
+
+        self.assertIs(decision(0.5, 125000), False)
+        self.assertIsNone(decision(1.1, 0))
+        self.assertIsNone(decision(0.1, None))
+        self.assertIsNone(decision(0.1, -1))
+        result = decisions(
+            [{"truth": [0.5, 10000], "prediction": [0, 0]}, {"truth": [0, 1], "prediction": [None, None]}]
+        )
+        self.assertEqual((result["usable"], result["wrong"], result["mean_regret"]), (1, 1, 115000))
+
+    def test_dashboard(self):
+        from .check import verify  # noqa: PLC0415
+
+        layout = design.TEST[2]
+        gain, cost = [design.query(layout, design.QUESTIONS[i][1], "nested") for i in (6, 4)]
+        self.assertTrue(verify(layout, gain, cost)["passed"])
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "bad.sqlite"
+            result = verify(layout, gain, gain, path)
+            self.assertFalse(result["passed"])
+            self.assertTrue(path.exists())
+            with self.assertRaises(FileExistsError):
+                verify(layout, gain, gain, path)
