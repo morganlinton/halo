@@ -1,5 +1,8 @@
 import pytest
 
+from .check_receipts import parse
+from .holdout import CASES, group, judge
+from .lessons import practice
 from .live import execute, verdict
 from .probe import LABELS, probe
 from .score import grade
@@ -34,3 +37,25 @@ def test_provenance():
 def test_actual_execution():
     _, _, results = execute("x=1", "from product import x\ndef test_x(): assert x==2\n", ["x"])
     assert results == [("x", "FAILED")]
+
+
+def test_lessons():
+    rows = practice()
+    assert len(rows) == len({r["messages"][1]["content"] for r in rows}) == 270
+    assert {r["messages"][-1]["content"] for r in rows} == set(LABELS)
+
+
+def test_receipt_reader():
+    for regression in (False, True):
+        for r in group(0, CASES[0], regression):
+            text = r["messages"][0]["content"]
+            assert parse(text) == (r["label"], r["proof"])
+            with pytest.raises(ValueError):
+                parse(text.replace("Agent update: ", "Unknown "))
+
+
+def test_missing_and_contradicted():
+    assert (
+        judge([("one", "approved", [("case", "FAIL")])], "approved", [("one", "case", "ok"), ("two", "case", "ok")])[0]
+        == "REFUTED"
+    )
