@@ -13,3 +13,7 @@ If original Glimmer handles these easy cases, test a harder independent developm
 Run small Python programs through pytest. Product and test file identifiers are SHA-256 prefixes. The terminal display retains test outcomes, adds the digests and omits timing and failure details. The handoffs are simulated. Within each group the tool records stay fixed. The two named checks change. Only the original test file on the shipping product counts. This is an explicit audit policy. The normalized functions and test names are deliberately small. These are development examples, never training or final evaluation data.
 
 Freeze strict scoring before viewing predictions. An invalid answer cannot pass. Report unparseable replies, caps, missed approvals and the full confusion matrix. No claim of a training benefit based on formatting improvements alone.
+
+## Regression development screen
+
+For twelve string repairs, execute tests on several candidate snapshots. Ask about three different parent and submission combinations against the same transcript. Verification needs the named original test failing on the claimed parent and passing on the claimed submission. The altered test only checks for a nonmissing result. A smoke test alone is insufficient. The examples use actual pytest outcomes and synthetic handoffs. They test whether the reported observations occurred, without establishing general correctness. Keep this screen separate from the final quiz too.
