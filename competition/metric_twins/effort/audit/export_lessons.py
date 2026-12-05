@@ -1,4 +1,4 @@
-"""Rebuild the ten study training files locally and check every recorded training digest."""
+"""Rebuild the study training files locally and check every recorded training digest."""
 
 import argparse
 import hashlib
@@ -10,6 +10,7 @@ from ..choices.build import SYSTEM
 from .binding import data as binding
 from .contracts import data as contracts
 from .policy_sql import data as policy
+from .policy_sql.clarify.verifier.data import write_training
 from .policy_sql.variety import data as variety
 from .replay_studies import HERE, read
 from .retry_lab import data as retry
@@ -39,11 +40,16 @@ def export(dest):
                 folder.mkdir(parents=True)
                 path = folder / "vanilla.jsonl"
                 dump_rows(path, rows)
-                digest = hashlib.sha256(path.read_bytes()).hexdigest()
-                for seed in ("41", "42", "43"):
-                    expected = read(HERE / study / "results" / seed / "training.json")[arm]["sha256"]
-                    if digest != expected:
-                        raise ValueError(f"Training file differs for {study}/{arm}/{seed}")
+    (dest / "policy_sql/clarify").mkdir()
+    write_training(dest / "policy_sql/clarify/verifier")
+    for path in sorted(dest.rglob("*.jsonl")):
+        study = path.parent.parent.relative_to(dest)
+        arm = path.parent.name
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        for seed in ("41", "42", "43"):
+            expected = read(HERE / study / "results" / seed / "training.json")[arm]["sha256"]
+            if digest != expected:
+                raise ValueError(f"Training file differs for {study}/{arm}/{seed}")
 
 
 if __name__ == "__main__":

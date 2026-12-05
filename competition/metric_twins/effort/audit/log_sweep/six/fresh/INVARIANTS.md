@@ -13,3 +13,12 @@ Start with each of the two fixed ten-row logs. Check the output shape (one row f
 * Add an all-failure setting. Existing values must stay fixed. Require the new row but never supply its value.
 
 Report shape alone, each change, their union and execution errors. Compare the resulting flags with the separate scoring outcomes, including flags on scoring passes. Also report exact tiny checks on the same two starting logs together. The invariants need schema knowledge, the requested unit, synthetic input and multiple executions. They need no numerical answer, model call or query parsing. Report both models and both question halves, even if the checks miss most errors. Keep all histories from this inspection outside training.
+
+## Results
+
+Across both starting logs, shape alone caught all 57 runnable errors on familiar meanings and 57 of 60 on changed meanings. The seven changes added zero detections. No check flagged any of the four correct responses or hit an execution error. This is a weak test of arithmetic because so many queries already failed on shape. Per-change counts (absent means zero), outputs and errors are in [the replay](results/invariants.json). If the starting shape fails, a transformed output with valid shape has no comparable baseline and adds no flag.
+
+```bash
+p=competition/metric_twins/effort/audit/log_sweep/six/fresh
+python -m competition.metric_twins.effort.audit.log_sweep.six.fresh.invariants "$p/results" > /tmp/invariants.json
+```

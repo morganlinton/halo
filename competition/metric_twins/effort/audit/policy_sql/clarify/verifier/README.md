@@ -44,3 +44,58 @@ d=competition/metric_twins/effort/audit/policy_sql/clarify/verifier
 python -m competition.metric_twins.effort.audit.policy_sql.clarify.verifier.score "$d/results" > /tmp/verifier.json
 cmp /tmp/verifier.json "$d/results/report.json"
 ```
+
+## Results
+
+Every training condition improved on original Glimmer in all three seeds on the complete arithmetic quiz. Pairing failed the planned comparison. Shuffled won twice, Twin once. Original Glimmer returned minus sixteen on 180 of 512 questions. Sixteen also appears in the worked example. The [prompt check](../../../prompt_check/README.md) investigates that warning.
+
+Only Shuffled met the downstream rule, and only with Variety 41 supplying SQL. In three passes over the same 48 requests, a vote gave 81 correct answers and 63 wrong. Shuffled kept 81 correct in total and gave 28 wrong and 35 declines. Seed 43 lost one correct answer. The check costs an extra call when candidates disagree. Original Glimmer as verifier declined every final answer on both primary panels. None of the trained verifiers met the rule with original Glimmer supplying SQL.
+
+Each run used 121,334 tokens for Single and 121,046 for each paired arm. Every model answered the same 32 science questions correctly. That small repeated check has little power to detect a regression.
+
+| Verifier | Complete /64 | Correct /512 | Agree /256 | Differ /256 | Invalid | ARC /32 |
+|---|---:|---:|---:|---:|---:|---:|
+| base | 0 | 20 | 18 | 2 | 0 | 32 |
+| single-41 | 10 | 347 | 185 | 162 | 0 | 32 |
+| twin-41 | 3 | 303 | 175 | 128 | 0 | 32 |
+| shuffled-41 | 17 | 375 | 198 | 177 | 0 | 32 |
+| single-42 | 7 | 291 | 143 | 148 | 0 | 32 |
+| twin-42 | 15 | 369 | 191 | 178 | 0 | 32 |
+| shuffled-42 | 7 | 306 | 158 | 148 | 0 | 32 |
+| single-43 | 2 | 314 | 163 | 151 | 0 | 32 |
+| twin-43 | 2 | 273 | 149 | 124 | 0 | 32 |
+| shuffled-43 | 24 | 352 | 174 | 178 | 0 | 32 |
+
+Candidate source base. Each row covers the same 48 primary transfer requests. Exact reply uses the simulator. Base in the verifier column uses original Glimmer to supply the number.
+
+| Verifier | Correct | Wrong | Declined | Complete /12 |
+|---|---:|---:|---:|---:|
+| Vote alone | 17 | 27 | 4 | 0 |
+| Exact reply | 22 | 11 | 15 | 1 |
+| base | 0 | 0 | 48 | 0 |
+| single-41 | 17 | 17 | 14 | 0 |
+| twin-41 | 13 | 20 | 15 | 0 |
+| shuffled-41 | 16 | 18 | 14 | 0 |
+| single-42 | 13 | 19 | 16 | 0 |
+| twin-42 | 17 | 15 | 16 | 0 |
+| shuffled-42 | 17 | 17 | 14 | 0 |
+| single-43 | 14 | 18 | 16 | 0 |
+| twin-43 | 15 | 19 | 14 | 0 |
+| shuffled-43 | 15 | 18 | 15 | 0 |
+
+Candidate source variety-41. Each row covers the same 48 primary transfer requests. Exact reply uses the simulator. Base in the verifier column uses original Glimmer to supply the number.
+
+| Verifier | Correct | Wrong | Declined | Complete /12 |
+|---|---:|---:|---:|---:|
+| Vote alone | 27 | 21 | 0 | 2 |
+| Exact reply | 37 | 2 | 9 | 6 |
+| base | 0 | 0 | 48 | 0 |
+| single-41 | 26 | 10 | 12 | 5 |
+| twin-41 | 22 | 9 | 17 | 4 |
+| shuffled-41 | 28 | 9 | 11 | 5 |
+| single-42 | 24 | 6 | 18 | 5 |
+| twin-42 | 26 | 10 | 12 | 4 |
+| shuffled-42 | 27 | 9 | 12 | 5 |
+| single-43 | 23 | 11 | 14 | 5 |
+| twin-43 | 23 | 7 | 18 | 5 |
+| shuffled-43 | 26 | 10 | 12 | 4 |

@@ -25,3 +25,18 @@ git archive --format=tar.gz HEAD competition/metric_twins jinja-templates/muse-g
 modal run --detach "$p/modal_run.py::compare"
 python -m competition.metric_twins.effort.audit.log_sweep.six.fresh.score "$p/results" > /tmp/small-log-report.json
 ```
+
+## Results
+
+Neither model solved a complete pair on either half. The selected adapter failed the transfer rule. On changed meanings both models returned 30 runnable wrong answers. The alternative ten-row log caught all 60, versus 58 for the original and 59.8828125 on average for the alternatives. It met the design rule by a narrow margin over the average. No scoring pass was flagged. Only one changed answer passed, so this tells us very little about false alarms.
+
+The output format explains much of this result. Both models often included the repository as a fourth column or omitted a setting. The [checks without numerical labels](INVARIANTS.md) caught 57 of 60 changed errors just by checking output shape. We investigate the wording in a [separate prompt check](../../../prompt_check/README.md). These scores combine formatting, grouping and arithmetic mistakes.
+
+| Model | Meanings | Correct /32 | Runnable wrong | Nonexecuting | Original caught | Alternative caught |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Original | Familiar | 0 | 28 | 4 | 28 | 28 |
+| Selected | Familiar | 3 | 29 | 0 | 29 | 29 |
+| Original | Changed | 0 | 30 | 2 | 30 | 30 |
+| Selected | Changed | 1 | 30 | 1 | 28 | 30 |
+
+The [larger enumeration](DEPTH.md) is a supplementary check.

@@ -20,6 +20,7 @@ STUDIES = (
     "policy_sql.crossover",
     "policy_sql.variety",
     "policy_sql.clarify.transfer",
+    "policy_sql.clarify.verifier",
 )
 
 
@@ -29,7 +30,14 @@ def read(path):
 
 def verify_weights():
     known = {}
-    for study in ("contracts", "retry_lab", "binding", "policy_sql", "policy_sql/variety"):
+    for study in (
+        "contracts",
+        "retry_lab",
+        "binding",
+        "policy_sql",
+        "policy_sql/variety",
+        "policy_sql/clarify/verifier",
+    ):
         for seed in ("41", "42", "43"):
             root = HERE / study / "results" / seed
             for name, digest in read(root / "weights.json").items():
