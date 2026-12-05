@@ -67,3 +67,73 @@ python -m "$m.kit" /tmp/retry-check.zip
 ```
 
 The demo recomputes each task contribution locally and checks that its average matches the saved decision reference. It shows derived aggregates, with no raw traces. The [handoff study](handoff/README.md) tests a change to the policy itself.
+
+## Results
+
+Frozen at 82263eb8. The first worker failed before training because the container could not import the archived module. The retry at 55dd85bd loaded it by path. No lessons, prompts or scoring rules changed. Three completed Modal H200 jobs trained six adapters. Nested used 123,990 tokens and Staged used 126,642. In the first table, Dev and ARC are previously inspected regression checks.
+
+Original Glimmer and the original selected adapter each solved zero of 24 retry pairs. Nested solved 4, 3 and 1. Staged solved 0, 2 and 0. Breaking the calculation into named steps lost in every matched run. Nested cleared the base score each time but remained unreliable. The earlier development score also fell below the selected adapter in all six runs. Nested 43 missed one of the 32 science questions.
+
+| Model | Retry /24 | Familiar /12 | New /12 | Aggregation /32 | Dev /16 | ARC /32 |
+|---|---:|---:|---:|---:|---:|---:|
+| base | 0 | 0 | 0 | 3 | 4 | 32 |
+| selected | 0 | 0 | 0 | 0 | 14 | 32 |
+| direct-41 | 0 | 0 | 0 | 18 | 15 | 31 |
+| neutral-41 | 0 | 0 | 0 | 15 | 13 | 32 |
+| contract-41 | 0 | 0 | 0 | 17 | 16 | 32 |
+| nested-41 | 4 | 1 | 3 | 2 | 8 | 32 |
+| staged-41 | 0 | 0 | 0 | 7 | 10 | 32 |
+| nested-42 | 3 | 2 | 1 | 3 | 6 | 32 |
+| staged-42 | 2 | 2 | 0 | 14 | 8 | 32 |
+| nested-43 | 1 | 1 | 0 | 9 | 7 | 31 |
+| staged-43 | 0 | 0 | 0 | 8 | 5 | 32 |
+
+| Model | Pairs /4 | Correct /480 | Reversed | Unusable | Decisions /120 | Wrong | Found /10 | Checks | Mean loss |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| base | 0 | 0 | 0 | 480 | 0 | 0 | 0 | fail | — |
+| selected | 0 | 0 | 34 | 300 | 0 | 0 | 0 | fail | — |
+| direct-41 | 0 | 60 | 213 | 60 | 120 | 110 | 10 | fail | 287692.1 |
+| neutral-41 | 0 | 0 | 102 | 120 | 120 | 10 | 0 | fail | 347.4 |
+| contract-41 | 0 | 60 | 179 | 60 | 120 | 23 | 10 | fail | 2660.5 |
+| nested-41 | 1 | 240 | 68 | 0 | 120 | 10 | 0 | fail | 347.4 |
+| staged-41 | 1 | 180 | 82 | 60 | 0 | 0 | 0 | fail | — |
+| nested-42 | 1 | 240 | 5 | 180 | 120 | 10 | 0 | fail | 347.4 |
+| staged-42 | 1 | 300 | 45 | 60 | 0 | 0 | 0 | fail | — |
+| nested-43 | 1 | 242 | 9 | 60 | 120 | 0 | 10 | fail | 0.0 |
+| staged-43 | 0 | 0 | 18 | 420 | 0 | 0 | 0 | fail | — |
+
+The second table covers the historical replay. Correct, reversed and unusable refer to individual SQL executions. Decisions counts usable policies. Wrong counts mistakes among those decisions. Found counts worthwhile retries identified. Mean loss is the token-equivalent shortfall per usable decision, including zero for a correct choice. The JSON also compares always and never retrying on the same usable subset.
+
+All eleven analysts failed at least one tiny dashboard check. Requiring a pass would have rejected every recommendation, losing 557 correct decisions across the model runs. The tests diagnose bugs but provide no usable automatic approval policy here.
+
+Nested 43 made all 120 decisions correctly. Its rescue query nevertheless gave a task with four attempts six times as much weight as a task with two. Each task contributes one ordered pair per possible ordering of two different attempts. Four attempts produce twelve orderings and two produce just two. Our original historical sample capped attempts at four. Every sampled task happened to reach that cap. Equal counts hid the mistake.
+
+I restored all eligible attempts for those same tasks after seeing the result. This is a follow-up, not a fresh test. The same rescue query went from returning both correct rates in 60 of 60 comparisons to 3 of 60. Three retry decisions became wrong. A hand-written correction matched all 60 under both sampling rules. No additional model training produced that fix.
+
+### Restoring every eligible attempt
+
+This exploratory replay changes only the four-attempt cap. It keeps every earlier result intact. Each cohort retains its original eight tasks. The same saved queries run on both versions. The following table includes all analysts. Rescue counts comparisons where both rescue rates were correct. Usable and wrong refer to the 120 policy decisions. The reference recommends retrying in eight cases under the uncapped histories.
+
+| Model | Rescue /60 | Usable /120 | Wrong among usable |
+|---|---:|---:|---:|
+| base | 0 | 0 | 0 |
+| selected | 0 | 0 | 0 |
+| direct-41 | 0 | 120 | 112 |
+| neutral-41 | 0 | 120 | 8 |
+| contract-41 | 0 | 120 | 26 |
+| nested-41 | 3 | 120 | 8 |
+| staged-41 | 0 | 0 | 0 |
+| nested-42 | 60 | 120 | 8 |
+| staged-42 | 0 | 0 | 0 |
+| nested-43 | 3 | 120 | 3 |
+| staged-43 | 0 | 0 | 0 |
+
+```bash
+d=competition/metric_twins/effort/audit/retry_lab
+m=competition.metric_twins.effort.audit.retry_lab
+python -m "$m.uncapped" "$d/results" /tmp/metr-runs.jsonl > /tmp/uncapped.json
+cmp /tmp/uncapped.json "$d/results/uncapped.json"
+python -m "$m.perfect" "$d/results" /tmp/metr-runs.jsonl /tmp/perfect.html
+```
+
+The demo selects the first wrong uncapped decision for Nested 43. We chose that model after seeing its perfect original decision score. The renderer checks the displayed correction against the reference on all 120 cohort versions.

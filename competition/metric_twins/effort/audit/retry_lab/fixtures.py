@@ -82,7 +82,7 @@ def synthetic(seed):
         ]
 
 
-def historical(path):
+def historical(path, *, cap=4):
     if hashlib.sha256(path.read_bytes()).hexdigest() != SHA:
         raise ValueError("METR snapshot mismatch")
     agents = defaultdict(lambda: defaultdict(list))
@@ -115,7 +115,7 @@ def historical(path):
             continue
         tasks = sorted(common, key=key)[:8]
         groups = [
-            [[r[1:] for r in sorted(agents[x][t], key=lambda row: key(row[0]))[:4]] for t in tasks] for x in (a, b)
+            [[r[1:] for r in sorted(agents[x][t], key=lambda row: key(row[0]))[:cap]] for t in tasks] for x in (a, b)
         ]
         yield groups
         count += 1

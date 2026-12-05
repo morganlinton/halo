@@ -150,7 +150,7 @@ def policy_report(items, results):
         "retry": summary(part("retry"), 19),
         "historical": summary(part("history"), 60),
         "decision": decisions(records),
-        "checker": dashboard.verify(data.TEST[2], items["retry/2/3/0"], items["retry/2/2/0"]),
+        "checker": dashboard.verify(data.TEST[2], items["history/2/3/0"], items["history/2/2/0"]),
         "records": records,
         "details": details,
     }

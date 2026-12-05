@@ -1,0 +1,12 @@
+{
+  "nested": {
+    "tokens": 123990,
+    "longest": 372,
+    "sha256": "b332f22eff12db1946570d8da14a6170b55b238344783709771d82c5d5bde0b4"
+  },
+  "staged": {
+    "tokens": 126642,
+    "longest": 372,
+    "sha256": "1210c22ebb07706ff8f20b9d2452f3a591672c1da0cc4ba35a21ba23e424aebd"
+  }
+}

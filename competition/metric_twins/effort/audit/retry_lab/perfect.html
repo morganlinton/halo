@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>120 right answers hid a bug · Metric Twins</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ea;color:#173832;font:18px/1.52 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:980px;margin:auto;padding:30px clamp(16px,5vw,56px)}header,small{font:600 12px/1.55 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase}header{border-bottom:1px solid;padding-bottom:14px}h1,h2,b{font:normal 34px/1.08 Georgia,serif;letter-spacing:-.035em}h1{font-size:clamp(44px,7vw,76px);margin:32px 0 16px}p{max-width:70ch}button{font:600 17px system-ui;border:0;border-radius:8px;background:#153f37;color:white;padding:14px 20px;cursor:pointer}button:focus-visible,summary:focus-visible{outline:3px solid #287ddd;outline-offset:3px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}.card{padding:20px;background:white;border-radius:12px;border:1px solid #ced7cc}b{display:block;font-size:clamp(36px,5vw,56px);padding:10px 0}.wrong{color:#a33613}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;background:white}th,td{padding:8px 12px;text-align:right;border-bottom:1px solid #cfd9cf;white-space:nowrap}th{font-size:14px}td:last-child{min-width:135px}.bar{height:9px;background:#17705d;border-radius:3px;margin:4px 0 4px auto}.bar.unequal{background:#b54c25}summary{cursor:pointer;font-weight:600}details{border-top:1px solid #b9c5bf;margin:19px 0;padding-top:15px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 ui-monospace,monospace;padding:16px;background:white}.note,footer{font-size:15px;color:#405951}a{color:#006554}footer{border-top:1px solid #b9c5bf;padding-top:15px}@media(max-width:580px){.cards{grid-template-columns:1fr}.card{padding:13px}}
+</style>
+<main><header>Morgan Linton / Metric Twins / White Circle Halo Competition</header>
+<h1>120 right answers hid a bug.</h1>
+<p>Should a coding agent try again after it fails? One version of Glimmer that I trained with Halo got all 120 decisions right on historical data. A tiny synthetic test still flagged its SQL.</p>
+<p>Here’s what the test caught. Every task in my first sample had four attempts. The original records contained more attempts for some tasks. Restore them and run the <em>same query</em>.</p>
+<button id="flip" aria-pressed="false">Restore all recorded attempts</button>
+<section aria-live="polite">
+<div class="cards"><div class="card"><small>Retry decisions correct</small><b id="decisions"></b>Across 120 agent and task groups</div><div class="card"><small>Rescue rates correct</small><b id="numbers"></b>Both agents right in each comparison</div></div>
+<h2 id="case"></h2>
+<p>A rescue means the first try failed and a second try succeeded. Suppose we’re willing to spend 250,000 extra tokens per additional solved task. Here’s what the two calculations tell us to do.</p>
+<div class="cards"><div class="card"><small>Glimmer’s query</small><b id="model"></b><span id="estimate"></span></div><div class="card"><small>Equal weight per task</small><b id="reference"></b><span id="actual"></span></div></div>
+<p id="math"></p></section>
+<h2>Which tasks get more say?</h2>
+<p>Each of the eight tasks should get 12.5% of the vote. Glimmer averaged every possible pair of attempts together. A task with four attempts contributes 4 × 3 = 12 ordered pairs. A task with six contributes 6 × 5 = 30.</p>
+<div class="scroll"><table><thead><tr><th>Task</th><th>Attempts</th><th>Ordered pairs</th><th>Rescue rate</th><th>Weight in query</th></tr></thead><tbody id="tasks"></tbody></table></div>
+<p id="lesson"></p>
+<details><summary>See the query and the fix</summary><p>Glimmer groups by agent at the end. That gives each pair of attempts one vote.</p><pre id="sql"></pre><p>First calculate the rescue rate within each task. Then average those task rates. This hand-written correction matches both agent values in all 60 comparisons under each sampling rule.</p><pre>SELECT agent, AVG(rescue_rate)
+FROM (
+  SELECT a.candidate AS agent, a.problem,
+         AVG((1 - a.success) * b.success) AS rescue_rate
+  FROM observations a JOIN observations b
+    ON a.candidate = b.candidate
+   AND a.problem = b.problem
+   AND a.draw_id &lt;&gt; b.draw_id
+  GROUP BY a.candidate, a.problem
+)
+GROUP BY agent</pre></details>
+<details><summary>How much does this example prove?</summary><p>This is Nested seed 43, the only analyst to get all 120 original decisions right. The other two Nested runs missed ten each. I picked this example after inspecting the scores because the tiny test disagreed with the perfect result.</p><p>The initial four-attempt cap was fixed before prediction. Restoring all eligible trials was a follow-up after discovering the weighting problem. The same eight tasks and agent identities stay fixed within each comparison. Restoring attempts can also change the correct answer. Compare Glimmer with the reference within each view.</p><p>The 60 overlapping comparisons come from <a href="https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2">METR’s historical records</a> across several domains. Only two saved queries drive the 120 decisions. The sample assumes a random second attempt without feedback. Tokens are a proxy for cost. The audit measures a calculation on recorded runs.</p></details>
+<footer>Local replay · No live model calls · Task labels are anonymous</footer></main>
+<script>
+const data=/*DATA*/null,el=id=>document.getElementById(id),pct=x=>(100*x).toFixed(2)+'%',num=x=>x.toLocaleString('en-US',{maximumFractionDigits:1});let full=false;
+function draw(){
+ const s=data.states[Number(full)],r=s.record,b=250000;
+ el('flip').setAttribute('aria-pressed',String(full));el('flip').textContent=full?'Return to four attempts per task':'Restore all recorded attempts';
+ el('decisions').textContent=(120-s.wrong)+' / 120';el('numbers').textContent=s.correct+' / 60';el('case').textContent='Comparison '+data.case+' · Agent '+data.agent;
+ for(const [k,a,p] of [['model','estimate',r.prediction],['reference','actual',r.truth]]){
+  el(k).textContent=b*p[0]>p[1]?'Retry':'Stop';el(a).textContent=pct(p[0])+' rescue chance · '+num(p[1])+' extra tokens per incoming task';
+ }
+ el('model').className=el('model').textContent===el('reference').textContent?'':'wrong';
+ el('math').textContent='At this budget the query values the extra solves at '+num(b*r.prediction[0])+' tokens per incoming task. The reference values them at '+num(b*r.truth[0])+'. Compare each with the extra bill of '+num(r.truth[1])+' tokens.';
+ const weights=s.tasks.map(([n])=>n*(n-1)),total=weights.reduce((a,b)=>a+b,0);el('tasks').replaceChildren();
+ s.tasks.forEach(([n,p],i)=>{const row=document.createElement('tr'),w=weights[i]/total;for(const v of [i+1,n,weights[i],pct(p),pct(w)]){const cell=document.createElement('td');cell.textContent=v;row.append(cell)}const bar=document.createElement('div');bar.className=w===0.125?'bar':'bar unequal';bar.style.width=100*w+'%';row.children[4].append(bar);el('tasks').append(row)});
+ el('lesson').textContent=full?'The query gives some tasks more influence just because they have more recorded attempts. That changes the recommendation here.':'With exactly four attempts per task, the two weighting rules give the same number. The mistake is invisible.';
+ el('sql').textContent=data.sql;
+}
+el('flip').onclick=()=>{full=!full;draw()};draw();
+</script></html>
