@@ -44,10 +44,10 @@ def train_compare(root, volume, seed, study, module_name, arms, extra):
         volume.commit()
         shutil.rmtree(trained)
 
-    models = {arm: dest / arm for arm in arms}
+    models = {**extra, **{arm: dest / arm for arm in arms}}
     if seed == 41:
         selected = Path("/results/selected")
-        models = {"base": None, "selected": selected, **extra, **models}
+        models = {"base": None, "selected": selected, **models}
     hashes = {
         name: hashlib.file_digest((path / "adapter_model.safetensors").open("rb"), "sha256").hexdigest()
         for name, path in models.items()
