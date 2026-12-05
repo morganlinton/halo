@@ -29,7 +29,7 @@ if modal.is_local():
     serialized=True,
     include_source=False,
 )
-def run(tag: str, adapter: str = "", train_seed: int = 0, limit: int = 2048):
+def run(tag: str, adapter: str = "", train_seed: int = 0, limit: int = 2048, include_base: bool = False):
     if not tag.isalnum() or (adapter and not adapter.isalnum()) or (adapter and train_seed):
         raise ValueError(tag)
     root = Path("/tmp/source")
@@ -51,6 +51,11 @@ def run(tag: str, adapter: str = "", train_seed: int = 0, limit: int = 2048):
         shutil.copyfile("/tmp/trained.yaml", out / "config.yaml")
         volume.commit()
         adapter = tag
+    if include_base:
+        try:
+            call("effort.audit.prompt_check.channel.predict", "/input/questions.jsonl", out / "base.jsonl", str(limit))
+        finally:
+            volume.commit()
     weights = [Path("/results") / ("claims-" + adapter)] if adapter else []
     try:
         call(

@@ -25,7 +25,11 @@ def main(path, out):
     if (
         len(lengths) != 270
         or max(lengths) > 1024
-        or digest != "c5ddef30154dc410e805d61efc8ec8c3cc5e4a9d70199c1856c4e6b03d02b06c"
+        or digest
+        not in {
+            "c5ddef30154dc410e805d61efc8ec8c3cc5e4a9d70199c1856c4e6b03d02b06c",
+            "b3429047bd01419df030faf67e42897a6987bdbe8165f34fea5b171c749b6914",
+        }
     ):
         raise ValueError("Unexpected lessons")
     out.write_text(
