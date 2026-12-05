@@ -1,5 +1,8 @@
 # Metric Twins
 
+The [routing audit](audit/README.md) compares worked prompts, fresh training and the effect of SQL errors on model choice. Its [results](audit/results/README.md) include a transfer loss.
+
+
 Start with the [held-out results](held_out/README.md), [90-second walkthrough](WALKTHROUGH.md) and [fixed comparison plan](FINAL_PROTOCOL.md). For the saved candidate, run `bash competition/metric_twins/effort/score_selected.sh /tmp/mt-reproduce /path/to/checkpoint` in the pinned image. Supply the directory containing the selected adapter files. This scores the original and selected models at all three inference seeds.
 
 

@@ -10,7 +10,7 @@ configs:
 
 # Metric Twins · Held-out coding workflow questions
 
-Private evaluation package for the White Circle Halo Competition. Keep this split out of training and model selection.
+Evaluation package for the White Circle Halo Competition. Keep this split out of training and model selection.
 
 The 48 single-turn prompts form 24 pairs. Each pair changes one metric definition. The two database layouts and wording families are absent from the selected training set. The metric concepts recur. The logs describe fictional coding agents.
 

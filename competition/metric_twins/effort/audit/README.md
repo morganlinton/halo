@@ -1,5 +1,7 @@
 # Does a wrong number change the decision?
 
+Read the [results](results/README.md) and [shuffled control design](CONTROL.md).
+
 [Collect questions first](intake.html) if you want an independent human check. Save the HTML locally and open it in a browser. It contains no examples, model outputs or network requests. Record exposure to earlier examples. Preserve every submitted question. Before inference, agree on its meaning with the author, record exclusions and reasons, freeze synthetic fixtures, reference answers and prompts, then report all outcomes separately. Keep unanswerable questions as a separate challenge. Nobody has supplied a blind human cohort for this report yet.
 
 ## Three tests with different meanings

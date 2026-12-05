@@ -17,3 +17,14 @@ class Decisions(unittest.TestCase):
         self.assertEqual(check(["2", 1, None]), "unusable")
         for rows in (gold[:-1], gold + gold[:1], [["unknown", "low", 1]]):
             self.assertEqual(classify(gold, {"rows": rows}, True), "unusable")
+
+
+class Distinctions(unittest.TestCase):
+    def test_identical_requires_success_and_multiplicity(self):
+        from .distinctions import indistinguishable  # noqa: PLC0415
+
+        a = {"columns": 1, "rows": [[1], [2], [2]]}
+        b = {"columns": 1, "rows": [[2], [1], [2]]}
+        self.assertTrue(indistinguishable([a], [b]))
+        self.assertFalse(indistinguishable([a], [{"columns": 1, "rows": [[1], [2]]}]))
+        self.assertFalse(indistinguishable([{"error": "invalid_sql"}], [{"error": "invalid_sql"}]))

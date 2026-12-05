@@ -8,7 +8,7 @@ tags: [sql, lora]
 
 # Metric Twins · Coding workflow analyst
 
-Private candidate for the White Circle Halo Competition, Meta post-training track.
+For the White Circle Halo Competition, Meta post-training track.
 
 Given a SQLite schema and a question about coding agents, this adapter writes a query. For example, counting issues that passed on the first try and counting issues that eventually passed require different filters. The caller supplies the schema and runs the query separately.
 
@@ -19,3 +19,14 @@ Halo trained this rank-64 LoRA adapter for one epoch on 192 single-question conv
 On the original 16 development pairs, base Glimmer solved four and this adapter solved fourteen. Both answers had to match on all four logs. We used development results to select the method. A fresh training run with the same seed solved eleven pairs. Reloading the saved adapter reproduced all original SQL predictions. All three models answered the same 32 ARC-Easy questions correctly. This small check cannot establish general reasoning parity. On 24 held-out pairs, original Glimmer solved four and the preselected adapter solved fourteen. Across three matched training seeds, paired training won twice and tied once. The selected candidate follows the decision made before evaluation.
 
 The logs are synthetic. This exercise cannot rank real coding tools. A valid query can silently count the wrong identifier or omit failed attempts. Inspect the metric definition and execute generated SQL only in an isolated read-only environment with resource limits.
+
+
+## Score the adapter
+
+Download the adapter configuration and weights into `/tmp/selected`. From the competition entry checkout in the pinned Halo Hopper image on one H200, run the following command with an unused output directory.
+
+```bash
+bash competition/metric_twins/effort/score_selected.sh /tmp/mt-score /tmp/selected
+```
+
+The command verifies the two adapter hashes and scores original and trained Glimmer. See the audit directory for the separate transfer test and worked prompts.

@@ -4,7 +4,7 @@
 
 Halo trained the adapters with its Muse Glimmer LoRA recipe. The [experiment instructions](README.md) pin the base model, Halo revision and Hopper image. The [generator](workflows.py) creates fictional logs, question templates and reference SQL locally. No hosted text generator supplied the final training rows.
 
-Hugging Face Jobs ran twenty-one single-H200 jobs for this experiment. The [decision pilot](choices/README.md) is exploratory and separate from the original held-out result. The durations below are provider running seconds, including setup. They total 23,165 seconds. Some jobs only evaluated models. The [held-out report](held_out/README.md) and [clean replay](held_out/verification.json) contain the final evidence.
+Hugging Face Jobs ran twenty-two single-H200 jobs for this experiment. The [decision pilot](choices/README.md) is exploratory and separate from the original held-out result. The durations below are provider running seconds, including setup. They total 24,298 seconds. Some jobs only evaluated models. The [held-out report](held_out/README.md) and [clean replay](held_out/verification.json) contain the final evidence.
 
 | Job | Seconds | Purpose |
 |---|---:|---|
@@ -29,6 +29,7 @@ Hugging Face Jobs ran twenty-one single-H200 jobs for this experiment. The [deci
 | coding-events-hidden-v1 | 206 | Reload three event adapters and compare visible and hidden goals with original Glimmer |
 | coding-independent-v1 | 1,230 | Train six adapters and compare them with three saved adapters and original Glimmer on the [larger hidden quiz](choices/coverage/events/independent/results/README.md) |
 | coding-neither-v1 | 1,651 | Train six adapters and compare extra [neither practice](choices/coverage/events/independent/neither/results/README.md) with balanced practice, three saved controls and original Glimmer |
+| coding-routing-audit-v1 | 1,133 | Compare prompts on both quizzes and retrain the selected Halo recipe. See the [audit](audit/results/README.md). |
 
 ## Earlier experiments
 

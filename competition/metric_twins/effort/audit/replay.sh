@@ -14,4 +14,6 @@ python -m "$m.audit.decision" "$out/dashboard.html" --extra "$d" > "$out/decisio
 diff "$d/decisions.json" "$out/decisions.json"
 python -m "$m.audit.stress" --extra "$d" > "$out/stress.json"
 diff "$d/stress.json" "$out/stress.json"
-echo 'All four reports match the archives.'
+python -m "$m.audit.distinctions" "$d" > "$out/distinctions.json"
+diff "$d/distinctions.json" "$out/distinctions.json"
+echo 'All five reports match the archives.'

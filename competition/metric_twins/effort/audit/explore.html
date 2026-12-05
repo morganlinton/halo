@@ -10,6 +10,8 @@ summary{cursor:pointer;padding:8px 0}pre{font-size:14px;white-space:pre-wrap;ove
 </style><main><small>MORGAN LINTON / HALO COMPETITION</small>
 <h1>What did the routing log actually say?</h1>
 <p>Try 20 newly written questions on four synthetic logs. Change the wording, the log, or the examples in the prompt. Every answer comes from an archived Glimmer query. No live model runs here.</p>
+<p><b>Try the failure that every trained model shared.</b> Ticket A has a bug label. It can generate several calls. Switch between counting tickets and counting calls, then reveal the verified answer.</p>
+<button id="example">Show the bug-label example</button>
 <div class="flex"><label>Question pair<select id="pair"></select></label><label>Log<select id="log"></select></label><label>Prompt<select id="mode"></select></label><label>Halo adapter<select id="arm"></select></label></div>
 <section><small id="side"></small><h2 id="question"></h2><button id="swap">Ask the twin question</button><details><summary>Read the full model input</summary><pre id="prompt"></pre></details></section>
 <div id="cards" class="flex"></div>
@@ -48,5 +50,5 @@ function draw(){
  $('scores').replaceChildren(table(['Pair','Plain original','Plain adapter','Worked original','Worked adapter'],rows))
 }
 for(let id of ['pair','log','arm','mode'])$(id).onchange=()=>{if(id==='pair')side=0;reveal=false;draw()};
-$('swap').onclick=()=>{side=1-side;reveal=false;draw()};$('reveal').onclick=()=>{reveal=!reveal;draw()};draw();
+$('swap').onclick=()=>{side=1-side;reveal=false;draw()};$('reveal').onclick=()=>{reveal=!reveal;draw()};$('example').onclick=()=>{$('pair').value=String(pairs.findIndex(t=>t.pair==='labels'));$('log').value='1';$('mode').value='worked';$('arm').value='vanilla-41';side=1;reveal=false;draw()};$('example').click();
 </script></html>

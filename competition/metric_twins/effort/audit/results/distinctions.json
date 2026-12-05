@@ -1,0 +1,51 @@
+{
+  "plain-base": [],
+  "plain-paired-41": [
+    "alignment",
+    "labels"
+  ],
+  "plain-paired-42": [
+    "alignment",
+    "labels"
+  ],
+  "plain-paired-43": [
+    "labels"
+  ],
+  "plain-vanilla-41": [
+    "alignment",
+    "labels"
+  ],
+  "plain-vanilla-42": [
+    "alignment",
+    "labels"
+  ],
+  "plain-vanilla-43": [
+    "alignment",
+    "labels"
+  ],
+  "worked-base": [],
+  "worked-paired-41": [
+    "alignment",
+    "labels"
+  ],
+  "worked-paired-42": [
+    "alignment",
+    "labels"
+  ],
+  "worked-paired-43": [
+    "labels"
+  ],
+  "worked-vanilla-41": [
+    "alignment",
+    "labels"
+  ],
+  "worked-vanilla-42": [
+    "alignment",
+    "labels",
+    "snapshot"
+  ],
+  "worked-vanilla-43": [
+    "alignment",
+    "labels"
+  ]
+}

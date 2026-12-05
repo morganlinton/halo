@@ -54,7 +54,7 @@ base_commit: "db5cca3f2f529557a50dc9c76d116469dfbbdb32"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: "bash competition/metric_twins/effort/score_selected.sh /tmp/mt-reproduce /path/to/checkpoint"  # ONE command that reproduces your result
+  command: "bash competition/metric_twins/effort/score_selected.sh /tmp/mt-reproduce /tmp/selected"  # ONE command that reproduces your result
   config: "competition/metric_twins/effort/results/training/vanilla-41/vanilla-41.yaml"  # path of the configuration it uses, if any
   gpus: 1  # GPUs it needs, 1 to 8, on one node
   hardware: "H200"  # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
@@ -74,12 +74,14 @@ result:
   value: 14  # the same WITH it
   repeats: 3  # how many times you measured each side. At least 3.
   seed: 41
-  conditions: "Saved ordinary adapter selected before evaluation. Three greedy inference passes per side with seeds 41, 42 and 43 gave identical outputs. Training seeds are a separate comparison. Earlier points explicitly refer to development or ARC."  # anything else that fixes the measurement: batch size, context length, sampling settings
+  conditions: "Saved ordinary adapter selected before evaluation. Three greedy inference passes per side with seeds 41, 42 and 43 gave identical outputs. Training seeds are a separate comparison. Follow-up audit and control points are separate diagnostics. The original selection stays fixed."  # anything else that fixes the measurement: batch size, context length, sampling settings
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
   points:
+    - {"label": "Original held-out runnable wrong answers /48, selected", "baseline": 24, "value": 12}
+    - {"label": "Original held-out correct answers /48, selected", "baseline": 19, "value": 36}
     - {"label": "Clean scoring replay, inference seed 41, pairs /24", "baseline": 4, "value": 14}
     - {"label": "Clean scoring replay, inference seed 42, pairs /24", "baseline": 4, "value": 14}
     - {"label": "Clean scoring replay, inference seed 43, pairs /24", "baseline": 4, "value": 14}
@@ -610,6 +612,120 @@ result:
     - {"label": "Neither false_complete /96, neither-43", "baseline": 17, "value": 0}
     - {"label": "Neither false_missing /96, neither-43", "baseline": 11, "value": 96}
     - {"label": "Neither order_disagreements /192, neither-43", "baseline": 56, "value": 0}
+    - {"label": "Audit plain, pairs /10, base vs paired-41", "baseline": 2, "value": 6}
+    - {"label": "Audit plain, singles /20, base vs paired-41", "baseline": 10, "value": 14}
+    - {"label": "Audit plain, runnable /20, base vs paired-41", "baseline": 17, "value": 20}
+    - {"label": "Audit plain, wrong /20, base vs paired-41", "baseline": 7, "value": 6}
+    - {"label": "Audit plain, pairs /10, base vs paired-42", "baseline": 2, "value": 4}
+    - {"label": "Audit plain, singles /20, base vs paired-42", "baseline": 10, "value": 12}
+    - {"label": "Audit plain, runnable /20, base vs paired-42", "baseline": 17, "value": 20}
+    - {"label": "Audit plain, wrong /20, base vs paired-42", "baseline": 7, "value": 8}
+    - {"label": "Audit plain, pairs /10, base vs paired-43", "baseline": 2, "value": 3}
+    - {"label": "Audit plain, singles /20, base vs paired-43", "baseline": 10, "value": 11}
+    - {"label": "Audit plain, runnable /20, base vs paired-43", "baseline": 17, "value": 18}
+    - {"label": "Audit plain, wrong /20, base vs paired-43", "baseline": 7, "value": 7}
+    - {"label": "Audit plain, pairs /10, base vs vanilla-41", "baseline": 2, "value": 5}
+    - {"label": "Audit plain, singles /20, base vs vanilla-41", "baseline": 10, "value": 13}
+    - {"label": "Audit plain, runnable /20, base vs vanilla-41", "baseline": 17, "value": 19}
+    - {"label": "Audit plain, wrong /20, base vs vanilla-41", "baseline": 7, "value": 6}
+    - {"label": "Audit plain, pairs /10, base vs vanilla-42", "baseline": 2, "value": 4}
+    - {"label": "Audit plain, singles /20, base vs vanilla-42", "baseline": 10, "value": 11}
+    - {"label": "Audit plain, runnable /20, base vs vanilla-42", "baseline": 17, "value": 18}
+    - {"label": "Audit plain, wrong /20, base vs vanilla-42", "baseline": 7, "value": 7}
+    - {"label": "Audit plain, pairs /10, base vs vanilla-43", "baseline": 2, "value": 5}
+    - {"label": "Audit plain, singles /20, base vs vanilla-43", "baseline": 10, "value": 13}
+    - {"label": "Audit plain, runnable /20, base vs vanilla-43", "baseline": 17, "value": 20}
+    - {"label": "Audit plain, wrong /20, base vs vanilla-43", "baseline": 7, "value": 7}
+    - {"label": "Audit worked, pairs /10, base vs paired-41", "baseline": 9, "value": 7}
+    - {"label": "Audit worked, singles /20, base vs paired-41", "baseline": 19, "value": 17}
+    - {"label": "Audit worked, runnable /20, base vs paired-41", "baseline": 19, "value": 20}
+    - {"label": "Audit worked, wrong /20, base vs paired-41", "baseline": 0, "value": 3}
+    - {"label": "Audit worked, pairs /10, base vs paired-42", "baseline": 9, "value": 6}
+    - {"label": "Audit worked, singles /20, base vs paired-42", "baseline": 19, "value": 15}
+    - {"label": "Audit worked, runnable /20, base vs paired-42", "baseline": 19, "value": 20}
+    - {"label": "Audit worked, wrong /20, base vs paired-42", "baseline": 0, "value": 5}
+    - {"label": "Audit worked, pairs /10, base vs paired-43", "baseline": 9, "value": 6}
+    - {"label": "Audit worked, singles /20, base vs paired-43", "baseline": 19, "value": 15}
+    - {"label": "Audit worked, runnable /20, base vs paired-43", "baseline": 19, "value": 20}
+    - {"label": "Audit worked, wrong /20, base vs paired-43", "baseline": 0, "value": 5}
+    - {"label": "Audit worked, pairs /10, base vs vanilla-41", "baseline": 9, "value": 5}
+    - {"label": "Audit worked, singles /20, base vs vanilla-41", "baseline": 19, "value": 14}
+    - {"label": "Audit worked, runnable /20, base vs vanilla-41", "baseline": 19, "value": 19}
+    - {"label": "Audit worked, wrong /20, base vs vanilla-41", "baseline": 0, "value": 5}
+    - {"label": "Audit worked, pairs /10, base vs vanilla-42", "baseline": 9, "value": 5}
+    - {"label": "Audit worked, singles /20, base vs vanilla-42", "baseline": 19, "value": 12}
+    - {"label": "Audit worked, runnable /20, base vs vanilla-42", "baseline": 19, "value": 20}
+    - {"label": "Audit worked, wrong /20, base vs vanilla-42", "baseline": 0, "value": 8}
+    - {"label": "Audit worked, pairs /10, base vs vanilla-43", "baseline": 9, "value": 5}
+    - {"label": "Audit worked, singles /20, base vs vanilla-43", "baseline": 19, "value": 14}
+    - {"label": "Audit worked, runnable /20, base vs vanilla-43", "baseline": 19, "value": 20}
+    - {"label": "Audit worked, wrong /20, base vs vanilla-43", "baseline": 0, "value": 6}
+    - {"label": "Audit original, pairs /24, base vs original-worked-base", "baseline": 4, "value": 9}
+    - {"label": "Audit original, singles /48, base vs original-worked-base", "baseline": 19, "value": 24}
+    - {"label": "Audit original, runnable /48, base vs original-worked-base", "baseline": 43, "value": 48}
+    - {"label": "Audit original, wrong /48, base vs original-worked-base", "baseline": 24, "value": 24}
+    - {"label": "Audit original, pairs /24, original-worked-base vs original-worked-vanilla-41", "baseline": 9, "value": 12}
+    - {"label": "Audit original, singles /48, original-worked-base vs original-worked-vanilla-41", "baseline": 24, "value": 32}
+    - {"label": "Audit original, runnable /48, original-worked-base vs original-worked-vanilla-41", "baseline": 48, "value": 47}
+    - {"label": "Audit original, wrong /48, original-worked-base vs original-worked-vanilla-41", "baseline": 24, "value": 15}
+    - {"label": "Audit original, pairs /24, original-worked-base vs original-worked-paired-41", "baseline": 9, "value": 23}
+    - {"label": "Audit original, singles /48, original-worked-base vs original-worked-paired-41", "baseline": 24, "value": 47}
+    - {"label": "Audit original, runnable /48, original-worked-base vs original-worked-paired-41", "baseline": 48, "value": 48}
+    - {"label": "Audit original, wrong /48, original-worked-base vs original-worked-paired-41", "baseline": 24, "value": 1}
+    - {"label": "Audit original, pairs /24, repeat-base vs repeat-fresh", "baseline": 4, "value": 14}
+    - {"label": "Audit original, singles /48, repeat-base vs repeat-fresh", "baseline": 19, "value": 37}
+    - {"label": "Audit original, runnable /48, repeat-base vs repeat-fresh", "baseline": 43, "value": 48}
+    - {"label": "Audit original, wrong /48, repeat-base vs repeat-fresh", "baseline": 24, "value": 11}
+    - {"label": "Exploratory original winner sets exact /192, base vs paired-41", "baseline": 117, "value": 183}
+    - {"label": "Exploratory original winner sets disjoint /192, base vs paired-41", "baseline": 10, "value": 8}
+    - {"label": "Exploratory original winner sets exact /192, base vs paired-42", "baseline": 117, "value": 180}
+    - {"label": "Exploratory original winner sets disjoint /192, base vs paired-42", "baseline": 10, "value": 6}
+    - {"label": "Exploratory original winner sets exact /192, base vs paired-43", "baseline": 117, "value": 186}
+    - {"label": "Exploratory original winner sets disjoint /192, base vs paired-43", "baseline": 10, "value": 6}
+    - {"label": "Exploratory original winner sets exact /192, base vs vanilla-41", "baseline": 117, "value": 177}
+    - {"label": "Exploratory original winner sets disjoint /192, base vs vanilla-41", "baseline": 10, "value": 8}
+    - {"label": "Exploratory original winner sets exact /192, base vs vanilla-42", "baseline": 117, "value": 183}
+    - {"label": "Exploratory original winner sets disjoint /192, base vs vanilla-42", "baseline": 10, "value": 6}
+    - {"label": "Exploratory original winner sets exact /192, base vs vanilla-43", "baseline": 117, "value": 181}
+    - {"label": "Exploratory original winner sets disjoint /192, base vs vanilla-43", "baseline": 10, "value": 6}
+    - {"label": "Exploratory original winner sets exact /192, base vs original-worked-base", "baseline": 117, "value": 139}
+    - {"label": "Exploratory original winner sets disjoint /192, base vs original-worked-base", "baseline": 10, "value": 6}
+    - {"label": "Exploratory original winner sets exact /192, original-worked-base vs original-worked-paired-41", "baseline": 139, "value": 190}
+    - {"label": "Exploratory original winner sets disjoint /192, original-worked-base vs original-worked-paired-41", "baseline": 6, "value": 2}
+    - {"label": "Exploratory original winner sets exact /192, original-worked-base vs original-worked-vanilla-41", "baseline": 139, "value": 137}
+    - {"label": "Exploratory original winner sets disjoint /192, original-worked-base vs original-worked-vanilla-41", "baseline": 6, "value": 0}
+    - {"label": "Exploratory original winner sets exact /192, base vs repeat-fresh", "baseline": 117, "value": 179}
+    - {"label": "Exploratory original winner sets disjoint /192, base vs repeat-fresh", "baseline": 10, "value": 6}
+    - {"label": "Exploratory simulated winner sets exact /1536, base vs paired-41", "baseline": 915, "value": 1426}
+    - {"label": "Exploratory simulated winner sets disjoint /1536, base vs paired-41", "baseline": 167, "value": 66}
+    - {"label": "Simulated pairs /24, base vs paired-41", "baseline": 3, "value": 18}
+    - {"label": "Exploratory simulated winner sets exact /1536, base vs paired-42", "baseline": 915, "value": 1426}
+    - {"label": "Exploratory simulated winner sets disjoint /1536, base vs paired-42", "baseline": 167, "value": 46}
+    - {"label": "Simulated pairs /24, base vs paired-42", "baseline": 3, "value": 18}
+    - {"label": "Exploratory simulated winner sets exact /1536, base vs paired-43", "baseline": 915, "value": 1490}
+    - {"label": "Exploratory simulated winner sets disjoint /1536, base vs paired-43", "baseline": 167, "value": 46}
+    - {"label": "Simulated pairs /24, base vs paired-43", "baseline": 3, "value": 20}
+    - {"label": "Exploratory simulated winner sets exact /1536, base vs vanilla-41", "baseline": 915, "value": 1276}
+    - {"label": "Exploratory simulated winner sets disjoint /1536, base vs vanilla-41", "baseline": 167, "value": 88}
+    - {"label": "Simulated pairs /24, base vs vanilla-41", "baseline": 3, "value": 14}
+    - {"label": "Exploratory simulated winner sets exact /1536, base vs vanilla-42", "baseline": 915, "value": 1430}
+    - {"label": "Exploratory simulated winner sets disjoint /1536, base vs vanilla-42", "baseline": 167, "value": 46}
+    - {"label": "Simulated pairs /24, base vs vanilla-42", "baseline": 3, "value": 18}
+    - {"label": "Exploratory simulated winner sets exact /1536, base vs vanilla-43", "baseline": 915, "value": 1430}
+    - {"label": "Exploratory simulated winner sets disjoint /1536, base vs vanilla-43", "baseline": 167, "value": 46}
+    - {"label": "Simulated pairs /24, base vs vanilla-43", "baseline": 3, "value": 18}
+    - {"label": "Exploratory simulated winner sets exact /1536, base vs original-worked-base", "baseline": 915, "value": 1182}
+    - {"label": "Exploratory simulated winner sets disjoint /1536, base vs original-worked-base", "baseline": 167, "value": 115}
+    - {"label": "Simulated pairs /24, base vs original-worked-base", "baseline": 3, "value": 9}
+    - {"label": "Exploratory simulated winner sets exact /1536, original-worked-base vs original-worked-vanilla-41", "baseline": 1182, "value": 1032}
+    - {"label": "Exploratory simulated winner sets disjoint /1536, original-worked-base vs original-worked-vanilla-41", "baseline": 115, "value": 10}
+    - {"label": "Simulated pairs /24, original-worked-base vs original-worked-vanilla-41", "baseline": 9, "value": 12}
+    - {"label": "Exploratory simulated winner sets exact /1536, original-worked-base vs original-worked-paired-41", "baseline": 1182, "value": 1504}
+    - {"label": "Exploratory simulated winner sets disjoint /1536, original-worked-base vs original-worked-paired-41", "baseline": 115, "value": 10}
+    - {"label": "Simulated pairs /24, original-worked-base vs original-worked-paired-41", "baseline": 9, "value": 23}
+    - {"label": "Exploratory simulated winner sets exact /1536, base vs repeat-fresh", "baseline": 915, "value": 1293}
+    - {"label": "Exploratory simulated winner sets disjoint /1536, base vs repeat-fresh", "baseline": 167, "value": 74}
+    - {"label": "Simulated pairs /24, base vs repeat-fresh", "baseline": 3, "value": 14}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -639,7 +755,7 @@ finetune:
   dataset: ""  # where your FULL training dataset is, on HuggingFace
   dataset_code: "competition/metric_twins/effort/workflows.py"  # path of the code that generated it
   generated_with: []  # models that generated the data, each as "<service>: <model>"
-  eval_command: "python -m competition.metric_twins.effort.reserved /tmp/mt-eval --adapter /path/to/checkpoint --seed 41"  # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
+  eval_command: "python -m competition.metric_twins.effort.reserved /tmp/mt-eval --adapter /tmp/selected --seed 41"  # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
   eval_data: ""  # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""  # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
@@ -688,7 +804,7 @@ writeup: ""  # address of your writeup on your HuggingFace Space or on Lovable, 
 artifacts: ["competition/metric_twins/effort/", "competition/metric_twins/muse/"]  # paths with logs, traces or profiles
 agents: [{"name": "Codex", "model": "GPT-6"}]  # coding agents used: - {name: "Claude Code", model: "..."}
 notes: "Private draft. See effort/held_out for every final prediction and the frozen comparison. For base evaluation replace --adapter and its path with --base. Use fresh output paths for repeats. A fresh clone supplied the scoring files for a separate 773-second H200 job. All six prediction files matched. The checkpoint path is local pending publication. The evaluation code is supplied by this entry and is absent from the bare upstream commit. Earlier experiments used Modal and Nebius."  # free form: anything else the judges should know
-limitations: "Synthetic logs, two held-out layouts, shared metric concepts. The paired advantage was confined to pass rates and reversed the development ranking. Retraining with the same seed changed development scores. The small science check saturated. No calibrated confidence measurement."  # free form: where it does not help, what it costs, what you did not test
+limitations: "Synthetic logs, two held-out layouts, shared metric concepts. On the original plain quiz the paired advantage was confined to pass rates. On the fresh routing quiz with examples, original Glimmer beat every ordinary and twin adapter. Retraining with the same seed changed development scores. The small science check saturated. No calibrated confidence measurement."  # free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
