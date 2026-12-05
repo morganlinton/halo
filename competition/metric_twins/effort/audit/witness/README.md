@@ -15,3 +15,20 @@ Run from the checkout root with Python 3.12 on macOS or Linux with libseccomp. S
 ```bash
 python -m competition.metric_twins.effort.audit.witness.measure /path/to/designs > /tmp/witness.json
 ```
+
+## Local comparison before any new Nebius generation
+
+The [archive](controls.json) covers 400 recorded outputs from ten analysts under two prompts. Deduplication leaves 101 question and SQL combinations. Nine failed to run, 50 passed the original logs and 42 ran but returned a wrong result. A single random four-call log exposed 26.59 of those 42 mistakes on average, ranging from 19 to 32. The local search averaged 30.16, ranging from 27 to 34. Neither control contradicted a previously passing query. The fixed ticket and label pattern already separates the label questions in every log.
+
+The comparison is diagnostic. Different SQL strings can express the same operation. A high catch count does not establish better training or a real-world error rate. These CPU controls use no Token Factory output. Do not attribute them to Nebius.
+
+Rebuild the archive and inspect any exposed mistake locally.
+
+```bash
+m=competition.metric_twins.effort.audit.witness
+d=competition/metric_twins/effort/audit/witness
+empty=$(mktemp -d)
+python -m "$m.measure" "$empty" > /tmp/controls.json
+diff "$d/controls.json" /tmp/controls.json
+python -m "$m.show" /tmp/controls.json /tmp/four-calls.html
+```

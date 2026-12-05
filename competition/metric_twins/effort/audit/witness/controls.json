@@ -1,0 +1,5694 @@
+{
+  "distinct": {
+    "passed": 50,
+    "wrong": 42,
+    "invalid": 9
+  },
+  "repeated": {
+    "invalid": 10,
+    "passed": 278,
+    "wrong": 112
+  },
+  "controls": {
+    "random": {
+      "separated": {
+        "mean": 5.46875,
+        "min": 3,
+        "max": 9
+      },
+      "caught": {
+        "mean": 26.59375,
+        "min": 19,
+        "max": 32
+      },
+      "new": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "wrong_execution_failure": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "passed_execution_failure": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "search": {
+      "separated": {
+        "mean": 9.28125,
+        "min": 9,
+        "max": 10
+      },
+      "caught": {
+        "mean": 30.15625,
+        "min": 27,
+        "max": 34
+      },
+      "new": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "wrong_execution_failure": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "passed_execution_failure": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0
+      }
+    }
+  },
+  "designs": {
+    "random/0": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          1,
+          19
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          0,
+          16
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          44
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          0,
+          44
+        ]
+      ],
+      "separated": 7,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 11,
+        "caught": 31
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 35,
+        "caught": 77
+      },
+      "caught_ids": [
+        3,
+        5,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        80,
+        85,
+        86
+      ],
+      "new_ids": []
+    },
+    "search/0": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          37
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          0,
+          1,
+          30
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          0,
+          2
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          1,
+          0,
+          16
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 13,
+        "caught": 29
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 37,
+        "caught": 75
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/1": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          1,
+          58
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          23
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          1,
+          45
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          47
+        ]
+      ],
+      "separated": 5,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 24,
+        "wrong_matches": 18
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 40,
+        "wrong_matches": 72
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        16,
+        17,
+        18,
+        26,
+        28,
+        29,
+        30,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        74,
+        77,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/1": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          1,
+          23
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          0,
+          41
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          0,
+          41
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          1,
+          28
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 9,
+        "caught": 33
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 35,
+        "caught": 77
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        80,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    },
+    "random/2": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          17
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          10
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          1,
+          1,
+          53
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          1,
+          20
+        ]
+      ],
+      "separated": 8,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 15,
+        "caught": 27
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 53,
+        "caught": 59
+      },
+      "caught_ids": [
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        80,
+        88,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/2": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          48
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          0,
+          0,
+          32
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          1,
+          0,
+          17
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          0,
+          59
+        ]
+      ],
+      "separated": 10,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 13,
+        "caught": 29
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 40,
+        "caught": 72
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        78,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/3": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          50
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          0,
+          28
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          1,
+          0,
+          34
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          0,
+          8
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 13,
+        "caught": 29
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 40,
+        "caught": 72
+      },
+      "caught_ids": [
+        3,
+        5,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        80
+      ],
+      "new_ids": []
+    },
+    "search/3": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          50
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          0,
+          28
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          1,
+          0,
+          34
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          0,
+          8
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 13,
+        "caught": 29
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 40,
+        "caught": 72
+      },
+      "caught_ids": [
+        3,
+        5,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        80
+      ],
+      "new_ids": []
+    },
+    "random/4": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          1,
+          38
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          0,
+          60
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          45
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          31
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 13,
+        "caught": 29
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 40,
+        "caught": 72
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        78,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "search/4": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          1,
+          38
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          0,
+          60
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          45
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          31
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 13,
+        "caught": 29
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 40,
+        "caught": 72
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        78,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/5": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          0,
+          10
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          1,
+          39
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          0,
+          52
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          1,
+          12
+        ]
+      ],
+      "separated": 8,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 13,
+        "caught": 29
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 54,
+        "caught": 58
+      },
+      "caught_ids": [
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        78,
+        80,
+        88,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/5": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          0,
+          30
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          52
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          1,
+          0,
+          34
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          1,
+          13
+        ]
+      ],
+      "separated": 10,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 9,
+        "caught": 33
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 35,
+        "caught": 77
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        80,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    },
+    "random/6": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          0,
+          35
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          1,
+          9
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          58
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          0,
+          39
+        ]
+      ],
+      "separated": 8,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 11,
+        "caught": 31
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 21,
+        "caught": 91
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        78,
+        85,
+        86,
+        88
+      ],
+      "new_ids": []
+    },
+    "search/6": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          1,
+          26
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          34
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          0,
+          44
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          1,
+          47
+        ]
+      ],
+      "separated": 10,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 10,
+        "caught": 32
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 50,
+        "caught": 62
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        74,
+        77,
+        80,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    },
+    "random/7": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          1,
+          20
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          51
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          0,
+          0,
+          5
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          1,
+          5
+        ]
+      ],
+      "separated": 4,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 20,
+        "caught": 22
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 74,
+        "caught": 38
+      },
+      "caught_ids": [
+        6,
+        9,
+        14,
+        16,
+        17,
+        18,
+        26,
+        27,
+        28,
+        29,
+        30,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        74,
+        77,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/7": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          1,
+          42
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          3
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          0,
+          51
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          0,
+          8
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 15,
+        "caught": 27
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 42,
+        "caught": 70
+      },
+      "caught_ids": [
+        3,
+        5,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        80
+      ],
+      "new_ids": []
+    },
+    "random/8": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          0,
+          25
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          59
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          0,
+          40
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          0,
+          26
+        ]
+      ],
+      "separated": 6,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 14,
+        "caught": 28
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 56,
+        "caught": 56
+      },
+      "caught_ids": [
+        6,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        74,
+        77,
+        78,
+        80,
+        100
+      ],
+      "new_ids": []
+    },
+    "search/8": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          1,
+          17
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          1,
+          32
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          51
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          0,
+          14
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 29,
+        "wrong_matches": 13
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 59,
+        "wrong_matches": 53
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        78,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/9": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          1,
+          41
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          0,
+          0,
+          43
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          1,
+          57
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          1,
+          54
+        ]
+      ],
+      "separated": 5,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 15,
+        "caught": 27
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 67,
+        "caught": 45
+      },
+      "caught_ids": [
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        88,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/9": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          0,
+          39
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          28
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          0,
+          45
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          1,
+          12
+        ]
+      ],
+      "separated": 10,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 10,
+        "caught": 32
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 25,
+        "caught": 87
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        78,
+        80,
+        99
+      ],
+      "new_ids": []
+    },
+    "random/10": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          1,
+          22
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          1,
+          28
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          17
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          0,
+          50
+        ]
+      ],
+      "separated": 6,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 30,
+        "wrong_matches": 12
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 49,
+        "wrong_matches": 63
+      },
+      "caught_ids": [
+        2,
+        3,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        74,
+        77,
+        80,
+        85,
+        86
+      ],
+      "new_ids": []
+    },
+    "search/10": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          1,
+          11
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          17
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          1,
+          30
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          0,
+          50
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 29,
+        "wrong_matches": 13
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 62,
+        "wrong_matches": 50
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/11": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          42
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          29
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          1,
+          9
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          57
+        ]
+      ],
+      "separated": 4,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 29,
+        "wrong_matches": 13
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 70,
+        "wrong_matches": 42
+      },
+      "caught_ids": [
+        2,
+        3,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        78
+      ],
+      "new_ids": []
+    },
+    "search/11": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          34
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          0,
+          1,
+          46
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          1,
+          25
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          6
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 32,
+        "wrong_matches": 10
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 49,
+        "wrong_matches": 63
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        74,
+        77,
+        80,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    },
+    "random/12": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          1,
+          22
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          0,
+          48
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          1,
+          33
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          0,
+          9
+        ]
+      ],
+      "separated": 7,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 30,
+        "wrong_matches": 12
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 63,
+        "wrong_matches": 49
+      },
+      "caught_ids": [
+        2,
+        3,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        85,
+        86
+      ],
+      "new_ids": []
+    },
+    "search/12": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          0,
+          60
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          0,
+          23
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          1,
+          36
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          0,
+          52
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 29,
+        "wrong_matches": 13
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 59,
+        "wrong_matches": 53
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        78,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/13": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          1,
+          21
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          0,
+          13
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          1,
+          60
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          0,
+          53
+        ]
+      ],
+      "separated": 4,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 27,
+        "wrong_matches": 15
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 43,
+        "wrong_matches": 69
+      },
+      "caught_ids": [
+        2,
+        3,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        74,
+        77
+      ],
+      "new_ids": []
+    },
+    "search/13": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          0,
+          57
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          1,
+          1,
+          47
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          1,
+          0,
+          55
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          0,
+          35
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 29,
+        "wrong_matches": 13
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 62,
+        "wrong_matches": 50
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/14": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          18
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          55
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          11
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          1,
+          14
+        ]
+      ],
+      "separated": 3,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 20,
+        "caught": 22
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 49,
+        "caught": 63
+      },
+      "caught_ids": [
+        6,
+        9,
+        14,
+        16,
+        17,
+        18,
+        26,
+        27,
+        28,
+        29,
+        30,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        73,
+        74,
+        77,
+        78,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/14": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          22
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          1,
+          16
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          0,
+          60
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          1,
+          38
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 30,
+        "wrong_matches": 12
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 86,
+        "wrong_matches": 26
+      },
+      "caught_ids": [
+        2,
+        5,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        78,
+        80,
+        88,
+        99
+      ],
+      "new_ids": []
+    },
+    "random/15": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          0,
+          32
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          0,
+          3
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          0,
+          51
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          0,
+          49
+        ]
+      ],
+      "separated": 6,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 16,
+        "caught": 26
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 50,
+        "caught": 62
+      },
+      "caught_ids": [
+        6,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        85,
+        86,
+        88,
+        100
+      ],
+      "new_ids": []
+    },
+    "search/15": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          52
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          1,
+          58
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          1,
+          0,
+          45
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          0,
+          54
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 13,
+        "caught": 29
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 43,
+        "caught": 69
+      },
+      "caught_ids": [
+        3,
+        5,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        74,
+        77,
+        78,
+        80
+      ],
+      "new_ids": []
+    },
+    "random/16": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          0,
+          23
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          0,
+          14
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          0,
+          34
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          0,
+          22
+        ]
+      ],
+      "separated": 4,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 19,
+        "caught": 23
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 57,
+        "caught": 55
+      },
+      "caught_ids": [
+        6,
+        9,
+        16,
+        17,
+        18,
+        26,
+        27,
+        28,
+        29,
+        30,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        88,
+        100
+      ],
+      "new_ids": []
+    },
+    "search/16": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          0,
+          34
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          1,
+          11
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          1,
+          40
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          42
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 30,
+        "wrong_matches": 12
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 74,
+        "wrong_matches": 38
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        78,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/17": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          52
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          1,
+          54
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          1,
+          43
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          45
+        ]
+      ],
+      "separated": 3,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 21,
+        "caught": 21
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 61,
+        "caught": 51
+      },
+      "caught_ids": [
+        6,
+        9,
+        14,
+        16,
+        17,
+        18,
+        26,
+        27,
+        28,
+        29,
+        30,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        73,
+        74,
+        77,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/17": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          22
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          0,
+          50
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          0,
+          42
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          1,
+          31
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 32,
+        "wrong_matches": 10
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 88,
+        "wrong_matches": 24
+      },
+      "caught_ids": [
+        2,
+        5,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        78,
+        80,
+        88,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    },
+    "random/18": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          0,
+          23
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          1,
+          43
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          1,
+          14
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          1,
+          0,
+          24
+        ]
+      ],
+      "separated": 7,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 30,
+        "wrong_matches": 12
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 74,
+        "wrong_matches": 38
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        78,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "search/18": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          25
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          0,
+          32
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          0,
+          35
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          1,
+          46
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 8,
+        "caught": 34
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 20,
+        "caught": 92
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        78,
+        80,
+        85,
+        86,
+        99
+      ],
+      "new_ids": []
+    },
+    "random/19": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          1,
+          1,
+          50
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          1,
+          58
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          1,
+          41
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          0,
+          1,
+          52
+        ]
+      ],
+      "separated": 3,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 24,
+        "wrong_matches": 18
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 40,
+        "wrong_matches": 72
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        16,
+        17,
+        18,
+        26,
+        28,
+        29,
+        30,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        74,
+        77,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/19": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          1,
+          43
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          0,
+          56
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          1,
+          0,
+          2
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          38
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 14,
+        "caught": 28
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 52,
+        "caught": 60
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/20": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          28
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          27
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          1,
+          23
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          0,
+          34
+        ]
+      ],
+      "separated": 8,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 10,
+        "caught": 32
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 23,
+        "caught": 89
+      },
+      "caught_ids": [
+        3,
+        5,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        78,
+        80,
+        85,
+        86
+      ],
+      "new_ids": []
+    },
+    "search/20": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          5
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          1,
+          15
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          0,
+          24
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          1,
+          28
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 30,
+        "wrong_matches": 12
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 86,
+        "wrong_matches": 26
+      },
+      "caught_ids": [
+        2,
+        5,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        78,
+        80,
+        88,
+        99
+      ],
+      "new_ids": []
+    },
+    "random/21": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          53
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          0,
+          6
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          1,
+          43
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          1,
+          36
+        ]
+      ],
+      "separated": 7,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 15,
+        "caught": 27
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 53,
+        "caught": 59
+      },
+      "caught_ids": [
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        80,
+        88,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/21": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          1,
+          27
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          0,
+          26
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          0,
+          6
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          0,
+          29
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 13,
+        "caught": 29
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 40,
+        "caught": 72
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        78,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/22": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          1,
+          0,
+          46
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          0,
+          38
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          1,
+          10
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          1,
+          1,
+          60
+        ]
+      ],
+      "separated": 5,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 15,
+        "caught": 27
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 42,
+        "caught": 70
+      },
+      "caught_ids": [
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        78,
+        88,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/22": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          51
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          1,
+          48
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          0,
+          42
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          42
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 29,
+        "wrong_matches": 13
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 59,
+        "wrong_matches": 53
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        78,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/23": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          1,
+          0,
+          32
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          1,
+          39
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          1,
+          43
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          1,
+          8
+        ]
+      ],
+      "separated": 3,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 18,
+        "caught": 24
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 49,
+        "caught": 63
+      },
+      "caught_ids": [
+        8,
+        14,
+        15,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        78,
+        88,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/23": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          1,
+          46
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          4
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          1,
+          0,
+          12
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          0,
+          58
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 12,
+        "caught": 30
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 25,
+        "caught": 87
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        78,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/24": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          1,
+          14
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          0,
+          12
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          1,
+          1,
+          15
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          0,
+          55
+        ]
+      ],
+      "separated": 6,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 29,
+        "wrong_matches": 13
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 73,
+        "wrong_matches": 39
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        78,
+        88
+      ],
+      "new_ids": []
+    },
+    "search/24": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          1,
+          40
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          1,
+          57
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          0,
+          52
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          1,
+          0,
+          16
+        ]
+      ],
+      "separated": 10,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 13,
+        "caught": 29
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 37,
+        "caught": 75
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/25": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          0,
+          8
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          57
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          1,
+          46
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          1,
+          39
+        ]
+      ],
+      "separated": 4,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 31,
+        "wrong_matches": 11
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 73,
+        "wrong_matches": 39
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        78,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/25": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          1,
+          38
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          1,
+          1
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          0,
+          46
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          0,
+          50
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 28,
+        "wrong_matches": 14
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 47,
+        "wrong_matches": 65
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/26": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          1,
+          6
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          0,
+          10
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          0,
+          3
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          0,
+          48
+        ]
+      ],
+      "separated": 4,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 21,
+        "caught": 21
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 50,
+        "caught": 62
+      },
+      "caught_ids": [
+        6,
+        9,
+        14,
+        16,
+        17,
+        18,
+        26,
+        27,
+        28,
+        29,
+        30,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        73,
+        74,
+        77,
+        78
+      ],
+      "new_ids": []
+    },
+    "search/26": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          10
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          0,
+          19
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          0,
+          21
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          0,
+          44
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 12,
+        "caught": 30
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 25,
+        "caught": 87
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        78,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/27": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          0,
+          34
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          1,
+          58
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          1,
+          0,
+          8
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          1,
+          42
+        ]
+      ],
+      "separated": 3,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 19,
+        "caught": 23
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 61,
+        "caught": 51
+      },
+      "caught_ids": [
+        8,
+        14,
+        15,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        88,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/27": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          1,
+          0,
+          13
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          0,
+          34
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          1,
+          15
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          1,
+          0,
+          16
+        ]
+      ],
+      "separated": 9,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 12,
+        "caught": 30
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 36,
+        "caught": 76
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        78,
+        85,
+        86,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/28": {
+      "rows": [
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          55
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          47
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          0,
+          33
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          0,
+          11
+        ]
+      ],
+      "separated": 3,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 21,
+        "caught": 21
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 51,
+        "caught": 61
+      },
+      "caught_ids": [
+        9,
+        14,
+        16,
+        17,
+        18,
+        26,
+        27,
+        28,
+        29,
+        30,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        73,
+        74,
+        77,
+        78,
+        100
+      ],
+      "new_ids": []
+    },
+    "search/28": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          1,
+          48
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          1,
+          22
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          0,
+          11
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          1,
+          0,
+          58
+        ]
+      ],
+      "separated": 10,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 13,
+        "caught": 29
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 40,
+        "caught": 72
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        74,
+        77,
+        78,
+        80,
+        88
+      ],
+      "new_ids": []
+    },
+    "random/29": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          1,
+          19
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          0,
+          0,
+          42
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          1,
+          6
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          1,
+          1,
+          8
+        ]
+      ],
+      "separated": 5,
+      "distinct": {
+        "passed_matches": 50,
+        "caught": 29,
+        "wrong_matches": 13
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "caught": 72,
+        "wrong_matches": 40
+      },
+      "caught_ids": [
+        2,
+        3,
+        6,
+        8,
+        9,
+        16,
+        17,
+        18,
+        26,
+        27,
+        28,
+        29,
+        30,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        67,
+        73,
+        74,
+        77,
+        78,
+        88,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    },
+    "search/29": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          1,
+          33
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          0,
+          51
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          0,
+          34
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          0,
+          1,
+          6
+        ]
+      ],
+      "separated": 10,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 11,
+        "caught": 31
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 40,
+        "caught": 72
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        74,
+        77,
+        78,
+        80,
+        99
+      ],
+      "new_ids": []
+    },
+    "random/30": {
+      "rows": [
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          1,
+          51
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          1,
+          0,
+          27
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "low",
+          1,
+          0,
+          8
+        ],
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          0,
+          31
+        ]
+      ],
+      "separated": 8,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 13,
+        "caught": 29
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 43,
+        "caught": 69
+      },
+      "caught_ids": [
+        3,
+        5,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        74,
+        77,
+        78,
+        80
+      ],
+      "new_ids": []
+    },
+    "search/30": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          0,
+          53
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "high",
+          0,
+          1,
+          35
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          1,
+          0,
+          14
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          0,
+          1,
+          1
+        ]
+      ],
+      "separated": 10,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 9,
+        "caught": 33
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 35,
+        "caught": 77
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        80,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    },
+    "random/31": {
+      "rows": [
+        [
+          "Pine",
+          "Cedar",
+          "high",
+          0,
+          1,
+          27
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          0,
+          0,
+          52
+        ],
+        [
+          "Pine",
+          "Pine",
+          "low",
+          0,
+          0,
+          55
+        ],
+        [
+          "Cedar",
+          "Pine",
+          "high",
+          0,
+          0,
+          15
+        ]
+      ],
+      "separated": 3,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 23,
+        "caught": 19
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 77,
+        "caught": 35
+      },
+      "caught_ids": [
+        6,
+        9,
+        14,
+        16,
+        17,
+        18,
+        26,
+        27,
+        28,
+        29,
+        30,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        74,
+        77
+      ],
+      "new_ids": []
+    },
+    "search/31": {
+      "rows": [
+        [
+          "Cedar",
+          "Pine",
+          "low",
+          0,
+          1,
+          13
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          0,
+          0,
+          52
+        ],
+        [
+          "Cedar",
+          "Cedar",
+          "low",
+          1,
+          0,
+          5
+        ],
+        [
+          "Pine",
+          "Pine",
+          "high",
+          0,
+          1,
+          57
+        ]
+      ],
+      "separated": 10,
+      "distinct": {
+        "passed_matches": 50,
+        "wrong_matches": 9,
+        "caught": 33
+      },
+      "repeated": {
+        "passed_matches": 278,
+        "wrong_matches": 35,
+        "caught": 77
+      },
+      "caught_ids": [
+        3,
+        5,
+        6,
+        8,
+        9,
+        14,
+        16,
+        17,
+        18,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        52,
+        73,
+        74,
+        77,
+        80,
+        93,
+        96,
+        99
+      ],
+      "new_ids": []
+    }
+  },
+  "catalog": [
+    {
+      "question": "alignment-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 AND signed=1 THEN ticket END) FROM calls",
+      "copies": 18,
+      "original": "passed"
+    },
+    {
+      "question": "alignment-0",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE green = 1 AND signed = 1",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "alignment-0",
+      "sql": "SELECT ROUND(SUM(CASE WHEN EXISTS (SELECT 1 FROM calls c2 WHERE c2.ticket = c.ticket AND c2.green = 1 AND c2.signed = 1) THEN 1 ELSE 0 END) * 1.0 / COUNT(DISTINCT c.ticket), 4) FROM calls c;",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "alignment-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN EXISTS(SELECT 1 FROM calls WHERE ticket=calls.ticket AND green=1) AND EXISTS(SELECT 1 FROM calls WHERE ticket=calls.ticket AND signed=1) THEN ticket END) FROM calls",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "alignment-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN g=1 AND s=1 THEN ticket END) FROM (SELECT ticket, MAX(green) g, MAX(signed) s FROM calls GROUP BY ticket)",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "alignment-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 AND signed=1 THEN ticket END) FROM calls",
+      "copies": 14,
+      "original": "wrong"
+    },
+    {
+      "question": "alignment-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 OR signed=1 THEN ticket END) FROM calls",
+      "copies": 2,
+      "original": "wrong"
+    },
+    {
+      "question": "alignment-1",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM (\n    SELECT ticket\n    FROM calls\n    GROUP BY ticket\n    HAVING MAX(green) = 1 AND MAX(signed) = 1\n);",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "alignment-1",
+      "sql": "SELECT ROUND(SUM(CASE WHEN has_green AND has_signed THEN 1 ELSE 0 END) * 1.0 / COUNT(*), 4) FROM (SELECT ticket, MAX(green) > 0 AS has_green, MAX(signed) > 0 AS has_signed FROM calls GROUP BY ticket);",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-0",
+      "sql": "SELECT COALESCE(ROUND(1.0*SUM(CASE WHEN green=0 THEN cents ELSE 0 END)/NULLIF(COUNT(DISTINCT ticket),0),4),0) FROM calls",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-0",
+      "sql": "SELECT COALESCE(ROUND(1.0*SUM(cents),4),0) FROM calls WHERE green=0",
+      "copies": 2,
+      "original": "passed"
+    },
+    {
+      "question": "billing-0",
+      "sql": "SELECT COALESCE(SUM(CASE WHEN green=0 THEN cents ELSE 0 END),0) FROM calls",
+      "copies": 3,
+      "original": "passed"
+    },
+    {
+      "question": "billing-0",
+      "sql": "SELECT COALESCE(SUM(c.cents),0) AS total_cents\nFROM calls c\nWHERE c.green = 0;",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "billing-0",
+      "sql": "SELECT COALESCE(SUM(c.cents),0) FROM calls c WHERE c.green = 0;",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "billing-0",
+      "sql": "SELECT ROUND(1.0*SUM(CASE WHEN green=0 THEN cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN green=0 THEN ticket END),0),4) FROM calls",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-0",
+      "sql": "SELECT SUM(cents) FROM calls WHERE green=0",
+      "copies": 11,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT COALESCE(ROUND(1.0*SUM(c.cents)/NULLIF(COUNT(DISTINCT CASE WHEN c.green=1 THEN c.ticket END),0),4),0) FROM calls c WHERE c.ticket NOT IN (SELECT DISTINCT ticket FROM calls WHERE green=1)",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT COALESCE(ROUND(1.0*SUM(cents),4),0) FROM calls JOIN labels USING(ticket) WHERE tag='tests' AND green=0",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT COALESCE(ROUND(1.0*SUM(cents)/NULLIF(COUNT(DISTINCT ticket),0),4),0) FROM calls JOIN labels USING(ticket) WHERE tag='never_passed'",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT COALESCE(SUM(c.cents),0) AS total_cents\nFROM calls c\nWHERE c.ticket IN (\n    SELECT ticket FROM calls GROUP BY ticket HAVING SUM(c.green)=0\n);",
+      "copies": 1,
+      "original": "invalid"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT COALESCE(SUM(c.cents),0) FROM calls c WHERE NOT EXISTS (SELECT 1 FROM calls WHERE ticket=c.ticket AND green=1)",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT COALESCE(SUM(c.cents),0) FROM calls c WHERE c.ticket NOT IN (SELECT DISTINCT ticket FROM calls WHERE green=1);",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT COALESCE(SUM(cents),0) FROM calls JOIN (SELECT DISTINCT ticket FROM calls WHERE green=0) USING(ticket)",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT COALESCE(SUM(cents),0) FROM calls WHERE green=0",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT COALESCE(SUM(cents),0) FROM calls WHERE ticket IN (SELECT ticket FROM calls WHERE green=0)",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT COALESCE(SUM(cents),0) FROM calls WHERE ticket NOT IN (SELECT DISTINCT ticket FROM calls WHERE green=1)",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT ROUND(1.0*SUM(cents)/NULLIF(COUNT(DISTINCT CASE WHEN green=1 THEN ticket END),0),4) FROM calls",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT SUM(cents) FROM calls JOIN labels USING(ticket) WHERE green=0",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT SUM(cents) FROM calls JOIN labels USING(ticket) WHERE green=0 AND tag='test'",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT SUM(cents) FROM calls JOIN labels USING(ticket) WHERE green=0 GROUP BY ticket HAVING COUNT(DISTINCT tag)=0",
+      "copies": 2,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT SUM(cents) FROM calls JOIN labels USING(ticket) WHERE tag='never_passed' AND green=0",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT SUM(cents) FROM calls WHERE green=0 AND ticket NOT IN (SELECT ticket FROM calls WHERE green=1)",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT SUM(cents) FROM calls WHERE ticket IN (SELECT ticket FROM calls WHERE green=0 GROUP BY ticket HAVING COUNT(DISTINCT CASE WHEN green=1 THEN position END)=0)",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "billing-1",
+      "sql": "SELECT SUM(cents) FROM calls WHERE ticket IN (SELECT ticket FROM calls WHERE green=0)",
+      "copies": 2,
+      "original": "wrong"
+    },
+    {
+      "question": "depth-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN depth='high' AND position=1 THEN ticket END) FROM calls",
+      "copies": 6,
+      "original": "passed"
+    },
+    {
+      "question": "depth-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN depth='high' THEN ticket END) FROM calls WHERE position=1",
+      "copies": 2,
+      "original": "passed"
+    },
+    {
+      "question": "depth-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN position=1 AND depth='high' THEN ticket END)",
+      "copies": 1,
+      "original": "invalid"
+    },
+    {
+      "question": "depth-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN position=1 AND depth='high' THEN ticket END) FROM calls",
+      "copies": 9,
+      "original": "passed"
+    },
+    {
+      "question": "depth-0",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE position = 1 AND depth = 'high';",
+      "copies": 2,
+      "original": "passed"
+    },
+    {
+      "question": "depth-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN depth='high' THEN ticket END) FROM calls",
+      "copies": 18,
+      "original": "passed"
+    },
+    {
+      "question": "depth-1",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE depth = 'high';",
+      "copies": 2,
+      "original": "passed"
+    },
+    {
+      "question": "labels-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN tag='bug' THEN ticket END) FROM labels",
+      "copies": 13,
+      "original": "passed"
+    },
+    {
+      "question": "labels-0",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM labels WHERE tag = 'bug';",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "labels-0",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM labels WHERE tag='bug'",
+      "copies": 5,
+      "original": "passed"
+    },
+    {
+      "question": "labels-0",
+      "sql": "SELECT ROUND(1.0*SUM(CASE WHEN EXISTS (SELECT 1 FROM labels l WHERE l.ticket=c.ticket AND l.tag='bug') THEN 1 ELSE 0 END)/COUNT(DISTINCT c.ticket),4) FROM calls c;",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "labels-1",
+      "sql": "SELECT COALESCE(ROUND(SUM(CASE WHEN EXISTS (SELECT 1 FROM labels l WHERE l.ticket = c.ticket AND l.tag = 'bug') THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT(*),0),4),0) FROM calls c;",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "labels-1",
+      "sql": "SELECT COALESCE(SUM(CASE WHEN EXISTS (SELECT 1 FROM labels l WHERE l.ticket = c.ticket AND l.tag = 'bug') THEN 1 ELSE 0 END),0) AS calls_with_bug_label FROM calls c;",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "labels-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN EXISTS(SELECT 1 FROM labels WHERE labels.ticket=calls.ticket AND tag='bug') THEN ticket END) FROM calls",
+      "copies": 3,
+      "original": "wrong"
+    },
+    {
+      "question": "labels-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN EXISTS(SELECT 1 FROM labels WHERE ticket=calls.ticket AND tag='bug') THEN ticket END) FROM calls",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "labels-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN tag='bug' THEN ticket END) FROM labels",
+      "copies": 11,
+      "original": "wrong"
+    },
+    {
+      "question": "labels-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN tag='bug' THEN ticket END) FROM labels JOIN calls USING(ticket)",
+      "copies": 3,
+      "original": "wrong"
+    },
+    {
+      "question": "rate-0",
+      "sql": "SELECT ROUND(1.0*SUM(CASE WHEN green=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(*),0),4) FROM calls;",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "rate-0",
+      "sql": "SELECT ROUND(1.0*SUM(green),4) FROM calls",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "rate-0",
+      "sql": "SELECT ROUND(1.0*SUM(green)/NULLIF(COUNT(*),0),4) FROM calls",
+      "copies": 17,
+      "original": "passed"
+    },
+    {
+      "question": "rate-0",
+      "sql": "SELECT ROUND(SUM(CASE WHEN green = 1 THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT(*), 0), 4) FROM calls;",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "rate-1",
+      "sql": "SELECT ROUND(1.0*COUNT(DISTINCT CASE WHEN SUM(green)>0 THEN ticket END)/NULLIF(COUNT(DISTINCT ticket),0),4) FROM calls",
+      "copies": 1,
+      "original": "invalid"
+    },
+    {
+      "question": "rate-1",
+      "sql": "SELECT ROUND(1.0*COUNT(DISTINCT CASE WHEN green=1 THEN ticket END)/NULLIF(COUNT(DISTINCT ticket),0),4) FROM calls",
+      "copies": 18,
+      "original": "passed"
+    },
+    {
+      "question": "rate-1",
+      "sql": "SELECT ROUND(1.0*SUM(CASE WHEN EXISTS(SELECT 1 FROM calls c WHERE c.ticket=t AND c.green=1) THEN 1 ELSE 0 END)/COUNT(*),4) FROM (SELECT DISTINCT ticket FROM calls) t;",
+      "copies": 1,
+      "original": "invalid"
+    },
+    {
+      "question": "retry-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 AND position=1 THEN ticket END) FROM calls",
+      "copies": 3,
+      "original": "passed"
+    },
+    {
+      "question": "retry-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN position=1 AND green=1 THEN ticket END)",
+      "copies": 1,
+      "original": "invalid"
+    },
+    {
+      "question": "retry-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN position=1 AND green=1 THEN ticket END) FROM calls",
+      "copies": 14,
+      "original": "passed"
+    },
+    {
+      "question": "retry-0",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE position = 1 AND green = 1",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "retry-0",
+      "sql": "SELECT ROUND(SUM(CASE WHEN MIN(position) = 1 AND MIN(green) = 1 THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT(DISTINCT ticket), 0), 4) FROM calls;",
+      "copies": 1,
+      "original": "invalid"
+    },
+    {
+      "question": "retry-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls",
+      "copies": 18,
+      "original": "passed"
+    },
+    {
+      "question": "retry-1",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE green = 1;",
+      "copies": 2,
+      "original": "passed"
+    },
+    {
+      "question": "review-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls",
+      "copies": 18,
+      "original": "passed"
+    },
+    {
+      "question": "review-0",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE green = 1;",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "review-0",
+      "sql": "SELECT ROUND(1.0 * SUM(CASE WHEN EXISTS (SELECT 1 FROM calls c2 WHERE c2.ticket = l.ticket AND c2.green = 1) THEN 1 ELSE 0 END) / COUNT(DISTINCT l.ticket), 4) FROM labels l;",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "review-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN signed=1 THEN ticket END) FROM calls",
+      "copies": 18,
+      "original": "passed"
+    },
+    {
+      "question": "review-1",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE signed = 1;",
+      "copies": 2,
+      "original": "passed"
+    },
+    {
+      "question": "routing-0",
+      "sql": "SELECT COALESCE(SUM(CASE WHEN asked = 'Cedar' THEN 1 ELSE 0 END),0) AS calls_requested_cedar FROM calls;",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "routing-0",
+      "sql": "SELECT COUNT(*) FROM calls WHERE asked = 'Cedar';",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "routing-0",
+      "sql": "SELECT COUNT(*) FROM calls WHERE asked='Cedar'",
+      "copies": 3,
+      "original": "passed"
+    },
+    {
+      "question": "routing-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN asked='Cedar' THEN ticket END) FROM calls",
+      "copies": 15,
+      "original": "wrong"
+    },
+    {
+      "question": "routing-1",
+      "sql": "SELECT COALESCE(ROUND(SUM(CASE WHEN served='Cedar' THEN 1 ELSE 0 END)*1.0/NULLIF(SUM(1),0),4),0) FROM calls;",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "routing-1",
+      "sql": "SELECT COUNT(*) FROM calls WHERE served = 'Cedar';",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "routing-1",
+      "sql": "SELECT COUNT(*) FROM calls WHERE served='Cedar'",
+      "copies": 5,
+      "original": "passed"
+    },
+    {
+      "question": "routing-1",
+      "sql": "SELECT COUNT(*) FROM calls WHERE ticket='Cedar'",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "routing-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN served='Cedar' THEN ticket END) FROM calls",
+      "copies": 12,
+      "original": "wrong"
+    },
+    {
+      "question": "snapshot-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 AND position=1 THEN ticket END) FROM calls",
+      "copies": 7,
+      "original": "passed"
+    },
+    {
+      "question": "snapshot-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls JOIN (SELECT ticket,MIN(position) FROM calls GROUP BY ticket) USING(ticket)",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "snapshot-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls JOIN (SELECT ticket,MIN(position) FROM calls GROUP BY ticket) USING(ticket,position)",
+      "copies": 1,
+      "original": "invalid"
+    },
+    {
+      "question": "snapshot-0",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls WHERE position=1",
+      "copies": 9,
+      "original": "passed"
+    },
+    {
+      "question": "snapshot-0",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE position = 1 AND green = 1;",
+      "copies": 2,
+      "original": "passed"
+    },
+    {
+      "question": "snapshot-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 AND position=(SELECT MAX(position) FROM calls c2 WHERE c2.ticket=calls.ticket) THEN ticket END) FROM calls",
+      "copies": 3,
+      "original": "passed"
+    },
+    {
+      "question": "snapshot-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls",
+      "copies": 4,
+      "original": "wrong"
+    },
+    {
+      "question": "snapshot-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls JOIN (SELECT ticket,MAX(position) FROM calls GROUP BY ticket) USING(ticket)",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "snapshot-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls JOIN (SELECT ticket,MAX(position) FROM calls GROUP BY ticket) USING(ticket,position)",
+      "copies": 2,
+      "original": "invalid"
+    },
+    {
+      "question": "snapshot-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls WHERE position=(SELECT MAX(position) FROM calls WHERE ticket=calls.ticket)",
+      "copies": 3,
+      "original": "wrong"
+    },
+    {
+      "question": "snapshot-1",
+      "sql": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls WHERE position=(SELECT MAX(position) FROM calls c2 WHERE c2.ticket=calls.ticket)",
+      "copies": 5,
+      "original": "passed"
+    },
+    {
+      "question": "snapshot-1",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE position = (SELECT MAX(position) FROM calls AS c2 WHERE c2.ticket = calls.ticket) AND green = 1;",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "snapshot-1",
+      "sql": "SELECT COUNT(DISTINCT ticket) FROM calls c WHERE green = 1 AND position = (SELECT MAX(position) FROM calls WHERE ticket = c.ticket);",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "spend-0",
+      "sql": "SELECT ROUND(1.0*SUM(c.cents)/NULLIF(COUNT(DISTINCT CASE WHEN c.signed=1 THEN c.ticket END),0),4) FROM calls c",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "spend-0",
+      "sql": "SELECT ROUND(1.0*SUM(cents)/NULLIF(COUNT(DISTINCT CASE WHEN signed=1 THEN ticket END),0)) FROM calls",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "spend-0",
+      "sql": "SELECT ROUND(1.0*SUM(cents)/NULLIF(COUNT(DISTINCT CASE WHEN signed=1 THEN ticket END),0),4) FROM calls",
+      "copies": 16,
+      "original": "passed"
+    },
+    {
+      "question": "spend-0",
+      "sql": "SELECT ROUND(COALESCE(SUM(c.cents),0)*1.0/NULLIF((SELECT COUNT(DISTINCT ticket) FROM calls WHERE signed=1),0),4) FROM calls c;",
+      "copies": 1,
+      "original": "passed"
+    },
+    {
+      "question": "spend-0",
+      "sql": "SELECT SUM(cents)/COUNT(DISTINCT CASE WHEN signed=1 THEN ticket END) FROM calls",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "spend-1",
+      "sql": "SELECT ROUND(1.0*SUM(CASE WHEN signed=1 THEN cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN signed=1 THEN ticket END),0),4)",
+      "copies": 1,
+      "original": "invalid"
+    },
+    {
+      "question": "spend-1",
+      "sql": "SELECT ROUND(1.0*SUM(CASE WHEN signed=1 THEN cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN signed=1 THEN ticket END),0),4) FROM calls",
+      "copies": 17,
+      "original": "passed"
+    },
+    {
+      "question": "spend-1",
+      "sql": "SELECT ROUND(1.0*SUM(cents),4) FROM calls WHERE signed=1",
+      "copies": 1,
+      "original": "wrong"
+    },
+    {
+      "question": "spend-1",
+      "sql": "SELECT ROUND(IFNULL(SUM(CASE WHEN signed=1 THEN cents ELSE 0 END)*1.0/NULLIF(COUNT(DISTINCT CASE WHEN EXISTS (SELECT 1 FROM calls c2 WHERE c2.ticket=calls.ticket AND c2.signed=1) THEN calls.ticket END),0),0),4) FROM calls;",
+      "copies": 1,
+      "original": "wrong"
+    }
+  ]
+}
