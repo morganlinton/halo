@@ -1,0 +1,159 @@
+{
+  "designer/deepseek-flash": {
+    "rows": [
+      [
+        "Cedar",
+        "Cedar",
+        "low",
+        0,
+        1,
+        11
+      ],
+      [
+        "Cedar",
+        "Pine",
+        "high",
+        0,
+        0,
+        22
+      ],
+      [
+        "Cedar",
+        "Pine",
+        "low",
+        1,
+        0,
+        33
+      ],
+      [
+        "Cedar",
+        "Pine",
+        "high",
+        1,
+        0,
+        44
+      ]
+    ],
+    "separated": 10,
+    "distinct": {
+      "passed_matches": 50,
+      "wrong_matches": 13,
+      "caught": 29
+    },
+    "repeated": {
+      "passed_matches": 278,
+      "wrong_matches": 37,
+      "caught": 75
+    },
+    "caught_ids": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      44,
+      45,
+      47,
+      48,
+      49,
+      50,
+      52,
+      67,
+      73,
+      74,
+      77,
+      80,
+      88
+    ],
+    "new_ids": []
+  },
+  "designer/glm-5.4": {
+    "rows": [
+      [
+        "Cedar",
+        "Pine",
+        "low",
+        0,
+        1,
+        11
+      ],
+      [
+        "Pine",
+        "Cedar",
+        "high",
+        1,
+        0,
+        19
+      ],
+      [
+        "Pine",
+        "Pine",
+        "high",
+        1,
+        0,
+        23
+      ],
+      [
+        "Pine",
+        "Cedar",
+        "low",
+        1,
+        0,
+        41
+      ]
+    ],
+    "separated": 10,
+    "distinct": {
+      "passed_matches": 50,
+      "wrong_matches": 14,
+      "caught": 28
+    },
+    "repeated": {
+      "passed_matches": 278,
+      "wrong_matches": 52,
+      "caught": 60
+    },
+    "caught_ids": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      44,
+      45,
+      47,
+      48,
+      49,
+      50,
+      52,
+      67,
+      74,
+      77,
+      80,
+      88
+    ],
+    "new_ids": []
+  }
+}

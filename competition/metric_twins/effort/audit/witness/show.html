@@ -4,9 +4,9 @@
 <main><small>MORGAN LINTON / HALO COMPETITION</small><h1>Four calls to catch a bad query</h1>
 <p>Can one tiny log reveal a dashboard mistake? Glimmer already wrote the SQL. Change the records under it and see where the answer breaks.</p>
 <div class="scroll"><table><thead><tr><th>Log designer</th><th>Known errors exposed</th><th>Previously passing queries disproved</th></tr></thead><tbody id="summary"></tbody></table></div>
-<p id="scope"></p><label>Choose a log <select id="log"></select></label>
+<p id="lesson"></p><p id="scope"></p><label>Choose a log <select id="log"></select></label>
 <section><small>THE WHOLE LOG</small><p>Ticket A has the labels bug and urgent. Ticket B has the label feature. A 1 means yes. Tests and review can disagree.</p>
-<div class="scroll"><table><thead><tr><th>Ticket</th><th>Try</th><th>Asked</th><th>Served</th><th>Effort</th><th>Pass</th><th>Signed</th><th>Cents</th></tr></thead><tbody id="rows"></tbody></table></div><p id="score"></p></section>
+<div class="scroll"><table><thead><tr><th>Ticket</th><th>Try</th><th>Asked</th><th>Served</th><th>Effort</th><th>Pass</th><th>Signed</th><th>Cents</th></tr></thead><tbody id="rows"></tbody></table></div><p id="switch"></p><p id="score"></p></section>
 <label>Inspect a mistake <select id="query"></select></label>
 <section id="detail"><small id="kind"></small><h2 id="question"></h2><p id="answer"></p><b>Glimmer’s SQL</b><pre id="sql"></pre><b>Verified reference</b><pre id="gold"></pre></section>
 <p>Each row of the comparison tests one log at a time. Random and search show the mean and range across 32 runs. Search tries 64 candidates and chooses the first that separates the most question pairs. The designers never see the predictions. The fixed four-call structure already exposes some mistakes. All records are synthetic.</p></main>
@@ -16,15 +16,21 @@ const el=id=>document.getElementById(id);
 function row(id,values){const r=el(id).insertRow();for(const v of values)r.insertCell().textContent=v}
 const fmt=x=>x.mean.toFixed(1)+' ('+x.min+'–'+x.max+')';
 for(const [k,v] of Object.entries(d.controls))row('summary',[k,fmt(v.caught),fmt(v.new)]);
-const keys=Object.keys(d.designs).sort((a,b)=>Number(b.startsWith('designer/'))-Number(a.startsWith('designer/')));
-for(const k of keys){const v=d.designs[k];el('log').add(new Option(k,k));if(k.startsWith('designer/'))row('summary',[k,v.caught_ids.length,v.new_ids.length])}
+if(d.followup)el('lesson').textContent='Try DeepSeek, then GLM. Watch the same ticket-counting query go from wrong to apparently right. Both Nebius logs separate all ten pairs. Together they catch 29 mistakes. After inspecting the misses, we designed the targeted follow-up. It adds '+d.followup.additional.length+' catches after DeepSeek, reaching '+d.followup.combined+' of 42. Choose empty groups for the last two. Every call passes and nobody approves a ticket. Failed-call spending is zero. Cost per approval is undefined (null). The three logs reproduce all 42 known mistakes. We designed both follow-ups after seeing errors.';
+function rank(k){return k.startsWith('designer/')?2:['targeted follow-up','empty groups'].includes(k)?1:0}
+const keys=Object.keys(d.designs).sort((a,b)=>rank(b)-rank(a));
+for(const k of keys){const v=d.designs[k];el('log').add(new Option(k.replace('designer/','Nebius · '),k));if(k.startsWith('designer/'))row('summary',[k.replace('designer/','Nebius · '),v.caught_ids.length,v.new_ids.length])}
 el('scope').textContent='We counted each question and SQL combination once. The original logs exposed '+d.distinct.wrong+' runnable mistakes. Another '+d.distinct.passed+' combinations passed. We excluded '+d.distinct.invalid+' that failed to run. A new execution failure earns no catch.';
 function inspect(){const v=d.designs[el('log').value],i=el('query').value;el('detail').hidden=i==='';if(!i)return;const c=d.catalog[i],q=v.questions[c.question];
 el('kind').textContent=c.original==='passed'?'PASSED ALL FOUR ORIGINAL LOGS':'KNOWN MISTAKE';
-el('question').textContent=q.question;el('answer').textContent='Returned '+JSON.stringify(v.actual[i])+' · Expected '+JSON.stringify([[q.expected]]);
+el('question').textContent=q.question;el('answer').textContent='Returned '+(v.actual[i].length===0?'no rows':JSON.stringify(v.actual[i].length===1&&v.actual[i][0].length===1?v.actual[i][0][0]:v.actual[i]))+' · Expected '+JSON.stringify(q.expected);
 el('sql').textContent=c.sql;el('gold').textContent=q.sql}
 function draw(){const v=d.designs[el('log').value];el('rows').replaceChildren();v.rows.forEach(r=>row('rows',r));
+if(d.followup){
+const expected=v.questions['routing-0'].expected;
+el('switch').textContent='How many calls requested Cedar? The saved query counts distinct tickets and returns '+v.ticket_count+'. Counting calls gives '+expected+'. '+(expected===v.ticket_count?'The mistake slips through here.':'This log catches the mistake.');
+}
 el('score').textContent='Separates '+v.separated+'/10 pairs. Exposes '+v.caught_ids.length+' known mistakes and '+v.new_ids.length+' previously passing queries.';
-el('query').replaceChildren();for(const i of [...v.new_ids,...v.caught_ids])el('query').add(new Option(d.catalog[i].question+' · query '+i,i));inspect()}
+el('query').replaceChildren();for(const i of [...v.new_ids,...v.caught_ids].sort((a,b)=>Number([73,15,100].includes(b))-Number([73,15,100].includes(a))))el('query').add(new Option(d.catalog[i].question+' · query '+i,i));inspect()}
 el('log').onchange=draw;el('query').onchange=inspect;draw();
 </script></html>
