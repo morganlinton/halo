@@ -82,7 +82,7 @@ All columns below use the original questions. Worked rows add the examples. The 
 
 ## Interpretation
 
-The prespecified routing comparison went against training. Given the same two worked examples, original Glimmer solved nine pairs and the selected ordinary adapter solved five. Original Glimmer made one invalid query and zero runnable errors. On the original grouped quiz, the worked prompt and twin seed 41 solved 23 pairs. That result also held across the additional simulated logs. Only one twin seed ran the original worked prompt. Keep the preselected ordinary adapter.
+The prespecified routing comparison went against training. Given the same two worked examples, original Glimmer solved nine pairs and the selected ordinary adapter solved five. Original Glimmer made one invalid query and zero runnable errors. On the original grouped quiz, the worked prompt and twin seed 41 solved 23 pairs. That result also held across the additional simulated logs. The first job used one twin seed on the original worked prompt. The [follow-up](../COMPARISON.md) completes all seeds and adds shuffled controls. Keep the preselected ordinary adapter.
 
 The [distinctions check](distinctions.json) is retrospective. It lists pairs where both queries ran and returned equivalent rows on all four routing logs even though the two reference answers differ somewhere. Under both prompts all six ordinary and twin adapters erased the distinction between bug tickets and calls on bug tickets. Five also erased the distinction between two signals on one call and two signals anywhere in the ticket history. A missing pair in this diagnostic can still contain errors. Original Glimmer had no such identical runnable pair.
 

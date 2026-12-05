@@ -16,4 +16,13 @@ python -m "$m.audit.stress" --extra "$d" > "$out/stress.json"
 diff "$d/stress.json" "$out/stress.json"
 python -m "$m.audit.distinctions" "$d" > "$out/distinctions.json"
 diff "$d/distinctions.json" "$out/distinctions.json"
-echo 'All five reports match the archives.'
+for name in control replicate; do
+    folder=control
+    if test "$name" = replicate; then folder=repeat; fi
+    python -m "$m.audit.$name" "$d/../$folder" > "$out/$folder.json"
+    diff "$d/../$folder/report.json" "$out/$folder.json"
+done
+python -m "$m.audit.explore" "$d" "$out/routing.html"
+python -m "$m.audit.consistency" > "$out/seed-intersections.json"
+diff "$d/../consistency.json" "$out/seed-intersections.json"
+echo 'All eight reports match the archives.'

@@ -21,8 +21,14 @@ def render(folder, output):
         for task in tasks:
             task["models"] = {}
         for mode in ("plain", "worked"):
-            for name in ["base", *json.loads((HELD / "weights.json").read_text())]:
-                predictions = answers(tasks, folder / f"{mode}-{name}.jsonl")
+            names = [
+                "base",
+                *json.loads((HELD / "weights.json").read_text()),
+                *(f"shuffled-{seed}" for seed in (41, 42, 43)),
+            ]
+            for name in names:
+                source = folder.parent / "control" if name.startswith("shuffled-") else folder
+                predictions = answers(tasks, source / f"{mode}-{name}.jsonl")
                 for task in tasks:
                     sql = predictions[task["id"]]
                     actual = execute([root / db for db in task["fixtures"]], unwrap(sql))

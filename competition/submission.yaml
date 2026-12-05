@@ -726,6 +726,78 @@ result:
     - {"label": "Exploratory simulated winner sets exact /1536, base vs repeat-fresh", "baseline": 915, "value": 1293}
     - {"label": "Exploratory simulated winner sets disjoint /1536, base vs repeat-fresh", "baseline": 167, "value": 74}
     - {"label": "Simulated pairs /24, base vs repeat-fresh", "baseline": 3, "value": 14}
+    - {"label": "Extended original, pairs, original vs shuffled-41", "baseline": 4, "value": 15}
+    - {"label": "Extended original, singles, original vs shuffled-41", "baseline": 19, "value": 39}
+    - {"label": "Extended original, runnable, original vs shuffled-41", "baseline": 43, "value": 48}
+    - {"label": "Extended original, wrong, original vs shuffled-41", "baseline": 24, "value": 9}
+    - {"label": "Extended original, pairs, original vs shuffled-42", "baseline": 4, "value": 16}
+    - {"label": "Extended original, singles, original vs shuffled-42", "baseline": 19, "value": 40}
+    - {"label": "Extended original, runnable, original vs shuffled-42", "baseline": 43, "value": 48}
+    - {"label": "Extended original, wrong, original vs shuffled-42", "baseline": 24, "value": 8}
+    - {"label": "Extended original, pairs, original vs shuffled-43", "baseline": 4, "value": 20}
+    - {"label": "Extended original, singles, original vs shuffled-43", "baseline": 19, "value": 44}
+    - {"label": "Extended original, runnable, original vs shuffled-43", "baseline": 43, "value": 48}
+    - {"label": "Extended original, wrong, original vs shuffled-43", "baseline": 24, "value": 4}
+    - {"label": "Extended original-worked, pairs, original vs shuffled-41", "baseline": 9, "value": 18}
+    - {"label": "Extended original-worked, singles, original vs shuffled-41", "baseline": 24, "value": 40}
+    - {"label": "Extended original-worked, runnable, original vs shuffled-41", "baseline": 48, "value": 48}
+    - {"label": "Extended original-worked, wrong, original vs shuffled-41", "baseline": 24, "value": 8}
+    - {"label": "Extended original-worked, pairs, original vs shuffled-42", "baseline": 9, "value": 20}
+    - {"label": "Extended original-worked, singles, original vs shuffled-42", "baseline": 24, "value": 44}
+    - {"label": "Extended original-worked, runnable, original vs shuffled-42", "baseline": 48, "value": 48}
+    - {"label": "Extended original-worked, wrong, original vs shuffled-42", "baseline": 24, "value": 4}
+    - {"label": "Extended original-worked, pairs, original vs shuffled-43", "baseline": 9, "value": 24}
+    - {"label": "Extended original-worked, singles, original vs shuffled-43", "baseline": 24, "value": 48}
+    - {"label": "Extended original-worked, runnable, original vs shuffled-43", "baseline": 48, "value": 48}
+    - {"label": "Extended original-worked, wrong, original vs shuffled-43", "baseline": 24, "value": 0}
+    - {"label": "Extended original-worked, pairs, original vs vanilla-42", "baseline": 9, "value": 24}
+    - {"label": "Extended original-worked, singles, original vs vanilla-42", "baseline": 24, "value": 48}
+    - {"label": "Extended original-worked, runnable, original vs vanilla-42", "baseline": 48, "value": 48}
+    - {"label": "Extended original-worked, wrong, original vs vanilla-42", "baseline": 24, "value": 0}
+    - {"label": "Extended original-worked, pairs, original vs paired-42", "baseline": 9, "value": 22}
+    - {"label": "Extended original-worked, singles, original vs paired-42", "baseline": 24, "value": 46}
+    - {"label": "Extended original-worked, runnable, original vs paired-42", "baseline": 48, "value": 48}
+    - {"label": "Extended original-worked, wrong, original vs paired-42", "baseline": 24, "value": 2}
+    - {"label": "Extended original-worked, pairs, original vs vanilla-43", "baseline": 9, "value": 16}
+    - {"label": "Extended original-worked, singles, original vs vanilla-43", "baseline": 24, "value": 36}
+    - {"label": "Extended original-worked, runnable, original vs vanilla-43", "baseline": 48, "value": 48}
+    - {"label": "Extended original-worked, wrong, original vs vanilla-43", "baseline": 24, "value": 12}
+    - {"label": "Extended original-worked, pairs, original vs paired-43", "baseline": 9, "value": 22}
+    - {"label": "Extended original-worked, singles, original vs paired-43", "baseline": 24, "value": 46}
+    - {"label": "Extended original-worked, runnable, original vs paired-43", "baseline": 48, "value": 48}
+    - {"label": "Extended original-worked, wrong, original vs paired-43", "baseline": 24, "value": 2}
+    - {"label": "Extended plain, pairs, original vs shuffled-41", "baseline": 2, "value": 6}
+    - {"label": "Extended plain, singles, original vs shuffled-41", "baseline": 10, "value": 14}
+    - {"label": "Extended plain, runnable, original vs shuffled-41", "baseline": 17, "value": 20}
+    - {"label": "Extended plain, wrong, original vs shuffled-41", "baseline": 7, "value": 6}
+    - {"label": "Extended plain, pairs, original vs shuffled-42", "baseline": 2, "value": 4}
+    - {"label": "Extended plain, singles, original vs shuffled-42", "baseline": 10, "value": 13}
+    - {"label": "Extended plain, runnable, original vs shuffled-42", "baseline": 17, "value": 20}
+    - {"label": "Extended plain, wrong, original vs shuffled-42", "baseline": 7, "value": 7}
+    - {"label": "Extended plain, pairs, original vs shuffled-43", "baseline": 2, "value": 6}
+    - {"label": "Extended plain, singles, original vs shuffled-43", "baseline": 10, "value": 15}
+    - {"label": "Extended plain, runnable, original vs shuffled-43", "baseline": 17, "value": 20}
+    - {"label": "Extended plain, wrong, original vs shuffled-43", "baseline": 7, "value": 5}
+    - {"label": "Extended worked, pairs, original vs shuffled-41", "baseline": 9, "value": 5}
+    - {"label": "Extended worked, singles, original vs shuffled-41", "baseline": 19, "value": 13}
+    - {"label": "Extended worked, runnable, original vs shuffled-41", "baseline": 19, "value": 20}
+    - {"label": "Extended worked, wrong, original vs shuffled-41", "baseline": 0, "value": 7}
+    - {"label": "Extended worked, pairs, original vs shuffled-42", "baseline": 9, "value": 5}
+    - {"label": "Extended worked, singles, original vs shuffled-42", "baseline": 19, "value": 14}
+    - {"label": "Extended worked, runnable, original vs shuffled-42", "baseline": 19, "value": 20}
+    - {"label": "Extended worked, wrong, original vs shuffled-42", "baseline": 0, "value": 6}
+    - {"label": "Extended worked, pairs, original vs shuffled-43", "baseline": 9, "value": 9}
+    - {"label": "Extended worked, singles, original vs shuffled-43", "baseline": 19, "value": 19}
+    - {"label": "Extended worked, runnable, original vs shuffled-43", "baseline": 19, "value": 20}
+    - {"label": "Extended worked, wrong, original vs shuffled-43", "baseline": 0, "value": 1}
+    - {"label": "Exploratory original, same pairs solved across all seeds, vanilla vs twins", "baseline": 14, "value": 16}
+    - {"label": "Exploratory original, same pairs solved across all seeds, shuffled vs twins", "baseline": 15, "value": 16}
+    - {"label": "Exploratory original-worked, same pairs solved across all seeds, vanilla vs twins", "baseline": 9, "value": 21}
+    - {"label": "Exploratory original-worked, same pairs solved across all seeds, shuffled vs twins", "baseline": 18, "value": 21}
+    - {"label": "Exploratory plain, same pairs solved across all seeds, vanilla vs twins", "baseline": 4, "value": 2}
+    - {"label": "Exploratory plain, same pairs solved across all seeds, shuffled vs twins", "baseline": 3, "value": 2}
+    - {"label": "Exploratory worked, same pairs solved across all seeds, vanilla vs twins", "baseline": 5, "value": 6}
+    - {"label": "Exploratory worked, same pairs solved across all seeds, shuffled vs twins", "baseline": 5, "value": 6}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)

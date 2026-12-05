@@ -30,3 +30,7 @@ bash competition/metric_twins/effort/score_selected.sh /tmp/mt-score /tmp/select
 ```
 
 The command verifies the two adapter hashes and scores original and trained Glimmer. See the audit directory for the separate transfer test and worked prompts.
+
+## Transfer limits
+
+A separate AI-authored routing quiz asks for single numbers. With two worked examples, original Glimmer solved 9 of 10 pairs and this adapter solved 5. The adapter sometimes counts distinct tickets when the user asks for calls. Test against a prompted baseline on the intended schema before relying on these queries. A fresh retraining run matched the original held-out score of 14 of 24 with six different SQL strings.

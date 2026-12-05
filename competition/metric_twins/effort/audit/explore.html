@@ -10,7 +10,7 @@ summary{cursor:pointer;padding:8px 0}pre{font-size:14px;white-space:pre-wrap;ove
 </style><main><small>MORGAN LINTON / HALO COMPETITION</small>
 <h1>What did the routing log actually say?</h1>
 <p>Try 20 newly written questions on four synthetic logs. Change the wording, the log, or the examples in the prompt. Every answer comes from an archived Glimmer query. No live model runs here.</p>
-<p><b>Try the failure that every trained model shared.</b> Ticket A has a bug label. It can generate several calls. Switch between counting tickets and counting calls, then reveal the verified answer.</p>
+<p><b>Try the failure that all six ordinary and twin models shared.</b> Ticket A has a bug label. It can generate several calls. Switch between counting tickets and counting calls, then reveal the verified answer.</p>
 <button id="example">Show the bug-label example</button>
 <div class="flex"><label>Question pair<select id="pair"></select></label><label>Log<select id="log"></select></label><label>Prompt<select id="mode"></select></label><label>Halo adapter<select id="arm"></select></label></div>
 <section><small id="side"></small><h2 id="question"></h2><button id="swap">Ask the twin question</button><details><summary>Read the full model input</summary><pre id="prompt"></pre></details></section>
@@ -18,7 +18,7 @@ summary{cursor:pointer;padding:8px 0}pre{font-size:14px;white-space:pre-wrap;ove
 <button id="reveal" aria-controls="truth" aria-expanded="false">Reveal the answer</button><section id="truth" hidden aria-live="polite"></section>
 <h2>Count it yourself</h2><p>Position counts attempts within a ticket. Green means tests passed. Signed means a reviewer approved the change. The two signals can occur separately. Each call has its own cost in cents.</p>
 <div class="scroll" id="calls"></div><h2>Ticket labels</h2><div id="labels"></div>
-<h2>Every pair on all four logs</h2><p>Each cell requires both questions to work on every log. The selected adapter column follows the menu above. Each model receives the same prompt within a comparison.</p><div class="scroll" id="scores"></div>
+<h2>Every pair on all four logs</h2><p>Each cell requires both questions to work on every log. The adapter column follows the menu above. Shuffled training groups unrelated questions from the same project. Each model receives the same prompt within a comparison.</p><div class="scroll" id="scores"></div>
 <p>This AI-authored quiz tests transfer to a different schema and single-number answers. Its author had seen results from the original experiment. It contains no independent human questions.</p></main>
 <script>
 const data=/*DATA*/;
@@ -30,7 +30,7 @@ const pairs=data.tasks.filter((_,i)=>i%2===0);
 pairs.forEach((t,i)=>add('pair',i,t.pair));
 ['Easy agreement','Rerouting','Reversals','No approvals'].forEach((t,i)=>add('log',i,t));
 add('mode','plain','Plain');add('mode','worked','Worked examples');
-for(let a of ['vanilla','paired'])for(let i of [41,42,43])add('arm',a+'-'+i,(a==='paired'?'Twins ':'Ordinary ')+i);
+for(let a of ['vanilla','paired','shuffled'])for(let i of [41,42,43])add('arm',a+'-'+i,(a==='paired'?'Twins ':a==='shuffled'?'Shuffled ':'Ordinary ')+i);
 let side=0,reveal=false;
 function value(r){return r.error||((r.rows.length===1&&r.columns===1)?(r.rows[0][0]??'NULL'):JSON.stringify(r.rows))}
 function ok(t,m,i){let r=t.models[m].actual[i];return !r.error&&r.columns===1&&r.rows.length===1&&r.rows[0][0]===t.answers[i]}

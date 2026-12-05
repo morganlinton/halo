@@ -6,7 +6,7 @@ Use the three saved [shuffled controls](../decisions/PLAN.md). They saw two ques
 
 Compare each control with the corresponding twin seed on the original plain quiz and both routing prompts. Also report original worked results, where only seed 41 has a matched twin. Keep all four blocks separate. Report pairs, singles, runnable queries and runnable errors. No selection, tuning or additional training. A consistent advantage would require positive pair differences at every matched seed on both quizzes. Mixed outcomes leave a general matching benefit unresolved.
 
-The predictor, fixed seed, batch boundaries and generation cap match the routing job. Each block contains a multiple of four prompts. IDs stay outside the chat text. Run the CPU replay with the archived directory as the only argument to `python -m competition.metric_twins.effort.audit.control`. Generating again requires a fresh output directory and `--adapters` pointing to all three original controls.
+The predictor, fixed seed, batch boundaries and generation cap match the routing job. Each block contains a multiple of four prompts. IDs stay outside the chat text. Run the CPU replay with `competition/metric_twins/effort/audit/control` as the only argument to `python -m competition.metric_twins.effort.audit.control`. Generating again requires a fresh output directory and `--adapters` pointing to all three original controls.
 
 ## Complete the worked comparison
 
