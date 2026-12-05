@@ -41,6 +41,12 @@ WORDS = set("case when then else end and or not between abs min max round true f
 
 def compile_query(schema, text):
     """Expand one projection. SQLite checks syntax in the isolated executor."""
+    mode, expr = projection(schema, text)
+    return schema.aggregate(mode, expr)
+
+
+def projection(schema, text):
+    """Validate and map the expression to the two joined row aliases."""
     if len(text) > 4096 or any(x in text for x in ("--", "/*", "*/")):
         raise ValueError("Unsupported projection")
     match = re.fullmatch(
@@ -68,4 +74,4 @@ def compile_query(schema, text):
         out.append(fields.get(token, token))
     if depth:
         raise ValueError("Unclosed parenthesis")
-    return schema.aggregate(mode.lower(), "".join(out))
+    return mode.lower(), "".join(out)
