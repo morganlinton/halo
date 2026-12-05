@@ -1,0 +1,30 @@
+# Is a second attempt worth the tokens?
+
+A team considering one retry needs two numbers per agent. How often does a second attempt rescue a task, and how many additional tokens does it consume on average? Both averages include tasks that skip the retry. Dividing the extra tokens by the extra success probability gives the break-even token budget per additional solved task when the probability is positive.
+
+## Frozen protocol
+
+We simulate policies on recorded attempts. For each task take two distinct attempts in random order. The second attempt cannot see the first. This estimates a replay under exchangeable attempts. A real agent that reads failure feedback may behave differently. There is no causal claim or recommendation to purchase a product.
+
+Training uses 192 original workflow examples, 96 aggregation examples and 144 synthetic policy questions. Two Halo SFT targets express the same SQL calculation. Nested computes a task mean inside a subquery. Staged names ordered draws and tasks in separate common table expressions. They share example order, updates, inputs, seed, model revision and inference budget. Their lengths and syntax differ, so a difference cannot isolate the effect of naming. Report both token counts. Both use the original Halo Glimmer LoRA recipe. Each inference prompt suggests a self-join and specifies sampling, equal task weight and output shape. Greedy decoding allows 256 tokens for everyone.
+
+The primary score is complete pairs out of 24 across three new vocabularies and 19 synthetic histories per layout. Both answers must work everywhere. The first twelve pairs rephrase practiced quantities. The remaining twelve combine thresholds, costs or verification in new ways. Report each separately. Held-out wording shares mathematical structure with practice. Python simulates policies independently of both SQL targets. Numerical tolerance is absolute or relative 1e-8. Test Staged against Nested at seeds 41, 42 and 43. Require wins at two or more seeds and a positive mean difference for a directional signal. Show all results against prompted base, the original selected adapter and the three earlier seed-41 aggregation adapters. Check the original development quiz, the preceding aggregation quiz and 32 previously inspected ARC-Easy questions for regressions. No replacement selection or tuning on these scores.
+
+## Historical replay
+
+Use the [pinned METR snapshot](../../decisions/CONTEXT.md). Exclude humans, unversioned tasks and rows without positive integral token counts. Pool scaffolds by alias. Require at least 30 shared versioned tasks with at least two eligible trials per agent. Deterministic hashes choose 60 alias pairs, eight shared tasks per pair and up to four trials per task. The small samples keep execution inside the SQLite limits. This diagnostic reuses a known historical source across domains. It does not estimate production rates.
+
+Run the first eight queries from the observations layout on all 60 histories. The model only receives the schema and question. Report numerical accuracy, ranking errors and unusable outputs. For a separate decision check, precommit to an illustrative budget of 250,000 tokens per extra solve. Retry only if that budget times the predicted rescue probability exceeds predicted extra tokens. Ties stop. Reject absent, nonfinite or out-of-range values. Report coverage and wrong decisions out of the usable subset. Regret is the absolute reference surplus on a wrong decision, zero on a correct one, in token equivalents per incoming task. The 120 decisions reuse two queries per model and overlapping records. They are not independent evaluations. The interactive budget slider is exploratory.
+
+## Reproduction
+
+Use the same private volume as the contracts study with the selected adapter and the three seed-41 weights. For reruns use a fresh volume with those inputs. Set CELL_VOLUME accordingly. Generate ARC prompts from the pinned AI2 ARC validation revision with the existing science_questions helper. No ARC text is committed. The worker verifies a canonical prompt digest. Each Modal command incurs GPU charges.
+
+```bash
+export PYTHONPATH="$PWD" CELL_SOURCE=/tmp/retry.tar.gz ARC_PROMPTS=/tmp/arc.jsonl
+python -c 'import os,pathlib; from competition.metric_twins.release.evaluate import science_questions; from competition.metric_twins.generate import dump_rows; dump_rows(pathlib.Path(os.environ["ARC_PROMPTS"]),science_questions()[0])'
+git archive --format=tar.gz HEAD competition/metric_twins examples/sft/muse_glimmer halo jinja-templates/muse-glimmer scripts pyproject.toml > "$CELL_SOURCE"
+for seed in 41 42 43; do
+  modal run --detach competition/metric_twins/effort/audit/retry_lab/modal_run.py::compare --seed "$seed"
+done
+```

@@ -54,17 +54,16 @@ def build(root):
         dump_rows(root / (arm + ".jsonl"), rows)
 
 
-def prepare(root):
+def encode(root, arms):
     from transformers import AutoTokenizer  # noqa: PLC0415
 
     from ....muse.predict import MODEL, REVISION, TEMPLATE  # noqa: PLC0415
     from ....muse.prepare import DEFAULT  # noqa: PLC0415
 
-    build(root)
     tok = AutoTokenizer.from_pretrained(MODEL, revision=REVISION)
     tok.chat_template = TEMPLATE.read_text()
     stats = {}
-    for arm in ARMS:
+    for arm in arms:
         rows = read(root / (arm + ".jsonl"))
         lengths = []
         for row in rows:
@@ -80,6 +79,14 @@ def prepare(root):
             "longest": max(lengths),
             "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(),
         }
+    if max(s["longest"] for s in stats.values()) > 1024:
+        raise ValueError(stats)
+    return stats
+
+
+def prepare(root):
+    build(root)
+    stats = encode(root, ARMS)
     if (
         max(s["longest"] for s in stats.values()) > 1024
         or abs(stats["contract"]["tokens"] / stats["neutral"]["tokens"] - 1) > 0.02
