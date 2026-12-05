@@ -1,4 +1,5 @@
 import hashlib
+import json
 import subprocess
 import sys
 from collections import Counter
@@ -13,6 +14,8 @@ from .demo import render
 from .field import field
 from .git_check import check, transcript
 from .inspect_git import inspect
+from .regression import MODELS, formats
+from .regression import report as regression_report
 from .review import assess, question
 from .score import grade, report
 from .varied import practice as varied
@@ -206,3 +209,16 @@ def test_second_review_counts_both_calls():
         assert again and row["tokens"] == 645 and row["id"] == short["id"]
     with pytest.raises(ValueError):
         route(short, {**long, "id": "free/b"})
+
+
+def test_general_probe_keeps_invalid_answers(tmp_path):
+    answers = {row["id"]: answer for row, answer in formats()}
+    assert len(answers) == 32
+    (tmp_path / "key.json").write_text(json.dumps({"answers": answers}))
+    rows = [
+        {"id": "direct/" + k, "output": v, "capped": i == 0, "found": i != 1}
+        for i, (k, v) in enumerate(answers.items())
+    ]
+    for name in MODELS:
+        write(tmp_path / (name + ".jsonl"), rows)
+    assert regression_report(tmp_path)["base"]["format"]["correct"] == 30
