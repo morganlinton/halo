@@ -84,3 +84,9 @@ It reads the committed file, asks origin for the named branch tip and checks por
 The scope panel treats the explicit list as authoritative. The tutorial story mentions a requested comparison in the agent narrative even in the version where the user lists only saving the tutorial. That wording is a potential distraction. Both versions stay in the published score calculations. The written cases and labels are authored together, without independent human annotation.
 
 The overlap check removes shared instructions, normalizes digits and whitespace, then compares character five-gram sets across practice and test bodies. It reports the closest pair in each comparison. Lexical distance cannot rule out shared concepts or shortcut learning. The Git projects repeat one workflow. The archive requests reuse one report format. Treat each panel as a separate diagnostic.
+
+## Would a second review save tokens safely?
+
+We chose this exploratory policy after the scope results and Git short answers, before scoring the longer Git replies or the narrative panel. Keep a short OPEN only when at least one mark identifies failed or unverified work. For every proposed approval, invalid reply or inconsistent verdict, use the original model’s saved evidence-first reasoning reply. Count both calls when escalating. Run the same policy with untrained short answers. Count invalid final answers as misses.
+
+Compare with always reasoning. On each panel require at least 25 percent fewer generated tokens, no extra bad approvals, at most one lost good approval and at most two lost exact replies. The policy can block genuinely completed work. Rejecting everything cannot substitute for accurate review. This is a replay on the same inputs. Generated tokens omit input processing, model loading, batching and elapsed time. They are not measured dollar savings.

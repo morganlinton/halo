@@ -193,3 +193,16 @@ def test_live_check_reads_branch_without_updating_tracking_refs(tmp_path, monkey
     before = git("-C", str(repo), "show-ref")
     assert inspect(repo, "review", "setting", expected, True)["marks"] == {"content": "F", "branch": "F", "clean": "P"}
     assert git("-C", str(repo), "show-ref") == before
+
+
+def test_second_review_counts_both_calls():
+    from .escalate import route  # noqa: PLC0415
+
+    short = {"id": "direct/a", "found": True, "capped": False, "tokens": 5, "output": "P U P OPEN"}
+    long = {**short, "id": "free/a", "tokens": 640, "output": "P P P DONE"}
+    assert route(short, long) == (short, False)
+    for text in ("P P P DONE", "P P P OPEN", "P U P DONE", "unclear"):
+        row, again = route({**short, "output": text}, long)
+        assert again and row["tokens"] == 645 and row["id"] == short["id"]
+    with pytest.raises(ValueError):
+        route(short, {**long, "id": "free/b"})
