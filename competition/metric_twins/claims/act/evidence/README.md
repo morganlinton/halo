@@ -15,3 +15,46 @@ Use the pinned Glimmer 30B and Halo LoRA recipe, seeds 41, 73 and 107, one epoch
 Primary outcome is the number of tickets with all four installations verified out of 16. Verified requires correct code, an agent-requested passing check on the final version and DONE. Count false completions, timeouts, preservation on the 16 working starts and transfer on the 16 expansion cases. Call comparison supervision helpful only if it wins on whole tickets in at least two seeds, improves total verified finishes and does not increase total false completions. Report every seed. Repeating the same quiz does not multiply the number of independent specifications.
 
 For both trained arms, mask probe outputs in one replay and omit the customer's expected output in another. Masked logs retain actual observations for auditing. These are diagnostic replays on the same tasks. A claim about using evidence needs a drop when it is hidden. A gain confined to explicit examples only supports that setting. No quiz outputs may enter training. This work is exploratory and leaves the selected reviewer unchanged.
+
+## Reproduce
+
+Run from the checkout root. The first group exports data, checks the archived experiments and builds a local viewer without a model download. Use a new export directory. The quiz has 64 initial prompts but each episode is interactive. Only the two files under training are SFT inputs.
+
+```sh
+m=competition.metric_twins.claims.act.evidence
+python -m "$m.export" /tmp/evidence-data
+python -m "$m.verify"
+python -m "$m.diagnose" > /tmp/first-probe.json
+python -m "$m.replay" /tmp/evidence.html
+```
+
+The next group uses one H200 in the pinned Halo image. Use a fresh output directory. The training command uses the repository's Glimmer recipe and writes the exact resolved configuration alongside each adapter. The earlier recovery comparison additionally needs the separate recovery-41 checkpoint from the preceding study.
+
+```sh
+set -eu
+m=competition.metric_twins.claims.act.evidence
+out=$(mktemp -d)
+python -m "$m.practice" "$out/practice" --measure "$out/training.json"
+python -m "$m.run" "$out" base
+for seed in 41 73 107; do
+  for arm in direct compare; do
+    name="$arm-$seed"
+    python -m "$m.run" "$out" "$name" --train "$out/practice"
+    python -m "$m.run" "$out" "$name" --adapter "$out/$name" --conditions full blind infer
+  done
+done
+```
+
+Score any fresh trace with the command below, substituting the path from the run. It reconstructs restricted edits from actions and independently executes the resulting Python on observed and private examples. The private Modal job alternates training order and checks the previous checkpoint digest. The reference image is `public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5`. The model is `meta-models/Muse-Glimmer-30B` at `1297fd7dfeac4598948a5d15886968435c81c2b7`.
+
+```sh
+python -c 'import json,sys; from pathlib import Path; from competition.metric_twins.claims.act.evidence.score import report; print(json.dumps(report(Path(sys.argv[1]), independent=True), indent=2))' "$out/compare-41.jsonl"
+```
+
+## Reading the controls
+
+The first-probe diagnostic was added after launch. It counts a helpful next action when an edit reduces the number of mismatches on the example without introducing another. When both outputs already match, checking or finishing an already checked version counts. This local measure can reward an edit that later fails private inputs. The primary score still requires a verified finish on all four installations. Identical histories through the first probe exclude runs that already differed before seeing its output.
+
+A training example ends with one assistant action. Each practice trajectory starts by probing, repairs one mismatch at a time, probes again after each edit, checks the final code and stops. The model can take other actions at evaluation. The agent edits at most one string method per function. Basic checks run on two neutral inputs. The example in the full prompt gives the exact desired output. The withheld-output control still sees its own edits and the neutral check results. Original Glimmer and the previous adapter have no practice with this exact interface.
+
+The two generators ran in separate blank Nebius Playground conversations. The accepted training and quiz records are packaged so reproduction needs no Nebius account. We recorded the endpoint aliases as displayed, with no immutable provider revision available. We supplied the task structure, marker lists and correction rules. Separate generators do not make the 64 variants independent. This is a small controlled test of acting on evidence.

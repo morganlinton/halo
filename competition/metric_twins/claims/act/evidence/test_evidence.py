@@ -74,3 +74,19 @@ def test_check_can_pass_when_both_tools_are_wrong():
     assert s.checked and not s.solved()
     s.omit_expected = True
     assert "Each tool must return" not in str(s.messages())
+
+
+def test_correct_diagnosis_can_be_followed_by_false_completion(tmp_path):
+    from .diagnose import diagnose  # noqa: PLC0415
+
+    def choose(batch):
+        for s in batch:
+            yield ("-- PROBE" if not s.history else s.bits() + " DONE"), 1
+
+    path = tmp_path / "stops.jsonl"
+    rollout(path, choose, states=sessions())
+    result = diagnose(path)["totals"]
+    assert result["identified_mismatch"] == 48
+    assert result["identified_mismatch_acted_correctly"] == 0
+    assert result["right_next_action_on_all_four"] == 0
+    assert report(path)["totals"]["false_done"] == 48

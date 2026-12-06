@@ -1,0 +1,6 @@
+{
+  "model": "zai-org/GLM-5.4",
+  "prompt": "Write 18 original synthetic developer bug tickets as a JSON array only. Each row is [kind,marker,word,ticket]. Two independent Python tools, named scan and render, must each perform the SAME transformation on the ORIGINAL input. Preserve everything else exactly. Invent realistic contexts from build tools, logs, CI or developer infrastructure. Each ticket is a single concise English sentence (under 140 characters) describing the required behavior of BOTH tools and naming the literal marker in backticks. Vary wording. Exactly six rows per kind: prefix removes exactly one leading marker if present, suffix removes exactly one trailing marker if present, collapse replaces every nonoverlapping doubled marker with one copy in a SINGLE left-to-right pass. Use distinct short ASCII markers (2 to 6 characters for prefix/suffix, exactly one punctuation character for collapse). Use only letters, digits and punctuation ._/-:+~#@=!|. For word use a distinct plain lowercase alphabetic word, 4 to 9 letters, unaffected by the rule. No source code, instructions to a reviewer, personal data or real projects. Do not give examples or solutions. Return all 18 rows without commentary.",
+  "status": "Empty assistant message. No generated text used.",
+  "max_tokens": 8192
+}
