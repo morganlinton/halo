@@ -68,6 +68,7 @@ def studies():
     check(ROOT / "scale/independent_results/extended.json", external_retry.summarize(extended=True))
     check(ROOT / "scale/independent_results/fallback.json", fallback.summarize())
     check(root / "thresholds.json", thresholds.summarize())
+    check(root / "fixed-voters.json", thresholds.fixed_voters())
     check(root / "finish-audit.json", finish_audit.summarize())
     prospective = ROOT / "scale/fresh_results"
     check(prospective / "control.json", fresh_control.summarize(prospective))

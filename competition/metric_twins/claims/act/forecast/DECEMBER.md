@@ -1,5 +1,7 @@
 # Can Glimmer tell when its repair works?
 
+**Frozen review candidate `metric-twins-review-1`.** The [last section](#which-extra-reviewer-is-available) adds a retrospective sensitivity check. The current manifest has 11,777 checked points. Earlier totals below describe the snapshots tested at the time.
+
 ## One-pass comparison by training seed
 
 | One pass | Ordinary pairs | Prediction pairs | Ordinary wrong | Prediction wrong |
@@ -296,7 +298,7 @@ The last two columns sum to wrong after. A withheld claim counts in neither colu
 
 ### Offline reconciliation
 
-Run `python -m competition.metric_twins.claims.act.forecast.private_audit` from the full entry checkout. The audit compares all 11,723 manifest points with saved results. These comprise 3,848 earlier study points, 3,910 forecast points and 3,965 repair points. The repair count includes 54 additional threshold measurements. Earlier studies retain their own denominators, prompts and controls. The identifier comparisons without the study prefix refer to the earlier adapters. The three Linux SQLite points use their separate version-specific archive.
+Run `python -m competition.metric_twins.claims.act.forecast.private_audit` from the full entry checkout. Before the fixed-voter check, the audit compared 11,723 manifest points with saved results. These comprised 3,848 earlier study points, 3,910 forecast points and 3,965 repair points. That repair count included 54 threshold measurements. Earlier studies retain their own denominators, prompts and controls. The identifier comparisons without the study prefix refer to the earlier adapters. The three Linux SQLite points use their separate version-specific archive.
 
 The previous manifest mistakenly reported the Hugging Face opening balance as spending. Subtracting the $0.42 balance from $95.50 gives $95.08 spent. The provider table and total already used the correct amount. This audit used the recorded December 6 snapshot. It makes no claim about subsequent account activity.
 
@@ -321,3 +323,22 @@ The next local pass added the residual breakdown and the Space replay. The suite
 The headline follows the selected seed through four retrospective policies. The cross-seed transition table above checks how many wrong finishes the retry introduced. Neither analysis changes the selected checkpoint or any recorded score.
 
 A fresh private clone plus the separate archived weights rebuilt the three Hub folders byte for byte. The weights digest and 728 tensor headers checked out. The local Hub reader parsed the Apache 2.0 cards, and the dataset loader opened 4,212 training rows, 48 validation pairs and 179 test pairs. Chrome expanded all three examples and the attribution panel in the local static article. Proposed public links remain unverified. No new inference, retraining or provider spending occurred.
+
+### Which extra reviewer is available?
+
+The headline middle rule consults both other prediction adapters and accepts agreement from either. What happens if only one specified adapter is available? We replayed every ordered writer and voter combination on the same 1,432 installations. Guided original Glimmer and the scripted retry stayed fixed. Only the extra vote changed. The check uses saved actions, so it measures no serving cost or latency.
+
+| Writer | Only extra voter | Verified | Wrong | Unresolved | Whole pairs |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 503 | 547 | 991 | 1 | 440 | 46 |
+| 503 | 593 | 878 | 0 | 554 | 39 |
+| 547 | 503 | 528 | 0 | 904 | 35 |
+| 547 | 593 | 1062 | 0 | 370 | 107 |
+| 593 | 503 | 514 | 0 | 918 | 33 |
+| 593 | 547 | 1180 | 1 | 251 | 113 |
+
+For selected writer 503, changing the sole extra voter from 547 to 593 traded 113 verified finishes for one fewer wrong finish. The accepted sets differ. In particular, 593 accepted 13 correct finishes that 547 withheld. Their intersection contains 865 correct finishes and no wrong ones. The remaining error under the either-vote rule came through 547. These are exploratory results on previously examined requests. We did not select a new voter or claim a new held-out score.
+
+Run `python -m competition.metric_twins.claims.act.forecast.scale.thresholds --fixed-voters` to rebuild [all six rows](scale/results/fixed-voters.json). For each writer, the two separate verified counts must sum to the either-vote count plus the unanimous count. The same identity holds for wrong claims. Whole pairs need all eight finishes, so the identity need not hold for pairs. The 54 new measurements compare each policy with guided retry. The candidate totals are 3,848 earlier points, 3,910 forecast points and 4,019 repair points. This pass spent $0.
+
+A clean checkout with the candidate changes passed 327 tests and 11 subtests. Saved-action replay passed. After the final wording and audit edits, all nine focused release and audit tests passed. The audit matched 11,777 measurements. These checks did not repeat training.

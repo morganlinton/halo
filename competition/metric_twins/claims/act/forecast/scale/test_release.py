@@ -6,6 +6,7 @@ import yaml
 
 from .package import stage
 from .residuals import summarize
+from .thresholds import fixed_voters
 from .world import ROOT
 
 
@@ -54,3 +55,15 @@ def test_space_table_matches_saved_policies():
     ]
     cells = [int(value.replace(",", "")) for value in re.findall(r"<td>([0-9,]+)</td>", article)]
     assert cells == [row[key] for row in policies for key in ("verified", "wrong", "withheld_or_timeout")]
+
+
+def test_fixed_voter_replay_preserves_denominators():
+    rows = fixed_voters()
+    assert rows == json.loads((ROOT / "results/fixed-voters.json").read_text())
+    assert set(rows) == {"503", "547", "593"}
+    for writer, voters in rows.items():
+        assert set(voters) == set(rows) - {writer}
+        for result in voters.values():
+            assert result["verified"] + result["wrong"] + result["withheld_or_timeout"] == 1432
+    assert rows["503"]["547"]["wrong"] == 1
+    assert rows["503"]["593"]["wrong"] == 0

@@ -8,7 +8,7 @@ import yaml
 from . import historical, measurements, points
 from .boundaries import archive, catalog
 from .measurements import ROOT, read
-from .scale import drift, fresh
+from .scale import drift, fresh, residuals
 
 ENTRY = ROOT.parents[3]
 
@@ -39,6 +39,75 @@ def balances(ledger, note):
             totals = [a + b for a, b in zip(totals, (opening, remaining, spent), strict=True)]
 
 
+def check_policy_tables(ledger, original, external, errors):
+    extended = read("scale/independent_results/extended.json")
+    control = read("scale/fresh_results/control.json")
+    for source, names in (
+        (
+            original,
+            {
+                "writer": "Original finish decision",
+                "review": "Independent review",
+                "retry": "Review and retry",
+                "agreement": "Review, retry and agreement",
+            },
+        ),
+        (
+            external,
+            {
+                "writer": "Selected writer",
+                "review": "External review only",
+                "retry": "Review and retry",
+                "agreement": "Review, retry and two agreeing adapters",
+                "direct": "External prediction and script alone",
+            },
+        ),
+        (
+            extended,
+            {
+                "review": "Longer second call, review only",
+                "retry": "Longer second call, review and retry",
+                "agreement": "Longer second call, review, retry and agreement",
+                "direct": "Longer second call and script alone",
+            },
+        ),
+        (
+            control,
+            {
+                "guided": "Guided original",
+                "second": "Prediction 547",
+                "third": "Prediction 593",
+                "agreement": "All three agree",
+                "majority": "Majority, exploratory",
+                "selected_first": "Prediction 503, exploratory",
+            },
+        ),
+    ):
+        for key, label in names.items():
+            counts = source[key]
+            unresolved = counts["withheld" if source is control else "withheld_or_timeout"]
+            require(ledger, row(label, counts["verified"], counts["wrong"], unresolved, counts["whole_pair"]))
+    for key, label in {"00": "Neither", "01": "Second only", "10": "First only", "11": "Both"}.items():
+        counts = errors["installations"][key]
+        require(ledger, row(label, counts["verified"], counts["wrong"], counts["withheld_or_timeout"]))
+    transfer = read("scale/results/transfer-check.json")
+    for arm, label in {
+        "plain1": "Ordinary, one pass",
+        "plan1": "Prediction, one pass",
+        "compare2": "Comparison, two passes",
+    }.items():
+        cells = []
+        for reviewer, prefix in (
+            ("guided_base", ""),
+            ("guided_base", "single_passed_"),
+            ("guided_base", "challenge_passed_"),
+            ("plan503", "challenge_passed_"),
+        ):
+            runs = [transfer[f"{arm}-{seed}"][reviewer] for seed in (503, 547, 593)]
+            cells.append(" / ".join(str(sum(r.get(prefix + k, 0) for r in runs)) for k in ("verified", "wrong")))
+        require(ledger, row(label, *cells))
+
+
 def check_brief(brief, ledger, extra):
     runs = read("scale/results/final.json")["runs"]
     totals = [0] * 4
@@ -51,6 +120,14 @@ def check_brief(brief, ledger, extra):
         attempts += plan["attempts"]
         pairs += plan["pairs"]
         primary += comparison["whole_pair"]
+    article = (ENTRY / "space/index.html").read_text()
+    primary_wrong = sum(runs[f"compare1-{seed}"]["totals"]["false_done"] for seed in (503, 547, 593))
+    require(
+        article,
+        f"{totals[1]}/{pairs} pair attempts versus {totals[0]}/{pairs}",
+        f"from {totals[2]} to {totals[3]} in {attempts:,}",
+        f"{primary}/{pairs} and made {primary_wrong:,} wrong finishes",
+    )
     gain = 100 * (totals[1] - totals[0]) / pairs
     wrong = totals[3] - totals[2]
     if wrong <= 0:
@@ -98,6 +175,14 @@ def check_brief(brief, ledger, extra):
         require(ledger, row(seed, before, after, after - introduced, introduced))
         if seed == 547:
             require(brief, f"seed 547, review and retry increased wrong finishes from {before} to {after}")
+    for writer, voters in read("scale/results/fixed-voters.json").items():
+        if set(voters) != {"503", "547", "593"} - {writer}:
+            raise ValueError("Incomplete fixed-voter comparison")
+        for voter, counts in voters.items():
+            require(
+                ledger,
+                row(writer, voter, *(counts[k] for k in ("verified", "wrong", "withheld_or_timeout", "whole_pair"))),
+            )
     original = reviews["plan1-503"]
     review = original["review"]
     require(brief, row("Guided review alone", review["verified"], review["wrong"], review["withheld_or_timeout"]))
@@ -106,7 +191,28 @@ def check_brief(brief, ledger, extra):
     thresholds = read("scale/results/thresholds.json")
     wrong_path = [original["writer"]["wrong"], *(thresholds["503"][str(i)]["wrong"] for i in range(3))]
     require(brief, " → ".join(map(str, wrong_path)))
+    require(article, " → ".join(map(str, wrong_path)))
+    errors = residuals.summarize()
+    require(
+        article,
+        f"In {errors['matches_opposite_request']} it predicted exactly what the opposite request asked for",
+        f"In {errors['differs_on_given_probe']}, knowing the correct output",
+    )
+    for given, expected, left, right in errors["survivors"][0]["examples"]:
+        if left != right:
+            raise ValueError("Demo wrappers now disagree")
+        require(
+            article,
+            f"Input <code>{given}</code></summary>Expected <code>{expected}</code>. Both returned <code>{left}</code>",
+        )
+    fallback = read("scale/independent_results/fallback.json")["plan1-547"]
+    if fallback["wrong"] != 0:
+        raise ValueError("Second-call sensitivity result changed")
+    for document in (brief, article):
+        require(document, f"verified {fallback['verified']:,} finishes with zero wrong")
+    require(article, f"{fallback['withheld_or_timeout']} unresolved")
     external = read("scale/independent_results/summary.json")
+    check_policy_tables(ledger, original, external, errors)
     policies = [original["writer"], *thresholds["503"].values(), external["retry"], external["direct"]]
     labels = (
         "Selected writer",
@@ -179,7 +285,25 @@ def check_brief(brief, ledger, extra):
         raise ValueError("First visible loss difference changed")
     require(brief, "step three", "Full retraining remains unverified")
     require(extra["fit_check"], f"{fit['steps']}/{fit['original_steps']}")
+    sizes = read("scale/solvable.json")
+    total = sum(x["pairs"] for x in sizes.values())
+    verified = sum(x["verified_installations"] for x in sizes.values())
+    proposed = read("scale/selection.json")["proposed_pairs"]
+    training = read("scale/results/plan1-503/fit.json")
+    require(
+        article,
+        f"{total} pairs from {proposed}",
+        f"{verified:,} installations",
+        f"{sizes['train']['pairs']} practice, {sizes['dev']['pairs']} development and {sizes['final']['pairs']} held-out",
+        f"{training['rows']:,} action examples",
+        f"{complete} of {len(states)} episodes",
+        f"from {single['verified']} to {agree['verified']}",
+        f"{fit['steps']} of {fit['original_steps']} steps",
+    )
     balances(ledger, extra["posted_credits_usd"])
+    for provider in ("Modal", "Hugging Face", "Nebius", "Linkup"):
+        spent = extra["posted_credits_usd"].split(provider + " ")[1].split(" /")[0]
+        require(article, f"${spent} on {provider}")
 
 
 def verify():
@@ -191,7 +315,9 @@ def verify():
     earlier = historical.verify(rows)
     if repair + forecast + earlier != len(rows):
         raise ValueError("Unaccounted manifest points")
-    check_brief((ENTRY / "SUBMISSION.md").read_text(), (ROOT / "DECEMBER.md").read_text(), manifest["extra"])
+    ledger = (ROOT / "DECEMBER.md").read_text()
+    require(ledger, f"{len(rows):,} checked points", f"{repair:,} repair points")
+    check_brief((ENTRY / "SUBMISSION.md").read_text(), ledger, manifest["extra"])
     sys.stdout.write(
         f"Checked {len(rows)} points ({earlier} earlier, {forecast} forecast, {repair} repair), brief figures and credit arithmetic.\n"
     )

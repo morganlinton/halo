@@ -32,7 +32,11 @@ def retry_points(label, policies):
 
 
 def points():
-    for seed, rows in read("scale/results/thresholds.json").items():
+    thresholds = read("scale/results/thresholds.json")
+    for seed, voters in read("scale/results/fixed-voters.json").items():
+        for voter, counts in voters.items():
+            yield from compare(f"fixed voter {voter} writer {seed} vs guided retry", thresholds[seed]["0"], counts)
+    for seed, rows in thresholds.items():
         for votes in ("1", "2"):
             yield from compare(f"review threshold seed {seed} minimum {votes} vs guided retry", rows["0"], rows[votes])
     for seed, audit in read("scale/results/finish-audit.json").items():

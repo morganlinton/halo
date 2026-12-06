@@ -18,7 +18,7 @@ A wrong finish means the agent said “done” on a broken repair. We used Halo 
 | DeepSeek review and retry | 984 | 0 | 448 |
 | DeepSeek and script alone | 1212 | 0 | 220 |
 
-Retrying fixed 357 wrong repairs but broke 3 correct ones. Extra votes filter claims without editing code. Requiring either vote was exploratory. Requiring both withheld the last wrong finish and 139 more correct ones. Unresolved includes timeouts and withheld claims. DeepSeek with scripted repair alone performed best.
+Retrying fixed 357 wrong repairs but broke 3 correct ones. Extra votes filter claims without editing code. The exploratory rule checks both extra adapters and accepts agreement from either. Requiring both withheld the last wrong finish and 139 more correct ones. Unresolved includes timeouts and withheld claims. DeepSeek used one prediction per request in this table. A separate exploratory second-call policy with Glimmer approval verified 1,336 finishes with zero wrong.
 
 **Why agreement can fail.** All 39 wrong retries followed wrong reviewer predictions. Both helpers needed repair in 38. In 20 the reviewer predicted exactly the opposite request. In the [replayed example](space/index.html), two reviewers agreed to reverse a substitution.
 
