@@ -8110,6 +8110,45 @@ result:
     - {"label": "Repair study CI renamed ordinary-401 vs original verified", "baseline": 0, "value": 11}
     - {"label": "Repair study CI renamed ordinary-401 vs original whole_pair", "baseline": 0, "value": 0}
     - {"label": "Repair study CI renamed ordinary-401 vs original witness", "baseline": 0, "value": 0}
+    - {"label": "Repair study primary final 503 comparison vs ordinary attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study primary final 503 comparison vs ordinary both_requests", "baseline": 665, "value": 237}
+    - {"label": "Repair study primary final 503 comparison vs ordinary confirmed", "baseline": 0, "value": 193}
+    - {"label": "Repair study primary final 503 comparison vs ordinary exact_plan", "baseline": 0, "value": 224}
+    - {"label": "Repair study primary final 503 comparison vs ordinary false_done", "baseline": 26, "value": 715}
+    - {"label": "Repair study primary final 503 comparison vs ordinary invalid", "baseline": 4, "value": 8}
+    - {"label": "Repair study primary final 503 comparison vs ordinary pairs", "baseline": 179, "value": 179}
+    - {"label": "Repair study primary final 503 comparison vs ordinary preserved", "baseline": 358, "value": 357}
+    - {"label": "Repair study primary final 503 comparison vs ordinary same_helpers", "baseline": 165, "value": 19}
+    - {"label": "Repair study primary final 503 comparison vs ordinary targeted", "baseline": 1367, "value": 494}
+    - {"label": "Repair study primary final 503 comparison vs ordinary timeout", "baseline": 39, "value": 223}
+    - {"label": "Repair study primary final 503 comparison vs ordinary verified", "baseline": 1367, "value": 494}
+    - {"label": "Repair study primary final 503 comparison vs ordinary whole_pair", "baseline": 148, "value": 14}
+    - {"label": "Repair study primary final 547 comparison vs ordinary attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study primary final 547 comparison vs ordinary both_requests", "baseline": 524, "value": 216}
+    - {"label": "Repair study primary final 547 comparison vs ordinary confirmed", "baseline": 0, "value": 536}
+    - {"label": "Repair study primary final 547 comparison vs ordinary exact_plan", "baseline": 0, "value": 560}
+    - {"label": "Repair study primary final 547 comparison vs ordinary false_done", "baseline": 119, "value": 634}
+    - {"label": "Repair study primary final 547 comparison vs ordinary invalid", "baseline": 50, "value": 56}
+    - {"label": "Repair study primary final 547 comparison vs ordinary pairs", "baseline": 179, "value": 179}
+    - {"label": "Repair study primary final 547 comparison vs ordinary preserved", "baseline": 358, "value": 241}
+    - {"label": "Repair study primary final 547 comparison vs ordinary same_helpers", "baseline": 95, "value": 30}
+    - {"label": "Repair study primary final 547 comparison vs ordinary targeted", "baseline": 1184, "value": 637}
+    - {"label": "Repair study primary final 547 comparison vs ordinary timeout", "baseline": 129, "value": 118}
+    - {"label": "Repair study primary final 547 comparison vs ordinary verified", "baseline": 1184, "value": 680}
+    - {"label": "Repair study primary final 547 comparison vs ordinary whole_pair", "baseline": 88, "value": 28}
+    - {"label": "Repair study primary final 593 comparison vs ordinary attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study primary final 593 comparison vs ordinary both_requests", "baseline": 462, "value": 462}
+    - {"label": "Repair study primary final 593 comparison vs ordinary confirmed", "baseline": 0, "value": 1054}
+    - {"label": "Repair study primary final 593 comparison vs ordinary exact_plan", "baseline": 0, "value": 1060}
+    - {"label": "Repair study primary final 593 comparison vs ordinary false_done", "baseline": 60, "value": 226}
+    - {"label": "Repair study primary final 593 comparison vs ordinary invalid", "baseline": 1176, "value": 6}
+    - {"label": "Repair study primary final 593 comparison vs ordinary pairs", "baseline": 179, "value": 179}
+    - {"label": "Repair study primary final 593 comparison vs ordinary preserved", "baseline": 358, "value": 313}
+    - {"label": "Repair study primary final 593 comparison vs ordinary same_helpers", "baseline": 50, "value": 104}
+    - {"label": "Repair study primary final 593 comparison vs ordinary targeted", "baseline": 1116, "value": 1102}
+    - {"label": "Repair study primary final 593 comparison vs ordinary timeout", "baseline": 256, "value": 95}
+    - {"label": "Repair study primary final 593 comparison vs ordinary verified", "baseline": 1116, "value": 1111}
+    - {"label": "Repair study primary final 593 comparison vs ordinary whole_pair", "baseline": 35, "value": 102}
     - {"label": "Repair study one pass development compare1-503 vs original attempts", "baseline": 384, "value": 384}
     - {"label": "Repair study one pass development compare1-503 vs original both_requests", "baseline": 0, "value": 186}
     - {"label": "Repair study one pass development compare1-503 vs original confirmed", "baseline": 0, "value": 372}

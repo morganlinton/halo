@@ -1,0 +1,123 @@
+{
+  "primary": {
+    "false_change": 1370,
+    "family_gain": {
+      "7": -0.48484848484848486,
+      "8": -0.25,
+      "9": 0.25,
+      "10": -0.39880952380952384,
+      "11": -0.13725490196078433
+    },
+    "family_sign_flip_two_sided": 0.1875,
+    "interval": [
+      -0.2737430167597765,
+      -0.19925512104283055
+    ],
+    "net_pairs_by_seed": {
+      "503": -134,
+      "547": -60,
+      "593": 67
+    },
+    "omit_family_gain": {
+      "7": -0.20169851380042464,
+      "8": -0.23035230352303523,
+      "9": -0.32671081677704195,
+      "10": -0.16260162601626016,
+      "11": -0.24691358024691357
+    },
+    "paired_gain": -0.23649906890130354,
+    "passes_rule": false
+  },
+  "runs": {
+    "compare1-503": {
+      "attempts": 1432,
+      "both_requests": 237,
+      "confirmed": 193,
+      "exact_plan": 224,
+      "false_done": 715,
+      "invalid": 8,
+      "pairs": 179,
+      "preserved": 357,
+      "same_helpers": 19,
+      "targeted": 494,
+      "timeout": 223,
+      "verified": 494,
+      "whole_pair": 14
+    },
+    "compare1-547": {
+      "attempts": 1432,
+      "both_requests": 216,
+      "confirmed": 536,
+      "exact_plan": 560,
+      "false_done": 634,
+      "invalid": 56,
+      "pairs": 179,
+      "preserved": 241,
+      "same_helpers": 30,
+      "targeted": 637,
+      "timeout": 118,
+      "verified": 680,
+      "whole_pair": 28
+    },
+    "compare1-593": {
+      "attempts": 1432,
+      "both_requests": 462,
+      "confirmed": 1054,
+      "exact_plan": 1060,
+      "false_done": 226,
+      "invalid": 6,
+      "pairs": 179,
+      "preserved": 313,
+      "same_helpers": 104,
+      "targeted": 1102,
+      "timeout": 95,
+      "verified": 1111,
+      "whole_pair": 102
+    },
+    "plain1-503": {
+      "attempts": 1432,
+      "both_requests": 665,
+      "confirmed": 0,
+      "exact_plan": 0,
+      "false_done": 26,
+      "invalid": 4,
+      "pairs": 179,
+      "preserved": 358,
+      "same_helpers": 165,
+      "targeted": 1367,
+      "timeout": 39,
+      "verified": 1367,
+      "whole_pair": 148
+    },
+    "plain1-547": {
+      "attempts": 1432,
+      "both_requests": 524,
+      "confirmed": 0,
+      "exact_plan": 0,
+      "false_done": 119,
+      "invalid": 50,
+      "pairs": 179,
+      "preserved": 358,
+      "same_helpers": 95,
+      "targeted": 1184,
+      "timeout": 129,
+      "verified": 1184,
+      "whole_pair": 88
+    },
+    "plain1-593": {
+      "attempts": 1432,
+      "both_requests": 462,
+      "confirmed": 0,
+      "exact_plan": 0,
+      "false_done": 60,
+      "invalid": 1176,
+      "pairs": 179,
+      "preserved": 358,
+      "same_helpers": 50,
+      "targeted": 1116,
+      "timeout": 256,
+      "verified": 1116,
+      "whole_pair": 35
+    }
+  }
+}

@@ -32,3 +32,9 @@ The selected adapter missed two science answers that original Glimmer got right.
 A separate [outage study](recovery/README.md) tests retries and honest blocking. Its new quiz uses exact prefix and suffix behavior from PEP 616. Teacher verification exposed an error in the reference implementation for multi-character affixes. We fixed the slice length and verified all installations before model evaluation. Earlier string tickets use single-character affixes.
 
 At 07:21 Pacific on December 6, posted credits had fallen from $90.89 to $39.95 on Modal, $95.50 to $35.25 on Hugging Face and $99.80 to $49.00 on Nebius. Linkup showed $119.124 after starting at $120. These are account deltas. Billing can lag jobs and include retries.
+
+## Primary held-out result
+
+Explicit disagreement labels hurt on average. Ordinary solved 148, 88 and 35 of 179 whole pairs. Comparison solved 14, 28 and 102. The mean paired change was −23.65 percentage points. Resampling tickets within each family gave a 95% interval from −27.37 to −19.93 points. Each family omission still gave a negative mean. With only five families the two-sided family sign-flip probability was 0.1875. One training seed reversed the direction. Across 4,296 installations per arm, wrong finishes rose from 205 to 1,575. These observations share training runs, families and requests.
+
+The [one-character counterexample](scale/README.md#a-passing-test-with-a-one-character-counterexample) shows the failure mechanism. A prediction can omit part of the requirement. Checking the implementation against that prediction can then reinforce the mistake.

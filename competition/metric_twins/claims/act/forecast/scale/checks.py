@@ -13,12 +13,14 @@ from .world import ROOT
 def summarize(root, split):
     reviewers = {
         "guided_base": plans(root / "base" / f"guided{split}.jsonl.gz"),
+        "plan503": plans(root / "plan1-503" / f"{split}.jsonl.gz"),
         "compare503": plans(root / "compare1-503" / f"{split}.jsonl.gz"),
     }
     rows = {}
     for path in sorted(root.glob("*/*" + split + ".jsonl.gz")):
         condition = path.name.split(".")[0]
         result = replay(path, split)
+        reviewers["own"] = plans(path)
         rows[path.parent.name + "/" + condition] = {
             "autonomous": result["totals"],
             "trace": result["trace"],

@@ -25,6 +25,11 @@ def points():
         if name != "base":
             for condition, row in conditions.items():
                 yield from compare(f"CI {condition} {name} vs original", ci["base"][condition], row)
+    primary = read("scale/results/primary.json")["runs"]
+    for seed in (503, 547, 593):
+        yield from compare(
+            f"primary final {seed} comparison vs ordinary", primary[f"plain1-{seed}"], primary[f"compare1-{seed}"]
+        )
     interim = ROOT / "scale/results/one-pass.json"
     if interim.exists():
         runs = json.loads(interim.read_text())

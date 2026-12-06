@@ -4,7 +4,9 @@ Meta post-training (`ft-meta`) on `meta-models/Muse-Glimmer-30B`. Two Python wra
 
 We used Halo LoRA to teach Glimmer to write an executable prediction before it sees the wrappers’ outputs. It can probe, edit, check and stop. An independent checker searches for an input that disproves the repair. A whole pair requires correct finishes in both directions on every installation.
 
-On development, ordinary practice verified 376, 376 and 375 of 384 cases. Predicting first verified 384, 380 and 380. Adding explicit disagreement labels verified 372, 372 and 377. We chose the first prediction-only seed, 503, before reading held-out scores. The primary test compares disagreement labels with ordinary practice. Final scores are pending.
+**The primary comparison failed.** On 179 held-out pairs, ordinary training solved 148, 88 and 35 across three seeds. Adding prediction and explicit disagreement labels solved 14, 28 and 102. In a [replayable failure](metric_twins/claims/act/forecast/scale/README.md#a-passing-test-with-a-one-character-counterexample), both wrappers agree with a prediction that omits a requirement.
+
+We chose prediction alone, seed 503, from development before reading final scores. Its held-out comparison is pending.
 
 The selected adapter scored 30 of 32 on ARC-Easy against 32 for original Glimmer. Formatting rose from 26 to 32 of 32. The tasks share operation families and restrict Python expressions and actions. Prompt sensitivity and scripted controls matter when interpreting gains.
 

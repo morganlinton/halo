@@ -59,3 +59,15 @@ Before reading any final predictions, we selected one-pass plan, seed 503, for t
 Run `bash competition/metric_twins/claims/act/forecast/scale/compare.sh /tmp/repair-eval /tmp/selected` for full original and adapter inference. The adapter directory needs its recorded weights.sha256. The score counts every installation. A whole pair requires eight verified finishes. Report targeted edits and final observations separately because verified alone only requires correct final behavior, CHECK and DONE.
 
 Run the checks module with dev or final to replay available prompt variants and two additional policies. The scripted controller uses task-specific knowledge to translate a prediction into edits. The retrospective reviewer can withhold a claim but earns no repair credit. Its prediction comes from the first action, before any helper output. Report rejected correct claims alongside intercepted errors.
+
+## A passing test with a one-character counterexample
+
+Run `python -m competition.metric_twins.claims.act.forecast.scale.example` from the checkout. This replays a held-out failure from the explicit comparison arm at seed 503. The user asks for two changes. The prediction captures only the prefix rule. Both repaired wrappers match that prediction and pass CHECK. The independent checker finds the input `I`. Both wrappers return `I` when the request requires `4`.
+
+After seeing this failure we added the agent's own first prediction and the selected prediction adapter to the retrospective reviewer table. The table also reports the previously specified guided original and comparison reviewers. A missing prediction withholds approval. Filtering claims cannot recover unfinished work.
+
+## Other agents' claims
+
+Eight Nebius models each see the same development request and one probe of two installed helpers. They propose a prediction, two return expressions and a sign-off bit. The checker compares the composed functions with the requested behavior. A reviewer sees the request before the helper outputs and predicts independently. A disagreement with either final output flags a claim. We also test each author's own prediction. Report false alarms, missed errors and malformed answers. Each reviewer shares the same replies.
+
+Run the external module with an output directory, a local key file, installation 00 and direction 0 or 1. Repeat both directions with `--limit 16384` in a separate directory. The mixed condition uses the longer limit on 01 and 10, where one wrapper already works. We expanded that condition in blocks of 16 development pairs. Teacher samples can vary. The archived replies support exact replay via `python -m competition.metric_twins.claims.act.forecast.scale.external_report short`, substituting long or mixed for the other conditions. Truncated replies stay in the denominator.
