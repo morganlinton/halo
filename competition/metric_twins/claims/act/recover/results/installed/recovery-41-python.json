@@ -1,0 +1,55 @@
+{
+  "additional_inputs": 2160,
+  "additional_passes": 12,
+  "entry_point_input_checks": 434,
+  "errors": {
+    "backup-1-1": {
+      "count": 12,
+      "first": "A ~~~"
+    },
+    "cache-1-1": {
+      "count": 12,
+      "first": ".CACHE.cache.cache.cache"
+    },
+    "paths-0-1": {
+      "count": 32,
+      "first": "------"
+    },
+    "paths-1-1": {
+      "count": 32,
+      "first": "------"
+    },
+    "remote-0-1": {
+      "count": 12,
+      "first": "upstream/upstream/upstream/"
+    },
+    "remote-1-0": {
+      "count": 12,
+      "first": "upstream/upstream/upstream/"
+    },
+    "remote-1-1": {
+      "count": 12,
+      "first": "upstream/upstream/upstream/"
+    },
+    "spacing-0-1": {
+      "count": 32,
+      "first": "......"
+    },
+    "spacing-1-0": {
+      "count": 32,
+      "first": "......"
+    },
+    "spacing-1-1": {
+      "count": 32,
+      "first": "......"
+    },
+    "tag-0-1": {
+      "count": 12,
+      "first": "tag:tag:tag:"
+    },
+    "tag-1-1": {
+      "count": 12,
+      "first": "tag:tag:tag:"
+    }
+  }
+}

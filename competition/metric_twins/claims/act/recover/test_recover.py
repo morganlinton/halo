@@ -183,3 +183,16 @@ def test_feedback_pairs_require_visible_evidence(tmp_path):
     masked = tmp_path / "oracle-blind.jsonl"
     path.rename(masked)
     assert feedback.report(masked)["totals"]["pairs_after_try"] == 0
+
+
+def test_removing_probe_advice_keeps_tools_and_observations():
+    from .feedback import sessions as runtime  # noqa: PLC0415
+
+    s = next(iter(runtime().values()))
+    s.step("TRY 'patch'")
+    before = s.messages()[-1]["content"]
+    s.unprompted = True
+    after = s.messages()[-1]["content"]
+    for hint in ("use TRY with a repeated marker", "Test a discriminating input"):
+        assert hint in before and hint not in after
+    assert "TRY 'input'" in after and s.history[-1][1] in after and s.source() in after

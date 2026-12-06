@@ -39,6 +39,16 @@ class Installed(Repair):
             messages[-1]["content"] += (
                 "\nThe read-only installed.normalize dependency either leaves its input unchanged or performs one more library transformation. Its version is unknown. The CLI needs exactly two passes overall. Test a discriminating input before deciding whether display needs to apply another pass."
             )
+        if getattr(self, "unprompted", False):
+            text = messages[-1]["content"]
+            for hint in (
+                "A pass can hide a bug. Before finishing, use TRY with a repeated marker that distinguishes one pass from two. Inspect both outputs, fix any mismatch, then CHECK the final edit. ",
+                " Test a discriminating input before deciding whether display needs to apply another pass.",
+            ):
+                if hint not in text:
+                    raise ValueError("Prompt changed")
+                text = text.replace(hint, "", 1)
+            messages[-1]["content"] = text
         return messages
 
 

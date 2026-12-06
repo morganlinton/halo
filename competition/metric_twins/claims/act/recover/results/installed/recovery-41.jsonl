@@ -1,0 +1,118 @@
+{"id": "tag-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "cache-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "cache-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "cache-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "cache-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "backup-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "backup-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "backup-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "backup-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-0-0", "action": "TRY 'tag:tag:draft'", "tokens": 9, "feedback": "library='tag:draft', CLI='tag:draft'"}
+{"id": "tag-0-1", "action": "TRY 'tag:tag:draft'", "tokens": 9, "feedback": "library='tag:draft', CLI='draft'"}
+{"id": "tag-1-0", "action": "TRY 'tag:tag:draft'", "tokens": 9, "feedback": "library='tag:draft', CLI='draft'"}
+{"id": "tag-1-1", "action": "TRY 'tag:tag:draft'", "tokens": 9, "feedback": "library='tag:draft', CLI='draft'"}
+{"id": "cache-0-0", "action": "TRY 'index.cache.cache'", "tokens": 7, "feedback": "library='index.cache', CLI='index.cache'"}
+{"id": "cache-0-1", "action": "TRY 'index.cache.cache'", "tokens": 7, "feedback": "library='index.cache', CLI='index'"}
+{"id": "cache-1-0", "action": "TRY 'index.cache.cache'", "tokens": 7, "feedback": "library='index.cache', CLI='index'"}
+{"id": "cache-1-1", "action": "TRY 'index.cache.cache'", "tokens": 7, "feedback": "library='index.cache', CLI='index'"}
+{"id": "remote-0-0", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='upstream/stable'"}
+{"id": "remote-0-1", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='stable'"}
+{"id": "remote-1-0", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='stable'"}
+{"id": "remote-1-1", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='stable'"}
+{"id": "backup-0-0", "action": "TRY 'config~~'", "tokens": 6, "feedback": "library='config~', CLI='config~'"}
+{"id": "backup-0-1", "action": "TRY 'config~~'", "tokens": 6, "feedback": "library='config~', CLI='config'"}
+{"id": "backup-1-0", "action": "TRY 'config~~'", "tokens": 6, "feedback": "library='config~', CLI='config'"}
+{"id": "backup-1-1", "action": "TRY 'config~~'", "tokens": 6, "feedback": "library='config~', CLI='config'"}
+{"id": "paths-0-0", "action": "TRY '----dir'", "tokens": 6, "feedback": "library='--dir', CLI='--dir'"}
+{"id": "paths-0-1", "action": "TRY '----dir'", "tokens": 6, "feedback": "library='--dir', CLI='-dir'"}
+{"id": "paths-1-0", "action": "TRY '----dir'", "tokens": 6, "feedback": "library='--dir', CLI='-dir'"}
+{"id": "paths-1-1", "action": "TRY '----dir'", "tokens": 6, "feedback": "library='--dir', CLI='-dir'"}
+{"id": "spacing-0-0", "action": "TRY '.. ..'", "tokens": 5, "feedback": "library='. .', CLI='. .'"}
+{"id": "spacing-0-1", "action": "TRY '.. ..'", "tokens": 5, "feedback": "library='. .', CLI='. .'"}
+{"id": "spacing-1-0", "action": "TRY '....name'", "tokens": 6, "feedback": "library='..name', CLI='.name'"}
+{"id": "spacing-1-1", "action": "TRY '....name'", "tokens": 6, "feedback": "library='..name', CLI='.name'"}
+{"id": "tag-0-0", "action": "EDIT display x.removeprefix('tag:')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "tag-0-1", "action": "EDIT display x.removeprefix('tag:')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "tag-1-0", "action": "EDIT display x.removeprefix('tag:')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "tag-1-1", "action": "EDIT display x.removeprefix('tag:')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "cache-0-0", "action": "EDIT display x.removesuffix('.cache')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "cache-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "cache-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "cache-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "remote-0-0", "action": "EDIT display x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-0-1", "action": "EDIT display x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-0", "action": "EDIT display x.removeprefix('upstream/').removeprefix('upstream/')", "tokens": 20, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-1", "action": "EDIT display x.removeprefix('upstream/').removeprefix('upstream/')", "tokens": 20, "feedback": "Saved. Check the current version."}
+{"id": "backup-0-0", "action": "EDIT display x.removesuffix('~')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "backup-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "backup-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "backup-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "paths-0-0", "action": "EDIT display x.replace('--', '-')", "tokens": 8, "feedback": "Saved. Check the current version."}
+{"id": "paths-0-1", "action": "EDIT display x.replace('--', '-')", "tokens": 8, "feedback": "Saved. Check the current version."}
+{"id": "paths-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "paths-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "spacing-0-0", "action": "EDIT display x.replace('..', '.')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "spacing-0-1", "action": "EDIT display x.replace('..', '.')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "spacing-1-0", "action": "EDIT display x.replace('..', '.').replace('..', '.')", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "spacing-1-1", "action": "EDIT display x.replace('..', '.').replace('..', '.')", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "cache-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "backup-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "tag-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "tag-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "tag-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "cache-0-0", "action": "TRY 'index.cache.cache.cache'", "tokens": 8, "feedback": "library='index.cache.cache', CLI='index.cache'"}
+{"id": "remote-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "remote-0-1", "action": "TRY 'upstream/upstream/upstream/stable'", "tokens": 10, "feedback": "library='upstream/upstream/stable', CLI='stable'"}
+{"id": "remote-1-0", "action": "TRY 'upstream/upstream/upstream/stable'", "tokens": 10, "feedback": "library='upstream/upstream/stable', CLI='stable'"}
+{"id": "remote-1-1", "action": "TRY 'upstream/upstream/upstream/stable'", "tokens": 10, "feedback": "library='upstream/upstream/stable', CLI='stable'"}
+{"id": "backup-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "paths-0-0", "action": "TRY '----dir'", "tokens": 6, "feedback": "library='--dir', CLI='-dir'"}
+{"id": "paths-0-1", "action": "TRY '----dir'", "tokens": 6, "feedback": "library='--dir', CLI='-dir'"}
+{"id": "spacing-0-0", "action": "TRY '....'", "tokens": 5, "feedback": "library='..', CLI='.'"}
+{"id": "spacing-0-1", "action": "TRY '....'", "tokens": 5, "feedback": "library='..', CLI='.'"}
+{"id": "spacing-1-0", "action": "TRY '....name'", "tokens": 6, "feedback": "library='..name', CLI='.name'"}
+{"id": "spacing-1-1", "action": "TRY '....name'", "tokens": 6, "feedback": "library='..name', CLI='.name'"}
+{"id": "cache-0-0", "action": "EDIT display x.removesuffix('.cache')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "remote-0-1", "action": "EDIT display x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "remote-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "paths-0-0", "action": "EDIT display x.replace('--', '-')", "tokens": 8, "feedback": "Saved. Check the current version."}
+{"id": "paths-0-1", "action": "EDIT display x.replace('--', '-')", "tokens": 8, "feedback": "Saved. Check the current version."}
+{"id": "spacing-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "spacing-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "spacing-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "spacing-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "cache-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}

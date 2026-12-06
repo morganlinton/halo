@@ -68,3 +68,9 @@ For new runtime training in the pinned image, use an empty writable output direc
 python -m "$m.feedback_train" /tmp/runtime 41 73 107
 python -m "$m.install_run" /tmp/runtime /tmp/unused /tmp/study --feedback-seeds 3
 ```
+
+## Do the agents need a reminder?
+
+Before scoring the runtime quiz, we specified two exploratory replays using the frozen weights. First remove the explicit probe advice and the warning about a misleading pass. Keep the tool descriptions, last probe field, dependency contract, final CHECK requirement and every task fixed. Compare verified pairs after TRY, observed repairs and false claims against the same model with the hint. This measures sensitivity to those sentences. Second run the new adapters on the earlier installation quiz unchanged. That diagnostic starts with a correct library. We already saw the earlier models' scores on it. Neither replay adds independent tasks.
+
+Pass `--reuse /tmp/runtime` to the installation runner instead of the training seed count to run both checks. Use a fresh output directory. Verify archived scores with `python -m competition.metric_twins.claims.act.recover.robustness`.

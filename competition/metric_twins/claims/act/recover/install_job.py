@@ -26,7 +26,7 @@ app = modal.App("halo-installed-twins")
     serialized=True,
     include_source=False,
 )
-def run(tag: str, previous: str, study: str, extra: bool = False, feedback_seeds: int = 0):
+def run(tag: str, previous: str, study: str, extra: bool = False, feedback_seeds: int = 0, reuse: str = ""):
     if not all(s.isalnum() for s in (tag, previous, study)):
         raise ValueError("Use alphanumeric names")
     root = Path("/tmp/source")
@@ -36,6 +36,8 @@ def run(tag: str, previous: str, study: str, extra: bool = False, feedback_seeds
     volume_root = Path("/results")
     out = volume_root / tag
     out.mkdir()
+    if reuse and (not reuse.isalnum() or feedback_seeds):
+        raise ValueError("Invalid reuse request")
     if feedback_seeds:
         if feedback_seeds not in (1, 2, 3):
             raise ValueError("Use one to three seeds")
@@ -61,6 +63,7 @@ def run(tag: str, previous: str, study: str, extra: bool = False, feedback_seeds
             out,
             volume_root / previous,
             volume_root / study,
+            *(["--reuse", volume_root / reuse] if reuse else []),
             "--feedback-seeds",
             str(feedback_seeds),
             *(["--extra"] if extra else []),

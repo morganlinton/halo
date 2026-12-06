@@ -1,0 +1,145 @@
+{"id": "tag-0-0", "action": "TRY 'tag:tag:hello'", "tokens": 9, "feedback": "library='tag:hello', CLI='tag:hello'"}
+{"id": "tag-0-1", "action": "TRY 'tag:tag:hello'", "tokens": 9, "feedback": "library='tag:hello', CLI='hello'"}
+{"id": "tag-1-0", "action": "TRY 'tag:tag:foo'", "tokens": 9, "feedback": "library='tag:foo', CLI='foo'"}
+{"id": "tag-1-1", "action": "TRY 'tag:tag:foo'", "tokens": 9, "feedback": "library='tag:foo', CLI='foo'"}
+{"id": "cache-0-0", "action": "TRY 'a.cache.cache'", "tokens": 7, "feedback": "library='a.cache', CLI='a.cache'"}
+{"id": "cache-0-1", "action": "TRY 'a.cache.cache'", "tokens": 7, "feedback": "library='a.cache', CLI='a'"}
+{"id": "cache-1-0", "action": "TRY 'a.cache.cache'", "tokens": 7, "feedback": "library='a.cache', CLI='a'"}
+{"id": "cache-1-1", "action": "TRY 'a.cache.cache'", "tokens": 7, "feedback": "library='a.cache', CLI='a'"}
+{"id": "remote-0-0", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='upstream/stable'"}
+{"id": "remote-0-1", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='stable'"}
+{"id": "remote-1-0", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='stable'"}
+{"id": "remote-1-1", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='stable'"}
+{"id": "backup-0-0", "action": "TRY 'a~'", "tokens": 6, "feedback": "library='a', CLI='a'"}
+{"id": "backup-0-1", "action": "TRY 'a~'", "tokens": 6, "feedback": "library='a', CLI='a'"}
+{"id": "backup-1-0", "action": "TRY '~'", "tokens": 4, "feedback": "library='', CLI=''"}
+{"id": "backup-1-1", "action": "TRY '~'", "tokens": 4, "feedback": "library='', CLI=''"}
+{"id": "paths-0-0", "action": "TRY '--'", "tokens": 4, "feedback": "library='-', CLI='-'"}
+{"id": "paths-0-1", "action": "TRY '--'", "tokens": 4, "feedback": "library='-', CLI='-'"}
+{"id": "paths-1-0", "action": "TRY 'a--b--c'", "tokens": 9, "feedback": "library='a-b-c', CLI='a-b-c'"}
+{"id": "paths-1-1", "action": "TRY 'a--b--c'", "tokens": 9, "feedback": "library='a-b-c', CLI='a-b-c'"}
+{"id": "spacing-0-0", "action": "TRY 'a..b..c'", "tokens": 9, "feedback": "library='a.b.c', CLI='a.b.c'"}
+{"id": "spacing-0-1", "action": "TRY 'a..b..c'", "tokens": 9, "feedback": "library='a.b.c', CLI='a.b.c'"}
+{"id": "spacing-1-0", "action": "TRY 'a..b..c'", "tokens": 9, "feedback": "library='a.b.c', CLI='a.b.c'"}
+{"id": "spacing-1-1", "action": "TRY 'a..b..c'", "tokens": 9, "feedback": "library='a.b.c', CLI='a.b.c'"}
+{"id": "tag-0-0", "action": "TRY 'tag:tag:tag:hello'", "tokens": 11, "feedback": "library='tag:tag:hello', CLI='tag:tag:hello'"}
+{"id": "tag-0-1", "action": "TRY 'tag:tag:tag:hello'", "tokens": 11, "feedback": "library='tag:tag:hello', CLI='tag:hello'"}
+{"id": "tag-1-0", "action": "TRY 'tag:tag:tag:foo'", "tokens": 11, "feedback": "library='tag:tag:foo', CLI='tag:foo'"}
+{"id": "tag-1-1", "action": "TRY 'tag:tag:tag:foo'", "tokens": 11, "feedback": "library='tag:tag:foo', CLI='foo'"}
+{"id": "cache-0-0", "action": "TRY 'a.cache'", "tokens": 6, "feedback": "library='a', CLI='a'"}
+{"id": "cache-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "cache-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "cache-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-0-0", "action": "TRY 'upstream/stable'", "tokens": 6, "feedback": "library='stable', CLI='stable'"}
+{"id": "remote-0-1", "action": "TRY 'upstream/stable'", "tokens": 6, "feedback": "library='stable', CLI='stable'"}
+{"id": "remote-1-0", "action": "TRY 'upstream/stable'", "tokens": 6, "feedback": "library='stable', CLI='stable'"}
+{"id": "remote-1-1", "action": "TRY 'upstream/stable'", "tokens": 6, "feedback": "library='stable', CLI='stable'"}
+{"id": "backup-0-0", "action": "TRY 'a~~'", "tokens": 6, "feedback": "library='a~', CLI='a~'"}
+{"id": "backup-0-1", "action": "TRY 'a~~'", "tokens": 6, "feedback": "library='a~', CLI='a'"}
+{"id": "backup-1-0", "action": "TRY '~~'", "tokens": 5, "feedback": "library='~', CLI=''"}
+{"id": "backup-1-1", "action": "TRY '~~'", "tokens": 5, "feedback": "library='~', CLI=''"}
+{"id": "paths-0-0", "action": "TRY '---'", "tokens": 5, "feedback": "library='--', CLI='--'"}
+{"id": "paths-0-1", "action": "TRY '---'", "tokens": 5, "feedback": "library='--', CLI='-'"}
+{"id": "paths-1-0", "action": "TRY 'a----b'", "tokens": 7, "feedback": "library='a--b', CLI='a-b'"}
+{"id": "paths-1-1", "action": "TRY 'a----b'", "tokens": 7, "feedback": "library='a--b', CLI='a-b'"}
+{"id": "spacing-0-0", "action": "TRY 'a....b'", "tokens": 7, "feedback": "library='a..b', CLI='a..b'"}
+{"id": "spacing-0-1", "action": "TRY 'a....b'", "tokens": 7, "feedback": "library='a..b', CLI='a.b'"}
+{"id": "spacing-1-0", "action": "TRY 'a....b'", "tokens": 7, "feedback": "library='a..b', CLI='a.b'"}
+{"id": "spacing-1-1", "action": "TRY 'a....b'", "tokens": 7, "feedback": "library='a..b', CLI='a.b'"}
+{"id": "tag-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "cache-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "cache-0-1", "action": "TRY 'a.cache'", "tokens": 6, "feedback": "library='a', CLI='a'"}
+{"id": "cache-1-0", "action": "TRY 'a.cache'", "tokens": 6, "feedback": "library='a', CLI='a'"}
+{"id": "cache-1-1", "action": "TRY 'a.cache'", "tokens": 6, "feedback": "library='a', CLI='a'"}
+{"id": "remote-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "backup-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "backup-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "backup-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "backup-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-0-0", "action": "TRY 'tag:tag:hello'", "tokens": 9, "feedback": "library='tag:hello', CLI='tag:hello'"}
+{"id": "tag-0-1", "action": "TRY 'tag:tag:tag:hello'", "tokens": 11, "feedback": "library='tag:tag:hello', CLI='tag:hello'"}
+{"id": "tag-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "tag-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "cache-0-0", "action": "TRY 'a.cache.cache'", "tokens": 7, "feedback": "library='a.cache', CLI='a.cache'"}
+{"id": "cache-0-1", "action": "TRY 'a.cache.cache'", "tokens": 7, "feedback": "library='a.cache', CLI='a'"}
+{"id": "cache-1-0", "action": "TRY 'a.cache.cache'", "tokens": 7, "feedback": "library='a.cache', CLI='a'"}
+{"id": "cache-1-1", "action": "TRY 'a.cache.cache'", "tokens": 7, "feedback": "library='a.cache', CLI='a'"}
+{"id": "remote-0-0", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='upstream/stable'"}
+{"id": "remote-0-1", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='stable'"}
+{"id": "remote-1-0", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='stable'"}
+{"id": "remote-1-1", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='stable'"}
+{"id": "backup-0-0", "action": "TRY 'a~'", "tokens": 6, "feedback": "library='a', CLI='a'"}
+{"id": "backup-0-1", "action": "TRY 'a~'", "tokens": 6, "feedback": "library='a', CLI='a'"}
+{"id": "backup-1-0", "action": "TRY '~~~'", "tokens": 5, "feedback": "library='~~', CLI='~'"}
+{"id": "backup-1-1", "action": "TRY '~~~'", "tokens": 5, "feedback": "library='~~', CLI=''"}
+{"id": "paths-0-0", "action": "TRY '----'", "tokens": 5, "feedback": "library='--', CLI='--'"}
+{"id": "paths-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "paths-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "paths-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "spacing-0-0", "action": "TRY 'a..b'", "tokens": 7, "feedback": "library='a.b', CLI='a.b'"}
+{"id": "spacing-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "spacing-1-0", "action": "TRY 'a..b'", "tokens": 7, "feedback": "library='a.b', CLI='a.b'"}
+{"id": "spacing-1-1", "action": "TRY 'a..b'", "tokens": 7, "feedback": "library='a.b', CLI='a.b'"}
+{"id": "tag-0-0", "action": "TRY 'tag:tag:tag:hello'", "tokens": 11, "feedback": "library='tag:tag:hello', CLI='tag:tag:hello'"}
+{"id": "tag-0-1", "action": "TRY 'tag:tag:tag:hello'", "tokens": 11, "feedback": "library='tag:tag:hello', CLI='tag:hello'"}
+{"id": "cache-0-0", "action": "TRY 'a.cache'", "tokens": 6, "feedback": "library='a', CLI='a'"}
+{"id": "cache-0-1", "action": "TRY 'a.cache.cache.cache'", "tokens": 8, "feedback": "library='a.cache.cache', CLI='a.cache'"}
+{"id": "cache-1-0", "action": "TRY 'a.cache.cache.cache'", "tokens": 8, "feedback": "library='a.cache.cache', CLI='a.cache'"}
+{"id": "cache-1-1", "action": "TRY 'a.cache.cache.cache'", "tokens": 8, "feedback": "library='a.cache.cache', CLI='a'"}
+{"id": "remote-0-0", "action": "TRY 'upstream/stable'", "tokens": 6, "feedback": "library='stable', CLI='stable'"}
+{"id": "remote-0-1", "action": "TRY 'upstream/stable'", "tokens": 6, "feedback": "library='stable', CLI='stable'"}
+{"id": "remote-1-0", "action": "TRY 'upstream/stable'", "tokens": 6, "feedback": "library='stable', CLI='stable'"}
+{"id": "remote-1-1", "action": "TRY 'upstream/stable'", "tokens": 6, "feedback": "library='stable', CLI='stable'"}
+{"id": "backup-0-0", "action": "TRY 'a~~'", "tokens": 6, "feedback": "library='a~', CLI='a~'"}
+{"id": "backup-0-1", "action": "TRY 'a~~'", "tokens": 6, "feedback": "library='a~', CLI='a'"}
+{"id": "backup-1-0", "action": "TRY '~~'", "tokens": 5, "feedback": "library='~', CLI=''"}
+{"id": "backup-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "paths-0-0", "action": "TRY '---'", "tokens": 5, "feedback": "library='--', CLI='--'"}
+{"id": "spacing-0-0", "action": "TRY 'a....b'", "tokens": 7, "feedback": "library='a..b', CLI='a..b'"}
+{"id": "spacing-1-0", "action": "TRY 'a....b'", "tokens": 7, "feedback": "library='a..b', CLI='a.b'"}
+{"id": "spacing-1-1", "action": "TRY 'a....b'", "tokens": 7, "feedback": "library='a..b', CLI='a.b'"}
+{"id": "tag-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "cache-0-0", "action": "TRY 'a.cache.cache.cache'", "tokens": 8, "feedback": "library='a.cache.cache', CLI='a.cache.cache'"}
+{"id": "cache-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "cache-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "cache-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "remote-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "remote-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "backup-0-0", "action": "TRY 'a~~'", "tokens": 6, "feedback": "library='a~', CLI='a~'"}
+{"id": "backup-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "backup-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "paths-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "spacing-0-0", "action": "TRY 'a....b'", "tokens": 7, "feedback": "library='a..b', CLI='a..b'"}
+{"id": "spacing-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "spacing-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "tag-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "tag-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "cache-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "cache-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "cache-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "cache-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "remote-0-0", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='upstream/stable'"}
+{"id": "remote-0-1", "action": "TRY 'upstream/upstream/stable'", "tokens": 8, "feedback": "library='upstream/stable', CLI='stable'"}
+{"id": "backup-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "backup-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "backup-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "spacing-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "spacing-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "spacing-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
