@@ -414,3 +414,9 @@ python -m "$m.scale.opposite_check" --transfer
 python -m "$m.sources.veto"
 python -m "$m.boundaries.catalog"
 ```
+
+#### Private verification
+
+A clean clone of `56455967` passed 331 tests and 11 subtests. The full saved replay and all 12,412 manifest points matched. Rebuilding the Hub folders with the separately stored adapter reproduced all 13 files by SHA-256. The three cards and license files specify Apache 2.0. The proposed Hub names were unused when checked. Anonymous access awaits publication. Competition history and 138 compressed blobs passed secret pattern checks.
+
+The six pinned Python interpreters regenerated the Linkup catalog byte for byte. Archive and wording checks passed. This verifies the fixtures only. The follow-up documentation commit records these checks and shortens the decision packet. No training, paid calls or public release occurred.

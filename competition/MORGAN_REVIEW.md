@@ -1,21 +1,28 @@
 # Morgan’s release decision · Metric Twins
 
-**Keep private candidate 1. Nothing submitted.** The updated brief adds evidence above the unchanged tag `metric-twins-review-1`. The [Participant Guide](https://whitecircle.notion.site/Halo-Competition-Participant-Guide-426c3dbe979081339184c8e3efef870d) and [submission instructions](https://whitecircle.notion.site/p/How-to-submit-426c3dbe979081f7af37c3387c946dd8) give **Sunday, December 13, 11:59 PM Pacific** (December 14, 07:59 UTC). They supersede the older checkout date. Aim to finish December 12. Allow at least one App collection cycle, about 30 minutes, plus time to fix links. Finish all GitHub and Hub pushes before cutoff.
+**Keep candidate 1. Nothing submitted.** [Deadline](https://whitecircle.notion.site/p/How-to-submit-426c3dbe979081f7af37c3387c946dd8) · **December 13, 11:59 PM Pacific**. The [guide](https://whitecircle.notion.site/Halo-Competition-Participant-Guide-426c3dbe979081339184c8e3efef870d) supersedes the checkout date.
 
 **Read first** · [Judge brief](SUBMISSION.md) · [Article and interactive replay](space/index.html) · [X draft](X_DRAFT.md) · [Results and costs](metric_twins/claims/act/forecast/DECEMBER.md)
 
-**Ready locally.** Chrome opened all three replay examples. The three Hub packages rebuilt byte for byte from the checkout plus the separately stored adapter. Both datasets loaded offline. Public links and anonymous downloads await release.
+**What to lead with.** On 1,432 installations, wrong finishes fell **443 → 39 → 1 → 0** in retrospective replay. Stricter agreement leaves more work unresolved.
+
+| Selected writer 503 | Verified | Wrong | Unresolved |
+| --- | ---: | ---: | ---: |
+| Trained Glimmer alone | 686 | 443 | 303 |
+| Independent review and scripted retry | 1008 | 39 | 385 |
+| Also require either extra vote | 1004 | 1 | 427 |
+| Require both extra votes | 865 | 0 | 567 |
 
 ### Decisions before travel
 
-- [ ] **Timing.** Review today, December 6. If ready, authorize the public steps today and check the live links together. If you wait, nothing goes public automatically. Reserve December 12 for the entire sequence. Account, permission or upload problems would leave only December 13 to recover.
-- [ ] **Headline.** Keep candidate 1. Lead with review and scripted retry cutting wrong finishes from 443 to 39 while verified finishes rose from 686 to 1,008. Either extra vote left one wrong. Unanimity left zero observed and 567 unresolved. These are retrospective tradeoffs. The [follow-up](metric_twins/claims/act/forecast/DECEMBER.md#decision-across-writers) left 1,008/3/421 verified/wrong/unresolved for the selected writer but cost 12 and 8 verified finishes elsewhere. One reverse match spared all verified finishes. Both detectors missed nine of nine transfer errors. Keep them as supporting research.
-- [ ] **Risk.** I recommend disclosing and accepting the incomplete refit. Three evaluations matched. [Independent training](metric_twins/claims/act/forecast/scale/RERUN.md) ran only 20 of 234 steps and differed from step three. [Top-five entries face retraining](https://whitecircle.notion.site/p/Post-training-426c3dbe9790812fb3bdc4af48a98549). Prediction training failed safety with 384 extra wrong finishes. Development choice 503 solved 40/179 held-out pairs.
-- [ ] **Permission.** Confirm team, credits, licenses, teacher rights, article and X copy. Approve only scanned, redacted sessions. Explain omissions, which can exclude agent-use awards. Authorize public release and reserve final review for a separate decision after section 7.
+- [ ] **Timing.** Review December 6. Nothing publishes automatically. If waiting, reserve December 12 for every step below. That leaves one day for fixes. Allow at least 30 minutes for App collection.
+- [ ] **Claim.** Lead with review and retry. Keep [disagreement](metric_twins/claims/act/forecast/DECEMBER.md#decision-across-writers) exploratory. It left 1,008 verified, 3 wrong and 421 unresolved for writer 503 but lost 12 and 8 correct finishes elsewhere. Both detectors missed all nine transfer errors.
+- [ ] **Risk.** Accept and disclose the limits. Prediction training failed safety with 384 extra wrong finishes. Development choice 503 solved 40/179 held-out pairs. Three evaluations matched. [Independent retraining](metric_twins/claims/act/forecast/scale/RERUN.md) remains unverified after unexplained drift at step 3 of a 20/234-step check. Top-five entries face retraining.
+- [ ] **Release.** Approve team, attribution, teacher rights, licenses, article, X copy and redacted sessions. Explain omissions that may exclude agent-use awards.
 
-### Destinations awaiting approval
+### Proposed Hub destinations
 
-The Hub account is `morganlinton`. The three artifact cards declare Apache 2.0. Names are unreserved. Cards link to the planned Space. Update all links if a name changes.
+Names remain unreserved. The adapter and both dataset cards declare Apache 2.0.
 
 | Upload folder | Destination | Manifest field |
 | --- | --- | --- |
@@ -26,9 +33,9 @@ The Hub account is `morganlinton`. The three artifact cards declare Apache 2.0. 
 
 ### Publication order after approval
 
-1. Use organizer setup for the direct public fork `morganlinton/halo`. Check App access on both repositories. Keep the working repository private.
-2. Upload each Hub artifact folder separately. Make the adapter and both datasets public. Pin their revisions, verify anonymous downloads and hashes, and add exact download instructions.
-3. Fill artifact links and branch name. Push reviewed code with final review off to public branch `work`. Use the reviewed descendant with the updated brief and manifest. Private `origin/work` is older. Keep the tag private.
-4. Publish the static Space. Test the demo, links, cards and rerun access signed out. Publish the approved X post linking the Space.
-5. Complete [the manifest](submission.yaml) with writeup, finetune.post, partner demo links as applicable and trajectory disclosure. Remove draft wording. Repeat schema, secret and size checks.
-6. Read section 7 together. Only on separate approval set `final_review: true`, push identical final commits privately and publicly, then verify both remote hashes and public access.
+1. Use organizer setup for the direct public fork `morganlinton/halo`. Verify App access on both copies.
+2. Publish the three Hub artifacts. Pin revisions, verify anonymous downloads and hashes, and document access.
+3. Fill links and branch. Push reviewed code including the updated brief to public `work` with final review off. Keep the private copy and tag private.
+4. Publish the Space. Test cards, links, demo and rerun signed out. Post the approved Space link on X.
+5. Complete [the manifest](submission.yaml), including post, writeup, partner links and session disclosure. Remove draft wording. Recheck schema, secrets and size.
+6. Read section 7 together. Only with separate approval enable final review. Push identical final commits to both copies. Verify hashes and public access.
