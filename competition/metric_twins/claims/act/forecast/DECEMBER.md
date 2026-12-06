@@ -34,6 +34,12 @@ The 39 wrong finishes span 38 requests from 35 pairs. In every case the guided r
 
 The three saved H200 repeats measure the same weights. They do not establish that an independent fit recovers this result. The [rerun record](scale/RERUN.md) separates offline reconstruction, new inference and retraining.
 
+### Why agreement missed one wrong finish
+
+The same residual replay compares predictions with the target and with the opposite request by behavioral equivalence. Of the 39 wrong retries, 20 predicted exactly the opposite request. In 35 the predicted answer already differs from the correct output on the supplied probe. The other four require a different input to expose the prediction error. These groups overlap. Both extra adapters independently predicted the correct behavior on 36 of the 39. These post hoc counts reuse installations and cannot estimate future risk independently.
+
+On `96fc3131b4e731/0/00`, the request removes one trailing hyphen and changes Q to a colon. Guided original Glimmer and seed 547 both reversed the substitution. Seed 593 was correct. The retry passed the reviewer’s checks and both functions returned Q for a colon, which should stay unchanged. Requiring unanimity withheld the claim. The [article example](../../../../space/index.html) uses replayed outputs. This analysis changed no policy or training data.
+
 ## Earlier studies
 
 The earlier no-example comparison scored 117 versus 131 verified finishes in 192 attempts. Each experiment below changes the task or interface. Compare arms within a row. A repeated installation or seed adds observations of the same request.
@@ -293,3 +299,7 @@ Starting with a full clone at 893f75b9 and the proposed changes, we invoked the 
 A separate local check used Hugging Face Datasets 4.8.5 with Hub access disabled. Calling `load_dataset` on each staged dataset directory loaded exactly the train, validation and test counts above. The training split exposed only messages. The validation and test splits exposed the ticket fields. This packaging check adds no dependency to the Halo run. The proposed repository names in [Morgan’s checklist](../../../../MORGAN_REVIEW.md) were unused when checked.
 
 The local project suite passed 325 tests and 11 subtests. Full saved-action replay passed. The manifest audit matched 11,723 points. These checks ran locally after the earlier image rehearsals. They add no new GPU evidence.
+
+### Private packaging check
+
+The next local pass added the residual breakdown and the Space replay. The suite passed 326 tests and 11 subtests, including the check of all seven article rows against saved policy counts. Full CPU replay and the 11,723-point audit passed. The three Hub folders rebuilt byte for byte. The article passed HTML parsing. This pass spent $0. Public links, anonymous downloads and independent full training remain unverified.
