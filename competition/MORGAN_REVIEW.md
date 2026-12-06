@@ -16,13 +16,13 @@
 ### Decisions before travel
 
 - [ ] **Timing.** Review December 6. Nothing publishes automatically. If waiting, reserve December 12 for every step below. That leaves one day for fixes. Allow at least 30 minutes for App collection.
-- [ ] **Claim.** Lead with review and retry. Keep [combined rules](metric_twins/claims/act/forecast/DECEMBER.md#combined-rules-and-the-decision-frontier) exploratory. Across three writers, reverse kept 3,442 verified and left 65 wrong. Adding disagreement left 3,422 and 47. Either vote gave 3,324 and 2 with or without reverse. Unanimity cost another 1,495 correct finishes.
+- [ ] **Claim.** Lead with review and retry. Keep [combined rules](metric_twins/claims/act/forecast/DECEMBER.md#combined-rules-and-the-decision-frontier) exploratory. Across three writers, reverse kept 3,442 verified and left 65 wrong. Adding disagreement left 3,422 and 47. Either vote gave 3,324 and 2 with or without reverse. Unanimity cost another 1,495 correct finishes for two fewer errors. Prefer either when false finishes are costly.
 - [ ] **Risk.** Accept and disclose the limits. Prediction training failed safety with 384 extra wrong finishes. Development choice 503 solved 40/179 held-out pairs. Three evaluations matched. [Independent retraining](metric_twins/claims/act/forecast/scale/RERUN.md) remains unverified after unexplained drift at step 3 of a 20/234-step check. Top-five entries face retraining.
 - [ ] **Release.** Approve team, attribution, teacher rights, licenses, article, X copy and redacted sessions. Explain omissions that may exclude agent-use awards.
 
 ### Proposed Hub destinations
 
-Names remain unreserved. The adapter and both dataset cards declare Apache 2.0.
+Names remain unreserved. All three artifact cards declare Apache 2.0. The model package contains writer 503. Extra votes replay from saved predictions.
 
 | Upload folder | Destination | Manifest field |
 | --- | --- | --- |

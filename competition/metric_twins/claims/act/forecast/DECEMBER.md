@@ -456,6 +456,17 @@ Each writer saw the same 1,432 installations. Pooled counts sum 4,296 attempts o
 
 **What a stricter threshold costs.** Either approval gives up 118 verified finishes relative to retry and removes 122 wrong claims. Unanimity then gives up 1,495 verified finishes for the last two errors. If zero observed errors is mandatory, unanimity retains the most verified finishes pooled among tested zero-error rules. Zero observed gives no guarantee on new work. On the separate scripted test either already removed all nine errors. Reverse plus disagreement removed none.
 
+**How much is one avoided wrong finish worth?** As a sensitivity check, give a verified finish one point, an unresolved attempt zero and a wrong finish a penalty of W points. Ignore runtime. The four distinct pooled frontier outcomes switch at these exact penalties. At a boundary the adjacent choices tie.
+
+| Penalty W | Highest pooled score | Additional verified finishes withheld per additional error avoided |
+| --- | --- | --- |
+| Below 20/18 | Reverse | Starting point |
+| Between 20/18 and 98/45 | Reverse + disagreement | 20/18 |
+| Between 98/45 and 1495/2 | Either, including rules tied with it | 98/45 |
+| Above 1495/2 | Both | 1495/2 |
+
+For example, if a wrong finish costs ten times the value of a verified finish, either wins or ties for the best pooled score. Prefer plain either among the ties because it needs no opposite prompt. A mandatory zero-error policy would instead choose both on these observations. These prices express preferences, not measured business costs. They do not account for future errors, correlated requests or serving expense.
+
 **Linkup stress test.** The earlier version study has binary plans and different adapters. We applied the same gates to saved plans, where zero is a valid plan. Each cell below gives verified / wrong / unresolved. Seed 619 also has two unchecked finishes outside each triple. These are the normal condition on 394 pairs. [All five conditions](sources/results/veto.json) include documentation and unchecked counts. No repair and version results are pooled together.
 
 | Rule | 607 | 613 | 619 |
@@ -470,3 +481,5 @@ Each writer saw the same 1,432 installations. Pooled counts sum 4,296 attempts o
 Here reverse plus either removed 11 of 14 remaining errors and withheld 238 additional verified finishes. Both forward votes reached the same three errors while retaining 18 more verified finishes than the combination. The newer native Linkup catalog still lacks model votes. No provider balance covers a complete matched inference run. This pass spent $0.
 
 Run the offline commands above and `python -m competition.metric_twins.claims.act.forecast.scale.frontier` to regenerate the table. The full replay checks all three prediction archives. The manifest now has 14,076 checked points including 6,318 repair points. Earlier totals describe earlier snapshots.
+
+A clean clone at `f2f7ec4e` passed 334 tests and 11 subtests, full saved replay and the manifest audit. All 13 rebuilt package files matched by SHA-256 using the separately stored adapter. The three artifact cards and licenses matched the review packet. Secret pattern checks covered competition history and 138 compressed blobs. Six pinned interpreters regenerated the 64 Linkup pairs exactly. Those 512 scripted scenarios still have no model votes. The final documentation update adds the decision costs, checked against all pooled rules using exact fractions. No publication or paid run occurred.
