@@ -92,3 +92,5 @@ The next experiment should hold out entire operations and mix practice with and 
 ## Audit trail
 
 The primary design was frozen at a3a20c41. The reversal design was frozen at 3fc4395a after an early primary result. The repeat was specified at 1580ca59. All comparisons used the same six adapter files. The private Modal jobs were evidence02, challenge01 and infer01. The earlier evidence01 launch failed before training. The pinned model, image and commands are in the [protocol](README.md). The results directory contains every action, observation, score, adapter digest and training record. The first-probe analysis is descriptive. The two offline viewers replay saved decisions. No new model was selected for publication.
+
+The [verification record](verification.json) covers the measured revision. A clean clone reproduced all 2,176 episodes and both viewers. Ruff passed. All 250 project tests and 11 subtests passed locally and in the pinned Halo image. The wider Halo conventions suite reported 24 failures and 19 errors. The same test names failed or errored at the manifest base.
