@@ -157,3 +157,31 @@ Unanimity avoided nine wrong finishes at the cost of eleven correct finishes rel
 The [validation catalog](boundaries/README.md) covers 48 APIs, 64 version pairs and 208 distinguishing inputs. All 512 scripted cases passed, including 256 no-change cases and 1,152 additional checks on other inputs. Both hash seeds gave identical results. The 128 distinct new requests and 32 fresh repair requests had no flagged wording matches against 8,671 historical strings and 2,944 later requests. Reversed variants share code by design. The native cases stayed out of training. They add no Glimmer accuracy measurements.
 
 The collection log counted 2,388 search attempts and 3,617 fetch attempts including retries. We retained 2,297 distinct deep searches and 3,566 nonempty pages locally. Their nominal $114.850 and $3.566 exactly account for the $118.416 Linkup balance change in this pass. The [archive](boundaries/links.json.gz) excludes nine pages with extra query parameters. It records hashes for 982 reference pages, 346 release pages, 1,075 issue pages, 607 change pages and 547 other source pages. Categories follow URL paths. Only a subset supplied inputs. No fetched code runs in the suite.
+
+### Does agreement simply answer fewer questions?
+
+Guided Glimmer approved work on 29 fresh requests. The nine errors came from only three requests, with three wrong installations each. We enumerated all ways to keep whole requests while matching unanimity's 96 accepted installations. Of 118,755 subsets, 325 also avoided every error. The average was 7.448 wrong finishes. This [descriptive comparison](scale/fresh_results/random.json) conditions on these predictions. Shared operation families limit generalization.
+
+We then asked a separate model, DeepSeek V4.1 Flash 1017 fast on Nebius, for its initial prediction. The same script and challenge applied. DeepSeek alone verified 124, made zero wrong claims, withheld four and solved 15 pairs. One of 32 calls reached the length limit. Requiring agreement with guided original verified 100, withheld 28 and solved nine pairs. Requiring agreement with the selected adapter verified 72, withheld 56 and solved six. Both combinations had zero wrong claims. DeepSeek alone did best here. This external inference is a diagnostic and contributes no points to Glimmer's headline. The [saved predictions](scale/fresh_results/independent.json) record 13,664 input and 23,827 output tokens.
+
+### Does the trained writer add anything to external review?
+
+We kept the same 1,432 original installations and selected writer. This is retrospective. The reviewer sees only the initial guided request. The first call returned a usable plan for 304 of 358 requests. Of 54 missing plans, 53 hit the length cap. We then tried a separate, exploratory 4,096-token call only for those 54. It added 41 plans. Thirteen calls hit that higher limit. Every installation remains in the denominator.
+
+| Policy | Verified | Wrong | Withheld or timeout | Whole pairs |
+| --- | ---: | ---: | ---: | ---: |
+| Selected writer | 686 | 443 | 303 | 40 |
+| External review only | 593 | 0 | 839 | 32 |
+| Review and retry | 984 | 0 | 448 | 44 |
+| Review, retry and two agreeing adapters | 863 | 0 | 569 | 34 |
+| External prediction and script alone | 1212 | 0 | 220 | 139 |
+| Longer second call, review only | 654 | 4 | 774 | 36 |
+| Longer second call, review and retry | 1075 | 8 | 349 | 49 |
+| Longer second call, review, retry and agreement | 937 | 0 | 495 | 39 |
+| Longer second call and script alone | 1340 | 9 | 83 | 165 |
+
+First-call review and retry fixed 391 wrong claims and withheld 93 previously correct ones. The script alone outperformed the reviewed writer here. It can start every installation, including ones where the writer timed out. The script knows how to repair this restricted class of helpers. External calls also have a different token budget. None of these results establishes an autonomous Glimmer safety gain. [Original budget](scale/independent_results/summary.json) and [longer second call](scale/independent_results/extended.json).
+
+We also explored asking Glimmer to approve only the additional predictions. Keeping the original 304 plans and requiring guided original agreement on additions yielded 1,324 verified, zero wrong and 161 whole pairs. Prediction seeds 503, 547 and 593 yielded 1,264/4/146, 1,336/0/165 and 1,320/0/161 respectively in that same order of metrics. Only one beat guided original on verified finishes with no wrong claims. The chosen seed let four mistakes through. The [complete comparison](scale/independent_results/fallback.json) includes ordinary and comparison training. An absent first-turn plan cannot vote, which disadvantages policies that start with another action. We made no new checkpoint selection.
+
+The larger first pass used 159,652 input and 261,161 output tokens. The second calls used 24,239 input tokens including 3,456 cached, and 115,246 output tokens. At the [listed Nebius rates](https://nebius.com/models/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast), retained responses cost an estimated $0.0653832 on the fresh check, $0.7225776 on the larger check and $0.289101672 on second calls. The total estimate is $1.077062472. A collection interrupted by HTTP 529 resumed from saved replies. Billing can include attempts without saved usage. Do not add this estimate to an account balance change without checking settlement.

@@ -1,5 +1,6 @@
 from .challenge import challenge, review
 from .fresh import sessions, verify
+from .fresh_control import matched
 from .retry_review import agrees
 
 
@@ -28,3 +29,8 @@ def test_fresh_teacher_and_identical_initial_observations():
     for key, state in states.items():
         first = states[key.rsplit("/", 1)[0] + "/00"]
         assert first.messages() == state.messages()
+
+
+def test_random_control_keeps_installations_of_each_request_together():
+    groups = {"a": (4, 3), "b": (2, 0), "c": (2, 1)}
+    assert matched(groups, 4) == {"1": 1, "3": 1}

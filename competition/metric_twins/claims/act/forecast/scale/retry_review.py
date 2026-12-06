@@ -34,6 +34,14 @@ def retry(candidate, prediction):
     return actions(prediction, candidate.ticket.probe(), candidate.ticket.tools, step)
 
 
+def scripted(original, prediction):
+    """Challenge a proposed patch against the untouched helper to avoid applying it twice."""
+    candidate = Episode(original.ticket, original.working)
+    if not retry(candidate, prediction) or not approve(candidate, original.actual, prediction):
+        return None
+    return grade(candidate)
+
+
 def evaluate(path, split, predictions, voters):
     states = sessions(split)
     for line in gzip.decompress(path.read_bytes()).splitlines():

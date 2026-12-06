@@ -1,0 +1,53 @@
+{
+  "agreement": {
+    "attempts": 1432,
+    "retained_verified": 558,
+    "unchecked": 0,
+    "verified": 937,
+    "verified_to_wrong": 0,
+    "whole_pair": 39,
+    "withheld_or_timeout": 495,
+    "wrong": 0,
+    "wrong_to_verified": 379
+  },
+  "direct": {
+    "attempts": 1432,
+    "verified": 1340,
+    "whole_pair": 165,
+    "withheld_or_timeout": 83,
+    "wrong": 9
+  },
+  "retry": {
+    "attempts": 1432,
+    "retained_verified": 654,
+    "unchecked": 0,
+    "verified": 1075,
+    "verified_to_wrong": 2,
+    "whole_pair": 49,
+    "withheld_or_timeout": 349,
+    "wrong": 8,
+    "wrong_to_verified": 421
+  },
+  "review": {
+    "attempts": 1432,
+    "retained_verified": 654,
+    "unchecked": 0,
+    "verified": 654,
+    "verified_to_wrong": 0,
+    "whole_pair": 36,
+    "withheld_or_timeout": 774,
+    "wrong": 4,
+    "wrong_to_verified": 0
+  },
+  "writer": {
+    "attempts": 1432,
+    "retained_verified": 686,
+    "unchecked": 0,
+    "verified": 686,
+    "verified_to_wrong": 0,
+    "whole_pair": 40,
+    "withheld_or_timeout": 303,
+    "wrong": 443,
+    "wrong_to_verified": 0
+  }
+}

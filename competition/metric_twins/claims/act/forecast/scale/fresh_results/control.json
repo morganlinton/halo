@@ -6,6 +6,27 @@
     "withheld": 32,
     "wrong": 0
   },
+  "external": {
+    "attempts": 128,
+    "verified": 124,
+    "whole_pair": 15,
+    "withheld": 4,
+    "wrong": 0
+  },
+  "external_guided": {
+    "attempts": 128,
+    "verified": 100,
+    "whole_pair": 9,
+    "withheld": 28,
+    "wrong": 0
+  },
+  "external_selected": {
+    "attempts": 128,
+    "verified": 72,
+    "whole_pair": 6,
+    "withheld": 56,
+    "wrong": 0
+  },
   "guided": {
     "attempts": 128,
     "verified": 107,

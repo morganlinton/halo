@@ -7966,11 +7966,145 @@ result:
     - {"label": "Repair study partial refit step 20 mean_token_accuracy", "baseline": 0.9849246231155779, "value": 0.995}
     - {"label": "Repair study partial refit step 20 num_attended_tokens_seen", "baseline": 137414.0, "value": 137400.0}
     - {"label": "Repair study partial refit step 20 num_unmasked_output_tokens_seen", "baseline": 4502, "value": 4502.0}
+    - {"label": "Repair study external summary script alone vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external summary script alone vs writer verified", "baseline": 686, "value": 1212}
+    - {"label": "Repair study external summary script alone vs writer whole_pair", "baseline": 40, "value": 139}
+    - {"label": "Repair study external summary script alone vs writer withheld_or_timeout", "baseline": 303, "value": 220}
+    - {"label": "Repair study external summary script alone vs writer wrong", "baseline": 443, "value": 0}
+    - {"label": "Repair study external summary retrospective agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external summary retrospective agreement vs writer retained_verified", "baseline": 686, "value": 510}
+    - {"label": "Repair study external summary retrospective agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study external summary retrospective agreement vs writer verified", "baseline": 686, "value": 863}
+    - {"label": "Repair study external summary retrospective agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study external summary retrospective agreement vs writer whole_pair", "baseline": 40, "value": 34}
+    - {"label": "Repair study external summary retrospective agreement vs writer withheld_or_timeout", "baseline": 303, "value": 569}
+    - {"label": "Repair study external summary retrospective agreement vs writer wrong", "baseline": 443, "value": 0}
+    - {"label": "Repair study external summary retrospective agreement vs writer wrong_to_verified", "baseline": 0, "value": 353}
+    - {"label": "Repair study external summary retrospective retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external summary retrospective retry vs writer retained_verified", "baseline": 686, "value": 593}
+    - {"label": "Repair study external summary retrospective retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study external summary retrospective retry vs writer verified", "baseline": 686, "value": 984}
+    - {"label": "Repair study external summary retrospective retry vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study external summary retrospective retry vs writer whole_pair", "baseline": 40, "value": 44}
+    - {"label": "Repair study external summary retrospective retry vs writer withheld_or_timeout", "baseline": 303, "value": 448}
+    - {"label": "Repair study external summary retrospective retry vs writer wrong", "baseline": 443, "value": 0}
+    - {"label": "Repair study external summary retrospective retry vs writer wrong_to_verified", "baseline": 0, "value": 391}
+    - {"label": "Repair study external summary retrospective review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external summary retrospective review vs writer retained_verified", "baseline": 686, "value": 593}
+    - {"label": "Repair study external summary retrospective review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study external summary retrospective review vs writer verified", "baseline": 686, "value": 593}
+    - {"label": "Repair study external summary retrospective review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study external summary retrospective review vs writer whole_pair", "baseline": 40, "value": 32}
+    - {"label": "Repair study external summary retrospective review vs writer withheld_or_timeout", "baseline": 303, "value": 839}
+    - {"label": "Repair study external summary retrospective review vs writer wrong", "baseline": 443, "value": 0}
+    - {"label": "Repair study external summary retrospective review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study external extended script alone vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external extended script alone vs writer verified", "baseline": 686, "value": 1340}
+    - {"label": "Repair study external extended script alone vs writer whole_pair", "baseline": 40, "value": 165}
+    - {"label": "Repair study external extended script alone vs writer withheld_or_timeout", "baseline": 303, "value": 83}
+    - {"label": "Repair study external extended script alone vs writer wrong", "baseline": 443, "value": 9}
+    - {"label": "Repair study external extended retrospective agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external extended retrospective agreement vs writer retained_verified", "baseline": 686, "value": 558}
+    - {"label": "Repair study external extended retrospective agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study external extended retrospective agreement vs writer verified", "baseline": 686, "value": 937}
+    - {"label": "Repair study external extended retrospective agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study external extended retrospective agreement vs writer whole_pair", "baseline": 40, "value": 39}
+    - {"label": "Repair study external extended retrospective agreement vs writer withheld_or_timeout", "baseline": 303, "value": 495}
+    - {"label": "Repair study external extended retrospective agreement vs writer wrong", "baseline": 443, "value": 0}
+    - {"label": "Repair study external extended retrospective agreement vs writer wrong_to_verified", "baseline": 0, "value": 379}
+    - {"label": "Repair study external extended retrospective retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external extended retrospective retry vs writer retained_verified", "baseline": 686, "value": 654}
+    - {"label": "Repair study external extended retrospective retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study external extended retrospective retry vs writer verified", "baseline": 686, "value": 1075}
+    - {"label": "Repair study external extended retrospective retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study external extended retrospective retry vs writer whole_pair", "baseline": 40, "value": 49}
+    - {"label": "Repair study external extended retrospective retry vs writer withheld_or_timeout", "baseline": 303, "value": 349}
+    - {"label": "Repair study external extended retrospective retry vs writer wrong", "baseline": 443, "value": 8}
+    - {"label": "Repair study external extended retrospective retry vs writer wrong_to_verified", "baseline": 0, "value": 421}
+    - {"label": "Repair study external extended retrospective review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external extended retrospective review vs writer retained_verified", "baseline": 686, "value": 654}
+    - {"label": "Repair study external extended retrospective review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study external extended retrospective review vs writer verified", "baseline": 686, "value": 654}
+    - {"label": "Repair study external extended retrospective review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study external extended retrospective review vs writer whole_pair", "baseline": 40, "value": 36}
+    - {"label": "Repair study external extended retrospective review vs writer withheld_or_timeout", "baseline": 303, "value": 774}
+    - {"label": "Repair study external extended retrospective review vs writer wrong", "baseline": 443, "value": 4}
+    - {"label": "Repair study external extended retrospective review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study external second call accept vs withholding attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external second call accept vs withholding verified", "baseline": 1212, "value": 1340}
+    - {"label": "Repair study external second call accept vs withholding whole_pair", "baseline": 139, "value": 165}
+    - {"label": "Repair study external second call accept vs withholding withheld_or_timeout", "baseline": 220, "value": 83}
+    - {"label": "Repair study external second call accept vs withholding wrong", "baseline": 0, "value": 9}
+    - {"label": "Repair study external second call compare1-503 vs withholding attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external second call compare1-503 vs withholding verified", "baseline": 1212, "value": 1252}
+    - {"label": "Repair study external second call compare1-503 vs withholding whole_pair", "baseline": 139, "value": 146}
+    - {"label": "Repair study external second call compare1-503 vs withholding withheld_or_timeout", "baseline": 220, "value": 180}
+    - {"label": "Repair study external second call compare1-503 vs withholding wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study external second call compare1-547 vs withholding attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external second call compare1-547 vs withholding verified", "baseline": 1212, "value": 1284}
+    - {"label": "Repair study external second call compare1-547 vs withholding whole_pair", "baseline": 139, "value": 153}
+    - {"label": "Repair study external second call compare1-547 vs withholding withheld_or_timeout", "baseline": 220, "value": 148}
+    - {"label": "Repair study external second call compare1-547 vs withholding wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study external second call compare1-593 vs withholding attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external second call compare1-593 vs withholding verified", "baseline": 1212, "value": 1308}
+    - {"label": "Repair study external second call compare1-593 vs withholding whole_pair", "baseline": 139, "value": 158}
+    - {"label": "Repair study external second call compare1-593 vs withholding withheld_or_timeout", "baseline": 220, "value": 121}
+    - {"label": "Repair study external second call compare1-593 vs withholding wrong", "baseline": 0, "value": 3}
+    - {"label": "Repair study external second call guided vs withholding attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external second call guided vs withholding verified", "baseline": 1212, "value": 1324}
+    - {"label": "Repair study external second call guided vs withholding whole_pair", "baseline": 139, "value": 161}
+    - {"label": "Repair study external second call guided vs withholding withheld_or_timeout", "baseline": 220, "value": 108}
+    - {"label": "Repair study external second call guided vs withholding wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study external second call plain1-503 vs withholding attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external second call plain1-503 vs withholding verified", "baseline": 1212, "value": 1212}
+    - {"label": "Repair study external second call plain1-503 vs withholding whole_pair", "baseline": 139, "value": 139}
+    - {"label": "Repair study external second call plain1-503 vs withholding withheld_or_timeout", "baseline": 220, "value": 220}
+    - {"label": "Repair study external second call plain1-503 vs withholding wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study external second call plain1-547 vs withholding attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external second call plain1-547 vs withholding verified", "baseline": 1212, "value": 1212}
+    - {"label": "Repair study external second call plain1-547 vs withholding whole_pair", "baseline": 139, "value": 139}
+    - {"label": "Repair study external second call plain1-547 vs withholding withheld_or_timeout", "baseline": 220, "value": 220}
+    - {"label": "Repair study external second call plain1-547 vs withholding wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study external second call plain1-593 vs withholding attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external second call plain1-593 vs withholding verified", "baseline": 1212, "value": 1212}
+    - {"label": "Repair study external second call plain1-593 vs withholding whole_pair", "baseline": 139, "value": 139}
+    - {"label": "Repair study external second call plain1-593 vs withholding withheld_or_timeout", "baseline": 220, "value": 220}
+    - {"label": "Repair study external second call plain1-593 vs withholding wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study external second call plan1-503 vs withholding attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external second call plan1-503 vs withholding verified", "baseline": 1212, "value": 1264}
+    - {"label": "Repair study external second call plan1-503 vs withholding whole_pair", "baseline": 139, "value": 146}
+    - {"label": "Repair study external second call plan1-503 vs withholding withheld_or_timeout", "baseline": 220, "value": 164}
+    - {"label": "Repair study external second call plan1-503 vs withholding wrong", "baseline": 0, "value": 4}
+    - {"label": "Repair study external second call plan1-547 vs withholding attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external second call plan1-547 vs withholding verified", "baseline": 1212, "value": 1336}
+    - {"label": "Repair study external second call plan1-547 vs withholding whole_pair", "baseline": 139, "value": 165}
+    - {"label": "Repair study external second call plan1-547 vs withholding withheld_or_timeout", "baseline": 220, "value": 96}
+    - {"label": "Repair study external second call plan1-547 vs withholding wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study external second call plan1-593 vs withholding attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study external second call plan1-593 vs withholding verified", "baseline": 1212, "value": 1320}
+    - {"label": "Repair study external second call plan1-593 vs withholding whole_pair", "baseline": 139, "value": 161}
+    - {"label": "Repair study external second call plan1-593 vs withholding withheld_or_timeout", "baseline": 220, "value": 112}
+    - {"label": "Repair study external second call plan1-593 vs withholding wrong", "baseline": 0, "value": 0}
     - {"label": "Repair study fresh scripted agreement vs guided attempts", "baseline": 128, "value": 128}
     - {"label": "Repair study fresh scripted agreement vs guided verified", "baseline": 107, "value": 96}
     - {"label": "Repair study fresh scripted agreement vs guided whole_pair", "baseline": 10, "value": 8}
     - {"label": "Repair study fresh scripted agreement vs guided withheld", "baseline": 12, "value": 32}
     - {"label": "Repair study fresh scripted agreement vs guided wrong", "baseline": 9, "value": 0}
+    - {"label": "Repair study fresh scripted external vs guided attempts", "baseline": 128, "value": 128}
+    - {"label": "Repair study fresh scripted external vs guided verified", "baseline": 107, "value": 124}
+    - {"label": "Repair study fresh scripted external vs guided whole_pair", "baseline": 10, "value": 15}
+    - {"label": "Repair study fresh scripted external vs guided withheld", "baseline": 12, "value": 4}
+    - {"label": "Repair study fresh scripted external vs guided wrong", "baseline": 9, "value": 0}
+    - {"label": "Repair study fresh scripted external_guided vs guided attempts", "baseline": 128, "value": 128}
+    - {"label": "Repair study fresh scripted external_guided vs guided verified", "baseline": 107, "value": 100}
+    - {"label": "Repair study fresh scripted external_guided vs guided whole_pair", "baseline": 10, "value": 9}
+    - {"label": "Repair study fresh scripted external_guided vs guided withheld", "baseline": 12, "value": 28}
+    - {"label": "Repair study fresh scripted external_guided vs guided wrong", "baseline": 9, "value": 0}
+    - {"label": "Repair study fresh scripted external_selected vs guided attempts", "baseline": 128, "value": 128}
+    - {"label": "Repair study fresh scripted external_selected vs guided verified", "baseline": 107, "value": 72}
+    - {"label": "Repair study fresh scripted external_selected vs guided whole_pair", "baseline": 10, "value": 6}
+    - {"label": "Repair study fresh scripted external_selected vs guided withheld", "baseline": 12, "value": 56}
+    - {"label": "Repair study fresh scripted external_selected vs guided wrong", "baseline": 9, "value": 0}
     - {"label": "Repair study fresh scripted majority vs guided attempts", "baseline": 128, "value": 128}
     - {"label": "Repair study fresh scripted majority vs guided verified", "baseline": 107, "value": 100}
     - {"label": "Repair study fresh scripted majority vs guided whole_pair", "baseline": 10, "value": 9}
@@ -11656,7 +11790,7 @@ final_review: false
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
 trajectories: []
-builds_on: ["METR public evaluation logs, descriptive context and separate historical ranking audit, https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2", "Nebius Token Factory, zai-org/GLM-5.4 (wording and test logs)", "Nebius Token Factory, deepseek-ai/DeepSeek-V4.1-Flash-1017-fast (test log and evaluation wording)", "https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453", "https://huggingface.co/meta-models/Muse-Glimmer-30B/tree/1297fd7dfeac4598948a5d15886968435c81c2b7", "examples/sft/muse_glimmer/muse-glimmer-30b-ultrachat-lora.yaml", "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554", "examples/sft/qwen3/qwen3-4b-ultrachat-lora.yaml", "Python Software Foundation, CPython documentation, release notes, issues and API behavior. Source URLs, version pins and fetch hashes in competition/metric_twins/claims/act/forecast/sources/references.json."]
+builds_on: ["METR public evaluation logs, descriptive context and separate historical ranking audit, https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2", "Nebius Token Factory, zai-org/GLM-5.4 (wording and test logs)", "Nebius Token Factory, deepseek-ai/DeepSeek-V4.1-Flash-1017-fast (test log and evaluation wording)", "https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453", "https://huggingface.co/meta-models/Muse-Glimmer-30B/tree/1297fd7dfeac4598948a5d15886968435c81c2b7", "examples/sft/muse_glimmer/muse-glimmer-30b-ultrachat-lora.yaml", "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554", "examples/sft/qwen3/qwen3-4b-ultrachat-lora.yaml", "Python Software Foundation, CPython documentation, release notes, issues and API behavior. Source URLs, version pins and fetch hashes in competition/metric_twins/claims/act/forecast under sources and boundaries.", "Python Software Foundation, CPython documentation, release notes, issues and API behavior. Source URLs, version pins and fetch hashes in competition/metric_twins/claims/act/forecast/sources/references.json."]
 writeup: ""  # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to
@@ -11664,8 +11798,8 @@ writeup: ""  # address of your writeup on your HuggingFace Space or on Lovable, 
                     # a "Platforms used" section.
 artifacts: ["competition/metric_twins/effort/", "competition/metric_twins/muse/", "competition/metric_twins/claims/"]  # paths with logs, traces or profiles
 agents: [{"name": "Codex", "model": "GPT-6"}]  # coding agents used: - {name: "Claude Code", model: "..."}
-notes: "Private draft. Run from the entry checkout in the pinned image. For the upstream checkout supply the exported entry evaluator via METRIC_TWINS_ROOT, as described in scale/README.md. Mount the selected adapter and digest at /tmp/selected. For single-model scoring set METRIC_TWINS_ADAPTER to that directory, or leave unset for original Glimmer. Use a fresh METRIC_TWINS_OUTPUT directory each time. The fit command generates its own paths. The longest paired evaluation took 2500 seconds. Publication links await review."
-limitations: "Restricted synthetic wrappers and five held-out operation families. Original Glimmer exhausted its action budget. Prompting and a scripted controller were strong controls. Prediction failed the safety criterion. The retrospective retry uses additional reviewers and actions. ARC-Easy fell by two answers. Three repeats reproduced saved weights at evaluation time. A 20-step partial retrain diverged numerically at step three. Full retraining and GPU execution from the upstream checkout remain unverified."
+notes: "Private draft. Run from the entry checkout in the pinned image. For the upstream checkout supply the exported entry evaluator via METRIC_TWINS_ROOT, as described in competition/metric_twins/claims/act/forecast/scale/README.md. Mount the selected adapter and digest at /tmp/selected. For single-model scoring set METRIC_TWINS_ADAPTER to that directory, or leave unset for original Glimmer. Use a fresh METRIC_TWINS_OUTPUT directory each time. The fit command generates its own paths. The longest paired evaluation took 2500 seconds. Publication links await review."
+limitations: "Restricted synthetic wrappers and five held-out operation families. Original Glimmer exhausted its action budget. Prompting and a scripted controller were strong controls. Prediction failed the safety criterion. The retrospective retry uses additional reviewers and actions. ARC-Easy fell by two answers. Three repeats with the saved weights reproduced both action logs byte for byte. A 20-step partial retrain diverged numerically at step three. Full retraining and GPU execution from the upstream checkout remain unverified."
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.

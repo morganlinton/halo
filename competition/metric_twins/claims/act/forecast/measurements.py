@@ -1,6 +1,8 @@
 """Reconstruct the December repair-study points in the submission manifest."""
 
 import json
+import math
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -39,6 +41,15 @@ def points():
         yield from compare(
             f"partial refit step {step}", original, {k: v for k, v in row.items() if k in original and k != "step"}
         )
+    for filename in ("summary", "extended"):
+        policies = read(f"scale/independent_results/{filename}.json")
+        direct = policies.pop("direct")
+        yield from compare(f"external {filename} script alone vs writer", policies["writer"], direct)
+        yield from retry_points(f"external {filename} retrospective", policies)
+    fallback = read("scale/independent_results/fallback.json")
+    for name, row in fallback.items():
+        if name != "withhold":
+            yield from compare(f"external second call {name} vs withholding", fallback["withhold"], row)
     controls = read("scale/fresh_results/control.json")
     for name, counts in controls.items():
         if name != "guided":
@@ -173,6 +184,22 @@ if __name__ == "__main__":
     import yaml
 
     manifest = yaml.safe_load((ROOT.parents[3] / "submission.yaml").read_text())
+    headline = manifest["result"]
+    runs = read("scale/results/final.json")["runs"]
+    selected = "plan1-" + str(headline["seed"])
+    for field, name in (("baseline", "base"), ("value", selected)):
+        if headline[field] != runs[name]["totals"]["whole_pair"]:
+            raise ValueError(f"Incorrect headline {field}")
+    repeats = [json.loads(p.read_text()) for p in (ROOT / "scale/repeats").glob("paired*/summary.json")]
+    if len(repeats) != headline["repeats"] or not repeats:
+        raise ValueError("Missing paired rehearsal")
+    if math.ceil(max(r["seconds"] for r in repeats) / 60) > manifest["run"]["minutes"]:
+        raise ValueError("Understated comparison duration")
+    for repeat in repeats:
+        for arm, name in (("base", "base"), ("trained", selected)):
+            if repeat[arm] != {k: runs[name][k] for k in ("trace", "totals")}:
+                raise ValueError("Rehearsal does not reproduce selected trace")
     recorded = [r for r in manifest["result"]["points"] if r["label"].startswith("Repair study ")]
     if recorded != list(points()):
         raise ValueError("Repair study points disagree with saved runs")
+    sys.stdout.write(f"Verified headline, {len(repeats)} paired rehearsals and {len(recorded)} repair study points.\n")

@@ -112,7 +112,7 @@ After examining the original results, we fixed four policies for all fifteen wri
 
 Before generating any answers we fixed four new pairs of operation sequences and four literal sets per pair. The scripted teacher must solve both directions on all four installations. This gives 16 pairs and 128 attempts with familiar primitives, new combinations and new requests. The writer is the previously selected seed 503. The reviewers are guided original Glimmer and prediction seeds 547 and 593. They see only the initial request and starter, which are identical across installations. We reuse their prediction across those installations. Compare all four policies from the retrospective retry. The main safety outcomes are wrong finishes, wrong finishes repaired, and previously correct work lost. Report whole pairs and abstentions too. Count only completed evaluations.
 
-Run `python -m competition.metric_twins.claims.act.forecast.scale.fresh --teacher-only` to verify solvability. For fresh inference add `--generate /tmp/weights --out /tmp/fresh` without the teacher flag. The directory needs plan-503, plan-547 and plan-593, each with its weights and adapter config. The script checks the weight digests. Fit each with the same plan recipe and corresponding seed. Replay uses the four saved action files on CPU.
+Run `python -m competition.metric_twins.claims.act.forecast.scale.fresh --teacher-only` to verify solvability. For fresh inference add `--generate /tmp/weights --out /tmp/fresh` without the teacher flag. The directory needs plan-503, plan-547 and plan-593, each with its weights and adapter config. The script checks the weight digests. Fit each with the same plan recipe and corresponding seed. A completed run can replay its four action files on CPU. The archived writer is incomplete, so use fresh_control below for the recorded diagnostic.
 
 ### Selected training recipe
 
@@ -132,3 +132,39 @@ The optional command `python -m competition.metric_twins.claims.act.forecast.sca
 A separate diagnostic uses only the three complete first-turn predictions. We added this check during inference, before scoring, because the writer might hit its time limit. Start every installation from its original state. Apply the same scripted repair and challenge with each prediction separately. Also require agreement between guided original and both prediction adapters. Withholding every answer gives zero coverage. Report wrong, verified, withheld and whole pairs together. Run `python -m competition.metric_twins.claims.act.forecast.scale.fresh_control`.
 
 The fresh writer timed out. The partial log contains all initial actions and 54 completed episodes. The planned full retry comparison has no score. The diagnostic also reports two exploratory rows added after scoring, majority agreement and the selected writer's initial prediction with the same script. To collect a new complete run, use an empty output directory. Keep it separate from the archived partial run. The original diagnostic replays the archived files.
+
+### External prediction check
+
+After scoring the fresh controls we asked DeepSeek V4.1 Flash 1017 fast on Nebius to predict from the same initial guided messages. It sees no feedback or labels. The small check allows 2,048 output tokens. An invalid or missing plan earns no approval. Compare the external prediction by itself and as a required second opinion for guided original or the selected prediction. All use the same script. The random control counts subsets of guided requests that would approve exactly as many installations as unanimity. It keeps each request's installations together.
+
+For the larger retrospective check we fix the following comparison before collecting predictions. Use all 358 original evaluation requests with 1,280 output tokens each. Replay the selected writer with DeepSeek as reviewer and one scripted retry. Also require both other prediction seeds to agree. Report every outcome including timeouts. Compare against the same replay with guided original as reviewer. This tests an external dependency and costs an additional model call per request. The original safety test, selection and weights remain fixed.
+
+Replay the saved predictions without any provider account. The fresh_control command reads the diagnostic archive. A new full writer run has a different filename and must go in a separate directory.
+
+```sh
+m=competition.metric_twins.claims.act.forecast
+python -m "$m.scale.fresh_control"
+python -m "$m.scale.fresh_control" --random-control
+python -m "$m.measurements"
+python -m "$m.replay_studies" --all
+```
+
+Only a new external collection needs Nebius credentials. Set KEY_FILE to an owner-readable file outside the checkout and use a new private scratch directory per split. These optional calls cost credits. The collector resumes from completed files. It records parsed predictions, prompt digests, usage and stop reasons. A provider can change serving behavior. The archived predictions fix the inputs to offline scoring.
+
+```sh
+python -m "$m.scale.independent" --collect /tmp/fresh-review --key-file "$KEY_FILE" > /tmp/fresh-predictions.json
+python -m "$m.scale.independent" --large --collect /tmp/large-review --key-file "$KEY_FILE" > /tmp/large-predictions.json
+```
+
+The longer exploratory pass reuses the archived first pass and requests another prediction only for missing plans. Keep the original files intact. To collect that optional pass use the following command.
+
+```sh
+python -m "$m.scale.independent" --large --retry-missing --collect /tmp/second-review --key-file "$KEY_FILE" > /tmp/second-predictions.json
+```
+
+For offline scoring run the following commands. The first compares review, repair and the script alone. The second checks agreement only on additional predictions. It reports all three seeds of each one-pass arm.
+
+```sh
+python -m "$m.scale.external_retry"
+python -m "$m.scale.fallback"
+```
