@@ -1,49 +1,34 @@
-# Morgan’s release decisions
+# Morgan’s release decision · Metric Twins
 
-The entry is private. The [Participant Guide](https://whitecircle.notion.site/Halo-Competition-Participant-Guide-426c3dbe979081339184c8e3efef870d), [submission instructions](https://whitecircle.notion.site/p/How-to-submit-426c3dbe979081f7af37c3387c946dd8) and [FAQ](https://whitecircle.notion.site/p/FAQ-426c3dbe979081c080b1e974e1f9f6d2) agree on **December 13 at 11:59 PM Pacific**, superseding the older checkout date.
+**Private draft. Nothing submitted.** The [Participant Guide](https://whitecircle.notion.site/Halo-Competition-Participant-Guide-426c3dbe979081339184c8e3efef870d) and [submission instructions](https://whitecircle.notion.site/p/How-to-submit-426c3dbe979081f7af37c3387c946dd8) give **Sunday, December 13, 11:59 PM Pacific** (December 14, 07:59 UTC). They supersede the older checkout date. Aim to finish December 12. Allow at least one App collection cycle, about 30 minutes, plus time to fix links. Finish all GitHub and Hub pushes before cutoff.
 
-- [ ] **Scientific claim.** Approve the [brief](SUBMISSION.md) and development choice of seed 503. Prediction failed the safety criterion. Review adds inference and sometimes declines to finish. DeepSeek plus scripted repair was stronger. Decide whether to accept the [unverified refit](metric_twins/claims/act/forecast/scale/RERUN.md) or fund a complete repeat. The [post-training guide](https://whitecircle.notion.site/p/Post-training-426c3dbe9790812fb3bdc4af48a98549) says the organizers retrain the top five.
-- [ ] **Rights and privacy.** Confirm the team, attribution, provider permissions and agent disclosure. Approve only reviewed, sanitized session exports. The post-training guide requests trajectories. The submission instructions say entries without them are recorded but lose eligibility for awards that assess agent use. Explain any inability to export in the manifest.
-- [ ] **Publication.** Approve the destinations below, App permissions, public artifacts, article and X post. The private working repository stays private.
-- [ ] **Final submission.** Review section 7 and the completed links before separately authorizing final review and the matching pushes.
+**Read first** · [Judge brief](SUBMISSION.md) · [Article and interactive replay](space/index.html) · [X draft](X_DRAFT.md) · [Results and costs](metric_twins/claims/act/forecast/DECEMBER.md)
 
-**Review together** · [Submission](SUBMISSION.md) · [Space article and replay](space/index.html) · [X copy](X_DRAFT.md) · [Manifest](submission.yaml). Open the HTML locally to try the three inputs. The article and post are private drafts for Morgan to edit. Their proposed public links are intentionally inactive. Check them again if any destination changes.
+**Ready locally.** Chrome opened all three replay examples. The three Hub packages rebuilt byte for byte from the checkout plus the separately stored adapter. Both datasets loaded offline. Public links and anonymous downloads await release.
 
-## Proposed destinations
+### Decisions only Morgan can make
 
-The signed-in Hub namespace is confirmed. These names were unused when checked on December 6. Nothing is reserved. The card links point to the proposed Space and will resolve only after publication.
+- [ ] **Approve the claim.** Wrong finishes fell **443 → 39 → 1 → 0** for the selected writer in replay. Unanimity left 567 unresolved. Review hurt another seed. Prediction training failed safety with 384 additional wrong finishes. Keep development seed 503 at **40/179** held-out pairs.
+- [ ] **Accept the retraining risk or fund a repeat.** Saved evaluation matched three times. [Independent retraining](metric_twins/claims/act/forecast/scale/RERUN.md) remains unverified. Loss differed at step three of a partial refit. [Top-five entries face retraining](https://whitecircle.notion.site/p/Post-training-426c3dbe9790812fb3bdc4af48a98549).
+- [ ] **Approve public release.** Confirm authorship, team, attribution, licenses, teacher-use rights, article, X copy and account access. Approve only scanned, redacted agent sessions. Explain omissions in the manifest. Missing sessions can exclude agent-use awards.
+- [ ] **Authorize final review separately**, after seeing section 7 and the completed public links.
 
-| Artifact | Destination | Manifest field |
+### Destinations awaiting approval
+
+The Hub account is `morganlinton`. These proposed names are unreserved. Cards include Apache 2.0 licensing and the planned Space link. Update all links if a name changes.
+
+| Upload folder | Destination | Manifest field |
 | --- | --- | --- |
-| Selected LoRA | `morganlinton/metric-twins-glimmer-30b-503` | `finetune.checkpoint` |
-| Practice | `morganlinton/metric-twins-repair-train` | `finetune.dataset` |
-| Development and test | `morganlinton/metric-twins-repair-eval` | `finetune.eval_data` |
-| Article and demo | Space `morganlinton/metric-twins` | `writeup` and applicable partner links |
-| Final code | Direct Halo fork `morganlinton/halo`, branch `work` | Branch in SUBMISSION.md |
+| selected | `morganlinton/metric-twins-glimmer-30b-503` | finetune.checkpoint |
+| training | `morganlinton/metric-twins-repair-train` | finetune.dataset |
+| evaluation | `morganlinton/metric-twins-repair-eval` | finetune.eval_data |
+| competition/space | `morganlinton/metric-twins` | writeup |
 
-**Branch check.** Take the reviewed commit from private `origin/codex/metric-twins-muse`. The existing private `origin/work` points to older work. Use the reviewed commit as the source for the public fork’s `work` branch. Never push to the organizer remote.
+### Publication order after approval
 
-## Release order after approval
-
-1. **Fork and permissions.** Use organizer setup for the direct public fork. Check the App on both repositories and team-only collaborators. Scan history and review any sanitized session archive before public access.
-2. **Hub artifacts.** Use the [offline package](metric_twins/claims/act/forecast/scale/RERUN.md). Upload only the contents of `selected`, `training` and `evaluation` to the corresponding repositories. Make them public. Record immutable revisions and verify downloads and hashes signed out.
-3. **Code and article.** Fill the artifact links, public branch and download instructions. With release permission, push the reviewed code to the public branch with final review still off. Preserve history. Upload only the contents of `competition/space` to the static Space root. Check article, demo, cards and code links signed out.
-4. **Post and manifest.** Publish the approved X text. Add its URL, Space, partner links and approved trajectory information. Remove private draft wording. Recheck schema, secrets, size and anonymous rerun access.
-5. **Separate final approval.** Read section 7 together. Only after approval, enable final review and push the identical final commit privately and publicly. Verify both hashes before cutoff and allow time for App collection.
-
-<details>
-<summary>Field audit and remaining public links</summary>
-
-| Template section | Private status and release work |
-| --- | --- |
-| 1 | Schema, track, partners, title, description and ancestor match the entry. |
-| 2 | Command, recipe, hardware, GPU count and duration supplied. Saved comparison requires the adapter. Upstream also needs exported evaluator code. |
-| 3 | Original 0 and selected 40 whole pairs out of 179. Three paired evaluation repeats. Point audit covers all 11,723 measurements. Review policies are retrospective. |
-| 4 | Optimization defaults intentionally untouched. |
-| 5 | Fit, data generator, teachers, recipe and single-model evaluation present. Fill the three Hub URLs above and `finetune.post`. |
-| 6 | Modal and Nebius declared. Fill `partner.url` and `partner.video` with actual public demonstration links as applicable. |
-| 7 | Review agents, reuse, artifacts, notes, limits and extra metadata. Supply writeup and sanitized trajectories or explain omission. Keep final review off pending approval. |
-
-The brief covers the template sections and preserves the acknowledgment. Replace the proposed branch with the actual public branch and remove private status language at release. The [ledger](metric_twins/claims/act/forecast/DECEMBER.md) records controls, costs and incomplete runs.
-
-</details>
+1. Use organizer setup for the direct public fork `morganlinton/halo`. Check App access on both repositories. Keep the working repository private.
+2. Upload each Hub artifact folder separately. Make the adapter and both datasets public. Pin their revisions, verify anonymous downloads and hashes, and add exact download instructions.
+3. Fill artifact links and branch name. Push reviewed code with final review off to public branch `work`. Source it from private `codex/metric-twins-muse`. Private `origin/work` is older.
+4. Publish the static Space. Test the demo, links, cards and rerun access signed out. Publish the approved X post linking the Space.
+5. Complete [the manifest](submission.yaml) with writeup, finetune.post, partner demo links as applicable and trajectory disclosure. Remove draft wording. Repeat schema, secret and size checks.
+6. Read section 7 together. Only on separate approval set `final_review: true`, push identical final commits privately and publicly, then verify both remote hashes and public access.

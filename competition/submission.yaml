@@ -34,7 +34,7 @@ partner_tracks: ["nebius", "modal"]
 title: "Metric Twins · Can a coding agent tell when it is done?"
 
 # What you changed, where, and why it is better. Anyone can read it once you push this file to your public fork.
-description: "A wrong finish means the agent declares success on an incorrect repair. Guided original Glimmer review and one scripted retry reduced these claims from 443 to 39 on 1,432 installations in retrospective replay. Halo prediction training alone failed the safety criterion with 384 additional wrong finishes across seeds. The paired GPU result scores the writer alone."
+description: "Wrong finishes fell from 443 to 39 to 1 to 0 in retrospective replay on the same 1,432 installations. A script checked the selected writer against original Glimmer’s prediction and retried rejected repairs once. Requiring agreement from either extra adapter left one wrong finish. Requiring both withheld it along with 139 correct finishes. Unanimity left 865 verified and 567 unresolved. These policies use extra inference. For seed 547, review and retry increased wrong finishes from 27 to 42. The GPU comparison below scores the writer alone, which solved 40/179 held-out pairs. Prediction training failed the safety criterion with 384 additional wrong finishes across seeds. Full independent retraining remains unverified."
 
 # The commit of whitecircle/halo's competition branch that your work starts from: 40 lowercase hex
 # characters. It has to be a Halo commit, not one of your own. setup.sh fills it in. Everything between it

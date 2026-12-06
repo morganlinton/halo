@@ -282,6 +282,18 @@ For the selected writer the first required vote withheld 38 wrong and four corre
 [All threshold counts](scale/results/thresholds.json) include corrections and regressions. Run `python -m competition.metric_twins.claims.act.forecast.scale.thresholds` to recompute them. Both endpoints must match the earlier replay.
 
 
+### When retry damages a correct repair
+
+The [saved review transitions](scale/results/retry-review.json) distinguish errors that survive from errors introduced by retry. Each row uses the same 1,432 installations. Only the writer seed changes. The guided original reviewer and scripted retry are fixed. No extra agreement is required here.
+
+| Writer seed | Wrong before | Wrong after | Already wrong and still wrong | Correct before and wrong after |
+| --- | ---: | ---: | ---: | ---: |
+| 503 | 443 | 39 | 36 | 3 |
+| 547 | 27 | 42 | 3 | 39 |
+| 593 | 119 | 43 | 5 | 38 |
+
+The last two columns sum to wrong after. A withheld claim counts in neither column. For seed 547 the retry introduced more wrong claims than the entire original count. For seed 593 the total fell even though most remaining errors were new. A useful next test would preserve the original patch and compare both candidates against an independently supplied example before accepting a replacement. These saved traces do not establish that such a policy would work.
+
 ### Offline reconciliation
 
 Run `python -m competition.metric_twins.claims.act.forecast.private_audit` from the full entry checkout. The audit compares all 11,723 manifest points with saved results. These comprise 3,848 earlier study points, 3,910 forecast points and 3,965 repair points. The repair count includes 54 additional threshold measurements. Earlier studies retain their own denominators, prompts and controls. The identifier comparisons without the study prefix refer to the earlier adapters. The three Linux SQLite points use their separate version-specific archive.
@@ -303,3 +315,9 @@ The local project suite passed 325 tests and 11 subtests. Full saved-action repl
 ### Private packaging check
 
 The next local pass added the residual breakdown and the Space replay. The suite passed 326 tests and 11 subtests, including the check of all seven article rows against saved policy counts. Full CPU replay and the 11,723-point audit passed. The three Hub folders rebuilt byte for byte. The article passed HTML parsing. This pass spent $0. Public links, anonymous downloads and independent full training remain unverified.
+
+### Final reader check
+
+The headline follows the selected seed through four retrospective policies. The cross-seed transition table above checks how many wrong finishes the retry introduced. Neither analysis changes the selected checkpoint or any recorded score.
+
+A fresh private clone plus the separate archived weights rebuilt the three Hub folders byte for byte. The weights digest and 728 tensor headers checked out. The local Hub reader parsed the Apache 2.0 cards, and the dataset loader opened 4,212 training rows, 48 validation pairs and 179 test pairs. Chrome expanded all three examples and the attribution panel in the local static article. Proposed public links remain unverified. No new inference, retraining or provider spending occurred.

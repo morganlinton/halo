@@ -68,7 +68,11 @@ def check_brief(brief, ledger, extra):
     )
     require(extra["prediction_safety"], f"+{gain:.2f}", f"+{wrong}", f"{totals[1]}/{pairs}", f"{totals[0]}/{pairs}")
     selected = runs["plan1-503"]["totals"]
-    require(brief, f"503 at {selected['whole_pair']}/{selected['pairs']}")
+    require(
+        brief,
+        f"solved {selected['whole_pair']}/{selected['pairs']} held-out pairs",
+        "chose seed 503 on development data",
+    )
     base = runs["base"]["totals"]
     if base["timeout"] != base["attempts"]:
         raise ValueError("Original timeout count changed")
@@ -83,12 +87,25 @@ def check_brief(brief, ledger, extra):
     if failures["verified_plan_counterexamples"] != selected["false_done"]:
         raise ValueError("A wrong finish lacks a prediction counterexample")
     require(brief, f"All {selected['false_done']} wrong finishes")
-    original = read("scale/results/retry-review.json")["final"]["plan1-503"]
+    reviews = read("scale/results/retry-review.json")["final"]
+    for seed in (503, 547, 593):
+        result = reviews[f"plan1-{seed}"]
+        before = result["writer"]["wrong"]
+        after = result["retry"]["wrong"]
+        introduced = result["retry"]["verified_to_wrong"]
+        if before != runs[f"plan1-{seed}"]["totals"]["false_done"]:
+            raise ValueError("Mismatch between writer and replay")
+        require(ledger, row(seed, before, after, after - introduced, introduced))
+        if seed == 547:
+            require(brief, f"seed 547, review and retry increased wrong finishes from {before} to {after}")
+    original = reviews["plan1-503"]
     review = original["review"]
     require(brief, row("Guided review alone", review["verified"], review["wrong"], review["withheld_or_timeout"]))
     retry = original["retry"]
     require(brief, f"fixed {retry['wrong_to_verified']} wrong repairs but broke {retry['verified_to_wrong']} correct")
     thresholds = read("scale/results/thresholds.json")
+    wrong_path = [original["writer"]["wrong"], *(thresholds["503"][str(i)]["wrong"] for i in range(3))]
+    require(brief, " → ".join(map(str, wrong_path)))
     external = read("scale/independent_results/summary.json")
     policies = [original["writer"], *thresholds["503"].values(), external["retry"], external["direct"]]
     labels = (

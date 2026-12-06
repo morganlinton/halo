@@ -31,6 +31,7 @@ code{background:#eef1f5;padding:2px 4px;overflow-wrap:anywhere}pre{white-space:p
 <details><summary>Input <code>:</code></summary>Expected <code>:</code>. Both returned <code>Q</code>. The reviewers agreed on the reverse substitution. The third prediction got it right.</details>
 <small>Replay of a held-out synthetic Python ticket. No model runs in this page.</small>
 </aside>
+<p><strong>Wrong finishes in replay &nbsp; 443 → 39 → 1 → 0</strong><br>Review and a scripted retry reduced errors for the selected writer. Extra votes withheld more claims. Unanimity left 567 of 1,432 installations unresolved.</p>
 <h2>What training changed</h2>
 <p>We used Halo supervised fine-tuning with rank-64 LoRA on Meta Muse Glimmer 30B. Ordinary training teaches the next tool action. Prediction training first asks the agent to express the intended behavior as a Python function. A third arm adds explicit comparison labels. We matched formatted token budgets. Supervised tokens differ.</p>
 <p>Each pair changes the request while keeping the interface fixed. Each request runs on four installations, with neither, either or both helpers already working. A pair counts only if all eight runs finish, pass the check and match the request. A separate equivalence checker can find inputs that disprove a claimed repair in this restricted string language.</p>
@@ -51,7 +52,7 @@ code{background:#eef1f5;padding:2px 4px;overflow-wrap:anywhere}pre{white-space:p
 <tr><th scope="row">DeepSeek and script alone</th><td>1,212</td><td>0</td><td>220</td></tr>
 </tbody></table>
 <p>Retry fixed 357 wrong repairs and broke three correct ones. In all 39 remaining errors the reviewer predicted the wrong behavior. In 20 it predicted exactly what the opposite request asked for. In 35, knowing the correct output for the existing probe would already have exposed the mistake.</p>
-<p>The one-extra-vote rule was exploratory. Requiring both votes caught the last error above but withheld another 139 correct finishes. Zero observed errors does not guarantee safety. The strongest external control used DeepSeek V4.1 Flash 1017 fast predictions and scripted repair without the trained writer.</p>
+<p>The review effect varied by writer. For seed 547, review and retry increased wrong finishes from 27 to 42. The one-extra-vote rule was exploratory. Requiring both votes caught the last error above but withheld another 139 correct finishes. Zero observed errors does not guarantee safety. The strongest external control used DeepSeek V4.1 Flash 1017 fast predictions and scripted repair without the trained writer.</p>
 <p>On 16 fresh pairs, agreement with scripted repair reduced wrong finishes from nine to zero and verified finishes from 107 to 96. The full fresh writer timed out after 54 of 128 episodes. We have no complete end-to-end score there. These are synthetic tasks with repeated installations. Real repository performance remains unknown.</p>
 <h2>Reproduce the study</h2>
 <p>The <a href="https://github.com/morganlinton/halo/tree/work">entry branch</a> contains the simulator, generator and saved actions. From the checkout root, replay review and inspect the example above with Python 3.12 and PyYAML.</p>
