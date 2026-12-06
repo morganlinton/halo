@@ -81,3 +81,13 @@ python -m "$m.executable" score "$out/program-pilot" --record
 This exploratory replay was designed after the first study and before scoring the direct controls. Start with each checked comparison-model stop. Use the direct model's final code at the same seed as a second proposal, even if it timed out. Exclude withheld observations. Flag disagreement on the public input. If the outputs agree, compare the two proposed wrapper expressions for each tool, take the shortest distinguishing input found and run both whole implementations on it. Only flag a difference that survives the installed helper. Skip unsupported expression comparisons. No reference output, helper source or private fixture guides input selection.
 
 Report how many additional false stops and working repairs would be flagged for review. Equal answers can both be wrong. This costs a second model rollout and allows an extra black-box test outside the original action budget. It changes no model score. Replay with `python -m competition.metric_twins.claims.act.forecast.disagreement`.
+
+## Score one checkpoint against original Glimmer
+
+In the same pinned image, supply a local adapter directory containing its config and safetensors file. The evaluator records hashes, runs the base first and then the adapter with identical prompts and decoding, writes traces and replays the generated code. Use an unused output path. For the separate executable pilot append `--program` to use its interface for both models and score the original four suites.
+
+```sh
+python -m competition.metric_twins.claims.act.forecast.evaluate /tmp/new-scores /tmp/adapter
+```
+
+Export readable tickets, initial prompts, teaching conversations and a separate grading file with `python -m competition.metric_twins.claims.act.forecast.export /tmp/forecast-data --program`. The prompts use the matched interface. The optional flag includes the pilot training conversations. Keep grading files out of model inputs.

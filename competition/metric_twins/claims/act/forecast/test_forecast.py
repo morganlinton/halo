@@ -134,3 +134,14 @@ def test_program_predicts_before_observation_and_never_executes_arbitrary_code()
     e = executable.sessions()["legacy/00-00"]
     e.step("PLAN open('anything')")
     assert e.forecast is None and e.history[-1][1] == "Invalid action"
+
+
+def test_export_keeps_grading_separate(tmp_path):
+    from .export import export  # noqa: PLC0415
+
+    root = tmp_path / "data"
+    export(root, True)
+    prompts = [json.loads(s) for s in (root / "prompts.jsonl").read_text().splitlines()]
+    assert len(prompts) == 272
+    assert all(set(p) == {"id", "messages"} and "Each tool must return" not in str(p) for p in prompts)
+    assert len((root / "grading-only.jsonl").read_text().splitlines()) == len(prompts)
