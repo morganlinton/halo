@@ -1,6 +1,6 @@
 # Morgan’s release decision · Metric Twins
 
-**Keep candidate 1. Nothing submitted.** [Official cutoff](https://github.com/whitecircle/halo/tree/4a6c0a60) · **Sunday, December 13, 2026, 11:59 PM Pacific** (December 14, 07:59 UTC).
+**Keep candidate 1. Nothing submitted.** [Official cutoff](https://github.com/whitecircle/halo/blob/4a6c0a60420262c1da8de11b32277a0d1bc1581b/README.md) · **Sunday, December 13, 2026, 11:59 PM Pacific** (December 14, 07:59 UTC).
 
 **Read first** · [Judge brief](SUBMISSION.md) · [Article and interactive replay](space/index.html) · [X draft](X_DRAFT.md) · [Results and costs](metric_twins/claims/act/forecast/DECEMBER.md)
 
@@ -21,7 +21,7 @@ Both errors repeated one reversed substitution. Writer 503 was already wrong. Sc
 - [ ] **Claim.** Recommend either vote. Unanimity withheld another 1,495 correct finishes to remove two errors.
 - [ ] **Risk.** Accept and disclose the failed training safety criterion (384 additional wrong finishes) and development choice 503 at 40/179 held-out pairs. [Full retraining remains unverified](metric_twins/claims/act/forecast/scale/RERUN.md). Three evaluations matched. Loss diverged at step 3 of a 20/234-step refit.
 - [ ] **Rights.** Confirm team, attribution, licenses, teacher use, redacted sessions, article and X copy. Explain omissions that may exclude agent-use awards.
-- [ ] **Timing.** Review today and authorize release when ready. If you do nothing, everything stays private. Reserve December 12 for all steps below. That leaves December 13 for fixes. Allow more than one 30-minute App collection cycle before cutoff.
+- [ ] **Timing.** Review now and authorize release when ready. If you wait, everything stays private and no entry is submitted. Start December 12 in the morning and verify public access that day. Reserve December 13 for fixes. Allow more than one 30-minute App collection cycle before cutoff.
 
 ### Proposed Hub destinations
 

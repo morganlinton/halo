@@ -148,6 +148,9 @@ def check_detectors(brief, ledger, extra):
         f"{totals['writer_timeout']} timed out, {totals['review_unresolved']} stopped at review and {totals['vote_withheld']} lacked an extra vote",
     )
     writers = read("scale/results/opposite-check.json")["final"]
+    for seed, policies in writers.items():
+        names = ("retry", "both_reverse_veto", "forward_consensus_against_veto", "combined_veto", "either")
+        require(ledger, row(seed, *(f"{policies[k]['verified']} / {policies[k]['wrong']}" for k in names)))
     transfer = read("scale/results/veto-transfer.json")
     versions = read("sources/results/veto.json")["normal"]
 
@@ -210,6 +213,18 @@ def check_brief(brief, ledger, extra):
         pairs += plan["pairs"]
         primary += comparison["whole_pair"]
     article = (ENTRY / "space/index.html").read_text()
+    for label, arm, passes in (
+        ("Ordinary", "plain", 1),
+        ("Predict", "plan", 1),
+        ("Predict and compare", "compare", 1),
+        ("Ordinary", "plain", 2),
+        ("Predict and compare", "compare", 2),
+    ):
+        scores = [runs[f"{arm}{passes}-{seed}"]["totals"] for seed in (503, 547, 593)]
+        require(
+            ledger,
+            row(label, passes, *(" / ".join(str(score[k]) for score in scores) for k in ("whole_pair", "false_done"))),
+        )
     primary_wrong = sum(runs[f"compare1-{seed}"]["totals"]["false_done"] for seed in (503, 547, 593))
     require(
         article,
@@ -441,7 +456,8 @@ def verify():
     if repair + forecast + earlier != len(rows):
         raise ValueError("Unaccounted manifest points")
     ledger = (ROOT / "DECEMBER.md").read_text()
-    require(ledger, f"{len(rows):,} checked points", f"{repair:,} repair points")
+    require(ledger.split("## One-pass", 1)[0], f"The current manifest has {len(rows):,} checked points.")
+    require(ledger, f"{repair:,} repair points")
     brief = (ENTRY / "SUBMISSION.md").read_text()
     check_brief(brief, ledger, manifest["extra"])
     check_packet((ENTRY / "MORGAN_REVIEW.md").read_text(), brief, manifest["extra"])
