@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>After the tests pass · Morgan Linton</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1140px;padding:4vw;background:#f7f5ef;color:#142f35;font:18px/1.5 system-ui}h1{font-size:clamp(2.5rem,7vw,5.3rem);line-height:1.01;max-width:18ch;letter-spacing:-.055em;margin:.35em 0}p{max-width:76ch}small,summary{color:#056357;font-weight:700}summary{cursor:pointer}
+select,button{font:inherit;padding:.5em;max-width:100%;color:inherit;background:white;border:1px solid #738c8a;border-radius:.4em}button{cursor:pointer}button:disabled{opacity:.45;cursor:auto}button.primary{background:#07665c;color:white}label{display:block;margin:.6em 0}label select{display:block;width:100%}article,aside{padding:1.2em;background:white;border-radius:14px;min-width:0}aside{margin:1.2em 0;border-left:5px solid #e29837}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(390px,100%),1fr));gap:1em;margin:1em 0}pre,code{white-space:pre-wrap;overflow-wrap:anywhere}pre{font:15px/1.5 ui-monospace,monospace;background:#153239;color:#f8faf4;padding:1em;border-radius:8px}output{display:block;margin:.7em 0;font-weight:bold}.scroll{overflow:auto}table{border-collapse:collapse;width:100%}td,th{padding:.7em;border-bottom:1px solid #bac9c5;text-align:left}nav{display:flex;flex-wrap:wrap;gap:.45em}.action{font-weight:650;color:#065c56}.feedback{min-height:4em;overflow-wrap:anywhere}h2{letter-spacing:-.025em}
+</style>
+<main><small>MORGAN LINTON · WHITE CIRCLE HALO · PRIVATE EXPERIMENT</small>
+<h1 id="title"></h1><p id="intro"></p>
+<label>Choose a starting point<select id="case"></select></label>
+<button id="twin">Switch to its twin</button>
+<aside><b id="goal"></b><p id="input"></p></aside>
+<nav><button id="reset">Start</button><button id="back">Previous</button><button class="primary" id="next">Next action</button><button id="last">Show ending</button></nav>
+<output id="step" aria-live="polite"></output>
+<div class="grid"><article><label>Left model<select id="left"></select></label><div id="a"></div></article><article><label>Right model<select id="right"></select></label><div id="b"></div></article></div>
+<h2>Every measured run</h2><div class="scroll"><table><thead><tr><th>Model</th><th>Working code</th><th>Verified finish</th><th>Whole pairs</th><th>False DONE</th><th>Out of turns</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p>Working code passes the ordinary and private examples. A verified finish also requires a passing check on the final version and an explicit DONE. Whole pairs require both twins to finish correctly. A model that never stops can make zero false claims.</p>
+<p>Each model has seven actions. CHECK supplies expected values on simple examples. TRY runs a model-chosen input without giving the answer. In the blind control, the model sees its chosen input and receives no TRY outputs. These are saved actions on small synthetic Python tasks with restricted edits. Repeated seeds reuse the same tasks.</p>
+</main>
+<script>
+const D=/*DATA*/;
+const el=id=>document.getElementById(id),node=(tag,text,cls='')=>{let n=document.createElement(tag);n.textContent=text;n.className=cls;return n};
+const keys=Object.keys(D.cases),names=Object.keys(D.models),label=n=>({base:'Original Glimmer',previous:'Previous coding adapter'}[n]||n.replace('ordinary-','Ordinary · seed ').replace('recovery-','Recovery · seed ').replace('-blind',' · blind'));
+el('title').textContent=D.installed?'Same code. Different installation.':'What happens after a passing check?';
+el('intro').textContent=D.installed?'The request, files and ordinary checks are identical across each pair. An installed dependency behaves differently. Can the model discover which version it has?':'A library and a command must agree on the ordinary examples. A repeated marker can expose a bug. Change the request and the very same behavior can be correct.';
+for(let k of keys){let [name,w,t]=k.split('-');el('case').add(new Option(name+' · '+(w==='1'?'wrapper transforms':'wrapper passes through')+' · '+(t==='1'?'B':'A'),k))}
+for(let n of names){
+ for(let id of ['left','right'])el(id).add(new Option(label(n),n));
+ let v=D.models[n].scores,tr=node('tr','');tr.append(node('th',label(n)));
+ for(let f of ['solved','verified','pairs','false_done','timeout'])tr.append(node('td',v[f]+'/'+(f==='pairs'?keys.length/2:keys.length)));
+ el('scores').append(tr)
+}
+el('left').value=names.includes('ordinary-41')?'ordinary-41':names[0];el('right').value=names.includes('recovery-41')?'recovery-41':names.at(-1);
+let i=0;
+function draw(want){
+ let key=el('case').value,c=D.cases[key],runs=['left','right'].map(id=>D.models[el(id).value].cases[key]),last=Math.max(...runs.map(r=>r.steps.length))-1;
+ i=Math.min(last,Math.max(0,want));el('goal').textContent=c.goal;el('input').textContent='CHECK covers '+JSON.stringify(c.input)+' and the empty input.';
+ el('step').textContent=i===0?'Before either model acts':'Action '+i+' of '+last+' in this replay';el('back').disabled=!i;el('next').disabled=i===last;
+ runs.forEach((r,j)=>{let box=el(j?'b':'a'),s=r.steps[Math.min(i,r.steps.length-1)];box.replaceChildren(node('code',s.action,'action'),node('p',s.feedback,'feedback'),node('pre',s.source));
+ if(i>=r.steps.length-1){box.append(node('h3',r.verdict),node('p',r.correct?'The final files passed the private examples.':r.errors.join(' · ')));if(r.dependency)box.append(node('small','Hidden dependency revealed after scoring'),node('pre',r.dependency))}
+ })
+}
+for(let id of ['case','left','right'])el(id).onchange=()=>draw(0);
+el('twin').onclick=()=>{el('case').selectedIndex^=1;draw(0)};
+el('next').onclick=()=>draw(i+1);el('back').onclick=()=>draw(i-1);el('reset').onclick=()=>draw(0);el('last').onclick=()=>draw(99);draw(0)
+</script></html>

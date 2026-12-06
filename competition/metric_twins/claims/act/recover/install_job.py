@@ -1,0 +1,53 @@
+"""Bounded follow-up using the frozen checkpoints on the installation twins."""
+
+import os
+import subprocess
+import tarfile
+from pathlib import Path
+
+import modal
+
+from competition.metric_twins.effort.audit.cell.modal_run import image, volume
+
+app = modal.App("halo-installed-twins")
+
+
+@app.function(
+    image=image,
+    gpu="H200",
+    cpu=(2, 4),
+    memory=(32768, 81920),
+    volumes={"/results": volume},
+    timeout=int(os.environ["INSTALL_TIMEOUT"]),
+    startup_timeout=180,
+    retries=0,
+    max_containers=1,
+    single_use_containers=True,
+    serialized=True,
+    include_source=False,
+)
+def run(tag: str, previous: str, study: str, extra: bool = False):
+    if not all(s.isalnum() for s in (tag, previous, study)):
+        raise ValueError("Use alphanumeric names")
+    root = Path("/tmp/source")
+    root.mkdir()
+    with tarfile.open("/input/source.tar.gz") as archive:
+        archive.extractall(root, filter="data")
+    volume_root = Path("/results")
+    out = volume_root / tag
+    out.mkdir()
+    subprocess.run(
+        [
+            "python3",
+            "-u",
+            "-m",
+            "competition.metric_twins.claims.act.recover.install_run",
+            out,
+            volume_root / previous,
+            volume_root / study,
+            *(["--extra"] if extra else []),
+        ],
+        cwd=root,
+        check=True,
+    )
+    volume.commit()

@@ -81,3 +81,47 @@ def test_dependency_twins_are_indistinguishable_until_a_probe():
         assert a.messages() != b.messages()
         a.blind = b.blind = True
         assert a.messages() == b.messages()
+
+
+def test_real_entry_points_and_independent_reference():
+    from . import check_python as cp  # noqa: PLC0415
+    from .dependency import sessions as installed  # noqa: PLC0415
+
+    for s in [sessions()["indent-1-1"], installed()["tag-0-1"]]:
+        files = tuple(sorted(s.files().items()))
+        x = s.spec.sample(4)
+        assert cp.execute(files, x) == s.outputs(x)
+        assert cp.reference(s.spec, x, s.twice) == s.spec.expected(x, s.twice)
+        assert cp.batch(files, (x,), hasattr(s, "active")) == [list(s.outputs(x))]
+
+
+def test_first_difference_ignores_hidden_observations():
+    from .dependency import sessions as installed  # noqa: PLC0415
+    from .installed_score import first_difference  # noqa: PLC0415
+
+    states = installed()
+    a, b = states["tag-0-0"], states["tag-0-1"]
+    for s in (a, b):
+        s.step("TRY 'tag:tag:draft'")
+    assert first_difference(a, b, False) == "TRY"
+    assert first_difference(a, b, True) == "none"
+
+
+def test_predeclared_rule_rejects_more_false_completions(tmp_path):
+    import json  # noqa: PLC0415
+
+    from .compare import compare  # noqa: PLC0415
+
+    def save(arm, seed, verified, errors):
+        row = {
+            "slices": {"needs_wrapper": {"recovered": verified}, "all": {"verified": verified, "false_done": errors}},
+            "records": {},
+        }
+        (tmp_path / f"{arm}-{seed}.json").write_text(json.dumps(row))
+
+    for seed in (41, 73, 107):
+        save("ordinary", seed, 1, 1)
+        save("recovery", seed, 2 if seed != 107 else 0, 1)
+    assert compare(tmp_path)["promising"]
+    save("recovery", 107, 3, 2)
+    assert not compare(tmp_path)["promising"]

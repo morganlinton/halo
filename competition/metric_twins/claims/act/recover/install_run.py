@@ -1,0 +1,53 @@
+"""One base load, one active adapter at a time, identical greedy decoding throughout."""
+
+import argparse
+import hashlib
+from pathlib import Path
+
+from ..run import decoder, load_base, rollout
+from .dependency import sessions
+
+
+def main():
+    from peft import PeftModel  # noqa: PLC0415
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("out", type=Path)
+    parser.add_argument("previous", type=Path)
+    parser.add_argument("study", type=Path)
+    parser.add_argument("--extra", action="store_true")
+    args = parser.parse_args()
+    tok, model = load_base()
+    root = Path("competition/metric_twins/claims/act")
+    arms = ["base", "previous", "ordinary-41", "recovery-41", "recovery-41-blind"]
+    if args.extra:
+        arms.extend(["ordinary-73", "recovery-73", "ordinary-107", "recovery-107"])
+    loaded = set()
+    for arm in arms:
+        name = arm.removesuffix("-blind")
+        if name != "base":
+            if name not in loaded:
+                weights = args.previous if name == "previous" else args.study / name
+                digest_path = (
+                    root / "results/weights.sha256"
+                    if name == "previous"
+                    else root / "recover/results" / name / "weights.sha256"
+                )
+                with (weights / "adapter_model.safetensors").open("rb") as f:
+                    if hashlib.file_digest(f, "sha256").hexdigest() != digest_path.read_text().strip():
+                        raise ValueError("Unexpected checkpoint")
+                if loaded:
+                    model.load_adapter(str(weights), adapter_name=name)
+                else:
+                    model = PeftModel.from_pretrained(model, str(weights), adapter_name=name)
+                loaded.add(name)
+            model.set_adapter(name)
+        states = sessions()
+        for s in states.values():
+            s.blind = arm.endswith("-blind")
+        rollout(args.out / (arm + ".jsonl"), decoder(tok, model, None), states=states)
+        (args.out / (arm + ".complete")).write_text("complete\n")
+
+
+if __name__ == "__main__":
+    main()

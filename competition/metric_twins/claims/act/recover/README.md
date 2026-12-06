@@ -23,3 +23,21 @@ Finally suppress all TRY outputs for each recovery adapter while retaining its a
 Before inspecting the first comparison, freeze a separate installation test. Each pair presents identical code, request, ordinary examples and passing CHECK. An installed function whose implementation is hidden either does nothing or applies one more transformation. The library starts correct. The command needs two transformations in total. One twin needs repair and the other must stay working. The only information about the installed version comes from observed behavior. A sufficiently discriminating TRY can expose it. Repeating a delimiter just a few times may still be insufficient.
 
 Use six fresh specifications with two starting wrappers each. Count whole pairs verified out of twelve, individual verified finishes, preservation, actual repairs, false claims and timeouts. Compare original, previous, matched ordinary seed 41 and recovery seed 41. Also suppress TRY observations for recovery seed 41. Freeze this seed regardless of the first scores. If the budget allows, add both other matched seeds. Hidden dependencies can also be probed by temporarily editing code and running CHECK. Inspect paired actions before attributing a difference to TRY. Masked runs are controls. Never count withheld evidence as a discovery. No model trains on this panel.
+
+## Reproduction
+
+Use the parent coding pilot’s pinned Glimmer revision and Halo image. Run from the checkout root. Generate practice locally, then train in the image. Repeat both arms at seeds 41, 73 and 107 with fresh paths. The adapter is under checkpoint-12.
+
+```sh
+m=competition.metric_twins.claims.act.recover
+python -m "$m.practice" /tmp/practice
+python -m competition.metric_twins.muse.train vanilla 41 /tmp/practice/recovery /tmp/new
+python -m "$m.predict" /tmp/base.jsonl
+python -m "$m.predict" /tmp/trained.jsonl --adapter /tmp/new/checkpoint-12
+python -m "$m.predict" /tmp/blind.jsonl --adapter /tmp/new/checkpoint-12 --blind
+python -m "$m.score" /tmp/trained.jsonl
+```
+
+The earlier coding pilot is a separate checkpoint. Use the same prediction command with its path. The private launchers expect the mounted checkpoints and a clean source archive. The installation runner takes a new output folder, the earlier pilot adapter and a folder containing the new adapters named by arm and seed. Its optional extra flag includes the remaining seeds. Only the installation implementation is hidden. The protocol tells every model that two possible versions exist.
+
+The independent replay regenerates the lesson bytes, checks the training schedules, rebuilds actions and executes the reconstructed Python entry points on every recorded observation and final grading input. Identical executions are cached. A second specification uses regular expressions on additional combinations of case, punctuation, Unicode and whitespace. This broader check was added during the run before inspecting predictions. It leaves the primary score unchanged. Blind traces retain actual observations for auditing. The prompt builder masks those observations before the next model call. A probe that would expose an error in a blind trace does not establish that the model saw it.
