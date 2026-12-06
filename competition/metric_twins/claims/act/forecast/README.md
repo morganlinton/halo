@@ -36,3 +36,19 @@ python -m "$m.follow_score" --root "$out/follow" --record
 ```
 
 Without `--fresh` the follow-up checks the first six adapters against archived hashes. For offline replay use `python -m "$m.score"`, `python -m "$m.audit"` and `python -m "$m.follow_score"`. The audit rebuilds the first two curricula and checks the training records.
+
+## One-command checks
+
+From the checkout root, replay the archived actions, execute the repairs, rebuild training data and check every recorded aggregate with Python and PyYAML.
+
+```sh
+python -m competition.metric_twins.claims.act.forecast.verify
+```
+
+To train and evaluate all nine adapters from scratch in the pinned image, use a new directory. This full research run takes longer than a short judging replay. The two private jobs split it after the first six fits. No model upload or tracking service is required.
+
+```sh
+bash competition/metric_twins/claims/act/forecast/reproduce.sh /tmp/glimmer-prediction-study
+```
+
+Build the offline walkthrough with `python -m competition.metric_twins.claims.act.forecast.view /tmp/forecast.html`. It displays saved actions and separates the private grader's counterexample from the model's observations.
