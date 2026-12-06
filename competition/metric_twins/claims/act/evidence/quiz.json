@@ -1,0 +1,103 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+  "prompt": "Draft 16 synthetic acceptance requirements for independent developer utilities called scan and render. Output a JSON array only, one [kind,marker,word,ticket] per marker below in order. Each ticket should read like a concise, realistic issue from a maintainer of a different software tool, at most two sentences. Both utilities transform the original input independently, identically, preserving everything else. Describe the exact rule and literal marker in each ticket. Vary voice and wording. No code, solutions, examples, personal data or real projects. Choose a distinct lowercase alphabetic word (4-9 letters) appropriate to each context. Kinds and markers: prefix (drop just one leading occurrence when present): ci7/, dbg9:, mod8_, pkg6-. suffix (drop just one trailing occurrence when present): .out7, -gen9, _v8, .map6. collapse (replace each nonoverlapping doubled marker with a single copy in a single left-to-right pass): %, &, ^, $. expand (double every individual occurrence exactly once, including adjacent occurrences): ?, =, !, ~. Quote the literal in backticks. Do not change the markers.",
+  "rows": [
+    [
+      "prefix",
+      "ci7/",
+      "build",
+      "Please have scan and render each remove just one leading `ci7/` when present, independently applying that same rule to the original input and leaving all other content unchanged; our build aggregator relies on this exact prefix behavior."
+    ],
+    [
+      "prefix",
+      "dbg9:",
+      "debug",
+      "Neither scan nor render should overstrip debug prefixes: each must drop exactly one leading `dbg9:` if it occurs and preserve every other byte; the trace viewer expects this identical behavior."
+    ],
+    [
+      "prefix",
+      "mod8_",
+      "module",
+      "For our module loader, scan and render need to independently drop only the first leading `mod8_` when it is present, with no other edits to the input."
+    ],
+    [
+      "prefix",
+      "pkg6-",
+      "package",
+      "Package inspection depends on both scan and render removing a single leading `pkg6-` when present and otherwise leaving the original input intact."
+    ],
+    [
+      "suffix",
+      ".out7",
+      "artifact",
+      "Please make scan and render strip just one trailing `.out7` when present, each working independently on the original input while preserving everything else; the artifact index depends on that exact suffix rule."
+    ],
+    [
+      "suffix",
+      "-gen9",
+      "generated",
+      "Our generated-file tracker needs scan and render to remove only one trailing `-gen9` if present, with both utilities applying the rule identically and preserving all other content."
+    ],
+    [
+      "suffix",
+      "_v8",
+      "version",
+      "Update scan and render so each drops exactly one trailing `_v8` when present, independently and without altering any other characters; version discovery relies on this."
+    ],
+    [
+      "suffix",
+      ".map6",
+      "mapping",
+      "The mapping consumer expects scan and render to remove just a single trailing `.map6` if it appears, leaving the rest of the original input unchanged."
+    ],
+    [
+      "collapse",
+      "%",
+      "percent",
+      "Both scan and render should replace each nonoverlapping doubled `%` with a single copy during one left-to-right pass, independently applying that rule to the original input and preserving everything else."
+    ],
+    [
+      "collapse",
+      "&",
+      "ampersand",
+      "For chart export, scan and render must collapse each nonoverlapping doubled `&` to one copy in a single left-to-right pass, with no changes to surrounding content."
+    ],
+    [
+      "collapse",
+      "^",
+      "caret",
+      "Please adjust both scan and render to reduce each nonoverlapping doubled `^` to one copy during a single left-to-right pass, independently and identically on the original input."
+    ],
+    [
+      "collapse",
+      "$",
+      "dollar",
+      "Our ledger pipeline needs scan and render to replace every nonoverlapping doubled `$` with a single copy in one left-to-right pass while leaving other content untouched."
+    ],
+    [
+      "expand",
+      "?",
+      "query",
+      "Both scan and render should double every individual `?` exactly once, including adjacent occurrences, and preserve all other content in the original input."
+    ],
+    [
+      "expand",
+      "=",
+      "equals",
+      "Please have scan and render double each individual `=` exactly once, even when occurrences are adjacent, applying the same rule independently and leaving everything else unchanged."
+    ],
+    [
+      "expand",
+      "!",
+      "bang",
+      "Our notification formatter needs scan and render to double every `!` occurrence exactly once, including adjacent ones, without modifying any other content."
+    ],
+    [
+      "expand",
+      "~",
+      "tilde",
+      "Make both scan and render duplicate every individual `~` exactly once, including adjacent occurrences, independently processing the original input and preserving all else."
+    ]
+  ],
+  "edits": "Restored the dollar row and punctuation spacing after Markdown rendering. Clarified doubling for equals."
+}

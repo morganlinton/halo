@@ -1,0 +1,114 @@
+{
+  "model": "zai-org/GLM-5.4",
+  "prompt": "Write a JSON array in a single fenced json block. Make one original software maintenance ticket per marker below, in order. Each row is [kind,marker,word,ticket]. Invent a different realistic developer workflow and different lowercase alphabetic sample word per row. In every ticket two independent utilities scan and render must EACH perform the same transformation on the original input and preserve everything else. State the precise rule and literal marker in natural language. No solution, code, example or personal data. Vary style. No length target. Prefix group (kind prefix, remove exactly one leading marker if present): src9/, tmp4:, job3_, rev5-, lib2., env7/. Suffix group (kind suffix, drop only one trailing marker if present): .tmp4, -dev3, _old2, .log9, .cfg7, -rc8. Collapse group (kind collapse, replace all nonoverlapping doubled markers with a single copy in one left-to-right pass): :, /, _, -, +, |. Return all 18 rows.",
+  "rows": [
+    [
+      "prefix",
+      "src9/",
+      "build",
+      "Bug: the nightly artifact report shows paths rooted at the legacy source directory. Both the license scan utility and the HTML render utility read the raw path list emitted by the build system, and each must independently strip exactly one leading copy of the literal marker src9/ from every path before using it. A path that does not begin with that marker passes through untouched; never remove a second copy or any interior occurrence, and preserve the rest of each path byte for byte. The two utilities must stay in lockstep so the report and the rendered page agree."
+    ],
+    [
+      "prefix",
+      "tmp4:",
+      "cache",
+      "Maintenance task: job labels arriving from the cache warmer sometimes carry a temporary namespace prefix left behind by an old prototype. Update the dependency scan tool and the dashboard render tool so that each one, working from the original label string, removes one leading occurrence of the literal marker tmp4: when present. A label lacking the prefix is left exactly as received, interior matches are ignored, and no other characters may be altered. Each tool must apply the rule itself rather than reusing the other's output."
+    ],
+    [
+      "prefix",
+      "job3_",
+      "merge",
+      "During merge queue triage we noticed scheduler entries duplicated a job namespace prefix after the retry refactor. The queue scan utility and the status render utility both consume the original entry names, and each must delete exactly one leading instance of the literal marker job3_ if the name begins with it. Nothing else in the entry may change: trailing content, interior copies of the marker, and entries without the prefix stay as they are. Please keep the behavior identical in both utilities."
+    ],
+    [
+      "prefix",
+      "rev5-",
+      "release",
+      "Checklist item for the next release train: revision tags exported by the branch tooling arrive inconsistently prefixed. Before tags reach the artifact scan utility and the changelog render utility, each utility on its own must strip a single leading copy of the literal marker rev5- from the tag it receives, and only when the tag starts with that marker. Tags that do not match keep their full text, at most one copy is removed, and every remaining character is preserved. Matching output from the two utilities is the acceptance criterion."
+    ],
+    [
+      "prefix",
+      "lib2.",
+      "vendor",
+      "The linker notes say dependency identifiers coming from the vendor mirror have a stale library namespace glued to the front. In the graph scan utility and the dependency render utility, apply the same normalization: given the original identifier, remove one leading occurrence of the literal marker lib2. only if it sits at the very start. Identifiers without that leading marker, and everything following the removed copy, must come through unchanged; repeated or interior copies are out of scope. Each utility performs the check against its own copy of the input."
+    ],
+    [
+      "prefix",
+      "env7/",
+      "sync",
+      "Config sync follow-up: variable names imported from the shared environment sometimes begin with an environment scope segment that consumers no longer expect. Both the drift scan utility and the config render utility must, starting from the original variable name, drop exactly one leading copy of the literal marker env7/ when the name begins with it, and otherwise leave the name alone. Do not remove further copies, do not alter any other characters, and do not let one utility feed its trimmed result to the other; each normalizes independently."
+    ],
+    [
+      "suffix",
+      ".tmp4",
+      "watch",
+      "Editor integration bug: the file watcher still sees backup documents ending with a temporary extension. Fix the watcher's scan utility and the change-list render utility so each independently removes one trailing occurrence of the literal marker .tmp4 from a filename, but only when the filename ends with that marker. Filenames ending in anything else, interior occurrences, and a second trailing copy must all be left exactly as found. Everything before the dropped marker is preserved verbatim."
+    ],
+    [
+      "suffix",
+      "-dev3",
+      "package",
+      "Registry cleanup: channel labels published from the development pipeline carry a channel suffix that the promoted feeds should not show. The audit scan utility and the badge render utility both read the original label, and each must delete exactly one trailing copy of the literal marker -dev3 if the label ends with it. Labels that do not end with the marker pass through untouched, no other characters may change, and only a single trailing copy may be dropped. Keep both utilities behaving identically."
+    ],
+    [
+      "suffix",
+      "_old2",
+      "audit",
+      "Data migration note: legacy column aliases exported by the audit job still wear an old-schema suffix. When the schema scan utility and the documentation render utility process the original alias, each must strip one trailing instance of the literal marker _old2, and only when the alias truly ends with that marker. Aliases without the suffix keep their full text; an additional trailing copy and all interior text are preserved. The two utilities apply the rule separately to the same original input."
+    ],
+    [
+      "suffix",
+      ".log9",
+      "trace",
+      "Observability tidy-up: rotated stream names coming out of the trace collector end with a rotated-log tag the newer pipeline no longer expects. Have the intake scan utility and the timeline render utility each, given the original stream name, drop one trailing copy of the literal marker .log9 if it appears at the end. Nothing else may be removed or reordered; names that do not end with the marker stay unchanged, and only one trailing copy goes. Both utilities need the same rule so counts and display remain aligned."
+    ],
+    [
+      "suffix",
+      ".cfg7",
+      "bundle",
+      "Settings export glitch: profile names bundled by the desktop client arrive carrying a config-file suffix. In the profile scan utility and the settings render utility, remove exactly one trailing occurrence of the literal marker .cfg7 from the original profile name when the name ends with it; otherwise leave the name as received. Preserve every remaining character, ignore interior matches, and never remove more than the single trailing copy. Each utility must normalize its own copy of the original name."
+    ],
+    [
+      "suffix",
+      "-rc8",
+      "smoke",
+      "Release notes task: candidate labels produced by the smoke pipeline still wear a release-candidate suffix. The manifest scan utility and the notes render utility must each independently erase one trailing copy of the literal marker -rc8 from the label they receive, but only if the label ends with that exact marker. Labels ending differently pass through unchanged, extra copies elsewhere are untouched, and all other characters survive as-is. Consistent behavior across the two utilities is required before the next publish."
+    ],
+    [
+      "collapse",
+      ":",
+      "deploy",
+      "After the deploy templating change, container image references occasionally contain doubled separators where segments were concatenated. Teach the reference scan utility and the summary render utility the same fix: reading the original reference left to right in a single pass, replace every nonoverlapping pair of adjacent copies of the literal marker : with one copy, then move on past the replacement without rescanning it. Lone markers and all other characters stay exactly as they were, and each utility applies the pass to the original reference on its own."
+    ],
+    [
+      "collapse",
+      "/",
+      "branch",
+      "Path joiner regression: generated archive paths for each branch sometimes contain adjacent duplicated separators. Both the archive scan utility and the listing render utility must process the original path in one left-to-right pass, replacing each nonoverlapping doubled occurrence of the literal marker / with a single copy and continuing past each replacement rather than rescanning it. Single separators, other characters, and everything else in the path remain untouched. Implement the rule once in each utility so the results match."
+    ],
+    [
+      "collapse",
+      "_",
+      "commit",
+      "Symbol mangling issue: identifiers concatenated by the commit hook occasionally end up with adjacent duplicated underscores. In the symbol scan utility and the call-graph render utility, apply an identical normalization to the original identifier: sweep it left to right once and replace each nonoverlapping pair of consecutive copies of the literal marker _ with one copy, never reexamining output that was just rewritten. Isolated markers and all remaining characters must be preserved. Both utilities run the pass independently on the unmodified input."
+    ],
+    [
+      "collapse",
+      "-",
+      "fetch",
+      "Slug builder follow-up: tags fetched from the mirror sometimes arrive with runs of adjacent duplicated hyphens. Give the tag scan utility and the index render utility the same instruction: on the original tag, make a single left-to-right pass and collapse every nonoverlapping doubled occurrence of the literal marker - into one copy, skipping past each replacement instead of rescanning it. Everything else in the tag stays byte for byte. Each utility performs the pass on its own copy of the input."
+    ],
+    [
+      "collapse",
+      "+",
+      "probe",
+      "Flag list defect: the probe aggregation job concatenates capability lists and occasionally produces neighboring duplicated plus signs. The capability scan utility and the matrix render utility must each take the original list and, in one left-to-right pass, replace every nonoverlapping pair of consecutive copies of the literal marker + with a single copy, continuing past each replacement as it goes. Single markers and all other characters are preserved exactly. Do not share intermediate results; each utility repeats the pass against the original input."
+    ],
+    [
+      "collapse",
+      "|",
+      "lint",
+      "Reporting drift: pipe-delimited tag rows assembled by the lint summary sometimes contain neighboring duplicated delimiters. Align the row scan utility and the table render utility: each must read the original row and, in a single left-to-right pass, replace every nonoverlapping doubled occurrence of the literal marker | with one copy, without rescanning text it has just rewritten. Everything else in the row remains exactly as supplied. Both utilities must implement the rule independently so the scan counts and the rendered table agree."
+    ]
+  ]
+}

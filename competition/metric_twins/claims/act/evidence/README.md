@@ -1,0 +1,17 @@
+# Does naming the mismatch help Glimmer make the edit?
+
+In the earlier prediction study, four correct predictions contradicted the actual output. Glimmer stopped in all four cases. This study gives it a concrete customer example and teaches it to compare each output before choosing the next action.
+
+## Frozen design
+
+Nebius Token Factory supplied the ticket prose. GLM-5.4 wrote 18 practice tickets. DeepSeek V4.1 Flash 1017 fast wrote 16 quiz tickets in a separate conversation. The JSON files record model IDs, prompts, accepted rows and quiz cleanup. We supplied the operation families and distinct marker lists. An earlier GLM request exhausted its response without a usable answer and contributed no data. No generated code runs. Local specifications compute expected outputs, construct installations and supervise the edits. Regex checks and independent CPython execution cross-check the results.
+
+Each ticket has four environments with identical visible starting files, passing smoke checks and instructions. Each of two installed helpers independently implements the requirement or passes its input through. The agent can run the customer example, edit either Python expression, check and stop. Extra edits can break working behavior. The model receives actual output without a correctness label. The full condition supplies the customer's required output up front. This is a public acceptance example, deliberately easier to interpret than the earlier prediction task. Private tests include mixed case, internal markers, repeated markers and Unicode.
+
+Training contains prefix removal, suffix removal and collapsing doubled markers. The quiz changes all markers and wording and adds expansion. Each method sees the same 72 episodes and 360 decisions. Direct supervision uses a neutral prefix. Comparison supervision replaces that prefix after a probe with two bits saying which outputs are wrong. The rest of the action sequence is identical. Past model actions remain visible in both arms. There is no automatic correction, forced probe or stop veto.
+
+Use the pinned Glimmer 30B and Halo LoRA recipe, seeds 41, 73 and 107, one epoch and 20 updates. Check total formatted tokens within 5% before training. Give all models the same prompt within each condition, seven actions, greedy decoding and 48 tokens per action. Include original Glimmer and the earlier recovery adapter at seed 41 as context. The matched direct arm controls for learning the action format.
+
+Primary outcome is the number of tickets with all four installations verified out of 16. Verified requires correct code, an agent-requested passing check on the final version and DONE. Count false completions, timeouts, preservation on the 16 working starts and transfer on the 16 expansion cases. Call comparison supervision helpful only if it wins on whole tickets in at least two seeds, improves total verified finishes and does not increase total false completions. Report every seed. Repeating the same quiz does not multiply the number of independent specifications.
+
+For both trained arms, mask probe outputs in one replay and omit the customer's expected output in another. Masked logs retain actual observations for auditing. These are diagnostic replays on the same tasks. A claim about using evidence needs a drop when it is hidden. A gain confined to explicit examples only supports that setting. No quiz outputs may enter training. This work is exploratory and leaves the selected reviewer unchanged.
