@@ -19,6 +19,7 @@ def compare(original, replay):
     if not replay or len(replay) > len(original):
         raise ValueError("Invalid prefix length")
     first = dict.fromkeys(FIELDS)
+    mismatches = {field: [] for field in FIELDS}
     for i, row in enumerate(replay):
         ref = original[i]
         if row["step"] != i + 1 or ref["step"] != i + 1:
@@ -28,11 +29,12 @@ def compare(original, replay):
             old, new = ref[field], row[field]
             if old != new and float(f"{old:.4g}") != new:
                 different.append(field)
+                mismatches[field].append(i + 1)
                 if first[field] is None:
                     first[field] = {"step": i + 1, "original": old, "replay": new}
         if row["matches"] != (not different):
             raise ValueError("Stored match flag disagrees with log precision")
-    return {"steps": len(replay), "first_displayed_difference": first}
+    return {"steps": len(replay), "first_displayed_difference": first, "different_steps": mismatches}
 
 
 def summarize():

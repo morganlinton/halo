@@ -18,6 +18,12 @@ Use importlib mode because these tests use relative imports in namespace package
 
 The paired evaluation uses a saved adapter. Three H200 comparisons reproduced both action traces byte for byte. Independent training has only been checked through step 20 of 234. The original fit cost $4.65022083 on Modal. The available GPU balances cannot cover that fit. Search and teacher credits cannot pay for an H200.
 
+### What it costs to close the gap
+
+A decision requires a new seed-503 fit through step 234 followed by evaluation of **that new adapter**. The [job ledger](../provider_runs.json) records $4.65022083 for the Modal fit and $1.94066491 for its held-out evaluation ($6.59 combined, reusing saved base results). For a fresh paired comparison, the two Hugging Face H200 rehearsals ran 2,165 and 2,057 billed seconds. At the recorded $5/hour, that adds about $2.86–$3.01 to the fit, or **$7.51–$7.66** total before transfer, setup variation or retries. These are historical estimates. Fresh judge tickets and retraining additional voters would cost extra.
+
+The remaining GPU credits ($0.31 Modal and $0.42 Hugging Face at the last check) are separate. Neither covers even the original fit. A shorter run would leave the final score unknown. The prefix monitor saved no resumable checkpoint. Use the full fit and comparison commands below on one H200. Keep the new training history, weight hash and both action logs. Report whole pairs, verified, wrong and unresolved alongside the original writer's 40/179 and 686/443/303. Different weights can still reproduce performance. To regenerate the voting experiment from scratch also fit seeds 547 and 593 and regenerate guided predictions. Only seed 503 ships as weights.
+
 ## What changed at step three?
 
 The [original trainer history](results/plan1-503/trainer_state.json) has full precision. The [repeat](results/fit-prefix.json) retained console precision. Run `python -m competition.metric_twins.claims.act.forecast.scale.drift` to locate the first observable differences.
@@ -27,6 +33,8 @@ The [original trainer history](results/plan1-503/trainer_state.json) has full pr
 | Loss | 0.2860691249370575 | 0.2869 | 3 |
 | Gradient norm | 8.1875 | 8.312 | 3 |
 | Mean token accuracy | 0.9863013698630136 | 0.9817 | 6 |
+
+The offline drift check now compares every recorded step. Loss and gradient norm differ on **all 18 steps from 3 through 20** at the precision retained by the repeat. Learning rates and both cumulative token counters show zero visible differences. This rules out a one-line rounding discrepancy. It cannot establish equal row order or predict the final score.
 
 The input file digest, seed, normalized YAML, displayed learning rates and cumulative token counts matched. The logged learning rate was zero on the first step and 0.0001 on the second. Step three is the first loss after a logged nonzero update. Small numerical differences in that update could affect it. Matching printed values earlier cannot establish equal tensors or identical batch contents. Rounding alone cannot explain the step-three loss gap.
 
@@ -56,7 +64,7 @@ gzip -dc "$d/results/plan1-503/final.jsonl.gz" | cmp - /tmp/repair-eval/trained/
 
 Both comparisons should exit zero for an exact replay. If one differs, retain both action files and compare the totals in each scores.json. The expected whole-pair totals are 0 and 40. Wrong finishes are 0 and 443. Original Glimmer timed out on all 1,432 installations.
 
-For independent training, stay at the entry root in the same image. No selected adapter is needed. To verify the input without training, use `python -m competition.metric_twins.claims.act.forecast.scale.run prepare /tmp/repair-input-check plan 503` and compare its fit.json with the [recorded input digest](results/plan1-503/fit.json). The wrapper generates the dataset from tracked practice inputs, so no Hub dataset download is required. Use a different, absent output directory for the actual fit. It creates 4,212 rows, trains one epoch with seed 503 and evaluates the new weights. Keep the new scores and digest separate even if the totals match. Report both whole pairs and wrong finishes. The optional prefix monitor in the [recipe notes](README.md) deliberately stops early and exits nonzero on drift.
+For independent training, stay at the entry root in the same image. No selected adapter is needed. To verify the input without training, use `python -m competition.metric_twins.claims.act.forecast.scale.run prepare /tmp/repair-input-check plan 503` and compare its fit.json with the [recorded input digest](results/plan1-503/fit.json). The wrapper generates the dataset from tracked practice inputs, so no Hub dataset download is required. Use a different, absent output directory for the actual fit. The first command creates 4,212 rows and trains one epoch with seed 503. The second evaluates the new weights. Keep the new scores and digest separate even if the totals match. Report both whole pairs and wrong finishes. The optional prefix monitor in the [recipe notes](README.md) deliberately stops early and exits nonzero on drift.
 
 ```sh
 m=competition.metric_twins.claims.act.forecast
@@ -86,6 +94,29 @@ For an offline audit from the entry checkout, use the commands below. These read
 python -m competition.metric_twins.claims.act.forecast.replay_studies --all
 python -m competition.metric_twins.claims.act.forecast.private_audit
 ```
+
+## Regenerate the reviewer system
+
+The manifest comparison scores one writer. To reproduce the pooled reviewer claim independently, also generate guided original predictions and train all three writers. Each writer takes the other two as voters. Use the same pinned image and base revision. The commands below assume a fresh scratch directory on the GPU host. The three original Modal fits, three held-out writer evaluations and guided original rollout together posted $20.65419937 in the job ledger. Actual rerun costs can vary. To reuse a completed independent fit, supply its matching weights for that seed and skip that fit command. Never overwrite archived evidence.
+
+```bash
+set -eu
+export PYTHONPATH="$PWD" PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+m=competition.metric_twins.claims.act.forecast.scale
+out=$(mktemp -d)
+mkdir "$out/base"
+python -m "$m.prompted" "$out/guided" final
+gzip -c "$out/guided/actions.jsonl" > "$out/base/guidedfinal.jsonl.gz"
+for seed in 503 547 593; do
+  python -m "$m.run" fit "$out/fit-$seed" plan "$seed"
+  python -m "$m.run" evaluate "$out/plan1-$seed" final --weights "$out/fit-$seed/plan-$seed"
+  gzip -c "$out/plan1-$seed/actions.jsonl" > "$out/plan1-$seed/final.jsonl.gz"
+done
+python -m "$m.coverage" --traces "$out" > "$out/coverage.json"
+echo "$out"
+```
+
+Compare `groups.all` and each seed with [saved counts](results/coverage.json). The unprefixed verified, wrong and withheld_or_timeout fields give candidate 1. The retry and both fields give its controls. The extended fields include the later timeout experiment. The scorer replays feedback, rejects incomplete traces and does not require new scores to match the archive. The CPU path was checked with the four archived traces in a separate directory. New three-seed GPU generation remains unverified. Public release of a single adapter alone cannot regenerate this table.
 
 ## Incomplete fresh evaluation
 

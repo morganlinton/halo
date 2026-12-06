@@ -11,6 +11,7 @@ from .recovery import rule
 from .scale import (
     challenge,
     checks,
+    coverage,
     external_report,
     external_retry,
     fallback,
@@ -75,6 +76,7 @@ def studies():
     check(root / "thresholds.json", thresholds.summarize())
     check(root / "safeguards.json", safeguards.summarize())
     check(root / "stress.json", stress.summarize())
+    check(root / "coverage.json", coverage.summarize())
     check(root / "risk.json", risk.summarize())
     check(root / "opposite-check.json", opposite_check.summarize())
     check(root / "veto-transfer.json", opposite_check.transfer())

@@ -200,6 +200,27 @@ def check_detectors(brief, ledger, extra):
 
 
 def check_brief(brief, ledger, extra):
+    # Keep the primary result and limitations in the brief. The linked results
+    # log carries the individual writer table and secondary controls.
+    require(
+        brief,
+        "COVERAGE.md",
+        "443 → 39 → 1 → 0",
+        "failed our safety criterion",
+        "384 additional wrong finishes",
+        "40/179 held-out pairs",
+        "13.97 percentage points",
+        "Full retraining remains unverified",
+        "step three",
+    )
+    counts = read("scale/results/coverage.json")["groups"]["all"]
+    for policy, fields in (
+        ("Review and retry", ("retry_verified", "retry_wrong", "retry_withheld_or_timeout")),
+        ("Either extra vote", ("verified", "wrong", "withheld_or_timeout")),
+        ("Both votes", ("both_verified", "both_wrong", "both_unresolved")),
+    ):
+        require(brief, row(policy, *(counts[k] for k in fields)))
+    brief = brief + "\n" + (ROOT / "COVERAGE.md").read_text()
     check_detectors(brief, ledger, extra)
     guards = read("scale/results/safeguards.json")["writers"]
     for policy, label in (

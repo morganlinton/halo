@@ -53,8 +53,18 @@ def test_space_table_matches_saved_policies():
         external["retry"],
         external["direct"],
     ]
-    cells = [int(value.replace(",", "")) for value in re.findall(r"<td>([0-9,]+)</td>", article)]
-    assert cells == [row[key] for row in policies for key in ("verified", "wrong", "withheld_or_timeout")]
+    pooled, selected = re.findall(r"<table>(.*?)</table>", article, re.S)
+
+    def cells(table):
+        return [int(value.replace(",", "")) for value in re.findall(r"<td>([0-9,]+)</td>", table)]
+
+    fields = ("verified", "wrong", "withheld_or_timeout")
+    assert cells(selected) == [row[key] for row in policies for key in fields]
+    thresholds = json.loads((ROOT / "results/thresholds.json").read_text())
+    writers = json.loads((ROOT / "results/retry-review.json").read_text())["final"]
+    groups = [[writers[f"plan1-{seed}"]["writer"] for seed in thresholds]]
+    groups.extend([[levels[k] for levels in thresholds.values()] for k in ("0", "1", "2")])
+    assert cells(pooled) == [sum(row[key] for row in group) for group in groups for key in fields]
 
 
 def test_fixed_voter_replay_preserves_denominators():
