@@ -483,3 +483,43 @@ Here reverse plus either removed 11 of 14 remaining errors and withheld 238 addi
 Run the offline commands above and `python -m competition.metric_twins.claims.act.forecast.scale.frontier` to regenerate the table. The full replay checks all three prediction archives. The manifest now has 14,076 checked points including 6,318 repair points. Earlier totals describe earlier snapshots.
 
 A clean clone at `f2f7ec4e` passed 334 tests and 11 subtests, full saved replay and the manifest audit. All 13 rebuilt package files matched by SHA-256 using the separately stored adapter. The three artifact cards and licenses matched the review packet. Secret pattern checks covered competition history and 138 compressed blobs. Six pinned interpreters regenerated the 64 Linkup pairs exactly. Those 512 scripted scenarios still have no model votes. The final documentation update adds the decision costs, checked against all pooled rules using exact fractions. No publication or paid run occurred.
+
+
+### Uncertainty and shared errors
+
+**Keep candidate 1.** Of 4,296 attempts, review and retry accepted 3,566 (3,442 verified and 124 wrong). Requiring either extra vote withheld 240 claims, including 122 wrong and 118 verified. It made no further edits. This left 3,324 verified, 2 wrong and 970 unresolved. The all-attempt rate measures how often a task ends in a wrong claim. The accepted rate asks how often a “done” claim was wrong. Reporting both alongside unresolved counts makes the cost of abstaining visible.
+
+The two wrong claims came from the same installation `96fc3131b4e731/0/00`. For writers 503 and 593, voter 547 agreed with guided Glimmer. Both predicted the substitution backwards. The request removes a trailing hyphen and maps Q to a colon. The prediction maps a colon to Q and removes a trailing hyphen. Pooled zero errors under unanimity cost another 1,495 verified finishes.
+
+#### Wrong-finish rates and paired uncertainty
+
+Brackets give exploratory 95% percentile bootstrap intervals. We drew 10,000 samples with seed 673. Each draw resamples whole pairs with replacement within each of the five operation families, preserving family sizes. Both directions, four installations, all writers and both policies travel together. We recompute ratios from counts and subtract within each draw, then take sorted ranks 250 and 9,750. Pooled rows sum attempts before division. Claims have different denominators under each policy. A positive reduction favors agreement.
+
+**Rare-event warning.** Only one pair contributed either-vote errors. Resampling cannot discover unseen failures. The zero-width interval for 547 reflects the sample. As a sensitivity check, suppose whole pairs are independent draws from one mixture. The two-sided 95% Clopper–Pearson interval for a pair producing at least one wrong claim is 0.014%–3.073% for 1/179 (503, 593 and pooled) and 0%–2.040% for 0/179 (547). This is a different outcome from the per-attempt rate. Neither analysis covers new families, new training seeds or policy selection after inspecting the data. The paired change is more informative than the sparse endpoint alone.
+
+| Writer | Denominator | Retry % | Either % | Paired reduction, percentage points |
+| --- | --- | --- | --- | --- |
+| 503 | All attempts | 2.723 [1.955, 3.561] | 0.070 [0.000, 0.209] | 2.654 [1.885, 3.422] |
+| 503 | Accepted finishes | 3.725 [2.637, 4.916] | 0.100 [0.000, 0.309] | 3.625 [2.540, 4.794] |
+| 547 | All attempts | 2.933 [2.095, 3.841] | 0.000 [0.000, 0.000] | 2.933 [2.095, 3.841] |
+| 547 | Accepted finishes | 3.292 [2.294, 4.388] | 0.000 [0.000, 0.000] | 3.292 [2.294, 4.388] |
+| 593 | All attempts | 3.003 [2.165, 3.911] | 0.070 [0.000, 0.209] | 2.933 [2.095, 3.841] |
+| 593 | Accepted finishes | 3.459 [2.428, 4.600] | 0.084 [0.000, 0.261] | 3.375 [2.343, 4.515] |
+| pooled | All attempts | 2.886 [2.072, 3.748] | 0.047 [0.000, 0.140] | 2.840 [2.025, 3.678] |
+| pooled | Accepted finishes | 3.477 [2.459, 4.598] | 0.060 [0.000, 0.187] | 3.417 [2.400, 4.536] |
+
+#### Which operations remained unresolved?
+
+Each writer cell gives verified / wrong / unresolved after either vote. The last three columns divide pooled unresolved attempts by the first stage that stopped them. A timeout never entered retry. Review includes unsuccessful scripted retries. The vote column counts reviewed finishes that neither extra adapter supported.
+
+| Operation family | Pairs | 503 | 547 | 593 | Pooled | Timeout | Review | Vote |
+| --- | ---: | --- | --- | --- | --- | ---: | ---: | ---: |
+| 7 · Prefix vs global deletion, then replace | 22 | 110/0/66 | 125/0/51 | 130/0/46 | 365/0/163 | 44 | 85 | 34 |
+| 8 · Suffix vs global deletion, then replace | 56 | 284/1/163 | 331/0/117 | 355/1/92 | 970/2/372 | 115 | 163 | 94 |
+| 9 · Double one symbol and delete another | 28 | 139/0/85 | 164/0/60 | 177/0/47 | 480/0/192 | 108 | 24 | 60 |
+| 10 · Delete one symbol and replace another | 56 | 409/0/39 | 425/0/23 | 430/0/18 | 1264/0/80 | 46 | 14 | 20 |
+| 11 · Prefix vs suffix removal, then replace | 17 | 62/0/74 | 88/0/48 | 95/0/41 | 245/0/163 | 52 | 79 | 32 |
+
+Family 8 accounts for the most unresolved work (372). Family 11 has the highest unresolved share (163/408). Of 970 unresolved attempts, 365 timed out, 365 stopped at review and 240 lacked an extra vote. Only the last group changed when the vote requirement was added.
+
+Run `python -m competition.metric_twins.claims.act.forecast.scale.risk` for the [machine-readable results](scale/results/risk.json). Full replay regenerates counts and intervals from saved predictions. The manifest now has 14,232 checked points including 6,474 repair points. This analysis spent $0 and left the frozen tag unchanged.

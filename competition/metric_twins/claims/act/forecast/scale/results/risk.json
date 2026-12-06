@@ -1,0 +1,362 @@
+{
+  "draws": 10000,
+  "failures": [
+    {
+      "family": 8,
+      "key": "96fc3131b4e731/0/00",
+      "seed": 503,
+      "voters": [
+        547
+      ]
+    },
+    {
+      "family": 8,
+      "key": "96fc3131b4e731/0/00",
+      "seed": 593,
+      "voters": [
+        547
+      ]
+    }
+  ],
+  "families": {
+    "503": {
+      "10": {
+        "retry_unresolved": 39,
+        "retry_verified": 409,
+        "retry_wrong": 0,
+        "review_unresolved": 6,
+        "unresolved": 39,
+        "verified": 409,
+        "vote_withheld": 0,
+        "writer_timeout": 33,
+        "wrong": 0
+      },
+      "11": {
+        "retry_unresolved": 66,
+        "retry_verified": 62,
+        "retry_wrong": 8,
+        "review_unresolved": 15,
+        "unresolved": 74,
+        "verified": 62,
+        "vote_withheld": 8,
+        "writer_timeout": 51,
+        "wrong": 0
+      },
+      "7": {
+        "retry_unresolved": 56,
+        "retry_verified": 110,
+        "retry_wrong": 10,
+        "review_unresolved": 17,
+        "unresolved": 66,
+        "verified": 110,
+        "vote_withheld": 10,
+        "writer_timeout": 39,
+        "wrong": 0
+      },
+      "8": {
+        "retry_unresolved": 144,
+        "retry_verified": 287,
+        "retry_wrong": 17,
+        "review_unresolved": 39,
+        "unresolved": 163,
+        "verified": 284,
+        "vote_withheld": 19,
+        "writer_timeout": 105,
+        "wrong": 1
+      },
+      "9": {
+        "retry_unresolved": 80,
+        "retry_verified": 140,
+        "retry_wrong": 4,
+        "review_unresolved": 5,
+        "unresolved": 85,
+        "verified": 139,
+        "vote_withheld": 5,
+        "writer_timeout": 75,
+        "wrong": 0
+      }
+    },
+    "547": {
+      "10": {
+        "retry_unresolved": 7,
+        "retry_verified": 441,
+        "retry_wrong": 0,
+        "review_unresolved": 4,
+        "unresolved": 23,
+        "verified": 425,
+        "vote_withheld": 16,
+        "writer_timeout": 3,
+        "wrong": 0
+      },
+      "11": {
+        "retry_unresolved": 32,
+        "retry_verified": 96,
+        "retry_wrong": 8,
+        "review_unresolved": 32,
+        "unresolved": 48,
+        "verified": 88,
+        "vote_withheld": 16,
+        "writer_timeout": 0,
+        "wrong": 0
+      },
+      "7": {
+        "retry_unresolved": 37,
+        "retry_verified": 129,
+        "retry_wrong": 10,
+        "review_unresolved": 34,
+        "unresolved": 51,
+        "verified": 125,
+        "vote_withheld": 14,
+        "writer_timeout": 3,
+        "wrong": 0
+      },
+      "8": {
+        "retry_unresolved": 63,
+        "retry_verified": 367,
+        "retry_wrong": 18,
+        "review_unresolved": 62,
+        "unresolved": 117,
+        "verified": 331,
+        "vote_withheld": 54,
+        "writer_timeout": 1,
+        "wrong": 0
+      },
+      "9": {
+        "retry_unresolved": 17,
+        "retry_verified": 201,
+        "retry_wrong": 6,
+        "review_unresolved": 9,
+        "unresolved": 60,
+        "verified": 164,
+        "vote_withheld": 43,
+        "writer_timeout": 8,
+        "wrong": 0
+      }
+    },
+    "593": {
+      "10": {
+        "retry_unresolved": 14,
+        "retry_verified": 434,
+        "retry_wrong": 0,
+        "review_unresolved": 4,
+        "unresolved": 18,
+        "verified": 430,
+        "vote_withheld": 4,
+        "writer_timeout": 10,
+        "wrong": 0
+      },
+      "11": {
+        "retry_unresolved": 33,
+        "retry_verified": 95,
+        "retry_wrong": 8,
+        "review_unresolved": 32,
+        "unresolved": 41,
+        "verified": 95,
+        "vote_withheld": 8,
+        "writer_timeout": 1,
+        "wrong": 0
+      },
+      "7": {
+        "retry_unresolved": 36,
+        "retry_verified": 130,
+        "retry_wrong": 10,
+        "review_unresolved": 34,
+        "unresolved": 46,
+        "verified": 130,
+        "vote_withheld": 10,
+        "writer_timeout": 2,
+        "wrong": 0
+      },
+      "8": {
+        "retry_unresolved": 71,
+        "retry_verified": 359,
+        "retry_wrong": 18,
+        "review_unresolved": 62,
+        "unresolved": 92,
+        "verified": 355,
+        "vote_withheld": 21,
+        "writer_timeout": 9,
+        "wrong": 1
+      },
+      "9": {
+        "retry_unresolved": 35,
+        "retry_verified": 182,
+        "retry_wrong": 7,
+        "review_unresolved": 10,
+        "unresolved": 47,
+        "verified": 177,
+        "vote_withheld": 12,
+        "writer_timeout": 25,
+        "wrong": 0
+      }
+    },
+    "pooled": {
+      "10": {
+        "retry_unresolved": 60,
+        "retry_verified": 1284,
+        "retry_wrong": 0,
+        "review_unresolved": 14,
+        "unresolved": 80,
+        "verified": 1264,
+        "vote_withheld": 20,
+        "writer_timeout": 46,
+        "wrong": 0
+      },
+      "11": {
+        "retry_unresolved": 131,
+        "retry_verified": 253,
+        "retry_wrong": 24,
+        "review_unresolved": 79,
+        "unresolved": 163,
+        "verified": 245,
+        "vote_withheld": 32,
+        "writer_timeout": 52,
+        "wrong": 0
+      },
+      "7": {
+        "retry_unresolved": 129,
+        "retry_verified": 369,
+        "retry_wrong": 30,
+        "review_unresolved": 85,
+        "unresolved": 163,
+        "verified": 365,
+        "vote_withheld": 34,
+        "writer_timeout": 44,
+        "wrong": 0
+      },
+      "8": {
+        "retry_unresolved": 278,
+        "retry_verified": 1013,
+        "retry_wrong": 53,
+        "review_unresolved": 163,
+        "unresolved": 372,
+        "verified": 970,
+        "vote_withheld": 94,
+        "writer_timeout": 115,
+        "wrong": 2
+      },
+      "9": {
+        "retry_unresolved": 132,
+        "retry_verified": 523,
+        "retry_wrong": 17,
+        "review_unresolved": 24,
+        "unresolved": 192,
+        "verified": 480,
+        "vote_withheld": 60,
+        "writer_timeout": 108,
+        "wrong": 0
+      }
+    }
+  },
+  "intervals": {
+    "503": {
+      "either_affected_pairs": 1,
+      "either_all": 0.0006983240223463687,
+      "either_all_high": 0.002094972067039106,
+      "either_all_low": 0.0,
+      "either_claims": 0.0009950248756218905,
+      "either_claims_high": 0.003089598352214212,
+      "either_claims_low": 0.0,
+      "either_pair_high": 0.030731909669924173,
+      "either_pair_low": 0.0001414302658654938,
+      "pairs": 179,
+      "reduction_all": 0.02653631284916201,
+      "reduction_all_high": 0.034217877094972066,
+      "reduction_all_low": 0.018854748603351956,
+      "reduction_claims": 0.03625425879199989,
+      "reduction_claims_high": 0.04793747031065312,
+      "reduction_claims_low": 0.02539981185324553,
+      "retry_affected_pairs": 35,
+      "retry_all": 0.02723463687150838,
+      "retry_all_high": 0.0356145251396648,
+      "retry_all_low": 0.019553072625698324,
+      "retry_claims": 0.03724928366762178,
+      "retry_claims_high": 0.049164208456243856,
+      "retry_claims_low": 0.026365348399246705,
+      "retry_pair_high": 0.2612963957287663,
+      "retry_pair_low": 0.14013494242234054
+    },
+    "547": {
+      "either_affected_pairs": 0,
+      "either_all": 0.0,
+      "either_all_high": 0.0,
+      "either_all_low": 0.0,
+      "either_claims": 0.0,
+      "either_claims_high": 0.0,
+      "either_claims_low": 0.0,
+      "either_pair_high": 0.020397366050582122,
+      "either_pair_low": 0.0,
+      "pairs": 179,
+      "reduction_all": 0.029329608938547486,
+      "reduction_all_high": 0.03840782122905028,
+      "reduction_all_low": 0.02094972067039106,
+      "reduction_claims": 0.032915360501567396,
+      "reduction_claims_high": 0.04387990762124711,
+      "reduction_claims_low": 0.022935779816513763,
+      "retry_affected_pairs": 36,
+      "retry_all": 0.029329608938547486,
+      "retry_all_high": 0.03840782122905028,
+      "retry_all_low": 0.02094972067039106,
+      "retry_claims": 0.032915360501567396,
+      "retry_claims_high": 0.04387990762124711,
+      "retry_claims_low": 0.022935779816513763,
+      "retry_pair_high": 0.2673942162979833,
+      "retry_pair_low": 0.14501404160906256
+    },
+    "593": {
+      "either_affected_pairs": 1,
+      "either_all": 0.0006983240223463687,
+      "either_all_high": 0.002094972067039106,
+      "either_all_low": 0.0,
+      "either_claims": 0.0008417508417508417,
+      "either_claims_high": 0.002613240418118467,
+      "either_claims_low": 0.0,
+      "either_pair_high": 0.030731909669924173,
+      "either_pair_low": 0.0001414302658654938,
+      "pairs": 179,
+      "reduction_all": 0.029329608938547486,
+      "reduction_all_high": 0.03840782122905028,
+      "reduction_all_low": 0.02094972067039106,
+      "reduction_claims": 0.03375197401746074,
+      "reduction_claims_high": 0.0451505016722408,
+      "reduction_claims_low": 0.02343403603210459,
+      "retry_affected_pairs": 37,
+      "retry_all": 0.030027932960893854,
+      "retry_all_high": 0.03910614525139665,
+      "retry_all_low": 0.02164804469273743,
+      "retry_claims": 0.03459372485921158,
+      "retry_claims_high": 0.04600484261501211,
+      "retry_claims_low": 0.02427564604541895,
+      "retry_pair_high": 0.2734748885474897,
+      "retry_pair_low": 0.14991079387393041
+    },
+    "pooled": {
+      "either_affected_pairs": 1,
+      "either_all": 0.0004655493482309125,
+      "either_all_high": 0.0013966480446927375,
+      "either_all_low": 0.0,
+      "either_claims": 0.0006013229104028864,
+      "either_claims_high": 0.0018662519440124418,
+      "either_claims_low": 0.0,
+      "either_pair_high": 0.030731909669924173,
+      "either_pair_low": 0.0001414302658654938,
+      "pairs": 179,
+      "reduction_all": 0.028398510242085662,
+      "reduction_all_high": 0.03677839851024209,
+      "reduction_all_low": 0.020251396648044692,
+      "reduction_claims": 0.0341715318288007,
+      "reduction_claims_high": 0.04536376604850214,
+      "reduction_claims_low": 0.023998148381017992,
+      "retry_affected_pairs": 37,
+      "retry_all": 0.028864059590316574,
+      "retry_all_high": 0.037476722532588456,
+      "retry_all_low": 0.020716945996275604,
+      "retry_claims": 0.034772854739203586,
+      "retry_claims_high": 0.0459837019790454,
+      "retry_claims_low": 0.02459016393442623,
+      "retry_pair_high": 0.2734748885474897,
+      "retry_pair_low": 0.14991079387393041
+    }
+  },
+  "seed": 673
+}

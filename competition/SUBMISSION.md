@@ -4,9 +4,15 @@
 
 Team lead: @morganlinton
 
-## Wrong finishes in replay · 443 → 39 → 1 → 0
+## Two wrong claims among 3,326 accepted finishes
 
-A wrong finish means the agent said “done” on a broken repair. We used Halo LoRA to teach Glimmer to predict what two Python functions should do before editing them. For review, we prompted original Glimmer separately. A script tested each repair against its prediction and could retry once.
+A wrong finish means the agent said “done” on a broken repair. Halo LoRA taught Glimmer to predict two Python functions before editing. Original Glimmer independently predicted the goal. A script checked the patch and could retry once.
+
+Across three writers on the same 179 pairs, requiring either extra adapter to agree withheld 122 wrong and 118 correct claims. That left **3,324 verified, 2 wrong and 970 unresolved**. Wrong claims fell from 2.886% to 0.047% of all attempts. The paired reduction was 2.840 percentage points (95% bootstrap interval 2.025–3.678). Among accepted finishes, 0.060% were wrong.
+
+**Both errors repeated one installation.** Writers 503 and 593 passed when voter 547 backed replacing `:` with `Q` instead of `Q` with `:`. [Intervals and family breakdown](metric_twins/claims/act/forecast/DECEMBER.md#uncertainty-and-shared-errors) keep repeated observations together. These exploratory estimates apply to the tested families.
+
+### Selected writer · 443 → 39 → 1 → 0 wrong finishes
 
 | Retrospective policy, 1,432 installations | Verified | Wrong | Unresolved |
 | --- | ---: | ---: | ---: |
@@ -22,7 +28,7 @@ Retrying fixed 357 wrong repairs but broke 3 correct ones. Extra votes filter cl
 
 **Why agreement can fail.** All 39 wrong retries followed wrong reviewer predictions. Both helpers needed repair in 38. In 20 the reviewer predicted exactly the opposite request. In the [replayed example](space/index.html), two reviewers agreed to reverse a substitution.
 
-**Do combined rules help?** Disagreement left 1,008 verified, 3 wrong and 421 unresolved for seed 503. Across three writers on the same installations, reverse checking alone kept all 3,442 verified finishes and reduced wrong claims from 124 to 65. Adding disagreement left 3,422 verified and 47 wrong. Neither caught any of nine separate scripted errors. Either forward vote left 3,324 verified, 2 wrong and 970 unresolved. Adding reverse changed nothing. [All rules, seeds and transfer checks](metric_twins/claims/act/forecast/DECEMBER.md#combined-rules-and-the-decision-frontier) are exploratory.
+Disagreement left 1,008 verified, 3 wrong and 421 unresolved for seed 503. [Combined rules](metric_twins/claims/act/forecast/DECEMBER.md#combined-rules-and-the-decision-frontier) did not improve either-vote approval across writers.
 
 ## The selected adapter solved 40/179 held-out pairs
 

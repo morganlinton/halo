@@ -50,7 +50,25 @@ def detector_points():
                     yield from compare(f"veto version {condition} {seed} {name} vs writer", rows["writer"], counts)
 
 
+def risk_points():
+    study = read("scale/results/risk.json")
+    for writer, rates in study["intervals"].items():
+        for key, value in rates.items():
+            if key.startswith("either_"):
+                metric = key.removeprefix("either_")
+                yield from compare(
+                    f"risk {writer} either vs retry", {metric: rates["retry_" + metric]}, {metric: value}
+                )
+        for family, row in study["families"][writer].items():
+            before = {k: row["retry_" + k] for k in ("verified", "wrong", "unresolved")}
+            before.update(
+                writer_timeout=row["writer_timeout"], review_unresolved=row["review_unresolved"], vote_withheld=0
+            )
+            yield from compare(f"risk {writer} family {family} either vs retry", before, {k: row[k] for k in before})
+
+
 def points():
+    yield from risk_points()
     yield from detector_points()
     thresholds = read("scale/results/thresholds.json")
     for seed, voters in read("scale/results/fixed-voters.json").items():

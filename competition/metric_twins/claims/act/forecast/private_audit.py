@@ -1,5 +1,6 @@
 """Check the private brief, credit arithmetic and every numeric result point offline."""
 
+import json
 import sys
 from decimal import Decimal
 
@@ -8,7 +9,7 @@ import yaml
 from . import historical, measurements, points
 from .boundaries import archive, catalog
 from .measurements import ROOT, read
-from .scale import drift, fresh, frontier, residuals
+from .scale import drift, fresh, frontier, residuals, risk
 
 ENTRY = ROOT.parents[3]
 
@@ -110,6 +111,42 @@ def check_policy_tables(ledger, original, external, errors):
 
 def check_detectors(brief, ledger, extra):
     require(ledger, frontier.table())
+    study = read("scale/results/risk.json")
+    require(ledger, risk.tables(study))
+    reductions = {w: {k: v for k, v in r.items() if k.startswith("reduction_")} for w, r in study["intervals"].items()}
+    if json.loads(extra["paired_reductions"]) != reductions:
+        raise ValueError("Paired reduction intervals changed")
+    r = study["intervals"]["pooled"]
+    require(
+        brief,
+        *(
+            f"{100 * r[k]:.3f}"
+            for k in (
+                "retry_all",
+                "either_all",
+                "either_claims",
+                "reduction_all",
+                "reduction_all_low",
+                "reduction_all_high",
+            )
+        ),
+    )
+    require(
+        ledger,
+        f"{100 * r['either_pair_low']:.3f}%–{100 * r['either_pair_high']:.3f}%",
+        f"{100 * study['intervals']['547']['either_pair_high']:.3f}%",
+    )
+    rows = list(study["families"]["pooled"].values())
+    totals = {k: sum(row[k] for row in rows) for k in rows[0]}
+    require(
+        brief,
+        f"{totals['verified']:,} verified, {totals['wrong']} wrong and {totals['unresolved']} unresolved",
+        f"withheld {totals['retry_wrong'] - totals['wrong']} wrong and {totals['retry_verified'] - totals['verified']} correct",
+    )
+    require(
+        ledger,
+        f"{totals['writer_timeout']} timed out, {totals['review_unresolved']} stopped at review and {totals['vote_withheld']} lacked an extra vote",
+    )
     writers = read("scale/results/opposite-check.json")["final"]
     transfer = read("scale/results/veto-transfer.json")
     versions = read("sources/results/veto.json")["normal"]

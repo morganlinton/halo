@@ -4,7 +4,7 @@
 
 **Read first** · [Judge brief](SUBMISSION.md) · [Article and interactive replay](space/index.html) · [X draft](X_DRAFT.md) · [Results and costs](metric_twins/claims/act/forecast/DECEMBER.md)
 
-**What to lead with.** On 1,432 installations, wrong finishes fell **443 → 39 → 1 → 0** in retrospective replay. Stricter agreement leaves more work unresolved.
+**Lead with 2 wrong claims in 3,326 accepted finishes.** Both repeated the same reversed substitution. Across 4,296 replay attempts, either vote withheld 122 wrong and 118 correct claims, leaving 970 unresolved. The [paired reduction](metric_twins/claims/act/forecast/DECEMBER.md#uncertainty-and-shared-errors) was 2.840 percentage points (95% interval 2.025–3.678). Below is the selected writer alone.
 
 | Selected writer 503 | Verified | Wrong | Unresolved |
 | --- | ---: | ---: | ---: |
