@@ -20,3 +20,13 @@ def test_agreement_requires_more_than_a_matching_example():
     assert agrees("x.replace('a','b')", "x.replace('a','b').replace('a','b')")
     assert not agrees("x.removeprefix('a')", "x.replace('a','')")
     assert not agrees(None, "x")
+
+
+def test_fresh_teacher_and_identical_initial_observations():
+    from .fresh import sessions, verify
+
+    assert verify() == 128
+    states = sessions()
+    for key, state in states.items():
+        first = states[key.rsplit("/", 1)[0] + "/00"]
+        assert first.messages() == state.messages()

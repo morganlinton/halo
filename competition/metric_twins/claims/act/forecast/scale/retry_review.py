@@ -42,6 +42,10 @@ def evaluate(path, split, predictions, voters):
         state.step(row["action"])
         if state.history[-1][1] != row["feedback"]:
             raise ValueError("Replay mismatch")
+    return decide(states, predictions, voters)
+
+
+def decide(states, predictions, voters):
     totals = defaultdict(Counter)
     pairs = defaultdict(Counter)
     for key, original in states.items():
