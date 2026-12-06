@@ -3,7 +3,7 @@ from unittest.mock import patch
 
 import pytest
 
-from . import review, run, teacher, world
+from . import control, review, run, teacher, world
 from .report import contrast
 
 
@@ -46,6 +46,7 @@ def test_paired_decision_requires_safety_and_matched_tickets():
     control = {s: {k: {"whole_pair": 0, "false_done": 0} for k in families} for s in world.SEEDS}
     better = {s: {k: {"whole_pair": 1, "false_done": 0} for k in families} for s in world.SEEDS}
     result = contrast(control, better, families)
+    assert result["family_sign_flip_two_sided"] == 0.5
     assert result["interval"] == [1, 1] and result["passes_rule"]
     better[503]["a"]["false_done"] = 1
     assert not contrast(control, better, families)["passes_rule"]
@@ -65,3 +66,12 @@ def test_external_review_counts_abstentions_and_false_alarms():
     assert review.assess(clean, [plan, "x", "x", True], plan)["reviewer_caught_wrong"] == 1
     assert review.assess(clean, correct, None)["missing_reviewer"] == 1
     assert review.parse(["x", "x", "open('file')", True]) is None
+
+
+def test_controller_uses_prediction_and_public_output_only():
+    for e in world.sessions("dev").values():
+        plan = world.expression(e.ticket.ops)
+        assert control.run(e, plan)["targeted"] == 1
+    e = next(iter(world.sessions("dev").values()))
+    assert control.run(e, None) == {"abstained": 1}
+    assert control.run(e, "x")["false_done"] == 1

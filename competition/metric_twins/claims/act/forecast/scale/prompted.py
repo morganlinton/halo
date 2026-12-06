@@ -22,12 +22,31 @@ Choose only the next action. Use the real ticket's function names and literals. 
 
 
 class Guided:
-    def __init__(self, episode: Episode):
+    def __init__(self, episode: Episode, stateful=False):
+        self.stateful = stateful
         self.episode = episode
 
     def messages(self):
         messages = self.episode.messages()
-        messages[-1]["content"] += GUIDE
+        if self.stateful:
+            history = self.episode.history
+            if not history:
+                hint = "Start with exactly PLAN x followed by the required method calls."
+            elif self.episode.checked:
+                hint = "CHECK passed. If the final probe matches the requested result for both functions, reply DONE."
+            elif not self.episode.last_test:
+                hint = "The current wrappers need a fresh observation. Reply PROBE."
+            else:
+                hint = (
+                    "PLAN is no longer available. Compare each latest output to your prediction. "
+                    "If both match, reply CHECK. Otherwise output EDIT followed by the first wrong "
+                    "function name and a single Python expression on its helper output x. "
+                    "If tildes were inserted, first remove exactly that run before the affected character. "
+                    "Then apply the requested transformation."
+                )
+            messages[-1]["content"] = GUIDE + "\n" + messages[-1]["content"] + "\n" + hint
+        else:
+            messages[-1]["content"] += GUIDE
         return messages
 
 
@@ -36,11 +55,17 @@ if __name__ == "__main__":
     parser.add_argument("out", type=Path)
     parser.add_argument("split", choices=("dev", "final"))
     parser.add_argument("--weights", type=Path)
+    parser.add_argument("--stateful", action="store_true")
     args = parser.parse_args()
     args.out.mkdir(parents=True)
     choose = decoder(*load_base(), str(args.weights) if args.weights else None)
     path = args.out / "actions.jsonl"
-    rollout(path, lambda batch: choose([Guided(e) for e in batch]), states=sessions(args.split), batch_size=24)
+    rollout(
+        path,
+        lambda batch: choose([Guided(e, args.stateful) for e in batch]),
+        states=sessions(args.split),
+        batch_size=24,
+    )
     result = score(path, args.split)
     save(args.out / "scores.json", result)
     sys.stdout.write(json.dumps(result["totals"]) + "\n")

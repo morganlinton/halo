@@ -2,6 +2,7 @@
 
 import argparse
 import gzip
+import itertools
 import json
 import random
 import sys
@@ -41,8 +42,16 @@ def contrast(control, treatment, families):
     )
     lower, upper = draws[249], draws[9749]
     gain = sum(wins.values()) / denominator
+    # Sensitivity to treating an entire operation family as the independent unit.
+    family_totals = [sum(group) for group in grouped.values()]
+    observed = abs(sum(family_totals))
+    flips = [
+        abs(sum(sign * value for sign, value in zip(signs, family_totals, strict=True)))
+        for signs in itertools.product((-1, 1), repeat=len(family_totals))
+    ]
     return {
         "paired_gain": gain,
+        "family_sign_flip_two_sided": sum(value >= observed for value in flips) / len(flips),
         "interval": [lower, upper],
         "net_pairs_by_seed": dict(wins),
         "false_change": false_change,

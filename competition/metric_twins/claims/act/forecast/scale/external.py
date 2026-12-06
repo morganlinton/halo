@@ -42,9 +42,12 @@ if __name__ == "__main__":
     parser.add_argument("--limit", type=int, default=4096)
     parser.add_argument("--workers", type=int, default=16)
     parser.add_argument("--pairs", type=int, default=48)
+    parser.add_argument("--start", type=int, default=0)
     args = parser.parse_args()
     states = sessions("dev")
-    keys = sorted(k for k in states if k.endswith("/" + args.direction + "/" + args.install))[: args.pairs]
+    keys = sorted(k for k in states if k.endswith("/" + args.direction + "/" + args.install))[
+        args.start : args.start + args.pairs
+    ]
     args.out.mkdir(parents=True, exist_ok=True)
     with concurrent.futures.ThreadPoolExecutor(args.workers) as pool:
         tasks = [
