@@ -342,3 +342,29 @@ For selected writer 503, changing the sole extra voter from 547 to 593 traded 11
 Run `python -m competition.metric_twins.claims.act.forecast.scale.thresholds --fixed-voters` to rebuild [all six rows](scale/results/fixed-voters.json). For each writer, the two separate verified counts must sum to the either-vote count plus the unanimous count. The same identity holds for wrong claims. Whole pairs need all eight finishes, so the identity need not hold for pairs. The 54 new measurements compare each policy with guided retry. The candidate totals are 3,848 earlier points, 3,910 forecast points and 4,019 repair points. This pass spent $0.
 
 A clean checkout with the candidate changes passed 327 tests and 11 subtests. Saved-action replay passed. After the final wording and audit edits, all nine focused release and audit tests passed. The audit matched 11,777 measurements. These checks did not repeat training.
+
+### After the freeze
+
+The private tag `metric-twins-review-1` stays at `0f5ae4db`. The follow-up adds this log, the decision packet update and a separate diagnostic with tests and saved results. It changes no candidate weights, article, judge brief, manifest, data split or selection. Spending was $0. The last posted balances above remain a snapshot.
+
+A fresh full clone detached at the tag passed 327 tests and 11 subtests. The selected replay, full saved replay and audit of 11,777 points passed. The selected writer solved 40/179 pairs. The safety comparison still failed (589 versus 205 wrong). Only 20/234 refit steps ran previously, with unexplained drift visible at step three. No independent full retraining was possible in this pass. The current three Hub folders rebuilt using the separately stored weights. SHA-256 matched all 13 current files and the recorded weight digest. This count covers today's upload folders only. The earlier 14-checksum entry records a previous package check. Competition history passed size and secret pattern checks. Two new diagnostic tests passed separately.
+
+#### Can the opposite request expose a wrong finish?
+
+We replayed exactly the same writer, guided prediction, challenge and scripted retry for each policy. A veto only withholds a claim. Two other prediction adapters see the paired request with the opposite intent on the same installation. If both predict the behavior proposed for the original request, the reverse rule withholds it. The forward control instead withholds when the two agree with each other on a different behavior for the original request. Agreement uses the existing behavioral comparison. Missing predictions cannot establish agreement. Only scoring uses reference answers. In deployment the reverse rule would need a valid opposite request and extra predictions.
+
+Each cell gives verified / wrong out of 1,432 installations. The remainder are unresolved. These are paired replays on previously examined data. Seeds share requests. The variants were explored after seeing errors, so none is an independent confirmation.
+
+| Writer | Retry | Reverse veto | Forward veto | Both vetoes applied | Existing either-vote approval |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 503 | 1008 / 39 | 1008 / 24 | 1008 / 3 | 1008 / 3 | 1004 / 1 |
+| 547 | 1234 / 42 | 1234 / 38 | 1222 / 39 | 1222 / 36 | 1133 / 0 |
+| 593 | 1200 / 43 | 1200 / 36 | 1192 / 40 | 1192 / 34 | 1187 / 1 |
+
+For 503 the reverse veto caught 15 errors on 15 requests, all among the 20 opposite-answer errors. It left 400 unresolved. Randomly withholding 15 of 1,047 accepted installations would catch 15 × 39 / 1,047 wrong finishes on average (about 0.56). This descriptive comparison makes no independence claim. The forward veto caught 36 errors, including all 20 reversals, and left 421 unresolved. Retry and both individual vetoes each solved 47 whole pairs. Simply rejecting identical guided predictions across directions cost 73 verified finishes and left 13 wrong.
+
+Adding the two-vote reverse veto to existing either-vote approval changed no finish counts for any writer. For 503 it missed the last wrong claim. On development the reverse veto caught none of the two errors per writer in 384 installations each. The forward veto caught both for every writer without losing correct finishes there.
+
+Keep candidate 1. The reverse veto merits a fresh paired trial when preserving verified finishes matters. It reduced errors for each writer in this replay. The forward control lost 12 and 8 verified finishes for the other writers. Neither justifies replacing the frozen comparison or claiming a new held-out win.
+
+Run `python -m competition.metric_twins.claims.act.forecast.scale.opposite_check` for [all policies on both splits](scale/results/opposite-check.json). The test compares the complete output with that file. These diagnostics sit outside the frozen manifest.

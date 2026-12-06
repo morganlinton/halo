@@ -6,16 +6,16 @@
 
 **Ready locally.** Chrome opened all three replay examples. The three Hub packages rebuilt byte for byte from the checkout plus the separately stored adapter. Both datasets loaded offline. Public links and anonymous downloads await release.
 
-### Decisions only Morgan can make
+### Decisions before travel
 
-- [ ] **Approve the claim.** Wrong finishes fell **443 → 39 → 1 → 0** in replay. The middle rule accepts either of two votes. Unanimity left 567 unresolved. Review hurt another seed. Prediction training failed safety with 384 additional wrong finishes. Keep development seed 503 at **40/179** held-out pairs.
-- [ ] **Accept the retraining risk or fund a repeat.** Saved evaluation matched three times. [Independent retraining](metric_twins/claims/act/forecast/scale/RERUN.md) remains unverified. Loss differed at step three of a partial refit. [Top-five entries face retraining](https://whitecircle.notion.site/p/Post-training-426c3dbe9790812fb3bdc4af48a98549).
-- [ ] **Approve public release.** Confirm authorship, team, attribution, licenses, teacher-use rights, article, X copy and account access. Approve only scanned, redacted agent sessions. Explain omissions in the manifest. Missing sessions can exclude agent-use awards.
-- [ ] **Authorize final review separately**, after seeing section 7 and the completed public links.
+- [ ] **Timing.** Review today, December 6. If ready, authorize the public steps today and check the live links together. If you wait, nothing goes public automatically. Reserve December 12 for the entire sequence. Account, permission or upload problems would leave only December 13 to recover.
+- [ ] **Headline.** Keep candidate 1. Lead with review and scripted retry cutting wrong finishes from 443 to 39 while verified finishes rose from 686 to 1,008. Either extra vote left one wrong. Unanimity left zero observed and 567 unresolved. These are retrospective tradeoffs. The [follow-up](metric_twins/claims/act/forecast/DECEMBER.md#after-the-freeze) caught 15 of 39 with reversed requests and 36 with ordinary disagreement. Neither removed the last error after either-vote approval.
+- [ ] **Risk.** I recommend disclosing and accepting the incomplete refit. Three evaluations matched. [Independent training](metric_twins/claims/act/forecast/scale/RERUN.md) ran only 20 of 234 steps and differed from step three. [Top-five entries face retraining](https://whitecircle.notion.site/p/Post-training-426c3dbe9790812fb3bdc4af48a98549). Prediction training failed safety with 384 extra wrong finishes. Development choice 503 solved 40/179 held-out pairs.
+- [ ] **Permission.** Confirm team, credits, licenses, teacher rights, article and X copy. Approve only scanned, redacted sessions. Explain omissions, which can exclude agent-use awards. Authorize public release and reserve final review for a separate decision after section 7.
 
 ### Destinations awaiting approval
 
-The Hub account is `morganlinton`. These proposed names are unreserved. Cards include Apache 2.0 licensing and the planned Space link. Update all links if a name changes.
+The Hub account is `morganlinton`. The three artifact cards declare Apache 2.0. Names are unreserved. Cards link to the planned Space. Update all links if a name changes.
 
 | Upload folder | Destination | Manifest field |
 | --- | --- | --- |
