@@ -20,3 +20,7 @@ python -m "$m.rehearsal" --root "$out/offset_results/rehearsal" --record
 python -m "$m.summary" --root "$out/results" > "$out/results/summary.json"
 python -m "$m.format_audit" --root "$out" > "$out/results/format-audit.json"
 python -m "$m.challenge" --root "$out" > "$out/results/challenge.json"
+python -m "$m.review" --root "$out" > "$out/results/review.json"
+for control in base trained; do
+  python -m "$m.review" --root "$out" --control "$control" > "$out/results/review-$control.json"
+done

@@ -13,6 +13,7 @@ from . import (
     points,
     rehearsal,
     repeat,
+    review,
     summary,
     verify,
 )
@@ -48,6 +49,9 @@ def main():
         raise ValueError("First-action audit changed")
     if challenge.audit() != read(root / "challenge.json"):
         raise ValueError("Extra probe audit changed")
+    for control, suffix in (("original", ""), ("base", "-base"), ("trained", "-trained")):
+        if review.audit(control=control) != read(root / f"review{suffix}.json"):
+            raise ValueError(f"Independent review changed for {control}")
     points.verify()
     hashes = [p.read_text().strip() for p in ROOT.rglob("weights.sha256")]
     if len(set(hashes)) != 12 or len(hashes) != 12:

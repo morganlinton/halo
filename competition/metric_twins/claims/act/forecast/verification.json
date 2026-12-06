@@ -2,7 +2,7 @@
   "base": "db5cca3f2f529557a50dc9c76d116469dfbbdb32",
   "base_summary": "24 failed, 723 passed, 4 skipped, 38 warnings, 19 errors, 4148 subtests passed in 380.05s (0:06:20)",
   "clean_clone": [
-    "266 passed, 11 subtests passed in 111.75s (0:01:51)",
+    "279 passed, 11 subtests passed in 121.61s (0:02:01)",
     "Clean replay passed"
   ],
   "conventions_exit": 1,
@@ -51,12 +51,12 @@
     "FAILED tests/cpu/conventions/test_routed_first_step.py::test_a_halved_combine_fails_the_outputs_and_the_gradients_a_clear_factor_past[ep1]",
     "FAILED tests/cpu/conventions/test_routed_first_step.py::test_a_halved_combine_fails_the_outputs_and_the_gradients_a_clear_factor_past[etp2]"
   ],
-  "conventions_summary": "24 failed, 723 passed, 4 skipped, 38 warnings, 19 errors, 4148 subtests passed in 408.12s (0:06:48)",
+  "conventions_summary": "24 failed, 723 passed, 4 skipped, 38 warnings, 19 errors, 4148 subtests passed in 472.05s (0:07:52)",
   "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
   "python3 -m competition.metric_twins.claims.act.forecast.check": "All matched runs, executable repeats and diagnostic replays verified.",
-  "python3 -m pytest -q --import-mode=importlib competition/metric_twins": "266 passed, 3 warnings, 11 subtests passed in 135.72s (0:02:15)",
-  "revision": "721d178fa05af5334b29faafdfa928bf9063e300",
+  "python3 -m pytest -q --import-mode=importlib competition/metric_twins": "279 passed, 3 warnings, 11 subtests passed in 167.63s (0:02:47)",
+  "revision": "4a57bc897469be7e296cb136d9d70398d4c2546d",
   "ruff check .": "All checks passed!",
   "same_failure_names": true,
-  "scope": "Twelve training runs, 3536 episodes, exact checks, disagreement audit and both program repeats. The separate changed-dependency evaluation and later diagnostics postdate this image check."
+  "scope": "All archived study traces, dependency stress and reload, retrospective diagnostics and transfer generator tests. Separate local replay from relocated paths matched. Full training was split across jobs. The prospective transfer adapters have not been trained."
 }

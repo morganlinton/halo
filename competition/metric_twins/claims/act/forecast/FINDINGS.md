@@ -87,6 +87,10 @@ Original Glimmer exhausted the action budget on every dependency test under stri
 
 The [next matched curriculum](README.md#next-experiment-prepared-no-model-scores) teaches different edits for identical requirements and has a separate transfer quiz. Only the scripted teacher has attempted it.
 
-## Verification
+## Reviewing other agents
 
-At the [recorded revision](verification.json), a clean private clone replayed 3,536 episodes and reproduced the walkthrough byte for byte. All 266 project tests and 11 subtests passed locally and in the pinned Halo image. The upstream conventions suite reported 24 failures and 19 errors. The same test names failed or errored on the manifest base. The copy control and changed-dependency stress test came later. See [every checkpoint](RUNS.md) and the [reproduction commands](README.md).
+We also used the predicted program to check the other agents’ saved repairs. On earlier tasks it caught 143 of 158 wrong stops and kept all 1,945 verified finishes. With changed helpers it caught 69 of 69 and withheld seven verified finishes. Original Glimmer also caught those errors after syntax normalization. It withheld 100 verified finishes on the earlier tasks and none on the changed helpers. These are repeated, retrospective attempts. See the [protocol, reversed controls and follow-up probes](REVIEW.md).
+
+## Verification at the first reload
+
+At the [recorded revision](verification.json), a clean private clone replayed all archived actions and reproduced the walkthrough byte for byte. Local and pinned Halo image project tests passed. The upstream conventions suite reported 24 failures and 19 errors. The same test names failed or errored on the manifest base. We also moved the saved traces outside the checkout and regenerated the score summaries there. The full training pipeline ran in separate jobs. We have not timed the complete script in a single clean GPU launch or checked general regressions on these adapters. See [every checkpoint](RUNS.md) and the [reproduction commands](README.md).

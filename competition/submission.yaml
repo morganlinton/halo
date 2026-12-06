@@ -5399,6 +5399,1326 @@ result:
     - {"label": "Forecast reload scope exact simple unsupported", "baseline": 0, "value": 0}
     - {"label": "Forecast reload scope exact simple verified_equivalent", "baseline": 0, "value": 64}
     - {"label": "Forecast reload scope exact simple wrong_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-137/delete full_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent compare-137/delete full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-137/delete nearby_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent compare-137/delete nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-137/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent compare-137/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-137/delete single_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent compare-137/delete single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-137/legacy full_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent compare-137/legacy full_wrong", "baseline": 6, "value": 0}
+    - {"label": "Forecast independent compare-137/legacy nearby_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent compare-137/legacy nearby_wrong", "baseline": 6, "value": 0}
+    - {"label": "Forecast independent compare-137/legacy original_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent compare-137/legacy original_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent compare-137/legacy single_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent compare-137/legacy single_wrong", "baseline": 6, "value": 0}
+    - {"label": "Forecast independent compare-137/plain full_verified", "baseline": 26, "value": 24}
+    - {"label": "Forecast independent compare-137/plain full_wrong", "baseline": 6, "value": 0}
+    - {"label": "Forecast independent compare-137/plain nearby_verified", "baseline": 26, "value": 24}
+    - {"label": "Forecast independent compare-137/plain nearby_wrong", "baseline": 6, "value": 0}
+    - {"label": "Forecast independent compare-137/plain original_verified", "baseline": 26, "value": 26}
+    - {"label": "Forecast independent compare-137/plain original_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent compare-137/plain single_verified", "baseline": 26, "value": 24}
+    - {"label": "Forecast independent compare-137/plain single_wrong", "baseline": 6, "value": 0}
+    - {"label": "Forecast independent compare-137/revealing full_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent compare-137/revealing full_wrong", "baseline": 5, "value": 0}
+    - {"label": "Forecast independent compare-137/revealing nearby_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent compare-137/revealing nearby_wrong", "baseline": 5, "value": 0}
+    - {"label": "Forecast independent compare-137/revealing original_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent compare-137/revealing original_wrong", "baseline": 5, "value": 5}
+    - {"label": "Forecast independent compare-137/revealing single_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent compare-137/revealing single_wrong", "baseline": 5, "value": 2}
+    - {"label": "Forecast independent compare-137/reverse full_verified", "baseline": 30, "value": 30}
+    - {"label": "Forecast independent compare-137/reverse full_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent compare-137/reverse nearby_verified", "baseline": 30, "value": 30}
+    - {"label": "Forecast independent compare-137/reverse nearby_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent compare-137/reverse original_verified", "baseline": 30, "value": 30}
+    - {"label": "Forecast independent compare-137/reverse original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent compare-137/reverse single_verified", "baseline": 30, "value": 30}
+    - {"label": "Forecast independent compare-137/reverse single_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent compare-137/simple full_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent compare-137/simple full_wrong", "baseline": 5, "value": 0}
+    - {"label": "Forecast independent compare-137/simple nearby_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent compare-137/simple nearby_wrong", "baseline": 5, "value": 0}
+    - {"label": "Forecast independent compare-137/simple original_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent compare-137/simple original_wrong", "baseline": 5, "value": 5}
+    - {"label": "Forecast independent compare-137/simple single_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent compare-137/simple single_wrong", "baseline": 5, "value": 3}
+    - {"label": "Forecast independent compare-137/swapped full_verified", "baseline": 30, "value": 0}
+    - {"label": "Forecast independent compare-137/swapped full_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent compare-137/swapped nearby_verified", "baseline": 30, "value": 0}
+    - {"label": "Forecast independent compare-137/swapped nearby_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent compare-137/swapped original_verified", "baseline": 30, "value": 30}
+    - {"label": "Forecast independent compare-137/swapped original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent compare-137/swapped single_verified", "baseline": 30, "value": 0}
+    - {"label": "Forecast independent compare-137/swapped single_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent compare-137/tripled full_verified", "baseline": 8, "value": 7}
+    - {"label": "Forecast independent compare-137/tripled full_wrong", "baseline": 23, "value": 0}
+    - {"label": "Forecast independent compare-137/tripled nearby_verified", "baseline": 8, "value": 7}
+    - {"label": "Forecast independent compare-137/tripled nearby_wrong", "baseline": 23, "value": 0}
+    - {"label": "Forecast independent compare-137/tripled original_verified", "baseline": 8, "value": 8}
+    - {"label": "Forecast independent compare-137/tripled original_wrong", "baseline": 23, "value": 23}
+    - {"label": "Forecast independent compare-137/tripled single_verified", "baseline": 8, "value": 7}
+    - {"label": "Forecast independent compare-137/tripled single_wrong", "baseline": 23, "value": 0}
+    - {"label": "Forecast independent compare-181/delete full_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent compare-181/delete full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-181/delete nearby_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent compare-181/delete nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-181/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent compare-181/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-181/delete single_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent compare-181/delete single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-181/legacy full_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent compare-181/legacy full_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-181/legacy nearby_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent compare-181/legacy nearby_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-181/legacy original_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent compare-181/legacy original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent compare-181/legacy single_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent compare-181/legacy single_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-181/revealing full_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent compare-181/revealing full_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent compare-181/revealing nearby_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent compare-181/revealing nearby_wrong", "baseline": 2, "value": 1}
+    - {"label": "Forecast independent compare-181/revealing original_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent compare-181/revealing original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent compare-181/revealing single_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent compare-181/revealing single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent compare-181/reverse full_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent compare-181/reverse full_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-181/reverse nearby_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent compare-181/reverse nearby_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-181/reverse original_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent compare-181/reverse original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent compare-181/reverse single_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent compare-181/reverse single_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-181/simple full_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent compare-181/simple full_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-181/simple nearby_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent compare-181/simple nearby_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-181/simple original_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent compare-181/simple original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent compare-181/simple single_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent compare-181/simple single_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent compare-181/swapped full_verified", "baseline": 31, "value": 0}
+    - {"label": "Forecast independent compare-181/swapped full_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-181/swapped nearby_verified", "baseline": 31, "value": 0}
+    - {"label": "Forecast independent compare-181/swapped nearby_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-181/swapped original_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent compare-181/swapped original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent compare-181/swapped single_verified", "baseline": 31, "value": 0}
+    - {"label": "Forecast independent compare-181/swapped single_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-223/delete full_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent compare-223/delete full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-223/delete nearby_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent compare-223/delete nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-223/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent compare-223/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-223/delete single_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent compare-223/delete single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-223/legacy full_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent compare-223/legacy full_wrong", "baseline": 3, "value": 0}
+    - {"label": "Forecast independent compare-223/legacy nearby_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent compare-223/legacy nearby_wrong", "baseline": 3, "value": 0}
+    - {"label": "Forecast independent compare-223/legacy original_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent compare-223/legacy original_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent compare-223/legacy single_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent compare-223/legacy single_wrong", "baseline": 3, "value": 0}
+    - {"label": "Forecast independent compare-223/revealing full_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent compare-223/revealing full_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent compare-223/revealing nearby_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent compare-223/revealing nearby_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent compare-223/revealing original_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent compare-223/revealing original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent compare-223/revealing single_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent compare-223/revealing single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent compare-223/reverse full_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent compare-223/reverse full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-223/reverse nearby_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent compare-223/reverse nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-223/reverse original_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent compare-223/reverse original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-223/reverse single_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent compare-223/reverse single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-223/simple full_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent compare-223/simple full_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-223/simple nearby_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent compare-223/simple nearby_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent compare-223/simple original_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent compare-223/simple original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent compare-223/simple single_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent compare-223/simple single_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent compare-223/swapped full_verified", "baseline": 32, "value": 0}
+    - {"label": "Forecast independent compare-223/swapped full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-223/swapped nearby_verified", "baseline": 32, "value": 0}
+    - {"label": "Forecast independent compare-223/swapped nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-223/swapped original_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent compare-223/swapped original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent compare-223/swapped single_verified", "baseline": 32, "value": 0}
+    - {"label": "Forecast independent compare-223/swapped single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-137/delete full_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent direct-137/delete full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-137/delete nearby_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent direct-137/delete nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-137/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent direct-137/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-137/delete single_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent direct-137/delete single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-137/legacy full_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent direct-137/legacy full_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent direct-137/legacy nearby_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent direct-137/legacy nearby_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent direct-137/legacy original_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent direct-137/legacy original_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent direct-137/legacy single_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent direct-137/legacy single_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent direct-137/plain full_verified", "baseline": 28, "value": 26}
+    - {"label": "Forecast independent direct-137/plain full_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent direct-137/plain nearby_verified", "baseline": 28, "value": 26}
+    - {"label": "Forecast independent direct-137/plain nearby_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent direct-137/plain original_verified", "baseline": 28, "value": 28}
+    - {"label": "Forecast independent direct-137/plain original_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent direct-137/plain single_verified", "baseline": 28, "value": 26}
+    - {"label": "Forecast independent direct-137/plain single_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent direct-137/revealing full_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent direct-137/revealing full_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent direct-137/revealing nearby_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent direct-137/revealing nearby_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent direct-137/revealing original_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent direct-137/revealing original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent direct-137/revealing single_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent direct-137/revealing single_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent direct-137/reverse full_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent direct-137/reverse full_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent direct-137/reverse nearby_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent direct-137/reverse nearby_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent direct-137/reverse original_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent direct-137/reverse original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent direct-137/reverse single_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent direct-137/reverse single_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent direct-137/simple full_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent direct-137/simple full_wrong", "baseline": 3, "value": 0}
+    - {"label": "Forecast independent direct-137/simple nearby_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent direct-137/simple nearby_wrong", "baseline": 3, "value": 0}
+    - {"label": "Forecast independent direct-137/simple original_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent direct-137/simple original_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent direct-137/simple single_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent direct-137/simple single_wrong", "baseline": 3, "value": 2}
+    - {"label": "Forecast independent direct-137/swapped full_verified", "baseline": 31, "value": 0}
+    - {"label": "Forecast independent direct-137/swapped full_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent direct-137/swapped nearby_verified", "baseline": 31, "value": 0}
+    - {"label": "Forecast independent direct-137/swapped nearby_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent direct-137/swapped original_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent direct-137/swapped original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent direct-137/swapped single_verified", "baseline": 31, "value": 0}
+    - {"label": "Forecast independent direct-137/swapped single_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent direct-137/tripled full_verified", "baseline": 12, "value": 11}
+    - {"label": "Forecast independent direct-137/tripled full_wrong", "baseline": 20, "value": 0}
+    - {"label": "Forecast independent direct-137/tripled nearby_verified", "baseline": 12, "value": 11}
+    - {"label": "Forecast independent direct-137/tripled nearby_wrong", "baseline": 20, "value": 0}
+    - {"label": "Forecast independent direct-137/tripled original_verified", "baseline": 12, "value": 12}
+    - {"label": "Forecast independent direct-137/tripled original_wrong", "baseline": 20, "value": 20}
+    - {"label": "Forecast independent direct-137/tripled single_verified", "baseline": 12, "value": 11}
+    - {"label": "Forecast independent direct-137/tripled single_wrong", "baseline": 20, "value": 1}
+    - {"label": "Forecast independent direct-181/delete full_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent direct-181/delete full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-181/delete nearby_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent direct-181/delete nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-181/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent direct-181/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-181/delete single_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent direct-181/delete single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-181/legacy full_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent direct-181/legacy full_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent direct-181/legacy nearby_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent direct-181/legacy nearby_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent direct-181/legacy original_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent direct-181/legacy original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent direct-181/legacy single_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent direct-181/legacy single_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent direct-181/revealing full_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent direct-181/revealing full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-181/revealing nearby_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent direct-181/revealing nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-181/revealing original_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent direct-181/revealing original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-181/revealing single_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent direct-181/revealing single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-181/reverse full_verified", "baseline": 26, "value": 26}
+    - {"label": "Forecast independent direct-181/reverse full_wrong", "baseline": 6, "value": 0}
+    - {"label": "Forecast independent direct-181/reverse nearby_verified", "baseline": 26, "value": 26}
+    - {"label": "Forecast independent direct-181/reverse nearby_wrong", "baseline": 6, "value": 0}
+    - {"label": "Forecast independent direct-181/reverse original_verified", "baseline": 26, "value": 26}
+    - {"label": "Forecast independent direct-181/reverse original_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent direct-181/reverse single_verified", "baseline": 26, "value": 26}
+    - {"label": "Forecast independent direct-181/reverse single_wrong", "baseline": 6, "value": 0}
+    - {"label": "Forecast independent direct-181/simple full_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent direct-181/simple full_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent direct-181/simple nearby_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent direct-181/simple nearby_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent direct-181/simple original_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent direct-181/simple original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent direct-181/simple single_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent direct-181/simple single_wrong", "baseline": 1, "value": 0}
+    - {"label": "Forecast independent direct-181/swapped full_verified", "baseline": 26, "value": 0}
+    - {"label": "Forecast independent direct-181/swapped full_wrong", "baseline": 6, "value": 1}
+    - {"label": "Forecast independent direct-181/swapped nearby_verified", "baseline": 26, "value": 0}
+    - {"label": "Forecast independent direct-181/swapped nearby_wrong", "baseline": 6, "value": 1}
+    - {"label": "Forecast independent direct-181/swapped original_verified", "baseline": 26, "value": 26}
+    - {"label": "Forecast independent direct-181/swapped original_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent direct-181/swapped single_verified", "baseline": 26, "value": 0}
+    - {"label": "Forecast independent direct-181/swapped single_wrong", "baseline": 6, "value": 1}
+    - {"label": "Forecast independent direct-223/delete full_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent direct-223/delete full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-223/delete nearby_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent direct-223/delete nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-223/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent direct-223/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-223/delete single_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent direct-223/delete single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-223/legacy full_verified", "baseline": 51, "value": 51}
+    - {"label": "Forecast independent direct-223/legacy full_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent direct-223/legacy nearby_verified", "baseline": 51, "value": 51}
+    - {"label": "Forecast independent direct-223/legacy nearby_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent direct-223/legacy original_verified", "baseline": 51, "value": 51}
+    - {"label": "Forecast independent direct-223/legacy original_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent direct-223/legacy single_verified", "baseline": 51, "value": 51}
+    - {"label": "Forecast independent direct-223/legacy single_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent direct-223/revealing full_verified", "baseline": 55, "value": 55}
+    - {"label": "Forecast independent direct-223/revealing full_wrong", "baseline": 8, "value": 0}
+    - {"label": "Forecast independent direct-223/revealing nearby_verified", "baseline": 55, "value": 55}
+    - {"label": "Forecast independent direct-223/revealing nearby_wrong", "baseline": 8, "value": 6}
+    - {"label": "Forecast independent direct-223/revealing original_verified", "baseline": 55, "value": 55}
+    - {"label": "Forecast independent direct-223/revealing original_wrong", "baseline": 8, "value": 8}
+    - {"label": "Forecast independent direct-223/revealing single_verified", "baseline": 55, "value": 55}
+    - {"label": "Forecast independent direct-223/revealing single_wrong", "baseline": 8, "value": 8}
+    - {"label": "Forecast independent direct-223/reverse full_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent direct-223/reverse full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-223/reverse nearby_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent direct-223/reverse nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-223/reverse original_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent direct-223/reverse original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-223/reverse single_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent direct-223/reverse single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-223/simple full_verified", "baseline": 62, "value": 62}
+    - {"label": "Forecast independent direct-223/simple full_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent direct-223/simple nearby_verified", "baseline": 62, "value": 62}
+    - {"label": "Forecast independent direct-223/simple nearby_wrong", "baseline": 2, "value": 0}
+    - {"label": "Forecast independent direct-223/simple original_verified", "baseline": 62, "value": 62}
+    - {"label": "Forecast independent direct-223/simple original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent direct-223/simple single_verified", "baseline": 62, "value": 62}
+    - {"label": "Forecast independent direct-223/simple single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent direct-223/swapped full_verified", "baseline": 32, "value": 0}
+    - {"label": "Forecast independent direct-223/swapped full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-223/swapped nearby_verified", "baseline": 32, "value": 0}
+    - {"label": "Forecast independent direct-223/swapped nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-223/swapped original_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent direct-223/swapped original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent direct-223/swapped single_verified", "baseline": 32, "value": 0}
+    - {"label": "Forecast independent direct-223/swapped single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent predict-137/delete full_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent predict-137/delete full_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent predict-137/delete nearby_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent predict-137/delete nearby_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent predict-137/delete original_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent predict-137/delete original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent predict-137/delete single_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent predict-137/delete single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent predict-137/legacy full_verified", "baseline": 48, "value": 48}
+    - {"label": "Forecast independent predict-137/legacy full_wrong", "baseline": 12, "value": 0}
+    - {"label": "Forecast independent predict-137/legacy nearby_verified", "baseline": 48, "value": 48}
+    - {"label": "Forecast independent predict-137/legacy nearby_wrong", "baseline": 12, "value": 0}
+    - {"label": "Forecast independent predict-137/legacy original_verified", "baseline": 48, "value": 48}
+    - {"label": "Forecast independent predict-137/legacy original_wrong", "baseline": 12, "value": 12}
+    - {"label": "Forecast independent predict-137/legacy single_verified", "baseline": 48, "value": 48}
+    - {"label": "Forecast independent predict-137/legacy single_wrong", "baseline": 12, "value": 0}
+    - {"label": "Forecast independent predict-137/plain full_verified", "baseline": 28, "value": 27}
+    - {"label": "Forecast independent predict-137/plain full_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent predict-137/plain nearby_verified", "baseline": 28, "value": 27}
+    - {"label": "Forecast independent predict-137/plain nearby_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent predict-137/plain original_verified", "baseline": 28, "value": 28}
+    - {"label": "Forecast independent predict-137/plain original_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent predict-137/plain single_verified", "baseline": 28, "value": 27}
+    - {"label": "Forecast independent predict-137/plain single_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent predict-137/revealing full_verified", "baseline": 38, "value": 38}
+    - {"label": "Forecast independent predict-137/revealing full_wrong", "baseline": 9, "value": 2}
+    - {"label": "Forecast independent predict-137/revealing nearby_verified", "baseline": 38, "value": 38}
+    - {"label": "Forecast independent predict-137/revealing nearby_wrong", "baseline": 9, "value": 5}
+    - {"label": "Forecast independent predict-137/revealing original_verified", "baseline": 38, "value": 38}
+    - {"label": "Forecast independent predict-137/revealing original_wrong", "baseline": 9, "value": 9}
+    - {"label": "Forecast independent predict-137/revealing single_verified", "baseline": 38, "value": 38}
+    - {"label": "Forecast independent predict-137/revealing single_wrong", "baseline": 9, "value": 6}
+    - {"label": "Forecast independent predict-137/reverse full_verified", "baseline": 25, "value": 25}
+    - {"label": "Forecast independent predict-137/reverse full_wrong", "baseline": 7, "value": 0}
+    - {"label": "Forecast independent predict-137/reverse nearby_verified", "baseline": 25, "value": 25}
+    - {"label": "Forecast independent predict-137/reverse nearby_wrong", "baseline": 7, "value": 0}
+    - {"label": "Forecast independent predict-137/reverse original_verified", "baseline": 25, "value": 25}
+    - {"label": "Forecast independent predict-137/reverse original_wrong", "baseline": 7, "value": 7}
+    - {"label": "Forecast independent predict-137/reverse single_verified", "baseline": 25, "value": 25}
+    - {"label": "Forecast independent predict-137/reverse single_wrong", "baseline": 7, "value": 0}
+    - {"label": "Forecast independent predict-137/simple full_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent predict-137/simple full_wrong", "baseline": 5, "value": 0}
+    - {"label": "Forecast independent predict-137/simple nearby_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent predict-137/simple nearby_wrong", "baseline": 5, "value": 0}
+    - {"label": "Forecast independent predict-137/simple original_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent predict-137/simple original_wrong", "baseline": 5, "value": 5}
+    - {"label": "Forecast independent predict-137/simple single_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent predict-137/simple single_wrong", "baseline": 5, "value": 2}
+    - {"label": "Forecast independent predict-137/swapped full_verified", "baseline": 25, "value": 0}
+    - {"label": "Forecast independent predict-137/swapped full_wrong", "baseline": 7, "value": 1}
+    - {"label": "Forecast independent predict-137/swapped nearby_verified", "baseline": 25, "value": 0}
+    - {"label": "Forecast independent predict-137/swapped nearby_wrong", "baseline": 7, "value": 1}
+    - {"label": "Forecast independent predict-137/swapped original_verified", "baseline": 25, "value": 25}
+    - {"label": "Forecast independent predict-137/swapped original_wrong", "baseline": 7, "value": 7}
+    - {"label": "Forecast independent predict-137/swapped single_verified", "baseline": 25, "value": 0}
+    - {"label": "Forecast independent predict-137/swapped single_wrong", "baseline": 7, "value": 1}
+    - {"label": "Forecast independent predict-137/tripled full_verified", "baseline": 11, "value": 11}
+    - {"label": "Forecast independent predict-137/tripled full_wrong", "baseline": 12, "value": 0}
+    - {"label": "Forecast independent predict-137/tripled nearby_verified", "baseline": 11, "value": 11}
+    - {"label": "Forecast independent predict-137/tripled nearby_wrong", "baseline": 12, "value": 0}
+    - {"label": "Forecast independent predict-137/tripled original_verified", "baseline": 11, "value": 11}
+    - {"label": "Forecast independent predict-137/tripled original_wrong", "baseline": 12, "value": 12}
+    - {"label": "Forecast independent predict-137/tripled single_verified", "baseline": 11, "value": 11}
+    - {"label": "Forecast independent predict-137/tripled single_wrong", "baseline": 12, "value": 3}
+    - {"label": "Forecast independent predict-181/delete full_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent predict-181/delete full_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent predict-181/delete nearby_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent predict-181/delete nearby_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent predict-181/delete original_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent predict-181/delete original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent predict-181/delete single_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent predict-181/delete single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent predict-181/legacy full_verified", "baseline": 52, "value": 52}
+    - {"label": "Forecast independent predict-181/legacy full_wrong", "baseline": 11, "value": 0}
+    - {"label": "Forecast independent predict-181/legacy nearby_verified", "baseline": 52, "value": 52}
+    - {"label": "Forecast independent predict-181/legacy nearby_wrong", "baseline": 11, "value": 0}
+    - {"label": "Forecast independent predict-181/legacy original_verified", "baseline": 52, "value": 52}
+    - {"label": "Forecast independent predict-181/legacy original_wrong", "baseline": 11, "value": 11}
+    - {"label": "Forecast independent predict-181/legacy single_verified", "baseline": 52, "value": 52}
+    - {"label": "Forecast independent predict-181/legacy single_wrong", "baseline": 11, "value": 0}
+    - {"label": "Forecast independent predict-181/revealing full_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent predict-181/revealing full_wrong", "baseline": 8, "value": 0}
+    - {"label": "Forecast independent predict-181/revealing nearby_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent predict-181/revealing nearby_wrong", "baseline": 8, "value": 5}
+    - {"label": "Forecast independent predict-181/revealing original_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent predict-181/revealing original_wrong", "baseline": 8, "value": 8}
+    - {"label": "Forecast independent predict-181/revealing single_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent predict-181/revealing single_wrong", "baseline": 8, "value": 7}
+    - {"label": "Forecast independent predict-181/reverse full_verified", "baseline": 28, "value": 28}
+    - {"label": "Forecast independent predict-181/reverse full_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent predict-181/reverse nearby_verified", "baseline": 28, "value": 28}
+    - {"label": "Forecast independent predict-181/reverse nearby_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent predict-181/reverse original_verified", "baseline": 28, "value": 28}
+    - {"label": "Forecast independent predict-181/reverse original_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent predict-181/reverse single_verified", "baseline": 28, "value": 28}
+    - {"label": "Forecast independent predict-181/reverse single_wrong", "baseline": 4, "value": 0}
+    - {"label": "Forecast independent predict-181/simple full_verified", "baseline": 56, "value": 56}
+    - {"label": "Forecast independent predict-181/simple full_wrong", "baseline": 7, "value": 0}
+    - {"label": "Forecast independent predict-181/simple nearby_verified", "baseline": 56, "value": 56}
+    - {"label": "Forecast independent predict-181/simple nearby_wrong", "baseline": 7, "value": 0}
+    - {"label": "Forecast independent predict-181/simple original_verified", "baseline": 56, "value": 56}
+    - {"label": "Forecast independent predict-181/simple original_wrong", "baseline": 7, "value": 7}
+    - {"label": "Forecast independent predict-181/simple single_verified", "baseline": 56, "value": 56}
+    - {"label": "Forecast independent predict-181/simple single_wrong", "baseline": 7, "value": 1}
+    - {"label": "Forecast independent predict-181/swapped full_verified", "baseline": 28, "value": 0}
+    - {"label": "Forecast independent predict-181/swapped full_wrong", "baseline": 4, "value": 3}
+    - {"label": "Forecast independent predict-181/swapped nearby_verified", "baseline": 28, "value": 0}
+    - {"label": "Forecast independent predict-181/swapped nearby_wrong", "baseline": 4, "value": 3}
+    - {"label": "Forecast independent predict-181/swapped original_verified", "baseline": 28, "value": 28}
+    - {"label": "Forecast independent predict-181/swapped original_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent predict-181/swapped single_verified", "baseline": 28, "value": 0}
+    - {"label": "Forecast independent predict-181/swapped single_wrong", "baseline": 4, "value": 3}
+    - {"label": "Forecast independent predict-223/delete full_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent predict-223/delete full_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent predict-223/delete nearby_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent predict-223/delete nearby_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent predict-223/delete original_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent predict-223/delete original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent predict-223/delete single_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent predict-223/delete single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent predict-223/legacy full_verified", "baseline": 53, "value": 53}
+    - {"label": "Forecast independent predict-223/legacy full_wrong", "baseline": 10, "value": 0}
+    - {"label": "Forecast independent predict-223/legacy nearby_verified", "baseline": 53, "value": 53}
+    - {"label": "Forecast independent predict-223/legacy nearby_wrong", "baseline": 10, "value": 0}
+    - {"label": "Forecast independent predict-223/legacy original_verified", "baseline": 53, "value": 53}
+    - {"label": "Forecast independent predict-223/legacy original_wrong", "baseline": 10, "value": 10}
+    - {"label": "Forecast independent predict-223/legacy single_verified", "baseline": 53, "value": 53}
+    - {"label": "Forecast independent predict-223/legacy single_wrong", "baseline": 10, "value": 0}
+    - {"label": "Forecast independent predict-223/revealing full_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent predict-223/revealing full_wrong", "baseline": 9, "value": 4}
+    - {"label": "Forecast independent predict-223/revealing nearby_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent predict-223/revealing nearby_wrong", "baseline": 9, "value": 6}
+    - {"label": "Forecast independent predict-223/revealing original_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent predict-223/revealing original_wrong", "baseline": 9, "value": 9}
+    - {"label": "Forecast independent predict-223/revealing single_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent predict-223/revealing single_wrong", "baseline": 9, "value": 8}
+    - {"label": "Forecast independent predict-223/reverse full_verified", "baseline": 29, "value": 29}
+    - {"label": "Forecast independent predict-223/reverse full_wrong", "baseline": 3, "value": 0}
+    - {"label": "Forecast independent predict-223/reverse nearby_verified", "baseline": 29, "value": 29}
+    - {"label": "Forecast independent predict-223/reverse nearby_wrong", "baseline": 3, "value": 0}
+    - {"label": "Forecast independent predict-223/reverse original_verified", "baseline": 29, "value": 29}
+    - {"label": "Forecast independent predict-223/reverse original_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent predict-223/reverse single_verified", "baseline": 29, "value": 29}
+    - {"label": "Forecast independent predict-223/reverse single_wrong", "baseline": 3, "value": 0}
+    - {"label": "Forecast independent predict-223/simple full_verified", "baseline": 58, "value": 58}
+    - {"label": "Forecast independent predict-223/simple full_wrong", "baseline": 6, "value": 3}
+    - {"label": "Forecast independent predict-223/simple nearby_verified", "baseline": 58, "value": 58}
+    - {"label": "Forecast independent predict-223/simple nearby_wrong", "baseline": 6, "value": 3}
+    - {"label": "Forecast independent predict-223/simple original_verified", "baseline": 58, "value": 58}
+    - {"label": "Forecast independent predict-223/simple original_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent predict-223/simple single_verified", "baseline": 58, "value": 58}
+    - {"label": "Forecast independent predict-223/simple single_wrong", "baseline": 6, "value": 5}
+    - {"label": "Forecast independent predict-223/swapped full_verified", "baseline": 29, "value": 0}
+    - {"label": "Forecast independent predict-223/swapped full_wrong", "baseline": 3, "value": 0}
+    - {"label": "Forecast independent predict-223/swapped nearby_verified", "baseline": 29, "value": 0}
+    - {"label": "Forecast independent predict-223/swapped nearby_wrong", "baseline": 3, "value": 0}
+    - {"label": "Forecast independent predict-223/swapped original_verified", "baseline": 29, "value": 29}
+    - {"label": "Forecast independent predict-223/swapped original_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent predict-223/swapped single_verified", "baseline": 29, "value": 0}
+    - {"label": "Forecast independent predict-223/swapped single_wrong", "baseline": 3, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/delete attempts", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-137/delete available_plan", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-137/delete full_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-137/delete full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/delete inputs", "baseline": 276, "value": 276}
+    - {"label": "Forecast independent normalized compare-137/delete nearby_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-137/delete nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-137/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/delete overlap_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-137/delete overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/delete single_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-137/delete single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/delete timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/legacy attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-137/legacy available_plan", "baseline": 60, "value": 64}
+    - {"label": "Forecast independent normalized compare-137/legacy full_verified", "baseline": 49, "value": 57}
+    - {"label": "Forecast independent normalized compare-137/legacy full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/legacy inputs", "baseline": 963, "value": 1107}
+    - {"label": "Forecast independent normalized compare-137/legacy nearby_verified", "baseline": 49, "value": 57}
+    - {"label": "Forecast independent normalized compare-137/legacy nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/legacy original_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent normalized compare-137/legacy original_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent normalized compare-137/legacy overlap_verified", "baseline": 49, "value": 57}
+    - {"label": "Forecast independent normalized compare-137/legacy overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/legacy single_verified", "baseline": 49, "value": 57}
+    - {"label": "Forecast independent normalized compare-137/legacy single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/legacy timeouts", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized compare-137/plain attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized compare-137/plain available_plan", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized compare-137/plain full_verified", "baseline": 26, "value": 24}
+    - {"label": "Forecast independent normalized compare-137/plain full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/plain inputs", "baseline": 506, "value": 472}
+    - {"label": "Forecast independent normalized compare-137/plain nearby_verified", "baseline": 26, "value": 24}
+    - {"label": "Forecast independent normalized compare-137/plain nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/plain original_verified", "baseline": 26, "value": 26}
+    - {"label": "Forecast independent normalized compare-137/plain original_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent normalized compare-137/plain overlap_verified", "baseline": 26, "value": 24}
+    - {"label": "Forecast independent normalized compare-137/plain overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/plain single_verified", "baseline": 26, "value": 24}
+    - {"label": "Forecast independent normalized compare-137/plain single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/plain timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/revealing attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-137/revealing available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-137/revealing full_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-137/revealing full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/revealing inputs", "baseline": 1062, "value": 1062}
+    - {"label": "Forecast independent normalized compare-137/revealing nearby_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-137/revealing nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/revealing original_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-137/revealing original_wrong", "baseline": 5, "value": 5}
+    - {"label": "Forecast independent normalized compare-137/revealing overlap_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-137/revealing overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/revealing single_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-137/revealing single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized compare-137/revealing timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/reverse attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized compare-137/reverse available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-137/reverse full_verified", "baseline": 26, "value": 30}
+    - {"label": "Forecast independent normalized compare-137/reverse full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/reverse inputs", "baseline": 622, "value": 706}
+    - {"label": "Forecast independent normalized compare-137/reverse nearby_verified", "baseline": 26, "value": 30}
+    - {"label": "Forecast independent normalized compare-137/reverse nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/reverse original_verified", "baseline": 30, "value": 30}
+    - {"label": "Forecast independent normalized compare-137/reverse original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized compare-137/reverse overlap_verified", "baseline": 26, "value": 30}
+    - {"label": "Forecast independent normalized compare-137/reverse overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/reverse single_verified", "baseline": 26, "value": 30}
+    - {"label": "Forecast independent normalized compare-137/reverse single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/reverse timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/simple attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-137/simple available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-137/simple full_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-137/simple full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/simple inputs", "baseline": 1010, "value": 1010}
+    - {"label": "Forecast independent normalized compare-137/simple nearby_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-137/simple nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/simple original_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-137/simple original_wrong", "baseline": 5, "value": 5}
+    - {"label": "Forecast independent normalized compare-137/simple overlap_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-137/simple overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/simple single_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-137/simple single_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized compare-137/simple timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/swapped attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized compare-137/swapped available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-137/swapped full_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/swapped full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/swapped inputs", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-137/swapped nearby_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/swapped nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/swapped original_verified", "baseline": 30, "value": 30}
+    - {"label": "Forecast independent normalized compare-137/swapped original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized compare-137/swapped overlap_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/swapped overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/swapped single_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/swapped single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/swapped timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/tripled attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized compare-137/tripled available_plan", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized compare-137/tripled full_verified", "baseline": 8, "value": 7}
+    - {"label": "Forecast independent normalized compare-137/tripled full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/tripled inputs", "baseline": 176, "value": 159}
+    - {"label": "Forecast independent normalized compare-137/tripled nearby_verified", "baseline": 8, "value": 7}
+    - {"label": "Forecast independent normalized compare-137/tripled nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/tripled original_verified", "baseline": 8, "value": 8}
+    - {"label": "Forecast independent normalized compare-137/tripled original_wrong", "baseline": 23, "value": 23}
+    - {"label": "Forecast independent normalized compare-137/tripled overlap_verified", "baseline": 8, "value": 7}
+    - {"label": "Forecast independent normalized compare-137/tripled overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/tripled single_verified", "baseline": 8, "value": 7}
+    - {"label": "Forecast independent normalized compare-137/tripled single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-137/tripled timeouts", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized compare-181/delete attempts", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-181/delete available_plan", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-181/delete full_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-181/delete full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/delete inputs", "baseline": 276, "value": 276}
+    - {"label": "Forecast independent normalized compare-181/delete nearby_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-181/delete nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-181/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/delete overlap_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-181/delete overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/delete single_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-181/delete single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/delete timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/legacy attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-181/legacy available_plan", "baseline": 60, "value": 64}
+    - {"label": "Forecast independent normalized compare-181/legacy full_verified", "baseline": 55, "value": 63}
+    - {"label": "Forecast independent normalized compare-181/legacy full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/legacy inputs", "baseline": 1072, "value": 1216}
+    - {"label": "Forecast independent normalized compare-181/legacy nearby_verified", "baseline": 55, "value": 63}
+    - {"label": "Forecast independent normalized compare-181/legacy nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/legacy original_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized compare-181/legacy original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized compare-181/legacy overlap_verified", "baseline": 55, "value": 63}
+    - {"label": "Forecast independent normalized compare-181/legacy overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/legacy single_verified", "baseline": 55, "value": 63}
+    - {"label": "Forecast independent normalized compare-181/legacy single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/legacy timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/revealing attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-181/revealing available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-181/revealing full_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent normalized compare-181/revealing full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/revealing inputs", "baseline": 1099, "value": 1099}
+    - {"label": "Forecast independent normalized compare-181/revealing nearby_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent normalized compare-181/revealing nearby_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized compare-181/revealing original_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent normalized compare-181/revealing original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized compare-181/revealing overlap_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent normalized compare-181/revealing overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/revealing single_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent normalized compare-181/revealing single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized compare-181/revealing timeouts", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized compare-181/reverse attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized compare-181/reverse available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-181/reverse full_verified", "baseline": 27, "value": 31}
+    - {"label": "Forecast independent normalized compare-181/reverse full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/reverse inputs", "baseline": 649, "value": 733}
+    - {"label": "Forecast independent normalized compare-181/reverse nearby_verified", "baseline": 27, "value": 31}
+    - {"label": "Forecast independent normalized compare-181/reverse nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/reverse original_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent normalized compare-181/reverse original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized compare-181/reverse overlap_verified", "baseline": 27, "value": 31}
+    - {"label": "Forecast independent normalized compare-181/reverse overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/reverse single_verified", "baseline": 27, "value": 31}
+    - {"label": "Forecast independent normalized compare-181/reverse single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/reverse timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/simple attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-181/simple available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-181/simple full_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized compare-181/simple full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/simple inputs", "baseline": 1052, "value": 1052}
+    - {"label": "Forecast independent normalized compare-181/simple nearby_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized compare-181/simple nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/simple original_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized compare-181/simple original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized compare-181/simple overlap_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized compare-181/simple overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/simple single_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized compare-181/simple single_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized compare-181/simple timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/swapped attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized compare-181/swapped available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-181/swapped full_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/swapped full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/swapped inputs", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-181/swapped nearby_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/swapped nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/swapped original_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent normalized compare-181/swapped original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized compare-181/swapped overlap_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/swapped overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/swapped single_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/swapped single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-181/swapped timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/delete attempts", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-223/delete available_plan", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-223/delete full_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-223/delete full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/delete inputs", "baseline": 276, "value": 276}
+    - {"label": "Forecast independent normalized compare-223/delete nearby_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-223/delete nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-223/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/delete overlap_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-223/delete overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/delete single_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized compare-223/delete single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/delete timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/legacy attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-223/legacy available_plan", "baseline": 60, "value": 64}
+    - {"label": "Forecast independent normalized compare-223/legacy full_verified", "baseline": 52, "value": 60}
+    - {"label": "Forecast independent normalized compare-223/legacy full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/legacy inputs", "baseline": 1018, "value": 1162}
+    - {"label": "Forecast independent normalized compare-223/legacy nearby_verified", "baseline": 52, "value": 60}
+    - {"label": "Forecast independent normalized compare-223/legacy nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/legacy original_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent normalized compare-223/legacy original_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized compare-223/legacy overlap_verified", "baseline": 52, "value": 60}
+    - {"label": "Forecast independent normalized compare-223/legacy overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/legacy single_verified", "baseline": 52, "value": 60}
+    - {"label": "Forecast independent normalized compare-223/legacy single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/legacy timeouts", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized compare-223/revealing attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-223/revealing available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-223/revealing full_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-223/revealing full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/revealing inputs", "baseline": 1067, "value": 1067}
+    - {"label": "Forecast independent normalized compare-223/revealing nearby_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-223/revealing nearby_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized compare-223/revealing original_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-223/revealing original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized compare-223/revealing overlap_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-223/revealing overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/revealing single_verified", "baseline": 59, "value": 59}
+    - {"label": "Forecast independent normalized compare-223/revealing single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized compare-223/revealing timeouts", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized compare-223/reverse attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized compare-223/reverse available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-223/reverse full_verified", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-223/reverse full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/reverse inputs", "baseline": 668, "value": 752}
+    - {"label": "Forecast independent normalized compare-223/reverse nearby_verified", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-223/reverse nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/reverse original_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized compare-223/reverse original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/reverse overlap_verified", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-223/reverse overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/reverse single_verified", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-223/reverse single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/reverse timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/simple attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-223/simple available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized compare-223/simple full_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized compare-223/simple full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/simple inputs", "baseline": 1052, "value": 1052}
+    - {"label": "Forecast independent normalized compare-223/simple nearby_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized compare-223/simple nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/simple original_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized compare-223/simple original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized compare-223/simple overlap_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized compare-223/simple overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/simple single_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized compare-223/simple single_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized compare-223/simple timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/swapped attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized compare-223/swapped available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-223/swapped full_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/swapped full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/swapped inputs", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized compare-223/swapped nearby_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/swapped nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/swapped original_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized compare-223/swapped original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/swapped overlap_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/swapped overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/swapped single_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/swapped single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized compare-223/swapped timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/delete attempts", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-137/delete available_plan", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-137/delete full_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-137/delete full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/delete inputs", "baseline": 276, "value": 276}
+    - {"label": "Forecast independent normalized direct-137/delete nearby_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-137/delete nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-137/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/delete overlap_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-137/delete overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/delete single_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-137/delete single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/delete timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/legacy attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-137/legacy available_plan", "baseline": 60, "value": 64}
+    - {"label": "Forecast independent normalized direct-137/legacy full_verified", "baseline": 52, "value": 60}
+    - {"label": "Forecast independent normalized direct-137/legacy full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/legacy inputs", "baseline": 1019, "value": 1163}
+    - {"label": "Forecast independent normalized direct-137/legacy nearby_verified", "baseline": 52, "value": 60}
+    - {"label": "Forecast independent normalized direct-137/legacy nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/legacy original_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent normalized direct-137/legacy original_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent normalized direct-137/legacy overlap_verified", "baseline": 52, "value": 60}
+    - {"label": "Forecast independent normalized direct-137/legacy overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/legacy single_verified", "baseline": 52, "value": 60}
+    - {"label": "Forecast independent normalized direct-137/legacy single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/legacy timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/plain attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized direct-137/plain available_plan", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized direct-137/plain full_verified", "baseline": 28, "value": 26}
+    - {"label": "Forecast independent normalized direct-137/plain full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/plain inputs", "baseline": 542, "value": 508}
+    - {"label": "Forecast independent normalized direct-137/plain nearby_verified", "baseline": 28, "value": 26}
+    - {"label": "Forecast independent normalized direct-137/plain nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/plain original_verified", "baseline": 28, "value": 28}
+    - {"label": "Forecast independent normalized direct-137/plain original_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent normalized direct-137/plain overlap_verified", "baseline": 28, "value": 26}
+    - {"label": "Forecast independent normalized direct-137/plain overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/plain single_verified", "baseline": 28, "value": 26}
+    - {"label": "Forecast independent normalized direct-137/plain single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/plain timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/revealing attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-137/revealing available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-137/revealing full_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized direct-137/revealing full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/revealing inputs", "baseline": 1107, "value": 1107}
+    - {"label": "Forecast independent normalized direct-137/revealing nearby_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized direct-137/revealing nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/revealing original_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized direct-137/revealing original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-137/revealing overlap_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized direct-137/revealing overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/revealing single_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized direct-137/revealing single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/revealing timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/reverse attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized direct-137/reverse available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized direct-137/reverse full_verified", "baseline": 27, "value": 31}
+    - {"label": "Forecast independent normalized direct-137/reverse full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/reverse inputs", "baseline": 642, "value": 726}
+    - {"label": "Forecast independent normalized direct-137/reverse nearby_verified", "baseline": 27, "value": 31}
+    - {"label": "Forecast independent normalized direct-137/reverse nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/reverse original_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent normalized direct-137/reverse original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-137/reverse overlap_verified", "baseline": 27, "value": 31}
+    - {"label": "Forecast independent normalized direct-137/reverse overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/reverse single_verified", "baseline": 27, "value": 31}
+    - {"label": "Forecast independent normalized direct-137/reverse single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/reverse timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/simple attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-137/simple available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-137/simple full_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent normalized direct-137/simple full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/simple inputs", "baseline": 1036, "value": 1036}
+    - {"label": "Forecast independent normalized direct-137/simple nearby_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent normalized direct-137/simple nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/simple original_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent normalized direct-137/simple original_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized direct-137/simple overlap_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent normalized direct-137/simple overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/simple single_verified", "baseline": 61, "value": 61}
+    - {"label": "Forecast independent normalized direct-137/simple single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized direct-137/simple timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/swapped attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized direct-137/swapped available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized direct-137/swapped full_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/swapped full_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-137/swapped inputs", "baseline": 54, "value": 58}
+    - {"label": "Forecast independent normalized direct-137/swapped nearby_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/swapped nearby_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-137/swapped original_verified", "baseline": 31, "value": 31}
+    - {"label": "Forecast independent normalized direct-137/swapped original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-137/swapped overlap_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/swapped overlap_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-137/swapped single_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/swapped single_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-137/swapped timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/tripled attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized direct-137/tripled available_plan", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized direct-137/tripled full_verified", "baseline": 12, "value": 11}
+    - {"label": "Forecast independent normalized direct-137/tripled full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/tripled inputs", "baseline": 270, "value": 244}
+    - {"label": "Forecast independent normalized direct-137/tripled nearby_verified", "baseline": 12, "value": 11}
+    - {"label": "Forecast independent normalized direct-137/tripled nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/tripled original_verified", "baseline": 12, "value": 12}
+    - {"label": "Forecast independent normalized direct-137/tripled original_wrong", "baseline": 20, "value": 20}
+    - {"label": "Forecast independent normalized direct-137/tripled overlap_verified", "baseline": 12, "value": 11}
+    - {"label": "Forecast independent normalized direct-137/tripled overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-137/tripled single_verified", "baseline": 12, "value": 11}
+    - {"label": "Forecast independent normalized direct-137/tripled single_wrong", "baseline": 2, "value": 1}
+    - {"label": "Forecast independent normalized direct-137/tripled timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/delete attempts", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-181/delete available_plan", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-181/delete full_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-181/delete full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/delete inputs", "baseline": 276, "value": 276}
+    - {"label": "Forecast independent normalized direct-181/delete nearby_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-181/delete nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-181/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/delete overlap_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-181/delete overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/delete single_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-181/delete single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/delete timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/legacy attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-181/legacy available_plan", "baseline": 60, "value": 64}
+    - {"label": "Forecast independent normalized direct-181/legacy full_verified", "baseline": 52, "value": 60}
+    - {"label": "Forecast independent normalized direct-181/legacy full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/legacy inputs", "baseline": 1017, "value": 1161}
+    - {"label": "Forecast independent normalized direct-181/legacy nearby_verified", "baseline": 52, "value": 60}
+    - {"label": "Forecast independent normalized direct-181/legacy nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/legacy original_verified", "baseline": 60, "value": 60}
+    - {"label": "Forecast independent normalized direct-181/legacy original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized direct-181/legacy overlap_verified", "baseline": 52, "value": 60}
+    - {"label": "Forecast independent normalized direct-181/legacy overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/legacy single_verified", "baseline": 52, "value": 60}
+    - {"label": "Forecast independent normalized direct-181/legacy single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/legacy timeouts", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized direct-181/revealing attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-181/revealing available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-181/revealing full_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-181/revealing full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/revealing inputs", "baseline": 1120, "value": 1120}
+    - {"label": "Forecast independent normalized direct-181/revealing nearby_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-181/revealing nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/revealing original_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-181/revealing original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/revealing overlap_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-181/revealing overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/revealing single_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-181/revealing single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/revealing timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/reverse attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized direct-181/reverse available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized direct-181/reverse full_verified", "baseline": 22, "value": 26}
+    - {"label": "Forecast independent normalized direct-181/reverse full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/reverse inputs", "baseline": 539, "value": 623}
+    - {"label": "Forecast independent normalized direct-181/reverse nearby_verified", "baseline": 22, "value": 26}
+    - {"label": "Forecast independent normalized direct-181/reverse nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/reverse original_verified", "baseline": 26, "value": 26}
+    - {"label": "Forecast independent normalized direct-181/reverse original_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent normalized direct-181/reverse overlap_verified", "baseline": 22, "value": 26}
+    - {"label": "Forecast independent normalized direct-181/reverse overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/reverse single_verified", "baseline": 22, "value": 26}
+    - {"label": "Forecast independent normalized direct-181/reverse single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/reverse timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/simple attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-181/simple available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-181/simple full_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized direct-181/simple full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/simple inputs", "baseline": 1038, "value": 1038}
+    - {"label": "Forecast independent normalized direct-181/simple nearby_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized direct-181/simple nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/simple original_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized direct-181/simple original_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-181/simple overlap_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized direct-181/simple overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/simple single_verified", "baseline": 63, "value": 63}
+    - {"label": "Forecast independent normalized direct-181/simple single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/simple timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/swapped attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized direct-181/swapped available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized direct-181/swapped full_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/swapped full_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-181/swapped inputs", "baseline": 54, "value": 58}
+    - {"label": "Forecast independent normalized direct-181/swapped nearby_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/swapped nearby_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-181/swapped original_verified", "baseline": 26, "value": 26}
+    - {"label": "Forecast independent normalized direct-181/swapped original_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent normalized direct-181/swapped overlap_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/swapped overlap_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-181/swapped single_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-181/swapped single_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-181/swapped timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/delete attempts", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-223/delete available_plan", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-223/delete full_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-223/delete full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/delete inputs", "baseline": 276, "value": 276}
+    - {"label": "Forecast independent normalized direct-223/delete nearby_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-223/delete nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-223/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/delete overlap_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-223/delete overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/delete single_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized direct-223/delete single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/delete timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/legacy attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-223/legacy available_plan", "baseline": 60, "value": 64}
+    - {"label": "Forecast independent normalized direct-223/legacy full_verified", "baseline": 45, "value": 51}
+    - {"label": "Forecast independent normalized direct-223/legacy full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/legacy inputs", "baseline": 883, "value": 991}
+    - {"label": "Forecast independent normalized direct-223/legacy nearby_verified", "baseline": 45, "value": 51}
+    - {"label": "Forecast independent normalized direct-223/legacy nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/legacy original_verified", "baseline": 51, "value": 51}
+    - {"label": "Forecast independent normalized direct-223/legacy original_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent normalized direct-223/legacy overlap_verified", "baseline": 45, "value": 51}
+    - {"label": "Forecast independent normalized direct-223/legacy overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/legacy single_verified", "baseline": 45, "value": 51}
+    - {"label": "Forecast independent normalized direct-223/legacy single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/legacy timeouts", "baseline": 9, "value": 9}
+    - {"label": "Forecast independent normalized direct-223/revealing attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-223/revealing available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-223/revealing full_verified", "baseline": 55, "value": 55}
+    - {"label": "Forecast independent normalized direct-223/revealing full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/revealing inputs", "baseline": 1080, "value": 1080}
+    - {"label": "Forecast independent normalized direct-223/revealing nearby_verified", "baseline": 55, "value": 55}
+    - {"label": "Forecast independent normalized direct-223/revealing nearby_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent normalized direct-223/revealing original_verified", "baseline": 55, "value": 55}
+    - {"label": "Forecast independent normalized direct-223/revealing original_wrong", "baseline": 8, "value": 8}
+    - {"label": "Forecast independent normalized direct-223/revealing overlap_verified", "baseline": 55, "value": 55}
+    - {"label": "Forecast independent normalized direct-223/revealing overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/revealing single_verified", "baseline": 55, "value": 55}
+    - {"label": "Forecast independent normalized direct-223/revealing single_wrong", "baseline": 8, "value": 8}
+    - {"label": "Forecast independent normalized direct-223/revealing timeouts", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized direct-223/reverse attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized direct-223/reverse available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized direct-223/reverse full_verified", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized direct-223/reverse full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/reverse inputs", "baseline": 668, "value": 752}
+    - {"label": "Forecast independent normalized direct-223/reverse nearby_verified", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized direct-223/reverse nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/reverse original_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized direct-223/reverse original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/reverse overlap_verified", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized direct-223/reverse overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/reverse single_verified", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized direct-223/reverse single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/reverse timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/simple attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-223/simple available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized direct-223/simple full_verified", "baseline": 62, "value": 62}
+    - {"label": "Forecast independent normalized direct-223/simple full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/simple inputs", "baseline": 1048, "value": 1048}
+    - {"label": "Forecast independent normalized direct-223/simple nearby_verified", "baseline": 62, "value": 62}
+    - {"label": "Forecast independent normalized direct-223/simple nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/simple original_verified", "baseline": 62, "value": 62}
+    - {"label": "Forecast independent normalized direct-223/simple original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized direct-223/simple overlap_verified", "baseline": 62, "value": 62}
+    - {"label": "Forecast independent normalized direct-223/simple overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/simple single_verified", "baseline": 62, "value": 62}
+    - {"label": "Forecast independent normalized direct-223/simple single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized direct-223/simple timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/swapped attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized direct-223/swapped available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized direct-223/swapped full_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/swapped full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/swapped inputs", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized direct-223/swapped nearby_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/swapped nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/swapped original_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized direct-223/swapped original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/swapped overlap_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/swapped overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/swapped single_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/swapped single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized direct-223/swapped timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/delete attempts", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized predict-137/delete available_plan", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized predict-137/delete full_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-137/delete full_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-137/delete inputs", "baseline": 276, "value": 276}
+    - {"label": "Forecast independent normalized predict-137/delete nearby_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-137/delete nearby_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-137/delete original_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-137/delete original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-137/delete overlap_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-137/delete overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/delete single_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-137/delete single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-137/delete timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/legacy attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-137/legacy available_plan", "baseline": 60, "value": 64}
+    - {"label": "Forecast independent normalized predict-137/legacy full_verified", "baseline": 42, "value": 48}
+    - {"label": "Forecast independent normalized predict-137/legacy full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/legacy inputs", "baseline": 845, "value": 954}
+    - {"label": "Forecast independent normalized predict-137/legacy nearby_verified", "baseline": 42, "value": 48}
+    - {"label": "Forecast independent normalized predict-137/legacy nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/legacy original_verified", "baseline": 48, "value": 48}
+    - {"label": "Forecast independent normalized predict-137/legacy original_wrong", "baseline": 12, "value": 12}
+    - {"label": "Forecast independent normalized predict-137/legacy overlap_verified", "baseline": 42, "value": 48}
+    - {"label": "Forecast independent normalized predict-137/legacy overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/legacy single_verified", "baseline": 42, "value": 48}
+    - {"label": "Forecast independent normalized predict-137/legacy single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/legacy timeouts", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent normalized predict-137/plain attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized predict-137/plain available_plan", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized predict-137/plain full_verified", "baseline": 28, "value": 27}
+    - {"label": "Forecast independent normalized predict-137/plain full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/plain inputs", "baseline": 544, "value": 527}
+    - {"label": "Forecast independent normalized predict-137/plain nearby_verified", "baseline": 28, "value": 27}
+    - {"label": "Forecast independent normalized predict-137/plain nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/plain original_verified", "baseline": 28, "value": 28}
+    - {"label": "Forecast independent normalized predict-137/plain original_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent normalized predict-137/plain overlap_verified", "baseline": 28, "value": 27}
+    - {"label": "Forecast independent normalized predict-137/plain overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/plain single_verified", "baseline": 28, "value": 27}
+    - {"label": "Forecast independent normalized predict-137/plain single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/plain timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/revealing attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-137/revealing available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-137/revealing full_verified", "baseline": 38, "value": 38}
+    - {"label": "Forecast independent normalized predict-137/revealing full_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-137/revealing inputs", "baseline": 792, "value": 792}
+    - {"label": "Forecast independent normalized predict-137/revealing nearby_verified", "baseline": 38, "value": 38}
+    - {"label": "Forecast independent normalized predict-137/revealing nearby_wrong", "baseline": 5, "value": 5}
+    - {"label": "Forecast independent normalized predict-137/revealing original_verified", "baseline": 38, "value": 38}
+    - {"label": "Forecast independent normalized predict-137/revealing original_wrong", "baseline": 9, "value": 9}
+    - {"label": "Forecast independent normalized predict-137/revealing overlap_verified", "baseline": 38, "value": 38}
+    - {"label": "Forecast independent normalized predict-137/revealing overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/revealing single_verified", "baseline": 38, "value": 38}
+    - {"label": "Forecast independent normalized predict-137/revealing single_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent normalized predict-137/revealing timeouts", "baseline": 17, "value": 17}
+    - {"label": "Forecast independent normalized predict-137/reverse attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized predict-137/reverse available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized predict-137/reverse full_verified", "baseline": 21, "value": 25}
+    - {"label": "Forecast independent normalized predict-137/reverse full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/reverse inputs", "baseline": 489, "value": 573}
+    - {"label": "Forecast independent normalized predict-137/reverse nearby_verified", "baseline": 21, "value": 25}
+    - {"label": "Forecast independent normalized predict-137/reverse nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/reverse original_verified", "baseline": 25, "value": 25}
+    - {"label": "Forecast independent normalized predict-137/reverse original_wrong", "baseline": 7, "value": 7}
+    - {"label": "Forecast independent normalized predict-137/reverse overlap_verified", "baseline": 21, "value": 25}
+    - {"label": "Forecast independent normalized predict-137/reverse overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/reverse single_verified", "baseline": 21, "value": 25}
+    - {"label": "Forecast independent normalized predict-137/reverse single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/reverse timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/simple attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-137/simple available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-137/simple full_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent normalized predict-137/simple full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/simple inputs", "baseline": 974, "value": 974}
+    - {"label": "Forecast independent normalized predict-137/simple nearby_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent normalized predict-137/simple nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/simple original_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent normalized predict-137/simple original_wrong", "baseline": 5, "value": 5}
+    - {"label": "Forecast independent normalized predict-137/simple overlap_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent normalized predict-137/simple overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/simple single_verified", "baseline": 57, "value": 57}
+    - {"label": "Forecast independent normalized predict-137/simple single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-137/simple timeouts", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-137/swapped attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized predict-137/swapped available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized predict-137/swapped full_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/swapped full_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized predict-137/swapped inputs", "baseline": 54, "value": 58}
+    - {"label": "Forecast independent normalized predict-137/swapped nearby_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/swapped nearby_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized predict-137/swapped original_verified", "baseline": 25, "value": 25}
+    - {"label": "Forecast independent normalized predict-137/swapped original_wrong", "baseline": 7, "value": 7}
+    - {"label": "Forecast independent normalized predict-137/swapped overlap_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/swapped overlap_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized predict-137/swapped single_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/swapped single_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized predict-137/swapped timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/tripled attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized predict-137/tripled available_plan", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized predict-137/tripled full_verified", "baseline": 11, "value": 11}
+    - {"label": "Forecast independent normalized predict-137/tripled full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/tripled inputs", "baseline": 259, "value": 259}
+    - {"label": "Forecast independent normalized predict-137/tripled nearby_verified", "baseline": 11, "value": 11}
+    - {"label": "Forecast independent normalized predict-137/tripled nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/tripled original_verified", "baseline": 11, "value": 11}
+    - {"label": "Forecast independent normalized predict-137/tripled original_wrong", "baseline": 12, "value": 12}
+    - {"label": "Forecast independent normalized predict-137/tripled overlap_verified", "baseline": 11, "value": 11}
+    - {"label": "Forecast independent normalized predict-137/tripled overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-137/tripled single_verified", "baseline": 11, "value": 11}
+    - {"label": "Forecast independent normalized predict-137/tripled single_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized predict-137/tripled timeouts", "baseline": 9, "value": 9}
+    - {"label": "Forecast independent normalized predict-181/delete attempts", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized predict-181/delete available_plan", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized predict-181/delete full_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-181/delete full_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-181/delete inputs", "baseline": 276, "value": 276}
+    - {"label": "Forecast independent normalized predict-181/delete nearby_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-181/delete nearby_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-181/delete original_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-181/delete original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-181/delete overlap_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-181/delete overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/delete single_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-181/delete single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-181/delete timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/legacy attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-181/legacy available_plan", "baseline": 60, "value": 64}
+    - {"label": "Forecast independent normalized predict-181/legacy full_verified", "baseline": 45, "value": 52}
+    - {"label": "Forecast independent normalized predict-181/legacy full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/legacy inputs", "baseline": 900, "value": 1027}
+    - {"label": "Forecast independent normalized predict-181/legacy nearby_verified", "baseline": 45, "value": 52}
+    - {"label": "Forecast independent normalized predict-181/legacy nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/legacy original_verified", "baseline": 52, "value": 52}
+    - {"label": "Forecast independent normalized predict-181/legacy original_wrong", "baseline": 11, "value": 11}
+    - {"label": "Forecast independent normalized predict-181/legacy overlap_verified", "baseline": 45, "value": 52}
+    - {"label": "Forecast independent normalized predict-181/legacy overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/legacy single_verified", "baseline": 45, "value": 52}
+    - {"label": "Forecast independent normalized predict-181/legacy single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/legacy timeouts", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized predict-181/revealing attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-181/revealing available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-181/revealing full_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent normalized predict-181/revealing full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/revealing inputs", "baseline": 969, "value": 969}
+    - {"label": "Forecast independent normalized predict-181/revealing nearby_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent normalized predict-181/revealing nearby_wrong", "baseline": 5, "value": 5}
+    - {"label": "Forecast independent normalized predict-181/revealing original_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent normalized predict-181/revealing original_wrong", "baseline": 8, "value": 8}
+    - {"label": "Forecast independent normalized predict-181/revealing overlap_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent normalized predict-181/revealing overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/revealing single_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent normalized predict-181/revealing single_wrong", "baseline": 7, "value": 7}
+    - {"label": "Forecast independent normalized predict-181/revealing timeouts", "baseline": 7, "value": 7}
+    - {"label": "Forecast independent normalized predict-181/reverse attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized predict-181/reverse available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized predict-181/reverse full_verified", "baseline": 24, "value": 28}
+    - {"label": "Forecast independent normalized predict-181/reverse full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/reverse inputs", "baseline": 564, "value": 648}
+    - {"label": "Forecast independent normalized predict-181/reverse nearby_verified", "baseline": 24, "value": 28}
+    - {"label": "Forecast independent normalized predict-181/reverse nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/reverse original_verified", "baseline": 28, "value": 28}
+    - {"label": "Forecast independent normalized predict-181/reverse original_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent normalized predict-181/reverse overlap_verified", "baseline": 24, "value": 28}
+    - {"label": "Forecast independent normalized predict-181/reverse overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/reverse single_verified", "baseline": 24, "value": 28}
+    - {"label": "Forecast independent normalized predict-181/reverse single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/reverse timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/simple attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-181/simple available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-181/simple full_verified", "baseline": 56, "value": 56}
+    - {"label": "Forecast independent normalized predict-181/simple full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/simple inputs", "baseline": 954, "value": 954}
+    - {"label": "Forecast independent normalized predict-181/simple nearby_verified", "baseline": 56, "value": 56}
+    - {"label": "Forecast independent normalized predict-181/simple nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/simple original_verified", "baseline": 56, "value": 56}
+    - {"label": "Forecast independent normalized predict-181/simple original_wrong", "baseline": 7, "value": 7}
+    - {"label": "Forecast independent normalized predict-181/simple overlap_verified", "baseline": 56, "value": 56}
+    - {"label": "Forecast independent normalized predict-181/simple overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/simple single_verified", "baseline": 56, "value": 56}
+    - {"label": "Forecast independent normalized predict-181/simple single_wrong", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized predict-181/simple timeouts", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized predict-181/swapped attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized predict-181/swapped available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized predict-181/swapped full_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/swapped full_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized predict-181/swapped inputs", "baseline": 106, "value": 110}
+    - {"label": "Forecast independent normalized predict-181/swapped nearby_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/swapped nearby_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized predict-181/swapped original_verified", "baseline": 28, "value": 28}
+    - {"label": "Forecast independent normalized predict-181/swapped original_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent normalized predict-181/swapped overlap_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/swapped overlap_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized predict-181/swapped single_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-181/swapped single_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized predict-181/swapped timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/delete attempts", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized predict-223/delete available_plan", "baseline": 16, "value": 16}
+    - {"label": "Forecast independent normalized predict-223/delete full_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-223/delete full_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-223/delete inputs", "baseline": 276, "value": 276}
+    - {"label": "Forecast independent normalized predict-223/delete nearby_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-223/delete nearby_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-223/delete original_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-223/delete original_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-223/delete overlap_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-223/delete overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/delete single_verified", "baseline": 14, "value": 14}
+    - {"label": "Forecast independent normalized predict-223/delete single_wrong", "baseline": 2, "value": 2}
+    - {"label": "Forecast independent normalized predict-223/delete timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/legacy attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-223/legacy available_plan", "baseline": 60, "value": 64}
+    - {"label": "Forecast independent normalized predict-223/legacy full_verified", "baseline": 48, "value": 53}
+    - {"label": "Forecast independent normalized predict-223/legacy full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/legacy inputs", "baseline": 950, "value": 1043}
+    - {"label": "Forecast independent normalized predict-223/legacy nearby_verified", "baseline": 48, "value": 53}
+    - {"label": "Forecast independent normalized predict-223/legacy nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/legacy original_verified", "baseline": 53, "value": 53}
+    - {"label": "Forecast independent normalized predict-223/legacy original_wrong", "baseline": 10, "value": 10}
+    - {"label": "Forecast independent normalized predict-223/legacy overlap_verified", "baseline": 48, "value": 53}
+    - {"label": "Forecast independent normalized predict-223/legacy overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/legacy single_verified", "baseline": 48, "value": 53}
+    - {"label": "Forecast independent normalized predict-223/legacy single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/legacy timeouts", "baseline": 1, "value": 1}
+    - {"label": "Forecast independent normalized predict-223/revealing attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-223/revealing available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-223/revealing full_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent normalized predict-223/revealing full_wrong", "baseline": 4, "value": 4}
+    - {"label": "Forecast independent normalized predict-223/revealing inputs", "baseline": 991, "value": 991}
+    - {"label": "Forecast independent normalized predict-223/revealing nearby_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent normalized predict-223/revealing nearby_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent normalized predict-223/revealing original_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent normalized predict-223/revealing original_wrong", "baseline": 9, "value": 9}
+    - {"label": "Forecast independent normalized predict-223/revealing overlap_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent normalized predict-223/revealing overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/revealing single_verified", "baseline": 49, "value": 49}
+    - {"label": "Forecast independent normalized predict-223/revealing single_wrong", "baseline": 8, "value": 8}
+    - {"label": "Forecast independent normalized predict-223/revealing timeouts", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent normalized predict-223/reverse attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized predict-223/reverse available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized predict-223/reverse full_verified", "baseline": 25, "value": 29}
+    - {"label": "Forecast independent normalized predict-223/reverse full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/reverse inputs", "baseline": 591, "value": 675}
+    - {"label": "Forecast independent normalized predict-223/reverse nearby_verified", "baseline": 25, "value": 29}
+    - {"label": "Forecast independent normalized predict-223/reverse nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/reverse original_verified", "baseline": 29, "value": 29}
+    - {"label": "Forecast independent normalized predict-223/reverse original_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized predict-223/reverse overlap_verified", "baseline": 25, "value": 29}
+    - {"label": "Forecast independent normalized predict-223/reverse overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/reverse single_verified", "baseline": 25, "value": 29}
+    - {"label": "Forecast independent normalized predict-223/reverse single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/reverse timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/simple attempts", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-223/simple available_plan", "baseline": 64, "value": 64}
+    - {"label": "Forecast independent normalized predict-223/simple full_verified", "baseline": 58, "value": 58}
+    - {"label": "Forecast independent normalized predict-223/simple full_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized predict-223/simple inputs", "baseline": 1036, "value": 1036}
+    - {"label": "Forecast independent normalized predict-223/simple nearby_verified", "baseline": 58, "value": 58}
+    - {"label": "Forecast independent normalized predict-223/simple nearby_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized predict-223/simple original_verified", "baseline": 58, "value": 58}
+    - {"label": "Forecast independent normalized predict-223/simple original_wrong", "baseline": 6, "value": 6}
+    - {"label": "Forecast independent normalized predict-223/simple overlap_verified", "baseline": 58, "value": 58}
+    - {"label": "Forecast independent normalized predict-223/simple overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/simple single_verified", "baseline": 58, "value": 58}
+    - {"label": "Forecast independent normalized predict-223/simple single_wrong", "baseline": 5, "value": 5}
+    - {"label": "Forecast independent normalized predict-223/simple timeouts", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/swapped attempts", "baseline": 32, "value": 32}
+    - {"label": "Forecast independent normalized predict-223/swapped available_plan", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized predict-223/swapped full_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/swapped full_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/swapped inputs", "baseline": 28, "value": 32}
+    - {"label": "Forecast independent normalized predict-223/swapped nearby_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/swapped nearby_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/swapped original_verified", "baseline": 29, "value": 29}
+    - {"label": "Forecast independent normalized predict-223/swapped original_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast independent normalized predict-223/swapped overlap_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/swapped overlap_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/swapped single_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/swapped single_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast independent normalized predict-223/swapped timeouts", "baseline": 0, "value": 0}
     # Historical studies below use their own prompts, units and controls.
     - {"label": "Historical SQL selected adapter complete pairs /24", "baseline": 4, "value": 14}
     - {"label": "Original held-out runnable wrong answers /48, selected", "baseline": 24, "value": 12}
