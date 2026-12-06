@@ -55,3 +55,20 @@ def test_exact_audit_catches_an_unseen_failure():
     assert result["input"] == "rare_marker" and result["status"] == "different"
     active.code["scan"] = "x.strip()"
     assert inspect_case(active)["status"] == "unsupported"
+
+
+def test_disagreement_is_confirmed_on_installed_code():
+    from .disagreement import compare  # noqa: PLC0415
+
+    first = dict.fromkeys(("scan", "render"), "x.removeprefix('LOG/')")
+    second = dict.fromkeys(("scan", "render"), "x.replace('LOG/','')")
+
+    def execute(code, normalize):
+        return lambda x: tuple(apply(expr, normalize(x)) for expr in code.values())
+
+    a, b = [execute(code, lambda x: x) for code in (first, second)]
+    result = compare("LOG/span", first, second, a, b)
+    assert result["flag"] == "extra" and result["first"] != result["second"]
+    # A dependency can erase the difference before the wrappers receive their inputs.
+    a, b = [execute(code, lambda x: x.replace("LOG/", "")) for code in (first, second)]
+    assert compare("LOG/span", first, second, a, b) == {"flag": "none", "extra": True}

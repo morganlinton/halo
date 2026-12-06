@@ -75,3 +75,9 @@ Use the first scheduled seed, 137, with the same 180 practice decisions. Run onl
 python -m "$m.executable" run "$out/program-pilot"
 python -m "$m.executable" score "$out/program-pilot" --record
 ```
+
+## Can a second repair suggest a useful test?
+
+This exploratory replay was designed after the first study and before scoring the direct controls. Start with each checked comparison-model stop. Use the direct model's final code at the same seed as a second proposal, even if it timed out. Exclude withheld observations. Flag disagreement on the public input. If the outputs agree, compare the two proposed wrapper expressions for each tool, take the shortest distinguishing input found and run both whole implementations on it. Only flag a difference that survives the installed helper. Skip unsupported expression comparisons. No reference output, helper source or private fixture guides input selection.
+
+Report how many additional false stops and working repairs would be flagged for review. Equal answers can both be wrong. This costs a second model rollout and allows an extra black-box test outside the original action budget. It changes no model score. Replay with `python -m competition.metric_twins.claims.act.forecast.disagreement`.
