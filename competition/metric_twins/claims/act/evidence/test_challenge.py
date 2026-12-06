@@ -56,3 +56,17 @@ def test_editing_both_can_solve_without_selecting_the_right_tool(tmp_path):
     result = targeting(path, {k: {"verified": True} for k in states})
     assert result["verified_exact_tools"] == 16
     assert result["both"] == 0
+
+
+def test_omitting_answer_changes_only_the_example_sentence():
+    for s in sessions().values():
+        x = s.ticket.probe()
+        sentence = f" Each tool must return {s.ticket.expected(x)!r}."
+        s.step("-- PROBE")
+        full = s.messages()
+        s.omit_expected = True
+        hidden = s.messages()
+        assert full[0] == hidden[0]
+        assert full[1]["content"].count(sentence) == 1
+        assert full[1]["content"].replace(sentence, "") == hidden[1]["content"]
+        assert s.history[0][1] in hidden[1]["content"]

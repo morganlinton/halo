@@ -1,5 +1,7 @@
 # Did the coding agent verify its claim?
 
+[When does Glimmer act on a failed example?](act/evidence/FINDINGS.md) compares six Halo runs and tests what happens when the request reverses.
+
 [After the tests pass](act/recover/FINDINGS.md) compares Glimmer repairs across three training seeds and traces what happens when the agent sees a wrong result.
 
 The first coding pilot asks [whether Glimmer can finish the coding task itself](act/FINDINGS.md). It uses a separate adapter.

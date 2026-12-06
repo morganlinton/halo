@@ -1,5 +1,11 @@
 # Platforms used
 
+## Acting on tool output
+
+For the [coding study](../claims/act/evidence/FINDINGS.md), five private Nebius Token Factory Playground calls produced three usable batches. Two GLM-5.4 calls yielded 18 practice requests. Three DeepSeek V4.1 Flash 1017 fast calls yielded 16 primary quiz requests and 16 reversal requests. One reply from each endpoint was empty. Each request allowed 8,192 output tokens. We retained the prompts, accepted wording, edits and displayed model aliases. The provider did not expose an immutable revision. Local code supplied all labels and checked the repairs.
+
+On Modal, one H200 launch failed before training. A second ran six Halo fits and 1,280 evaluation episodes. Two further H200 jobs loaded the six saved adapters and the original model for 448 reversal episodes each, first with and then without the expected output. One CPU job checked replay, tests and lint in the pinned Halo image. No partner service judged correctness. These are secondary experiments, separate from the selected reviewer.
+
 ## Coding workflow comparison
 
 Halo trained the adapters with its Muse Glimmer LoRA recipe. The [experiment instructions](README.md) pin the base model, Halo revision and Hopper image. The [generator](workflows.py) creates fictional logs, question templates and reference SQL locally. No hosted text generator supplied the final training rows.

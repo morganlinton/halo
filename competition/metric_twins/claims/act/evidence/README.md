@@ -1,5 +1,7 @@
 # Does naming the mismatch help Glimmer make the edit?
 
+[When does Glimmer act on a failed example?](FINDINGS.md) compares six Halo runs and tests what happens when the request reverses.
+
 In the earlier prediction study, four correct predictions contradicted the actual output. Glimmer stopped in all four cases. This study gives it a concrete customer example and teaches it to compare each output before choosing the next action.
 
 ## Frozen design
@@ -84,3 +86,5 @@ After seeing the reversal scores, repeat all seven checkpoints with only the exp
 python -m "$m.challenge_run" "$out/inferred" "$out" --fresh --infer
 python -m "$m.challenge_score" --root "$out/inferred" --record
 ```
+
+Replay the archived repeat with `python -m competition.metric_twins.claims.act.evidence.challenge_score --root competition/metric_twins/claims/act/evidence/results/inferred`. Both reversal conditions appear in the same viewer.

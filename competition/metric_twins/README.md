@@ -1,5 +1,7 @@
 # Metric Twins
 
+[When does Glimmer act on a failed example?](claims/act/evidence/FINDINGS.md) compares six Halo runs and tests what happens when the request reverses.
+
 [After the tests pass](claims/act/recover/FINDINGS.md) compares Glimmer repairs across three training seeds and traces what happens when the agent sees a wrong result.
 
 The newest experiment asks [whether Glimmer can finish the coding task itself](claims/act/FINDINGS.md). It uses a separate adapter.

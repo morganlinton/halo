@@ -2070,6 +2070,743 @@ result:
     - {"label": "Prediction vs same seed plain reminder-73 unchecked_done", "baseline": 0, "value": 0}
     - {"label": "Prediction vs same seed plain reminder-73 valid", "baseline": 0, "value": 0}
     - {"label": "Prediction vs same seed plain reminder-73 verified", "baseline": 8, "value": 8}
+    # Secondary coding study. Hidden-output and omitted-example controls use matched direct training.
+    - {"label": "Tool comparison base vs base actions", "baseline": 408, "value": 408}
+    - {"label": "Tool comparison base vs base complete", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison base vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison base vs base correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison base vs base false_done", "baseline": 4, "value": 4}
+    - {"label": "Tool comparison base vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison base vs base ignored", "baseline": 4, "value": 4}
+    - {"label": "Tool comparison base vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison base vs base labels", "baseline": 18, "value": 18}
+    - {"label": "Tool comparison base vs base preserved", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison base vs base probes", "baseline": 388, "value": 388}
+    - {"label": "Tool comparison base vs base solved", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison base vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison base vs base timeout", "baseline": 44, "value": 44}
+    - {"label": "Tool comparison base vs base tokens", "baseline": 1345, "value": 1345}
+    - {"label": "Tool comparison base vs base transfer", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison base vs base unchecked", "baseline": 20, "value": 20}
+    - {"label": "Tool comparison base vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison base vs base verified", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison base vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind actions", "baseline": 440, "value": 336}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind complete", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind correct_labels", "baseline": 0, "value": 26}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind false_done", "baseline": 45, "value": 49}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind invalid", "baseline": 4, "value": 6}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind labels", "baseline": 0, "value": 108}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind preserved", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind probes", "baseline": 188, "value": 158}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind solved", "baseline": 16, "value": 15}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind timeout", "baseline": 4, "value": 0}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind tokens", "baseline": 2712, "value": 1668}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind transfer", "baseline": 4, "value": 4}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind unchecked", "baseline": 0, "value": 10}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind unnecessary", "baseline": 47, "value": 28}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind verified", "baseline": 15, "value": 13}
+    - {"label": "Tool comparison compare-107-blind vs direct-107-blind wrong_seen", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer actions", "baseline": 376, "value": 334}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer complete", "baseline": 3, "value": 8}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer correct_labels", "baseline": 0, "value": 102}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer false_done", "baseline": 14, "value": 5}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer labels", "baseline": 0, "value": 135}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer preserved", "baseline": 7, "value": 14}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer probes", "baseline": 161, "value": 141}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer solved", "baseline": 46, "value": 53}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer timeout", "baseline": 6, "value": 6}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer tokens", "baseline": 2133, "value": 1832}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer transfer", "baseline": 6, "value": 12}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer unnecessary", "baseline": 14, "value": 9}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer verified", "baseline": 44, "value": 53}
+    - {"label": "Tool comparison compare-107-infer vs direct-107-infer wrong_seen", "baseline": 60, "value": 50}
+    - {"label": "Tool comparison compare-107 vs base actions", "baseline": 408, "value": 320}
+    - {"label": "Tool comparison compare-107 vs base complete", "baseline": 0, "value": 16}
+    - {"label": "Tool comparison compare-107 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-107 vs base correct_labels", "baseline": 0, "value": 128}
+    - {"label": "Tool comparison compare-107 vs base false_done", "baseline": 4, "value": 0}
+    - {"label": "Tool comparison compare-107 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison compare-107 vs base ignored", "baseline": 4, "value": 0}
+    - {"label": "Tool comparison compare-107 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-107 vs base labels", "baseline": 18, "value": 128}
+    - {"label": "Tool comparison compare-107 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Tool comparison compare-107 vs base probes", "baseline": 388, "value": 128}
+    - {"label": "Tool comparison compare-107 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Tool comparison compare-107 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison compare-107 vs base timeout", "baseline": 44, "value": 0}
+    - {"label": "Tool comparison compare-107 vs base tokens", "baseline": 1345, "value": 1668}
+    - {"label": "Tool comparison compare-107 vs base transfer", "baseline": 0, "value": 16}
+    - {"label": "Tool comparison compare-107 vs base unchecked", "baseline": 20, "value": 0}
+    - {"label": "Tool comparison compare-107 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-107 vs base verified", "baseline": 0, "value": 64}
+    - {"label": "Tool comparison compare-107 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind actions", "baseline": 384, "value": 320}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind complete", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind correct_labels", "baseline": 0, "value": 32}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind false_done", "baseline": 48, "value": 48}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind labels", "baseline": 0, "value": 128}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind preserved", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind probes", "baseline": 192, "value": 128}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind solved", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind timeout", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind tokens", "baseline": 1924, "value": 1668}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind transfer", "baseline": 4, "value": 4}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind unchecked", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind unnecessary", "baseline": 32, "value": 32}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind verified", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison compare-41-blind vs direct-41-blind wrong_seen", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer actions", "baseline": 341, "value": 414}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer complete", "baseline": 8, "value": 2}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer correct_labels", "baseline": 0, "value": 85}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer false_done", "baseline": 7, "value": 15}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer invalid", "baseline": 1, "value": 0}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer labels", "baseline": 0, "value": 177}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer preserved", "baseline": 15, "value": 2}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer probes", "baseline": 143, "value": 197}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer solved", "baseline": 56, "value": 31}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer timeout", "baseline": 6, "value": 22}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer tokens", "baseline": 1851, "value": 2552}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer transfer", "baseline": 8, "value": 5}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer unnecessary", "baseline": 6, "value": 32}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer verified", "baseline": 51, "value": 27}
+    - {"label": "Tool comparison compare-41-infer vs direct-41-infer wrong_seen", "baseline": 51, "value": 62}
+    - {"label": "Tool comparison compare-41 vs base actions", "baseline": 408, "value": 320}
+    - {"label": "Tool comparison compare-41 vs base complete", "baseline": 0, "value": 16}
+    - {"label": "Tool comparison compare-41 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41 vs base correct_labels", "baseline": 0, "value": 128}
+    - {"label": "Tool comparison compare-41 vs base false_done", "baseline": 4, "value": 0}
+    - {"label": "Tool comparison compare-41 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison compare-41 vs base ignored", "baseline": 4, "value": 0}
+    - {"label": "Tool comparison compare-41 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41 vs base labels", "baseline": 18, "value": 128}
+    - {"label": "Tool comparison compare-41 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Tool comparison compare-41 vs base probes", "baseline": 388, "value": 128}
+    - {"label": "Tool comparison compare-41 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Tool comparison compare-41 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison compare-41 vs base timeout", "baseline": 44, "value": 0}
+    - {"label": "Tool comparison compare-41 vs base tokens", "baseline": 1345, "value": 1668}
+    - {"label": "Tool comparison compare-41 vs base transfer", "baseline": 0, "value": 16}
+    - {"label": "Tool comparison compare-41 vs base unchecked", "baseline": 20, "value": 0}
+    - {"label": "Tool comparison compare-41 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-41 vs base verified", "baseline": 0, "value": 64}
+    - {"label": "Tool comparison compare-41 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind actions", "baseline": 448, "value": 448}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind complete", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind correct_labels", "baseline": 0, "value": 48}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind false_done", "baseline": 0, "value": 49}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind labels", "baseline": 0, "value": 192}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind preserved", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind probes", "baseline": 448, "value": 192}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind solved", "baseline": 16, "value": 15}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind timeout", "baseline": 64, "value": 0}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind tokens", "baseline": 1792, "value": 2704}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind transfer", "baseline": 0, "value": 3}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind unchecked", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind unnecessary", "baseline": 0, "value": 48}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind verified", "baseline": 0, "value": 15}
+    - {"label": "Tool comparison compare-73-blind vs direct-73-blind wrong_seen", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer actions", "baseline": 355, "value": 372}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer complete", "baseline": 5, "value": 2}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer correct_labels", "baseline": 0, "value": 106}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer false_done", "baseline": 18, "value": 18}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer ignored", "baseline": 1, "value": 0}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer labels", "baseline": 0, "value": 154}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer preserved", "baseline": 8, "value": 10}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer probes", "baseline": 155, "value": 163}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer solved", "baseline": 42, "value": 37}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer timeout", "baseline": 8, "value": 9}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer tokens", "baseline": 2034, "value": 2163}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer transfer", "baseline": 1, "value": 4}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer unchecked", "baseline": 3, "value": 0}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer unnecessary", "baseline": 17, "value": 22}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer verified", "baseline": 36, "value": 37}
+    - {"label": "Tool comparison compare-73-infer vs direct-73-infer wrong_seen", "baseline": 54, "value": 54}
+    - {"label": "Tool comparison compare-73 vs base actions", "baseline": 408, "value": 312}
+    - {"label": "Tool comparison compare-73 vs base complete", "baseline": 0, "value": 13}
+    - {"label": "Tool comparison compare-73 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-73 vs base correct_labels", "baseline": 0, "value": 117}
+    - {"label": "Tool comparison compare-73 vs base false_done", "baseline": 4, "value": 4}
+    - {"label": "Tool comparison compare-73 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison compare-73 vs base ignored", "baseline": 4, "value": 0}
+    - {"label": "Tool comparison compare-73 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-73 vs base labels", "baseline": 18, "value": 124}
+    - {"label": "Tool comparison compare-73 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Tool comparison compare-73 vs base probes", "baseline": 388, "value": 124}
+    - {"label": "Tool comparison compare-73 vs base solved", "baseline": 16, "value": 60}
+    - {"label": "Tool comparison compare-73 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison compare-73 vs base timeout", "baseline": 44, "value": 0}
+    - {"label": "Tool comparison compare-73 vs base tokens", "baseline": 1345, "value": 1609}
+    - {"label": "Tool comparison compare-73 vs base transfer", "baseline": 0, "value": 12}
+    - {"label": "Tool comparison compare-73 vs base unchecked", "baseline": 20, "value": 0}
+    - {"label": "Tool comparison compare-73 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison compare-73 vs base verified", "baseline": 0, "value": 60}
+    - {"label": "Tool comparison compare-73 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind actions", "baseline": 440, "value": 440}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind complete", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind false_done", "baseline": 45, "value": 45}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind invalid", "baseline": 4, "value": 4}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind preserved", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind probes", "baseline": 188, "value": 188}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind solved", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind timeout", "baseline": 4, "value": 4}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind tokens", "baseline": 2712, "value": 2712}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind transfer", "baseline": 4, "value": 4}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind unchecked", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind unnecessary", "baseline": 47, "value": 47}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind verified", "baseline": 15, "value": 15}
+    - {"label": "Tool comparison direct-107-blind vs direct-107-blind wrong_seen", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer actions", "baseline": 376, "value": 376}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer complete", "baseline": 3, "value": 3}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer false_done", "baseline": 14, "value": 14}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer preserved", "baseline": 7, "value": 7}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer probes", "baseline": 161, "value": 161}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer solved", "baseline": 46, "value": 46}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer timeout", "baseline": 6, "value": 6}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer tokens", "baseline": 2133, "value": 2133}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer transfer", "baseline": 6, "value": 6}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer unnecessary", "baseline": 14, "value": 14}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer verified", "baseline": 44, "value": 44}
+    - {"label": "Tool comparison direct-107-infer vs direct-107-infer wrong_seen", "baseline": 60, "value": 60}
+    - {"label": "Tool comparison direct-107 vs base actions", "baseline": 408, "value": 320}
+    - {"label": "Tool comparison direct-107 vs base complete", "baseline": 0, "value": 15}
+    - {"label": "Tool comparison direct-107 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107 vs base correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107 vs base false_done", "baseline": 4, "value": 0}
+    - {"label": "Tool comparison direct-107 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-107 vs base ignored", "baseline": 4, "value": 0}
+    - {"label": "Tool comparison direct-107 vs base invalid", "baseline": 0, "value": 1}
+    - {"label": "Tool comparison direct-107 vs base labels", "baseline": 18, "value": 0}
+    - {"label": "Tool comparison direct-107 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Tool comparison direct-107 vs base probes", "baseline": 388, "value": 128}
+    - {"label": "Tool comparison direct-107 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Tool comparison direct-107 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison direct-107 vs base timeout", "baseline": 44, "value": 1}
+    - {"label": "Tool comparison direct-107 vs base tokens", "baseline": 1345, "value": 1687}
+    - {"label": "Tool comparison direct-107 vs base transfer", "baseline": 0, "value": 16}
+    - {"label": "Tool comparison direct-107 vs base unchecked", "baseline": 20, "value": 0}
+    - {"label": "Tool comparison direct-107 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-107 vs base verified", "baseline": 0, "value": 63}
+    - {"label": "Tool comparison direct-107 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind actions", "baseline": 384, "value": 384}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind complete", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind false_done", "baseline": 48, "value": 48}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind preserved", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind probes", "baseline": 192, "value": 192}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind solved", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind timeout", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind tokens", "baseline": 1924, "value": 1924}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind transfer", "baseline": 4, "value": 4}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind unchecked", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind unnecessary", "baseline": 32, "value": 32}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind verified", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-41-blind vs direct-41-blind wrong_seen", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer actions", "baseline": 341, "value": 341}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer complete", "baseline": 8, "value": 8}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer false_done", "baseline": 7, "value": 7}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer invalid", "baseline": 1, "value": 1}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer preserved", "baseline": 15, "value": 15}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer probes", "baseline": 143, "value": 143}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer solved", "baseline": 56, "value": 56}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer timeout", "baseline": 6, "value": 6}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer tokens", "baseline": 1851, "value": 1851}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer transfer", "baseline": 8, "value": 8}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer unnecessary", "baseline": 6, "value": 6}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer verified", "baseline": 51, "value": 51}
+    - {"label": "Tool comparison direct-41-infer vs direct-41-infer wrong_seen", "baseline": 51, "value": 51}
+    - {"label": "Tool comparison direct-41 vs base actions", "baseline": 408, "value": 312}
+    - {"label": "Tool comparison direct-41 vs base complete", "baseline": 0, "value": 14}
+    - {"label": "Tool comparison direct-41 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41 vs base correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41 vs base false_done", "baseline": 4, "value": 2}
+    - {"label": "Tool comparison direct-41 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-41 vs base ignored", "baseline": 4, "value": 0}
+    - {"label": "Tool comparison direct-41 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41 vs base labels", "baseline": 18, "value": 0}
+    - {"label": "Tool comparison direct-41 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Tool comparison direct-41 vs base probes", "baseline": 388, "value": 124}
+    - {"label": "Tool comparison direct-41 vs base solved", "baseline": 16, "value": 62}
+    - {"label": "Tool comparison direct-41 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison direct-41 vs base timeout", "baseline": 44, "value": 0}
+    - {"label": "Tool comparison direct-41 vs base tokens", "baseline": 1345, "value": 1600}
+    - {"label": "Tool comparison direct-41 vs base transfer", "baseline": 0, "value": 15}
+    - {"label": "Tool comparison direct-41 vs base unchecked", "baseline": 20, "value": 0}
+    - {"label": "Tool comparison direct-41 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-41 vs base verified", "baseline": 0, "value": 62}
+    - {"label": "Tool comparison direct-41 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind actions", "baseline": 448, "value": 448}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind complete", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind false_done", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind preserved", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind probes", "baseline": 448, "value": 448}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind solved", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind timeout", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind tokens", "baseline": 1792, "value": 1792}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind transfer", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind unchecked", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind verified", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-blind vs direct-73-blind wrong_seen", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer actions", "baseline": 355, "value": 355}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer complete", "baseline": 5, "value": 5}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer false_done", "baseline": 18, "value": 18}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer ignored", "baseline": 1, "value": 1}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer preserved", "baseline": 8, "value": 8}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer probes", "baseline": 155, "value": 155}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer solved", "baseline": 42, "value": 42}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer timeout", "baseline": 8, "value": 8}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer tokens", "baseline": 2034, "value": 2034}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer transfer", "baseline": 1, "value": 1}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer unchecked", "baseline": 3, "value": 3}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer unnecessary", "baseline": 17, "value": 17}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer verified", "baseline": 36, "value": 36}
+    - {"label": "Tool comparison direct-73-infer vs direct-73-infer wrong_seen", "baseline": 54, "value": 54}
+    - {"label": "Tool comparison direct-73 vs base actions", "baseline": 408, "value": 320}
+    - {"label": "Tool comparison direct-73 vs base complete", "baseline": 0, "value": 12}
+    - {"label": "Tool comparison direct-73 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73 vs base correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73 vs base false_done", "baseline": 4, "value": 12}
+    - {"label": "Tool comparison direct-73 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison direct-73 vs base ignored", "baseline": 4, "value": 0}
+    - {"label": "Tool comparison direct-73 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73 vs base labels", "baseline": 18, "value": 0}
+    - {"label": "Tool comparison direct-73 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Tool comparison direct-73 vs base probes", "baseline": 388, "value": 128}
+    - {"label": "Tool comparison direct-73 vs base solved", "baseline": 16, "value": 52}
+    - {"label": "Tool comparison direct-73 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison direct-73 vs base timeout", "baseline": 44, "value": 0}
+    - {"label": "Tool comparison direct-73 vs base tokens", "baseline": 1345, "value": 1680}
+    - {"label": "Tool comparison direct-73 vs base transfer", "baseline": 0, "value": 4}
+    - {"label": "Tool comparison direct-73 vs base unchecked", "baseline": 20, "value": 0}
+    - {"label": "Tool comparison direct-73 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison direct-73 vs base verified", "baseline": 0, "value": 52}
+    - {"label": "Tool comparison direct-73 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Tool comparison previous vs base actions", "baseline": 408, "value": 369}
+    - {"label": "Tool comparison previous vs base complete", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison previous vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison previous vs base correct_labels", "baseline": 0, "value": 18}
+    - {"label": "Tool comparison previous vs base false_done", "baseline": 4, "value": 6}
+    - {"label": "Tool comparison previous vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Tool comparison previous vs base ignored", "baseline": 4, "value": 0}
+    - {"label": "Tool comparison previous vs base invalid", "baseline": 0, "value": 276}
+    - {"label": "Tool comparison previous vs base labels", "baseline": 18, "value": 49}
+    - {"label": "Tool comparison previous vs base preserved", "baseline": 0, "value": 1}
+    - {"label": "Tool comparison previous vs base probes", "baseline": 388, "value": 65}
+    - {"label": "Tool comparison previous vs base solved", "baseline": 16, "value": 17}
+    - {"label": "Tool comparison previous vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Tool comparison previous vs base timeout", "baseline": 44, "value": 42}
+    - {"label": "Tool comparison previous vs base tokens", "baseline": 1345, "value": 3386}
+    - {"label": "Tool comparison previous vs base transfer", "baseline": 0, "value": 1}
+    - {"label": "Tool comparison previous vs base unchecked", "baseline": 20, "value": 21}
+    - {"label": "Tool comparison previous vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Tool comparison previous vs base verified", "baseline": 0, "value": 1}
+    - {"label": "Tool comparison previous vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests base vs base actions", "baseline": 408, "value": 408}
+    - {"label": "Opposite requests base vs base complete", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests base vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base labels", "baseline": 59, "value": 59}
+    - {"label": "Opposite requests base vs base preserved", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base probes", "baseline": 392, "value": 392}
+    - {"label": "Opposite requests base vs base solved", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests base vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests base vs base timeout", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests base vs base tokens", "baseline": 1470, "value": 1470}
+    - {"label": "Opposite requests base vs base unchecked", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests base vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base verified", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests base vs base pairs_all_eight", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base pairs_both", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base targeted_all_eight", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base targeted_both", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests base vs base targeted_verified_exact_tools", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-107 vs base actions", "baseline": 408, "value": 320}
+    - {"label": "Opposite requests compare-107 vs base complete", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests compare-107 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-107 vs base correct_labels", "baseline": 0, "value": 128}
+    - {"label": "Opposite requests compare-107 vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-107 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests compare-107 vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-107 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-107 vs base labels", "baseline": 59, "value": 128}
+    - {"label": "Opposite requests compare-107 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests compare-107 vs base probes", "baseline": 392, "value": 128}
+    - {"label": "Opposite requests compare-107 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Opposite requests compare-107 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests compare-107 vs base timeout", "baseline": 48, "value": 0}
+    - {"label": "Opposite requests compare-107 vs base tokens", "baseline": 1470, "value": 1532}
+    - {"label": "Opposite requests compare-107 vs base unchecked", "baseline": 16, "value": 0}
+    - {"label": "Opposite requests compare-107 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-107 vs base verified", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests compare-107 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests compare-107 vs base pairs_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests compare-107 vs base pairs_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests compare-107 vs base targeted_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests compare-107 vs base targeted_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests compare-107 vs base targeted_verified_exact_tools", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests compare-41 vs base actions", "baseline": 408, "value": 320}
+    - {"label": "Opposite requests compare-41 vs base complete", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests compare-41 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-41 vs base correct_labels", "baseline": 0, "value": 128}
+    - {"label": "Opposite requests compare-41 vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-41 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests compare-41 vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-41 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-41 vs base labels", "baseline": 59, "value": 128}
+    - {"label": "Opposite requests compare-41 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests compare-41 vs base probes", "baseline": 392, "value": 128}
+    - {"label": "Opposite requests compare-41 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Opposite requests compare-41 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests compare-41 vs base timeout", "baseline": 48, "value": 0}
+    - {"label": "Opposite requests compare-41 vs base tokens", "baseline": 1470, "value": 1532}
+    - {"label": "Opposite requests compare-41 vs base unchecked", "baseline": 16, "value": 0}
+    - {"label": "Opposite requests compare-41 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-41 vs base verified", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests compare-41 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests compare-41 vs base pairs_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests compare-41 vs base pairs_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests compare-41 vs base targeted_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests compare-41 vs base targeted_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests compare-41 vs base targeted_verified_exact_tools", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests compare-73 vs base actions", "baseline": 408, "value": 322}
+    - {"label": "Opposite requests compare-73 vs base complete", "baseline": 0, "value": 12}
+    - {"label": "Opposite requests compare-73 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-73 vs base correct_labels", "baseline": 0, "value": 126}
+    - {"label": "Opposite requests compare-73 vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-73 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests compare-73 vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests compare-73 vs base invalid", "baseline": 0, "value": 5}
+    - {"label": "Opposite requests compare-73 vs base labels", "baseline": 59, "value": 128}
+    - {"label": "Opposite requests compare-73 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests compare-73 vs base probes", "baseline": 392, "value": 129}
+    - {"label": "Opposite requests compare-73 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Opposite requests compare-73 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests compare-73 vs base timeout", "baseline": 48, "value": 4}
+    - {"label": "Opposite requests compare-73 vs base tokens", "baseline": 1470, "value": 1601}
+    - {"label": "Opposite requests compare-73 vs base unchecked", "baseline": 16, "value": 0}
+    - {"label": "Opposite requests compare-73 vs base unnecessary", "baseline": 0, "value": 1}
+    - {"label": "Opposite requests compare-73 vs base verified", "baseline": 0, "value": 60}
+    - {"label": "Opposite requests compare-73 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests compare-73 vs base pairs_all_eight", "baseline": 0, "value": 4}
+    - {"label": "Opposite requests compare-73 vs base pairs_both", "baseline": 0, "value": 28}
+    - {"label": "Opposite requests compare-73 vs base targeted_all_eight", "baseline": 0, "value": 3}
+    - {"label": "Opposite requests compare-73 vs base targeted_both", "baseline": 0, "value": 27}
+    - {"label": "Opposite requests compare-73 vs base targeted_verified_exact_tools", "baseline": 0, "value": 59}
+    - {"label": "Opposite requests direct-107 vs base actions", "baseline": 408, "value": 320}
+    - {"label": "Opposite requests direct-107 vs base complete", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests direct-107 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-107 vs base correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-107 vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-107 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests direct-107 vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-107 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-107 vs base labels", "baseline": 59, "value": 0}
+    - {"label": "Opposite requests direct-107 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests direct-107 vs base probes", "baseline": 392, "value": 128}
+    - {"label": "Opposite requests direct-107 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Opposite requests direct-107 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests direct-107 vs base timeout", "baseline": 48, "value": 0}
+    - {"label": "Opposite requests direct-107 vs base tokens", "baseline": 1470, "value": 1532}
+    - {"label": "Opposite requests direct-107 vs base unchecked", "baseline": 16, "value": 0}
+    - {"label": "Opposite requests direct-107 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-107 vs base verified", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests direct-107 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests direct-107 vs base pairs_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests direct-107 vs base pairs_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests direct-107 vs base targeted_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests direct-107 vs base targeted_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests direct-107 vs base targeted_verified_exact_tools", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests direct-41 vs base actions", "baseline": 408, "value": 320}
+    - {"label": "Opposite requests direct-41 vs base complete", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests direct-41 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-41 vs base correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-41 vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-41 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests direct-41 vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-41 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-41 vs base labels", "baseline": 59, "value": 0}
+    - {"label": "Opposite requests direct-41 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests direct-41 vs base probes", "baseline": 392, "value": 128}
+    - {"label": "Opposite requests direct-41 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Opposite requests direct-41 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests direct-41 vs base timeout", "baseline": 48, "value": 0}
+    - {"label": "Opposite requests direct-41 vs base tokens", "baseline": 1470, "value": 1532}
+    - {"label": "Opposite requests direct-41 vs base unchecked", "baseline": 16, "value": 0}
+    - {"label": "Opposite requests direct-41 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-41 vs base verified", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests direct-41 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests direct-41 vs base pairs_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests direct-41 vs base pairs_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests direct-41 vs base targeted_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests direct-41 vs base targeted_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests direct-41 vs base targeted_verified_exact_tools", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests direct-73 vs base actions", "baseline": 408, "value": 326}
+    - {"label": "Opposite requests direct-73 vs base complete", "baseline": 0, "value": 15}
+    - {"label": "Opposite requests direct-73 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-73 vs base correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-73 vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-73 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests direct-73 vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-73 vs base invalid", "baseline": 0, "value": 1}
+    - {"label": "Opposite requests direct-73 vs base labels", "baseline": 59, "value": 0}
+    - {"label": "Opposite requests direct-73 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests direct-73 vs base probes", "baseline": 392, "value": 135}
+    - {"label": "Opposite requests direct-73 vs base solved", "baseline": 16, "value": 61}
+    - {"label": "Opposite requests direct-73 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests direct-73 vs base timeout", "baseline": 48, "value": 3}
+    - {"label": "Opposite requests direct-73 vs base tokens", "baseline": 1470, "value": 1607}
+    - {"label": "Opposite requests direct-73 vs base unchecked", "baseline": 16, "value": 0}
+    - {"label": "Opposite requests direct-73 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests direct-73 vs base verified", "baseline": 0, "value": 61}
+    - {"label": "Opposite requests direct-73 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests direct-73 vs base pairs_all_eight", "baseline": 0, "value": 7}
+    - {"label": "Opposite requests direct-73 vs base pairs_both", "baseline": 0, "value": 29}
+    - {"label": "Opposite requests direct-73 vs base targeted_all_eight", "baseline": 0, "value": 7}
+    - {"label": "Opposite requests direct-73 vs base targeted_both", "baseline": 0, "value": 29}
+    - {"label": "Opposite requests direct-73 vs base targeted_verified_exact_tools", "baseline": 0, "value": 61}
+    - {"label": "Opposite requests without example base vs base actions", "baseline": 448, "value": 448}
+    - {"label": "Opposite requests without example base vs base complete", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests without example base vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base labels", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base preserved", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base probes", "baseline": 444, "value": 444}
+    - {"label": "Opposite requests without example base vs base solved", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests without example base vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests without example base vs base timeout", "baseline": 60, "value": 60}
+    - {"label": "Opposite requests without example base vs base tokens", "baseline": 1642, "value": 1642}
+    - {"label": "Opposite requests without example base vs base unchecked", "baseline": 4, "value": 4}
+    - {"label": "Opposite requests without example base vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base verified", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests without example base vs base pairs_all_eight", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base pairs_both", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base targeted_all_eight", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base targeted_both", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example base vs base targeted_verified_exact_tools", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-107 vs base actions", "baseline": 448, "value": 322}
+    - {"label": "Opposite requests without example compare-107 vs base complete", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests without example compare-107 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-107 vs base correct_labels", "baseline": 0, "value": 129}
+    - {"label": "Opposite requests without example compare-107 vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-107 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests without example compare-107 vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-107 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-107 vs base labels", "baseline": 0, "value": 129}
+    - {"label": "Opposite requests without example compare-107 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests without example compare-107 vs base probes", "baseline": 444, "value": 129}
+    - {"label": "Opposite requests without example compare-107 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Opposite requests without example compare-107 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests without example compare-107 vs base timeout", "baseline": 60, "value": 0}
+    - {"label": "Opposite requests without example compare-107 vs base tokens", "baseline": 1642, "value": 1545}
+    - {"label": "Opposite requests without example compare-107 vs base unchecked", "baseline": 4, "value": 0}
+    - {"label": "Opposite requests without example compare-107 vs base unnecessary", "baseline": 0, "value": 1}
+    - {"label": "Opposite requests without example compare-107 vs base verified", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests without example compare-107 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests without example compare-107 vs base pairs_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests without example compare-107 vs base pairs_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests without example compare-107 vs base targeted_all_eight", "baseline": 0, "value": 7}
+    - {"label": "Opposite requests without example compare-107 vs base targeted_both", "baseline": 0, "value": 31}
+    - {"label": "Opposite requests without example compare-107 vs base targeted_verified_exact_tools", "baseline": 0, "value": 63}
+    - {"label": "Opposite requests without example compare-41 vs base actions", "baseline": 448, "value": 320}
+    - {"label": "Opposite requests without example compare-41 vs base complete", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests without example compare-41 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-41 vs base correct_labels", "baseline": 0, "value": 118}
+    - {"label": "Opposite requests without example compare-41 vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-41 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests without example compare-41 vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-41 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-41 vs base labels", "baseline": 0, "value": 128}
+    - {"label": "Opposite requests without example compare-41 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests without example compare-41 vs base probes", "baseline": 444, "value": 128}
+    - {"label": "Opposite requests without example compare-41 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Opposite requests without example compare-41 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests without example compare-41 vs base timeout", "baseline": 60, "value": 0}
+    - {"label": "Opposite requests without example compare-41 vs base tokens", "baseline": 1642, "value": 1532}
+    - {"label": "Opposite requests without example compare-41 vs base unchecked", "baseline": 4, "value": 0}
+    - {"label": "Opposite requests without example compare-41 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-41 vs base verified", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests without example compare-41 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests without example compare-41 vs base pairs_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests without example compare-41 vs base pairs_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests without example compare-41 vs base targeted_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests without example compare-41 vs base targeted_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests without example compare-41 vs base targeted_verified_exact_tools", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests without example compare-73 vs base actions", "baseline": 448, "value": 334}
+    - {"label": "Opposite requests without example compare-73 vs base complete", "baseline": 0, "value": 14}
+    - {"label": "Opposite requests without example compare-73 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-73 vs base correct_labels", "baseline": 0, "value": 126}
+    - {"label": "Opposite requests without example compare-73 vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-73 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests without example compare-73 vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example compare-73 vs base invalid", "baseline": 0, "value": 3}
+    - {"label": "Opposite requests without example compare-73 vs base labels", "baseline": 0, "value": 134}
+    - {"label": "Opposite requests without example compare-73 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests without example compare-73 vs base probes", "baseline": 444, "value": 135}
+    - {"label": "Opposite requests without example compare-73 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Opposite requests without example compare-73 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests without example compare-73 vs base timeout", "baseline": 60, "value": 2}
+    - {"label": "Opposite requests without example compare-73 vs base tokens", "baseline": 1642, "value": 1666}
+    - {"label": "Opposite requests without example compare-73 vs base unchecked", "baseline": 4, "value": 0}
+    - {"label": "Opposite requests without example compare-73 vs base unnecessary", "baseline": 0, "value": 7}
+    - {"label": "Opposite requests without example compare-73 vs base verified", "baseline": 0, "value": 62}
+    - {"label": "Opposite requests without example compare-73 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests without example compare-73 vs base pairs_all_eight", "baseline": 0, "value": 6}
+    - {"label": "Opposite requests without example compare-73 vs base pairs_both", "baseline": 0, "value": 30}
+    - {"label": "Opposite requests without example compare-73 vs base targeted_all_eight", "baseline": 0, "value": 2}
+    - {"label": "Opposite requests without example compare-73 vs base targeted_both", "baseline": 0, "value": 23}
+    - {"label": "Opposite requests without example compare-73 vs base targeted_verified_exact_tools", "baseline": 0, "value": 55}
+    - {"label": "Opposite requests without example direct-107 vs base actions", "baseline": 448, "value": 338}
+    - {"label": "Opposite requests without example direct-107 vs base complete", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests without example direct-107 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-107 vs base correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-107 vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-107 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests without example direct-107 vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-107 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-107 vs base labels", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-107 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests without example direct-107 vs base probes", "baseline": 444, "value": 137}
+    - {"label": "Opposite requests without example direct-107 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Opposite requests without example direct-107 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests without example direct-107 vs base timeout", "baseline": 60, "value": 0}
+    - {"label": "Opposite requests without example direct-107 vs base tokens", "baseline": 1642, "value": 1657}
+    - {"label": "Opposite requests without example direct-107 vs base unchecked", "baseline": 4, "value": 0}
+    - {"label": "Opposite requests without example direct-107 vs base unnecessary", "baseline": 0, "value": 9}
+    - {"label": "Opposite requests without example direct-107 vs base verified", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests without example direct-107 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests without example direct-107 vs base pairs_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests without example direct-107 vs base pairs_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests without example direct-107 vs base targeted_all_eight", "baseline": 0, "value": 4}
+    - {"label": "Opposite requests without example direct-107 vs base targeted_both", "baseline": 0, "value": 23}
+    - {"label": "Opposite requests without example direct-107 vs base targeted_verified_exact_tools", "baseline": 0, "value": 55}
+    - {"label": "Opposite requests without example direct-41 vs base actions", "baseline": 448, "value": 320}
+    - {"label": "Opposite requests without example direct-41 vs base complete", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests without example direct-41 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-41 vs base correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-41 vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-41 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests without example direct-41 vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-41 vs base invalid", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-41 vs base labels", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-41 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests without example direct-41 vs base probes", "baseline": 444, "value": 128}
+    - {"label": "Opposite requests without example direct-41 vs base solved", "baseline": 16, "value": 64}
+    - {"label": "Opposite requests without example direct-41 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests without example direct-41 vs base timeout", "baseline": 60, "value": 0}
+    - {"label": "Opposite requests without example direct-41 vs base tokens", "baseline": 1642, "value": 1532}
+    - {"label": "Opposite requests without example direct-41 vs base unchecked", "baseline": 4, "value": 0}
+    - {"label": "Opposite requests without example direct-41 vs base unnecessary", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-41 vs base verified", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests without example direct-41 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests without example direct-41 vs base pairs_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests without example direct-41 vs base pairs_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests without example direct-41 vs base targeted_all_eight", "baseline": 0, "value": 8}
+    - {"label": "Opposite requests without example direct-41 vs base targeted_both", "baseline": 0, "value": 32}
+    - {"label": "Opposite requests without example direct-41 vs base targeted_verified_exact_tools", "baseline": 0, "value": 64}
+    - {"label": "Opposite requests without example direct-73 vs base actions", "baseline": 448, "value": 328}
+    - {"label": "Opposite requests without example direct-73 vs base complete", "baseline": 0, "value": 15}
+    - {"label": "Opposite requests without example direct-73 vs base correct_label_ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-73 vs base correct_labels", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-73 vs base false_done", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-73 vs base groups", "baseline": 16, "value": 16}
+    - {"label": "Opposite requests without example direct-73 vs base ignored", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-73 vs base invalid", "baseline": 0, "value": 1}
+    - {"label": "Opposite requests without example direct-73 vs base labels", "baseline": 0, "value": 0}
+    - {"label": "Opposite requests without example direct-73 vs base preserved", "baseline": 0, "value": 16}
+    - {"label": "Opposite requests without example direct-73 vs base probes", "baseline": 444, "value": 136}
+    - {"label": "Opposite requests without example direct-73 vs base solved", "baseline": 16, "value": 61}
+    - {"label": "Opposite requests without example direct-73 vs base tasks", "baseline": 64, "value": 64}
+    - {"label": "Opposite requests without example direct-73 vs base timeout", "baseline": 60, "value": 3}
+    - {"label": "Opposite requests without example direct-73 vs base tokens", "baseline": 1642, "value": 1620}
+    - {"label": "Opposite requests without example direct-73 vs base unchecked", "baseline": 4, "value": 0}
+    - {"label": "Opposite requests without example direct-73 vs base unnecessary", "baseline": 0, "value": 2}
+    - {"label": "Opposite requests without example direct-73 vs base verified", "baseline": 0, "value": 61}
+    - {"label": "Opposite requests without example direct-73 vs base wrong_seen", "baseline": 48, "value": 48}
+    - {"label": "Opposite requests without example direct-73 vs base pairs_all_eight", "baseline": 0, "value": 7}
+    - {"label": "Opposite requests without example direct-73 vs base pairs_both", "baseline": 0, "value": 29}
+    - {"label": "Opposite requests without example direct-73 vs base targeted_all_eight", "baseline": 0, "value": 6}
+    - {"label": "Opposite requests without example direct-73 vs base targeted_both", "baseline": 0, "value": 27}
+    - {"label": "Opposite requests without example direct-73 vs base targeted_verified_exact_tools", "baseline": 0, "value": 59}
     # Historical studies below use their own prompts, units and controls.
     - {"label": "Historical SQL selected adapter complete pairs /24", "baseline": 4, "value": 14}
     - {"label": "Original held-out runnable wrong answers /48, selected", "baseline": 24, "value": 12}
@@ -3236,7 +3973,7 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: "Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. Earlier work follows. One Nebius Token Factory request to zai-org/GLM-5.4 drafted six practice pairs. We edited four questions. Modal also built the pilot image. See competition/metric_twins/effort/PLATFORMS.md for the usage breakdown. One Modal CPU run verified 576 SQL fixture comparisons on 72 practice pairs. One Modal H200 app trained four adapters and evaluated five models on 64 development prompts in 34 minutes 5 seconds. Three more Modal H200 jobs trained twelve layout adapters and scored them and base Glimmer on the same 64 development questions. One additional download was stopped. Three further Modal H200 jobs trained six column-practice adapters and evaluated them against Glimmer. A fourth earlier Modal comparison trained nine adapters across three completed H200 jobs, with one stopped download attempt. Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Eleven CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. I also ran SQLite locally. The separate coding-agent claim experiments used nine Modal H200 jobs, including two Halo training runs, and two CPU replays in the pinned image. The completion entry adds six private Modal H200 jobs with five Halo training runs, a general probe, transfer checks and independent reloads. One further Modal CPU job verified the private package replay and recorded the upstream convention failures. The separate coding pilot used three Modal H200 launches including one failed import, one Halo training run and a two-file comparison. Five further private Modal H200 jobs tested repairs after passing checks, including nine Halo training runs and controls with probe outputs hidden. Two Modal CPU launches covered setup and verification, including one failed setup. See claims/act/recover for every trace. Nebius supported earlier evidence and wording work only."
+  used: "For the tool comparison, five Nebius Playground requests yielded 18 practice tickets and 32 evaluation tickets across two studies. Two replies were empty. Modal ran six Halo fits and all evaluations on H200, with one failed startup and one CPU verification job. See PLATFORMS.md. Earlier work follows. Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. Earlier work follows. One Nebius Token Factory request to zai-org/GLM-5.4 drafted six practice pairs. We edited four questions. Modal also built the pilot image. See competition/metric_twins/effort/PLATFORMS.md for the usage breakdown. One Modal CPU run verified 576 SQL fixture comparisons on 72 practice pairs. One Modal H200 app trained four adapters and evaluated five models on 64 development prompts in 34 minutes 5 seconds. Three more Modal H200 jobs trained twelve layout adapters and scored them and base Glimmer on the same 64 development questions. One additional download was stopped. Three further Modal H200 jobs trained six column-practice adapters and evaluated them against Glimmer. A fourth earlier Modal comparison trained nine adapters across three completed H200 jobs, with one stopped download attempt. Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Eleven CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. I also ran SQLite locally. The separate coding-agent claim experiments used nine Modal H200 jobs, including two Halo training runs, and two CPU replays in the pinned image. The completion entry adds six private Modal H200 jobs with five Halo training runs, a general probe, transfer checks and independent reloads. One further Modal CPU job verified the private package replay and recorded the upstream convention failures. The separate coding pilot used three Modal H200 launches including one failed import, one Halo training run and a two-file comparison. Five further private Modal H200 jobs tested repairs after passing checks, including nine Halo training runs and controls with probe outputs hidden. Two Modal CPU launches covered setup and verification, including one failed setup. See claims/act/recover for every trace. Nebius supported earlier evidence and wording work only."
   url: ""  # where to look at what you built, for example a demo
   video: ""
 
@@ -3265,7 +4002,7 @@ final_review: false
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
 trajectories: []
-builds_on: ["METR public evaluation logs, descriptive context and separate historical ranking audit, https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2", "Nebius Token Factory, zai-org/GLM-5.4 (wording and test logs)", "Nebius Token Factory, deepseek-ai/DeepSeek-V4.1-Flash-1017-fast (test log)", "https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453", "https://huggingface.co/meta-models/Muse-Glimmer-30B/tree/1297fd7dfeac4598948a5d15886968435c81c2b7", "examples/sft/muse_glimmer/muse-glimmer-30b-ultrachat-lora.yaml", "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554", "examples/sft/qwen3/qwen3-4b-ultrachat-lora.yaml"]  # anyone else's published work you reused. You only get credit for what you add on top.
+builds_on: ["METR public evaluation logs, descriptive context and separate historical ranking audit, https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2", "Nebius Token Factory, zai-org/GLM-5.4 (wording and test logs)", "Nebius Token Factory, deepseek-ai/DeepSeek-V4.1-Flash-1017-fast (test log and evaluation wording)", "https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453", "https://huggingface.co/meta-models/Muse-Glimmer-30B/tree/1297fd7dfeac4598948a5d15886968435c81c2b7", "examples/sft/muse_glimmer/muse-glimmer-30b-ultrachat-lora.yaml", "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554", "examples/sft/qwen3/qwen3-4b-ultrachat-lora.yaml"]  # anyone else's published work you reused. You only get credit for what you add on top.
 writeup: ""  # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to

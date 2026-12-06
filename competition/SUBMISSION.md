@@ -14,7 +14,7 @@ bash competition/metric_twins/claims/finish/compare.sh /tmp/finish-evaluation /t
 
 [Reproduction](metric_twins/claims/finish/README.md) includes offline replay. The [verification record](metric_twins/claims/finish/verification.json) lists outstanding upstream convention failures. We reused Halo, Meta’s weights and ARC-Easy for a small general check. Modal ran the comparisons. [Platform history](metric_twins/effort/PLATFORMS.md) separates earlier Nebius and Hugging Face work. A [separate coding pilot](metric_twins/claims/act/FINDINGS.md) tests whether Glimmer can perform repairs itself. Public artifacts, the writeup, the post and the public fork branch remain pending.
 
-A separate [coding experiment](metric_twins/claims/act/recover/FINDINGS.md) improved repairs after weak checks. The gain varied by seed and did not reliably transfer to hidden dependencies. The [replay checks](metric_twins/claims/act/recover/verification.json) cover these experiments. The selected model remains the reviewer.
+In separate coding studies, [repair practice](metric_twins/claims/act/recover/FINDINGS.md) helped after weak checks. [Marking mismatches](metric_twins/claims/act/evidence/FINDINGS.md) reduced false finishes when a customer supplied the expected output. Removing it reduced aggregate verified finishes relative to direct training. The selected model remains the reviewer.
 
 ## Acknowledgment
 

@@ -1,5 +1,7 @@
 # Can Glimmer finish the code?
 
+[When does Glimmer act on a failed example?](evidence/FINDINGS.md) compares six Halo runs and tests what happens when the request reverses.
+
 [After the tests pass](recover/FINDINGS.md) compares Glimmer repairs across three training seeds and traces what happens when the agent sees a wrong result.
 
 The reviewer study supplied a finished transcript. Here Glimmer controls the next action. It can replace a Python return expression, run checks or stop. A failed check returns the actual mismatch. Editing invalidates the earlier check. DONE ends the episode even if work remains.

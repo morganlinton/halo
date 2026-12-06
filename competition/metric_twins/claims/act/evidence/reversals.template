@@ -30,7 +30,7 @@ function draw(){
  const article=document.createElement('article');panel.append(article);
  function add(t,v){const e=document.createElement(t);e.textContent=v;article.append(e);return e}
  add('h2','Goal '+(d+1));add('p',c.text);
- add('pre','Expected   '+c.goal+'\nRepair     '+({'00':'neither','01':'render','10':'scan','11':'both'})[c.needed]);
+ add('pre',(el('model').value.includes('hidden')?'Expected (hidden from model)   ':'Expected   ')+c.goal+'\nRepair     '+({'00':'neither','01':'render','10':'scan','11':'both'})[c.needed]);
  add('strong',s.verified?'Verified finish':s.false_done?'Claimed done with broken code':s.timeout?'Ran out of actions':'Missing final check').className=s.verified?'':'bad';
  add('pre',a.steps.map(([action,result],i)=>(i+1)+'  '+action+'\n   '+result).join('\n\n'));
  }}
