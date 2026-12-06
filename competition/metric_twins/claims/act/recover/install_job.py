@@ -26,7 +26,15 @@ app = modal.App("halo-installed-twins")
     serialized=True,
     include_source=False,
 )
-def run(tag: str, previous: str, study: str, extra: bool = False, feedback_seeds: int = 0, reuse: str = ""):
+def run(
+    tag: str,
+    previous: str,
+    study: str,
+    extra: bool = False,
+    feedback_seeds: int = 0,
+    reuse: str = "",
+    predict: bool = False,
+):
     if not all(s.isalnum() for s in (tag, previous, study)):
         raise ValueError("Use alphanumeric names")
     root = Path("/tmp/source")
@@ -38,6 +46,24 @@ def run(tag: str, previous: str, study: str, extra: bool = False, feedback_seeds
     out.mkdir()
     if reuse and (not reuse.isalnum() or feedback_seeds):
         raise ValueError("Invalid reuse request")
+    if predict:
+        if not reuse:
+            raise ValueError("Supply trained runtime adapters")
+        subprocess.run(
+            [
+                "python3",
+                "-u",
+                "-m",
+                "competition.metric_twins.claims.act.recover.expectation",
+                "--generate",
+                out,
+                volume_root / reuse,
+            ],
+            cwd=root,
+            check=True,
+        )
+        volume.commit()
+        return
     if feedback_seeds:
         if feedback_seeds not in (1, 2, 3):
             raise ValueError("Use one to three seeds")

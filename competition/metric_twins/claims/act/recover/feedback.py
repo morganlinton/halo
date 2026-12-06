@@ -55,8 +55,8 @@ def prepare(folder):
     write(folder / "vanilla.jsonl", examples())
 
 
-def report(path):
-    states, rows = score.replay(path, sessions)
+def report(path, factory=sessions):
+    states, rows = score.replay(path, factory)
     blind = path.stem.endswith("-blind")
     pairs = {}
     for k, a in states.items():

@@ -196,3 +196,42 @@ def test_removing_probe_advice_keeps_tools_and_observations():
     for hint in ("use TRY with a repeated marker", "Test a discriminating input"):
         assert hint in before and hint not in after
     assert "TRY 'input'" in after and s.history[-1][1] in after and s.source() in after
+
+
+def test_audit_counts_ignoring_a_visible_counterexample(tmp_path):
+    from .stop_audit import audit  # noqa: PLC0415
+
+    def choose(batch):
+        for s in batch:
+            actions = ["EDIT clean " + s.spec.expression(), "CHECK", "TRY " + repr(s.spec.sample(4)), "DONE"]
+            yield actions[len(s.history)], 1
+
+    path = tmp_path / "stopped.jsonl"
+    rollout(path, choose, states=sessions())
+    a = audit(path, sessions)
+    assert a["exposed"] == a["immediate_done"] == 20
+    assert a["verified_later"] == 0
+    with pytest.raises(ValueError, match="withheld"):
+        audit(tmp_path / "stopped-blind.jsonl", sessions)
+
+
+def test_prediction_precedes_output_and_uses_no_private_answer(tmp_path):
+    from . import expectation  # noqa: PLC0415
+
+    def choose(batch):
+        for s in batch:
+            text = s.messages()[-1]["content"]
+            if "JSON array" in text:
+                assert "Current files" not in text and "CLI=" not in text
+                yield '["a","a"]', 3
+            elif "Your earlier prediction" in text:
+                assert "CLI=" in text
+                yield "DONE", 1
+            else:
+                yield "TRY 'a'", 1
+
+    path = tmp_path / "predict-41.jsonl"
+    expectation.play(path, "predict", choose)
+    totals = expectation.report(path)["totals"]
+    assert totals["correct"] == totals["predictions"] == 16
+    assert totals["extra_tokens"] == 48

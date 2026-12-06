@@ -1,0 +1,127 @@
+{
+  "additional_inputs": 2928,
+  "additional_passes": 2,
+  "entry_point_input_checks": 420,
+  "errors": {
+    "draft-0-0": {
+      "count": 18,
+      "first": "\tA"
+    },
+    "draft-0-1": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "draft-1-0": {
+      "count": 21,
+      "first": "\tA"
+    },
+    "draft-1-1": {
+      "count": 30,
+      "first": "\tA"
+    },
+    "equals-0-0": {
+      "count": 72,
+      "first": "=="
+    },
+    "equals-0-1": {
+      "count": 72,
+      "first": "=="
+    },
+    "equals-1-1": {
+      "count": 32,
+      "first": "======"
+    },
+    "label-0-0": {
+      "count": 63,
+      "first": "#"
+    },
+    "label-0-1": {
+      "count": 63,
+      "first": "#"
+    },
+    "label-1-0": {
+      "count": 34,
+      "first": "\tA"
+    },
+    "label-1-1": {
+      "count": 34,
+      "first": "\tA"
+    },
+    "log-0-0": {
+      "count": 18,
+      "first": "\tA"
+    },
+    "log-0-1": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "log-1-0": {
+      "count": 89,
+      "first": "\tA"
+    },
+    "log-1-1": {
+      "count": 89,
+      "first": "\tA"
+    },
+    "pipes-0-0": {
+      "count": 48,
+      "first": "A |||"
+    },
+    "pipes-1-0": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "pipes-1-1": {
+      "count": 34,
+      "first": "\tA"
+    },
+    "ref-0-0": {
+      "count": 18,
+      "first": "\tA"
+    },
+    "ref-0-1": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "ref-1-0": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "ref-1-1": {
+      "count": 14,
+      "first": "\tA"
+    },
+    "snapshot-0-0": {
+      "count": 18,
+      "first": "\tA"
+    },
+    "snapshot-0-1": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "snapshot-1-0": {
+      "count": 94,
+      "first": "\tA"
+    },
+    "snapshot-1-1": {
+      "count": 94,
+      "first": "\tA"
+    },
+    "ticket-0-0": {
+      "count": 18,
+      "first": "\tA"
+    },
+    "ticket-0-1": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "ticket-1-0": {
+      "count": 22,
+      "first": "\tA"
+    },
+    "ticket-1-1": {
+      "count": 22,
+      "first": "\tA"
+    }
+  }
+}

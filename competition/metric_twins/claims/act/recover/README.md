@@ -74,3 +74,15 @@ python -m "$m.install_run" /tmp/runtime /tmp/unused /tmp/study --feedback-seeds 
 Before scoring the runtime quiz, we specified two exploratory replays using the frozen weights. First remove the explicit probe advice and the warning about a misleading pass. Keep the tool descriptions, last probe field, dependency contract, final CHECK requirement and every task fixed. Compare verified pairs after TRY, observed repairs and false claims against the same model with the hint. This measures sensitivity to those sentences. Second run the new adapters on the earlier installation quiz unchanged. That diagnostic starts with a correct library. We already saw the earlier models' scores on it. Neither replay adds independent tasks.
 
 Pass `--reuse /tmp/runtime` to the installation runner instead of the training seed count to run both checks. Use a fresh output directory. Verify archived scores with `python -m competition.metric_twins.claims.act.recover.robustness`.
+
+## Run the example yourself
+
+From the checkout root, build the offline walkthrough with `python -m competition.metric_twins.claims.act.recover.showcase /tmp/after-pass` using a new output directory. Open its index.html or run the exported cli.py files directly. The page uses precomputed outputs. The files accept your own inputs.
+
+The [findings](FINDINGS.md) include a retrospective count of ignored counterexamples. Recompute it with `python -m competition.metric_twins.claims.act.recover.stop_audit`. It uses the private specification only during scoring. The first wrong probe result after an edit and a passing check counts once per task. The audit excludes masked runs. It can establish what output reached the model. It cannot establish what the model understood.
+
+## Predict the expected output before seeing the result
+
+After inspecting ignored counterexamples, freeze four additional prefix and suffix tasks with four variants each. Use all three runtime adapters. Compare the original prompt, a reminder to compare outputs after the first TRY, and the same reminder plus the model's own prediction. The prediction gets one additional greedy call of up to 48 tokens. It sees the public request and chosen input before the probe executes. Its raw answer is shown even when malformed. The model receives no correctness signal from the evaluator. Score exact two-string JSON predictions separately. Compare verified pairs, false claims and observed repairs. These 16 related tasks are an exploratory diagnostic.
+
+Run `python -m competition.metric_twins.claims.act.recover.expectation --generate /tmp/new-output /tmp/runtime` with an empty existing output directory. Omit the arguments to verify the archive.

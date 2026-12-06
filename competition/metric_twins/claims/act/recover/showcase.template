@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>After the tests pass · Morgan Linton</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5ef;color:#132e39;font:18px/1.5 system-ui;margin:auto;max-width:1080px;padding:4vw}small{font-weight:700;letter-spacing:.08em;font-size:.75rem}h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1;margin:.4em 0}h2{line-height:1.15}p{max-width:74ch}button,select{font:inherit;max-width:100%;padding:.55em .85em;border:1px solid #405965;border-radius:8px;background:white;color:inherit;cursor:pointer;margin:.25em 0}button[aria-pressed=true]{background:#173f50;color:white}section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:1em 0}article{background:white;border-radius:14px;padding:1.15em;overflow-wrap:anywhere}code,pre{font: .89em/1.5 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}ol{padding-left:1.4em}li{padding-bottom:.6em}li span{display:block;font-size:.86rem;color:#435662}.pass,.fail{padding:1em;border-radius:8px;background:#d8f3e3;color:#064831}.fail{background:#ffe2d6;color:#89280f}a{color:#095973}details{margin:1em 0}summary{cursor:pointer}nav{margin-top:2em;border-top:1px solid #b4c1bf;padding-top:1em}@media(max-width:700px){section{grid-template-columns:minmax(0,1fr)}}
+</style>
+<small>MORGAN LINTON · WHITE CIRCLE HALO · PRIVATE DEMO</small>
+<h1>After the tests pass</h1>
+<p>Can a coding agent find and fix its own mistake before it says “done”? These two examples come from real Glimmer runs. Change the input to test the files the agents left behind.</p>
+<div id="tabs"></div><p id="story"></p>
+<label>Run the final code on <select id="input"></select></label>
+<p id="want"></p><section id="runs" aria-live="polite"></section>
+<p>Each output was computed from the exported Python logic when this page was built. Open the source below each trace or run the files yourself. Both examples use training seed 41. The full replays cover all runs.</p>
+<nav><b>Explore every decision</b><p><a href="repairs.html">40 repair tasks</a> · <a href="installations.html">24 installation tasks</a> · <a href="feedback.html">32 runtime tasks</a> · <a href="FINDINGS.md">Methods and results</a></p></nav>
+<script>
+const panels=/*PANELS*/,q=id=>document.getElementById(id),make=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text});
+let current=0;
+const names={'ordinary-41':'Ordinary training','recovery-41':'Recovery training','feedback-41':'Runtime twins'};
+function draw(){
+ const p=panels[current],j=q('input').selectedIndex,v=p.runs[0].values[j];
+ q('want').textContent='The library should return “'+v.expected[0]+'”. The command should print “'+v.expected[1]+'”.';
+ q('runs').replaceChildren();
+ for(const r of p.runs){
+  const a=make('article',''),x=r.values[j],ok=x.actual.every((s,i)=>s===x.expected[i]),box=make('div','');
+  box.className=ok?'pass':'fail';box.append(make('b',ok?'Passes this input':'Fails this input'),make('p','Library → '+x.actual[0]),make('p','Command → '+x.actual[1]));
+  a.append(make('small',r.verified?'VERIFIED FINISH':'FAILED PRIVATE CHECKS'),make('h2',names[r.name]),box,make('h3','What the agent did'));
+  const ol=make('ol','');for(const [action,result] of r.history){const li=make('li','');li.append(make('code',action),make('span',result));ol.append(li)}a.append(ol);
+  const d=make('details','');d.append(make('summary','Read the final Python'));for(const [file,src] of Object.entries(r.files))d.append(make('b',file),make('pre',src));a.append(d);q('runs').append(a)
+ }
+}
+function choose(i){
+ current=i;[...q('tabs').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ q('story').textContent=i?'The library should remove one bug/ prefix. The command should remove up to two. An installed helper might remove the second prefix. Here it leaves the name alone. Look at what the agent did after trying bug/bug/patch.':'The library should remove one origin/ prefix. The command should remove up to two. Try origin/main first. Then choose origin/origin/main and compare the fourth action in each trace.';
+ q('input').replaceChildren(...panels[i].runs[0].values.map(x=>new Option(x.input,x.input)));if(i)q('input').selectedIndex=2;draw()
+}
+panels.forEach((p,i)=>{let b=make('button',(i+1)+' · '+p.title);b.onclick=()=>choose(i);q('tabs').append(b)});q('input').onchange=draw;choose(0)
+</script></html>
