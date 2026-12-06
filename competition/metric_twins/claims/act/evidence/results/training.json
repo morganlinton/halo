@@ -1,0 +1,14 @@
+{
+  "direct": {
+    "rows": 360,
+    "tokens": 152294,
+    "longest": 504,
+    "sha256": "ded1afb8b5564e75feb0d48118346c4c5925ad7b7f463cc3d77314702762b029"
+  },
+  "compare": {
+    "rows": 360,
+    "tokens": 152294,
+    "longest": 504,
+    "sha256": "54f2b58f8309489f9f675055cbfc7151229037d4b5b3655ec563139bd839ba53"
+  }
+}
