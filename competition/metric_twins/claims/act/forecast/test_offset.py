@@ -20,3 +20,13 @@ def test_same_prompt_different_repairs():
             other.case.code[tool] = repair
             assert shortest((other.case.helper_expr(False), repair), t.expression()) is None
         assert e.case.solved() and other.case.solved()
+
+
+def test_copy_rule_succeeds_only_when_the_plan_is_a_patch():
+    from .copy_control import copy_patch  # noqa: PLC0415
+
+    states = sessions(True)
+    plan = "PLAN x.replace('!', '!!')"
+    assert copy_patch(states["plain/00-00"], plan)
+    assert not copy_patch(states["tripled/00-00"], plan)
+    assert not states["tripled/00-00"].done

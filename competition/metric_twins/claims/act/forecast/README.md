@@ -115,3 +115,9 @@ Supply a directory containing the four original seed-137 adapter folders with we
 python -m "$m.offset_run" /tmp/new-offset /tmp/weights --rehearse
 python -m "$m.offset_score" --root /tmp/new-offset --record
 ```
+
+## Could a fixed rule copy the plan?
+
+After the program replications, we replayed the first generated plan and replaced every later decision with a fixed rule. Probe once, copy the expression into each mismatching wrapper, probe again and stop only after agreement and a passing check. Use visible observations only. If the tool refuses the edit or the result still disagrees, the policy can abstain. A second version drops literal replacements that substitute a string for itself. We added this simplification after inspecting the three abstentions. Both versions are retrospective diagnostics. Neither policy sees a private reference while acting.
+
+The exact checker also handles chains of the supported literal operations in proposed plans. We check the final wrappers separately. A perfect plan tells us what the ticket requires. It does not tell us what the dependency has already done.

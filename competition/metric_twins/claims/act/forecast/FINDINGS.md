@@ -45,6 +45,16 @@ Across 192 checked comparison stops on the simple scope quiz, the public input e
 
 The [protocol](README.md) records the pinned Glimmer revision, Halo recipe, commands and decision rule. We specified the follow-up at e89dfc0d before reading primary predictions. The disagreement check followed the primary results and preceded scoring the direct controls. Nebius supplied seven reused GLM practice requests and eight new DeepSeek scope pairs. Local code supplied the teachers and grading rules. The original Glimmer row used the matched prompt. The exploratory program interface needs its own base comparison. The contest reviewer remains unchanged.
 
+## How much did the later decisions contribute?
+
+We replaced all decisions after the program prediction with a fixed rule that copies the plan into every mismatching wrapper. Across the 720 visible attempts, every initial plan was equivalent to the requested behavior. Literal copying verified 717 and abstained on three. In those three the plan included a redundant replacement that exceeded the one-method edit limit. Dropping identity replacements brought the fixed rule to 720. We devised that simplification after inspecting the failures.
+
+This narrows the claim. Glimmer learned to turn these requests into executable behavior. The original tasks provide little evidence that a learned repair policy adds value once the correct plan is available.
+
 ## Changed dependencies
 
 We designed this separate single-seed stress test after the program replications. A broken helper can triple a character before the edited wrapper sees it. Applying the predicted transformation verbatim then gives the wrong answer. The eight already working cases repeat in each condition. The main comparison uses the 24 cases that need repairs.
+
+## Verification
+
+At the [recorded revision](verification.json), a clean private clone replayed 3,536 episodes and reproduced the walkthrough byte for byte. All 266 project tests and 11 subtests passed locally and in the pinned Halo image. The upstream conventions suite reported 24 failures and 19 errors. The same test names failed or errored on the manifest base. The copy control and changed-dependency stress test came later. See [every checkpoint](RUNS.md) and the [reproduction commands](README.md).

@@ -14,14 +14,9 @@ def operation(expr):
     node = ast.parse(expr, mode="eval").body
     if isinstance(node, ast.Name) and node.id == "x":
         return ()
-    if not (
-        isinstance(node, ast.Call)
-        and isinstance(node.func, ast.Attribute)
-        and isinstance(node.func.value, ast.Name)
-        and node.func.value.id == "x"
-        and not node.keywords
-    ):
+    if not (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute) and not node.keywords):
         raise Unsupported(expr)
+    prior = operation(ast.unparse(node.func.value))
     method = node.func.attr
     arity = {"removeprefix": 1, "removesuffix": 1, "replace": 2}.get(method)
     if arity != len(node.args) or not all(isinstance(a, ast.Constant) and isinstance(a.value, str) for a in node.args):
@@ -30,8 +25,8 @@ def operation(expr):
     if not old:
         if method == "replace":
             raise Unsupported("Empty replacement pattern")
-        return ()
-    return ((method, old, node.args[1].value if arity == 2 else ""),)
+        return prior
+    return prior + ((method, old, node.args[1].value if arity == 2 else ""),)
 
 
 def advance(op, pending, char):

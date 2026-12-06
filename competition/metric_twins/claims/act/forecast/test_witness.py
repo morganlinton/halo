@@ -80,3 +80,32 @@ def test_second_pass_can_remove_a_newly_formed_marker():
     w = shortest((op, op), op)
     assert len(w) == 8 and run((op,), w) == "LOG/" and run((op, op), w) == ""
     assert run((op,), "LLOG/OG/") == "LOG/"
+
+
+def test_chained_plan_and_identity_removal():
+    from .copy_control import simplify  # noqa: PLC0415
+
+    expr = "x.replace('<p>', '[q]').replace('[q]', '[q]')"
+    simple = "x.replace('<p>', '[q]')"
+    assert shortest((expr,), simple) is None
+    assert simplify(expr) == simple
+
+
+def test_overlapping_literals_and_unicode_against_python():
+    from .witness import feed, operation  # noqa: PLC0415
+
+    chains = [
+        ("x.removesuffix('aba')", "x.replace('aa','ba')"),
+        ("x.replace('aba','')", "x.removeprefix('ab')"),
+        ("x.removeprefix('aba')", "x.removesuffix('bab')"),
+        ("x.replace('aa','aba')", "x.replace('bab','a')"),
+        ("x.removesuffix('aa')", "x.removesuffix('aa')"),
+    ]
+    for chain in chains:
+        ops = tuple(op for expr in chain for op in operation(expr))
+        for n in range(8):
+            for letters in product("abΩ", repeat=n):
+                x = "".join(letters)
+                state, out = feed(ops, ("",) * len(ops), x)
+                actual = out + feed(ops, state, "", True)[1]
+                assert actual == run(chain, x)

@@ -14,3 +14,4 @@ python -m "$m.certify" --root "$out/results" --record
 python -m "$m.disagreement" --root "$out/results" --record
 python -m "$m.offset_run" "$out/offset_results" "$out" --fresh --rehearse
 python -m "$m.offset_score" --root "$out/offset_results" --record
+python -m "$m.copy_control" --root "$out" --record
