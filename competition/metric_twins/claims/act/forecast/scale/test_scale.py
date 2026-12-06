@@ -3,7 +3,7 @@ from unittest.mock import patch
 
 import pytest
 
-from . import run, teacher, world
+from . import review, run, teacher, world
 from .report import contrast
 
 
@@ -52,3 +52,16 @@ def test_paired_decision_requires_safety_and_matched_tickets():
     del better[503]["a"]
     with pytest.raises(ValueError, match="ticket"):
         contrast(control, better, families)
+
+
+def test_external_review_counts_abstentions_and_false_alarms():
+    e = next(iter(world.sessions("dev").values()))
+    plan = world.expression(e.ticket.ops)
+    list(teacher.demonstration(e, "compare"))
+    clean = world.Episode(e.ticket, e.working)
+    correct = [plan, *e.code, True]
+    assert review.assess(clean, correct, plan)["reviewer_passed_correct"] == 1
+    assert review.assess(clean, correct, "x")["reviewer_flagged_correct"] == 1
+    assert review.assess(clean, [plan, "x", "x", True], plan)["reviewer_caught_wrong"] == 1
+    assert review.assess(clean, correct, None)["missing_reviewer"] == 1
+    assert review.parse(["x", "x", "open('file')", True]) is None

@@ -80,6 +80,10 @@ def lessons(arm):
 
 
 def prepare(root):
+    return balance(root, ARMS, lessons)
+
+
+def balance(root, arms, make_rows):
     from transformers import AutoTokenizer  # noqa: PLC0415
 
     from .....muse.predict import MODEL, REVISION, TEMPLATE  # noqa: PLC0415
@@ -88,8 +92,8 @@ def prepare(root):
     tok = AutoTokenizer.from_pretrained(MODEL, revision=REVISION)
     tok.chat_template = TEMPLATE.read_text()
     data = {}
-    for arm in ARMS:
-        rows = lessons(arm)
+    for arm in arms:
+        rows = make_rows(arm)
         texts = [tok.apply_chat_template(r["messages"], tokenize=False) for r in rows]
         marker = "<|start|>assistant to=user<|message|>"
         if any(
