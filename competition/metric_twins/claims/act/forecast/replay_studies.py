@@ -18,6 +18,7 @@ from .scale import (
     fresh,
     fresh_control,
     retry_review,
+    thresholds,
     transfer_check,
 )
 from .scale import report as scale
@@ -66,6 +67,7 @@ def studies():
     check(ROOT / "scale/independent_results/summary.json", external_retry.summarize())
     check(ROOT / "scale/independent_results/extended.json", external_retry.summarize(extended=True))
     check(ROOT / "scale/independent_results/fallback.json", fallback.summarize())
+    check(root / "thresholds.json", thresholds.summarize())
     check(root / "finish-audit.json", finish_audit.summarize())
     prospective = ROOT / "scale/fresh_results"
     check(prospective / "control.json", fresh_control.summarize(prospective))

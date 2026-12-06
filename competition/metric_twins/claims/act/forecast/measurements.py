@@ -32,6 +32,9 @@ def retry_points(label, policies):
 
 
 def points():
+    for seed, rows in read("scale/results/thresholds.json").items():
+        for votes in ("1", "2"):
+            yield from compare(f"review threshold seed {seed} minimum {votes} vs guided retry", rows["0"], rows[votes])
     for seed, audit in read("scale/results/finish-audit.json").items():
         yield from retry_points(f"finish audit seed {seed}", audit["policies"])
     history = read("scale/results/plan1-503/trainer_state.json")["log_history"]
@@ -182,10 +185,7 @@ def points():
                         )
 
 
-if __name__ == "__main__":
-    import yaml
-
-    manifest = yaml.safe_load((ROOT.parents[3] / "submission.yaml").read_text())
+def verify(manifest):
     headline = manifest["result"]
     runs = read("scale/results/final.json")["runs"]
     selected = "plan1-" + str(headline["seed"])
@@ -205,3 +205,10 @@ if __name__ == "__main__":
     if recorded != list(points()):
         raise ValueError("Repair study points disagree with saved runs")
     sys.stdout.write(f"Verified headline, {len(repeats)} paired rehearsals and {len(recorded)} repair study points.\n")
+    return len(recorded)
+
+
+if __name__ == "__main__":
+    import yaml
+
+    verify(yaml.safe_load((ROOT.parents[3] / "submission.yaml").read_text()))

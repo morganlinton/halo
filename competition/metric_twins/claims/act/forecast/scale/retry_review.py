@@ -42,7 +42,7 @@ def scripted(original, prediction):
     return grade(candidate)
 
 
-def evaluate(path, split, predictions, voters):
+def evaluate(path, split, predictions, voters, *, minimum_votes=2):
     states = sessions(split)
     for line in gzip.decompress(path.read_bytes()).splitlines():
         row = json.loads(line)
@@ -50,10 +50,10 @@ def evaluate(path, split, predictions, voters):
         state.step(row["action"])
         if state.history[-1][1] != row["feedback"]:
             raise ValueError("Replay mismatch")
-    return decide(states, predictions, voters)
+    return decide(states, predictions, voters, minimum_votes=minimum_votes)
 
 
-def decide(states, predictions, voters):
+def decide(states, predictions, voters, *, minimum_votes=2):
     totals = defaultdict(Counter)
     pairs = defaultdict(Counter)
     for key, original in states.items():
@@ -73,7 +73,7 @@ def decide(states, predictions, voters):
             "writer": original if original.done else None,
             "review": original if accepted else None,
             "retry": revised,
-            "agreement": revised if votes >= 2 else None,
+            "agreement": revised if votes >= minimum_votes else None,
         }
         # Only grading sees the target. A timeout never receives another attempt.
         before = grade(original)

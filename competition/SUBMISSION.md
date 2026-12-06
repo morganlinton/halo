@@ -13,19 +13,22 @@ Two Python wrappers pass a weak test. Either can still be wrong. We used Halo Lo
 | 593 | 35 | 139 | 60 | 119 |
 | Total | 271 | 346 | 205 | 589 |
 
-Prediction gained 13.97 percentage points across 537 pair attempts but made 384 more wrong claims across 4,296 installations per arm. Our primary experiment added comparison labels and solved 144/537 after one pass. Two passes reversed that ranking as ordinary training deteriorated. Providers differed.
+Prediction gained 13.97 percentage points across 537 pair attempts but made 384 more wrong claims across 4,296 installations per arm. Our primary experiment added comparison labels and solved 144/537 after one pass. Two passes reversed that ranking as ordinary training deteriorated. The two-pass arms used different providers.
 
-**We kept development seed 503 at 40/179.** Original Glimmer timed out throughout. Guided original with scripted actions solved 134 pairs. ARC-Easy fell from 32/32 to 30/32. All 443 selected wrong finishes began with an incorrect prediction.
+**We kept development seed 503 at 40/179.** Original Glimmer timed out throughout. Guided original with scripted actions solved 134 pairs. ARC-Easy fell from 32/32 to 30/32. All 443 wrong finishes from the selected writer began with an incorrect prediction.
 
 | Retrospective policy, 1,432 installations | Verified | Wrong | Unresolved |
 | --- | ---: | ---: | ---: |
 | Selected writer | 686 | 443 | 303 |
 | Guided review and scripted retry | 1008 | 39 | 385 |
-| Also require two adapters to agree | 865 | 0 | 567 |
+| Require at least one of two other adapters to agree | 1004 | 1 | 427 |
+| Require both to agree | 865 | 0 | 567 |
 | DeepSeek review and retry | 984 | 0 | 448 |
 | DeepSeek and script alone | 1212 | 0 | 220 |
 
-On 16 fresh pairs, three-way agreement cut wrong finishes from 9 to 0 and cost 11 verified finishes (107 to 96) under scripted repair. The full fresh agent run timed out. Separately, Linkup informed 64 Python version pairs. The scripted teacher passed 512 cases. Glimmer has no score on them.
+DeepSeek and the script alone verified more finishes than the reviewed writer with the same zero wrong claims. The middle threshold was exploratory. Requiring both votes withheld one more wrong finish and 139 more correct ones.
+
+On 16 fresh pairs, three-way agreement cut wrong finishes from 9 to 0 and cost 11 verified finishes (107 to 96) under scripted repair. The full fresh agent run timed out after 54 of 128 episodes. We report no full score. Separately, Linkup informed 64 Python version pairs. The scripted teacher passed 512 cases. Glimmer has no score on them.
 
 Three H200 evaluations matched both saved action logs exactly. The partial refit diverged at step three for an unresolved reason. Full retraining remains unverified.
 

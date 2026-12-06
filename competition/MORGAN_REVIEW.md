@@ -1,14 +1,10 @@
-# Morgan’s private review checklist
+# Morgan’s release decisions
 
-The entry is Meta post-training on Muse Glimmer. The [one-page draft](SUBMISSION.md), [manifest](submission.yaml) and [results ledger](metric_twins/claims/act/forecast/DECEMBER.md) stay private pending review.
+Everything remains private. The [draft](SUBMISSION.md) and [results](metric_twins/claims/act/forecast/DECEMBER.md) are ready for review. These are the decisions and account actions that need you.
 
-- [ ] Approve the claim and development-selected checkpoint. The safety criterion failed. Independent review can withhold mistakes. The external predictor and script alone beat the reviewed writer in the larger replay.
-- [ ] Review the [judge rerun](metric_twins/claims/act/forecast/scale/RERUN.md). Decide whether to fund a full independent fit. Keep the drift and timeout disclosures even if later attempts succeed.
-- [ ] Confirm team membership, third-party attribution, agent disclosures and applicable partner materials. Confirm the exact deadline with the organizer. The competition site says December 13 and the older README says December 10.
-- [ ] After approval, prepare a direct public fork of whitecircle/halo and install the competition App on it. Name the final branch in SUBMISSION.md. Keep the private repository private.
-- [ ] Publish the selected adapter, its digest and the full training and evaluation datasets on Hugging Face. Check anonymous downloads, competition attribution and licenses. Fill finetune.checkpoint, dataset and eval_data. Test the documented commands against those downloads.
-- [ ] Publish the writeup on a Hugging Face Space or Lovable. Include the team lead, methods, limitations, versions, reproduction steps and platform usage. Fill writeup and applicable partner demo or video links. Post the writeup on X and fill finetune.post.
-- [ ] Attach sanitized trajectories if required. Check secrets, repository size, schema, links and matching numbers again. Review section 7 together and explicitly authorize the final handoff.
-- [ ] Only then set `final_review: true` on the chosen submission. Push matching final code to the private copy and the named public branch before cutoff. Verify both commit IDs and public access.
+- [ ] **Approve the scientific claim and checkpoint.** Keep development seed 503 and disclose the failed safety criterion, the stronger external control and the incomplete fresh rollout. Decide whether to accept the [unverified full refit](metric_twins/claims/act/forecast/scale/RERUN.md) or require another funded run.
+- [ ] **Confirm attribution and access.** Confirm team membership, reused work, agent disclosures and permission to release the listed materials. Confirm the organizer’s exact cutoff given the conflicting dates. Approve any required account permissions, including the competition App on the public fork.
+- [ ] **Approve public release.** Choose the public fork branch and Hugging Face destinations. Authorize publication of the code, selected adapter, training and evaluation datasets, writeup, applicable partner materials and X post. Review any required sanitized trajectories before release.
+- [ ] **Authorize final submission separately.** After reviewing section 7 and the filled links, explicitly approve setting `final_review: true` and pushing the final matching commits.
 
-No public action has been taken in this review. The switch remains off.
+After authorization, the release work includes preparing a direct public fork of White Circle’s Halo, checking App access, publishing and testing anonymous downloads, filling all public links and the branch name, checking the manifest and secrets again, and verifying both remote commit IDs before cutoff. The working repository stays private.

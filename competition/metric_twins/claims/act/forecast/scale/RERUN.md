@@ -49,11 +49,11 @@ bash "$d/compare.sh" /tmp/refit-eval /tmp/repair-fit/plan-503
 
 For upstream db5cca3f2, export the entry tools first as described in the recipe notes. Point PYTHONPATH and METRIC_TWINS_ROOT at that export and run from upstream so its Halo trainer and templates are used. Use the exported path for the comparison script. Training preparation, launch configuration and saved CPU replay passed there. Full upstream GPU execution remains unverified.
 
-For an offline audit from the entry checkout, use the commands below. These read saved actions and require no adapter or network. The full replay includes the exploratory controls. The measurement check compares the repair-study portion of the manifest with the saved summaries.
+For an offline audit from the entry checkout, use the commands below. These read saved actions and require no adapter or network. The full replay includes the exploratory controls. The private audit checks all manifest points against archived study summaries, selected brief figures and the credit arithmetic. It needs the full entry checkout including the earlier studies. It does not contact billing services or repeat historical model inference.
 
 ```sh
 python -m competition.metric_twins.claims.act.forecast.replay_studies --all
-python -m competition.metric_twins.claims.act.forecast.measurements
+python -m competition.metric_twins.claims.act.forecast.private_audit
 ```
 
 ## Incomplete fresh evaluation

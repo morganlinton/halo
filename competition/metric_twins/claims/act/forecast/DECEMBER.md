@@ -103,7 +103,7 @@ All three [paired rehearsals](scale/repeats) reproduced both original action log
 
 ## Posted credit changes
 
-Balances checked December 6 around 09:47 Pacific after the last CPU check. The balances include account-wide activity and may lag. Charges can settle later. These are account-wide changes from the campaign opening balances.
+Balances checked December 6 around 09:47 Pacific after the last CPU check. These are account-wide changes from the campaign opening balances. Charges can settle later. The subsequent offline audit incurred no provider charges. The shorter manifest platform summary points here and to the [earlier platform record](../../../effort/PLATFORMS.md). The previous full platform note remains in the manifest at commit 9daefe99.
 
 | Provider | Opening USD | Posted balance USD | Decrease USD |
 | --- | ---: | ---: | ---: |
@@ -218,3 +218,34 @@ Together the rules withheld 332 wrong and 176 correct finishes. Whole pairs stay
 The [last pinned image run](final_cpu_audit.json) checked 636baed8. Ruff, 317 project tests, 11 subtests, full offline replay and the 3,911 repair-study measurements passed. The earlier upstream convention failures remain disclosed above. Python hash seeds 17 and 71 produced identical training files. Their digest matched the original fit. This comparison tests preparation only. It cannot establish identical GPU updates.
 
 Locally the packaged adapter matched the recorded digest and configuration. All 728 bfloat16 tensors contained finite values. The 364 LoRA matrix pairs had matching rank 64, totaling 383,385,600 stored values. All 14 package checksums passed. See the [judge commands and drift analysis](scale/RERUN.md) and [private checklist](../../../../MORGAN_REVIEW.md).
+
+### How many other predictions should have to agree?
+
+We added the middle threshold after examining the earlier results. This retrospective comparison keeps the writer, guided original reviewer, challenge input rule and single scripted retry fixed. The two possible voters are the other prediction seeds. A vote requires equivalent functions. Zero means no additional vote is required. One means either voter can agree. Two requires both. Timeouts and withheld claims stay in the denominator.
+
+| Writer seed | Minimum votes | Verified | Wrong | Unresolved | Whole pairs |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 503 | 0 | 1008 | 39 | 385 | 47 |
+| 503 | 1 | 1004 | 1 | 427 | 47 |
+| 503 | 2 | 865 | 0 | 567 | 38 |
+| 547 | 0 | 1234 | 42 | 156 | 131 |
+| 547 | 1 | 1133 | 0 | 299 | 115 |
+| 547 | 2 | 457 | 0 | 975 | 30 |
+| 593 | 0 | 1200 | 43 | 189 | 115 |
+| 593 | 1 | 1187 | 1 | 244 | 114 |
+| 593 | 2 | 507 | 0 | 925 | 33 |
+
+For the selected writer the first required vote withheld 38 wrong and four correct finishes. The second withheld one more wrong finish and 139 more correct ones. Across seeds the second vote withheld two wrong and 1,495 correct finishes. These filters change which claims receive approval. They make no further edits. The repeated installations share requests and the writers share voters. Zero observed mistakes gives no guarantee on new tasks. The selected adapter, original safety criterion and fresh diagnostic remain unchanged.
+
+[All threshold counts](scale/results/thresholds.json) include corrections and regressions. Run `python -m competition.metric_twins.claims.act.forecast.scale.thresholds` to recompute them. Both endpoints must match the earlier replay.
+
+
+### Offline reconciliation
+
+Run `python -m competition.metric_twins.claims.act.forecast.private_audit` from the full entry checkout. The audit compares all 11,723 manifest points with saved results. These comprise 3,848 earlier study points, 3,910 forecast points and 3,965 repair points. The repair count includes 54 additional threshold measurements. Earlier studies retain their own denominators, prompts and controls. The identifier comparisons without the study prefix refer to the earlier adapters. The three Linux SQLite points use their separate version-specific archive.
+
+The previous manifest mistakenly reported the Hugging Face opening balance as spending. Subtracting the $0.42 balance from $95.50 gives $95.08 spent. The provider table and total already used the correct amount. This audit used the recorded December 6 snapshot. It makes no claim about subsequent account activity.
+
+The [rerun guide](scale/RERUN.md) separates checking recorded numbers, replaying saved actions, generating new predictions from the selected weights and fitting new weights. Only the last step could establish whether independent training reproduces the score.
+
+Local verification passed Ruff, the full saved-action replay, 321 project tests and 11 subtests. The point audit also passed from a clean export of the staged competition files. These later checks ran locally. The pinned image results above cover the earlier revision.
