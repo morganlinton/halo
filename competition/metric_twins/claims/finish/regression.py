@@ -49,10 +49,10 @@ def prepare(root, cache=None):
     )
 
 
-def report(root):
+def report(root, models=MODELS):
     answers = json.loads((root / "key.json").read_text())["answers"]
     out = {}
-    for name in MODELS:
+    for name in models:
         rows = read(root / (name + ".jsonl"))
         if len(rows) != len(answers) or {r["id"] for r in rows} != {"direct/" + k for k in answers}:
             raise ValueError("Incomplete regression predictions")
