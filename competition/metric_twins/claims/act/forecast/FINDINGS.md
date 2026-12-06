@@ -1,5 +1,9 @@
 # Predict the behavior, then test the repair
 
+**Glimmer could predict the right answer and still declare the wrong repair finished.** On 24 harder installations it predicted the required behavior 21 times and finished zero repairs. A scripted check caught all 17 false stops in hindsight. The strongest scripted repair also worked with original Glimmer after a syntax adjustment. This study does not establish a general repair advantage from post-training.
+
+Run the [two-minute example](demo.py) on CPU with `python -m competition.metric_twins.claims.act.forecast.demo`. The first transcript is recorded. The second uses a scripted repair.
+
 Glimmer struggled when we asked it to write the expected output character by character. We changed the first action. Glimmer could write a short Python transformation, let a restricted interpreter calculate its prediction, then run both tools. It still had to choose the edits, check them and decide when to stop. No answer key or stop veto was available.
 
 On the original five visible conditions, this method verified 720 of 720 attempts across three seeds. Each included a correct first prediction, an observed match on the final code and an explicit all-clear check before stopping. The same 240 installations recur across seeds, and several conditions share requests. The result measures a small string-editing language. In these conditions a correct prediction program is often directly reusable as the patch. See the separate changed-dependency test below before interpreting the headline.
@@ -42,8 +46,9 @@ Across 192 checked comparison stops on the simple scope quiz, the public input e
 | forecast01 | b69cfc82 | Six comparison and text prediction fits, original Glimmer and four conditions |
 | scope01 | 948d53c5 | Three direct fits, scope evaluation, executable pilot |
 | repeat01 | 9b493ab2 | Two executable replications and scope evaluation for all three program seeds |
+| offset01 | 101b04ea | Changed helpers, original Glimmer with program prompt, and seed 137 reload. Both full adapter transcripts matched byte for byte. |
 
-The [protocol](README.md) records the pinned Glimmer revision, Halo recipe, commands and decision rule. We specified the follow-up at e89dfc0d before reading primary predictions. The disagreement check followed the primary results and preceded scoring the direct controls. Nebius supplied seven reused GLM practice requests and eight new DeepSeek scope pairs. Local code supplied the teachers and grading rules. The original Glimmer row used the matched prompt. The exploratory program interface needs its own base comparison. The contest reviewer remains unchanged.
+The [protocol](README.md) records the pinned Glimmer revision, Halo recipe, commands and decision rule. We specified the follow-up at e89dfc0d before reading primary predictions. The disagreement check followed the primary results and preceded scoring the direct controls. Nebius supplied seven reused GLM practice requests and eight new DeepSeek scope pairs. Local code supplied the teachers and grading rules. The original Glimmer row used the matched prompt. The reload study gives original Glimmer the same program interface. The contest reviewer remains unchanged.
 
 ## How much did the later decisions contribute?
 
@@ -54,6 +59,33 @@ This narrows the claim. Glimmer learned to turn these requests into executable b
 ## Changed dependencies
 
 We designed this separate single-seed stress test after the program replications. A broken helper can triple a character before the edited wrapper sees it. Applying the predicted transformation verbatim then gives the wrong answer. The eight already working cases repeat in each condition. The main comparison uses the 24 cases that need repairs.
+
+### What went wrong
+
+The request was to double each exclamation mark. Glimmer predicted two marks. It observed three, doubled them to six, observed six, marked both tools correct and stopped. The built-in tests contain no exclamation marks. Replacing groups of three with two fixes the actual behavior. The [recorded actions](offset_results/program-137.jsonl) include all successes and failures.
+
+On the 24 changed installations requiring edits, direct and text prediction each verified four, comparison and program verified none. Program made 17 false stops and timed out seven times. Its 21 correct plans cover seven distinct requirements. On the eighth it changed only a colon after a Z. The [full table](RUNS.md) includes the eight working controls and the ordinary versions.
+
+### Could an extra check prevent the false stops?
+
+We designed the following checks **after** reading failures. Each uses observable evidence. The independent grader then scores its decisions. Withholding a stop earns no repair credit.
+
+| Stop policy | False stops retained /20 | Verified finishes retained /37 |
+|---|---:|---:|
+| Original decisions | 20 | 37 |
+| Require agreement with the prediction on the final probe | 2 | 35 |
+| Also try nearby inputs | 1 | 35 |
+| Also check the prediction character by character | 0 | 35 |
+
+These are the 64 ordinary and tripling attempts together, including the repeated working controls. The [extra probes](results/challenge.json) duplicate characters, vary boundaries and try individual characters. Adjacent hashes exposed one partial repair. The remaining mistake reproduced the same wrong assumption in the prediction and patch. These requests apply independently to every character, so the full prediction must equal the concatenated single-character predictions. The colon prediction violated that condition. This last check does not apply to arbitrary requests. Even here a consistently wrong prediction can pass. Two [negative controls](test_adapt.py) demonstrate a shared misunderstanding and an untested three-character trigger. The extra probes retained all 720 earlier visible finishes.
+
+### Does training explain the gain?
+
+A [scripted repair](adapt.py) starts with the generated plan, infers how many copies each helper emitted from public observations, patches mismatches, probes again and can abstain. On the 24 tripling repairs it verified 21 using trained plans, abstaining on three. This assumes a narrow family of possible helper behaviors.
+
+Original Glimmer exhausted the action budget on every dependency test under strict parsing. Its first proposals often included a return keyword and a second action. Removing these yielded 21 correct plans on the same 24 cases. Translating a function-style replace call into method syntax yielded 24. The same script then verified all 24. We chose these syntax conversions after reading the outputs and applied them to both arms. This [sensitivity check](results/format-audit.json) changes the parser and replaces later model decisions. It leaves the original scores intact. It shows why format compliance alone is a poor measure of reasoning.
+
+The [next matched curriculum](README.md#next-experiment-prepared-no-model-scores) teaches different edits for identical requirements and has a separate transfer quiz. Only the scripted teacher has attempted it.
 
 ## Verification
 

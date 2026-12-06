@@ -3,6 +3,7 @@
 import argparse
 import json
 import sys
+from pathlib import Path
 
 from . import executable, repeat
 from .audit import read, replay
@@ -15,7 +16,7 @@ from .tasks import ROOT
 def verify(root):
     summary = {}
     for suite, factory in (("first", executable.sessions), ("scope", repeat.scope_sessions)):
-        old = ROOT / ("pilot/program-137.jsonl" if suite == "first" else "repeat/scope-program-137.jsonl")
+        old = root.parents[1] / ("pilot/program-137.jsonl" if suite == "first" else "repeat/scope-program-137.jsonl")
         for arm in ("base", "adapter"):
             p = root / f"{suite}-{arm}.jsonl"
             if digest(p) != p.with_suffix(".complete").read_text().strip():
@@ -40,8 +41,9 @@ def verify(root):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true")
+    parser.add_argument("--root", type=Path, default=ROOT / "offset_results/rehearsal")
     args = parser.parse_args()
-    root = ROOT / "offset_results/rehearsal"
+    root = args.root
     result = verify(root)
     path = root / "summary.json"
     if args.record and not path.exists():

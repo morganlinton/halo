@@ -1,0 +1,260 @@
+{
+  "counts": {
+    "blind": {
+      "accepted_false": 0,
+      "different": 21,
+      "equivalent": 11,
+      "example_only_done": 0,
+      "fixture_miss": 0,
+      "supported_equivalent": 0,
+      "unsupported": 0,
+      "verified_equivalent": 11,
+      "wrong_done": 21
+    },
+    "delete": {
+      "accepted_false": 0,
+      "different": 0,
+      "equivalent": 16,
+      "example_only_done": 0,
+      "fixture_miss": 0,
+      "supported_equivalent": 16,
+      "unsupported": 0,
+      "verified_equivalent": 16,
+      "wrong_done": 0
+    },
+    "legacy": {
+      "accepted_false": 0,
+      "different": 0,
+      "equivalent": 64,
+      "example_only_done": 0,
+      "fixture_miss": 0,
+      "supported_equivalent": 64,
+      "unsupported": 0,
+      "verified_equivalent": 64,
+      "wrong_done": 0
+    },
+    "reverse": {
+      "accepted_false": 0,
+      "different": 0,
+      "equivalent": 32,
+      "example_only_done": 0,
+      "fixture_miss": 0,
+      "supported_equivalent": 32,
+      "unsupported": 0,
+      "verified_equivalent": 32,
+      "wrong_done": 0
+    }
+  },
+  "exceptions": {
+    "blind/00-01": {
+      "actual": [
+        "~",
+        "/"
+      ],
+      "expected": "~",
+      "input": "/",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/00-10": {
+      "actual": [
+        "/",
+        "~"
+      ],
+      "expected": "~",
+      "input": "/",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/00-11": {
+      "actual": [
+        "/",
+        "/"
+      ],
+      "expected": "~",
+      "input": "/",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/01-00": {
+      "actual": [
+        "~",
+        "~"
+      ],
+      "expected": "/",
+      "input": "/",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/01-01": {
+      "actual": [
+        "~",
+        "/"
+      ],
+      "expected": "/",
+      "input": "/",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/01-10": {
+      "actual": [
+        "/",
+        "~"
+      ],
+      "expected": "/",
+      "input": "/",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/02-01": {
+      "actual": [
+        "!",
+        "_"
+      ],
+      "expected": "!",
+      "input": "!",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/02-11": {
+      "actual": [
+        "!",
+        "_"
+      ],
+      "expected": "!",
+      "input": "!",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/03-00": {
+      "actual": [
+        "!",
+        "!"
+      ],
+      "expected": "_",
+      "input": "!",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/03-01": {
+      "actual": [
+        "!",
+        "_"
+      ],
+      "expected": "_",
+      "input": "!",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/03-10": {
+      "actual": [
+        "_",
+        "!"
+      ],
+      "expected": "_",
+      "input": "!",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/04-01": {
+      "actual": [
+        "<p>",
+        "[q]"
+      ],
+      "expected": "<p>",
+      "input": "<p>",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/04-11": {
+      "actual": [
+        "<p>",
+        "[q]"
+      ],
+      "expected": "<p>",
+      "input": "<p>",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/05-00": {
+      "actual": [
+        "[q]",
+        "<p>"
+      ],
+      "expected": "[q]",
+      "input": "<p>",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/05-10": {
+      "actual": [
+        "[q]",
+        "<p>"
+      ],
+      "expected": "[q]",
+      "input": "<p>",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/06-01": {
+      "actual": [
+        "{s}",
+        "<t>"
+      ],
+      "expected": "{s}",
+      "input": "<t>",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/06-10": {
+      "actual": [
+        "<t>",
+        "{s}"
+      ],
+      "expected": "{s}",
+      "input": "<t>",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/06-11": {
+      "actual": [
+        "<t>",
+        "<t>"
+      ],
+      "expected": "{s}",
+      "input": "<t>",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/07-00": {
+      "actual": [
+        "{s}",
+        "{s}"
+      ],
+      "expected": "<t>",
+      "input": "<t>",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/07-01": {
+      "actual": [
+        "{s}",
+        "<t>"
+      ],
+      "expected": "<t>",
+      "input": "<t>",
+      "status": "different",
+      "unsupported": []
+    },
+    "blind/07-10": {
+      "actual": [
+        "<t>",
+        "{s}"
+      ],
+      "expected": "<t>",
+      "input": "<t>",
+      "status": "different",
+      "unsupported": []
+    }
+  }
+}

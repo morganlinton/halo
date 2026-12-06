@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from ..evidence.world import parse
-from . import offset
+from . import demo, offset
 from .audit import final_evidence, read, replay
 from .certify import factory, folders
 from .tasks import ROOT
@@ -59,6 +59,8 @@ def payload(root):
                     item["verdict"] = "Passed fixtures, disproved by a counterexample"
                 panel["runs"].setdefault(name, {})[k] = item
                 panel["scores"][name] = {**report["totals"][suite], **proof["counts"][suite]}
+    if "tripled" in data:
+        data["tripled"]["scripted"] = demo.example()[1].history
     return data
 
 

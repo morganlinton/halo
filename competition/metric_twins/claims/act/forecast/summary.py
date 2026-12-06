@@ -1,7 +1,9 @@
 """Generate per-checkpoint results from replayed traces, retaining both scoring rules."""
 
+import argparse
 import json
 import sys
+from pathlib import Path
 
 from .audit import read
 from .certify import folders
@@ -35,4 +37,6 @@ def results(root):
 
 
 if __name__ == "__main__":
-    sys.stdout.write(json.dumps(results(ROOT / "results"), sort_keys=True, indent=2) + "\n")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=ROOT / "results")
+    sys.stdout.write(json.dumps(results(parser.parse_args().root), sort_keys=True, indent=2) + "\n")

@@ -2,7 +2,7 @@
 
 ## Predict before probing
 
-The [run log](../claims/act/forecast/FINDINGS.md) covers twelve Halo LoRA fits across three private Modal H200 jobs. The first trained six comparison and prediction adapters. The second added three direct controls and one program pilot. The third repeated the program fit twice. A CPU job checks replay in the pinned Halo image. Nebius DeepSeek V4.1 Flash 1017 fast generated eight scope pairs in one Playground call capped at 8,192 output tokens. Seven practice requirements reuse earlier GLM wording. Local code generated labels and grading inputs. These adapters remain separate from the selected reviewer.
+The [run log](../claims/act/forecast/FINDINGS.md) covers twelve Halo LoRA fits across three private Modal H200 jobs. The first trained six comparison and prediction adapters. The second added three direct controls and one program pilot. The third repeated the program fit twice. A fourth H200 job evaluated five configurations on changed helpers and repeated the two suites with the program adapter disabled and enabled. CPU verification checks replay in the pinned Halo image. Nebius DeepSeek V4.1 Flash 1017 fast generated eight scope pairs in one Playground call capped at 8,192 output tokens. Seven practice requirements reuse earlier GLM wording. Local code generated labels and grading inputs. These adapters remain separate from the selected reviewer.
 
 ## Acting on tool output
 

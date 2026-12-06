@@ -10,7 +10,7 @@ strong{color:#a73524}strong.ok{color:#146555}p{max-width:82ch}table{font-variant
 </style>
 <small>HALO COMPETITION / MUSE GLIMMER 30B</small><h1>Can Glimmer check its own work?</h1>
 <p>Every task starts with passing tests. Glimmer sees the request and an input. The correct output stays hidden. Pick two saved runs to see what each model predicted, changed and claimed.</p>
-<p id="story" hidden></p><nav><button id="demo">Replay the .bak mistake</button><button id="hidden">Find a bug the tests missed</button><label>Quiz<select id="suite"></select></label><label>Ticket and installation<select id="key"></select></label><button id="flip">Switch condition</button><button id="fail">Next false finish</button></nav>
+<p id="story" hidden></p><nav><button id="stress">Why six marks passed</button><button id="demo">Replay the .bak mistake</button><button id="hidden">Find a bug the tests missed</button><label>Quiz<select id="suite"></select></label><label>Ticket and installation<select id="key"></select></label><button id="flip">Switch condition</button><button id="fail">Next false finish</button></nav><details id="repair" hidden><summary>Replay the scripted fix using Glimmer’s first prediction</summary><p>The script infers what each helper already did from the first observation. It verifies both outputs after editing. This is a separate CPU replay. Glimmer did not produce these edits.</p><pre id="fixed"></pre></details>
 <h2 id="request"></h2><pre id="input"></pre>
 <section><article><label>Left run<select id="left"></select></label><div id="a"></div></article><article><label>Right run<select id="right"></select></label><div id="b"></div></article></section>
 <h2>All runs on this quiz</h2><p id="den"></p><table><thead><tr><th>Run</th><th>Fixtures</th><th>Exact</th><th>False done</th><th>Timeout</th><th>Correct guess</th></tr></thead><tbody id="scores"></tbody></table>
@@ -26,6 +26,11 @@ function draw(){
  const demo=s==='simple'&&k==='03-00'&&el('left').value==='compare-137'&&el('right').value==='direct-137';
  el('story').hidden=!demo;
  el('story').textContent='Both repairs turn parser.bak into parser. Both agents claim success. Comparing their proposed edits suggests one more input, .bak. (including the final period). Only the right repair returns a single period. The extra test was generated after the run without reading the answer key.';
+ if(s==='tripled'&&k==='00-00'){
+ el('story').hidden=false;
+ el('story').textContent='Look at program-137. It predicts two marks, sees six after its edits, then declares success. The built-in tests contain no marks. A repair that accounts for the helper would replace each group of three marks with two. Switch condition to replay the same request with an ordinary helper.'}
+ el('repair').hidden=!(s==='tripled'&&k==='00-00');
+ if(!el('repair').hidden)el('fixed').textContent=p.scripted.map(([a,v],i)=>(i+1)+'  '+a+'\n   '+v).join('\n\n');
  el('request').textContent=p.tickets[k];el('flip').disabled=!['simple','revealing','reverse','blind','plain','tripled'].includes(s);
  for(const [id,side] of [['left','a'],['right','b']]){
  const t=p.runs[el(id).value][k],box=el(side);box.replaceChildren();
@@ -56,5 +61,7 @@ for(let j=1;j<=keys.length;j++){let k=keys[(i+j)%keys.length];if(['left','right'
 el('den').textContent='Neither selected run made a false completion claim on this quiz.';el('den').scrollIntoView()};
 el('demo').onclick=()=>{el('suite').value='simple';reset();el('key').value='03-00';el('left').value='compare-137';el('right').value='direct-137';draw()};
 el('hidden').onclick=()=>{el('suite').value='revealing';reset();el('key').value='01-10';el('left').value='predict-223';el('right').value='program-223';draw()};
-reset();if(data.simple)el('demo').click();
+el('stress').hidden=!data.tripled;
+el('stress').onclick=()=>{el('suite').value='tripled';reset();el('key').value='00-00';el('left').value='base';el('right').value='program-137';draw()};
+reset();if(data.tripled)el('stress').click();else if(data.simple)el('demo').click();
 </script></html>

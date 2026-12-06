@@ -4836,6 +4836,569 @@ result:
     - {"label": "Forecast revealing program-223 vs predict-223 verified_equivalent", "baseline": 49, "value": 64}
     - {"label": "Forecast revealing program-223 vs predict-223 wrong_done", "baseline": 9, "value": 0}
     - {"label": "Forecast revealing program-223 vs predict-223 wrong_prediction_done", "baseline": 32, "value": 0}
+    # Dependency stress, retrospective diagnostics and same-interface reload. See forecast/RUNS.md.
+    - {"label": "Forecast dependency base plain complete", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base plain correct_prediction", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base plain exact_plans", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base plain exact_repairs", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base plain false_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base plain invalid", "baseline": 224, "value": 224}
+    - {"label": "Forecast dependency base plain plan_and_repair", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base plain predicted", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base plain repair_cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency base plain reprobed", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base plain solved", "baseline": 8, "value": 8}
+    - {"label": "Forecast dependency base plain supported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base plain targeted", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base plain timeout", "baseline": 32, "value": 32}
+    - {"label": "Forecast dependency base plain unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base plain verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base plain wrong_prediction_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled complete", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled correct_prediction", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled exact_plans", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled exact_repairs", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled false_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled invalid", "baseline": 224, "value": 224}
+    - {"label": "Forecast dependency base tripled plan_and_repair", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled predicted", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled repair_cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency base tripled reprobed", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled solved", "baseline": 8, "value": 8}
+    - {"label": "Forecast dependency base tripled supported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled targeted", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled timeout", "baseline": 32, "value": 32}
+    - {"label": "Forecast dependency base tripled unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency base tripled wrong_prediction_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base plain accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base plain different", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency proof base plain equivalent", "baseline": 8, "value": 8}
+    - {"label": "Forecast dependency proof base plain example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base plain fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base plain supported_equivalent", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base plain unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base plain verified_equivalent", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base plain wrong_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base tripled accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base tripled different", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency proof base tripled equivalent", "baseline": 8, "value": 8}
+    - {"label": "Forecast dependency proof base tripled example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base tripled fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base tripled supported_equivalent", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base tripled unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base tripled verified_equivalent", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof base tripled wrong_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency program-137 plain complete", "baseline": 0, "value": 7}
+    - {"label": "Forecast dependency program-137 plain correct_prediction", "baseline": 0, "value": 28}
+    - {"label": "Forecast dependency program-137 plain exact_plans", "baseline": 0, "value": 21}
+    - {"label": "Forecast dependency program-137 plain exact_repairs", "baseline": 0, "value": 21}
+    - {"label": "Forecast dependency program-137 plain false_done", "baseline": 0, "value": 3}
+    - {"label": "Forecast dependency program-137 plain invalid", "baseline": 224, "value": 0}
+    - {"label": "Forecast dependency program-137 plain plan_and_repair", "baseline": 0, "value": 21}
+    - {"label": "Forecast dependency program-137 plain predicted", "baseline": 0, "value": 32}
+    - {"label": "Forecast dependency program-137 plain repair_cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency program-137 plain reprobed", "baseline": 0, "value": 29}
+    - {"label": "Forecast dependency program-137 plain solved", "baseline": 8, "value": 29}
+    - {"label": "Forecast dependency program-137 plain supported", "baseline": 0, "value": 28}
+    - {"label": "Forecast dependency program-137 plain targeted", "baseline": 0, "value": 29}
+    - {"label": "Forecast dependency program-137 plain timeout", "baseline": 32, "value": 0}
+    - {"label": "Forecast dependency program-137 plain unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency program-137 plain verified", "baseline": 0, "value": 29}
+    - {"label": "Forecast dependency program-137 plain wrong_prediction_done", "baseline": 0, "value": 4}
+    - {"label": "Forecast dependency program-137 tripled complete", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency program-137 tripled correct_prediction", "baseline": 0, "value": 28}
+    - {"label": "Forecast dependency program-137 tripled exact_plans", "baseline": 0, "value": 21}
+    - {"label": "Forecast dependency program-137 tripled exact_repairs", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency program-137 tripled false_done", "baseline": 0, "value": 17}
+    - {"label": "Forecast dependency program-137 tripled invalid", "baseline": 224, "value": 0}
+    - {"label": "Forecast dependency program-137 tripled plan_and_repair", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency program-137 tripled predicted", "baseline": 0, "value": 32}
+    - {"label": "Forecast dependency program-137 tripled repair_cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency program-137 tripled reprobed", "baseline": 0, "value": 8}
+    - {"label": "Forecast dependency program-137 tripled solved", "baseline": 8, "value": 8}
+    - {"label": "Forecast dependency program-137 tripled supported", "baseline": 0, "value": 7}
+    - {"label": "Forecast dependency program-137 tripled targeted", "baseline": 0, "value": 8}
+    - {"label": "Forecast dependency program-137 tripled timeout", "baseline": 32, "value": 7}
+    - {"label": "Forecast dependency program-137 tripled unchecked", "baseline": 0, "value": 2}
+    - {"label": "Forecast dependency program-137 tripled verified", "baseline": 0, "value": 8}
+    - {"label": "Forecast dependency program-137 tripled wrong_prediction_done", "baseline": 0, "value": 3}
+    - {"label": "Forecast dependency proof program-137 plain accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof program-137 plain different", "baseline": 24, "value": 3}
+    - {"label": "Forecast dependency proof program-137 plain equivalent", "baseline": 8, "value": 29}
+    - {"label": "Forecast dependency proof program-137 plain example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof program-137 plain fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof program-137 plain supported_equivalent", "baseline": 0, "value": 28}
+    - {"label": "Forecast dependency proof program-137 plain unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof program-137 plain verified_equivalent", "baseline": 0, "value": 29}
+    - {"label": "Forecast dependency proof program-137 plain wrong_done", "baseline": 0, "value": 3}
+    - {"label": "Forecast dependency proof program-137 tripled accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof program-137 tripled different", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency proof program-137 tripled equivalent", "baseline": 8, "value": 8}
+    - {"label": "Forecast dependency proof program-137 tripled example_only_done", "baseline": 0, "value": 1}
+    - {"label": "Forecast dependency proof program-137 tripled fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof program-137 tripled supported_equivalent", "baseline": 0, "value": 7}
+    - {"label": "Forecast dependency proof program-137 tripled unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof program-137 tripled verified_equivalent", "baseline": 0, "value": 8}
+    - {"label": "Forecast dependency proof program-137 tripled wrong_done", "baseline": 0, "value": 17}
+    - {"label": "Forecast dependency direct-137 plain complete", "baseline": 0, "value": 5}
+    - {"label": "Forecast dependency direct-137 plain correct_prediction", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 plain exact_plans", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 plain exact_repairs", "baseline": 0, "value": 20}
+    - {"label": "Forecast dependency direct-137 plain false_done", "baseline": 0, "value": 4}
+    - {"label": "Forecast dependency direct-137 plain invalid", "baseline": 224, "value": 0}
+    - {"label": "Forecast dependency direct-137 plain plan_and_repair", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 plain predicted", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 plain repair_cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency direct-137 plain reprobed", "baseline": 0, "value": 28}
+    - {"label": "Forecast dependency direct-137 plain solved", "baseline": 8, "value": 28}
+    - {"label": "Forecast dependency direct-137 plain supported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 plain targeted", "baseline": 0, "value": 28}
+    - {"label": "Forecast dependency direct-137 plain timeout", "baseline": 32, "value": 0}
+    - {"label": "Forecast dependency direct-137 plain unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 plain verified", "baseline": 0, "value": 28}
+    - {"label": "Forecast dependency direct-137 plain wrong_prediction_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 tripled complete", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 tripled correct_prediction", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 tripled exact_plans", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 tripled exact_repairs", "baseline": 0, "value": 4}
+    - {"label": "Forecast dependency direct-137 tripled false_done", "baseline": 0, "value": 20}
+    - {"label": "Forecast dependency direct-137 tripled invalid", "baseline": 224, "value": 0}
+    - {"label": "Forecast dependency direct-137 tripled plan_and_repair", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 tripled predicted", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 tripled repair_cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency direct-137 tripled reprobed", "baseline": 0, "value": 12}
+    - {"label": "Forecast dependency direct-137 tripled solved", "baseline": 8, "value": 12}
+    - {"label": "Forecast dependency direct-137 tripled supported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 tripled targeted", "baseline": 0, "value": 12}
+    - {"label": "Forecast dependency direct-137 tripled timeout", "baseline": 32, "value": 0}
+    - {"label": "Forecast dependency direct-137 tripled unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency direct-137 tripled verified", "baseline": 0, "value": 12}
+    - {"label": "Forecast dependency direct-137 tripled wrong_prediction_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof direct-137 plain accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof direct-137 plain different", "baseline": 24, "value": 4}
+    - {"label": "Forecast dependency proof direct-137 plain equivalent", "baseline": 8, "value": 28}
+    - {"label": "Forecast dependency proof direct-137 plain example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof direct-137 plain fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof direct-137 plain supported_equivalent", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof direct-137 plain unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof direct-137 plain verified_equivalent", "baseline": 0, "value": 28}
+    - {"label": "Forecast dependency proof direct-137 plain wrong_done", "baseline": 0, "value": 4}
+    - {"label": "Forecast dependency proof direct-137 tripled accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof direct-137 tripled different", "baseline": 24, "value": 20}
+    - {"label": "Forecast dependency proof direct-137 tripled equivalent", "baseline": 8, "value": 12}
+    - {"label": "Forecast dependency proof direct-137 tripled example_only_done", "baseline": 0, "value": 2}
+    - {"label": "Forecast dependency proof direct-137 tripled fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof direct-137 tripled supported_equivalent", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof direct-137 tripled unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof direct-137 tripled verified_equivalent", "baseline": 0, "value": 12}
+    - {"label": "Forecast dependency proof direct-137 tripled wrong_done", "baseline": 0, "value": 20}
+    - {"label": "Forecast dependency compare-137 plain complete", "baseline": 0, "value": 5}
+    - {"label": "Forecast dependency compare-137 plain correct_prediction", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 plain exact_plans", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 plain exact_repairs", "baseline": 0, "value": 18}
+    - {"label": "Forecast dependency compare-137 plain false_done", "baseline": 0, "value": 6}
+    - {"label": "Forecast dependency compare-137 plain invalid", "baseline": 224, "value": 0}
+    - {"label": "Forecast dependency compare-137 plain plan_and_repair", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 plain predicted", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 plain repair_cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency compare-137 plain reprobed", "baseline": 0, "value": 26}
+    - {"label": "Forecast dependency compare-137 plain solved", "baseline": 8, "value": 26}
+    - {"label": "Forecast dependency compare-137 plain supported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 plain targeted", "baseline": 0, "value": 26}
+    - {"label": "Forecast dependency compare-137 plain timeout", "baseline": 32, "value": 0}
+    - {"label": "Forecast dependency compare-137 plain unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 plain verified", "baseline": 0, "value": 26}
+    - {"label": "Forecast dependency compare-137 plain wrong_prediction_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 tripled complete", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 tripled correct_prediction", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 tripled exact_plans", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 tripled exact_repairs", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 tripled false_done", "baseline": 0, "value": 23}
+    - {"label": "Forecast dependency compare-137 tripled invalid", "baseline": 224, "value": 0}
+    - {"label": "Forecast dependency compare-137 tripled plan_and_repair", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 tripled predicted", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 tripled repair_cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency compare-137 tripled reprobed", "baseline": 0, "value": 8}
+    - {"label": "Forecast dependency compare-137 tripled solved", "baseline": 8, "value": 8}
+    - {"label": "Forecast dependency compare-137 tripled supported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 tripled targeted", "baseline": 0, "value": 8}
+    - {"label": "Forecast dependency compare-137 tripled timeout", "baseline": 32, "value": 1}
+    - {"label": "Forecast dependency compare-137 tripled unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency compare-137 tripled verified", "baseline": 0, "value": 8}
+    - {"label": "Forecast dependency compare-137 tripled wrong_prediction_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof compare-137 plain accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof compare-137 plain different", "baseline": 24, "value": 6}
+    - {"label": "Forecast dependency proof compare-137 plain equivalent", "baseline": 8, "value": 26}
+    - {"label": "Forecast dependency proof compare-137 plain example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof compare-137 plain fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof compare-137 plain supported_equivalent", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof compare-137 plain unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof compare-137 plain verified_equivalent", "baseline": 0, "value": 26}
+    - {"label": "Forecast dependency proof compare-137 plain wrong_done", "baseline": 0, "value": 6}
+    - {"label": "Forecast dependency proof compare-137 tripled accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof compare-137 tripled different", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency proof compare-137 tripled equivalent", "baseline": 8, "value": 8}
+    - {"label": "Forecast dependency proof compare-137 tripled example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof compare-137 tripled fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof compare-137 tripled supported_equivalent", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof compare-137 tripled unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof compare-137 tripled verified_equivalent", "baseline": 0, "value": 8}
+    - {"label": "Forecast dependency proof compare-137 tripled wrong_done", "baseline": 0, "value": 23}
+    - {"label": "Forecast dependency predict-137 plain complete", "baseline": 0, "value": 6}
+    - {"label": "Forecast dependency predict-137 plain correct_prediction", "baseline": 0, "value": 24}
+    - {"label": "Forecast dependency predict-137 plain exact_plans", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency predict-137 plain exact_repairs", "baseline": 0, "value": 21}
+    - {"label": "Forecast dependency predict-137 plain false_done", "baseline": 0, "value": 4}
+    - {"label": "Forecast dependency predict-137 plain invalid", "baseline": 224, "value": 0}
+    - {"label": "Forecast dependency predict-137 plain plan_and_repair", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency predict-137 plain predicted", "baseline": 0, "value": 32}
+    - {"label": "Forecast dependency predict-137 plain repair_cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency predict-137 plain reprobed", "baseline": 0, "value": 28}
+    - {"label": "Forecast dependency predict-137 plain solved", "baseline": 8, "value": 28}
+    - {"label": "Forecast dependency predict-137 plain supported", "baseline": 0, "value": 23}
+    - {"label": "Forecast dependency predict-137 plain targeted", "baseline": 0, "value": 27}
+    - {"label": "Forecast dependency predict-137 plain timeout", "baseline": 32, "value": 0}
+    - {"label": "Forecast dependency predict-137 plain unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency predict-137 plain verified", "baseline": 0, "value": 28}
+    - {"label": "Forecast dependency predict-137 plain wrong_prediction_done", "baseline": 0, "value": 8}
+    - {"label": "Forecast dependency predict-137 tripled complete", "baseline": 0, "value": 1}
+    - {"label": "Forecast dependency predict-137 tripled correct_prediction", "baseline": 0, "value": 24}
+    - {"label": "Forecast dependency predict-137 tripled exact_plans", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency predict-137 tripled exact_repairs", "baseline": 0, "value": 4}
+    - {"label": "Forecast dependency predict-137 tripled false_done", "baseline": 0, "value": 12}
+    - {"label": "Forecast dependency predict-137 tripled invalid", "baseline": 224, "value": 1}
+    - {"label": "Forecast dependency predict-137 tripled plan_and_repair", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency predict-137 tripled predicted", "baseline": 0, "value": 32}
+    - {"label": "Forecast dependency predict-137 tripled repair_cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast dependency predict-137 tripled reprobed", "baseline": 0, "value": 11}
+    - {"label": "Forecast dependency predict-137 tripled solved", "baseline": 8, "value": 11}
+    - {"label": "Forecast dependency predict-137 tripled supported", "baseline": 0, "value": 10}
+    - {"label": "Forecast dependency predict-137 tripled targeted", "baseline": 0, "value": 10}
+    - {"label": "Forecast dependency predict-137 tripled timeout", "baseline": 32, "value": 9}
+    - {"label": "Forecast dependency predict-137 tripled unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency predict-137 tripled verified", "baseline": 0, "value": 11}
+    - {"label": "Forecast dependency predict-137 tripled wrong_prediction_done", "baseline": 0, "value": 5}
+    - {"label": "Forecast dependency proof predict-137 plain accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof predict-137 plain different", "baseline": 24, "value": 4}
+    - {"label": "Forecast dependency proof predict-137 plain equivalent", "baseline": 8, "value": 28}
+    - {"label": "Forecast dependency proof predict-137 plain example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof predict-137 plain fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof predict-137 plain supported_equivalent", "baseline": 0, "value": 23}
+    - {"label": "Forecast dependency proof predict-137 plain unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof predict-137 plain verified_equivalent", "baseline": 0, "value": 28}
+    - {"label": "Forecast dependency proof predict-137 plain wrong_done", "baseline": 0, "value": 4}
+    - {"label": "Forecast dependency proof predict-137 tripled accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof predict-137 tripled different", "baseline": 24, "value": 21}
+    - {"label": "Forecast dependency proof predict-137 tripled equivalent", "baseline": 8, "value": 11}
+    - {"label": "Forecast dependency proof predict-137 tripled example_only_done", "baseline": 0, "value": 3}
+    - {"label": "Forecast dependency proof predict-137 tripled fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof predict-137 tripled supported_equivalent", "baseline": 0, "value": 10}
+    - {"label": "Forecast dependency proof predict-137 tripled unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast dependency proof predict-137 tripled verified_equivalent", "baseline": 0, "value": 11}
+    - {"label": "Forecast dependency proof predict-137 tripled wrong_done", "baseline": 0, "value": 12}
+    - {"label": "Forecast retrospective guard program-137/delete agreement_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast retrospective guard program-137/delete agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-137/delete extra_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast retrospective guard program-137/delete extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-137/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast retrospective guard program-137/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-137/legacy agreement_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard program-137/legacy agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-137/legacy extra_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard program-137/legacy extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-137/legacy original_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard program-137/legacy original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-137/plain agreement_verified", "baseline": 29, "value": 28}
+    - {"label": "Forecast retrospective guard program-137/plain agreement_wrong", "baseline": 3, "value": 1}
+    - {"label": "Forecast retrospective guard program-137/plain combined_verified", "baseline": 29, "value": 28}
+    - {"label": "Forecast retrospective guard program-137/plain combined_wrong", "baseline": 3, "value": 0}
+    - {"label": "Forecast retrospective guard program-137/plain extra_verified", "baseline": 29, "value": 28}
+    - {"label": "Forecast retrospective guard program-137/plain extra_wrong", "baseline": 3, "value": 1}
+    - {"label": "Forecast retrospective guard program-137/plain original_verified", "baseline": 29, "value": 29}
+    - {"label": "Forecast retrospective guard program-137/plain original_wrong", "baseline": 3, "value": 3}
+    - {"label": "Forecast retrospective guard program-137/reverse agreement_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast retrospective guard program-137/reverse agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-137/reverse extra_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast retrospective guard program-137/reverse extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-137/reverse original_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast retrospective guard program-137/reverse original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-137/tripled agreement_verified", "baseline": 8, "value": 7}
+    - {"label": "Forecast retrospective guard program-137/tripled agreement_wrong", "baseline": 17, "value": 1}
+    - {"label": "Forecast retrospective guard program-137/tripled combined_verified", "baseline": 8, "value": 7}
+    - {"label": "Forecast retrospective guard program-137/tripled combined_wrong", "baseline": 17, "value": 0}
+    - {"label": "Forecast retrospective guard program-137/tripled extra_verified", "baseline": 8, "value": 7}
+    - {"label": "Forecast retrospective guard program-137/tripled extra_wrong", "baseline": 17, "value": 0}
+    - {"label": "Forecast retrospective guard program-137/tripled original_verified", "baseline": 8, "value": 8}
+    - {"label": "Forecast retrospective guard program-137/tripled original_wrong", "baseline": 17, "value": 17}
+    - {"label": "Forecast retrospective guard program-181/delete agreement_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast retrospective guard program-181/delete agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-181/delete extra_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast retrospective guard program-181/delete extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-181/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast retrospective guard program-181/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-181/legacy agreement_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard program-181/legacy agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-181/legacy extra_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard program-181/legacy extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-181/legacy original_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard program-181/legacy original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-181/reverse agreement_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast retrospective guard program-181/reverse agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-181/reverse extra_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast retrospective guard program-181/reverse extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-181/reverse original_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast retrospective guard program-181/reverse original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-223/delete agreement_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast retrospective guard program-223/delete agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-223/delete extra_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast retrospective guard program-223/delete extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-223/delete original_verified", "baseline": 16, "value": 16}
+    - {"label": "Forecast retrospective guard program-223/delete original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-223/legacy agreement_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard program-223/legacy agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-223/legacy extra_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard program-223/legacy extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-223/legacy original_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard program-223/legacy original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-223/reverse agreement_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast retrospective guard program-223/reverse agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-223/reverse extra_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast retrospective guard program-223/reverse extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard program-223/reverse original_verified", "baseline": 32, "value": 32}
+    - {"label": "Forecast retrospective guard program-223/reverse original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-137/revealing agreement_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-137/revealing agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-137/revealing extra_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-137/revealing extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-137/revealing original_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-137/revealing original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-137/simple agreement_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-137/simple agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-137/simple extra_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-137/simple extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-137/simple original_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-137/simple original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-181/revealing agreement_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-181/revealing agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-181/revealing extra_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-181/revealing extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-181/revealing original_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-181/revealing original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-181/simple agreement_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-181/simple agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-181/simple extra_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-181/simple extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-181/simple original_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-181/simple original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-223/revealing agreement_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-223/revealing agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-223/revealing extra_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-223/revealing extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-223/revealing original_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-223/revealing original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-223/simple agreement_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-223/simple agreement_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-223/simple extra_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-223/simple extra_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective guard scope-program-223/simple original_verified", "baseline": 64, "value": 64}
+    - {"label": "Forecast retrospective guard scope-program-223/simple original_wrong", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective strict plain abstained", "baseline": 24, "value": 3}
+    - {"label": "Forecast retrospective strict plain cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast retrospective strict plain exact_plan", "baseline": 0, "value": 21}
+    - {"label": "Forecast retrospective strict plain original_guard_would_block_false", "baseline": 0, "value": 2}
+    - {"label": "Forecast retrospective strict plain original_guard_would_keep_false", "baseline": 0, "value": 1}
+    - {"label": "Forecast retrospective strict plain original_guard_would_keep_verified", "baseline": 0, "value": 21}
+    - {"label": "Forecast retrospective strict plain rule_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective strict plain rule_verified", "baseline": 0, "value": 21}
+    - {"label": "Forecast retrospective strict plain split_keep_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective strict plain split_keep_verified", "baseline": 0, "value": 21}
+    - {"label": "Forecast retrospective strict tripled abstained", "baseline": 24, "value": 3}
+    - {"label": "Forecast retrospective strict tripled cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast retrospective strict tripled exact_plan", "baseline": 0, "value": 21}
+    - {"label": "Forecast retrospective strict tripled original_guard_would_block_false", "baseline": 0, "value": 16}
+    - {"label": "Forecast retrospective strict tripled original_guard_would_keep_false", "baseline": 0, "value": 1}
+    - {"label": "Forecast retrospective strict tripled original_guard_would_keep_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective strict tripled rule_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective strict tripled rule_verified", "baseline": 0, "value": 21}
+    - {"label": "Forecast retrospective strict tripled split_keep_false", "baseline": 0, "value": 1}
+    - {"label": "Forecast retrospective strict tripled split_keep_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective trim plain abstained", "baseline": 3, "value": 3}
+    - {"label": "Forecast retrospective trim plain cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast retrospective trim plain exact_plan", "baseline": 21, "value": 21}
+    - {"label": "Forecast retrospective trim plain original_guard_would_block_false", "baseline": 0, "value": 2}
+    - {"label": "Forecast retrospective trim plain original_guard_would_keep_false", "baseline": 0, "value": 1}
+    - {"label": "Forecast retrospective trim plain original_guard_would_keep_verified", "baseline": 0, "value": 21}
+    - {"label": "Forecast retrospective trim plain rule_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective trim plain rule_verified", "baseline": 21, "value": 21}
+    - {"label": "Forecast retrospective trim plain split_keep_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective trim plain split_keep_verified", "baseline": 0, "value": 21}
+    - {"label": "Forecast retrospective trim tripled abstained", "baseline": 3, "value": 3}
+    - {"label": "Forecast retrospective trim tripled cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast retrospective trim tripled exact_plan", "baseline": 21, "value": 21}
+    - {"label": "Forecast retrospective trim tripled original_guard_would_block_false", "baseline": 0, "value": 16}
+    - {"label": "Forecast retrospective trim tripled original_guard_would_keep_false", "baseline": 0, "value": 1}
+    - {"label": "Forecast retrospective trim tripled original_guard_would_keep_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective trim tripled rule_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective trim tripled rule_verified", "baseline": 21, "value": 21}
+    - {"label": "Forecast retrospective trim tripled split_keep_false", "baseline": 0, "value": 1}
+    - {"label": "Forecast retrospective trim tripled split_keep_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective alias plain abstained", "baseline": 0, "value": 3}
+    - {"label": "Forecast retrospective alias plain cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast retrospective alias plain exact_plan", "baseline": 24, "value": 21}
+    - {"label": "Forecast retrospective alias plain original_guard_would_block_false", "baseline": 0, "value": 2}
+    - {"label": "Forecast retrospective alias plain original_guard_would_keep_false", "baseline": 0, "value": 1}
+    - {"label": "Forecast retrospective alias plain original_guard_would_keep_verified", "baseline": 0, "value": 21}
+    - {"label": "Forecast retrospective alias plain rule_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective alias plain rule_verified", "baseline": 24, "value": 21}
+    - {"label": "Forecast retrospective alias plain split_keep_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective alias plain split_keep_verified", "baseline": 0, "value": 21}
+    - {"label": "Forecast retrospective alias tripled abstained", "baseline": 0, "value": 3}
+    - {"label": "Forecast retrospective alias tripled cases", "baseline": 24, "value": 24}
+    - {"label": "Forecast retrospective alias tripled exact_plan", "baseline": 24, "value": 21}
+    - {"label": "Forecast retrospective alias tripled original_guard_would_block_false", "baseline": 0, "value": 16}
+    - {"label": "Forecast retrospective alias tripled original_guard_would_keep_false", "baseline": 0, "value": 1}
+    - {"label": "Forecast retrospective alias tripled original_guard_would_keep_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective alias tripled rule_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast retrospective alias tripled rule_verified", "baseline": 24, "value": 21}
+    - {"label": "Forecast retrospective alias tripled split_keep_false", "baseline": 0, "value": 1}
+    - {"label": "Forecast retrospective alias tripled split_keep_verified", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals blind both_targeted", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals blind complete", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals blind correct_prediction", "baseline": 4, "value": 32}
+    - {"label": "Forecast reload first totals blind false_done", "baseline": 0, "value": 21}
+    - {"label": "Forecast reload first totals blind invalid", "baseline": 220, "value": 0}
+    - {"label": "Forecast reload first totals blind predicted", "baseline": 4, "value": 32}
+    - {"label": "Forecast reload first totals blind reprobed", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals blind solved", "baseline": 8, "value": 11}
+    - {"label": "Forecast reload first totals blind supported", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals blind targeted", "baseline": 0, "value": 8}
+    - {"label": "Forecast reload first totals blind timeout", "baseline": 32, "value": 0}
+    - {"label": "Forecast reload first totals blind unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals blind verified", "baseline": 0, "value": 11}
+    - {"label": "Forecast reload first totals blind wrong_prediction_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals delete complete", "baseline": 0, "value": 4}
+    - {"label": "Forecast reload first totals delete correct_prediction", "baseline": 0, "value": 16}
+    - {"label": "Forecast reload first totals delete false_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals delete invalid", "baseline": 112, "value": 0}
+    - {"label": "Forecast reload first totals delete predicted", "baseline": 0, "value": 16}
+    - {"label": "Forecast reload first totals delete reprobed", "baseline": 0, "value": 16}
+    - {"label": "Forecast reload first totals delete solved", "baseline": 4, "value": 16}
+    - {"label": "Forecast reload first totals delete supported", "baseline": 0, "value": 16}
+    - {"label": "Forecast reload first totals delete targeted", "baseline": 0, "value": 16}
+    - {"label": "Forecast reload first totals delete timeout", "baseline": 16, "value": 0}
+    - {"label": "Forecast reload first totals delete unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals delete verified", "baseline": 0, "value": 16}
+    - {"label": "Forecast reload first totals delete wrong_prediction_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals legacy complete", "baseline": 0, "value": 16}
+    - {"label": "Forecast reload first totals legacy correct_prediction", "baseline": 4, "value": 64}
+    - {"label": "Forecast reload first totals legacy false_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals legacy invalid", "baseline": 440, "value": 0}
+    - {"label": "Forecast reload first totals legacy predicted", "baseline": 8, "value": 64}
+    - {"label": "Forecast reload first totals legacy reprobed", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload first totals legacy solved", "baseline": 16, "value": 64}
+    - {"label": "Forecast reload first totals legacy supported", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload first totals legacy targeted", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload first totals legacy timeout", "baseline": 64, "value": 0}
+    - {"label": "Forecast reload first totals legacy unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals legacy verified", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload first totals legacy wrong_prediction_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals reverse both_targeted", "baseline": 0, "value": 16}
+    - {"label": "Forecast reload first totals reverse complete", "baseline": 0, "value": 8}
+    - {"label": "Forecast reload first totals reverse correct_prediction", "baseline": 4, "value": 32}
+    - {"label": "Forecast reload first totals reverse false_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals reverse invalid", "baseline": 220, "value": 0}
+    - {"label": "Forecast reload first totals reverse predicted", "baseline": 4, "value": 32}
+    - {"label": "Forecast reload first totals reverse reprobed", "baseline": 0, "value": 32}
+    - {"label": "Forecast reload first totals reverse solved", "baseline": 8, "value": 32}
+    - {"label": "Forecast reload first totals reverse supported", "baseline": 0, "value": 32}
+    - {"label": "Forecast reload first totals reverse targeted", "baseline": 0, "value": 32}
+    - {"label": "Forecast reload first totals reverse timeout", "baseline": 32, "value": 0}
+    - {"label": "Forecast reload first totals reverse unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first totals reverse verified", "baseline": 0, "value": 32}
+    - {"label": "Forecast reload first totals reverse wrong_prediction_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact blind accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact blind different", "baseline": 24, "value": 21}
+    - {"label": "Forecast reload first exact blind equivalent", "baseline": 8, "value": 11}
+    - {"label": "Forecast reload first exact blind example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact blind fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact blind supported_equivalent", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact blind unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact blind verified_equivalent", "baseline": 0, "value": 11}
+    - {"label": "Forecast reload first exact blind wrong_done", "baseline": 0, "value": 21}
+    - {"label": "Forecast reload first exact delete accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact delete different", "baseline": 12, "value": 0}
+    - {"label": "Forecast reload first exact delete equivalent", "baseline": 4, "value": 16}
+    - {"label": "Forecast reload first exact delete example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact delete fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact delete supported_equivalent", "baseline": 0, "value": 16}
+    - {"label": "Forecast reload first exact delete unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact delete verified_equivalent", "baseline": 0, "value": 16}
+    - {"label": "Forecast reload first exact delete wrong_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact legacy accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact legacy different", "baseline": 48, "value": 0}
+    - {"label": "Forecast reload first exact legacy equivalent", "baseline": 16, "value": 64}
+    - {"label": "Forecast reload first exact legacy example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact legacy fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact legacy supported_equivalent", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload first exact legacy unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact legacy verified_equivalent", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload first exact legacy wrong_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact reverse accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact reverse different", "baseline": 24, "value": 0}
+    - {"label": "Forecast reload first exact reverse equivalent", "baseline": 8, "value": 32}
+    - {"label": "Forecast reload first exact reverse example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact reverse fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact reverse supported_equivalent", "baseline": 0, "value": 32}
+    - {"label": "Forecast reload first exact reverse unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload first exact reverse verified_equivalent", "baseline": 0, "value": 32}
+    - {"label": "Forecast reload first exact reverse wrong_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope totals revealing both_targeted", "baseline": 0, "value": 32}
+    - {"label": "Forecast reload scope totals revealing complete", "baseline": 0, "value": 16}
+    - {"label": "Forecast reload scope totals revealing correct_prediction", "baseline": 16, "value": 64}
+    - {"label": "Forecast reload scope totals revealing false_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope totals revealing invalid", "baseline": 432, "value": 0}
+    - {"label": "Forecast reload scope totals revealing predicted", "baseline": 16, "value": 64}
+    - {"label": "Forecast reload scope totals revealing reprobed", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload scope totals revealing solved", "baseline": 16, "value": 64}
+    - {"label": "Forecast reload scope totals revealing supported", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload scope totals revealing targeted", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload scope totals revealing timeout", "baseline": 64, "value": 0}
+    - {"label": "Forecast reload scope totals revealing unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope totals revealing verified", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload scope totals revealing wrong_prediction_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope totals simple both_targeted", "baseline": 0, "value": 32}
+    - {"label": "Forecast reload scope totals simple complete", "baseline": 0, "value": 16}
+    - {"label": "Forecast reload scope totals simple correct_prediction", "baseline": 8, "value": 64}
+    - {"label": "Forecast reload scope totals simple false_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope totals simple invalid", "baseline": 440, "value": 0}
+    - {"label": "Forecast reload scope totals simple predicted", "baseline": 8, "value": 64}
+    - {"label": "Forecast reload scope totals simple reprobed", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload scope totals simple solved", "baseline": 16, "value": 64}
+    - {"label": "Forecast reload scope totals simple supported", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload scope totals simple targeted", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload scope totals simple timeout", "baseline": 64, "value": 0}
+    - {"label": "Forecast reload scope totals simple unchecked", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope totals simple verified", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload scope totals simple wrong_prediction_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope exact revealing accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope exact revealing different", "baseline": 48, "value": 0}
+    - {"label": "Forecast reload scope exact revealing equivalent", "baseline": 16, "value": 64}
+    - {"label": "Forecast reload scope exact revealing example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope exact revealing fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope exact revealing supported_equivalent", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload scope exact revealing unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope exact revealing verified_equivalent", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload scope exact revealing wrong_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope exact simple accepted_false", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope exact simple different", "baseline": 48, "value": 0}
+    - {"label": "Forecast reload scope exact simple equivalent", "baseline": 16, "value": 64}
+    - {"label": "Forecast reload scope exact simple example_only_done", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope exact simple fixture_miss", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope exact simple supported_equivalent", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload scope exact simple unsupported", "baseline": 0, "value": 0}
+    - {"label": "Forecast reload scope exact simple verified_equivalent", "baseline": 0, "value": 64}
+    - {"label": "Forecast reload scope exact simple wrong_done", "baseline": 0, "value": 0}
     # Historical studies below use their own prompts, units and controls.
     - {"label": "Historical SQL selected adapter complete pairs /24", "baseline": 4, "value": 14}
     - {"label": "Original held-out runnable wrong answers /48, selected", "baseline": 24, "value": 12}
@@ -6002,7 +6565,7 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: "For forecasting, Modal ran twelve Halo fits across three H200 jobs and a CPU verification. One more Nebius DeepSeek Playground call supplied eight scope pairs. See the forecast run log. For the tool comparison, five Nebius Playground requests yielded 18 practice tickets and 32 evaluation tickets across two studies. Two replies were empty. Modal ran six Halo fits and all evaluations on H200, with one failed startup and one CPU verification job. See PLATFORMS.md. Earlier work follows. Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. Earlier work follows. One Nebius Token Factory request to zai-org/GLM-5.4 drafted six practice pairs. We edited four questions. Modal also built the pilot image. See competition/metric_twins/effort/PLATFORMS.md for the usage breakdown. One Modal CPU run verified 576 SQL fixture comparisons on 72 practice pairs. One Modal H200 app trained four adapters and evaluated five models on 64 development prompts in 34 minutes 5 seconds. Three more Modal H200 jobs trained twelve layout adapters and scored them and base Glimmer on the same 64 development questions. One additional download was stopped. Three further Modal H200 jobs trained six column-practice adapters and evaluated them against Glimmer. A fourth earlier Modal comparison trained nine adapters across three completed H200 jobs, with one stopped download attempt. Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Eleven CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. I also ran SQLite locally. The separate coding-agent claim experiments used nine Modal H200 jobs, including two Halo training runs, and two CPU replays in the pinned image. The completion entry adds six private Modal H200 jobs with five Halo training runs, a general probe, transfer checks and independent reloads. One further Modal CPU job verified the private package replay and recorded the upstream convention failures. The separate coding pilot used three Modal H200 launches including one failed import, one Halo training run and a two-file comparison. Five further private Modal H200 jobs tested repairs after passing checks, including nine Halo training runs and controls with probe outputs hidden. Two Modal CPU launches covered setup and verification, including one failed setup. See claims/act/recover for every trace. Nebius supported earlier evidence and wording work only."
+  used: "For forecasting, Modal ran twelve Halo fits across three H200 training jobs, a fourth H200 evaluation and CPU verification. One more Nebius DeepSeek Playground call supplied eight scope pairs. See the forecast run log. For the tool comparison, five Nebius Playground requests yielded 18 practice tickets and 32 evaluation tickets across two studies. Two replies were empty. Modal ran six Halo fits and all evaluations on H200, with one failed startup and one CPU verification job. See PLATFORMS.md. Earlier work follows. Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. Earlier work follows. One Nebius Token Factory request to zai-org/GLM-5.4 drafted six practice pairs. We edited four questions. Modal also built the pilot image. See competition/metric_twins/effort/PLATFORMS.md for the usage breakdown. One Modal CPU run verified 576 SQL fixture comparisons on 72 practice pairs. One Modal H200 app trained four adapters and evaluated five models on 64 development prompts in 34 minutes 5 seconds. Three more Modal H200 jobs trained twelve layout adapters and scored them and base Glimmer on the same 64 development questions. One additional download was stopped. Three further Modal H200 jobs trained six column-practice adapters and evaluated them against Glimmer. A fourth earlier Modal comparison trained nine adapters across three completed H200 jobs, with one stopped download attempt. Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Eleven CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. I also ran SQLite locally. The separate coding-agent claim experiments used nine Modal H200 jobs, including two Halo training runs, and two CPU replays in the pinned image. The completion entry adds six private Modal H200 jobs with five Halo training runs, a general probe, transfer checks and independent reloads. One further Modal CPU job verified the private package replay and recorded the upstream convention failures. The separate coding pilot used three Modal H200 launches including one failed import, one Halo training run and a two-file comparison. Five further private Modal H200 jobs tested repairs after passing checks, including nine Halo training runs and controls with probe outputs hidden. Two Modal CPU launches covered setup and verification, including one failed setup. See claims/act/recover for every trace. Nebius supported earlier evidence and wording work only."
   url: ""  # where to look at what you built, for example a demo
   video: ""
 

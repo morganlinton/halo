@@ -2,7 +2,20 @@
 
 import sys
 
-from . import certify, disagreement, executable, repeat, summary, verify
+from . import (
+    certify,
+    challenge,
+    copy_control,
+    disagreement,
+    executable,
+    format_audit,
+    offset_score,
+    points,
+    rehearsal,
+    repeat,
+    summary,
+    verify,
+)
 from .audit import read
 from .tasks import ROOT, SEEDS
 
@@ -25,6 +38,17 @@ def main():
         raise ValueError("Disagreement audit changed")
     if summary.results(root) != read(root / "summary.json"):
         raise ValueError("Per-checkpoint totals changed")
+    stress = ROOT / "offset_results"
+    offset_score.main(stress, False)
+    if rehearsal.verify(stress / "rehearsal") != read(stress / "rehearsal/summary.json"):
+        raise ValueError("Reload scores changed")
+    if copy_control.analyze_all(ROOT) != read(root / "copy-control.json"):
+        raise ValueError("Copy control changed")
+    if format_audit.audit() != read(root / "format-audit.json"):
+        raise ValueError("First-action audit changed")
+    if challenge.audit() != read(root / "challenge.json"):
+        raise ValueError("Extra probe audit changed")
+    points.verify()
     hashes = [p.read_text().strip() for p in ROOT.rglob("weights.sha256")]
     if len(set(hashes)) != 12 or len(hashes) != 12:
         raise ValueError("Expected twelve distinct adapters")

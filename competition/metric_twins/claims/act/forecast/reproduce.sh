@@ -2,6 +2,7 @@
 set -euo pipefail
 out=${1:?Supply an unused output directory outside the checkout}
 mkdir "$out"
+out=$(cd "$out" && pwd)
 m=competition.metric_twins.claims.act.forecast
 python -m "$m.run" "$out/results"
 python -m "$m.follow" "$out/results/follow" "$out/results" --fresh
@@ -15,3 +16,7 @@ python -m "$m.disagreement" --root "$out/results" --record
 python -m "$m.offset_run" "$out/offset_results" "$out" --fresh --rehearse
 python -m "$m.offset_score" --root "$out/offset_results" --record
 python -m "$m.copy_control" --root "$out" --record
+python -m "$m.rehearsal" --root "$out/offset_results/rehearsal" --record
+python -m "$m.summary" --root "$out/results" > "$out/results/summary.json"
+python -m "$m.format_audit" --root "$out" > "$out/results/format-audit.json"
+python -m "$m.challenge" --root "$out" > "$out/results/challenge.json"

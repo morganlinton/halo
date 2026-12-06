@@ -2,6 +2,18 @@
 
 [Findings and run log](FINDINGS.md) · [All checkpoint scores](RUNS.md)
 
+## Start here
+
+Run the CPU demo from the checkout.
+
+```sh
+m=competition.metric_twins.claims.act.forecast
+python -m "$m.demo"
+python -m "$m.check"
+```
+
+The demo prints the actual failed repair and a scripted alternative. The check rebuilds the scores from saved actions, checks the manifest points and verifies the retrospective controls. To inspect the additional inputs and the parser sensitivity separately, run `python -m "$m.challenge"` and `python -m "$m.format_audit"`. The first passes only input strings to a black-box runner. Neither check changes the recorded model scores. Two negative tests in [test_adapt.py](test_adapt.py) show why agreeing with a prediction cannot prove completion. A shared misunderstanding and a bug triggered only by three adjacent digits both pass.
+
 ## Frozen protocol
 
 Every task starts with passing but weak tests. No prompt gives the expected output. The model can write a string prediction on its first probe. It then sees both implementations run, marks mismatches, edits, probes again and checks before stopping. Nothing forces that sequence, corrects a guess or blocks a false stop. A wrong prediction stays visible in history.
@@ -121,3 +133,20 @@ python -m "$m.offset_score" --root /tmp/new-offset --record
 After the program replications, we replayed the first generated plan and replaced every later decision with a fixed rule. Probe once, copy the expression into each mismatching wrapper, probe again and stop only after agreement and a passing check. Use visible observations only. If the tool refuses the edit or the result still disagrees, the policy can abstain. A second version drops literal replacements that substitute a string for itself. We added this simplification after inspecting the three abstentions. Both versions are retrospective diagnostics. Neither policy sees a private reference while acting.
 
 The exact checker also handles chains of the supported literal operations in proposed plans. We check the final wrappers separately. A perfect plan tells us what the ticket requires. It does not tell us what the dependency has already done.
+
+## Next experiment (prepared, no model scores)
+
+Can two identical wrappers need different patches for the same request? We teach two groups the same nine requests. The ordinary group sees correct helpers and helpers that leave input alone. The varied group also sees helpers that double or quadruple the source character. Training examples use the observed intermediate value to select a repair, run the tools again and stop only after the outputs match and the check passes. Both groups use the program interface. Each has 180 decisions. The pinned tokenizer counts 71,332 and 71,540 tokens respectively.
+
+The fresh quiz holds out six markers, both request phrasings, adjacent occurrences and repeat counts five and six. Each marker has two requirements crossed with six installations. The primary score counts markers where the model solves both requirements with both assignments of the fivefold and sixfold helpers. Maximum six per seed. Require more such groups in at least two seeds and in aggregate, with no increase in false stops across all 72 episodes per seed. Count unsupported equivalence checks separately and withhold a positive conclusion if either trained arm has any. Preserve all three seeds. A correct-plan teacher can solve the generated cases. No model results exist for this quiz. It tests transfer within a narrow operation family.
+
+From the checkout in the same pinned image, use an unused output directory. Preparation runs on CPU. Each training invocation needs a GPU and performs two Halo fits. The last command independently replays all actions and reports the decision.
+
+```sh
+m=competition.metric_twins.claims.act.forecast
+python -m "$m.adapt" /tmp/transfer
+for seed in 137 181 223; do
+  python -m "$m.transfer" --train /tmp/transfer --seed "$seed" || exit 1
+done
+python -m "$m.transfer" --verify /tmp/transfer
+```
