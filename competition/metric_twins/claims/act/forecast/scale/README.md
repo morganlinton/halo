@@ -51,3 +51,11 @@ After seeing repeated PLAN actions on development, we added two secondary contro
 Run `python -m competition.metric_twins.claims.act.forecast.scale.control path/to/guideddev.jsonl.gz dev`. Original Glimmer with the static syntax guide finished zero development installations itself. The controller using those same predictions verified 376 of 384, falsely finished two and abstained on six. It solved 47 of 48 whole pairs. This motivated reporting the contribution of the action loop separately from interpretation.
 
 We extended the longer external reasoning budget to the other 36 development pairs after seeing many truncated short replies. The family sign-flip sensitivity check flips all paired differences in each operation family together and enumerates every assignment. It supplements the prespecified within-family interval. With five families the smallest possible two-sided probability is 0.0625.
+
+## Candidate choice
+
+Before reading any final predictions, we selected one-pass plan, seed 503, for the private package. The prediction-only arm verified 384, 380 and 380 of 384 development installations. Ordinary verified 376, 376 and 375. We use the first listed seed for packaging and report all seeds. This secondary comparison grew out of development. The original comparison with explicit disagreement labels stays primary. Final inference had started when we recorded this choice.
+
+Run `bash competition/metric_twins/claims/act/forecast/scale/compare.sh /tmp/repair-eval /tmp/selected` for full original and adapter inference. The adapter directory needs its recorded weights.sha256. The score counts every installation. A whole pair requires eight verified finishes. Report targeted edits and final observations separately because verified alone only requires correct final behavior, CHECK and DONE.
+
+Run the checks module with dev or final to replay available prompt variants and two additional policies. The scripted controller uses task-specific knowledge to translate a prediction into edits. The retrospective reviewer can withhold a claim but earns no repair credit. Its prediction comes from the first action, before any helper output. Report rejected correct claims alongside intercepted errors.
