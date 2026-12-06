@@ -1,6 +1,21 @@
 # Reproducing the selected Glimmer result
 
-The headline evaluates a saved adapter. Three H200 comparisons reproduced both action traces byte for byte. Independent training has only been checked through step 20 of 234. The original fit cost $4.65022083 on Modal. The available GPU balances cannot cover that fit. Search and teacher credits cannot pay for an H200.
+## Start here from a clean checkout
+
+Use a full Git clone of the entry branch and run from its root. The duplicate-screening test rebuilds an index from commit `7229a27f`. ZIP exports and shallow clones can lack this history. If the Git check below fails in a shallow clone, fetch the full entry history before running the tests. Scoring the selected writer and replaying its review decisions use tracked files directly. Use Python 3.12 and PyYAML for the offline checks. The local tests also need pytest. The pinned Halo image below supplies the GPU dependencies. No external account, downloads or GPU are needed for saved-action replay once the checkout and Python dependencies are present.
+
+```sh
+python -m competition.metric_twins.claims.act.forecast.scale.thresholds --selected
+python -m competition.metric_twins.claims.act.forecast.private_audit
+git cat-file -e 7229a27f^{commit}
+python -m pytest --import-mode=importlib -q competition/metric_twins
+```
+
+Use importlib mode because these tests use relative imports in namespace packages. In the first command, compare `writer`, `review`, `retry`, `at_least_one` and `agreement` with the brief. The last two require one or both extra votes after retry. The command replays saved actions and checks every output against the archive. It does not generate new predictions. For the broader controls run the full replay below.
+
+**The manifest GPU command evaluates the writer alone.** It cannot reproduce the reviewer table by itself. The private checkout includes actions, prompts and generation code. The selected weights are distributed separately and have no public download yet. Stop before provisioning a GPU if the adapter files are unavailable. A new fit is an independent experiment and cannot stand in for the saved adapter.
+
+The paired evaluation uses a saved adapter. Three H200 comparisons reproduced both action traces byte for byte. Independent training has only been checked through step 20 of 234. The original fit cost $4.65022083 on Modal. The available GPU balances cannot cover that fit. Search and teacher credits cannot pay for an H200.
 
 ## What changed at step three?
 
@@ -40,14 +55,29 @@ gzip -dc "$d/results/plan1-503/final.jsonl.gz" | cmp - /tmp/repair-eval/trained/
 
 Both comparisons should exit zero for an exact replay. If one differs, retain both action files and compare the totals in each scores.json. The expected whole-pair totals are 0 and 40. Wrong finishes are 0 and 443. Original Glimmer timed out on all 1,432 installations.
 
-For independent training, run the following in the same environment. It creates 4,212 rows, trains one epoch with seed 503 and evaluates the new weights. Keep the new scores and digest separate even if the totals match. Report both whole pairs and wrong finishes. The optional prefix monitor in the [recipe notes](README.md) deliberately stops early and exits nonzero on drift.
+For independent training, stay at the entry root in the same image. No selected adapter is needed. To verify the input without training, use `python -m competition.metric_twins.claims.act.forecast.scale.run prepare /tmp/repair-input-check plan 503` and compare its fit.json with the [recorded input digest](results/plan1-503/fit.json). The wrapper generates the dataset from tracked practice inputs, so no Hub dataset download is required. Use a different, absent output directory for the actual fit. It creates 4,212 rows, trains one epoch with seed 503 and evaluates the new weights. Keep the new scores and digest separate even if the totals match. Report both whole pairs and wrong finishes. The optional prefix monitor in the [recipe notes](README.md) deliberately stops early and exits nonzero on drift.
 
 ```sh
+m=competition.metric_twins.claims.act.forecast
+d=competition/metric_twins/claims/act/forecast/scale
+export PYTHONPATH="$PWD" PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 python -m "$m.scale.run" fit /tmp/repair-fit plan 503
 bash "$d/compare.sh" /tmp/refit-eval /tmp/repair-fit/plan-503
 ```
 
-For upstream db5cca3f2, export the entry tools first as described in the recipe notes. Point PYTHONPATH and METRIC_TWINS_ROOT at that export and run from upstream so its Halo trainer and templates are used. Use the exported path for the comparison script. Training preparation, launch configuration and saved CPU replay passed there. Full upstream GPU execution remains unverified.
+The unmodified upstream tree lacks the competition evaluator. For an upstream comparison start at the entry root, supply an existing clean upstream checkout as UPSTREAM and use the same mounted adapter. Keep output paths new for every repetition.
+
+```sh
+set -eu
+test "$(git -C "$UPSTREAM" rev-parse HEAD)" = db5cca3f2f529557a50dc9c76d116469dfbbdb32
+tools=$(mktemp -d)
+git archive HEAD competition/metric_twins | tar -x -C "$tools"
+export METRIC_TWINS_ROOT="$tools" PYTHONPATH="$tools" PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+cd "$UPSTREAM"
+bash "$tools/competition/metric_twins/claims/act/forecast/scale/compare.sh" /tmp/upstream-eval /tmp/selected
+```
+
+Run any upstream fit from that same directory with those exports so the upstream trainer and templates are used. Training preparation, launch configuration and saved CPU replay passed there. Full upstream GPU execution remains unverified.
 
 For an offline audit from the entry checkout, use the commands below. These read saved actions and require no adapter or network. The full replay includes the exploratory controls. The private audit checks all manifest points against archived study summaries, selected brief figures and the credit arithmetic. It needs the full entry checkout including the earlier studies. It does not contact billing services or repeat historical model inference.
 
@@ -60,8 +90,8 @@ python -m competition.metric_twins.claims.act.forecast.private_audit
 
 The separate 380-second Modal job expired during the selected writer rollout. All 561 saved actions reproduced their feedback. Only 54 of 128 episodes finished. No full fresh writer score or end-to-end retry score is reported. The complete first-turn diagnostic reused 32 requests across four installations and a scripted controller. It cannot substitute for that missing result.
 
-For a new attempt pre-cache the model, mount prediction adapters 503, 547 and 593 in their plan-SEED directories under /tmp/weights, allow a longer timeout and use a fresh directory. The generator checks the three recorded digests. It scores only a complete rollout.
+For a new attempt return to the entry root, reset PYTHONPATH to that root, pre-cache the model, mount prediction adapters 503, 547 and 593 in their plan-SEED directories under /tmp/weights, allow a longer timeout and use a fresh directory. The generator checks the three recorded digests. It scores only a complete rollout.
 
 ```sh
-python -m "$m.scale.fresh" --generate /tmp/weights --out /tmp/new-fresh
+python -m competition.metric_twins.claims.act.forecast.scale.fresh --generate /tmp/weights --out /tmp/new-fresh
 ```

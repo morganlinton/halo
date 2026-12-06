@@ -82,6 +82,10 @@ def check_brief(brief, ledger, extra):
         raise ValueError("A wrong finish lacks a prediction counterexample")
     require(brief, f"All {selected['false_done']} wrong finishes")
     original = read("scale/results/retry-review.json")["final"]["plan1-503"]
+    review = original["review"]
+    require(brief, row("Guided review alone", review["verified"], review["wrong"], review["withheld_or_timeout"]))
+    retry = original["retry"]
+    require(brief, f"fixed {retry['wrong_to_verified']} wrong repairs but broke {retry['verified_to_wrong']} correct")
     thresholds = read("scale/results/thresholds.json")
     external = read("scale/independent_results/summary.json")
     policies = [original["writer"], *thresholds["503"].values(), external["retry"], external["direct"]]

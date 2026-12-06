@@ -2,7 +2,9 @@
 
 Meta post-training (`ft-meta`) on `meta-models/Muse-Glimmer-30B`. Team lead: @morganlinton
 
-Two Python wrappers pass a weak test. Either can still be wrong. We used Halo LoRA to teach Glimmer to predict the requested behavior before probing, editing and checking its work. A separate checker searches for counterexamples. A whole pair requires verified finishes for both requests on all four installations.
+**How often does an agent say “done” on a broken repair?** On the same 1,432 installations, guided review and one scripted retry cut wrong finishes from 443 to 39. This retrospective result depends on extra work at inference. Training alone failed the safety test below.
+
+Two Python wrappers can pass a weak test and still be wrong. We used Halo LoRA to teach Glimmer to predict the requested behavior before probing, editing and checking its work. A separate checker searches for counterexamples. A whole pair requires verified finishes for both requests on all four installations.
 
 **Prediction failed our safety criterion.** We required no increase in wrong finishes. Each seed saw the same 179 held-out pairs.
 
@@ -20,19 +22,22 @@ Prediction gained 13.97 percentage points across 537 pair attempts but made 384 
 | Retrospective policy, 1,432 installations | Verified | Wrong | Unresolved |
 | --- | ---: | ---: | ---: |
 | Selected writer | 686 | 443 | 303 |
+| Guided review alone | 651 | 0 | 781 |
 | Guided review and scripted retry | 1008 | 39 | 385 |
 | Require at least one of two other adapters to agree | 1004 | 1 | 427 |
 | Require both to agree | 865 | 0 | 567 |
 | DeepSeek review and retry | 984 | 0 | 448 |
 | DeepSeek and script alone | 1212 | 0 | 220 |
 
-DeepSeek and the script alone verified more finishes than the reviewed writer with the same zero wrong claims. The middle threshold was exploratory. Requiring both votes withheld one more wrong finish and 139 more correct ones.
+Review alone withheld every wrong claim here. Retrying fixed 357 wrong repairs but broke 3 correct ones. DeepSeek with the script alone outperformed the reviewed writer. Unresolved includes withheld claims and timeouts. The middle threshold was exploratory. Requiring both votes withheld one more wrong finish and 139 more correct ones.
 
 On 16 fresh pairs, three-way agreement cut wrong finishes from 9 to 0 and cost 11 verified finishes (107 to 96) under scripted repair. The full fresh agent run timed out after 54 of 128 episodes. We report no full score. Separately, Linkup informed 64 Python version pairs. The scripted teacher passed 512 cases. Glimmer has no score on them.
 
-Three H200 evaluations matched both saved action logs exactly. The partial refit diverged at step three for an unresolved reason. Full retraining remains unverified.
+**Reproduce from the checkout root.** The CPU command replays Glimmer review from saved actions. The H200 command scores the original and selected writer only. First follow the [mount and image instructions](metric_twins/claims/act/forecast/scale/RERUN.md). Three H200 evaluations matched both saved action logs exactly. The partial refit ran 20 of 234 steps. Loss first visibly differed at step three for an unresolved reason. Full retraining remains unverified.
 
 ```sh
+python -m competition.metric_twins.claims.act.forecast.scale.thresholds --selected
+# H200 with the selected adapter mounted
 bash competition/metric_twins/claims/act/forecast/scale/compare.sh /tmp/repair-eval /tmp/selected
 ```
 

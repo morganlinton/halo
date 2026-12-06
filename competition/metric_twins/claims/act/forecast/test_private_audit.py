@@ -29,3 +29,17 @@ def test_threshold_replay_is_nested():
             for field in ("verified", "wrong", "whole_pair"):
                 assert rows[higher].get(field, 0) <= rows[lower].get(field, 0)
             assert rows[higher]["withheld_or_timeout"] >= rows[lower]["withheld_or_timeout"]
+
+
+def test_selected_replay_accounts_for_repairs_that_regressed():
+    rows = thresholds.summarize(selected=True)
+    writer, review, retry = (rows[k] for k in ("writer", "review", "retry"))
+    assert review["wrong"] == 0
+    assert retry["verified"] == review["verified"] + retry["wrong_to_verified"]
+    assert retry["verified_to_wrong"] == 3
+    assert retry["wrong"] - retry["verified_to_wrong"] == 36
+    assert writer["wrong"] - retry["wrong_to_verified"] - 36 == 50
+    assert writer["verified"] - retry["retained_verified"] - retry["verified_to_wrong"] == 32
+    assert retry["withheld_or_timeout"] == writer["withheld_or_timeout"] + 50 + 32
+    assert rows["at_least_one"]["wrong"] == 1
+    assert rows["agreement"]["wrong"] == 0

@@ -1,4 +1,5 @@
 import json
+import subprocess
 import sys
 from unittest.mock import patch
 
@@ -39,3 +40,16 @@ def test_training_prefix_distinguishes_rounding_from_drift():
     assert not any(compare(original, replay)["first_displayed_difference"].values())
     replay[0].update(loss=1.235, matches=False)
     assert compare(original, replay)["first_displayed_difference"]["loss"]["step"] == 1
+
+
+def test_comparison_rejects_missing_or_corrupt_adapter_before_inference(tmp_path):
+    out = tmp_path / "scores"
+    command = ["bash", str(ROOT / "compare.sh"), str(out), str(tmp_path)]
+    missing = subprocess.run(command, capture_output=True, text=True)
+    assert missing.returncode and "Missing or empty" in missing.stderr
+    assert not out.exists()
+    for name in ("adapter_config.json", "adapter_model.safetensors", "weights.sha256"):
+        (tmp_path / name).write_text("invalid")
+    corrupt = subprocess.run(command, capture_output=True, text=True)
+    assert corrupt.returncode and "digest mismatch" in corrupt.stderr
+    assert not out.exists()

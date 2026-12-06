@@ -7,4 +7,10 @@ Everything remains private. The [draft](SUBMISSION.md) and [results](metric_twin
 - [ ] **Approve public release.** Choose the public fork branch and Hugging Face destinations. Authorize publication of the code, selected adapter, training and evaluation datasets, writeup, applicable partner materials and X post. Review any required sanitized trajectories before release.
 - [ ] **Authorize final submission separately.** After reviewing section 7 and the filled links, explicitly approve setting `final_review: true` and pushing the final matching commits.
 
-After authorization, the release work includes preparing a direct public fork of White Circle’s Halo, checking App access, publishing and testing anonymous downloads, filling all public links and the branch name, checking the manifest and secrets again, and verifying both remote commit IDs before cutoff. The working repository stays private.
+## Release order after approval
+
+1. Use the organizer setup process for a direct public fork of White Circle’s Halo. Confirm the App can read it. Keep the working repository private.
+2. Publish the approved adapter and both datasets with competition cards on Hugging Face. Verify all three downloads signed out. Replace the private mount instructions with exact public revisions and check the weight digest.
+3. Publish the approved writeup on a Hugging Face Space or Lovable, including team lead, platform usage, limits and reproduction steps. Publish the approved X post linking it. Complete applicable partner links and disclosures.
+4. Fill the manifest links and public branch name. Check anonymous replay, attribution, team access, schema, history size and secrets again. Report any remaining rerun limits before final approval.
+5. Read section 7 together. Only after separate approval, enable final review and push matching final commits privately and to the named public branch. Verify both hashes and public access before the confirmed cutoff.

@@ -1,5 +1,15 @@
 # Can Glimmer tell when its repair works?
 
+## Which wrong finishes did review prevent?
+
+On the selected writer’s 1,432 installations, guided original Glimmer reviewed the proposed result against its own prediction. Review alone accepted 651 correct finishes and no wrong ones. It withheld 35 correct claims alongside all 443 wrong ones. The other 303 installations had timed out.
+
+One scripted retry on rejected claims corrected 357 wrong repairs. Of the 443 initially wrong, 36 still ended wrong and 50 stayed unresolved. Of the 35 rejected correct repairs, the retry broke three and left 32 unresolved. That accounts for all 39 wrong finishes and 385 unresolved attempts after retry. A gate can therefore look safe by withholding work, and an automatic retry can damage working code. Report verified, wrong and unresolved together. These retrospective counts reuse the same installations.
+
+Replay the [saved decisions](scale/results/retry-review.json) from the checkout root with `python -m competition.metric_twins.claims.act.forecast.scale.thresholds --selected`. The output compares the writer, review, retry, at least one extra vote and both extra votes (agreement).
+
+## Earlier studies
+
 The earlier no-example comparison scored 117 versus 131 verified finishes in 192 attempts. Each experiment below changes the task or interface. Compare arms within a row. A repeated installation or seed adds observations of the same request.
 
 | Experiment | What changed | Evidence |
