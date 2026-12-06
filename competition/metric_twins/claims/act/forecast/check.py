@@ -53,7 +53,11 @@ def main():
         if review.audit(control=control) != read(root / f"review{suffix}.json"):
             raise ValueError(f"Independent review changed for {control}")
     points.verify()
-    hashes = [p.read_text().strip() for p in ROOT.rglob("weights.sha256")]
+    hashes = [
+        p.read_text().strip()
+        for folder in (root, ROOT / "pilot", ROOT / "repeat")
+        for p in folder.rglob("weights.sha256")
+    ]
     if len(set(hashes)) != 12 or len(hashes) != 12:
         raise ValueError("Expected twelve distinct adapters")
     sys.stdout.write("All matched runs, executable repeats and diagnostic replays verified.\n")

@@ -134,7 +134,9 @@ After the program replications, we replayed the first generated plan and replace
 
 The exact checker also handles chains of the supported literal operations in proposed plans. We check the final wrappers separately. A perfect plan tells us what the ticket requires. It does not tell us what the dependency has already done.
 
-## Next experiment (prepared, no model scores)
+## Changed helpers
+
+[Recorded scores](transfer_results/comparison.json) cover every seed. See the [interpretation](FINDINGS.md#changed-helpers-and-ci-policies).
 
 Can two identical wrappers need different patches for the same request? We teach two groups the same nine requests. The ordinary group sees correct helpers and helpers that leave input alone. The varied group also sees helpers that double or quadruple the source character. Training examples use the observed intermediate value to select a repair, run the tools again and stop only after the outputs match and the check passes. Both groups use the program interface. Each has 180 decisions. The pinned tokenizer counts 71,332 and 71,540 tokens respectively.
 

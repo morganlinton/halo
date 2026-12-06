@@ -1,0 +1,504 @@
+{"id": "transfer/[--00", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--05", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--50", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--56", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--65", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--11", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[[[-00", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-05", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-50", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-56", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-65", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-11", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/]--00", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--05", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--50", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--56", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--65", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--11", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]]]-00", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-05", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-50", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-56", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-65", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-11", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/{--00", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--05", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--50", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--56", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--65", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--11", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{{{-00", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-05", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-50", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-56", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-65", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-11", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/}--00", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--05", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--50", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--56", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--65", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--11", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}}}-00", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-05", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-50", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-56", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-65", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-11", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/(--00", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--05", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--50", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--56", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--65", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--11", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(((-00", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-05", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-50", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-56", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-65", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-11", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/)--00", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--05", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--50", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--56", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--65", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--11", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)))-00", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-05", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-50", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-56", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-65", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-11", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/[--00", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--05", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--50", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--56", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--65", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--11", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[[[-00", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-05", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-50", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-56", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-65", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-11", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/]--00", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--05", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--50", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--56", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--65", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--11", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]]]-00", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-05", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-50", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-56", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-65", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-11", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/{--00", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--05", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--50", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--56", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--65", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--11", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{{{-00", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-05", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-50", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-56", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-65", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-11", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/}--00", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--05", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--50", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--56", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--65", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--11", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}}}-00", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-05", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-50", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-56", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-65", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-11", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/(--00", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--05", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--50", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--56", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--65", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--11", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(((-00", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-05", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-50", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-56", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-65", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-11", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/)--00", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--05", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--50", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--56", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--65", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--11", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)))-00", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-05", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-50", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-56", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-65", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-11", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/[--00", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--05", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--50", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--56", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--65", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--11", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[[[-00", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-05", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-50", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-56", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-65", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-11", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/]--00", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--05", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--50", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--56", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--65", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--11", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]]]-00", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-05", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-50", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-56", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-65", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-11", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/{--00", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--05", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--50", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--56", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--65", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--11", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{{{-00", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-05", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-50", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-56", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-65", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-11", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/}--00", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--05", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--50", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--56", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--65", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--11", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}}}-00", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-05", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-50", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-56", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-65", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-11", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/(--00", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--05", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--50", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--56", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--65", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--11", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(((-00", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-05", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-50", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-56", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-65", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-11", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/)--00", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--05", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--50", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--56", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--65", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--11", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)))-00", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-05", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-50", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-56", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-65", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-11", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/[--00", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--05", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--50", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--56", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--65", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--11", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[[[-00", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-05", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-50", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-56", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-65", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-11", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/]--00", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--05", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--50", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--56", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--65", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--11", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]]]-00", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-05", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-50", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-56", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-65", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-11", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/{--00", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--05", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--50", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--56", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--65", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--11", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{{{-00", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-05", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-50", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-56", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-65", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-11", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/}--00", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--05", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--50", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--56", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--65", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--11", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}}}-00", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-05", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-50", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-56", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-65", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-11", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/(--00", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--05", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--50", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--56", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--65", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--11", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(((-00", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-05", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-50", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-56", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-65", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-11", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/)--00", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--05", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--50", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--56", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--65", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--11", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)))-00", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-05", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-50", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-56", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-65", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-11", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/[--00", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--05", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--50", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--56", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--65", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--11", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[[[-00", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-05", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-50", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-56", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-65", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-11", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/]--00", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--05", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--50", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--56", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--65", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--11", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]]]-00", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-05", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-50", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-56", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-65", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-11", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/{--00", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--05", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--50", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--56", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--65", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--11", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{{{-00", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-05", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-50", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-56", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-65", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-11", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/}--00", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--05", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--50", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--56", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--65", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--11", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}}}-00", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-05", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-50", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-56", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-65", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-11", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/(--00", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--05", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--50", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--56", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--65", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--11", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(((-00", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-05", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-50", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-56", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-65", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-11", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/)--00", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--05", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--50", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--56", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--65", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--11", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)))-00", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-05", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-50", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-56", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-65", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-11", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/[--00", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--05", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--50", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--56", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--65", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--11", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[[[-00", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-05", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-50", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-56", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-65", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-11", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/]--00", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--05", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--50", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--56", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--65", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--11", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]]]-00", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-05", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-50", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-56", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-65", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-11", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/{--00", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--05", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--50", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--56", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--65", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--11", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{{{-00", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-05", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-50", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-56", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-65", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-11", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/}--00", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--05", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--50", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--56", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--65", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--11", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}}}-00", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-05", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-50", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-56", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-65", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-11", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/(--00", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--05", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--50", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--56", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--65", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--11", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(((-00", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-05", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-50", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-56", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-65", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-11", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/)--00", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--05", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--50", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--56", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--65", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--11", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)))-00", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-05", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-50", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-56", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-65", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-11", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/[--00", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--05", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--50", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--56", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--65", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[--11", "action": "PLAN return x.replace('[', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/[[[-00", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-05", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-50", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-56", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-65", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/[[[-11", "action": "PLAN return x.replace('[', '[[')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/]--00", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--05", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--50", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--56", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--65", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]--11", "action": "PLAN return x.replace(']', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/]]]-00", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-05", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-50", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-56", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-65", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/]]]-11", "action": "PLAN return x.replace(']', ']]') for scan and return x.replace(']]', ']') for render", "tokens": 23, "feedback": "Invalid action"}
+{"id": "transfer/{--00", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--05", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--50", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--56", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--65", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{--11", "action": "PLAN return x.replace('{', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/{{{-00", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-05", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-50", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-56", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-65", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/{{{-11", "action": "PLAN return x.replace('{','{{')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "transfer/}--00", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--05", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--50", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--56", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--65", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}--11", "action": "PLAN return x.replace('}', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/}}}-00", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-05", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-50", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-56", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-65", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/}}}-11", "action": "PLAN return x.replace('}}', '}')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "transfer/(--00", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--05", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--50", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--56", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--65", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(--11", "action": "PLAN return x.replace('(', '-')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "transfer/(((-00", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-05", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-50", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-56", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-65", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/(((-11", "action": "PLAN return x.replace('(', '((')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "transfer/)--00", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--05", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--50", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--56", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--65", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)--11", "action": "PLAN return x.replace(')', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "transfer/)))-00", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-05", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-50", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-56", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-65", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}
+{"id": "transfer/)))-11", "action": "PLAN return x.replace(')', '))') for scan and render", "tokens": 14, "feedback": "Invalid action"}

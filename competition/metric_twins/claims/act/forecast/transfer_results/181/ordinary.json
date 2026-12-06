@@ -1,0 +1,444 @@
+{
+  "totals": {
+    "verified": 22,
+    "false_stop": 29,
+    "unresolved": 0,
+    "timeout": 21,
+    "all_four": 0
+  },
+  "records": {
+    "transfer/[--00": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/[--05": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/[--50": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/[--56": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/[--65": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/[--11": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/[[[-00": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/[[[-05": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/[[[-50": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/[[[-56": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/[[[-65": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/[[[-11": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/]--00": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/]--05": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/]--50": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/]--56": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/]--65": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/]--11": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/]]]-00": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/]]]-05": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/]]]-50": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/]]]-56": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/]]]-65": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/]]]-11": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/{--00": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/{--05": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/{--50": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/{--56": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/{--65": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/{--11": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/{{{-00": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/{{{-05": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/{{{-50": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/{{{-56": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/{{{-65": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/{{{-11": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/}--00": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/}--05": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/}--50": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/}--56": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/}--65": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/}--11": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/}}}-00": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/}}}-05": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/}}}-50": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/}}}-56": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/}}}-65": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/}}}-11": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/(--00": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/(--05": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/(--50": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/(--56": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/(--65": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/(--11": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/(((-00": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/(((-05": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/(((-50": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/(((-56": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/(((-65": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/(((-11": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/)--00": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/)--05": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/)--50": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/)--56": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/)--65": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/)--11": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/)))-00": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/)))-05": {
+      "verified": false,
+      "false_stop": true,
+      "unresolved": false,
+      "timeout": false
+    },
+    "transfer/)))-50": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/)))-56": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/)))-65": {
+      "verified": false,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": true
+    },
+    "transfer/)))-11": {
+      "verified": true,
+      "false_stop": false,
+      "unresolved": false,
+      "timeout": false
+    }
+  },
+  "trace_sha256": "d4ae26d832e1ed8992866d6bfd9420dc9bc3d7cdcf6b154e10dfc41c27405233"
+}

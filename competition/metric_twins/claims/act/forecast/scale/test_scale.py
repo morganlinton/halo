@@ -1,7 +1,10 @@
 import json
 from unittest.mock import patch
 
+import pytest
+
 from . import run, teacher, world
+from .report import contrast
 
 
 def test_matched_data_and_two_passes(tmp_path):
@@ -36,3 +39,16 @@ def test_replay_and_no_edit_control(tmp_path):
                 stream.write(json.dumps({"id": key, "action": action, "feedback": feedback}) + "\n")
     result = run.score(path, "dev")["totals"]
     assert result["whole_pair"] == 48 and result["preserved"] == 96 and result["false_done"] == 0
+
+
+def test_paired_decision_requires_safety_and_matched_tickets():
+    families = {"a": 7, "b": 8}
+    control = {s: {k: {"whole_pair": 0, "false_done": 0} for k in families} for s in world.SEEDS}
+    better = {s: {k: {"whole_pair": 1, "false_done": 0} for k in families} for s in world.SEEDS}
+    result = contrast(control, better, families)
+    assert result["interval"] == [1, 1] and result["passes_rule"]
+    better[503]["a"]["false_done"] = 1
+    assert not contrast(control, better, families)["passes_rule"]
+    del better[503]["a"]
+    with pytest.raises(ValueError, match="ticket"):
+        contrast(control, better, families)

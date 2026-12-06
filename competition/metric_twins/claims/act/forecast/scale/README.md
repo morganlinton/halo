@@ -31,3 +31,9 @@ python -m "$m.run" evaluate /tmp/dev dev --weights /tmp/run/compare-503
 python -m "$m.run" verify /tmp/dev dev
 python -m "$m.run" evaluate /tmp/final final --weights /tmp/run/compare-503
 ```
+
+## Frozen candidates and replay
+
+Evaluate original Glimmer and five recipes at each of seeds 503, 547 and 593. Plain and compare each get one pass and two passes. Plan gets one pass. The second pass reshuffles the first pass and continues the same schedule. Compare both doses against their own ordinary controls. One pass remains primary. Every checkpoint goes to final regardless of development rank. A separate prompted baseline may illustrate sensitivity to tool syntax. Report it separately.
+
+Run `python -m competition.metric_twins.claims.act.forecast.scale.report competition/metric_twins/claims/act/forecast/scale/results final` once all traces are present. Replace final with dev for development. The report replays each action, checks feedback, rejects incomplete sessions and recomputes the paired interval. The five family omissions show sensitivity to the mixture of tasks.

@@ -85,7 +85,12 @@ A [scripted repair](adapt.py) starts with the generated plan, infers how many co
 
 Original Glimmer exhausted the action budget on every dependency test under strict parsing. Its first proposals often included a return keyword and a second action. Removing these yielded 21 correct plans on the same 24 cases. Translating a function-style replace call into method syntax yielded 24. The same script then verified all 24. We chose these syntax conversions after reading the outputs and applied them to both arms. This [sensitivity check](results/format-audit.json) changes the parser and replaces later model decisions. It leaves the original scores intact. It shows why format compliance alone is a poor measure of reasoning.
 
-The [next matched curriculum](README.md#next-experiment-prepared-no-model-scores) teaches different edits for identical requirements and has a separate transfer quiz. Only the scripted teacher has attempted it.
+## Changed helpers and CI policies
+
+The [changed-helper quiz](transfer_results/comparison.json) used the same 72 installations at seeds 137, 181 and 223. Ordinary training verified 20, 22 and 19 finishes. Varied practice verified 9, 6 and 7. False stops fell from 85 to 71 across the three runs, while timeouts rose from 70 to 123. Neither arm solved a complete marker group. Original Glimmer timed out on every installation.
+
+The [CI policy experiment](ci/results/summary.json) also missed its target. On 32 fresh cases repeated at seeds 307, 349 and 401, ordinary training recovered 1, 0 and 1 broken policies with the required evidence. Training on distinguishing tests recovered none. It preserved more working starts (38 versus 13 across seeds) and made more false claims (45 versus 40). See the [longer-history replay](ci/results/crosscheck.json) and the [scaled study design](scale/README.md).
+
 
 ## Reviewing other agents
 
