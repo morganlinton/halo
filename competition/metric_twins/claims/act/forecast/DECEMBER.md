@@ -103,11 +103,11 @@ All three [paired rehearsals](scale/repeats) reproduced both original action log
 
 ## Posted credit changes
 
-Balances checked December 6 around 09:18 Pacific. Nebius displayed an earlier usage refresh. Charges can settle later. These are account-wide changes from the campaign opening balances.
+Balances checked December 6 around 09:27–09:29 Pacific. Nebius still displayed its 16:02 UTC refresh, before the external review calls. The last Modal reading followed CPU verification. Charges can settle later. These are account-wide changes from the campaign opening balances.
 
 | Provider | Opening USD | Posted balance USD | Decrease USD |
 | --- | ---: | ---: | ---: |
-| Modal | 90.89 | 0.38 | 90.51 |
+| Modal | 90.89 | 0.36 | 90.53 |
 | Hugging Face | 95.50 | 0.42 | 95.08 |
 | Nebius | 99.80 | 1.86 | 97.94 |
 | Linkup after coupon | 120.000 | 0.708 | 119.292 |
@@ -185,3 +185,13 @@ First-call review and retry fixed 391 wrong claims and withheld 93 previously co
 We also explored asking Glimmer to approve only the additional predictions. Keeping the original 304 plans and requiring guided original agreement on additions yielded 1,324 verified, zero wrong and 161 whole pairs. Prediction seeds 503, 547 and 593 yielded 1,264/4/146, 1,336/0/165 and 1,320/0/161 respectively in that same order of metrics. Only one beat guided original on verified finishes with no wrong claims. The chosen seed let four mistakes through. The [complete comparison](scale/independent_results/fallback.json) includes ordinary and comparison training. An absent first-turn plan cannot vote, which disadvantages policies that start with another action. We made no new checkpoint selection.
 
 The larger first pass used 159,652 input and 261,161 output tokens. The second calls used 24,239 input tokens including 3,456 cached, and 115,246 output tokens. At the [listed Nebius rates](https://nebius.com/models/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast), retained responses cost an estimated $0.0653832 on the fresh check, $0.7225776 on the larger check and $0.289101672 on second calls. The total estimate is $1.077062472. A collection interrupted by HTTP 529 resumed from saved replies. Billing can include attempts without saved usage. Do not add this estimate to an account balance change without checking settlement.
+
+### What a clean checkout reproduced
+
+We cloned the private remote at 68a56cb8. The full CPU replay matched the saved results, including the external controls. The headline, all three paired evaluation digests and 3,875 repair-study points matched their records. The measurement check covers the repair study subset of the manifest. It does not independently rerun earlier projects. The private package passed all 14 file checksums.
+
+With the entry evaluator exported beside clean upstream db5cca3f2, the training preparation regenerated the same 4,212 rows and 1,594,163 tokens by recorded token count. The training file matched the packaged bytes. Both recipe tests passed there, including the check of the configuration handed to the training subprocess. That test intercepts the launch. CPU scoring reproduced the selected totals. The three full GPU evaluations used the entry checkout. A full independent refit and a GPU run launched from upstream remain unverified. The longest paired evaluation took 42 minutes rounded up. The manifest template excludes model training and evaluation from the general 30-minute rerun budget.
+
+The private handoff keeps publication fields empty. Before release, confirm attribution and team membership, the public fork branch and App access, model and dataset destinations, the public writeup, post and partner demonstration links. Check which partner materials and trajectories apply. Keep the development selection and the failed safety outcome visible. The [competition page](https://whitecircle.com/halo/competition) lists December 13 while the repository README still lists December 10. Confirm the exact cutoff against the latest organizer announcement.
+
+The [final pinned image check](private_verification.json) ran on Modal CPU at the same commit. Ruff passed. The project suite reported 315 passed, three warnings and 11 passing subtests. Full offline replay passed in 194.47 seconds. We checked the frozen version catalog, reference hashes and overlap screen separately. The upstream conventions failures described above remain outside this project test count. Subsequent edits record the checks and clarify the draft. GitHub showed one collaborator and one commit author. No public remote was configured.
