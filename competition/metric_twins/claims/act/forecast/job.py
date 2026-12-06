@@ -1,5 +1,6 @@
 """Bound the private run and persist partial results if it is interrupted."""
 
+import os
 import subprocess
 import tarfile
 from pathlib import Path
@@ -17,7 +18,7 @@ app = modal.App("halo-predict-before-probing")
     cpu=(2, 4),
     memory=(32768, 81920),
     volumes={"/results": volume},
-    timeout=2220,
+    timeout=int(os.environ.get("FORECAST_TIMEOUT", "2220")),
     startup_timeout=180,
     retries=0,
     max_containers=1,
@@ -25,7 +26,7 @@ app = modal.App("halo-predict-before-probing")
     serialized=True,
     include_source=False,
 )
-def run(tag: str):
+def run(tag: str, first: str = ""):
     if not tag.isalnum():
         raise ValueError("Invalid tag")
     root = Path("/tmp/source")
@@ -33,9 +34,11 @@ def run(tag: str):
     with tarfile.open("/input/source.tar.gz") as source:
         source.extractall(root, filter="data")
     out = Path("/results") / tag
-    with subprocess.Popen(
-        ["python3", "-u", "-m", "competition.metric_twins.claims.act.forecast.run", out], cwd=root
-    ) as proc:
+    module = "competition.metric_twins.claims.act.forecast."
+    if first and not first.isalnum():
+        raise ValueError("Invalid study")
+    args = [module + "follow", out, Path("/results") / first] if first else [module + "run", out]
+    with subprocess.Popen(["python3", "-u", "-m", *args], cwd=root) as proc:
         while True:
             try:
                 status = proc.wait(timeout=60)

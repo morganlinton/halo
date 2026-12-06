@@ -60,14 +60,14 @@ def summarize(rows, reverse):
     if reverse:
         result["both_targeted"] = sum(
             all(rows[f"{2 * i + d:02}-{ab}"]["targeted"] for d in (0, 1))
-            for i in range(4)
+            for i in range(len(groups) // 2)
             for ab in ("00", "01", "10", "11")
         )
     return result
 
 
-def report(path, independent=True):
-    states = sessions()
+def report(path, independent=True, factory=sessions):
+    states = factory()
     for line in path.read_text().splitlines():
         r = json.loads(line)
         e = states[r["id"]]
@@ -79,9 +79,10 @@ def report(path, independent=True):
     rows = {k: grade(e, independent) for k, e in states.items()}
     totals = {
         name: summarize(
-            {k.split("/")[1]: r for k, r in rows.items() if k.startswith(name + "/")}, name in ("reverse", "blind")
+            {k.split("/")[1]: r for k, r in rows.items() if k.startswith(name + "/")},
+            name in ("reverse", "blind", "simple", "revealing"),
         )
-        for name in ("legacy", "reverse", "delete", "blind")
+        for name in sorted({k.split("/")[0] for k in states})
     }
     return {"totals": totals, "records": rows}
 

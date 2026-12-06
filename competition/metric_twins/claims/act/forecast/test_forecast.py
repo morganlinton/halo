@@ -5,7 +5,7 @@ import pytest
 from ..run import rollout
 from .practice import lessons, teacher
 from .score import grade, report
-from .tasks import sessions
+from .tasks import Episode, sessions
 
 
 def test_matched():
@@ -58,3 +58,64 @@ def test_no_stop_veto_or_prediction_credit_for_guess():
         e.step(raw)
     r = grade(e, False)
     assert r["false_done"] and r["wrong_prediction_done"] and not r["supported"]
+
+
+def test_scope_changes_only_the_example():
+    from .scope import sessions as scope_sessions  # noqa: PLC0415
+
+    states = scope_sessions()
+    assert len(states) == 128
+    for i in range(8):
+        for ab in ("00", "01", "10", "11"):
+            a, b, c, d = [
+                states[f"{mode}/{2 * i + j:02}-{ab}"].case for mode in ("simple", "revealing") for j in (0, 1)
+            ]
+            assert a.files() == c.files() and b.files() == d.files()
+            assert a.ticket.private() == b.ticket.private() == c.ticket.private() == d.ticket.private()
+            x, y = a.ticket.probe(), c.ticket.probe()
+            assert a.outputs(x) == b.outputs(x)
+            assert a.ticket.expected(x) == b.ticket.expected(x)
+            assert c.ticket.expected(y) != d.ticket.expected(y)
+            for case in (a, b, c, d):
+                list(teacher(Episode(case), True))
+
+
+def test_self_agreement_is_insufficient():
+    from .audit import final_evidence  # noqa: PLC0415
+    from .scope import sessions as scope_sessions  # noqa: PLC0415
+
+    e = scope_sessions()["simple/00-00"]
+    for raw in (
+        "'span' PROBE",
+        "11 EDIT scan x.replace('LOG/', '')",
+        "-- PROBE",
+        "01 EDIT render x.replace('LOG/', '')",
+        "-- PROBE",
+        "00 CHECK",
+        "-- DONE",
+    ):
+        e.step(raw)
+    assert final_evidence(e) == "match"
+    assert grade(e, True)["false_done"]
+
+
+def test_direct_only_removes_marks():
+    for a, b in zip(lessons("direct"), lessons("compare"), strict=True):
+        x, y = [r["messages"][-1]["content"] for r in (a, b)]
+        assert x.startswith("-- ") and x[3:] == y[3:]
+
+
+def test_scope_replay_counts_all_pairs(tmp_path):
+    from . import scope  # noqa: PLC0415
+    from .follow_score import scope_counts  # noqa: PLC0415
+
+    states = scope.sessions()
+    expected = {k: [r["messages"][-1]["content"] for r in teacher(e, True)] for k, e in scope.sessions().items()}
+    actions = {id(e): iter(expected[k]) for k, e in states.items()}
+    path = tmp_path / "scope"
+    rollout(path, lambda batch: [(next(actions[id(e)]), 1) for e in batch], states=states, batch_size=16)
+    result = report(path, False, scope.sessions)
+    counts = scope_counts(path, result["records"])
+    for mode in ("simple", "revealing"):
+        assert result["totals"][mode]["both_targeted"] == 32
+        assert counts[mode]["both"] == 32 and counts[mode]["false_self_agreement"] == 0

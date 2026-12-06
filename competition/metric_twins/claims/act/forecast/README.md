@@ -21,3 +21,18 @@ python -m "$m.run" "$out" && python -m "$m.score" --root "$out" --record
 ```
 
 The run writes adapters, configs, training hashes and raw actions. Scoring replays every action and independently executes the restricted Python repairs on private inputs. The job wrapper only provides Modal resources and periodic volume commits.
+
+## Follow-up design
+
+We specified a matched direct control and a second diagnostic before seeing the first study's predictions. Direct learns the same repairs and probes with a neutral prefix throughout. Compare adds mismatch flags. Predict adds the initial forecast to compare. Match all three token budgets within 5%. Direct runs in a separate job with the same pinned image, hardware, seeds and decoding.
+
+Nebius DeepSeek supplied eight new pairs of scope requests in one conversation. Each pair contrasts removing one edge marker with removing all copies. With one marker at the specified edge, the correct example output is identical for both requests. Adding an internal copy separates them. For each ticket and installation we hold the code, requirement and private tests fixed across these two probes. Across the opposite requirements the installed helpers may differ, but the simple starting observation is identical.
+
+Report verified finishes, false stops, pairs with both directions verified and cases where the example passes but a DONE claim fails private checks. Compare the two probe conditions within each checkpoint. The self-agreement diagnostic would accept a stop only after a passing check and a final visible probe whose two outputs equal the initial prediction. It has no access to the answer key. Count false claims it would accept and verified finishes it would block. This is retrospective filtering. It cannot repair anything or establish what the agent would do after a rejected stop.
+
+```sh
+python -m "$m.follow" "$out/follow" "$out" --fresh
+python -m "$m.follow_score" --root "$out/follow" --record
+```
+
+Without `--fresh` the follow-up checks the first six adapters against archived hashes. For offline replay use `python -m "$m.score"`, `python -m "$m.audit"` and `python -m "$m.follow_score"`. The audit rebuilds the first two curricula and checks the training records.

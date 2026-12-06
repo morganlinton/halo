@@ -11,7 +11,7 @@ from ..evidence.world import TOOLS
 from .tasks import ARMS, Episode, practice
 
 
-def teacher(e, predict):
+def teacher(e, predict, direct=False):
     s = e.case
     while not e.done:
         last = s.history[-1][0].split()[1] if s.history else None
@@ -25,6 +25,8 @@ def teacher(e, predict):
             raw = repr(s.ticket.expected(s.ticket.probe())) + " PROBE"
         else:
             raw = "-- PROBE"
+        if direct:
+            raw = "-- " + raw.split(" ", 1)[1]
         yield {"messages": e.messages() + [{"role": "assistant", "content": raw}]}
         e.step(raw)
     if not s.solved() or not s.checked:
@@ -32,19 +34,19 @@ def teacher(e, predict):
 
 
 def lessons(arm):
-    rows = [r for s in practice().values() for r in teacher(Episode(s), arm == "predict")]
+    rows = [r for s in practice().values() for r in teacher(Episode(s), arm == "predict", arm == "direct")]
     random.Random(41).shuffle(rows)
     return rows
 
 
-def prepare(root):
-    for arm in ARMS:
+def prepare(root, arms=ARMS):
+    for arm in arms:
         folder = root / arm
         folder.mkdir(parents=True)
         write(folder / "vanilla.jsonl", lessons(arm))
 
 
-def measure(root):
+def measure(root, arms=ARMS):
     from transformers import AutoTokenizer  # noqa: PLC0415
 
     from ....muse.predict import MODEL, REVISION, TEMPLATE  # noqa: PLC0415
@@ -52,7 +54,7 @@ def measure(root):
     tok = AutoTokenizer.from_pretrained(MODEL, revision=REVISION)
     tok.chat_template = TEMPLATE.read_text()
     info = {}
-    for arm in ARMS:
+    for arm in arms:
         p = root / arm / "vanilla.jsonl"
         sizes = []
         for line in p.read_text().splitlines():
@@ -65,12 +67,13 @@ def measure(root):
         if len(sizes) != 180 or max(sizes) > 1024:
             raise ValueError("Unexpected training length")
         info[arm] = {"rows": len(sizes), "tokens": sum(sizes), "longest": max(sizes), "sha256": digest(p)}
-    if abs(info["predict"]["tokens"] / info["compare"]["tokens"] - 1) > 0.05:
+    if max(r["tokens"] for r in info.values()) / min(r["tokens"] for r in info.values()) > 1.05:
         raise ValueError("Unmatched tokens")
     return info
 
 
 if __name__ == "__main__":
     root = Path(sys.argv[1])
-    prepare(root)
-    (root / "training.json").write_text(json.dumps(measure(root), indent=2) + "\n")
+    arms = (*ARMS, "direct") if sys.argv[2:] == ["--direct"] else ARMS
+    prepare(root, arms)
+    (root / "training.json").write_text(json.dumps(measure(root, arms), indent=2) + "\n")
