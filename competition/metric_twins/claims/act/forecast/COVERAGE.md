@@ -72,3 +72,22 @@ We chose seed 503 on development data. It solved 40/179 held-out pairs. A whole 
 **Prediction failed our safety criterion.** Across three seeds it solved 346 versus 271 of 537 pair attempts against ordinary training (+13.97 percentage points), with **384 more wrong finishes** (589 versus 205 across 4,296 installations per arm). Our primary experiment added explicit comparison labels and solved 144/537. For seed 547, review and retry increased wrong finishes from 27 to 42.
 
 **Limits.** ARC-Easy fell from 32/32 to 30/32. On 16 fresh pairs with scripted repair, agreement cut errors from 9 to 0 and cost 11 verified finishes (107 to 96). The fresh agent run timed out after 54 of 128 episodes. We report no full score. Linkup informed 64 Python version pairs. The scripted teacher passed 512 cases. Glimmer has no score there.
+
+## Require both votes on replacement repairs
+
+**Exploratory only.** Both remaining wrong claims followed a scripted replacement. We noticed that before choosing this rule. Keep either vote when the original patch passes review. Require both extra votes whenever the script supplies the patch. Neither the writer identity nor the expected answer enters that decision.
+
+Cells show verified / wrong / unresolved on the same held-out attempts. The first three rows leave timed-out writers unresolved. The last three allow one scripted attempt from the untouched installation after timeout. All other checks stay fixed.
+
+| Policy | 503 | 547 | 593 | Pooled |
+| --- | ---: | ---: | ---: | ---: |
+| Either | 1004/1/427 | 1133/0/299 | 1187/1/244 | 3324/2/970 |
+| Both on replacements | 964/0/468 | 1121/0/311 | 1125/0/307 | 3210/0/1086 |
+| Both throughout | 865/0/567 | 457/0/975 | 507/0/925 | 1829/0/2467 |
+| Either, retry timeouts | 1238/1/193 | 1144/0/288 | 1232/1/199 | 3614/2/680 |
+| Both on replacements, retry timeouts | 1153/0/279 | 1128/0/304 | 1146/0/286 | 3427/0/869 |
+| Both throughout, retry timeouts | 1054/0/378 | 464/0/968 | 528/0/904 | 2046/0/2250 |
+
+At fixed effort the stricter replacement rule withheld 114 correct finishes to catch two errors. Allowing timeout repairs then recovered 217 correct finishes. The combination gained 103 correct finishes over candidate 1 overall, but lost five for writer 547 and 41 for writer 593. Against the equally funded timeout control it sacrificed 187 correct finishes. On development all three thresholds tied at 1121/0/31, or 1128/0/24 with timeout repairs. Development therefore provides no independent evidence for choosing the stricter threshold.
+
+Both catches repeat the same request and installation. Zero observed errors cannot establish safety. Keep candidate 1 as the headline. A future comparison should fix the retry budget and vote rule before collecting independent replacement errors. Run `python -m competition.metric_twins.claims.act.forecast.scale.retry_votes` for both splits. This diagnostic used saved predictions and spent $0.
