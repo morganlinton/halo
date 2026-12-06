@@ -96,6 +96,7 @@ def summarize(root, split):
         "runs": runs,
         "primary": contrast(arms["plain1"], arms["compare1"], families),
         "prediction_only": contrast(arms["plain1"], arms["plan1"], families),
+        "exploratory_cross_dose": contrast(arms["plain1"], arms["compare2"], families),
         "second_pass": contrast(arms["plain2"], arms["compare2"], families),
     }
 

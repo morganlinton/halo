@@ -77,3 +77,15 @@ Run the external module with an output directory, a local key file, installation
 After seeing the longer two-broken-helper results and before scoring mixed installations, we fixed this diagnostic. First check the public probe against the independent prediction. For claims that pass, try one more input. The simple control reverses the public input. The alternative enumerates public helper hypotheses consistent with the observed outputs. Compose each with the proposed patch. Search for the shortest string where a composition disagrees with the prediction, breaking ties lexically. Fall back to reversal if none exists. Run the chosen input against the actual wrappers. Only a real mismatch can reject an initially accepted claim.
 
 Selection uses the predicted function, visible patch and public probe. It has no access to the reference function or actual installed layers. It exploits this benchmark's restricted operation language and helper contract. Report wrong and correct claims retained by each policy, including results for the guided original reviewer. The mixed condition uses the same development requests with changed installations. Treat it as a diagnostic. Run the challenge module with short, long or mixed.
+
+## What the extra input found
+
+In the longer development run, MiniMax-M3 signed off on ticket 22d67803c483d1, direction 0, installation 00. Both wrappers should change every closing brace to 7 and preserve everything else. Both passed the initial probe and its reversal. The proposed patch also stripped tildes before a 7. The challenge selected the two-character input `~7`. Both returned `7`. The request required `~7`.
+
+We also applied this rule retrospectively to the final repair traces after seeing failures there. Run the transfer_check module. It reconstructs the initial helper outputs with identity wrappers, reads the visible final expressions, selects an input and probes the repaired behavior. The reviewer receives no reference expression. This grants review a separate probe budget beyond the original agent turns. A withheld finish earns zero credit. For a whole pair, all eight verified finishes must survive. Original Glimmer uses the extra syntax guide for its independent prediction. The comparison changes both the reviewer and its prompt.
+
+## Replay from the entry checkout
+
+Run `python -m competition.metric_twins.claims.act.forecast.replay_studies` for the selected comparison. Add `--all` to replay the other December studies. These commands use recorded actions on CPU. To regenerate the selected training rows in the pinned image, run `python -m competition.metric_twins.claims.act.forecast.scale.run prepare /tmp/practice plan 503` with a fresh output path.
+
+Run `python -m competition.metric_twins.claims.act.forecast.scale.probe_demo` for a single counterexample. The transfer check applies this probe retrospectively to saved finishes. The cross-dose contrast was added after seeing the second pass. It compares two comparison passes against one ordinary pass and uses unequal training budgets.

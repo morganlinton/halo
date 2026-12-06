@@ -44,3 +44,33 @@ The [one-character counterexample](scale/README.md#a-passing-test-with-a-one-cha
 We replayed the same 1,575 wrong and 2,285 verified finishes from the explicit comparison arm. We excluded 436 timeouts from sign-off. Agreement between wrappers let 730 wrong claims through. Requiring agreement with the agent’s first prediction let 585 through and withheld 502 verified finishes. Using a separate prediction from original Glimmer with the syntax guide let 28 wrong claims through and withheld 309 verified finishes. A missing prediction withholds approval. This comparison changes the model and prompt together. It measures filtering on saved trajectories. A flagged task still needs repair.
 
 The [outage study](recovery/README.md) tests a different response to missing evidence. All retry-trained seeds learned to report a persistent outage. A scripted retry did equally well on that condition. After a transient failure, training added 14 verified repairs over the rule across 768 attempts. One seed supplied 13 of those gains.
+
+## Choosing a second input
+
+Eight external models returned 3,072 responses on development requests. We retained malformed and truncated replies in the response counts. The short and long conditions each cover 768 attempts with both helpers broken. Mixed covers 1,536 attempts with one working helper. We froze the extra probe after examining long responses and before scoring mixed. The external models also supplied practice wording. These are related development cases.
+
+In mixed, 314 replies were invalid and 143 valid replies declined to sign off. Of the 1,079 claims, 28 were wrong. Checking the first example against the selected Glimmer prediction caught 10. Reversing the example added zero catches. Searching for a distinguishing input caught the other 18 and retained all 1,051 correct claims. Guided original Glimmer with the same search also caught all 28 but rejected 19 correct claims. The search algorithm contributes to this result. The model predicts a function. The algorithm selects the input and the simulator runs it.
+
+Run `python -m competition.metric_twins.claims.act.forecast.scale.probe_demo` to replay a patch that erased an existing tilde. See [all external replies and scores](scale/external_results) and the [probe selection method](scale/README.md#one-more-probe).
+
+On the harder held-out families the selected predictor often misunderstood the request. The retrospective check using guided original Glimmer on the three prediction-only agents retained 2,955 of 3,342 verified finishes and admitted 1 of 589 wrong ones. The selected predictor with the same check retained 1,590 and admitted 210. These are replay decisions with extra probes. They cannot establish that the agent repaired a rejected patch.
+
+## Training duration changes the answer
+
+Each cell lists seeds 503, 547 and 593 in order. Each seed sees the same 179 pairs and 1,432 installations. A wrong finish counts once per installation. Timeouts and invalid actions appear in the [full scores](scale/results/final.json).
+
+| Practice | Passes | Whole pairs solved | Wrong finishes |
+| --- | --- | --- | --- |
+| Ordinary | 1 | 148 / 88 / 35 | 26 / 119 / 60 |
+| Predict | 1 | 40 / 167 / 139 | 443 / 27 / 119 |
+| Predict and compare | 1 | 14 / 28 / 102 | 715 / 634 / 226 |
+| Ordinary | 2 | 0 / 21 / 28 | 636 / 592 / 582 |
+| Predict and compare | 2 | 171 / 148 / 75 | 17 / 128 / 170 |
+
+Prediction alone gained 13.97 percentage points over ordinary training but admitted 589 wrong finishes against 205. It failed the safety criterion. With two passes, comparison gained 64.25 points over ordinary training and reduced wrong finishes from 1,810 to 315. All three seeds improved. The within-family interval spans 61.63 to 66.85 points. Treating each of five families as a unit gives a two-sided sign-flip probability of 0.0625. Provider varies with arm here. The exploratory comparison against the stronger one-pass ordinary control gains 123 pair successes across seeds but adds 110 wrong finishes and uses twice the practice. These new tickets cannot resolve the earlier no-example result directly.
+
+We retained the development choice. Original Glimmer timed out on all 1,432 installations. The selected adapter verified 686, signed off incorrectly on 443 and timed out on 303. Guided original Glimmer with a scripted controller solved 134 whole pairs. See [controller checks](scale/results/final-checks.json) and [retrospective reviews](scale/results/transfer-check.json). The original model can often predict the requested behavior even when it struggles with the action protocol.
+
+## Can the agent use a release note?
+
+Linkup supplied the source material for the [version study](sources/README.md). On 394 held-out pairs, ordinary training solved 385, 381 and 388 in seed order 607, 613, 619. Prediction solved 379, 373 and 359. Swapping labels yielded 385, 382, 388 against 386, 380, 358. The control with the version hidden prevents documented success by construction. Functional successes out of 1,576 were 1,556, 1,176, 1,295 against 1,186, 1,408, 1,468. On the small backport check only prediction seed 619 solved a whole pair, and it solved just one. Strong scores on typical versions leave a real weakness at patch boundaries. [Every condition](sources/results/test.json).

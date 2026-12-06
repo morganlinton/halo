@@ -25,6 +25,33 @@ def points():
         if name != "base":
             for condition, row in conditions.items():
                 yield from compare(f"CI {condition} {name} vs original", ci["base"][condition], row)
+    for folder in sorted((ROOT / "scale/repeats").glob("paired*")):
+        repeat = json.loads((folder / "summary.json").read_text())
+        yield from compare(
+            f"same-job {folder.name} prediction vs original", repeat["base"]["totals"], repeat["trained"]["totals"]
+        )
+    for name in ("short", "long", "mixed"):
+        path = ROOT / "scale/external_results" / (name + "-challenge.json")
+        if path.exists():
+            for reviewer, counts in json.loads(path.read_text()).items():
+                for label in ("wrong", "correct"):
+                    for policy in ("reverse", "challenge"):
+                        yield {
+                            "label": f"Repair study external {name} {reviewer} {policy} vs single passed {label}",
+                            "baseline": counts["single_passed_" + label],
+                            "value": counts[policy + "_passed_" + label],
+                        }
+    reviews = ROOT / "scale/results/transfer-check.json"
+    if reviews.exists():
+        for agent, reviewers in json.loads(reviews.read_text()).items():
+            for reviewer, counts in reviewers.items():
+                for policy in ("single", "reverse", "challenge"):
+                    for outcome in ("verified", "wrong"):
+                        yield {
+                            "label": f"Repair study replay {agent} {reviewer} {policy} retained {outcome}",
+                            "baseline": counts.get(outcome, 0),
+                            "value": counts.get(f"{policy}_passed_{outcome}", 0),
+                        }
     primary = read("scale/results/primary.json")["runs"]
     for seed in (503, 547, 593):
         yield from compare(

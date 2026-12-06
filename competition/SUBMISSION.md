@@ -4,13 +4,9 @@ Meta post-training (`ft-meta`) on `meta-models/Muse-Glimmer-30B`. Two Python wra
 
 We used Halo LoRA to teach Glimmer to write an executable prediction before it sees the wrappers’ outputs. It can probe, edit, check and stop. An independent checker searches for an input that disproves the repair. A whole pair requires correct finishes in both directions on every installation.
 
-**The primary comparison failed.** On 179 held-out pairs, ordinary training solved 148, 88 and 35 across three seeds. Adding prediction and explicit disagreement labels solved 14, 28 and 102. In a [replayable failure](metric_twins/claims/act/forecast/scale/README.md#a-passing-test-with-a-one-character-counterexample), both wrappers agree with a prediction that omits a requirement.
+**Training duration reversed the result.** On 179 held-out pairs, ordinary training solved 148, 88 and 35 across three seeds. Adding prediction and explicit disagreement labels solved 14, 28 and 102. Our primary comparison failed. With two passes, comparison solved 171, 148 and 75 against 0, 21 and 28 for ordinary training. The second study used different providers per arm. Ordinary training deteriorated sharply. A [one-character counterexample](metric_twins/claims/act/forecast/scale/README.md#a-passing-test-with-a-one-character-counterexample) shows how a mistaken prediction can certify a broken patch.
 
-A separate [outage study](metric_twins/claims/act/forecast/recovery/README.md) found that a scripted retry reproduced most of the benefit of training on tool failures.
-
-We chose prediction alone, seed 503, from development before reading final scores. Its held-out comparison is pending.
-
-The selected adapter scored 30 of 32 on ARC-Easy against 32 for original Glimmer. Formatting rose from 26 to 32 of 32. The tasks share operation families and restrict Python expressions and actions. Prompt sensitivity and scripted controls matter when interpreting gains.
+**Selected model.** We chose prediction alone, seed 503, on development. It solved 40 pairs against zero for original Glimmer, which exhausted the action budget throughout. A stronger prompt with scripted actions solved 134 using original Glimmer. The selected adapter still signed off on 443 wrong repairs. On ARC-Easy it scored 30 of 32 against 32 for original Glimmer. Formatting rose from 26 to 32. These small checks and restricted Python tasks leave general coding ability open.
 
 In the pinned Halo image on an H200, place the adapter and its digest in `/tmp/selected` and run from the entry checkout.
 

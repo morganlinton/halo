@@ -20,7 +20,7 @@ def save(path, value):
         stream.write("\n")
 
 
-def fit(out, arm, seed, passes):
+def prepare(out, arm, seed, passes):
     out.mkdir(parents=True)
     folder = out / arm
     folder.mkdir()
@@ -52,7 +52,12 @@ def fit(out, arm, seed, passes):
             "tokens": expected["tokens"] * passes,
         },
     )
-    train(out, out, arm, seed, expected_steps=len(order) * passes // 18)
+    return len(order) * passes
+
+
+def fit(out, arm, seed, passes):
+    rows = prepare(out, arm, seed, passes)
+    train(out, out, arm, seed, expected_steps=rows // 18)
 
 
 def score(path, split, hidden=False):
@@ -101,11 +106,12 @@ def evaluate(out, split, weights, hidden):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="action", required=True)
-    train_cmd = commands.add_parser("fit")
-    train_cmd.add_argument("out", type=Path)
-    train_cmd.add_argument("arm", choices=ARMS)
-    train_cmd.add_argument("seed", type=int, choices=SEEDS)
-    train_cmd.add_argument("--passes", type=int, choices=(1, 2), default=1)
+    for action in ("fit", "prepare"):
+        train_cmd = commands.add_parser(action)
+        train_cmd.add_argument("out", type=Path)
+        train_cmd.add_argument("arm", choices=ARMS)
+        train_cmd.add_argument("seed", type=int, choices=SEEDS)
+        train_cmd.add_argument("--passes", type=int, choices=(1, 2), default=1)
     for name in ("evaluate", "verify"):
         cmd = commands.add_parser(name)
         cmd.add_argument("out", type=Path)
@@ -114,7 +120,9 @@ if __name__ == "__main__":
         if name == "evaluate":
             cmd.add_argument("--weights", type=Path)
     args = parser.parse_args()
-    if args.action == "fit":
+    if args.action == "prepare":
+        prepare(args.out, args.arm, args.seed, args.passes)
+    elif args.action == "fit":
         fit(args.out, args.arm, args.seed, args.passes)
     elif args.action == "evaluate":
         evaluate(args.out, args.split, args.weights, args.hidden)
