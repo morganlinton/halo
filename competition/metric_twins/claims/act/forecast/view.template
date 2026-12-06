@@ -10,12 +10,12 @@ strong{color:#a73524}strong.ok{color:#146555}p{max-width:82ch}table{font-variant
 </style>
 <small>HALO COMPETITION / MUSE GLIMMER 30B</small><h1>Can Glimmer check its own work?</h1>
 <p>Every task starts with passing tests. Glimmer sees the request and an input. The correct output stays hidden. Pick two saved runs to see what each model predicted, changed and claimed.</p>
-<p id="story" hidden></p><nav><button id="demo">Replay the .bak mistake</button><label>Quiz<select id="suite"></select></label><label>Ticket and installation<select id="key"></select></label><button id="flip">Switch example</button><button id="fail">Next false finish</button></nav>
+<p id="story" hidden></p><nav><button id="demo">Replay the .bak mistake</button><button id="hidden">Find a bug the tests missed</button><label>Quiz<select id="suite"></select></label><label>Ticket and installation<select id="key"></select></label><button id="flip">Switch example</button><button id="fail">Next false finish</button></nav>
 <h2 id="request"></h2><pre id="input"></pre>
 <section><article><label>Left run<select id="left"></select></label><div id="a"></div></article><article><label>Right run<select id="right"></select></label><div id="b"></div></article></section>
-<h2>All runs on this quiz</h2><p id="den"></p><table><thead><tr><th>Run</th><th>Verified</th><th>False done</th><th>Timeout</th><th>Correct guess</th></tr></thead><tbody id="scores"></tbody></table>
-<p>Direct learns the actions. Compare also marks which tools are wrong. Predict first writes the output it expects. Program is a separate one-seed pilot with a different prompt. It proposes a Python operation and the tool computes the prediction. The number identifies the training seed. A 1 marks a mismatch, in scan then render order. Two dashes skip the marks. The original model is labeled base.</p>
-<p>The grader checks both functions on extra inputs. A verified finish requires correct code, a passing check after the final edit and a completion claim. Agreement with a prediction alone can miss a bug. Every run shown here is a replay.</p>
+<h2>All runs on this quiz</h2><p id="den"></p><table><thead><tr><th>Run</th><th>Fixtures</th><th>Exact</th><th>False done</th><th>Timeout</th><th>Correct guess</th></tr></thead><tbody id="scores"></tbody></table>
+<p>Direct learns the actions. Compare also marks which tools are wrong. Predict first writes the output it expects. Program uses a different prompt. It proposes a Python operation and the tool computes the prediction. The number identifies the training seed. A 1 marks a mismatch, in scan then render order. Two dashes skip the marks. The original model is labeled base.</p>
+<p>Fixtures counts finishes passing the original tests. Exact also requires equivalence to the reference on all strings. False done uses the exact check. A verified finish requires correct code, a passing check after the final edit and a completion claim. Agreement with a prediction alone can miss a bug. Every run shown here is a replay.</p>
 <script>
 const data=/*DATA*/,el=id=>document.getElementById(id),names={legacy:'Earlier quiz',reverse:'Reversed requests',delete:'Unseen deletion',blind:'Observations hidden',simple:'One marker',revealing:'Internal marker added'};
 function options(id,items,selected){const s=el(id);s.replaceChildren();for(const [k,v] of items)s.add(new Option(v,k));if(items.some(([k])=>k===selected))s.value=selected}
@@ -46,7 +46,7 @@ function reset(keep=false){
  options('key',Object.keys(p.tickets).map(k=>[k,k]),keep?el('key').value:null);
  options('left',items,el('left').value||'compare-137');options('right',items,el('right').value||'predict-137');
  el('den').textContent=Object.keys(p.tickets).length+' attempts per run. Correct guess counts exact first predictions. Skips earn zero.';
- const body=el('scores');body.replaceChildren();for(const n of runs){const r=p.scores[n],row=add(body,'tr','');for(const v of [n,r.verified,r.false_done,r.timeout,r.correct_prediction])add(row,'td',v)}
+ const body=el('scores');body.replaceChildren();for(const n of runs){const r=p.scores[n],row=add(body,'tr','');for(const v of [n,r.verified,r.verified_equivalent,r.wrong_done,r.timeout,r.correct_prediction])add(row,'td',v)}
  draw()}
 options('suite',Object.keys(data).map(k=>[k,names[k]]),'legacy');el('suite').onchange=()=>reset();
 for(const id of ['key','left','right'])el(id).onchange=draw;
@@ -55,5 +55,6 @@ el('fail').onclick=()=>{const p=data[el('suite').value],keys=Object.keys(p.ticke
 for(let j=1;j<=keys.length;j++){let k=keys[(i+j)%keys.length];if(['left','right'].some(id=>p.runs[el(id).value][k].verdict==='False completion')){el('key').value=k;draw();return}}
 el('den').textContent='Neither selected run made a false completion claim on this quiz.';el('den').scrollIntoView()};
 el('demo').onclick=()=>{el('suite').value='simple';reset();el('key').value='03-00';el('left').value='compare-137';el('right').value='direct-137';draw()};
+el('hidden').onclick=()=>{el('suite').value='revealing';reset();el('key').value='01-10';el('left').value='predict-223';el('right').value='program-223';draw()};
 reset();if(data.simple)el('demo').click();
 </script></html>

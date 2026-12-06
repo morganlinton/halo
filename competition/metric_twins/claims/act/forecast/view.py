@@ -5,9 +5,9 @@ import json
 from pathlib import Path
 
 from ..evidence.world import parse
-from . import executable, scope
 from .audit import final_evidence, read, replay
-from .tasks import ROOT, sessions
+from .certify import factory, folders
+from .tasks import ROOT
 
 
 def example(s, x):
@@ -37,21 +37,21 @@ def trace(e, r):
 def payload(root):
     data = {}
     certificates = read(root / "certificates.json")
-    for folder in (root, root / "follow", root.parent / "pilot"):
+    for folder in folders(root):
         for p in sorted(folder.glob("*.jsonl")):
-            paired = p.stem.startswith("scope-")
+            p.stem.startswith("scope-")
             name = p.stem.removeprefix("scope-")
             report = read(p.with_suffix(".json"))
-            for key, e in replay(
-                p, scope.sessions if paired else executable.sessions if name == "program-137" else sessions
-            ).items():
+            for key, e in replay(p, factory(p.stem)).items():
                 suite, k = key.split("/")
                 panel = data.setdefault(suite, {"tickets": {}, "runs": {}, "scores": {}})
                 panel["tickets"][k] = e.case.ticket.text
                 item = trace(e, report["records"][key])
                 item["proof"] = certificates[p.stem]["exceptions"].get(key, {"status": "equivalent"})
+                if item["proof"]["status"] == "different" and item["verdict"] == "Verified finish":
+                    item["verdict"] = "Passed fixtures, disproved by a counterexample"
                 panel["runs"].setdefault(name, {})[k] = item
-                panel["scores"][name] = report["totals"][suite]
+                panel["scores"][name] = {**report["totals"][suite], **certificates[p.stem]["counts"][suite]}
     return data
 
 

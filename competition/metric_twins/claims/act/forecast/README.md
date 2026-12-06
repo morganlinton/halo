@@ -1,5 +1,7 @@
 # Can Glimmer predict the answer before it sees the bug?
 
+[Findings and run log](FINDINGS.md) · [All checkpoint scores](RUNS.md)
+
 ## Frozen protocol
 
 Every task starts with passing but weak tests. No prompt gives the expected output. The model can write a string prediction on its first probe. It then sees both implementations run, marks mismatches, edits, probes again and checks before stopping. Nothing forces that sequence, corrects a guess or blocks a false stop. A wrong prediction stays visible in history.
@@ -42,10 +44,10 @@ Without `--fresh` the follow-up checks the first six adapters against archived h
 From the checkout root, replay the archived actions, execute the repairs, rebuild training data and check every recorded aggregate with Python and PyYAML.
 
 ```sh
-python -m competition.metric_twins.claims.act.forecast.verify
+python -m competition.metric_twins.claims.act.forecast.check
 ```
 
-To train and evaluate all nine adapters from scratch in the pinned image, use a new directory. This full research run takes longer than a short judging replay. The two private jobs split it after the first six fits. No model upload or tracking service is required.
+To train and evaluate all twelve adapters from scratch in the pinned image, use a new directory. This full research run takes longer than a short judging replay. The private jobs split it into six initial fits, three controls plus one pilot, and two replications. No model upload or tracking service is required.
 
 ```sh
 bash competition/metric_twins/claims/act/forecast/reproduce.sh /tmp/glimmer-prediction-study
@@ -69,7 +71,7 @@ The follow-up uses batches of 16 for the original suites and 24 for the new scop
 
 The first prediction seed sometimes copied the wrong characters. A separate pilot replaces the first quoted guess with a proposed string transformation. The restricted interpreter applies that transformation to the customer input before probing either implementation. The model sees its own computed prediction, even if wrong. It receives no answer key. This changes the prompt and the output representation. Keep it separate from the matched comparison.
 
-Use the first scheduled seed, 137, with the same 180 practice decisions. Run only if at least 350 seconds remain after the follow-up. Report all four development suites. A single seed on known tasks is exploratory. Reproduce in a separate unused directory.
+Use the first scheduled seed, 137, with the same 180 practice decisions. Run only if at least 350 seconds remain after the follow-up. Report all four development suites. The first pilot used one seed on known tasks. The replication below retains the changed prompt. Reproduce in a separate unused directory.
 
 ```sh
 python -m "$m.executable" run "$out/program-pilot"
@@ -84,7 +86,7 @@ Report how many additional false stops and working repairs would be flagged for 
 
 ## Score one checkpoint against original Glimmer
 
-In the same pinned image, supply a local adapter directory containing its config and safetensors file. The evaluator records hashes, runs the base first and then the adapter with identical prompts and decoding, writes traces and replays the generated code. Use an unused output path. For the separate executable pilot append `--program` to use its interface for both models and score the original four suites.
+In the same pinned image, supply a local adapter directory containing its config and safetensors file. The evaluator records hashes, runs the base first and then the adapter with identical prompts and decoding, writes traces and replays the generated code. Use an unused output path. For the separate executable pilot append `--program` to use its interface for both models and score all suites.
 
 ```sh
 python -m competition.metric_twins.claims.act.forecast.evaluate /tmp/new-scores /tmp/adapter
@@ -99,4 +101,17 @@ After seeing seed 137, repeat the identical curriculum and interface at seeds 18
 ```sh
 python -m "$m.repeat" run "$out/program-repeat" --pilot "$out/program-pilot"
 python -m "$m.repeat" score "$out/program-repeat" --record
+```
+
+## Can the model adapt when its plan is the wrong patch?
+
+We designed this stress test after the program replications. Freeze seed 137 for every arm. Use eight new requirements and four installations each. In the plain condition a broken helper leaves input unchanged. In the tripled condition it replaces each source character with three copies. Working helpers already satisfy the request. The initial prompt lists the possibilities and is identical across installations within an interface. A correct plan applied to a tripled result cannot fix it. A single allowed replacement can.
+
+Count exact verified finishes on the 24 installations per condition needing at least one edit. Report all 32 as well. The eight working installations are identical across conditions. For program runs also check whether the proposed transformation itself is equivalent to the requirement and how often both plan and repair are correct. Original Glimmer uses the program interface. This is a single-seed stress test, separate from the earlier development study.
+
+Supply a directory containing the four original seed-137 adapter folders with weights, configs and digests. The frozen stress launcher checks their hashes. The optional rehearsal repeats the program evaluation with the base adapter disabled and then the program adapter active.
+
+```sh
+python -m "$m.offset_run" /tmp/new-offset /tmp/weights --rehearse
+python -m "$m.offset_score" --root /tmp/new-offset --record
 ```

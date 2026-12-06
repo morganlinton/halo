@@ -72,3 +72,11 @@ def test_disagreement_is_confirmed_on_installed_code():
     # A dependency can erase the difference before the wrappers receive their inputs.
     a, b = [execute(code, lambda x: x.replace("LOG/", "")) for code in (first, second)]
     assert compare("LOG/span", first, second, a, b) == {"flag": "none", "extra": True}
+
+
+def test_second_pass_can_remove_a_newly_formed_marker():
+    # One pass removes the inner marker and joins the outer fragments.
+    op = "x.replace('LOG/', '')"
+    w = shortest((op, op), op)
+    assert len(w) == 8 and run((op,), w) == "LOG/" and run((op, op), w) == ""
+    assert run((op,), "LLOG/OG/") == "LOG/"

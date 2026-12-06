@@ -3,6 +3,7 @@
 import argparse
 import json
 import sys
+from pathlib import Path
 
 from ..evidence.world import TOOLS
 from . import scope
@@ -78,8 +79,9 @@ def review(root, seed, paired):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true")
+    parser.add_argument("--root", type=Path, default=ROOT / "results")
     args = parser.parse_args()
-    root = ROOT / "results"
+    root = args.root
     result = {
         f"{suite}-{seed}": review(root, seed, suite == "scope") for suite in ("first", "scope") for seed in SEEDS
     }

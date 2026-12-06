@@ -1,5 +1,7 @@
 # Can Glimmer finish the code?
 
+[Predict before probing](forecast/FINDINGS.md) tests whether Glimmer can derive the expected behavior, use tool output and finish the repair.
+
 [When does Glimmer act on a failed example?](evidence/FINDINGS.md) compares six Halo runs and tests what happens when the request reverses.
 
 [After the tests pass](recover/FINDINGS.md) compares Glimmer repairs across three training seeds and traces what happens when the agent sees a wrong result.

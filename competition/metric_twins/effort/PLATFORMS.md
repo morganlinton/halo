@@ -1,5 +1,9 @@
 # Platforms used
 
+## Predict before probing
+
+The [run log](../claims/act/forecast/FINDINGS.md) covers twelve Halo LoRA fits across three private Modal H200 jobs. The first trained six comparison and prediction adapters. The second added three direct controls and one program pilot. The third repeated the program fit twice. A CPU job checks replay in the pinned Halo image. Nebius DeepSeek V4.1 Flash 1017 fast generated eight scope pairs in one Playground call capped at 8,192 output tokens. Seven practice requirements reuse earlier GLM wording. Local code generated labels and grading inputs. These adapters remain separate from the selected reviewer.
+
 ## Acting on tool output
 
 For the [coding study](../claims/act/evidence/FINDINGS.md), five private Nebius Token Factory Playground calls produced three usable batches. Two GLM-5.4 calls yielded 18 practice requests. Three DeepSeek V4.1 Flash 1017 fast calls yielded 16 primary quiz requests and 16 reversal requests. One reply from each endpoint was empty. Each request allowed 8,192 output tokens. We retained the prompts, accepted wording, edits and displayed model aliases. The provider did not expose an immutable revision. Local code supplied all labels and checked the repairs.

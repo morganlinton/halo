@@ -1,5 +1,7 @@
 # Did the coding agent verify its claim?
 
+[Predict before probing](act/forecast/FINDINGS.md) tests whether Glimmer can derive the expected behavior, use tool output and finish the repair.
+
 [When does Glimmer act on a failed example?](act/evidence/FINDINGS.md) compares six Halo runs and tests what happens when the request reverses.
 
 [After the tests pass](act/recover/FINDINGS.md) compares Glimmer repairs across three training seeds and traces what happens when the agent sees a wrong result.
