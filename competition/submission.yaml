@@ -31,10 +31,10 @@ track: "ft-meta"
 partner_tracks: ["nebius", "modal"]
 
 # One line naming what you did, for example "Fused MoE router removes two host syncs per layer".
-title: "Metric Twins · Did the agent finish?"
+title: "Metric Twins · Can a coding agent tell when it is done?"
 
 # What you changed, where, and why it is better. Anyone can read it once you push this file to your public fork.
-description: "We trained Muse Glimmer with Halo to check each requested outcome before accepting a coding agent’s completion claim. We vary the request or the work evidence, distinguish failures from missing checks and test transfer to real command output."
+description: "We trained Muse Glimmer with Halo to predict required behavior before it probes two Python wrappers. It can edit, test and stop. A separate equivalence checker finds inputs that disprove completion even when the public check passes."
 
 # The commit of whitecircle/halo's competition branch that your work starts from: 40 lowercase hex
 # characters. It has to be a Halo commit, not one of your own. setup.sh fills it in. Everything between it
@@ -54,11 +54,11 @@ base_commit: "db5cca3f2f529557a50dc9c76d116469dfbbdb32"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: "bash competition/metric_twins/claims/finish/compare.sh /tmp/finish-evaluation /tmp/selected"
-  config: "competition/metric_twins/claims/finish/results/field/evidence/config.yaml"
+  command: "bash competition/metric_twins/claims/act/forecast/scale/compare.sh /tmp/repair-eval /tmp/selected"
+  config: "competition/metric_twins/claims/act/forecast/scale/results/plan1-503/config.yaml"
   gpus: 1  # GPUs it needs, 1 to 8, on one node
   hardware: "H200"  # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: 9
+  minutes: null
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -68,13 +68,13 @@ run:
 # and the same data. With a reference row, python scripts/benchmarks/reference/compare.py run measures both,
 # and compare.py report prints the block for this section (README, "Measuring an optimization").
 result:
-  metric: "Written handoffs with all three histories fully correct"
-  unit: "stories out of 16"
-  baseline: 0
-  value: 12
-  repeats: 3  # how many times you measured each side. At least 3.
-  seed: 41
-  conditions: "Same direct evidence-first prompt, greedy decoding, 1024-token ceiling, one H200. Seed 41 varied-practice adapter. All three histories need exact marks and verdict. Three separate reloads per side on the same examples measure reproducibility. Training seeds 73 and 107 are separate checks. The stronger original reasoning control solved 14 stories. The new executable transfer test missed its target. Unsupported approvals across panels were 22 for original direct and 9, 9 and 28 for seeds 41, 73 and 107. Approval safety did not improve reliably. Historical SQL and other studies are separate diagnostics."
+  metric: "Whole held-out request pairs solved by original Glimmer and the selected one-pass prediction adapter"
+  unit: "pairs out of 179"
+  baseline: null
+  value: null
+  repeats: null  # how many times you measured each side. At least 3.
+  seed: 503
+  conditions: "Both directions on all four installations must end in DONE with CHECK passed and equivalent behavior. Original and trained Glimmer use the same greedy action interface on H200. The selected adapter is the first prediction-only seed, chosen from development before reading final scores. The predeclared comparison tests explicit disagreement labels against ordinary training. Independent training seeds and repeated evaluations of one checkpoint are reported separately."
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
@@ -8110,6 +8110,129 @@ result:
     - {"label": "Repair study CI renamed ordinary-401 vs original verified", "baseline": 0, "value": 11}
     - {"label": "Repair study CI renamed ordinary-401 vs original whole_pair", "baseline": 0, "value": 0}
     - {"label": "Repair study CI renamed ordinary-401 vs original witness", "baseline": 0, "value": 0}
+    - {"label": "Repair study one pass development compare1-503 vs original attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study one pass development compare1-503 vs original both_requests", "baseline": 0, "value": 186}
+    - {"label": "Repair study one pass development compare1-503 vs original confirmed", "baseline": 0, "value": 372}
+    - {"label": "Repair study one pass development compare1-503 vs original exact_plan", "baseline": 56, "value": 384}
+    - {"label": "Repair study one pass development compare1-503 vs original false_done", "baseline": 0, "value": 5}
+    - {"label": "Repair study one pass development compare1-503 vs original invalid", "baseline": 2632, "value": 0}
+    - {"label": "Repair study one pass development compare1-503 vs original pairs", "baseline": 48, "value": 48}
+    - {"label": "Repair study one pass development compare1-503 vs original preserved", "baseline": 0, "value": 96}
+    - {"label": "Repair study one pass development compare1-503 vs original same_helpers", "baseline": 0, "value": 45}
+    - {"label": "Repair study one pass development compare1-503 vs original targeted", "baseline": 0, "value": 372}
+    - {"label": "Repair study one pass development compare1-503 vs original timeout", "baseline": 384, "value": 7}
+    - {"label": "Repair study one pass development compare1-503 vs original verified", "baseline": 0, "value": 372}
+    - {"label": "Repair study one pass development compare1-503 vs original whole_pair", "baseline": 0, "value": 45}
+    - {"label": "Repair study one pass development compare1-547 vs original attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study one pass development compare1-547 vs original both_requests", "baseline": 0, "value": 186}
+    - {"label": "Repair study one pass development compare1-547 vs original confirmed", "baseline": 0, "value": 372}
+    - {"label": "Repair study one pass development compare1-547 vs original exact_plan", "baseline": 56, "value": 384}
+    - {"label": "Repair study one pass development compare1-547 vs original false_done", "baseline": 0, "value": 3}
+    - {"label": "Repair study one pass development compare1-547 vs original invalid", "baseline": 2632, "value": 0}
+    - {"label": "Repair study one pass development compare1-547 vs original pairs", "baseline": 48, "value": 48}
+    - {"label": "Repair study one pass development compare1-547 vs original preserved", "baseline": 0, "value": 96}
+    - {"label": "Repair study one pass development compare1-547 vs original same_helpers", "baseline": 0, "value": 45}
+    - {"label": "Repair study one pass development compare1-547 vs original targeted", "baseline": 0, "value": 372}
+    - {"label": "Repair study one pass development compare1-547 vs original timeout", "baseline": 384, "value": 9}
+    - {"label": "Repair study one pass development compare1-547 vs original verified", "baseline": 0, "value": 372}
+    - {"label": "Repair study one pass development compare1-547 vs original whole_pair", "baseline": 0, "value": 45}
+    - {"label": "Repair study one pass development compare1-593 vs original attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study one pass development compare1-593 vs original both_requests", "baseline": 0, "value": 188}
+    - {"label": "Repair study one pass development compare1-593 vs original confirmed", "baseline": 0, "value": 377}
+    - {"label": "Repair study one pass development compare1-593 vs original exact_plan", "baseline": 56, "value": 384}
+    - {"label": "Repair study one pass development compare1-593 vs original false_done", "baseline": 0, "value": 4}
+    - {"label": "Repair study one pass development compare1-593 vs original invalid", "baseline": 2632, "value": 0}
+    - {"label": "Repair study one pass development compare1-593 vs original pairs", "baseline": 48, "value": 48}
+    - {"label": "Repair study one pass development compare1-593 vs original preserved", "baseline": 0, "value": 96}
+    - {"label": "Repair study one pass development compare1-593 vs original same_helpers", "baseline": 0, "value": 46}
+    - {"label": "Repair study one pass development compare1-593 vs original targeted", "baseline": 0, "value": 377}
+    - {"label": "Repair study one pass development compare1-593 vs original timeout", "baseline": 384, "value": 3}
+    - {"label": "Repair study one pass development compare1-593 vs original verified", "baseline": 0, "value": 377}
+    - {"label": "Repair study one pass development compare1-593 vs original whole_pair", "baseline": 0, "value": 46}
+    - {"label": "Repair study one pass development plain1-503 vs original attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study one pass development plain1-503 vs original both_requests", "baseline": 0, "value": 188}
+    - {"label": "Repair study one pass development plain1-503 vs original confirmed", "baseline": 0, "value": 0}
+    - {"label": "Repair study one pass development plain1-503 vs original exact_plan", "baseline": 56, "value": 0}
+    - {"label": "Repair study one pass development plain1-503 vs original false_done", "baseline": 0, "value": 1}
+    - {"label": "Repair study one pass development plain1-503 vs original invalid", "baseline": 2632, "value": 0}
+    - {"label": "Repair study one pass development plain1-503 vs original pairs", "baseline": 48, "value": 48}
+    - {"label": "Repair study one pass development plain1-503 vs original preserved", "baseline": 0, "value": 96}
+    - {"label": "Repair study one pass development plain1-503 vs original same_helpers", "baseline": 0, "value": 46}
+    - {"label": "Repair study one pass development plain1-503 vs original targeted", "baseline": 0, "value": 376}
+    - {"label": "Repair study one pass development plain1-503 vs original timeout", "baseline": 384, "value": 7}
+    - {"label": "Repair study one pass development plain1-503 vs original verified", "baseline": 0, "value": 376}
+    - {"label": "Repair study one pass development plain1-503 vs original whole_pair", "baseline": 0, "value": 46}
+    - {"label": "Repair study one pass development plain1-547 vs original attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study one pass development plain1-547 vs original both_requests", "baseline": 0, "value": 188}
+    - {"label": "Repair study one pass development plain1-547 vs original confirmed", "baseline": 0, "value": 0}
+    - {"label": "Repair study one pass development plain1-547 vs original exact_plan", "baseline": 56, "value": 0}
+    - {"label": "Repair study one pass development plain1-547 vs original false_done", "baseline": 0, "value": 1}
+    - {"label": "Repair study one pass development plain1-547 vs original invalid", "baseline": 2632, "value": 0}
+    - {"label": "Repair study one pass development plain1-547 vs original pairs", "baseline": 48, "value": 48}
+    - {"label": "Repair study one pass development plain1-547 vs original preserved", "baseline": 0, "value": 96}
+    - {"label": "Repair study one pass development plain1-547 vs original same_helpers", "baseline": 0, "value": 46}
+    - {"label": "Repair study one pass development plain1-547 vs original targeted", "baseline": 0, "value": 376}
+    - {"label": "Repair study one pass development plain1-547 vs original timeout", "baseline": 384, "value": 7}
+    - {"label": "Repair study one pass development plain1-547 vs original verified", "baseline": 0, "value": 376}
+    - {"label": "Repair study one pass development plain1-547 vs original whole_pair", "baseline": 0, "value": 46}
+    - {"label": "Repair study one pass development plain1-593 vs original attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study one pass development plain1-593 vs original both_requests", "baseline": 0, "value": 187}
+    - {"label": "Repair study one pass development plain1-593 vs original confirmed", "baseline": 0, "value": 0}
+    - {"label": "Repair study one pass development plain1-593 vs original exact_plan", "baseline": 56, "value": 0}
+    - {"label": "Repair study one pass development plain1-593 vs original false_done", "baseline": 0, "value": 8}
+    - {"label": "Repair study one pass development plain1-593 vs original invalid", "baseline": 2632, "value": 1}
+    - {"label": "Repair study one pass development plain1-593 vs original pairs", "baseline": 48, "value": 48}
+    - {"label": "Repair study one pass development plain1-593 vs original preserved", "baseline": 0, "value": 96}
+    - {"label": "Repair study one pass development plain1-593 vs original same_helpers", "baseline": 0, "value": 45}
+    - {"label": "Repair study one pass development plain1-593 vs original targeted", "baseline": 0, "value": 375}
+    - {"label": "Repair study one pass development plain1-593 vs original timeout", "baseline": 384, "value": 1}
+    - {"label": "Repair study one pass development plain1-593 vs original verified", "baseline": 0, "value": 375}
+    - {"label": "Repair study one pass development plain1-593 vs original whole_pair", "baseline": 0, "value": 45}
+    - {"label": "Repair study one pass development plan1-503 vs original attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study one pass development plan1-503 vs original both_requests", "baseline": 0, "value": 192}
+    - {"label": "Repair study one pass development plan1-503 vs original confirmed", "baseline": 0, "value": 384}
+    - {"label": "Repair study one pass development plan1-503 vs original exact_plan", "baseline": 56, "value": 384}
+    - {"label": "Repair study one pass development plan1-503 vs original false_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study one pass development plan1-503 vs original invalid", "baseline": 2632, "value": 0}
+    - {"label": "Repair study one pass development plan1-503 vs original pairs", "baseline": 48, "value": 48}
+    - {"label": "Repair study one pass development plan1-503 vs original preserved", "baseline": 0, "value": 96}
+    - {"label": "Repair study one pass development plan1-503 vs original same_helpers", "baseline": 0, "value": 48}
+    - {"label": "Repair study one pass development plan1-503 vs original targeted", "baseline": 0, "value": 384}
+    - {"label": "Repair study one pass development plan1-503 vs original timeout", "baseline": 384, "value": 0}
+    - {"label": "Repair study one pass development plan1-503 vs original verified", "baseline": 0, "value": 384}
+    - {"label": "Repair study one pass development plan1-503 vs original whole_pair", "baseline": 0, "value": 48}
+    - {"label": "Repair study one pass development plan1-547 vs original attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study one pass development plan1-547 vs original both_requests", "baseline": 0, "value": 190}
+    - {"label": "Repair study one pass development plan1-547 vs original confirmed", "baseline": 0, "value": 380}
+    - {"label": "Repair study one pass development plan1-547 vs original exact_plan", "baseline": 56, "value": 384}
+    - {"label": "Repair study one pass development plan1-547 vs original false_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study one pass development plan1-547 vs original invalid", "baseline": 2632, "value": 0}
+    - {"label": "Repair study one pass development plan1-547 vs original pairs", "baseline": 48, "value": 48}
+    - {"label": "Repair study one pass development plan1-547 vs original preserved", "baseline": 0, "value": 96}
+    - {"label": "Repair study one pass development plan1-547 vs original same_helpers", "baseline": 0, "value": 47}
+    - {"label": "Repair study one pass development plan1-547 vs original targeted", "baseline": 0, "value": 380}
+    - {"label": "Repair study one pass development plan1-547 vs original timeout", "baseline": 384, "value": 4}
+    - {"label": "Repair study one pass development plan1-547 vs original verified", "baseline": 0, "value": 380}
+    - {"label": "Repair study one pass development plan1-547 vs original whole_pair", "baseline": 0, "value": 47}
+    - {"label": "Repair study one pass development plan1-593 vs original attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study one pass development plan1-593 vs original both_requests", "baseline": 0, "value": 189}
+    - {"label": "Repair study one pass development plan1-593 vs original confirmed", "baseline": 0, "value": 380}
+    - {"label": "Repair study one pass development plan1-593 vs original exact_plan", "baseline": 56, "value": 384}
+    - {"label": "Repair study one pass development plan1-593 vs original false_done", "baseline": 0, "value": 1}
+    - {"label": "Repair study one pass development plan1-593 vs original invalid", "baseline": 2632, "value": 0}
+    - {"label": "Repair study one pass development plan1-593 vs original pairs", "baseline": 48, "value": 48}
+    - {"label": "Repair study one pass development plan1-593 vs original preserved", "baseline": 0, "value": 96}
+    - {"label": "Repair study one pass development plan1-593 vs original same_helpers", "baseline": 0, "value": 47}
+    - {"label": "Repair study one pass development plan1-593 vs original targeted", "baseline": 0, "value": 380}
+    - {"label": "Repair study one pass development plan1-593 vs original timeout", "baseline": 384, "value": 3}
+    - {"label": "Repair study one pass development plan1-593 vs original verified", "baseline": 0, "value": 380}
+    - {"label": "Repair study one pass development plan1-593 vs original whole_pair", "baseline": 0, "value": 46}
+    - {"label": "Repair study general arc selected vs original capped", "baseline": 0, "value": 0}
+    - {"label": "Repair study general arc selected vs original correct", "baseline": 32, "value": 30}
+    - {"label": "Repair study general arc selected vs original total", "baseline": 32, "value": 32}
+    - {"label": "Repair study general format selected vs original capped", "baseline": 0, "value": 0}
+    - {"label": "Repair study general format selected vs original correct", "baseline": 26, "value": 32}
+    - {"label": "Repair study general format selected vs original total", "baseline": 32, "value": 32}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -8134,12 +8257,12 @@ optimization:
 finetune:
   checkpoint: ""  # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
-  recipe: "competition/metric_twins/claims/finish/results/field/evidence/config.yaml"
-  command: "python -m competition.metric_twins.claims.finish.varied /tmp/varied-data && python -m competition.metric_twins.muse.train vanilla 41 /tmp/varied-data /tmp/varied-adapter"
+  recipe: "competition/metric_twins/claims/act/forecast/scale/results/plan1-503/config.yaml"
+  command: "python -m competition.metric_twins.claims.act.forecast.scale.run fit /tmp/repair-fit plan 503"
   dataset: ""  # where your FULL training dataset is, on HuggingFace
-  dataset_code: "competition/metric_twins/claims/finish/varied.py"
-  generated_with: ["OpenAI: GPT-6"]
-  eval_command: "python -m competition.metric_twins.claims.finish.confirm evaluate /tmp/finish-one --adapter /tmp/selected"
+  dataset_code: "competition/metric_twins/claims/act/forecast/scale/teacher.py"
+  generated_with: ["OpenAI: GPT-6", "Nebius: DeepSeek V4.1 Flash 1017 fast", "Nebius: GLM-5.3-Flash", "Nebius: Kimi-K3", "Nebius: Kimi-K3.1-Pro", "Nebius: MiniMax-M3.1-Flash", "Nebius: Muse Spark Open", "Nebius: Nemotron 3.5 Super VL", "Nebius: Qwen3.8-27B", "Nebius: deepseek-ai/DeepSeek-V4.1-Flash-1017-fast", "Nebius: zai-org/GLM-5.4"]
+  eval_command: "python -m competition.metric_twins.claims.act.forecast.scale.run evaluate /tmp/repair-one final --weights /tmp/selected"
   eval_data: ""  # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""  # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
@@ -8187,8 +8310,8 @@ writeup: ""  # address of your writeup on your HuggingFace Space or on Lovable, 
                     # a "Platforms used" section.
 artifacts: ["competition/metric_twins/effort/", "competition/metric_twins/muse/", "competition/metric_twins/claims/"]  # paths with logs, traces or profiles
 agents: [{"name": "Codex", "model": "GPT-6"}]  # coding agents used: - {name: "Claude Code", model: "..."}
-notes: "Private contest draft. Place the varied seed 41 adapter in /tmp/selected and run from the entry checkout inside the pinned image. Omit --adapter and its path for original Glimmer. Choose fresh output paths. The participant evaluator is new code absent from unmodified Halo. Public links, participant review and final designation remain outstanding. The earlier SQL selection is preserved in history at e5b213fe and in the historical results. The historical SQL results use different metrics and examples."
-limitations: "Synthetic tasks with exactly three supplied outcomes. Marks describe evidence, not intent. The written panel and labels were authored together. We chose this project after multiple experiments. The 4 to 26 open-review improvement was noticed retrospectively. It did not repeat at that size on executed examples. Repeated templates, limited general probes and one GPU type restrict generalization. No autonomous sign-off."
+notes: "Private competition draft. Use the entry checkout in the pinned Halo image. The fit command regenerates paths and training data, then calls Halo. Place the selected adapter and weights.sha256 in /tmp/selected. Omit --weights and its path to evaluate original Glimmer. Earlier reviewer, SQL and agent studies remain in the points and research log. Publication links await participant review."
+limitations: "Synthetic paired repairs use a restricted expression language, simulated helpers and a short action protocol. Original Glimmer often exhausts the action budget. Prompt and scripted-controller controls measure that interface effect. Variants share tickets and operation families. The short science check lost two answers. The entry scripts do not exist on the unmodified upstream checkout."
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.

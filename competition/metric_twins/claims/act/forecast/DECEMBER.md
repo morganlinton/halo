@@ -22,3 +22,13 @@ Modal ran the changed-helper and CI studies. For the larger string study, Huggin
 ## Reproduction
 
 Use the pinned checkout and Halo image documented in the [forecast recipe](README.md). Training receives practice rows. The training bundles exclude the raw proposal banks and the held-out question files. Saved action streams allow CPU replay. The manifest distinguishes the selected competition artifact from these research comparisons. See the [platform history](../../../effort/PLATFORMS.md) for earlier work.
+
+## Development decision and general check
+
+We picked the first prediction-only seed before reading the larger held-out results. Across the three development runs it made 1 wrong finish in 1,152 attempts. Ordinary made 10 and explicit comparison made 12. These counts pool repeated installations of the same 48 pairs. [Every one-pass run](scale/results/one-pass.json).
+
+The selected adapter missed two science answers that original Glimmer got right. It fixed six formatting errors. Both checks use short direct replies and 32 items. Run `python -m competition.metric_twins.claims.act.forecast.scale.general /tmp/general /tmp/selected` to regenerate them. [Predictions and answer keys](scale/general_results).
+
+A separate [outage study](recovery/README.md) tests retries and honest blocking. Its new quiz uses exact prefix and suffix behavior from PEP 616. Teacher verification exposed an error in the reference implementation for multi-character affixes. We fixed the slice length and verified all installations before model evaluation. Earlier string tickets use single-character affixes.
+
+At 07:21 Pacific on December 6, posted credits had fallen from $90.89 to $39.95 on Modal, $95.50 to $35.25 on Hugging Face and $99.80 to $49.00 on Nebius. Linkup showed $119.124 after starting at $120. These are account deltas. Billing can lag jobs and include retries.

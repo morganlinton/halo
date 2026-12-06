@@ -3,6 +3,7 @@
 import argparse
 import json
 import sys
+from contextlib import redirect_stdout
 from pathlib import Path
 
 from .....effort.audit.prompt_check.channel.predict import main as predict
@@ -15,7 +16,8 @@ def compare(root, weights, cache):
         raise ValueError("Changed weights")
     prepare(root, cache)
     for name, adapter in (("base", None), ("selected", str(weights))):
-        predict(root / "questions.jsonl", root / (name + ".jsonl"), adapter, 32, direct_only=True)
+        with redirect_stdout(sys.stderr):
+            predict(root / "questions.jsonl", root / (name + ".jsonl"), adapter, 32, direct_only=True)
     return report(root, ("base", "selected"))
 
 

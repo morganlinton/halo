@@ -1,20 +1,20 @@
-# Metric Twins · Did the coding agent finish?
+# Metric Twins · Can a coding agent tell when it is done?
 
-Meta post-training (`ft-meta`) on `meta-models/Muse-Glimmer-30B`. An agent can pass its checks and still leave a requested outcome unverified. We used Halo’s Glimmer LoRA recipe to teach the reviewer to mark each outcome verified, failed or unverified before giving a verdict. The private candidate uses varied practice and seed 41.
+Meta post-training (`ft-meta`) on `meta-models/Muse-Glimmer-30B`. Two Python wrappers pass the public check. Either one may still be wrong. We reverse the request and change the installed helpers to see whether the agent fixes exactly what needs fixing.
 
-On written handoffs, original short-answer Glimmer solved 0 of 16 whole stories. The trained reviewer solved 12. Each story requires exact marks and verdicts across all endings. Original Glimmer with room to reason solved 14. Both short reviewers caught every unsupported written claim. The main gain was identifying what remained.
+We used Halo LoRA to teach Glimmer to write an executable prediction before it sees the wrappers’ outputs. It can probe, edit, check and stop. An independent checker searches for an input that disproves the repair. A whole pair requires correct finishes in both directions on every installation.
 
-Across the exploratory combined panels, the selected adapter reduced unsupported approvals from 22 to 9 of 152 and raised correct approvals from 47 to 52 of 60. Two additional training runs made 9 and 28 unsupported approvals. All improved exact open reviews. Approval safety varied by run. The fresh executable test missed its target. The examples are synthetic and correlated. We provide the requested outcomes. The reviewer cannot infer intent or certify arbitrary work. See [all training seeds, controls and misses](metric_twins/claims/finish/FINDINGS.md).
+On development, ordinary practice verified 376, 376 and 375 of 384 cases. Predicting first verified 384, 380 and 380. Adding explicit disagreement labels verified 372, 372 and 377. We chose the first prediction-only seed, 503, before reading held-out scores. The primary test compares disagreement labels with ordinary practice. Final scores are pending.
 
-In the pinned Halo image on an H200, place the varied adapter at `/tmp/selected` and run from the entry checkout with a fresh output path.
+The selected adapter scored 30 of 32 on ARC-Easy against 32 for original Glimmer. Formatting rose from 26 to 32 of 32. The tasks share operation families and restrict Python expressions and actions. Prompt sensitivity and scripted controls matter when interpreting gains.
+
+In the pinned Halo image on an H200, place the adapter and its digest in `/tmp/selected` and run from the entry checkout.
 
 ```sh
-bash competition/metric_twins/claims/finish/compare.sh /tmp/finish-evaluation /tmp/selected
+bash competition/metric_twins/claims/act/forecast/scale/compare.sh /tmp/repair-eval /tmp/selected
 ```
 
-[Reproduction](metric_twins/claims/finish/README.md) includes offline replay. The [verification record](metric_twins/claims/finish/verification.json) lists outstanding upstream convention failures. We reused Halo, Meta’s weights and ARC-Easy for a small general check. Modal ran the comparisons. [Platform history](metric_twins/effort/PLATFORMS.md) separates earlier Nebius and Hugging Face work. A [separate coding pilot](metric_twins/claims/act/FINDINGS.md) tests whether Glimmer can perform repairs itself. Public artifacts, the writeup, the post and the public fork branch remain pending.
-
-The [repair studies](metric_twins/claims/act/forecast/DECEMBER.md) test Glimmer as the coding agent itself. Changed helpers exposed a weakness. Varied practice reduced false stops but increased timeouts and cut successful repairs. The larger studies test independent predictions and version checks. [Private results and reproduction](metric_twins/claims/act/forecast/README.md).
+[Recipe and controls](metric_twins/claims/act/forecast/scale/README.md) · [Results and platforms](metric_twins/claims/act/forecast/DECEMBER.md). We reused Halo, Meta’s weights, Python API references and ARC-Easy. Nebius supplied synthetic requests. Linkup found version changes. Modal and Hugging Face ran training and evaluation. Public artifacts, writeup, post and public fork branch await review.
 
 ## Acknowledgment
 

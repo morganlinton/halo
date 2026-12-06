@@ -25,6 +25,40 @@ def points():
         if name != "base":
             for condition, row in conditions.items():
                 yield from compare(f"CI {condition} {name} vs original", ci["base"][condition], row)
+    interim = ROOT / "scale/results/one-pass.json"
+    if interim.exists():
+        runs = json.loads(interim.read_text())
+        for name, totals in runs.items():
+            if name != "base":
+                yield from compare(f"one pass development {name} vs original", runs["base"], totals)
+    for split in ("dev", "final"):
+        path = ROOT / "scale/results" / (split + "-checks.json")
+        if path.exists():
+            checks = json.loads(path.read_text())
+            for name, row in checks.items():
+                for policy in ("autonomous", "scripted"):
+                    control = checks["base/" + split][policy]
+                    values = row[policy]
+                    keys = sorted(control.keys() | values.keys())
+                    yield from compare(
+                        f"prompt and controller {name} {policy} vs original",
+                        {key: control.get(key, 0) for key in keys},
+                        {key: values.get(key, 0) for key in keys},
+                    )
+    if (ROOT / "scale/general_results/scores.json").exists():
+        general = read("scale/general_results/scores.json")
+        for task in ("arc", "format"):
+            yield from compare(
+                f"general {task} selected vs original", general["base"][task], general["selected"][task]
+            )
+    if (ROOT / "recovery/results/test.json").exists():
+        runs = read("recovery/results/test.json")["runs"]
+        for name, row in runs.items():
+            if name == "base":
+                continue
+            yield from compare(f"outages {name} vs original", runs["base"], row)
+            for mode, totals in row["totals"].items():
+                yield from compare(f"outages {name} {mode} vs original", runs["base"]["totals"][mode], totals)
     for group, split in (("scale", "dev"), ("scale", "final"), ("sources", "test")):
         path = ROOT / group / "results" / (split + ".json")
         if not path.exists():
@@ -35,6 +69,10 @@ def points():
                 continue
             if group == "scale":
                 yield from compare(f"{group} {split} {name} vs original", runs["base"]["totals"], run["totals"])
+                if "hidden" in run:
+                    yield from compare(
+                        f"hidden {name} vs original", runs["base"]["hidden"]["totals"], run["hidden"]["totals"]
+                    )
             else:
                 for condition, row in run.items():
                     if condition != "adapter":
