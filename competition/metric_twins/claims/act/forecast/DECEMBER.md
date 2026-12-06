@@ -103,14 +103,15 @@ All three [paired rehearsals](scale/repeats) reproduced both original action log
 
 ## Posted credit changes
 
-Balances checked December 6 around 09:40 Pacific before the last CPU check. The balances include account-wide activity and may lag. Charges can settle later. These are account-wide changes from the campaign opening balances.
+Balances checked December 6 around 09:47 Pacific after the last CPU check. The balances include account-wide activity and may lag. Charges can settle later. These are account-wide changes from the campaign opening balances.
 
 | Provider | Opening USD | Posted balance USD | Decrease USD |
 | --- | ---: | ---: | ---: |
-| Modal | 90.89 | 0.34 | 90.55 |
+| Modal | 90.89 | 0.31 | 90.58 |
 | Hugging Face | 95.50 | 0.42 | 95.08 |
 | Nebius | 99.80 | 0.78 | 99.02 |
 | Linkup after coupon | 120.000 | 0.708 | 119.292 |
+| Total | 406.190 | 2.218 | 403.972 |
 
 The [job ledger](provider_runs.json) covers the three scaled studies, general check and rehearsals. Its 44 Hugging Face jobs used 65,772 running seconds, an estimated $91.35 at $5 per hour. The Modal subtotal of $79.12911536 covers posted hourly records through the interval starting at 15:00 UTC. Later usage, CPU checks and other experiments can fall outside this ledger. A zero for a recent Modal job means no charge had posted in the hourly export.
 
@@ -211,3 +212,9 @@ We retrospectively tried two approval rules without changing any edits. The firs
 | 593 | 1266 / 119 | 1243 / 58 | 1250 / 119 | 1227 / 58 |
 
 Together the rules withheld 332 wrong and 176 correct finishes. Whole pairs stayed at 40, 167 and 139. The rules repaired no code. These results reuse examined traces. A future test should derive independent checks for each requested operation and freeze them before collecting new predictions. The original safety criterion remains failed.
+
+### Final CPU checks and review materials
+
+The [last pinned image run](final_cpu_audit.json) checked 636baed8. Ruff, 317 project tests, 11 subtests, full offline replay and the 3,911 repair-study measurements passed. The earlier upstream convention failures remain disclosed above. Python hash seeds 17 and 71 produced identical training files. Their digest matched the original fit. This comparison tests preparation only. It cannot establish identical GPU updates.
+
+Locally the packaged adapter matched the recorded digest and configuration. All 728 bfloat16 tensors contained finite values. The 364 LoRA matrix pairs had matching rank 64, totaling 383,385,600 stored values. All 14 package checksums passed. See the [judge commands and drift analysis](scale/RERUN.md) and [private checklist](../../../../MORGAN_REVIEW.md).

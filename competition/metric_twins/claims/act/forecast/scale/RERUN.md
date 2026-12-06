@@ -24,7 +24,7 @@ Use one H200 and the public image below. Start in the entry checkout. Prestage t
 public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5
 ```
 
-For the saved comparison mount adapter_config.json, adapter_model.safetensors and weights.sha256 at /tmp/selected. The weights remain private. Compare the digest file with the recorded one before loading. Budget up to the observed 42 minutes plus download and setup time.
+For the saved comparison mount adapter_config.json, adapter_model.safetensors and weights.sha256 at /tmp/selected. The weights remain private. Compare the digest and adapter configuration with the recorded files before loading. The evaluator hashes the weights before loading them. Budget up to the observed 42 minutes plus download and setup time.
 
 ```sh
 set -eu
@@ -32,8 +32,13 @@ d=competition/metric_twins/claims/act/forecast/scale
 m=competition.metric_twins.claims.act.forecast
 export PYTHONPATH="$PWD" PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 cmp "$d/results/plan1-503/weights.sha256" /tmp/selected/weights.sha256
+cmp "$d/results/plan1-503/adapter_config.json" /tmp/selected/adapter_config.json
 bash "$d/compare.sh" /tmp/repair-eval /tmp/selected
+gzip -dc "$d/results/base/final.jsonl.gz" | cmp - /tmp/repair-eval/base/actions.jsonl
+gzip -dc "$d/results/plan1-503/final.jsonl.gz" | cmp - /tmp/repair-eval/trained/actions.jsonl
 ```
+
+Both comparisons should exit zero for an exact replay. If one differs, retain both action files and compare the totals in each scores.json. The expected whole-pair totals are 0 and 40. Wrong finishes are 0 and 443. Original Glimmer timed out on all 1,432 installations.
 
 For independent training, run the following in the same environment. It creates 4,212 rows, trains one epoch with seed 503 and evaluates the new weights. Keep the new scores and digest separate even if the totals match. Report both whole pairs and wrong finishes. The optional prefix monitor in the [recipe notes](README.md) deliberately stops early and exits nonzero on drift.
 
@@ -43,6 +48,13 @@ bash "$d/compare.sh" /tmp/refit-eval /tmp/repair-fit/plan-503
 ```
 
 For upstream db5cca3f2, export the entry tools first as described in the recipe notes. Point PYTHONPATH and METRIC_TWINS_ROOT at that export and run from upstream so its Halo trainer and templates are used. Use the exported path for the comparison script. Training preparation, launch configuration and saved CPU replay passed there. Full upstream GPU execution remains unverified.
+
+For an offline audit from the entry checkout, use the commands below. These read saved actions and require no adapter or network. The full replay includes the exploratory controls. The measurement check compares the repair-study portion of the manifest with the saved summaries.
+
+```sh
+python -m competition.metric_twins.claims.act.forecast.replay_studies --all
+python -m competition.metric_twins.claims.act.forecast.measurements
+```
 
 ## Incomplete fresh evaluation
 
