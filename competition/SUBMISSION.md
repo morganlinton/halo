@@ -22,7 +22,7 @@ Retrying fixed 357 wrong repairs but broke 3 correct ones. Extra votes filter cl
 
 **Why agreement can fail.** All 39 wrong retries followed wrong reviewer predictions. Both helpers needed repair in 38. In 20 the reviewer predicted exactly the opposite request. In the [replayed example](space/index.html), two reviewers agreed to reverse a substitution.
 
-**Does disagreement travel?** When both extra reviewers agreed against the proposed behavior, withholding left 1,008 verified, 3 wrong and 421 unresolved for seed 503. It cost 12 and 8 verified finishes for the other writers. Checking the opposite request preserved every verified finish across writers, but neither detector caught any of nine errors on separate scripted tasks. [All seeds and transfer checks](metric_twins/claims/act/forecast/DECEMBER.md#decision-across-writers) are exploratory.
+**Do combined rules help?** Disagreement left 1,008 verified, 3 wrong and 421 unresolved for seed 503. Across three writers on the same installations, reverse checking alone kept all 3,442 verified finishes and reduced wrong claims from 124 to 65. Adding disagreement left 3,422 verified and 47 wrong. Neither caught any of nine separate scripted errors. Either forward vote left 3,324 verified, 2 wrong and 970 unresolved. Adding reverse changed nothing. [All rules, seeds and transfer checks](metric_twins/claims/act/forecast/DECEMBER.md#combined-rules-and-the-decision-frontier) are exploratory.
 
 ## The selected adapter solved 40/179 held-out pairs
 

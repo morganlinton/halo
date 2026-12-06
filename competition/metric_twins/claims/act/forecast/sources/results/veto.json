@@ -1,7 +1,133 @@
 {
   "backport": {
     "607": {
+      "any_reverse_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "both": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "both_reverse_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "combined_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "directional_vote": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
       "disagreement": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "either": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "either_any_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "either_both_reverse_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "either_guided_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "forward_or_one_reverse": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "forward_plus_one_reverse": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "guided_collision_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "one_reverse_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "positive_margin": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "two_directional_votes": {
         "documented": 3,
         "unchecked": 0,
         "unresolved": 1,
@@ -17,7 +143,133 @@
       }
     },
     "613": {
+      "any_reverse_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "both": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "both_reverse_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "combined_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "directional_vote": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
       "disagreement": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "either": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "either_any_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "either_both_reverse_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "either_guided_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "forward_or_one_reverse": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "forward_plus_one_reverse": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "guided_collision_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "one_reverse_veto": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "positive_margin": {
+        "documented": 3,
+        "unchecked": 0,
+        "unresolved": 1,
+        "verified": 3,
+        "wrong": 0
+      },
+      "two_directional_votes": {
         "documented": 3,
         "unchecked": 0,
         "unresolved": 1,
@@ -33,7 +285,133 @@
       }
     },
     "619": {
+      "any_reverse_veto": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "both": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "both_reverse_veto": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "combined_veto": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "directional_vote": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
       "disagreement": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "either": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "either_any_veto": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "either_both_reverse_veto": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "either_guided_veto": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "forward_or_one_reverse": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "forward_plus_one_reverse": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "guided_collision_veto": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "one_reverse_veto": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "positive_margin": {
+        "documented": 4,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "two_directional_votes": {
         "documented": 4,
         "unchecked": 0,
         "unresolved": 0,
@@ -51,12 +429,138 @@
   },
   "blind": {
     "607": {
+      "any_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 417,
+        "verified": 1097,
+        "wrong": 62
+      },
+      "both": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 404,
+        "verified": 1114,
+        "wrong": 58
+      },
+      "both_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 330,
+        "verified": 1184,
+        "wrong": 62
+      },
+      "combined_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 330,
+        "verified": 1184,
+        "wrong": 62
+      },
+      "directional_vote": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 330,
+        "verified": 1184,
+        "wrong": 62
+      },
       "disagreement": {
         "documented": 0,
         "unchecked": 0,
         "unresolved": 325,
         "verified": 1184,
         "wrong": 67
+      },
+      "either": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 325,
+        "verified": 1184,
+        "wrong": 67
+      },
+      "either_any_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 417,
+        "verified": 1097,
+        "wrong": 62
+      },
+      "either_both_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 330,
+        "verified": 1184,
+        "wrong": 62
+      },
+      "either_guided_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 346,
+        "verified": 1168,
+        "wrong": 62
+      },
+      "either_one_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 406,
+        "verified": 1108,
+        "wrong": 62
+      },
+      "either_reverse_consensus": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 406,
+        "verified": 1108,
+        "wrong": 62
+      },
+      "forward_or_one_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 406,
+        "verified": 1108,
+        "wrong": 62
+      },
+      "forward_plus_both_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 325,
+        "verified": 1184,
+        "wrong": 67
+      },
+      "forward_plus_one_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 325,
+        "verified": 1184,
+        "wrong": 67
+      },
+      "guided_collision_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 346,
+        "verified": 1168,
+        "wrong": 62
+      },
+      "one_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 406,
+        "verified": 1108,
+        "wrong": 62
+      },
+      "positive_margin": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 330,
+        "verified": 1184,
+        "wrong": 62
+      },
+      "two_directional_votes": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 480,
+        "verified": 1038,
+        "wrong": 58
       },
       "writer": {
         "documented": 0,
@@ -67,12 +571,138 @@
       }
     },
     "613": {
+      "any_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 279,
+        "verified": 1297,
+        "wrong": 0
+      },
+      "both": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 232,
+        "verified": 1344,
+        "wrong": 0
+      },
+      "both_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 171,
+        "verified": 1405,
+        "wrong": 0
+      },
+      "combined_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 174,
+        "verified": 1402,
+        "wrong": 0
+      },
+      "directional_vote": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 174,
+        "verified": 1402,
+        "wrong": 0
+      },
       "disagreement": {
         "documented": 0,
         "unchecked": 0,
         "unresolved": 169,
         "verified": 1405,
         "wrong": 2
+      },
+      "either": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 169,
+        "verified": 1405,
+        "wrong": 2
+      },
+      "either_any_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 282,
+        "verified": 1294,
+        "wrong": 0
+      },
+      "either_both_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 174,
+        "verified": 1402,
+        "wrong": 0
+      },
+      "either_guided_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 211,
+        "verified": 1365,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 244,
+        "verified": 1332,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 244,
+        "verified": 1332,
+        "wrong": 0
+      },
+      "forward_or_one_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 244,
+        "verified": 1332,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 166,
+        "verified": 1408,
+        "wrong": 2
+      },
+      "forward_plus_one_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 166,
+        "verified": 1408,
+        "wrong": 2
+      },
+      "guided_collision_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 208,
+        "verified": 1368,
+        "wrong": 0
+      },
+      "one_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 241,
+        "verified": 1335,
+        "wrong": 0
+      },
+      "positive_margin": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 174,
+        "verified": 1402,
+        "wrong": 0
+      },
+      "two_directional_votes": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 305,
+        "verified": 1271,
+        "wrong": 0
       },
       "writer": {
         "documented": 0,
@@ -83,12 +713,138 @@
       }
     },
     "619": {
+      "any_reverse_veto": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 211,
+        "verified": 1354,
+        "wrong": 9
+      },
+      "both": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 157,
+        "verified": 1414,
+        "wrong": 3
+      },
+      "both_reverse_veto": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 99,
+        "verified": 1464,
+        "wrong": 11
+      },
+      "combined_veto": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 101,
+        "verified": 1463,
+        "wrong": 10
+      },
+      "directional_vote": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 101,
+        "verified": 1463,
+        "wrong": 10
+      },
       "disagreement": {
         "documented": 0,
         "unchecked": 2,
         "unresolved": 96,
         "verified": 1465,
         "wrong": 13
+      },
+      "either": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 96,
+        "verified": 1465,
+        "wrong": 13
+      },
+      "either_any_veto": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 213,
+        "verified": 1353,
+        "wrong": 8
+      },
+      "either_both_reverse_veto": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 101,
+        "verified": 1463,
+        "wrong": 10
+      },
+      "either_guided_veto": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 153,
+        "verified": 1411,
+        "wrong": 10
+      },
+      "either_one_reverse_veto": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 163,
+        "verified": 1403,
+        "wrong": 8
+      },
+      "either_reverse_consensus": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 163,
+        "verified": 1403,
+        "wrong": 8
+      },
+      "forward_or_one_reverse": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 163,
+        "verified": 1403,
+        "wrong": 8
+      },
+      "forward_plus_both_reverse": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 94,
+        "verified": 1466,
+        "wrong": 14
+      },
+      "forward_plus_one_reverse": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 94,
+        "verified": 1466,
+        "wrong": 14
+      },
+      "guided_collision_veto": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 151,
+        "verified": 1412,
+        "wrong": 11
+      },
+      "one_reverse_veto": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 161,
+        "verified": 1404,
+        "wrong": 9
+      },
+      "positive_margin": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 101,
+        "verified": 1463,
+        "wrong": 10
+      },
+      "two_directional_votes": {
+        "documented": 0,
+        "unchecked": 2,
+        "unresolved": 221,
+        "verified": 1352,
+        "wrong": 1
       },
       "writer": {
         "documented": 0,
@@ -101,7 +857,133 @@
   },
   "masked_backport": {
     "607": {
+      "any_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "both": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "both_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "combined_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "directional_vote": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
       "disagreement": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "either": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "either_any_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "either_both_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "either_guided_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "forward_or_one_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "forward_plus_one_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "guided_collision_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "one_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "positive_margin": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "two_directional_votes": {
         "documented": 0,
         "unchecked": 0,
         "unresolved": 2,
@@ -117,7 +999,133 @@
       }
     },
     "613": {
+      "any_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "both": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "both_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "combined_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "directional_vote": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
       "disagreement": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "either": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "either_any_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "either_both_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "either_guided_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "forward_or_one_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "forward_plus_one_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "guided_collision_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "one_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "positive_margin": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 2,
+        "verified": 2,
+        "wrong": 0
+      },
+      "two_directional_votes": {
         "documented": 0,
         "unchecked": 0,
         "unresolved": 2,
@@ -133,7 +1141,133 @@
       }
     },
     "619": {
+      "any_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "both": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "both_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "combined_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "directional_vote": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
       "disagreement": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "either": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "either_any_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "either_both_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "either_guided_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "forward_or_one_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "forward_plus_one_reverse": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "guided_collision_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "one_reverse_veto": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "positive_margin": {
+        "documented": 0,
+        "unchecked": 0,
+        "unresolved": 0,
+        "verified": 4,
+        "wrong": 0
+      },
+      "two_directional_votes": {
         "documented": 0,
         "unchecked": 0,
         "unresolved": 0,
@@ -151,12 +1285,138 @@
   },
   "normal": {
     "607": {
+      "any_reverse_veto": {
+        "documented": 1432,
+        "unchecked": 0,
+        "unresolved": 142,
+        "verified": 1432,
+        "wrong": 2
+      },
+      "both": {
+        "documented": 1458,
+        "unchecked": 0,
+        "unresolved": 116,
+        "verified": 1458,
+        "wrong": 2
+      },
+      "both_reverse_veto": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 26,
+        "verified": 1548,
+        "wrong": 2
+      },
+      "combined_veto": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 26,
+        "verified": 1548,
+        "wrong": 2
+      },
+      "directional_vote": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 26,
+        "verified": 1548,
+        "wrong": 2
+      },
       "disagreement": {
         "documented": 1548,
         "unchecked": 0,
         "unresolved": 20,
         "verified": 1548,
         "wrong": 8
+      },
+      "either": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 20,
+        "verified": 1548,
+        "wrong": 8
+      },
+      "either_any_veto": {
+        "documented": 1432,
+        "unchecked": 0,
+        "unresolved": 142,
+        "verified": 1432,
+        "wrong": 2
+      },
+      "either_both_reverse_veto": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 26,
+        "verified": 1548,
+        "wrong": 2
+      },
+      "either_guided_veto": {
+        "documented": 1522,
+        "unchecked": 0,
+        "unresolved": 52,
+        "verified": 1522,
+        "wrong": 2
+      },
+      "either_one_reverse_veto": {
+        "documented": 1452,
+        "unchecked": 0,
+        "unresolved": 122,
+        "verified": 1452,
+        "wrong": 2
+      },
+      "either_reverse_consensus": {
+        "documented": 1452,
+        "unchecked": 0,
+        "unresolved": 122,
+        "verified": 1452,
+        "wrong": 2
+      },
+      "forward_or_one_reverse": {
+        "documented": 1452,
+        "unchecked": 0,
+        "unresolved": 122,
+        "verified": 1452,
+        "wrong": 2
+      },
+      "forward_plus_both_reverse": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 20,
+        "verified": 1548,
+        "wrong": 8
+      },
+      "forward_plus_one_reverse": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 20,
+        "verified": 1548,
+        "wrong": 8
+      },
+      "guided_collision_veto": {
+        "documented": 1522,
+        "unchecked": 0,
+        "unresolved": 52,
+        "verified": 1522,
+        "wrong": 2
+      },
+      "one_reverse_veto": {
+        "documented": 1452,
+        "unchecked": 0,
+        "unresolved": 122,
+        "verified": 1452,
+        "wrong": 2
+      },
+      "positive_margin": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 26,
+        "verified": 1548,
+        "wrong": 2
+      },
+      "two_directional_votes": {
+        "documented": 1362,
+        "unchecked": 0,
+        "unresolved": 212,
+        "verified": 1362,
+        "wrong": 2
       },
       "writer": {
         "documented": 1548,
@@ -167,12 +1427,138 @@
       }
     },
     "613": {
+      "any_reverse_veto": {
+        "documented": 1419,
+        "unchecked": 0,
+        "unresolved": 157,
+        "verified": 1419,
+        "wrong": 0
+      },
+      "both": {
+        "documented": 1459,
+        "unchecked": 0,
+        "unresolved": 117,
+        "verified": 1459,
+        "wrong": 0
+      },
+      "both_reverse_veto": {
+        "documented": 1531,
+        "unchecked": 0,
+        "unresolved": 45,
+        "verified": 1531,
+        "wrong": 0
+      },
+      "combined_veto": {
+        "documented": 1527,
+        "unchecked": 0,
+        "unresolved": 49,
+        "verified": 1527,
+        "wrong": 0
+      },
+      "directional_vote": {
+        "documented": 1527,
+        "unchecked": 0,
+        "unresolved": 49,
+        "verified": 1527,
+        "wrong": 0
+      },
       "disagreement": {
         "documented": 1531,
         "unchecked": 0,
         "unresolved": 43,
         "verified": 1531,
         "wrong": 2
+      },
+      "either": {
+        "documented": 1531,
+        "unchecked": 0,
+        "unresolved": 43,
+        "verified": 1531,
+        "wrong": 2
+      },
+      "either_any_veto": {
+        "documented": 1415,
+        "unchecked": 0,
+        "unresolved": 161,
+        "verified": 1415,
+        "wrong": 0
+      },
+      "either_both_reverse_veto": {
+        "documented": 1527,
+        "unchecked": 0,
+        "unresolved": 49,
+        "verified": 1527,
+        "wrong": 0
+      },
+      "either_guided_veto": {
+        "documented": 1491,
+        "unchecked": 0,
+        "unresolved": 85,
+        "verified": 1491,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "documented": 1453,
+        "unchecked": 0,
+        "unresolved": 123,
+        "verified": 1453,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
+        "documented": 1453,
+        "unchecked": 0,
+        "unresolved": 123,
+        "verified": 1453,
+        "wrong": 0
+      },
+      "forward_or_one_reverse": {
+        "documented": 1453,
+        "unchecked": 0,
+        "unresolved": 123,
+        "verified": 1453,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "documented": 1535,
+        "unchecked": 0,
+        "unresolved": 39,
+        "verified": 1535,
+        "wrong": 2
+      },
+      "forward_plus_one_reverse": {
+        "documented": 1535,
+        "unchecked": 0,
+        "unresolved": 39,
+        "verified": 1535,
+        "wrong": 2
+      },
+      "guided_collision_veto": {
+        "documented": 1495,
+        "unchecked": 0,
+        "unresolved": 81,
+        "verified": 1495,
+        "wrong": 0
+      },
+      "one_reverse_veto": {
+        "documented": 1457,
+        "unchecked": 0,
+        "unresolved": 119,
+        "verified": 1457,
+        "wrong": 0
+      },
+      "positive_margin": {
+        "documented": 1527,
+        "unchecked": 0,
+        "unresolved": 49,
+        "verified": 1527,
+        "wrong": 0
+      },
+      "two_directional_votes": {
+        "documented": 1381,
+        "unchecked": 0,
+        "unresolved": 195,
+        "verified": 1381,
+        "wrong": 0
       },
       "writer": {
         "documented": 1535,
@@ -183,12 +1569,138 @@
       }
     },
     "619": {
+      "any_reverse_veto": {
+        "documented": 1397,
+        "unchecked": 2,
+        "unresolved": 177,
+        "verified": 1397,
+        "wrong": 0
+      },
+      "both": {
+        "documented": 1452,
+        "unchecked": 2,
+        "unresolved": 121,
+        "verified": 1452,
+        "wrong": 1
+      },
+      "both_reverse_veto": {
+        "documented": 1510,
+        "unchecked": 2,
+        "unresolved": 63,
+        "verified": 1510,
+        "wrong": 1
+      },
+      "combined_veto": {
+        "documented": 1508,
+        "unchecked": 2,
+        "unresolved": 65,
+        "verified": 1508,
+        "wrong": 1
+      },
+      "directional_vote": {
+        "documented": 1508,
+        "unchecked": 2,
+        "unresolved": 65,
+        "verified": 1508,
+        "wrong": 1
+      },
       "disagreement": {
         "documented": 1510,
         "unchecked": 2,
         "unresolved": 60,
         "verified": 1510,
         "wrong": 4
+      },
+      "either": {
+        "documented": 1510,
+        "unchecked": 2,
+        "unresolved": 60,
+        "verified": 1510,
+        "wrong": 4
+      },
+      "either_any_veto": {
+        "documented": 1395,
+        "unchecked": 2,
+        "unresolved": 179,
+        "verified": 1395,
+        "wrong": 0
+      },
+      "either_both_reverse_veto": {
+        "documented": 1508,
+        "unchecked": 2,
+        "unresolved": 65,
+        "verified": 1508,
+        "wrong": 1
+      },
+      "either_guided_veto": {
+        "documented": 1455,
+        "unchecked": 2,
+        "unresolved": 119,
+        "verified": 1455,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "documented": 1446,
+        "unchecked": 2,
+        "unresolved": 127,
+        "verified": 1446,
+        "wrong": 1
+      },
+      "either_reverse_consensus": {
+        "documented": 1446,
+        "unchecked": 2,
+        "unresolved": 127,
+        "verified": 1446,
+        "wrong": 1
+      },
+      "forward_or_one_reverse": {
+        "documented": 1446,
+        "unchecked": 2,
+        "unresolved": 127,
+        "verified": 1446,
+        "wrong": 1
+      },
+      "forward_plus_both_reverse": {
+        "documented": 1512,
+        "unchecked": 2,
+        "unresolved": 58,
+        "verified": 1512,
+        "wrong": 4
+      },
+      "forward_plus_one_reverse": {
+        "documented": 1512,
+        "unchecked": 2,
+        "unresolved": 58,
+        "verified": 1512,
+        "wrong": 4
+      },
+      "guided_collision_veto": {
+        "documented": 1457,
+        "unchecked": 2,
+        "unresolved": 117,
+        "verified": 1457,
+        "wrong": 0
+      },
+      "one_reverse_veto": {
+        "documented": 1448,
+        "unchecked": 2,
+        "unresolved": 125,
+        "verified": 1448,
+        "wrong": 1
+      },
+      "positive_margin": {
+        "documented": 1508,
+        "unchecked": 2,
+        "unresolved": 65,
+        "verified": 1508,
+        "wrong": 1
+      },
+      "two_directional_votes": {
+        "documented": 1388,
+        "unchecked": 2,
+        "unresolved": 185,
+        "verified": 1388,
+        "wrong": 1
       },
       "writer": {
         "documented": 1512,
@@ -201,11 +1713,137 @@
   },
   "swap": {
     "607": {
+      "any_reverse_veto": {
+        "documented": 1458,
+        "unchecked": 0,
+        "unresolved": 116,
+        "verified": 1458,
+        "wrong": 2
+      },
+      "both": {
+        "documented": 1470,
+        "unchecked": 0,
+        "unresolved": 104,
+        "verified": 1470,
+        "wrong": 2
+      },
+      "both_reverse_veto": {
+        "documented": 1560,
+        "unchecked": 0,
+        "unresolved": 14,
+        "verified": 1560,
+        "wrong": 2
+      },
+      "combined_veto": {
+        "documented": 1558,
+        "unchecked": 0,
+        "unresolved": 16,
+        "verified": 1558,
+        "wrong": 2
+      },
+      "directional_vote": {
+        "documented": 1558,
+        "unchecked": 0,
+        "unresolved": 16,
+        "verified": 1558,
+        "wrong": 2
+      },
       "disagreement": {
         "documented": 1560,
         "unchecked": 0,
         "unresolved": 14,
         "verified": 1560,
+        "wrong": 2
+      },
+      "either": {
+        "documented": 1560,
+        "unchecked": 0,
+        "unresolved": 14,
+        "verified": 1560,
+        "wrong": 2
+      },
+      "either_any_veto": {
+        "documented": 1456,
+        "unchecked": 0,
+        "unresolved": 118,
+        "verified": 1456,
+        "wrong": 2
+      },
+      "either_both_reverse_veto": {
+        "documented": 1558,
+        "unchecked": 0,
+        "unresolved": 16,
+        "verified": 1558,
+        "wrong": 2
+      },
+      "either_guided_veto": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 26,
+        "verified": 1548,
+        "wrong": 2
+      },
+      "either_one_reverse_veto": {
+        "documented": 1468,
+        "unchecked": 0,
+        "unresolved": 106,
+        "verified": 1468,
+        "wrong": 2
+      },
+      "either_reverse_consensus": {
+        "documented": 1468,
+        "unchecked": 0,
+        "unresolved": 106,
+        "verified": 1468,
+        "wrong": 2
+      },
+      "forward_or_one_reverse": {
+        "documented": 1468,
+        "unchecked": 0,
+        "unresolved": 106,
+        "verified": 1468,
+        "wrong": 2
+      },
+      "forward_plus_both_reverse": {
+        "documented": 1562,
+        "unchecked": 0,
+        "unresolved": 12,
+        "verified": 1562,
+        "wrong": 2
+      },
+      "forward_plus_one_reverse": {
+        "documented": 1562,
+        "unchecked": 0,
+        "unresolved": 12,
+        "verified": 1562,
+        "wrong": 2
+      },
+      "guided_collision_veto": {
+        "documented": 1550,
+        "unchecked": 0,
+        "unresolved": 24,
+        "verified": 1550,
+        "wrong": 2
+      },
+      "one_reverse_veto": {
+        "documented": 1470,
+        "unchecked": 0,
+        "unresolved": 104,
+        "verified": 1470,
+        "wrong": 2
+      },
+      "positive_margin": {
+        "documented": 1558,
+        "unchecked": 0,
+        "unresolved": 16,
+        "verified": 1558,
+        "wrong": 2
+      },
+      "two_directional_votes": {
+        "documented": 1378,
+        "unchecked": 0,
+        "unresolved": 196,
+        "verified": 1378,
         "wrong": 2
       },
       "writer": {
@@ -217,12 +1855,138 @@
       }
     },
     "613": {
+      "any_reverse_veto": {
+        "documented": 1444,
+        "unchecked": 0,
+        "unresolved": 132,
+        "verified": 1444,
+        "wrong": 0
+      },
+      "both": {
+        "documented": 1472,
+        "unchecked": 0,
+        "unresolved": 104,
+        "verified": 1472,
+        "wrong": 0
+      },
+      "both_reverse_veto": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 28,
+        "verified": 1548,
+        "wrong": 0
+      },
+      "combined_veto": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 28,
+        "verified": 1548,
+        "wrong": 0
+      },
+      "directional_vote": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 28,
+        "verified": 1548,
+        "wrong": 0
+      },
       "disagreement": {
         "documented": 1548,
         "unchecked": 0,
         "unresolved": 26,
         "verified": 1548,
         "wrong": 2
+      },
+      "either": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 26,
+        "verified": 1548,
+        "wrong": 2
+      },
+      "either_any_veto": {
+        "documented": 1444,
+        "unchecked": 0,
+        "unresolved": 132,
+        "verified": 1444,
+        "wrong": 0
+      },
+      "either_both_reverse_veto": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 28,
+        "verified": 1548,
+        "wrong": 0
+      },
+      "either_guided_veto": {
+        "documented": 1520,
+        "unchecked": 0,
+        "unresolved": 56,
+        "verified": 1520,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "documented": 1470,
+        "unchecked": 0,
+        "unresolved": 106,
+        "verified": 1470,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
+        "documented": 1470,
+        "unchecked": 0,
+        "unresolved": 106,
+        "verified": 1470,
+        "wrong": 0
+      },
+      "forward_or_one_reverse": {
+        "documented": 1470,
+        "unchecked": 0,
+        "unresolved": 106,
+        "verified": 1470,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 26,
+        "verified": 1548,
+        "wrong": 2
+      },
+      "forward_plus_one_reverse": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 26,
+        "verified": 1548,
+        "wrong": 2
+      },
+      "guided_collision_veto": {
+        "documented": 1520,
+        "unchecked": 0,
+        "unresolved": 56,
+        "verified": 1520,
+        "wrong": 0
+      },
+      "one_reverse_veto": {
+        "documented": 1470,
+        "unchecked": 0,
+        "unresolved": 106,
+        "verified": 1470,
+        "wrong": 0
+      },
+      "positive_margin": {
+        "documented": 1548,
+        "unchecked": 0,
+        "unresolved": 28,
+        "verified": 1548,
+        "wrong": 0
+      },
+      "two_directional_votes": {
+        "documented": 1394,
+        "unchecked": 0,
+        "unresolved": 182,
+        "verified": 1394,
+        "wrong": 0
       },
       "writer": {
         "documented": 1548,
@@ -233,12 +1997,138 @@
       }
     },
     "619": {
+      "any_reverse_veto": {
+        "documented": 1403,
+        "unchecked": 0,
+        "unresolved": 172,
+        "verified": 1404,
+        "wrong": 0
+      },
+      "both": {
+        "documented": 1469,
+        "unchecked": 0,
+        "unresolved": 106,
+        "verified": 1470,
+        "wrong": 0
+      },
+      "both_reverse_veto": {
+        "documented": 1507,
+        "unchecked": 0,
+        "unresolved": 68,
+        "verified": 1508,
+        "wrong": 0
+      },
+      "combined_veto": {
+        "documented": 1507,
+        "unchecked": 0,
+        "unresolved": 68,
+        "verified": 1508,
+        "wrong": 0
+      },
+      "directional_vote": {
+        "documented": 1507,
+        "unchecked": 0,
+        "unresolved": 68,
+        "verified": 1508,
+        "wrong": 0
+      },
       "disagreement": {
         "documented": 1507,
         "unchecked": 0,
         "unresolved": 66,
         "verified": 1508,
         "wrong": 2
+      },
+      "either": {
+        "documented": 1507,
+        "unchecked": 0,
+        "unresolved": 66,
+        "verified": 1508,
+        "wrong": 2
+      },
+      "either_any_veto": {
+        "documented": 1403,
+        "unchecked": 0,
+        "unresolved": 172,
+        "verified": 1404,
+        "wrong": 0
+      },
+      "either_both_reverse_veto": {
+        "documented": 1507,
+        "unchecked": 0,
+        "unresolved": 68,
+        "verified": 1508,
+        "wrong": 0
+      },
+      "either_guided_veto": {
+        "documented": 1441,
+        "unchecked": 0,
+        "unresolved": 134,
+        "verified": 1442,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "documented": 1467,
+        "unchecked": 0,
+        "unresolved": 108,
+        "verified": 1468,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
+        "documented": 1467,
+        "unchecked": 0,
+        "unresolved": 108,
+        "verified": 1468,
+        "wrong": 0
+      },
+      "forward_or_one_reverse": {
+        "documented": 1467,
+        "unchecked": 0,
+        "unresolved": 108,
+        "verified": 1468,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "documented": 1507,
+        "unchecked": 0,
+        "unresolved": 66,
+        "verified": 1508,
+        "wrong": 2
+      },
+      "forward_plus_one_reverse": {
+        "documented": 1507,
+        "unchecked": 0,
+        "unresolved": 66,
+        "verified": 1508,
+        "wrong": 2
+      },
+      "guided_collision_veto": {
+        "documented": 1441,
+        "unchecked": 0,
+        "unresolved": 134,
+        "verified": 1442,
+        "wrong": 0
+      },
+      "one_reverse_veto": {
+        "documented": 1467,
+        "unchecked": 0,
+        "unresolved": 108,
+        "verified": 1468,
+        "wrong": 0
+      },
+      "positive_margin": {
+        "documented": 1507,
+        "unchecked": 0,
+        "unresolved": 68,
+        "verified": 1508,
+        "wrong": 0
+      },
+      "two_directional_votes": {
+        "documented": 1429,
+        "unchecked": 0,
+        "unresolved": 146,
+        "verified": 1430,
+        "wrong": 0
       },
       "writer": {
         "documented": 1507,

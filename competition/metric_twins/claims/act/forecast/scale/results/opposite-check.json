@@ -33,6 +33,14 @@
         "withheld_or_timeout": 8,
         "wrong": 0
       },
+      "directional_vote": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 376,
+        "whole_pair": 47,
+        "withheld_or_timeout": 8,
+        "wrong": 0
+      },
       "either": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 2,
@@ -58,6 +66,22 @@
         "wrong": 0
       },
       "either_guided_veto": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 376,
+        "whole_pair": 47,
+        "withheld_or_timeout": 8,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 376,
+        "whole_pair": 47,
+        "withheld_or_timeout": 8,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 2,
         "verified": 376,
@@ -113,6 +137,14 @@
         "withheld_or_timeout": 6,
         "wrong": 2
       },
+      "positive_margin": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 376,
+        "whole_pair": 47,
+        "withheld_or_timeout": 8,
+        "wrong": 0
+      },
       "retry": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 0,
@@ -120,6 +152,14 @@
         "whole_pair": 47,
         "withheld_or_timeout": 6,
         "wrong": 2
+      },
+      "two_directional_votes": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 376,
+        "whole_pair": 47,
+        "withheld_or_timeout": 8,
+        "wrong": 0
       }
     },
     "547": {
@@ -155,6 +195,14 @@
         "withheld_or_timeout": 12,
         "wrong": 0
       },
+      "directional_vote": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 372,
+        "whole_pair": 46,
+        "withheld_or_timeout": 12,
+        "wrong": 0
+      },
       "either": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 2,
@@ -180,6 +228,22 @@
         "wrong": 0
       },
       "either_guided_veto": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 372,
+        "whole_pair": 46,
+        "withheld_or_timeout": 12,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 372,
+        "whole_pair": 46,
+        "withheld_or_timeout": 12,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 2,
         "verified": 372,
@@ -235,6 +299,14 @@
         "withheld_or_timeout": 10,
         "wrong": 2
       },
+      "positive_margin": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 372,
+        "whole_pair": 46,
+        "withheld_or_timeout": 12,
+        "wrong": 0
+      },
       "retry": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 0,
@@ -242,6 +314,14 @@
         "whole_pair": 46,
         "withheld_or_timeout": 10,
         "wrong": 2
+      },
+      "two_directional_votes": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 372,
+        "whole_pair": 46,
+        "withheld_or_timeout": 12,
+        "wrong": 0
       }
     },
     "593": {
@@ -277,6 +357,14 @@
         "withheld_or_timeout": 11,
         "wrong": 0
       },
+      "directional_vote": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 373,
+        "whole_pair": 45,
+        "withheld_or_timeout": 11,
+        "wrong": 0
+      },
       "either": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 2,
@@ -302,6 +390,22 @@
         "wrong": 0
       },
       "either_guided_veto": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 373,
+        "whole_pair": 45,
+        "withheld_or_timeout": 11,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 373,
+        "whole_pair": 45,
+        "withheld_or_timeout": 11,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 2,
         "verified": 373,
@@ -357,6 +461,14 @@
         "withheld_or_timeout": 9,
         "wrong": 2
       },
+      "positive_margin": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 373,
+        "whole_pair": 45,
+        "withheld_or_timeout": 11,
+        "wrong": 0
+      },
       "retry": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 0,
@@ -364,6 +476,14 @@
         "whole_pair": 45,
         "withheld_or_timeout": 9,
         "wrong": 2
+      },
+      "two_directional_votes": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 373,
+        "whole_pair": 45,
+        "withheld_or_timeout": 11,
+        "wrong": 0
       }
     }
   },
@@ -401,6 +521,14 @@
         "withheld_or_timeout": 421,
         "wrong": 3
       },
+      "directional_vote": {
+        "opposite_errors_caught": 20,
+        "requests_with_errors_caught": 37,
+        "verified": 1004,
+        "whole_pair": 47,
+        "withheld_or_timeout": 427,
+        "wrong": 1
+      },
       "either": {
         "opposite_errors_caught": 20,
         "requests_with_errors_caught": 37,
@@ -432,6 +560,22 @@
         "whole_pair": 47,
         "withheld_or_timeout": 500,
         "wrong": 1
+      },
+      "either_one_reverse_veto": {
+        "opposite_errors_caught": 20,
+        "requests_with_errors_caught": 37,
+        "verified": 1004,
+        "whole_pair": 47,
+        "withheld_or_timeout": 427,
+        "wrong": 1
+      },
+      "either_reverse_consensus": {
+        "opposite_errors_caught": 20,
+        "requests_with_errors_caught": 38,
+        "verified": 890,
+        "whole_pair": 38,
+        "withheld_or_timeout": 542,
+        "wrong": 0
       },
       "forward_consensus_against_veto": {
         "opposite_errors_caught": 20,
@@ -481,6 +625,14 @@
         "withheld_or_timeout": 405,
         "wrong": 19
       },
+      "positive_margin": {
+        "opposite_errors_caught": 20,
+        "requests_with_errors_caught": 37,
+        "verified": 1004,
+        "whole_pair": 47,
+        "withheld_or_timeout": 427,
+        "wrong": 1
+      },
       "retry": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 0,
@@ -488,6 +640,14 @@
         "whole_pair": 47,
         "withheld_or_timeout": 385,
         "wrong": 39
+      },
+      "two_directional_votes": {
+        "opposite_errors_caught": 20,
+        "requests_with_errors_caught": 38,
+        "verified": 850,
+        "whole_pair": 38,
+        "withheld_or_timeout": 582,
+        "wrong": 0
       }
     },
     "547": {
@@ -523,6 +683,14 @@
         "withheld_or_timeout": 174,
         "wrong": 36
       },
+      "directional_vote": {
+        "opposite_errors_caught": 21,
+        "requests_with_errors_caught": 40,
+        "verified": 1133,
+        "whole_pair": 115,
+        "withheld_or_timeout": 299,
+        "wrong": 0
+      },
       "either": {
         "opposite_errors_caught": 21,
         "requests_with_errors_caught": 40,
@@ -553,6 +721,22 @@
         "verified": 1053,
         "whole_pair": 115,
         "withheld_or_timeout": 379,
+        "wrong": 0
+      },
+      "either_one_reverse_veto": {
+        "opposite_errors_caught": 21,
+        "requests_with_errors_caught": 40,
+        "verified": 1133,
+        "whole_pair": 115,
+        "withheld_or_timeout": 299,
+        "wrong": 0
+      },
+      "either_reverse_consensus": {
+        "opposite_errors_caught": 21,
+        "requests_with_errors_caught": 40,
+        "verified": 437,
+        "whole_pair": 30,
+        "withheld_or_timeout": 995,
         "wrong": 0
       },
       "forward_consensus_against_veto": {
@@ -603,6 +787,14 @@
         "withheld_or_timeout": 174,
         "wrong": 24
       },
+      "positive_margin": {
+        "opposite_errors_caught": 21,
+        "requests_with_errors_caught": 40,
+        "verified": 1133,
+        "whole_pair": 115,
+        "withheld_or_timeout": 299,
+        "wrong": 0
+      },
       "retry": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 0,
@@ -610,6 +802,14 @@
         "whole_pair": 131,
         "withheld_or_timeout": 156,
         "wrong": 42
+      },
+      "two_directional_votes": {
+        "opposite_errors_caught": 21,
+        "requests_with_errors_caught": 40,
+        "verified": 445,
+        "whole_pair": 30,
+        "withheld_or_timeout": 987,
+        "wrong": 0
       }
     },
     "593": {
@@ -645,6 +845,14 @@
         "withheld_or_timeout": 206,
         "wrong": 34
       },
+      "directional_vote": {
+        "opposite_errors_caught": 21,
+        "requests_with_errors_caught": 40,
+        "verified": 1183,
+        "whole_pair": 113,
+        "withheld_or_timeout": 248,
+        "wrong": 1
+      },
       "either": {
         "opposite_errors_caught": 21,
         "requests_with_errors_caught": 40,
@@ -675,6 +883,22 @@
         "verified": 1098,
         "whole_pair": 114,
         "withheld_or_timeout": 333,
+        "wrong": 1
+      },
+      "either_one_reverse_veto": {
+        "opposite_errors_caught": 21,
+        "requests_with_errors_caught": 40,
+        "verified": 1187,
+        "whole_pair": 114,
+        "withheld_or_timeout": 244,
+        "wrong": 1
+      },
+      "either_reverse_consensus": {
+        "opposite_errors_caught": 21,
+        "requests_with_errors_caught": 40,
+        "verified": 462,
+        "whole_pair": 33,
+        "withheld_or_timeout": 969,
         "wrong": 1
       },
       "forward_consensus_against_veto": {
@@ -725,6 +949,14 @@
         "withheld_or_timeout": 210,
         "wrong": 22
       },
+      "positive_margin": {
+        "opposite_errors_caught": 21,
+        "requests_with_errors_caught": 40,
+        "verified": 1187,
+        "whole_pair": 114,
+        "withheld_or_timeout": 244,
+        "wrong": 1
+      },
       "retry": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 0,
@@ -732,6 +964,14 @@
         "whole_pair": 115,
         "withheld_or_timeout": 189,
         "wrong": 43
+      },
+      "two_directional_votes": {
+        "opposite_errors_caught": 21,
+        "requests_with_errors_caught": 41,
+        "verified": 507,
+        "whole_pair": 33,
+        "withheld_or_timeout": 925,
+        "wrong": 0
       }
     }
   }

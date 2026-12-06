@@ -11,12 +11,22 @@ from .review import plans
 from .world import ROOT, SEEDS, expression
 
 
-def gates(prediction, reverse, forward_votes, reverse_votes):
-    forward = sum(agrees(prediction, vote) for vote in forward_votes)
-    collisions = sum(agrees(prediction, vote) for vote in reverse_votes)
-    same = agrees(prediction, reverse)
-    reject_forward = agrees(*forward_votes) and forward == 0
+def gates(prediction, reverse, forward_votes, reverse_votes, *, match=agrees):
+    support = [match(prediction, vote) for vote in forward_votes]
+    conflict = [match(prediction, vote) for vote in reverse_votes]
+    forward = sum(support)
+    collisions = sum(conflict)
+    same = match(prediction, reverse)
+    reject_forward = prediction is not None and match(*forward_votes) and forward == 0
+    directional = sum(
+        yes and other is not None and not no for yes, other, no in zip(support, reverse_votes, conflict, strict=True)
+    )
     return {
+        "either_one_reverse_veto": forward >= 1 and collisions == 0,
+        "positive_margin": forward > collisions,
+        "directional_vote": directional >= 1,
+        "two_directional_votes": directional == 2,
+        "either_reverse_consensus": forward >= 1 and match(*reverse_votes) and collisions == 0,
         "retry": True,
         "either": forward >= 1,
         "forward_consensus_against_veto": not reject_forward,

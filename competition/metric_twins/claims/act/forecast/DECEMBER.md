@@ -420,3 +420,53 @@ python -m "$m.boundaries.catalog"
 A clean clone of `56455967` passed 331 tests and 11 subtests. The full saved replay and all 12,412 manifest points matched. Rebuilding the Hub folders with the separately stored adapter reproduced all 13 files by SHA-256. The three cards and license files specify Apache 2.0. The proposed Hub names were unused when checked. Anonymous access awaits publication. Competition history and 138 compressed blobs passed secret pattern checks.
 
 The six pinned Python interpreters regenerated the Linkup catalog byte for byte. Archive and wording checks passed. This verifies the fixtures only. The follow-up documentation commit records these checks and shortens the decision packet. No training, paid calls or public release occurred.
+
+### Combined rules and the decision frontier
+
+**Keep candidate 1.** Reverse alone beats unfiltered retry for each writer on these repairs. Adding disagreement saves 18 more wrong claims pooled but withholds 20 correct ones. For writers 547 and 593 that trade is 12 and 8 correct finishes respectively for just one fewer error each. Adding reverse to either-vote approval changes nothing here. No tested combination improves on either-vote approval on both objectives, even allowing ties on one. No candidate 2.
+
+Each cell gives verified / wrong / unresolved. **Bold** marks every undominated result in that column, including ties. Another rule dominates if it keeps at least as many verified finishes, leaves at most as many wrong finishes and improves one strictly. Unresolved is the remainder. This avoids assigning an arbitrary price to an error. Latency and reviewer cost are unmeasured.
+
+Each writer saw the same 1,432 installations. Pooled counts sum 4,296 attempts on those repeated cases. The separate column replays 128 scripted attempts from saved first predictions and excludes the incomplete writer rollout. These retrospective comparisons reuse previously inspected cases. No rule depends on seed identity or reads the reference before deciding. An opposite prompt must be available for reverse checks.
+
+| Rule | 503 | 547 | 593 | Pooled | Separate scripted test |
+| --- | --- | --- | --- | --- | --- |
+| Retry | 1008/39/385 | 1234/42/156 | 1200/43/189 | 3442/124/730 | **107/9/12** |
+| Reverse | 1008/19/405 | **1234/24/174** | **1200/22/210** | **3442/65/789** | **107/9/12** |
+| Disagreement | **1008/3/421** | 1222/39/171 | 1192/40/200 | 3422/82/792 | 103/9/16 |
+| Reverse + disagreement | **1008/3/421** | **1222/23/187** | **1192/21/219** | **3422/47/827** | 103/9/16 |
+| Either | **1004/1/427** | **1133/0/299** | **1187/1/244** | **3324/2/970** | **100/0/28** |
+| Reverse + either | **1004/1/427** | **1133/0/299** | **1187/1/244** | **3324/2/970** | **100/0/28** |
+| Both | 865/0/567 | 457/0/975 | **507/0/925** | **1829/0/2467** | 96/0/32 |
+| More forward than reverse matches | **1004/1/427** | **1133/0/299** | **1187/1/244** | **3324/2/970** | **100/0/28** |
+| One directional vote | **1004/1/427** | **1133/0/299** | 1183/1/248 | 3320/2/974 | **100/0/28** |
+| Two directional votes | 850/0/582 | 445/0/987 | **507/0/925** | 1802/0/2494 | 96/0/32 |
+| Either + reverse consensus on alternative | **890/0/542** | 437/0/995 | 462/1/969 | 1789/1/2506 | 84/0/44 |
+| Two reverse matches veto | 1008/24/400 | 1234/38/160 | 1200/36/196 | 3442/98/756 | **107/9/12** |
+| Two reverse matches or disagreement veto | **1008/3/421** | 1222/36/174 | 1192/34/206 | 3422/73/801 | 103/9/16 |
+| Disagreement and one reverse match required to veto | 1008/19/405 | 1234/40/158 | 1200/41/191 | 3442/100/754 | **107/9/12** |
+| Disagreement and two reverse matches required to veto | 1008/24/400 | 1234/41/157 | 1200/42/190 | 3442/107/747 | **107/9/12** |
+| Guided reverse veto | 935/13/484 | **1142/15/275** | 1111/16/305 | 3188/44/1064 | **107/9/12** |
+| Any reverse veto including guided | 935/13/484 | **1142/15/275** | 1111/16/305 | 3188/44/1064 | **107/9/12** |
+| Either + guided reverse veto | 931/1/500 | 1053/0/379 | 1098/1/333 | 3082/2/1212 | **100/0/28** |
+| Either + two reverse matches veto | **1004/1/427** | **1133/0/299** | **1187/1/244** | **3324/2/970** | **100/0/28** |
+| Either + any reverse veto including guided | 931/1/500 | 1053/0/379 | 1098/1/333 | 3082/2/1212 | **100/0/28** |
+
+**Reading the rules.** Every filter can only withhold a finish. Either and both require that many extra adapters to match the guided prediction on the original request. Disagreement vetoes when both agree on the same alternative. Reverse vetoes when either matches the proposed behavior on the opposite request. Guided reverse uses original Glimmer on that opposite request. A plus sign applies both filters. A directional vote requires the same adapter to match forward and give a distinct reverse prediction. Missing predictions supply no match or directional evidence. Reverse consensus on an alternative requires both reverse predictions to agree with each other and differ from the proposal.
+
+**What a stricter threshold costs.** Either approval gives up 118 verified finishes relative to retry and removes 122 wrong claims. Unanimity then gives up 1,495 verified finishes for the last two errors. If zero observed errors is mandatory, unanimity retains the most verified finishes pooled among tested zero-error rules. Zero observed gives no guarantee on new work. On the separate scripted test either already removed all nine errors. Reverse plus disagreement removed none.
+
+**Linkup stress test.** The earlier version study has binary plans and different adapters. We applied the same gates to saved plans, where zero is a valid plan. Each cell below gives verified / wrong / unresolved. Seed 619 also has two unchecked finishes outside each triple. These are the normal condition on 394 pairs. [All five conditions](sources/results/veto.json) include documentation and unchecked counts. No repair and version results are pooled together.
+
+| Rule | 607 | 613 | 619 |
+| --- | --- | --- | --- |
+| Writer | 1548/28/0 | 1535/40/1 | 1512/54/8 |
+| Reverse | 1452/2/122 | 1457/0/119 | 1448/1/125 |
+| Reverse + disagreement | 1452/2/122 | 1453/0/123 | 1446/1/127 |
+| Either | 1548/8/20 | 1531/2/43 | 1510/4/60 |
+| Reverse + either | 1452/2/122 | 1453/0/123 | 1446/1/127 |
+| Both | 1458/2/116 | 1459/0/117 | 1452/1/121 |
+
+Here reverse plus either removed 11 of 14 remaining errors and withheld 238 additional verified finishes. Both forward votes reached the same three errors while retaining 18 more verified finishes than the combination. The newer native Linkup catalog still lacks model votes. No provider balance covers a complete matched inference run. This pass spent $0.
+
+Run the offline commands above and `python -m competition.metric_twins.claims.act.forecast.scale.frontier` to regenerate the table. The full replay checks all three prediction archives. The manifest now has 14,076 checked points including 6,318 repair points. Earlier totals describe earlier snapshots.

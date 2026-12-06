@@ -8,7 +8,7 @@ import yaml
 from . import historical, measurements, points
 from .boundaries import archive, catalog
 from .measurements import ROOT, read
-from .scale import drift, fresh, residuals
+from .scale import drift, fresh, frontier, residuals
 
 ENTRY = ROOT.parents[3]
 
@@ -109,6 +109,7 @@ def check_policy_tables(ledger, original, external, errors):
 
 
 def check_detectors(brief, ledger, extra):
+    require(ledger, frontier.table())
     writers = read("scale/results/opposite-check.json")["final"]
     transfer = read("scale/results/veto-transfer.json")
     versions = read("sources/results/veto.json")["normal"]
@@ -136,6 +137,21 @@ def check_detectors(brief, ledger, extra):
         if before["unchecked"] != after["unchecked"]:
             raise ValueError("Version table needs separate unchecked counts")
         require(ledger, row(seed, counts(before, "unresolved"), counts(after, "unresolved"), before["unchecked"]))
+    for policy, label in (
+        ("writer", "Writer"),
+        ("one_reverse_veto", "Reverse"),
+        ("forward_or_one_reverse", "Reverse + disagreement"),
+        ("either", "Either"),
+        ("either_one_reverse_veto", "Reverse + either"),
+        ("both", "Both"),
+    ):
+        values = [versions[seed][policy] for seed in ("607", "613", "619")]
+        if [v["unchecked"] for v in values] != [0, 0, 2]:
+            raise ValueError("Changed unchecked version counts")
+        require(ledger, row(label, *(counts(v, "unresolved") for v in values)))
+    pooled = frontier.pool(writers)
+    for name in ("retry", "one_reverse_veto", "forward_or_one_reverse", "either", "both"):
+        require(extra["combined_scope"], counts(pooled[name]))
     selected = writers["503"]["forward_consensus_against_veto"]
     require(
         brief,

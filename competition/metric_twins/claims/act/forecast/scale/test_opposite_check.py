@@ -1,6 +1,7 @@
 import json
 
 from ..sources import veto
+from .frontier import dominates, pool
 from .opposite_check import gates, summarize, transfer
 from .world import ROOT
 
@@ -52,3 +53,30 @@ def test_saved_transfer_controls():
                 assert sum(row[k] for k in ("verified", "wrong", "unchecked", "unresolved")) == (
                     4 if "backport" in condition else 1576
                 )
+
+
+def test_directional_support_needs_the_same_voter_and_real_reverse_prediction():
+    other = "x.removeprefix('a')"
+    rows = gates("x", other, ["x", other], ["x", other])
+    assert rows["either"] and not rows["either_one_reverse_veto"]
+    assert not rows["positive_margin"] and not rows["directional_vote"]
+    assert gates("x", other, ["x", other], [other, "x"])["directional_vote"]
+    assert not gates("x", other, ["x", other], [None, other])["directional_vote"]
+
+
+def test_pooled_frontier_and_ties():
+    writers = json.loads((ROOT / "results/opposite-check.json").read_text())["final"]
+    rows = pool(writers)
+    assert all(sum(row.values()) == 4296 for row in rows.values())
+    assert dominates(rows["one_reverse_veto"], rows["retry"])
+    assert not dominates(rows["both"], rows["either"])
+    assert not any(dominates(row, rows["either"]) for row in rows.values())
+    for writer in writers.values():
+        assert writer["either_one_reverse_veto"] == writer["either"]
+
+
+def test_binary_zero_is_a_vote_and_missing_is_not():
+    rows = gates(0, 1, [0, None], [1, None], match=veto.match)
+    assert rows["either_one_reverse_veto"] and rows["directional_vote"]
+    assert not rows["both"]
+    assert not gates(None, None, [None, None], [None, None], match=veto.match)["either"]

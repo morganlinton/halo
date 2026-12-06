@@ -6,6 +6,8 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from .scale.frontier import pool
+
 ROOT = Path(__file__).parent
 
 
@@ -33,7 +35,7 @@ def retry_points(label, policies):
 
 def detector_points():
     for split, writers in read("scale/results/opposite-check.json").items():
-        for seed, rows in writers.items():
+        for seed, rows in {**writers, "pooled": pool(writers)}.items():
             for name, counts in rows.items():
                 if name != "retry":
                     yield from compare(f"veto {split} {seed} {name} vs retry", rows["retry"], counts)
@@ -43,7 +45,9 @@ def detector_points():
             yield from compare(f"veto transfer {name} vs scripted", rows["scripted"], counts)
     for condition, writers in read("sources/results/veto.json").items():
         for seed, rows in writers.items():
-            yield from compare(f"veto version {condition} {seed} vs writer", rows["writer"], rows["disagreement"])
+            for name, counts in rows.items():
+                if name != "writer":
+                    yield from compare(f"veto version {condition} {seed} {name} vs writer", rows["writer"], counts)
 
 
 def points():

@@ -3,9 +3,11 @@
 import gzip
 import json
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
+from ..scale.finish_audit import opposite
+from ..scale.opposite_check import gates
 from .run import CONDITIONS, SEEDS
 from .world import sessions
 
@@ -24,6 +26,10 @@ def replay(seed, condition):
     return states
 
 
+def match(left, right):
+    return left is not None and left == right
+
+
 def summarize():
     archive = json.loads((ROOT / "test.json").read_text())["runs"]
     result = {}
@@ -32,13 +38,20 @@ def summarize():
         result[condition] = {}
         for seed, states in traces.items():
             others = [v for s, v in traces.items() if s != seed]
-            rows = {name: Counter() for name in ("writer", "disagreement")}
+            rows = defaultdict(Counter)
             for key, state in states.items():
-                a, b = (v[key].plan for v in others)
-                veto = state.plan is not None and a is not None and a == b and a != state.plan
+                other = opposite(key)
+                decisions = gates(
+                    state.plan,
+                    states[other].plan,
+                    [v[key].plan for v in others],
+                    [v[other].plan for v in others],
+                    match=match,
+                )
                 grade = state.grade()
-                for name, row in rows.items():
-                    keep = name == "writer" or not veto
+                for name, keep in decisions.items():
+                    label = {"retry": "writer", "forward_consensus_against_veto": "disagreement"}.get(name, name)
+                    row = rows[label]
                     row["verified"] += int(keep and grade["verified"])
                     row["wrong"] += int(keep and grade["false_done"])
                     row["documented"] += int(keep and grade["documented"])
