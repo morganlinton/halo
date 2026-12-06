@@ -201,6 +201,19 @@ def check_detectors(brief, ledger, extra):
 
 def check_brief(brief, ledger, extra):
     check_detectors(brief, ledger, extra)
+    guards = read("scale/results/safeguards.json")["writers"]
+    for policy, label in (
+        ("either", "Either vote"),
+        ("protect_original", "Protect a self-consistent original"),
+        ("veto_conflict", "Veto any external conflict"),
+        ("require_match", "Require external agreement"),
+        ("corroborated_conflict", "Veto only corroborated external conflict"),
+    ):
+        cells = [
+            "/".join(str(guards[w][policy][k]) for k in ("verified", "wrong", "unresolved")) for w in risk.WRITERS
+        ]
+        require(ledger, row(label, *cells))
+    require(brief, "both catches depended on adapter 593 and one installation")
     runs = read("scale/results/final.json")["runs"]
     totals = [0] * 4
     attempts = pairs = primary = 0

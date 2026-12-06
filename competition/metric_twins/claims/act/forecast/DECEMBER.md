@@ -1,6 +1,6 @@
 # Can Glimmer tell when its repair works?
 
-**Private review update.** The current manifest has 14,232 checked points. The frozen tag `metric-twins-review-1` remains at `0f5ae4db`. Earlier counts describe the snapshots tested at the time.
+**Private review update.** The current manifest has 14,416 checked points. The frozen tag `metric-twins-review-1` remains at `0f5ae4db`. Earlier counts describe the snapshots tested at the time.
 
 Across 4,296 replay attempts, requiring either extra vote left **3,324 verified, 2 wrong and 970 unresolved**. Both errors involved the same installation. In one case the retry replaced a correct repair. See the [paired intervals](#uncertainty-and-shared-errors), [shared failure](#what-the-two-failures-have-in-common), [policy comparison](#combined-rules-and-the-decision-frontier) and [posted balances](#posted-credit-changes).
 
@@ -427,7 +427,7 @@ The six pinned Python interpreters regenerated the Linkup catalog byte for byte.
 
 ### Combined rules and the decision frontier
 
-**Keep candidate 1.** Reverse alone beats unfiltered retry for each writer on these repairs. Adding disagreement saves 18 more wrong claims pooled but withholds 20 correct ones. For writers 547 and 593 that trade is 12 and 8 correct finishes respectively for just one fewer error each. Adding reverse to either-vote approval changes nothing here. No tested combination improves on either-vote approval on both objectives, even allowing ties on one. No candidate 2.
+**Keep candidate 1.** Reverse alone beats unfiltered retry for each writer on these repairs. Adding disagreement saves 18 more wrong claims pooled but withholds 20 correct ones. For writers 547 and 593 that trade is 12 and 8 correct finishes respectively for just one fewer error each. Adding reverse to either-vote approval changes nothing here. No tested Glimmer-only combination improves on either-vote approval on both objectives, even allowing ties on one. No candidate 2.
 
 Each cell gives verified / wrong / unresolved. **Bold** marks every undominated result in that column, including ties. Another rule dominates if it keeps at least as many verified finishes, leaves at most as many wrong finishes and improves one strictly. Unresolved is the remainder. This avoids assigning an arbitrary price to an error. Latency and reviewer cost are unmeasured.
 
@@ -526,7 +526,7 @@ Each writer cell gives verified / wrong / unresolved after either vote. The last
 
 Family 8 accounts for the most unresolved work (372). Family 11 has the highest unresolved share (163/408). Of 970 unresolved attempts, 365 timed out, 365 stopped at review and 240 lacked an extra vote. Only the last group changed when the vote requirement was added.
 
-Run `python -m competition.metric_twins.claims.act.forecast.scale.risk` for the [machine-readable results](scale/results/risk.json). Full replay regenerates counts and intervals from saved predictions. The manifest now has 14,232 checked points including 6,474 repair points. This analysis spent $0 and left the frozen tag unchanged.
+Run `python -m competition.metric_twins.claims.act.forecast.scale.risk` for the [machine-readable results](scale/results/risk.json). Full replay regenerates counts and intervals from saved predictions. At this checkpoint the manifest had 14,232 checked points including 6,474 repair points. This analysis spent $0 and left the frozen tag unchanged.
 
 Clean checkout `27bc54b9` passed 336 tests and 11 subtests, full saved replay and the manifest audit. A separate array calculation from the pair counts matched all 48 bootstrap endpoints. All 13 rebuilt files matched SHA-256 using the separately stored weights. The three Hub cards and licenses matched the packet. Proposed names were unused when checked. Competition history and 138 compressed blobs passed secret pattern scans. The documentation follow-up adds the direct replay command and this verification record. No independent refit ran.
 
@@ -537,3 +537,24 @@ Both came from `96fc3131b4e731/0/00`. On the diagnostic input `Q-`, the requeste
 Relative to frozen tag `metric-twins-review-1` at `0f5ae4db`, the private branch adds retrospective policy comparisons, paired uncertainty, audit tests, package hashes and documentation. The checkpoint, training split and selection remain unchanged. The current manifest comment follows the organizer’s extended deadline. Earlier log entries retain their historical counts and billing snapshots. No new inference or spending occurred.
 
 At `5e45dc0c`, a clean Python 3.12.15 clone passed 337 tests and 11 subtests, including the shared-error regression. Full saved replay passed. A separate calculation from pair counts matched 48 bootstrap endpoints and checked 16 binomial endpoints. All 13 package files rebuilt from the clone and archived weights matched the tracked checksums. Secret pattern scans covered changed history, 138 compressed blobs and package text. The follow-up corrects the stale ledger heading, checks it against the manifest and checks additional historical tables. The audit covers saved measurements and recorded credit arithmetic. Historical billing snapshots and earlier environment reports have not been reissued by providers. Public access and full independent retraining remain unverified.
+
+
+### Can another model catch the shared error?
+
+**Supporting research only.** We inspected the errors before testing this rule. Start with either-vote approval. Withhold it only when the archived first DeepSeek prediction disagrees with guided Glimmer and at least one of the three trained adapters independently predicts the same alternative as DeepSeek. Include the writer’s own first prediction symmetrically. Compare behavior using the existing expression checker. No valid external prediction means no veto. This filter makes no repairs.
+
+| Rule | 503 | 547 | 593 | Pooled |
+| --- | --- | --- | --- | --- |
+| Either vote | 1004/1/427 | 1133/0/299 | 1187/1/244 | 3324/2/970 |
+| Protect a self-consistent original | 840/0/592 | 1130/0/302 | 1136/0/296 | 3106/0/1190 |
+| Veto any external conflict | 1000/0/432 | 1129/0/303 | 1183/0/249 | 3312/0/984 |
+| Require external agreement | 870/0/562 | 964/0/468 | 1007/0/425 | 2841/0/1455 |
+| Veto only corroborated external conflict | 1004/0/428 | 1133/0/299 | 1187/0/245 | 3324/0/972 |
+
+Cells give verified / wrong / unresolved over identical attempts. Protecting the original withholds a replacement if the original passed the challenge against its own distinct prediction. It costs 218 verified finishes. Requiring an external match also withholds claims with missing predictions. Under the corroboration rule 471 approvals lack a usable external prediction.
+
+**Why keep candidate 1?** Both catches rely on adapter 593 supporting the same alternative for the same installation. Excluding the writer from corroboration leaves one wrong. Removing 593 from corroboration alone restores both wrong claims. Removing 503 or 547 instead changes nothing. The original either-vote gate stays fixed throughout. This is one informative failure, and using a separate teacher would add an inference dependency.
+
+On the separate 128 scripted attempts, either vote already scored 100/0/28. Corroboration changed nothing. As a stress check without that initial vote filter, the same conflict rule moved 107/9/12 to 104/0/24, losing three verified finishes. Only first predictions are used from the incomplete writer trace. These cases were previously examined. A new blind set with actual residual errors would be needed before promoting the rule.
+
+Run `python -m competition.metric_twins.claims.act.forecast.scale.safeguards` to reproduce [all controls](scale/results/safeguards.json) without credentials. The current draft has 6,658 repair points. The frozen tag, adapter and primary results are unchanged. This pass spent $0.

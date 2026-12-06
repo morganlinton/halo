@@ -67,7 +67,17 @@ def risk_points():
             yield from compare(f"risk {writer} family {family} either vs retry", before, {k: row[k] for k in before})
 
 
+def safeguard_points():
+    study = read("scale/results/safeguards.json")
+    for group, policies in {**study["writers"], **study["scripted_transfer"]}.items():
+        baseline = "scripted" if group == "without_either" else "either"
+        for name, counts in policies.items():
+            if name != baseline:
+                yield from compare(f"external safeguard {group} {name} vs {baseline}", policies[baseline], counts)
+
+
 def points():
+    yield from safeguard_points()
     yield from risk_points()
     yield from detector_points()
     thresholds = read("scale/results/thresholds.json")
