@@ -119,3 +119,18 @@ def test_scope_replay_counts_all_pairs(tmp_path):
     for mode in ("simple", "revealing"):
         assert result["totals"][mode]["both_targeted"] == 32
         assert counts[mode]["both"] == 32 and counts[mode]["false_self_agreement"] == 0
+
+
+def test_program_predicts_before_observation_and_never_executes_arbitrary_code():
+    from . import executable  # noqa: PLC0415
+
+    assert len(executable.lessons()) == 180
+    e = executable.sessions()["blind/00-00"]
+    e.step("PLAN x.replace('~','/')")
+    assert e.forecast == "route/A/route"
+    text = str(e.messages())
+    assert "predicted" in text and "withheld" in text
+    assert e.history[0][1] not in text
+    e = executable.sessions()["legacy/00-00"]
+    e.step("PLAN open('anything')")
+    assert e.forecast is None and e.history[-1][1] == "Invalid action"

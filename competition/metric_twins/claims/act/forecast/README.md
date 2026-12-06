@@ -62,3 +62,16 @@ Each operation keeps only the pending part of a possible match. The checker pass
 The alphabet includes every literal character and two fresh representatives. Mapping all other characters to these representatives commutes with the supported operations. Any unequal outputs can retain a differing position under some such mapping. The checker replays witnesses in Python and compares the reference against the ticket oracle there. Equivalence is relative to the encoded reference. A mistaken specification can still be wrong.
 
 Run `python -m competition.metric_twins.claims.act.forecast.certify` to repeat the archived audit. This check uses the private reference after the run. It supplies no feedback to Glimmer and cannot improve its score.
+
+The follow-up uses batches of 16 for the original suites and 24 for the new scope suite, consistently across arms. The direct control ran separately. The matched comparison and prediction fits ran together.
+
+## Exploratory executable prediction
+
+The first prediction seed sometimes copied the wrong characters. A separate pilot replaces the first quoted guess with a proposed string transformation. The restricted interpreter applies that transformation to the customer input before probing either implementation. The model sees its own computed prediction, even if wrong. It receives no answer key. This changes the prompt and the output representation. Keep it separate from the matched comparison.
+
+Use the first scheduled seed, 137, with the same 180 practice decisions. Run only if at least 350 seconds remain after the follow-up. Report all four development suites. A single seed on known tasks is exploratory. Reproduce in a separate unused directory.
+
+```sh
+python -m "$m.executable" run "$out/program-pilot"
+python -m "$m.executable" score "$out/program-pilot" --record
+```

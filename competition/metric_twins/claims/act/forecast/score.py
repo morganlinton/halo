@@ -71,9 +71,9 @@ def report(path, independent=True, factory=sessions):
     for line in path.read_text().splitlines():
         r = json.loads(line)
         e = states[r["id"]]
-        if independent and parse(r["action"])[1] == "PROBE":
-            confirm(e.case, [e.case.ticket.probe()])
         e.step(r["action"])
+        if independent and parse(e.case.history[-1][0])[1] == "PROBE":
+            confirm(e.case, [e.case.ticket.probe()])
         if e.history[-1][1] != r["feedback"]:
             raise ValueError("Feedback mismatch")
     rows = {k: grade(e, independent) for k, e in states.items()}

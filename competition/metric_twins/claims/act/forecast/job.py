@@ -3,6 +3,7 @@
 import os
 import subprocess
 import tarfile
+import time
 from pathlib import Path
 
 import modal
@@ -26,7 +27,8 @@ app = modal.App("halo-predict-before-probing")
     serialized=True,
     include_source=False,
 )
-def run(tag: str, first: str = ""):
+def run(tag: str, first: str = "", pilot_budget: int = 0):
+    start = time.monotonic()
     if not tag.isalnum():
         raise ValueError("Invalid tag")
     root = Path("/tmp/source")
@@ -49,3 +51,12 @@ def run(tag: str, first: str = ""):
             if status:
                 raise RuntimeError(f"Study exited with status {status}")
             break
+
+    if first and pilot_budget:
+        remaining = pilot_budget - (time.monotonic() - start)
+        if remaining >= 350:
+            subprocess.run(["python3", "-u", "-m", module + "executable", "run", out / "pilot"], cwd=root, check=True)
+            volume.commit()
+        else:
+            (out / "pilot-skipped.txt").write_text(f"{remaining:.1f} seconds remaining")
+            volume.commit()

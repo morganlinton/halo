@@ -41,7 +41,7 @@ def run(out, first, fresh=False):
 
     def predict(name, states):
         path = out / (name + ".jsonl")
-        rollout(path, decoder(tok, model, None), states=states, batch_size=16)
+        rollout(path, decoder(tok, model, None), states=states, batch_size=24 if name.startswith("scope-") else 16)
         path.with_suffix(".complete").write_text(digest(path) + "\n")
         save(name)
 
