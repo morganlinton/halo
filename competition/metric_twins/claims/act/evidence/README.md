@@ -66,3 +66,12 @@ We designed this follow-up after seeing the first comparison checkpoint on the o
 Count both directions verified out of 32 installation pairs and all eight variants verified out of eight contexts. Also require edits to target exactly the initially wrong tools in a stricter count. A redundant normalization on both tools can solve this task without inspecting either one. The stricter count tests selective editing. Report failures and timeouts too. This diagnostic uses one operation and explicitly supplies the desired output. It cannot establish general coding ability.
 
 The paired tickets came from a fresh DeepSeek conversation on Nebius. The saved prompt and three noun substitutions are in challenge.json. Two empty responses across the studies were discarded before scoring. Replay the frozen traces with `python -m competition.metric_twins.claims.act.evidence.challenge_score`. For new checkpoints use the regular rollout with challenge.sessions as the state factory. The private challenge launcher requires the original adapter hashes.
+
+After the six training runs above, run the reversal test on those new checkpoints and save all predictions outside the checkout. Omit `--fresh` to require byte-identical archived weights. The offline viewers use the archived scores and traces.
+
+```sh
+python -m "$m.challenge_run" "$out/reversed" "$out" --fresh
+python -m "$m.challenge_score" --root "$out/reversed" --record
+python -m "$m.replay" "$out/first.html"
+python -m "$m.reversals" "$out/reversed.html"
+```

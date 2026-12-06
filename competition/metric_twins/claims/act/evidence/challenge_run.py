@@ -1,6 +1,6 @@
 """Score the frozen adapters on reversed requirements without further training."""
 
-import sys
+import argparse
 from pathlib import Path
 
 from ..run import decoder, load_base, rollout
@@ -10,14 +10,15 @@ from .run import digest
 from .world import ROOT
 
 
-def run(out, study):
+def run(out, study, fresh=False):
     from peft import PeftModel  # noqa: PLC0415
 
+    out.mkdir(parents=True, exist_ok=True)
     tok, model = load_base()
     for name in ["base", *(f"{arm}-{seed}" for seed in SEEDS for arm in ARMS)]:
         if name != "base":
             weights = study / name
-            expected = (ROOT / "results" / name / "weights.sha256").read_text().strip()
+            expected = ((weights if fresh else ROOT / "results" / name) / "weights.sha256").read_text().strip()
             if digest(weights / "adapter_model.safetensors") != expected:
                 raise ValueError("Unexpected adapter")
             if isinstance(model, PeftModel):
@@ -26,10 +27,17 @@ def run(out, study):
                 model = PeftModel.from_pretrained(model, str(weights), adapter_name=name)
             model.set_adapter(name)
         path = out / (name + ".jsonl")
+        if path.exists():
+            raise FileExistsError(path)
         rollout(path, decoder(tok, model, None), states=sessions())
         path.with_suffix(".complete").write_text(digest(path) + "\n")
         print(name, "complete", flush=True)  # noqa: T201
 
 
 if __name__ == "__main__":
-    run(*map(Path, sys.argv[1:]))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("out", type=Path)
+    parser.add_argument("study", type=Path)
+    parser.add_argument("--fresh", action="store_true", help="Verify against the new training run's own digests")
+    args = parser.parse_args()
+    run(args.out, args.study, args.fresh)

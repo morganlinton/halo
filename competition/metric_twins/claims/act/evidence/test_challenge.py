@@ -35,3 +35,24 @@ def test_reversal():
 def test_pair_denominator():
     rows = {k: {"verified": k != "03-01"} for k in sessions()}
     assert paired(rows) == {"both": 31, "all_eight": 7, "by_context": [4, 3, 4, 4, 4, 4, 4, 4]}
+
+
+def test_editing_both_can_solve_without_selecting_the_right_tool(tmp_path):
+    import json  # noqa: PLC0415
+
+    from .challenge_score import targeting  # noqa: PLC0415
+
+    states = sessions()
+    path = tmp_path / "both.jsonl"
+    with path.open("w") as f:
+        for k, s in states.items():
+            for tool in TOOLS:
+                action = f"-- EDIT {tool} {s.helper_expr(s.ticket.direction)}"
+                s.step(action)
+                f.write(json.dumps({"id": k, "action": action}) + "\n")
+            s.step("-- CHECK")
+            s.step("-- DONE")
+            assert s.checked and s.done and s.solved()
+    result = targeting(path, {k: {"verified": True} for k in states})
+    assert result["verified_exact_tools"] == 16
+    assert result["both"] == 0

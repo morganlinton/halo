@@ -2,6 +2,7 @@
 
 import argparse
 import json
+from pathlib import Path
 
 from .challenge import sessions
 from .practice import ARMS, SEEDS
@@ -34,8 +35,7 @@ def targeting(path, rows):
     return {"verified_exact_tools": sum(r["verified"] for r in result.values()), **paired(result)}
 
 
-def main(record):
-    root = RESULTS / "challenge"
+def main(record, root):
     for name in ["base", *(f"{arm}-{seed}" for seed in SEEDS for arm in ARMS)]:
         path = root / (name + ".jsonl")
         if digest(path) != path.with_suffix(".complete").read_text().strip():
@@ -51,4 +51,6 @@ def main(record):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true")
-    main(parser.parse_args().record)
+    parser.add_argument("--root", type=Path, default=RESULTS / "challenge")
+    args = parser.parse_args()
+    main(args.record, args.root)

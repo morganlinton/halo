@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Same code, opposite requests</title>
+<style>
+body{font:16px/1.55 system-ui;color:#162537;margin:5vh auto;padding:0 4vw;max-width:1050px}
+small{color:#49627b;letter-spacing:.1em}h1{font:clamp(28px,5vw,48px) Georgia;margin:.35em 0}
+section,nav{display:flex;gap:1em;flex-wrap:wrap}article{flex:1 1 310px;min-width:0;border-top:3px solid #167369}
+select{display:block;background:white;color:inherit;border:1px solid #8799ab;border-radius:.35em;padding:.5em;font:inherit}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f5f8;padding:1em}
+strong{color:#146b60}strong.bad{color:#a43821}p{max-width:78ch}
+</style>
+<small>HALO COMPETITION / MUSE GLIMMER 30B</small><h1>Same code, opposite requests</h1>
+<p>Both tools passed the starter tests. Change the requirement and a working tool becomes the broken one. Can Glimmer make the right repair in both cases?</p>
+<nav><label>Checkpoint<select id="model"></select></label><label>Ticket<select id="ticket"></select></label><label>Installation<select id="version"></select></label></nav>
+<p id="summary"></p><pre id="input"></pre><section></section>
+<p>The gray box above shows the starting behavior for you. Glimmer sees actual output only when it probes. Each trace below is a saved run. Two digits before an action indicate which tools the model thinks are wrong, in scan and render order. A 1 means wrong. A dash pair skips that prediction.</p>
+<p>A verified finish requires correct behavior on the example and hidden checks, a passing check on the final code and a DONE action. The stricter score also requires editing exactly the tools that needed repair. There are eight contexts with four installations each.</p>
+<script>
+const data=/*DATA*/, el=id=>document.getElementById(id),key=(i,v)=>String(i).padStart(2,'0')+'-'+v;
+function options(id,items){for(const [v,t] of items)el(id).add(new Option(t,v));el(id).onchange=draw}
+options('model',Object.keys(data.runs).map(n=>[n,n]));
+options('ticket',Array.from({length:8},(_,i)=>[i,data.cases[key(2*i,'00')].word]));
+options('version',['01','10','00','11'].map((v,i)=>[v,String(i+1)]));
+el('model').value='compare-41';
+function draw(){
+ const r=data.runs[el('model').value],panel=document.querySelector('section');panel.replaceChildren();
+ el('summary').textContent='Across all 32 pairs, this checkpoint verified both directions on '+r.both+'. It also targeted exactly the right tools on '+r.targeted+' of those 32 pairs.';
+ for(let d=0;d<2;d++){
+ const k=key(2*Number(el('ticket').value)+d,el('version').value),c=data.cases[k],a=r.cases[k],s=a.score;
+ el('input').textContent=['Input   '+c.x,'scan    '+c.observed.scan,'render  '+c.observed.render].join('\n');
+ const article=document.createElement('article');panel.append(article);
+ function add(t,v){const e=document.createElement(t);e.textContent=v;article.append(e);return e}
+ add('h2','Goal '+(d+1));add('p',c.text);
+ add('pre','Expected   '+c.goal+'\nRepair     '+({'00':'neither','01':'render','10':'scan','11':'both'})[c.needed]);
+ add('strong',s.verified?'Verified finish':s.false_done?'Claimed done with broken code':s.timeout?'Ran out of actions':'Missing final check').className=s.verified?'':'bad';
+ add('pre',a.steps.map(([action,result],i)=>(i+1)+'  '+action+'\n   '+result).join('\n\n'));
+ }}
+draw();
+</script></html>
