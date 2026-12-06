@@ -58,3 +58,26 @@ def test_blind_control_masks_recent_and_remembered_outputs():
     assert "library=" not in str(s.messages())
     assert "Outputs withheld" in str(s.messages())
     assert "library=" in s.history[-1][1]
+
+
+def test_dependency_twins_are_indistinguishable_until_a_probe():
+    from .dependency import sessions as installed  # noqa: PLC0415
+
+    states = installed()
+    for k, a in states.items():
+        if not k.endswith("-0"):
+            continue
+        b = states[k[:-1] + "1"]
+        assert a.messages() == b.messages()
+        assert a.files()["installed.py"] != b.files()["installed.py"]
+        for s in (a, b):
+            s.step("CHECK")
+            assert s.checked
+        assert a.messages() == b.messages()
+        assert bool(a.failures(True)) != bool(b.failures(True))
+        # Eight markers distinguish a second pass from a third for pairwise collapsing.
+        for s in (a, b):
+            s.step("TRY " + repr(s.spec.sample(8 if s.spec.kind == "collapse" else 3)))
+        assert a.messages() != b.messages()
+        a.blind = b.blind = True
+        assert a.messages() == b.messages()
