@@ -16,6 +16,7 @@ def build(out):
         ("feedback", False, True),
     ]:
         (out / (name + ".html")).write_text(demo.render(ROOT, installed, runtime))
+    (out / "prediction.html").write_text(demo.render(ROOT, False, predict=True))
     (out / "FINDINGS.md").write_text(ROOT.with_name("FINDINGS.md").read_text())
     panels = []
     for title, folder, factory, key, names in [

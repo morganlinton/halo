@@ -3,7 +3,7 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1140px;padding:4vw;background:#f7f5ef;color:#142f35;font:18px/1.5 system-ui}h1{font-size:clamp(2.5rem,7vw,5.3rem);line-height:1.01;max-width:18ch;letter-spacing:-.055em;margin:.35em 0}p{max-width:76ch}small,summary{color:#056357;font-weight:700}summary{cursor:pointer}
 select,button{font:inherit;padding:.5em;max-width:100%;color:inherit;background:white;border:1px solid #738c8a;border-radius:.4em}button{cursor:pointer}button:disabled{opacity:.45;cursor:auto}button.primary{background:#07665c;color:white}label{display:block;margin:.6em 0}label select{display:block;width:100%}article,aside{padding:1.2em;background:white;border-radius:14px;min-width:0}aside{margin:1.2em 0;border-left:5px solid #e29837}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(390px,100%),1fr));gap:1em;margin:1em 0}pre,code{white-space:pre-wrap;overflow-wrap:anywhere}pre{font:15px/1.5 ui-monospace,monospace;background:#153239;color:#f8faf4;padding:1em;border-radius:8px}output{display:block;margin:.7em 0;font-weight:bold}.scroll{overflow:auto}table{border-collapse:collapse;width:100%}td,th{padding:.7em;border-bottom:1px solid #bac9c5;text-align:left}nav{display:flex;flex-wrap:wrap;gap:.45em}.action{font-weight:650;color:#065c56}.feedback{min-height:4em;overflow-wrap:anywhere}h2{letter-spacing:-.025em}
-</style>
+body{overflow-wrap:anywhere}article{min-width:0}select{display:block;width:100%}.scroll{max-width:100%}table{min-width:42rem}</style>
 <main><small>MORGAN LINTON · WHITE CIRCLE HALO · PRIVATE EXPERIMENT</small>
 <h1 id="title"></h1><p id="intro"></p>
 <label>Choose a starting point<select id="case"></select></label>
@@ -33,6 +33,7 @@ el('left').value=names.includes('ordinary-41')?'ordinary-41':names[0];el('right'
 if(D.runtime){el('title').textContent='Can Glimmer use the evidence?';el('intro').textContent='Both installations start with a broken library. After fixing it, Glimmer has to find out whether the installed dependency already does the rest. Switch twins to see the other installation. Runs marked “no reminder” omit the advice to probe a repeated marker.';el('left').value='recovery-41';el('right').value='feedback-41'}
 if(D.installed&&!D.runtime&&names.includes('feedback-41'))el('right').value='feedback-41';
 if(!D.installed){el('case').value='branch-0-1';el('intro').textContent='Start with the branch example. Both models pass the same check on action three. Step forward once to see what each tries next. Switch twins to change the request while keeping the starting files fixed. The table below includes every run.'}
+if(D.predict){el('case').value='topic-0-0';el('title').textContent='Predict before looking';el('intro').textContent='These runs use the same runtime adapters. Plain gets the original prompt. Reminder adds advice after the first probe. Predict adds one model call to estimate both required outputs before the probe runs. Step through to see the estimate and the actual result.';el('left').value='reminder-41';el('right').value='predict-41'}
 let i=0;
 function draw(want){
  let key=el('case').value,c=D.cases[key],runs=['left','right'].map(id=>D.models[el(id).value].cases[key]),last=Math.max(...runs.map(r=>r.steps.length))-1;

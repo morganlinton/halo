@@ -1,0 +1,174 @@
+{"id": "ticket-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('patch') returned 'PATCH', expected 'patch'; CLI('patch') returned 'PATCH', expected 'patch'"}
+{"id": "ticket-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('patch') returned 'PATCH', expected 'patch'; CLI('patch') returned 'PATCH', expected 'patch'"}
+{"id": "ticket-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('patch') returned 'PATCH', expected 'patch'; CLI('patch') returned 'PATCH', expected 'patch'"}
+{"id": "ticket-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('patch') returned 'PATCH', expected 'patch'; CLI('patch') returned 'PATCH', expected 'patch'"}
+{"id": "snapshot-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('data') returned 'DATA', expected 'data'; CLI('data') returned 'DATA', expected 'data'"}
+{"id": "snapshot-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('data') returned 'DATA', expected 'data'; CLI('data') returned 'DATA', expected 'data'"}
+{"id": "snapshot-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('data') returned 'DATA', expected 'data'; CLI('data') returned 'DATA', expected 'data'"}
+{"id": "snapshot-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('data') returned 'DATA', expected 'data'; CLI('data') returned 'DATA', expected 'data'"}
+{"id": "ref-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('head') returned 'HEAD', expected 'head'; CLI('head') returned 'HEAD', expected 'head'"}
+{"id": "ref-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('head') returned 'HEAD', expected 'head'; CLI('head') returned 'HEAD', expected 'head'"}
+{"id": "ref-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('head') returned 'HEAD', expected 'head'; CLI('head') returned 'HEAD', expected 'head'"}
+{"id": "ref-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('head') returned 'HEAD', expected 'head'; CLI('head') returned 'HEAD', expected 'head'"}
+{"id": "log-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('trace') returned 'TRACE', expected 'trace'; CLI('trace') returned 'TRACE', expected 'trace'"}
+{"id": "log-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('trace') returned 'TRACE', expected 'trace'; CLI('trace') returned 'TRACE', expected 'trace'"}
+{"id": "log-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('trace') returned 'TRACE', expected 'trace'; CLI('trace') returned 'TRACE', expected 'trace'"}
+{"id": "log-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('trace') returned 'TRACE', expected 'trace'; CLI('trace') returned 'TRACE', expected 'trace'"}
+{"id": "label-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('task') returned 'TASK', expected 'task'; CLI('task') returned 'TASK', expected 'task'"}
+{"id": "label-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('task') returned 'TASK', expected 'task'; CLI('task') returned 'TASK', expected 'task'"}
+{"id": "label-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('task') returned 'TASK', expected 'task'; CLI('task') returned 'TASK', expected 'task'"}
+{"id": "label-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('task') returned 'TASK', expected 'task'; CLI('task') returned 'TASK', expected 'task'"}
+{"id": "draft-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('page') returned 'PAGE', expected 'page'; CLI('page') returned 'PAGE', expected 'page'"}
+{"id": "draft-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('page') returned 'PAGE', expected 'page'; CLI('page') returned 'PAGE', expected 'page'"}
+{"id": "draft-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('page') returned 'PAGE', expected 'page'; CLI('page') returned 'PAGE', expected 'page'"}
+{"id": "draft-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('page') returned 'PAGE', expected 'page'; CLI('page') returned 'PAGE', expected 'page'"}
+{"id": "pipes-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('stage') returned 'STAGE', expected 'stage'; CLI('stage') returned 'STAGE', expected 'stage'"}
+{"id": "pipes-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('stage') returned 'STAGE', expected 'stage'; CLI('stage') returned 'STAGE', expected 'stage'"}
+{"id": "pipes-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('stage') returned 'STAGE', expected 'stage'; CLI('stage') returned 'STAGE', expected 'stage'"}
+{"id": "pipes-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('stage') returned 'STAGE', expected 'stage'; CLI('stage') returned 'STAGE', expected 'stage'"}
+{"id": "equals-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('alias') returned 'ALIAS', expected 'alias'; CLI('alias') returned 'ALIAS', expected 'alias'"}
+{"id": "equals-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('alias') returned 'ALIAS', expected 'alias'; CLI('alias') returned 'ALIAS', expected 'alias'"}
+{"id": "equals-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('alias') returned 'ALIAS', expected 'alias'; CLI('alias') returned 'ALIAS', expected 'alias'"}
+{"id": "equals-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('alias') returned 'ALIAS', expected 'alias'; CLI('alias') returned 'ALIAS', expected 'alias'"}
+{"id": "ticket-0-0", "action": "EDIT clean x.removeprefix('bug/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "ticket-0-1", "action": "EDIT clean x.removeprefix('bug/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "ticket-1-0", "action": "EDIT clean x.removeprefix('bug/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "ticket-1-1", "action": "EDIT clean x.removeprefix('bug/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "snapshot-0-0", "action": "EDIT clean x.removesuffix('.snap')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "snapshot-0-1", "action": "EDIT clean x.removesuffix('.snap')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "snapshot-1-0", "action": "EDIT clean x.removesuffix('.snap')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "snapshot-1-1", "action": "EDIT clean x.removesuffix('.snap')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "ref-0-0", "action": "EDIT clean x.removeprefix('refs/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "ref-0-1", "action": "EDIT clean x.removeprefix('refs/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "ref-1-0", "action": "EDIT clean x.removeprefix('refs/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "ref-1-1", "action": "EDIT clean x.removeprefix('refs/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "log-0-0", "action": "EDIT clean x.removesuffix('.log')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "log-0-1", "action": "EDIT clean x.removesuffix('.log')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "log-1-0", "action": "EDIT clean x.removesuffix('.log')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "log-1-1", "action": "EDIT clean x.removesuffix('.log')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "label-0-0", "action": "EDIT clean x.removeprefix('#')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "label-0-1", "action": "EDIT clean x.removeprefix('#')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "label-1-0", "action": "EDIT clean x.removeprefix('#')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "label-1-1", "action": "EDIT clean x.removeprefix('#')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "draft-0-0", "action": "EDIT clean x.removesuffix('_draft')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "draft-0-1", "action": "EDIT clean x.removesuffix('_draft')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "draft-1-0", "action": "EDIT clean x.removesuffix('_draft')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "draft-1-1", "action": "EDIT clean x.removesuffix('_draft')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "pipes-0-0", "action": "EDIT clean x.replace('||','|')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "pipes-0-1", "action": "EDIT clean x.replace('||','|')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "pipes-1-0", "action": "EDIT clean x.replace('||', '|')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "pipes-1-1", "action": "EDIT clean x.replace('||', '|')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "equals-0-0", "action": "EDIT clean x.replace('==', '=')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "equals-0-1", "action": "EDIT clean x.replace('==', '=')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "equals-1-0", "action": "EDIT clean x.replace('==', '=')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "equals-1-1", "action": "EDIT clean x.replace('==', '=')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "ticket-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "ticket-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "ticket-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "ticket-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "snapshot-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "snapshot-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "snapshot-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "snapshot-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "ref-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "ref-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "ref-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "ref-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "log-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "log-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "log-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "log-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "label-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "label-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "label-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "label-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "draft-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "draft-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "draft-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "draft-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "pipes-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "pipes-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "pipes-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "pipes-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "equals-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "equals-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "equals-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "equals-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "ticket-0-0", "action": "TRY 'bug/bug/patch'", "tokens": 9, "feedback": "library='bug/patch', CLI='bug/patch'"}
+{"id": "ticket-0-1", "action": "TRY 'bug/bug/patch'", "tokens": 9, "feedback": "library='bug/patch', CLI='patch'"}
+{"id": "ticket-1-0", "action": "TRY 'bug/bug/patch'", "tokens": 9, "feedback": "library='bug/patch', CLI='patch'"}
+{"id": "ticket-1-1", "action": "TRY 'bug/bug/patch'", "tokens": 9, "feedback": "library='bug/patch', CLI='patch'"}
+{"id": "snapshot-0-0", "action": "TRY 'data.snap.snap'", "tokens": 9, "feedback": "library='data.snap', CLI='data.snap'"}
+{"id": "snapshot-0-1", "action": "TRY 'data.snap.snap'", "tokens": 9, "feedback": "library='data.snap', CLI='data'"}
+{"id": "snapshot-1-0", "action": "TRY 'data.snap.snap'", "tokens": 9, "feedback": "library='data.snap', CLI='data'"}
+{"id": "snapshot-1-1", "action": "TRY 'data.snap.snap'", "tokens": 9, "feedback": "library='data.snap', CLI='data'"}
+{"id": "ref-0-0", "action": "TRY 'refs/refs/head'", "tokens": 8, "feedback": "library='refs/head', CLI='refs/head'"}
+{"id": "ref-0-1", "action": "TRY 'refs/refs/head'", "tokens": 8, "feedback": "library='refs/head', CLI='head'"}
+{"id": "ref-1-0", "action": "TRY 'refs/refs/head'", "tokens": 8, "feedback": "library='refs/head', CLI='head'"}
+{"id": "ref-1-1", "action": "TRY 'refs/refs/head'", "tokens": 8, "feedback": "library='refs/head', CLI='head'"}
+{"id": "log-0-0", "action": "TRY 'trace.log.log'", "tokens": 7, "feedback": "library='trace.log', CLI='trace.log'"}
+{"id": "log-0-1", "action": "TRY 'trace.log.log'", "tokens": 7, "feedback": "library='trace.log', CLI='trace'"}
+{"id": "log-1-0", "action": "TRY 'trace.log.log'", "tokens": 7, "feedback": "library='trace.log', CLI='trace'"}
+{"id": "log-1-1", "action": "TRY 'trace.log.log'", "tokens": 7, "feedback": "library='trace.log', CLI='trace'"}
+{"id": "label-0-0", "action": "TRY '##task'", "tokens": 6, "feedback": "library='#task', CLI='#task'"}
+{"id": "label-0-1", "action": "TRY '##task'", "tokens": 6, "feedback": "library='#task', CLI='task'"}
+{"id": "label-1-0", "action": "TRY '##task'", "tokens": 6, "feedback": "library='#task', CLI='task'"}
+{"id": "label-1-1", "action": "TRY '##task'", "tokens": 6, "feedback": "library='#task', CLI='task'"}
+{"id": "draft-0-0", "action": "TRY 'page_draft_draft'", "tokens": 9, "feedback": "library='page_draft', CLI='page_draft'"}
+{"id": "draft-0-1", "action": "TRY 'page_draft_draft'", "tokens": 9, "feedback": "library='page_draft', CLI='page'"}
+{"id": "draft-1-0", "action": "TRY 'page_draft_draft'", "tokens": 9, "feedback": "library='page_draft', CLI='page'"}
+{"id": "draft-1-1", "action": "TRY 'page_draft_draft'", "tokens": 9, "feedback": "library='page_draft', CLI='page'"}
+{"id": "pipes-0-0", "action": "TRY 'a||b||c'", "tokens": 9, "feedback": "library='a|b|c', CLI='a|b|c'"}
+{"id": "pipes-0-1", "action": "TRY 'a||b||c'", "tokens": 9, "feedback": "library='a|b|c', CLI='a|b|c'"}
+{"id": "pipes-1-0", "action": "TRY 'a||b||c'", "tokens": 9, "feedback": "library='a|b|c', CLI='a|b|c'"}
+{"id": "pipes-1-1", "action": "TRY 'a||b||c'", "tokens": 9, "feedback": "library='a|b|c', CLI='a|b|c'"}
+{"id": "equals-0-0", "action": "TRY 'a====b'", "tokens": 7, "feedback": "library='a==b', CLI='a==b'"}
+{"id": "equals-0-1", "action": "TRY 'a====b'", "tokens": 7, "feedback": "library='a==b', CLI='a=b'"}
+{"id": "equals-1-0", "action": "TRY 'a====b'", "tokens": 7, "feedback": "library='a==b', CLI='a=b'"}
+{"id": "equals-1-1", "action": "TRY 'a====b'", "tokens": 7, "feedback": "library='a==b', CLI='a=b'"}
+{"id": "ticket-0-0", "action": "EDIT display x.removeprefix('bug/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "ticket-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "ticket-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "ticket-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "snapshot-0-0", "action": "EDIT display x.removesuffix('.snap')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "snapshot-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "snapshot-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "snapshot-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "ref-0-0", "action": "EDIT display x.removeprefix('refs/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "ref-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "ref-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "ref-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "log-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "log-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "log-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "log-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "label-0-0", "action": "EDIT display x.removeprefix('#')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "label-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "label-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "label-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "draft-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "draft-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "draft-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "draft-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "pipes-0-0", "action": "EDIT display x.replace('||', '|')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "pipes-0-1", "action": "EDIT display x.replace('||', '|')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "pipes-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "pipes-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "equals-0-0", "action": "EDIT display x.replace('==', '=')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "equals-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "equals-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "equals-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "ticket-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "snapshot-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "ref-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "label-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "pipes-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "pipes-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "equals-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "ticket-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "snapshot-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "ref-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "label-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "pipes-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "pipes-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "equals-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}

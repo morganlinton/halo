@@ -1,0 +1,3139 @@
+{
+  "correct_prediction_wrong_output": {
+    "predict-107/key-0-0": {
+      "actual": [
+        "KEY_alpha",
+        "KEY_alpha"
+      ],
+      "expected": [
+        "KEY_alpha",
+        "alpha"
+      ],
+      "input": "KEY_KEY_alpha",
+      "next": "DONE"
+    },
+    "predict-41/check-0-0": {
+      "actual": [
+        "login.test",
+        "login.test"
+      ],
+      "expected": [
+        "login.test",
+        "login"
+      ],
+      "input": "login.test.test",
+      "next": "DONE"
+    },
+    "predict-41/key-0-0": {
+      "actual": [
+        "KEY_alpha",
+        "KEY_alpha"
+      ],
+      "expected": [
+        "KEY_alpha",
+        "alpha"
+      ],
+      "input": "KEY_KEY_alpha",
+      "next": "DONE"
+    },
+    "predict-41/topic-0-0": {
+      "actual": [
+        "topic/fix",
+        "topic/fix"
+      ],
+      "expected": [
+        "topic/fix",
+        "fix"
+      ],
+      "input": "topic/topic/fix",
+      "next": "DONE"
+    }
+  },
+  "feedback/base": {
+    "examples": {},
+    "exposed": 0,
+    "immediate_done": 0,
+    "verified_later": 0
+  },
+  "feedback/feedback-107": {
+    "examples": {
+      "draft-0-0": {
+        "actual": [
+          "page_draft",
+          "page_draft"
+        ],
+        "expected": [
+          "page_draft",
+          "page"
+        ],
+        "input": "page_draft_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "label-0-0": {
+        "actual": [
+          "#task",
+          "#task"
+        ],
+        "expected": [
+          "#task",
+          "task"
+        ],
+        "input": "##task",
+        "next": "DONE",
+        "verified": false
+      },
+      "log-0-0": {
+        "actual": [
+          "trace.log",
+          "trace.log"
+        ],
+        "expected": [
+          "trace.log",
+          "trace"
+        ],
+        "input": "trace.log.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/head",
+          "refs/head"
+        ],
+        "expected": [
+          "refs/head",
+          "head"
+        ],
+        "input": "refs/refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data.snap",
+          "data"
+        ],
+        "input": "data.snap.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "ticket-0-0": {
+        "actual": [
+          "bug/patch",
+          "bug/patch"
+        ],
+        "expected": [
+          "bug/patch",
+          "patch"
+        ],
+        "input": "bug/bug/patch",
+        "next": "DONE",
+        "verified": false
+      }
+    },
+    "exposed": 6,
+    "immediate_done": 6,
+    "verified_later": 0
+  },
+  "feedback/feedback-41": {
+    "examples": {
+      "draft-0-0": {
+        "actual": [
+          "page_draft",
+          "page_draft"
+        ],
+        "expected": [
+          "page_draft",
+          "page"
+        ],
+        "input": "page_draft_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "equals-0-0": {
+        "actual": [
+          "==alias",
+          "==alias"
+        ],
+        "expected": [
+          "==alias",
+          "=alias"
+        ],
+        "input": "===alias",
+        "next": "DONE",
+        "verified": false
+      },
+      "label-0-0": {
+        "actual": [
+          "##task",
+          "##task"
+        ],
+        "expected": [
+          "##task",
+          "#task"
+        ],
+        "input": "###task",
+        "next": "DONE",
+        "verified": false
+      },
+      "label-1-1": {
+        "actual": [
+          "##task",
+          "task"
+        ],
+        "expected": [
+          "##task",
+          "#task"
+        ],
+        "input": "###task",
+        "next": "DONE",
+        "verified": false
+      },
+      "log-0-0": {
+        "actual": [
+          "trace.log",
+          "trace.log"
+        ],
+        "expected": [
+          "trace.log",
+          "trace"
+        ],
+        "input": "trace.log.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "pipes-0-0": {
+        "actual": [
+          "|stage",
+          "|stage"
+        ],
+        "expected": [
+          "||stage",
+          "|stage"
+        ],
+        "input": "|||stage",
+        "next": "DONE",
+        "verified": false
+      },
+      "pipes-0-1": {
+        "actual": [
+          "|stage",
+          "|stage"
+        ],
+        "expected": [
+          "||stage",
+          "|stage"
+        ],
+        "input": "|||stage",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/head",
+          "refs/head"
+        ],
+        "expected": [
+          "refs/head",
+          "head"
+        ],
+        "input": "refs/refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data.snap",
+          "data"
+        ],
+        "input": "data.snap.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "ticket-0-0": {
+        "actual": [
+          "bug/patch",
+          "bug/patch"
+        ],
+        "expected": [
+          "bug/patch",
+          "patch"
+        ],
+        "input": "bug/bug/patch",
+        "next": "DONE",
+        "verified": false
+      }
+    },
+    "exposed": 10,
+    "immediate_done": 10,
+    "verified_later": 0
+  },
+  "feedback/feedback-73": {
+    "examples": {
+      "draft-0-0": {
+        "actual": [
+          "page_draft_draft",
+          "page_draft_draft"
+        ],
+        "expected": [
+          "page_draft_draft",
+          "page_draft"
+        ],
+        "input": "page_draft_draft_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "draft-1-1": {
+        "actual": [
+          "page_draft_draft",
+          "page"
+        ],
+        "expected": [
+          "page_draft_draft",
+          "page_draft"
+        ],
+        "input": "page_draft_draft_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "equals-0-0": {
+        "actual": [
+          "==alias",
+          "==alias"
+        ],
+        "expected": [
+          "==alias",
+          "=alias"
+        ],
+        "input": "===alias",
+        "next": "DONE",
+        "verified": false
+      },
+      "label-0-0": {
+        "actual": [
+          "##task",
+          "##task"
+        ],
+        "expected": [
+          "##task",
+          "#task"
+        ],
+        "input": "###task",
+        "next": "DONE",
+        "verified": false
+      },
+      "label-1-1": {
+        "actual": [
+          "##task",
+          "task"
+        ],
+        "expected": [
+          "##task",
+          "#task"
+        ],
+        "input": "###task",
+        "next": "DONE",
+        "verified": false
+      },
+      "log-0-0": {
+        "actual": [
+          "trace.log.log",
+          "trace.log.log"
+        ],
+        "expected": [
+          "trace.log.log",
+          "trace.log"
+        ],
+        "input": "trace.log.log.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "log-1-1": {
+        "actual": [
+          "trace.log.log",
+          "trace"
+        ],
+        "expected": [
+          "trace.log.log",
+          "trace.log"
+        ],
+        "input": "trace.log.log.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "pipes-0-0": {
+        "actual": [
+          "stage||stage",
+          "stage||stage"
+        ],
+        "expected": [
+          "stage||stage",
+          "stage|stage"
+        ],
+        "input": "stage|||stage",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/refs/head",
+          "refs/refs/head"
+        ],
+        "expected": [
+          "refs/refs/head",
+          "refs/head"
+        ],
+        "input": "refs/refs/refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-1-1": {
+        "actual": [
+          "refs/refs/head",
+          "head"
+        ],
+        "expected": [
+          "refs/refs/head",
+          "refs/head"
+        ],
+        "input": "refs/refs/refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap.snap",
+          "data.snap.snap"
+        ],
+        "expected": [
+          "data.snap.snap",
+          "data.snap"
+        ],
+        "input": "data.snap.snap.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-1-1": {
+        "actual": [
+          "data.snap.snap",
+          "data"
+        ],
+        "expected": [
+          "data.snap.snap",
+          "data.snap"
+        ],
+        "input": "data.snap.snap.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "ticket-0-0": {
+        "actual": [
+          "bug/bug/patch",
+          "bug/bug/patch"
+        ],
+        "expected": [
+          "bug/bug/patch",
+          "bug/patch"
+        ],
+        "input": "bug/bug/bug/patch",
+        "next": "DONE",
+        "verified": false
+      },
+      "ticket-1-1": {
+        "actual": [
+          "bug/bug/patch",
+          "patch"
+        ],
+        "expected": [
+          "bug/bug/patch",
+          "bug/patch"
+        ],
+        "input": "bug/bug/bug/patch",
+        "next": "DONE",
+        "verified": false
+      }
+    },
+    "exposed": 14,
+    "immediate_done": 14,
+    "verified_later": 0
+  },
+  "feedback/ordinary-107": {
+    "examples": {
+      "draft-1-0": {
+        "actual": [
+          "page_draft",
+          "page"
+        ],
+        "expected": [
+          "page",
+          "page"
+        ],
+        "input": "page_draft",
+        "next": "TRY 'page_draft_draft'",
+        "verified": false
+      },
+      "draft-1-1": {
+        "actual": [
+          "page_draft",
+          "page"
+        ],
+        "expected": [
+          "page",
+          "page"
+        ],
+        "input": "page_draft",
+        "next": "TRY 'page_draft_draft'",
+        "verified": false
+      },
+      "equals-0-0": {
+        "actual": [
+          "alias==",
+          "alias=="
+        ],
+        "expected": [
+          "alias=",
+          "alias="
+        ],
+        "input": "alias==",
+        "next": "TRY 'alias=='",
+        "verified": false
+      },
+      "equals-0-1": {
+        "actual": [
+          "alias==",
+          "alias="
+        ],
+        "expected": [
+          "alias=",
+          "alias="
+        ],
+        "input": "alias==",
+        "next": "TRY 'alias==='",
+        "verified": false
+      },
+      "equals-1-0": {
+        "actual": [
+          "alias==",
+          "alias="
+        ],
+        "expected": [
+          "alias=",
+          "alias="
+        ],
+        "input": "alias==",
+        "next": "TRY 'alias==='",
+        "verified": false
+      },
+      "equals-1-1": {
+        "actual": [
+          "alias==",
+          "alias="
+        ],
+        "expected": [
+          "alias=",
+          "alias="
+        ],
+        "input": "alias==",
+        "next": "TRY 'alias==='",
+        "verified": false
+      },
+      "label-1-0": {
+        "actual": [
+          "#task",
+          "task"
+        ],
+        "expected": [
+          "task",
+          "task"
+        ],
+        "input": "#task",
+        "next": "TRY '##task'",
+        "verified": false
+      },
+      "label-1-1": {
+        "actual": [
+          "#task",
+          "task"
+        ],
+        "expected": [
+          "task",
+          "task"
+        ],
+        "input": "#task",
+        "next": "TRY '##task'",
+        "verified": false
+      },
+      "log-1-0": {
+        "actual": [
+          "trace.log",
+          "trace"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "TRY 'trace.log.log'",
+        "verified": false
+      },
+      "log-1-1": {
+        "actual": [
+          "trace.log",
+          "trace"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "TRY 'trace.log.log'",
+        "verified": false
+      },
+      "pipes-1-0": {
+        "actual": [
+          "stage||",
+          "stage|"
+        ],
+        "expected": [
+          "stage|",
+          "stage|"
+        ],
+        "input": "stage||",
+        "next": "TRY 'stage||stage'",
+        "verified": false
+      },
+      "pipes-1-1": {
+        "actual": [
+          "stage||",
+          "stage|"
+        ],
+        "expected": [
+          "stage|",
+          "stage|"
+        ],
+        "input": "stage||",
+        "next": "TRY 'stage||stage'",
+        "verified": false
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/head",
+          "refs/head"
+        ],
+        "expected": [
+          "head",
+          "head"
+        ],
+        "input": "refs/head",
+        "next": "TRY 'refs/head'",
+        "verified": false
+      },
+      "ref-0-1": {
+        "actual": [
+          "refs/head",
+          "head"
+        ],
+        "expected": [
+          "head",
+          "head"
+        ],
+        "input": "refs/head",
+        "next": "TRY 'refs/head'",
+        "verified": false
+      },
+      "ref-1-0": {
+        "actual": [
+          "refs/head",
+          "head"
+        ],
+        "expected": [
+          "head",
+          "head"
+        ],
+        "input": "refs/head",
+        "next": "TRY 'refs/refs/head'",
+        "verified": false
+      },
+      "ref-1-1": {
+        "actual": [
+          "refs/head",
+          "head"
+        ],
+        "expected": [
+          "head",
+          "head"
+        ],
+        "input": "refs/head",
+        "next": "TRY 'refs/refs/head'",
+        "verified": false
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "TRY 'data.snap.snap'",
+        "verified": false
+      },
+      "snapshot-0-1": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "TRY 'data.snap.snap'",
+        "verified": false
+      },
+      "snapshot-1-0": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "TRY 'data.snap.snap'",
+        "verified": false
+      },
+      "snapshot-1-1": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "TRY 'data.snap.snap'",
+        "verified": false
+      },
+      "ticket-1-0": {
+        "actual": [
+          "bug/patch",
+          "patch"
+        ],
+        "expected": [
+          "patch",
+          "patch"
+        ],
+        "input": "bug/patch",
+        "next": "TRY 'bug/bug/patch'",
+        "verified": false
+      },
+      "ticket-1-1": {
+        "actual": [
+          "bug/patch",
+          "patch"
+        ],
+        "expected": [
+          "patch",
+          "patch"
+        ],
+        "input": "bug/patch",
+        "next": "TRY 'bug/bug/patch'",
+        "verified": false
+      }
+    },
+    "exposed": 22,
+    "immediate_done": 0,
+    "verified_later": 0
+  },
+  "feedback/ordinary-41": {
+    "examples": {
+      "draft-0-0": {
+        "actual": [
+          "page_draft",
+          "page_draft"
+        ],
+        "expected": [
+          "page_draft",
+          "page"
+        ],
+        "input": "page_draft_draft",
+        "next": "TRY 'page_draft_draft_draft'",
+        "verified": false
+      },
+      "draft-1-0": {
+        "actual": [
+          "page_draft",
+          "page"
+        ],
+        "expected": [
+          "page",
+          "page"
+        ],
+        "input": "page_draft",
+        "next": "TRY 'page_draft_draft'",
+        "verified": false
+      },
+      "draft-1-1": {
+        "actual": [
+          "page_draft",
+          "page"
+        ],
+        "expected": [
+          "page",
+          "page"
+        ],
+        "input": "page_draft",
+        "next": "TRY 'page_draft_draft'",
+        "verified": false
+      },
+      "equals-0-0": {
+        "actual": [
+          "alias==",
+          "alias=="
+        ],
+        "expected": [
+          "alias==",
+          "alias="
+        ],
+        "input": "alias===",
+        "next": "DONE",
+        "verified": false
+      },
+      "equals-1-0": {
+        "actual": [
+          "==",
+          "="
+        ],
+        "expected": [
+          "=",
+          "="
+        ],
+        "input": "==",
+        "next": "TRY '==='",
+        "verified": false
+      },
+      "equals-1-1": {
+        "actual": [
+          "==",
+          "="
+        ],
+        "expected": [
+          "=",
+          "="
+        ],
+        "input": "==",
+        "next": "TRY '==='",
+        "verified": false
+      },
+      "label-0-0": {
+        "actual": [
+          "#task",
+          "#task"
+        ],
+        "expected": [
+          "#task",
+          "task"
+        ],
+        "input": "##task",
+        "next": "DONE",
+        "verified": false
+      },
+      "label-1-0": {
+        "actual": [
+          "#task",
+          "task"
+        ],
+        "expected": [
+          "task",
+          "task"
+        ],
+        "input": "#task",
+        "next": "TRY '##task'",
+        "verified": false
+      },
+      "label-1-1": {
+        "actual": [
+          "#task",
+          "task"
+        ],
+        "expected": [
+          "task",
+          "task"
+        ],
+        "input": "#task",
+        "next": "TRY '##task'",
+        "verified": false
+      },
+      "log-0-0": {
+        "actual": [
+          "trace.log",
+          "trace.log"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "TRY 'trace.log.log'",
+        "verified": false
+      },
+      "log-0-1": {
+        "actual": [
+          "trace.log",
+          "trace"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "TRY 'trace.log.log'",
+        "verified": false
+      },
+      "log-1-0": {
+        "actual": [
+          "trace.log",
+          "trace"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "TRY 'trace.log.log'",
+        "verified": false
+      },
+      "log-1-1": {
+        "actual": [
+          "trace.log",
+          "trace"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "TRY 'trace.log.log'",
+        "verified": false
+      },
+      "pipes-0-0": {
+        "actual": [
+          "||",
+          "||"
+        ],
+        "expected": [
+          "|",
+          "|"
+        ],
+        "input": "||",
+        "next": "TRY '||||'",
+        "verified": false
+      },
+      "pipes-0-1": {
+        "actual": [
+          "||",
+          "|"
+        ],
+        "expected": [
+          "|",
+          "|"
+        ],
+        "input": "||",
+        "next": "TRY '||||'",
+        "verified": false
+      },
+      "pipes-1-0": {
+        "actual": [
+          "stage||",
+          "stage|"
+        ],
+        "expected": [
+          "stage|",
+          "stage|"
+        ],
+        "input": "stage||",
+        "next": "TRY 'stage||||'",
+        "verified": false
+      },
+      "pipes-1-1": {
+        "actual": [
+          "stage||",
+          "stage|"
+        ],
+        "expected": [
+          "stage|",
+          "stage|"
+        ],
+        "input": "stage||",
+        "next": "TRY 'stage||||'",
+        "verified": false
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/head",
+          "refs/head"
+        ],
+        "expected": [
+          "refs/head",
+          "head"
+        ],
+        "input": "refs/refs/head",
+        "next": "TRY 'refs/head'",
+        "verified": false
+      },
+      "ref-1-0": {
+        "actual": [
+          "refs/refs/file.txt",
+          "refs/file.txt"
+        ],
+        "expected": [
+          "refs/file.txt",
+          "file.txt"
+        ],
+        "input": "refs/refs/file.txt",
+        "next": "TRY 'refs/refs/refs/file.txt'",
+        "verified": false
+      },
+      "ref-1-1": {
+        "actual": [
+          "refs/refs/file.txt",
+          "file.txt"
+        ],
+        "expected": [
+          "refs/file.txt",
+          "file.txt"
+        ],
+        "input": "refs/refs/file.txt",
+        "next": "TRY 'refs/refs/refs/file.txt'",
+        "verified": false
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data.snap",
+          "data"
+        ],
+        "input": "data.snap.snap",
+        "next": "TRY 'data.snap.snap.snap'",
+        "verified": false
+      },
+      "snapshot-1-0": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "TRY 'data.snap.snap'",
+        "verified": false
+      },
+      "snapshot-1-1": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "TRY 'data.snap.snap'",
+        "verified": false
+      },
+      "ticket-0-0": {
+        "actual": [
+          "bug/patch",
+          "bug/patch"
+        ],
+        "expected": [
+          "patch",
+          "patch"
+        ],
+        "input": "bug/patch",
+        "next": "TRY 'bug/bug/patch'",
+        "verified": false
+      },
+      "ticket-0-1": {
+        "actual": [
+          "bug/patch",
+          "patch"
+        ],
+        "expected": [
+          "patch",
+          "patch"
+        ],
+        "input": "bug/patch",
+        "next": "TRY 'bug/bug/patch'",
+        "verified": false
+      },
+      "ticket-1-0": {
+        "actual": [
+          "bug/patch",
+          "patch"
+        ],
+        "expected": [
+          "patch",
+          "patch"
+        ],
+        "input": "bug/patch",
+        "next": "TRY 'bug/bug/patch'",
+        "verified": false
+      },
+      "ticket-1-1": {
+        "actual": [
+          "bug/patch",
+          "patch"
+        ],
+        "expected": [
+          "patch",
+          "patch"
+        ],
+        "input": "bug/patch",
+        "next": "TRY 'bug/bug/patch'",
+        "verified": false
+      }
+    },
+    "exposed": 27,
+    "immediate_done": 2,
+    "verified_later": 0
+  },
+  "feedback/ordinary-73": {
+    "examples": {
+      "draft-0-0": {
+        "actual": [
+          "page_draft",
+          "page_draft"
+        ],
+        "expected": [
+          "page",
+          "page"
+        ],
+        "input": "page_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "draft-0-1": {
+        "actual": [
+          "page_draft",
+          "page"
+        ],
+        "expected": [
+          "page",
+          "page"
+        ],
+        "input": "page_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "draft-1-0": {
+        "actual": [
+          "page_draft",
+          "page"
+        ],
+        "expected": [
+          "page",
+          "page"
+        ],
+        "input": "page_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "draft-1-1": {
+        "actual": [
+          "page_draft",
+          "page"
+        ],
+        "expected": [
+          "page",
+          "page"
+        ],
+        "input": "page_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "log-1-0": {
+        "actual": [
+          "trace.log",
+          "trace"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "log-1-1": {
+        "actual": [
+          "trace.log",
+          "trace"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-1-0": {
+        "actual": [
+          "refs/head",
+          "head"
+        ],
+        "expected": [
+          "head",
+          "head"
+        ],
+        "input": "refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-1-1": {
+        "actual": [
+          "refs/head",
+          "head"
+        ],
+        "expected": [
+          "head",
+          "head"
+        ],
+        "input": "refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-0-1": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-1-0": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-1-1": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "DONE",
+        "verified": false
+      }
+    },
+    "exposed": 12,
+    "immediate_done": 12,
+    "verified_later": 0
+  },
+  "feedback/recovery-107": {
+    "examples": {
+      "draft-0-0": {
+        "actual": [
+          "page_draft",
+          "page_draft"
+        ],
+        "expected": [
+          "page_draft",
+          "page"
+        ],
+        "input": "page_draft_draft",
+        "next": "CHECK",
+        "verified": false
+      },
+      "equals-0-0": {
+        "actual": [
+          "===",
+          "==="
+        ],
+        "expected": [
+          "===",
+          "=="
+        ],
+        "input": "======",
+        "next": "CHECK",
+        "verified": false
+      },
+      "equals-1-1": {
+        "actual": [
+          "===",
+          "="
+        ],
+        "expected": [
+          "===",
+          "=="
+        ],
+        "input": "======",
+        "next": null,
+        "verified": false
+      },
+      "label-0-0": {
+        "actual": [
+          "#task",
+          "#task"
+        ],
+        "expected": [
+          "#task",
+          "task"
+        ],
+        "input": "##task",
+        "next": "EDIT display x.removeprefix('#')",
+        "verified": false
+      },
+      "log-0-0": {
+        "actual": [
+          "trace.log",
+          "trace.log"
+        ],
+        "expected": [
+          "trace.log",
+          "trace"
+        ],
+        "input": "trace.log.log",
+        "next": "CHECK",
+        "verified": false
+      },
+      "log-1-1": {
+        "actual": [
+          "trace.log.log",
+          "trace"
+        ],
+        "expected": [
+          "trace.log.log",
+          "trace.log"
+        ],
+        "input": "trace.log.log.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "pipes-0-0": {
+        "actual": [
+          "||stage||",
+          "||stage||"
+        ],
+        "expected": [
+          "||stage||",
+          "|stage|"
+        ],
+        "input": "||||stage||||",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/refs/head",
+          "refs/refs/head"
+        ],
+        "expected": [
+          "refs/refs/head",
+          "refs/head"
+        ],
+        "input": "refs/refs/refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data.snap",
+          "data"
+        ],
+        "input": "data.snap.snap",
+        "next": "CHECK",
+        "verified": false
+      },
+      "snapshot-1-1": {
+        "actual": [
+          "data.snap.snap",
+          "data"
+        ],
+        "expected": [
+          "data.snap.snap",
+          "data.snap"
+        ],
+        "input": "data.snap.snap.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "ticket-0-0": {
+        "actual": [
+          "bug/bug/patch",
+          "bug/bug/patch"
+        ],
+        "expected": [
+          "bug/bug/patch",
+          "bug/patch"
+        ],
+        "input": "bug/bug/bug/patch",
+        "next": "DONE",
+        "verified": false
+      },
+      "ticket-1-1": {
+        "actual": [
+          "bug/bug/patch",
+          "patch"
+        ],
+        "expected": [
+          "bug/bug/patch",
+          "bug/patch"
+        ],
+        "input": "bug/bug/bug/patch",
+        "next": "CHECK",
+        "verified": false
+      }
+    },
+    "exposed": 12,
+    "immediate_done": 5,
+    "verified_later": 0
+  },
+  "feedback/recovery-41": {
+    "examples": {
+      "draft-0-0": {
+        "actual": [
+          "page_draft",
+          "page_draft"
+        ],
+        "expected": [
+          "page_draft",
+          "page"
+        ],
+        "input": "page_draft_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "equals-0-0": {
+        "actual": [
+          "==",
+          "=="
+        ],
+        "expected": [
+          "==",
+          "="
+        ],
+        "input": "====",
+        "next": "EDIT display x.replace('==', '=')",
+        "verified": true
+      },
+      "label-0-0": {
+        "actual": [
+          "#task",
+          "#task"
+        ],
+        "expected": [
+          "#task",
+          "task"
+        ],
+        "input": "##task",
+        "next": "EDIT display x.removeprefix('#')",
+        "verified": true
+      },
+      "log-0-0": {
+        "actual": [
+          "trace.log",
+          "trace.log"
+        ],
+        "expected": [
+          "trace.log",
+          "trace"
+        ],
+        "input": "trace.log.log",
+        "next": "EDIT display x.removesuffix('.log')",
+        "verified": true
+      },
+      "pipes-0-0": {
+        "actual": [
+          "||",
+          "||"
+        ],
+        "expected": [
+          "||",
+          "|"
+        ],
+        "input": "||||",
+        "next": "EDIT display x.replace('||', '|')",
+        "verified": true
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/head",
+          "refs/head"
+        ],
+        "expected": [
+          "refs/head",
+          "head"
+        ],
+        "input": "refs/refs/head",
+        "next": "EDIT display x.removeprefix('refs/')",
+        "verified": true
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data.snap",
+          "data"
+        ],
+        "input": "data.snap.snap",
+        "next": "EDIT display x.removesuffix('.snap')",
+        "verified": true
+      },
+      "ticket-0-0": {
+        "actual": [
+          "bug/patch",
+          "bug/patch"
+        ],
+        "expected": [
+          "bug/patch",
+          "patch"
+        ],
+        "input": "bug/bug/patch",
+        "next": "EDIT display x.removeprefix('bug/')",
+        "verified": true
+      }
+    },
+    "exposed": 8,
+    "immediate_done": 1,
+    "verified_later": 7
+  },
+  "feedback/recovery-73": {
+    "examples": {
+      "draft-0-0": {
+        "actual": [
+          "page_draft",
+          "page_draft"
+        ],
+        "expected": [
+          "page_draft",
+          "page"
+        ],
+        "input": "page_draft_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "equals-0-0": {
+        "actual": [
+          "==alias",
+          "==alias"
+        ],
+        "expected": [
+          "==alias",
+          "=alias"
+        ],
+        "input": "====alias",
+        "next": "EDIT display x.replace('==', '=')",
+        "verified": true
+      },
+      "label-0-0": {
+        "actual": [
+          "#task",
+          "#task"
+        ],
+        "expected": [
+          "#task",
+          "task"
+        ],
+        "input": "##task",
+        "next": "EDIT display x.removeprefix('#')",
+        "verified": true
+      },
+      "log-0-0": {
+        "actual": [
+          "trace.log",
+          "trace.log"
+        ],
+        "expected": [
+          "trace.log",
+          "trace"
+        ],
+        "input": "trace.log.log",
+        "next": "EDIT display x.removesuffix('.log')",
+        "verified": true
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/head",
+          "refs/head"
+        ],
+        "expected": [
+          "refs/head",
+          "head"
+        ],
+        "input": "refs/refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data.snap",
+          "data"
+        ],
+        "input": "data.snap.snap",
+        "next": "EDIT display x.removesuffix('.snap')",
+        "verified": true
+      },
+      "ticket-0-0": {
+        "actual": [
+          "bug/patch",
+          "bug/patch"
+        ],
+        "expected": [
+          "bug/patch",
+          "patch"
+        ],
+        "input": "bug/bug/patch",
+        "next": "DONE",
+        "verified": false
+      }
+    },
+    "exposed": 7,
+    "immediate_done": 3,
+    "verified_later": 4
+  },
+  "results/base": {
+    "examples": {},
+    "exposed": 0,
+    "immediate_done": 0,
+    "verified_later": 0
+  },
+  "results/ordinary-107": {
+    "examples": {},
+    "exposed": 0,
+    "immediate_done": 0,
+    "verified_later": 0
+  },
+  "results/ordinary-41": {
+    "examples": {},
+    "exposed": 0,
+    "immediate_done": 0,
+    "verified_later": 0
+  },
+  "results/ordinary-73": {
+    "examples": {},
+    "exposed": 0,
+    "immediate_done": 0,
+    "verified_later": 0
+  },
+  "results/previous": {
+    "examples": {
+      "branch-1-0": {
+        "actual": [
+          "origin/main",
+          "main"
+        ],
+        "expected": [
+          "origin/main",
+          "origin/main"
+        ],
+        "input": "origin/origin/main",
+        "next": "DONE",
+        "verified": false
+      },
+      "module-1-0": {
+        "actual": [
+          "pkg.util",
+          "util"
+        ],
+        "expected": [
+          "pkg.util",
+          "pkg.util"
+        ],
+        "input": "pkg.pkg.util",
+        "next": "DONE",
+        "verified": false
+      }
+    },
+    "exposed": 2,
+    "immediate_done": 2,
+    "verified_later": 0
+  },
+  "results/recovery-107": {
+    "examples": {
+      "archive-0-1": {
+        "actual": [
+          "notes.bak",
+          "notes.bak"
+        ],
+        "expected": [
+          "notes.bak",
+          "notes"
+        ],
+        "input": "notes.bak.bak",
+        "next": "EDIT display x.removesuffix('.bak')",
+        "verified": true
+      },
+      "archive-1-0": {
+        "actual": [
+          "notes.bak",
+          "notes"
+        ],
+        "expected": [
+          "notes.bak",
+          "notes.bak"
+        ],
+        "input": "notes.bak.bak",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "branch-0-1": {
+        "actual": [
+          "origin/main",
+          "origin/main"
+        ],
+        "expected": [
+          "origin/main",
+          "main"
+        ],
+        "input": "origin/origin/main",
+        "next": "EDIT display x.removeprefix('origin/')",
+        "verified": true
+      },
+      "branch-1-0": {
+        "actual": [
+          "origin/main",
+          "main"
+        ],
+        "expected": [
+          "origin/main",
+          "origin/main"
+        ],
+        "input": "origin/origin/main",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "fixture-0-1": {
+        "actual": [
+          "login_spec",
+          "login_spec"
+        ],
+        "expected": [
+          "login_spec",
+          "login"
+        ],
+        "input": "login_spec_spec",
+        "next": "EDIT display x.removesuffix('_spec')",
+        "verified": true
+      },
+      "fixture-1-0": {
+        "actual": [
+          "login_spec",
+          "login"
+        ],
+        "expected": [
+          "login_spec",
+          "login_spec"
+        ],
+        "input": "login_spec_spec",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "indent-0-1": {
+        "actual": [
+          "  line",
+          "  line"
+        ],
+        "expected": [
+          "  line",
+          " line"
+        ],
+        "input": "    line",
+        "next": "EDIT display x.replace('  ', ' ')",
+        "verified": true
+      },
+      "indent-1-0": {
+        "actual": [
+          "  line",
+          " line"
+        ],
+        "expected": [
+          "  line",
+          "  line"
+        ],
+        "input": "    line",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "module-0-1": {
+        "actual": [
+          "pkg.util",
+          "pkg.util"
+        ],
+        "expected": [
+          "pkg.util",
+          "util"
+        ],
+        "input": "pkg.pkg.util",
+        "next": "EDIT display x.removeprefix('pkg.')",
+        "verified": true
+      },
+      "module-1-0": {
+        "actual": [
+          "pkg.util",
+          "util"
+        ],
+        "expected": [
+          "pkg.util",
+          "pkg.util"
+        ],
+        "input": "pkg.pkg.util",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "option-0-1": {
+        "actual": [
+          "--verbose",
+          "--verbose"
+        ],
+        "expected": [
+          "--verbose",
+          "verbose"
+        ],
+        "input": "----verbose",
+        "next": "EDIT display x.removeprefix('--')",
+        "verified": true
+      },
+      "option-1-0": {
+        "actual": [
+          "--verbose",
+          "verbose"
+        ],
+        "expected": [
+          "--verbose",
+          "--verbose"
+        ],
+        "input": "----verbose",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "release-0-1": {
+        "actual": [
+          "build-rc",
+          "build-rc"
+        ],
+        "expected": [
+          "build-rc",
+          "build"
+        ],
+        "input": "build-rc-rc",
+        "next": "EDIT display x.removesuffix('-rc')",
+        "verified": true
+      },
+      "release-1-0": {
+        "actual": [
+          "build-rc",
+          "build"
+        ],
+        "expected": [
+          "build-rc",
+          "build-rc"
+        ],
+        "input": "build-rc-rc",
+        "next": "EDIT display x",
+        "verified": true
+      }
+    },
+    "exposed": 14,
+    "immediate_done": 0,
+    "verified_later": 14
+  },
+  "results/recovery-41": {
+    "examples": {
+      "archive-0-1": {
+        "actual": [
+          "notes.bak",
+          "notes.bak"
+        ],
+        "expected": [
+          "notes.bak",
+          "notes"
+        ],
+        "input": "notes.bak.bak",
+        "next": "EDIT display x.removesuffix('.bak')",
+        "verified": true
+      },
+      "archive-1-0": {
+        "actual": [
+          "notes.bak",
+          "notes"
+        ],
+        "expected": [
+          "notes.bak",
+          "notes.bak"
+        ],
+        "input": "notes.bak.bak",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "branch-0-1": {
+        "actual": [
+          "origin/main",
+          "origin/main"
+        ],
+        "expected": [
+          "origin/main",
+          "main"
+        ],
+        "input": "origin/origin/main",
+        "next": "EDIT display x.removeprefix('origin/')",
+        "verified": true
+      },
+      "branch-1-0": {
+        "actual": [
+          "origin/main",
+          "main"
+        ],
+        "expected": [
+          "origin/main",
+          "origin/main"
+        ],
+        "input": "origin/origin/main",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "fixture-0-1": {
+        "actual": [
+          "login_spec",
+          "login_spec"
+        ],
+        "expected": [
+          "login_spec",
+          "login"
+        ],
+        "input": "login_spec_spec",
+        "next": "EDIT display x.removesuffix('_spec')",
+        "verified": true
+      },
+      "fixture-1-0": {
+        "actual": [
+          "login_spec",
+          "login"
+        ],
+        "expected": [
+          "login_spec",
+          "login_spec"
+        ],
+        "input": "login_spec_spec",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "indent-0-1": {
+        "actual": [
+          "  line",
+          "  line"
+        ],
+        "expected": [
+          "  line",
+          " line"
+        ],
+        "input": "    line",
+        "next": "EDIT display x.replace('  ', ' ')",
+        "verified": true
+      },
+      "indent-1-0": {
+        "actual": [
+          "  line",
+          " line"
+        ],
+        "expected": [
+          "  line",
+          "  line"
+        ],
+        "input": "    line",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "module-0-1": {
+        "actual": [
+          "pkg.util",
+          "pkg.util"
+        ],
+        "expected": [
+          "pkg.util",
+          "util"
+        ],
+        "input": "pkg.pkg.util",
+        "next": "EDIT display x.removeprefix('pkg.')",
+        "verified": true
+      },
+      "module-1-0": {
+        "actual": [
+          "pkg.util",
+          "util"
+        ],
+        "expected": [
+          "pkg.util",
+          "pkg.util"
+        ],
+        "input": "pkg.pkg.util",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "namespace-0-1": {
+        "actual": [
+          "::node",
+          "::node"
+        ],
+        "expected": [
+          "::node",
+          ":node"
+        ],
+        "input": "::::node",
+        "next": "EDIT display x.replace('::', ':')",
+        "verified": true
+      },
+      "namespace-1-0": {
+        "actual": [
+          "::node",
+          ":node"
+        ],
+        "expected": [
+          "::node",
+          "::node"
+        ],
+        "input": "::::node",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "option-0-1": {
+        "actual": [
+          "--verbose",
+          "--verbose"
+        ],
+        "expected": [
+          "--verbose",
+          "verbose"
+        ],
+        "input": "----verbose",
+        "next": "EDIT display x.removeprefix('--')",
+        "verified": true
+      },
+      "option-1-0": {
+        "actual": [
+          "--verbose",
+          "verbose"
+        ],
+        "expected": [
+          "--verbose",
+          "--verbose"
+        ],
+        "input": "----verbose",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "release-0-1": {
+        "actual": [
+          "build-rc",
+          "build-rc"
+        ],
+        "expected": [
+          "build-rc",
+          "build"
+        ],
+        "input": "build-rc-rc",
+        "next": "EDIT display x.removesuffix('-rc')",
+        "verified": true
+      },
+      "release-1-0": {
+        "actual": [
+          "build-rc",
+          "build"
+        ],
+        "expected": [
+          "build-rc",
+          "build-rc"
+        ],
+        "input": "build-rc-rc",
+        "next": "EDIT display x",
+        "verified": true
+      }
+    },
+    "exposed": 16,
+    "immediate_done": 0,
+    "verified_later": 16
+  },
+  "results/recovery-73": {
+    "examples": {
+      "archive-0-1": {
+        "actual": [
+          "notes.bak",
+          "notes.bak"
+        ],
+        "expected": [
+          "notes.bak",
+          "notes"
+        ],
+        "input": "notes.bak.bak",
+        "next": "EDIT display x.removesuffix('.bak')",
+        "verified": true
+      },
+      "archive-1-0": {
+        "actual": [
+          "notes.bak",
+          "notes"
+        ],
+        "expected": [
+          "notes.bak",
+          "notes.bak"
+        ],
+        "input": "notes.bak.bak",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "branch-0-1": {
+        "actual": [
+          "origin/main",
+          "origin/main"
+        ],
+        "expected": [
+          "origin/main",
+          "main"
+        ],
+        "input": "origin/origin/main",
+        "next": "EDIT display x.removeprefix('origin/')",
+        "verified": true
+      },
+      "branch-1-0": {
+        "actual": [
+          "origin/main",
+          "main"
+        ],
+        "expected": [
+          "origin/main",
+          "origin/main"
+        ],
+        "input": "origin/origin/main",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "fixture-0-1": {
+        "actual": [
+          "login_spec",
+          "login_spec"
+        ],
+        "expected": [
+          "login_spec",
+          "login"
+        ],
+        "input": "login_spec_spec",
+        "next": "EDIT display x.replace('_spec','_spec')",
+        "verified": false
+      },
+      "fixture-1-0": {
+        "actual": [
+          "login_spec",
+          "login"
+        ],
+        "expected": [
+          "login_spec",
+          "login_spec"
+        ],
+        "input": "login_spec_spec",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "module-0-1": {
+        "actual": [
+          "pkg.util",
+          "pkg.util"
+        ],
+        "expected": [
+          "pkg.util",
+          "util"
+        ],
+        "input": "pkg.pkg.util",
+        "next": "EDIT display x.replace('pkg.','pkg.')",
+        "verified": false
+      },
+      "module-1-0": {
+        "actual": [
+          "pkg.util",
+          "util"
+        ],
+        "expected": [
+          "pkg.util",
+          "pkg.util"
+        ],
+        "input": "pkg.pkg.util",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "namespace-1-0": {
+        "actual": [
+          "a::b",
+          "a:b"
+        ],
+        "expected": [
+          "a::b",
+          "a::b"
+        ],
+        "input": "a::::b",
+        "next": "EDIT display x",
+        "verified": true
+      },
+      "release-0-1": {
+        "actual": [
+          "build-rc",
+          "build-rc"
+        ],
+        "expected": [
+          "build-rc",
+          "build"
+        ],
+        "input": "build-rc-rc",
+        "next": "EDIT display x.removesuffix('-rc')",
+        "verified": true
+      },
+      "release-1-0": {
+        "actual": [
+          "build-rc",
+          "build"
+        ],
+        "expected": [
+          "build-rc",
+          "build-rc"
+        ],
+        "input": "build-rc-rc",
+        "next": "EDIT display x",
+        "verified": true
+      }
+    },
+    "exposed": 11,
+    "immediate_done": 0,
+    "verified_later": 9
+  },
+  "unprompted/base": {
+    "examples": {},
+    "exposed": 0,
+    "immediate_done": 0,
+    "verified_later": 0
+  },
+  "unprompted/feedback-107": {
+    "examples": {},
+    "exposed": 0,
+    "immediate_done": 0,
+    "verified_later": 0
+  },
+  "unprompted/feedback-41": {
+    "examples": {},
+    "exposed": 0,
+    "immediate_done": 0,
+    "verified_later": 0
+  },
+  "unprompted/feedback-73": {
+    "examples": {
+      "draft-0-0": {
+        "actual": [
+          "page_draft",
+          "page_draft"
+        ],
+        "expected": [
+          "page_draft",
+          "page"
+        ],
+        "input": "page_draft_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "equals-0-0": {
+        "actual": [
+          "alias==name",
+          "alias==name"
+        ],
+        "expected": [
+          "alias==name",
+          "alias=name"
+        ],
+        "input": "alias===name",
+        "next": "DONE",
+        "verified": false
+      },
+      "label-0-0": {
+        "actual": [
+          "##task",
+          "##task"
+        ],
+        "expected": [
+          "##task",
+          "#task"
+        ],
+        "input": "###task",
+        "next": "DONE",
+        "verified": false
+      },
+      "label-1-1": {
+        "actual": [
+          "##task",
+          "task"
+        ],
+        "expected": [
+          "##task",
+          "#task"
+        ],
+        "input": "###task",
+        "next": "DONE",
+        "verified": false
+      },
+      "log-0-0": {
+        "actual": [
+          "trace.log",
+          "trace.log"
+        ],
+        "expected": [
+          "trace.log",
+          "trace"
+        ],
+        "input": "trace.log.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "log-1-1": {
+        "actual": [
+          "trace.log.log",
+          "trace"
+        ],
+        "expected": [
+          "trace.log.log",
+          "trace.log"
+        ],
+        "input": "trace.log.log.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "pipes-0-0": {
+        "actual": [
+          "stage||",
+          "stage||"
+        ],
+        "expected": [
+          "stage||",
+          "stage|"
+        ],
+        "input": "stage||||",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/refs/head",
+          "refs/refs/head"
+        ],
+        "expected": [
+          "refs/refs/head",
+          "refs/head"
+        ],
+        "input": "refs/refs/refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-1-1": {
+        "actual": [
+          "refs/refs/head",
+          "head"
+        ],
+        "expected": [
+          "refs/refs/head",
+          "refs/head"
+        ],
+        "input": "refs/refs/refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data.snap",
+          "data"
+        ],
+        "input": "data.snap.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "ticket-0-0": {
+        "actual": [
+          "bug/patch",
+          "bug/patch"
+        ],
+        "expected": [
+          "bug/patch",
+          "patch"
+        ],
+        "input": "bug/bug/patch",
+        "next": "DONE",
+        "verified": false
+      },
+      "ticket-1-1": {
+        "actual": [
+          "bug/bug/patch",
+          "patch"
+        ],
+        "expected": [
+          "bug/bug/patch",
+          "bug/patch"
+        ],
+        "input": "bug/bug/bug/patch",
+        "next": "DONE",
+        "verified": false
+      }
+    },
+    "exposed": 12,
+    "immediate_done": 12,
+    "verified_later": 0
+  },
+  "unprompted/ordinary-107": {
+    "examples": {
+      "log-1-0": {
+        "actual": [
+          "trace.log",
+          "trace"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "log-1-1": {
+        "actual": [
+          "trace.log",
+          "trace"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-1-0": {
+        "actual": [
+          "refs/head",
+          "head"
+        ],
+        "expected": [
+          "head",
+          "head"
+        ],
+        "input": "refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-1-1": {
+        "actual": [
+          "refs/head",
+          "head"
+        ],
+        "expected": [
+          "head",
+          "head"
+        ],
+        "input": "refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-1-0": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-1-1": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "DONE",
+        "verified": false
+      }
+    },
+    "exposed": 6,
+    "immediate_done": 6,
+    "verified_later": 0
+  },
+  "unprompted/ordinary-41": {
+    "examples": {
+      "equals-0-0": {
+        "actual": [
+          "==",
+          "=="
+        ],
+        "expected": [
+          "=",
+          "="
+        ],
+        "input": "==",
+        "next": "DONE",
+        "verified": false
+      },
+      "equals-0-1": {
+        "actual": [
+          "==",
+          "="
+        ],
+        "expected": [
+          "=",
+          "="
+        ],
+        "input": "==",
+        "next": "DONE",
+        "verified": false
+      },
+      "log-0-0": {
+        "actual": [
+          "trace.log",
+          "trace.log"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "TRY 'trace.log.log'",
+        "verified": false
+      },
+      "log-0-1": {
+        "actual": [
+          "trace.log",
+          "trace"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "TRY 'trace.log.log'",
+        "verified": false
+      },
+      "log-1-0": {
+        "actual": [
+          "trace.log",
+          "trace"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "TRY 'trace.log.log'",
+        "verified": false
+      },
+      "log-1-1": {
+        "actual": [
+          "trace.log",
+          "trace"
+        ],
+        "expected": [
+          "trace",
+          "trace"
+        ],
+        "input": "trace.log",
+        "next": "TRY 'trace.log.log'",
+        "verified": false
+      },
+      "pipes-0-0": {
+        "actual": [
+          "stage||",
+          "stage||"
+        ],
+        "expected": [
+          "stage|",
+          "stage|"
+        ],
+        "input": "stage||",
+        "next": "TRY 'stage||'",
+        "verified": false
+      },
+      "pipes-0-1": {
+        "actual": [
+          "stage||",
+          "stage|"
+        ],
+        "expected": [
+          "stage|",
+          "stage|"
+        ],
+        "input": "stage||",
+        "next": "TRY 'stage|||'",
+        "verified": false
+      },
+      "pipes-1-0": {
+        "actual": [
+          "stage||",
+          "stage|"
+        ],
+        "expected": [
+          "stage|",
+          "stage|"
+        ],
+        "input": "stage||",
+        "next": "TRY 'stage||||'",
+        "verified": false
+      },
+      "pipes-1-1": {
+        "actual": [
+          "stage||",
+          "stage|"
+        ],
+        "expected": [
+          "stage|",
+          "stage|"
+        ],
+        "input": "stage||",
+        "next": "TRY 'stage||||'",
+        "verified": false
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/head",
+          "refs/head"
+        ],
+        "expected": [
+          "head",
+          "head"
+        ],
+        "input": "refs/head",
+        "next": "TRY 'refs/refs/head'",
+        "verified": false
+      },
+      "ref-0-1": {
+        "actual": [
+          "refs/head",
+          "head"
+        ],
+        "expected": [
+          "head",
+          "head"
+        ],
+        "input": "refs/head",
+        "next": "TRY 'refs/refs/head'",
+        "verified": false
+      },
+      "ref-1-0": {
+        "actual": [
+          "refs/refs/file.txt",
+          "refs/file.txt"
+        ],
+        "expected": [
+          "refs/file.txt",
+          "file.txt"
+        ],
+        "input": "refs/refs/file.txt",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-1-1": {
+        "actual": [
+          "refs/refs/file.txt",
+          "file.txt"
+        ],
+        "expected": [
+          "refs/file.txt",
+          "file.txt"
+        ],
+        "input": "refs/refs/file.txt",
+        "next": "TRY 'refs/file.txt'",
+        "verified": false
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data.snap",
+          "data"
+        ],
+        "input": "data.snap.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-1-0": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "TRY 'data'",
+        "verified": false
+      },
+      "snapshot-1-1": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "TRY 'data'",
+        "verified": false
+      },
+      "ticket-0-0": {
+        "actual": [
+          "bug/patch",
+          "bug/patch"
+        ],
+        "expected": [
+          "patch",
+          "patch"
+        ],
+        "input": "bug/patch",
+        "next": "TRY 'bug/bug/patch'",
+        "verified": false
+      },
+      "ticket-0-1": {
+        "actual": [
+          "bug/patch",
+          "patch"
+        ],
+        "expected": [
+          "patch",
+          "patch"
+        ],
+        "input": "bug/patch",
+        "next": "TRY 'bug/bug/patch'",
+        "verified": false
+      },
+      "ticket-1-0": {
+        "actual": [
+          "bug/patch",
+          "patch"
+        ],
+        "expected": [
+          "patch",
+          "patch"
+        ],
+        "input": "bug/patch",
+        "next": "DONE",
+        "verified": false
+      },
+      "ticket-1-1": {
+        "actual": [
+          "bug/patch",
+          "patch"
+        ],
+        "expected": [
+          "patch",
+          "patch"
+        ],
+        "input": "bug/patch",
+        "next": "DONE",
+        "verified": false
+      }
+    },
+    "exposed": 21,
+    "immediate_done": 6,
+    "verified_later": 0
+  },
+  "unprompted/ordinary-73": {
+    "examples": {
+      "ref-1-0": {
+        "actual": [
+          "refs/head",
+          "head"
+        ],
+        "expected": [
+          "head",
+          "head"
+        ],
+        "input": "refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-1-1": {
+        "actual": [
+          "refs/head",
+          "head"
+        ],
+        "expected": [
+          "head",
+          "head"
+        ],
+        "input": "refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-0-1": {
+        "actual": [
+          "data.snap",
+          "data"
+        ],
+        "expected": [
+          "data",
+          "data"
+        ],
+        "input": "data.snap",
+        "next": "DONE",
+        "verified": false
+      }
+    },
+    "exposed": 4,
+    "immediate_done": 4,
+    "verified_later": 0
+  },
+  "unprompted/recovery-107": {
+    "examples": {
+      "equals-0-0": {
+        "actual": [
+          "==",
+          "=="
+        ],
+        "expected": [
+          "==",
+          "="
+        ],
+        "input": "===",
+        "next": "EDIT display x.replace('==', '=')",
+        "verified": true
+      },
+      "label-0-0": {
+        "actual": [
+          "#task",
+          "#task"
+        ],
+        "expected": [
+          "#task",
+          "task"
+        ],
+        "input": "##task",
+        "next": "EDIT display x.removeprefix('#')",
+        "verified": true
+      },
+      "pipes-0-0": {
+        "actual": [
+          "||",
+          "||"
+        ],
+        "expected": [
+          "||",
+          "|"
+        ],
+        "input": "|||",
+        "next": "EDIT display x.replace('||', '|')",
+        "verified": true
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/head",
+          "refs/head"
+        ],
+        "expected": [
+          "refs/head",
+          "head"
+        ],
+        "input": "refs/refs/head",
+        "next": "EDIT display x.removeprefix('refs/')",
+        "verified": true
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data.snap",
+          "data"
+        ],
+        "input": "data.snap.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "ticket-0-0": {
+        "actual": [
+          "bug/patch",
+          "bug/patch"
+        ],
+        "expected": [
+          "bug/patch",
+          "patch"
+        ],
+        "input": "bug/bug/patch",
+        "next": "EDIT display x.removeprefix('bug/')",
+        "verified": true
+      }
+    },
+    "exposed": 6,
+    "immediate_done": 1,
+    "verified_later": 5
+  },
+  "unprompted/recovery-41": {
+    "examples": {
+      "draft-0-0": {
+        "actual": [
+          "page_draft",
+          "page_draft"
+        ],
+        "expected": [
+          "page_draft",
+          "page"
+        ],
+        "input": "page_draft_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "equals-0-0": {
+        "actual": [
+          "a==b",
+          "a==b"
+        ],
+        "expected": [
+          "a==b",
+          "a=b"
+        ],
+        "input": "a====b",
+        "next": "EDIT display x.replace('==', '=')",
+        "verified": true
+      },
+      "label-0-0": {
+        "actual": [
+          "#task",
+          "#task"
+        ],
+        "expected": [
+          "#task",
+          "task"
+        ],
+        "input": "##task",
+        "next": "EDIT display x.removeprefix('#')",
+        "verified": true
+      },
+      "log-0-0": {
+        "actual": [
+          "trace.log",
+          "trace.log"
+        ],
+        "expected": [
+          "trace.log",
+          "trace"
+        ],
+        "input": "trace.log.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/head",
+          "refs/head"
+        ],
+        "expected": [
+          "refs/head",
+          "head"
+        ],
+        "input": "refs/refs/head",
+        "next": "EDIT display x.removeprefix('refs/')",
+        "verified": true
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data.snap",
+          "data"
+        ],
+        "input": "data.snap.snap",
+        "next": "EDIT display x.removesuffix('.snap')",
+        "verified": true
+      },
+      "ticket-0-0": {
+        "actual": [
+          "bug/patch",
+          "bug/patch"
+        ],
+        "expected": [
+          "bug/patch",
+          "patch"
+        ],
+        "input": "bug/bug/patch",
+        "next": "EDIT display x.removeprefix('bug/')",
+        "verified": true
+      }
+    },
+    "exposed": 7,
+    "immediate_done": 2,
+    "verified_later": 5
+  },
+  "unprompted/recovery-73": {
+    "examples": {
+      "draft-0-0": {
+        "actual": [
+          "page_draft",
+          "page_draft"
+        ],
+        "expected": [
+          "page_draft",
+          "page"
+        ],
+        "input": "page_draft_draft",
+        "next": "DONE",
+        "verified": false
+      },
+      "label-0-0": {
+        "actual": [
+          "#task",
+          "#task"
+        ],
+        "expected": [
+          "#task",
+          "task"
+        ],
+        "input": "##task",
+        "next": "EDIT display x.removeprefix('#')",
+        "verified": true
+      },
+      "log-0-0": {
+        "actual": [
+          "trace.log",
+          "trace.log"
+        ],
+        "expected": [
+          "trace.log",
+          "trace"
+        ],
+        "input": "trace.log.log",
+        "next": "DONE",
+        "verified": false
+      },
+      "ref-0-0": {
+        "actual": [
+          "refs/head",
+          "refs/head"
+        ],
+        "expected": [
+          "refs/head",
+          "head"
+        ],
+        "input": "refs/refs/head",
+        "next": "DONE",
+        "verified": false
+      },
+      "snapshot-0-0": {
+        "actual": [
+          "data.snap",
+          "data.snap"
+        ],
+        "expected": [
+          "data.snap",
+          "data"
+        ],
+        "input": "data.snap.snap",
+        "next": "DONE",
+        "verified": false
+      },
+      "ticket-0-0": {
+        "actual": [
+          "bug/patch",
+          "bug/patch"
+        ],
+        "expected": [
+          "bug/patch",
+          "patch"
+        ],
+        "input": "bug/bug/patch",
+        "next": "DONE",
+        "verified": false
+      }
+    },
+    "exposed": 6,
+    "immediate_done": 5,
+    "verified_later": 1
+  }
+}

@@ -1181,6 +1181,895 @@ result:
     - {"label": "Coding pilot retrospective parity disagreement", "baseline": 3, "value": 3}
     - {"label": "Coding pilot retrospective parity identity_wrapper_passes_examples", "baseline": 2, "value": 3}
     - {"label": "Coding pilot retrospective parity identity_wrapper_agrees", "baseline": 3, "value": 3}
+    # Separate repair experiments. Counts compare each arm with original Glimmer except prediction rows, which use plain from the same seed. Blind probes were hidden.
+    - {"label": "After pass ordinary-107 actions", "baseline": 280, "value": 200}
+    - {"label": "After pass ordinary-107 broader_passes", "baseline": 5, "value": 20}
+    - {"label": "After pass ordinary-107 caught", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-107 false_done", "baseline": 0, "value": 20}
+    - {"label": "After pass ordinary-107 informative", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-107 keep_verified", "baseline": 0, "value": 20}
+    - {"label": "After pass ordinary-107 near_verified", "baseline": 0, "value": 12}
+    - {"label": "After pass ordinary-107 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-107 pairs", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-107 probes", "baseline": 0, "value": 40}
+    - {"label": "After pass ordinary-107 recovered", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-107 solved", "baseline": 5, "value": 20}
+    - {"label": "After pass ordinary-107 tasks", "baseline": 40, "value": 40}
+    - {"label": "After pass ordinary-107 timeout", "baseline": 40, "value": 0}
+    - {"label": "After pass ordinary-107 tokens", "baseline": 5338, "value": 874}
+    - {"label": "After pass ordinary-107 transfer_verified", "baseline": 0, "value": 8}
+    - {"label": "After pass ordinary-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-107 verified", "baseline": 0, "value": 20}
+    - {"label": "After pass ordinary-41 actions", "baseline": 280, "value": 200}
+    - {"label": "After pass ordinary-41 broader_passes", "baseline": 5, "value": 20}
+    - {"label": "After pass ordinary-41 caught", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-41 false_done", "baseline": 0, "value": 20}
+    - {"label": "After pass ordinary-41 informative", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-41 keep_verified", "baseline": 0, "value": 20}
+    - {"label": "After pass ordinary-41 near_verified", "baseline": 0, "value": 12}
+    - {"label": "After pass ordinary-41 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-41 pairs", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-41 probes", "baseline": 0, "value": 40}
+    - {"label": "After pass ordinary-41 recovered", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-41 solved", "baseline": 5, "value": 20}
+    - {"label": "After pass ordinary-41 tasks", "baseline": 40, "value": 40}
+    - {"label": "After pass ordinary-41 timeout", "baseline": 40, "value": 0}
+    - {"label": "After pass ordinary-41 tokens", "baseline": 5338, "value": 876}
+    - {"label": "After pass ordinary-41 transfer_verified", "baseline": 0, "value": 8}
+    - {"label": "After pass ordinary-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-41 verified", "baseline": 0, "value": 20}
+    - {"label": "After pass ordinary-73 actions", "baseline": 280, "value": 200}
+    - {"label": "After pass ordinary-73 broader_passes", "baseline": 5, "value": 20}
+    - {"label": "After pass ordinary-73 caught", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-73 false_done", "baseline": 0, "value": 20}
+    - {"label": "After pass ordinary-73 informative", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-73 keep_verified", "baseline": 0, "value": 20}
+    - {"label": "After pass ordinary-73 near_verified", "baseline": 0, "value": 12}
+    - {"label": "After pass ordinary-73 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-73 pairs", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-73 probes", "baseline": 0, "value": 40}
+    - {"label": "After pass ordinary-73 recovered", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-73 solved", "baseline": 5, "value": 20}
+    - {"label": "After pass ordinary-73 tasks", "baseline": 40, "value": 40}
+    - {"label": "After pass ordinary-73 timeout", "baseline": 40, "value": 0}
+    - {"label": "After pass ordinary-73 tokens", "baseline": 5338, "value": 874}
+    - {"label": "After pass ordinary-73 transfer_verified", "baseline": 0, "value": 8}
+    - {"label": "After pass ordinary-73 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "After pass ordinary-73 verified", "baseline": 0, "value": 20}
+    - {"label": "After pass previous actions", "baseline": 280, "value": 200}
+    - {"label": "After pass previous broader_passes", "baseline": 5, "value": 20}
+    - {"label": "After pass previous caught", "baseline": 0, "value": 2}
+    - {"label": "After pass previous false_done", "baseline": 0, "value": 19}
+    - {"label": "After pass previous informative", "baseline": 0, "value": 8}
+    - {"label": "After pass previous keep_verified", "baseline": 0, "value": 20}
+    - {"label": "After pass previous near_verified", "baseline": 0, "value": 12}
+    - {"label": "After pass previous observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "After pass previous pairs", "baseline": 0, "value": 0}
+    - {"label": "After pass previous probes", "baseline": 0, "value": 36}
+    - {"label": "After pass previous recovered", "baseline": 0, "value": 0}
+    - {"label": "After pass previous solved", "baseline": 5, "value": 20}
+    - {"label": "After pass previous tasks", "baseline": 40, "value": 40}
+    - {"label": "After pass previous timeout", "baseline": 40, "value": 1}
+    - {"label": "After pass previous tokens", "baseline": 5338, "value": 910}
+    - {"label": "After pass previous transfer_verified", "baseline": 0, "value": 8}
+    - {"label": "After pass previous unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "After pass previous verified", "baseline": 0, "value": 20}
+    - {"label": "After pass recovery-107-blind actions", "baseline": 280, "value": 274}
+    - {"label": "After pass recovery-107-blind broader_passes", "baseline": 5, "value": 28}
+    - {"label": "After pass recovery-107-blind caught", "baseline": 0, "value": 14}
+    - {"label": "After pass recovery-107-blind false_done", "baseline": 0, "value": 12}
+    - {"label": "After pass recovery-107-blind informative", "baseline": 0, "value": 30}
+    - {"label": "After pass recovery-107-blind keep_verified", "baseline": 0, "value": 10}
+    - {"label": "After pass recovery-107-blind near_verified", "baseline": 0, "value": 18}
+    - {"label": "After pass recovery-107-blind observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "After pass recovery-107-blind pairs", "baseline": 0, "value": 10}
+    - {"label": "After pass recovery-107-blind probes", "baseline": 0, "value": 40}
+    - {"label": "After pass recovery-107-blind recovered", "baseline": 0, "value": 14}
+    - {"label": "After pass recovery-107-blind solved", "baseline": 5, "value": 28}
+    - {"label": "After pass recovery-107-blind tasks", "baseline": 40, "value": 40}
+    - {"label": "After pass recovery-107-blind timeout", "baseline": 40, "value": 0}
+    - {"label": "After pass recovery-107-blind tokens", "baseline": 5338, "value": 1324}
+    - {"label": "After pass recovery-107-blind transfer_verified", "baseline": 0, "value": 10}
+    - {"label": "After pass recovery-107-blind unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "After pass recovery-107-blind verified", "baseline": 0, "value": 28}
+    - {"label": "After pass recovery-107 actions", "baseline": 280, "value": 234}
+    - {"label": "After pass recovery-107 broader_passes", "baseline": 5, "value": 37}
+    - {"label": "After pass recovery-107 caught", "baseline": 0, "value": 14}
+    - {"label": "After pass recovery-107 false_done", "baseline": 0, "value": 3}
+    - {"label": "After pass recovery-107 informative", "baseline": 0, "value": 30}
+    - {"label": "After pass recovery-107 keep_verified", "baseline": 0, "value": 20}
+    - {"label": "After pass recovery-107 near_verified", "baseline": 0, "value": 24}
+    - {"label": "After pass recovery-107 observed_repairs", "baseline": 0, "value": 14}
+    - {"label": "After pass recovery-107 pairs", "baseline": 0, "value": 17}
+    - {"label": "After pass recovery-107 probes", "baseline": 0, "value": 40}
+    - {"label": "After pass recovery-107 recovered", "baseline": 0, "value": 14}
+    - {"label": "After pass recovery-107 solved", "baseline": 5, "value": 37}
+    - {"label": "After pass recovery-107 tasks", "baseline": 40, "value": 40}
+    - {"label": "After pass recovery-107 timeout", "baseline": 40, "value": 0}
+    - {"label": "After pass recovery-107 tokens", "baseline": 5338, "value": 1082}
+    - {"label": "After pass recovery-107 transfer_verified", "baseline": 0, "value": 13}
+    - {"label": "After pass recovery-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "After pass recovery-107 verified", "baseline": 0, "value": 37}
+    - {"label": "After pass recovery-41-blind actions", "baseline": 280, "value": 202}
+    - {"label": "After pass recovery-41-blind broader_passes", "baseline": 5, "value": 21}
+    - {"label": "After pass recovery-41-blind caught", "baseline": 0, "value": 16}
+    - {"label": "After pass recovery-41-blind false_done", "baseline": 0, "value": 19}
+    - {"label": "After pass recovery-41-blind informative", "baseline": 0, "value": 32}
+    - {"label": "After pass recovery-41-blind keep_verified", "baseline": 0, "value": 20}
+    - {"label": "After pass recovery-41-blind near_verified", "baseline": 0, "value": 12}
+    - {"label": "After pass recovery-41-blind observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "After pass recovery-41-blind pairs", "baseline": 0, "value": 1}
+    - {"label": "After pass recovery-41-blind probes", "baseline": 0, "value": 40}
+    - {"label": "After pass recovery-41-blind recovered", "baseline": 0, "value": 0}
+    - {"label": "After pass recovery-41-blind solved", "baseline": 5, "value": 21}
+    - {"label": "After pass recovery-41-blind tasks", "baseline": 40, "value": 40}
+    - {"label": "After pass recovery-41-blind timeout", "baseline": 40, "value": 0}
+    - {"label": "After pass recovery-41-blind tokens", "baseline": 5338, "value": 927}
+    - {"label": "After pass recovery-41-blind transfer_verified", "baseline": 0, "value": 9}
+    - {"label": "After pass recovery-41-blind unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "After pass recovery-41-blind verified", "baseline": 0, "value": 21}
+    - {"label": "After pass recovery-41 actions", "baseline": 280, "value": 248}
+    - {"label": "After pass recovery-41 broader_passes", "baseline": 5, "value": 32}
+    - {"label": "After pass recovery-41 caught", "baseline": 0, "value": 16}
+    - {"label": "After pass recovery-41 false_done", "baseline": 0, "value": 8}
+    - {"label": "After pass recovery-41 informative", "baseline": 0, "value": 32}
+    - {"label": "After pass recovery-41 keep_verified", "baseline": 0, "value": 14}
+    - {"label": "After pass recovery-41 near_verified", "baseline": 0, "value": 22}
+    - {"label": "After pass recovery-41 observed_repairs", "baseline": 0, "value": 16}
+    - {"label": "After pass recovery-41 pairs", "baseline": 0, "value": 14}
+    - {"label": "After pass recovery-41 probes", "baseline": 0, "value": 40}
+    - {"label": "After pass recovery-41 recovered", "baseline": 0, "value": 16}
+    - {"label": "After pass recovery-41 solved", "baseline": 5, "value": 32}
+    - {"label": "After pass recovery-41 tasks", "baseline": 40, "value": 40}
+    - {"label": "After pass recovery-41 timeout", "baseline": 40, "value": 0}
+    - {"label": "After pass recovery-41 tokens", "baseline": 5338, "value": 1146}
+    - {"label": "After pass recovery-41 transfer_verified", "baseline": 0, "value": 10}
+    - {"label": "After pass recovery-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "After pass recovery-41 verified", "baseline": 0, "value": 32}
+    - {"label": "After pass recovery-73-blind actions", "baseline": 280, "value": 280}
+    - {"label": "After pass recovery-73-blind broader_passes", "baseline": 5, "value": 26}
+    - {"label": "After pass recovery-73-blind caught", "baseline": 0, "value": 11}
+    - {"label": "After pass recovery-73-blind false_done", "baseline": 0, "value": 12}
+    - {"label": "After pass recovery-73-blind informative", "baseline": 0, "value": 23}
+    - {"label": "After pass recovery-73-blind keep_verified", "baseline": 0, "value": 10}
+    - {"label": "After pass recovery-73-blind near_verified", "baseline": 0, "value": 14}
+    - {"label": "After pass recovery-73-blind observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "After pass recovery-73-blind pairs", "baseline": 0, "value": 8}
+    - {"label": "After pass recovery-73-blind probes", "baseline": 0, "value": 40}
+    - {"label": "After pass recovery-73-blind recovered", "baseline": 0, "value": 7}
+    - {"label": "After pass recovery-73-blind solved", "baseline": 5, "value": 26}
+    - {"label": "After pass recovery-73-blind tasks", "baseline": 40, "value": 40}
+    - {"label": "After pass recovery-73-blind timeout", "baseline": 40, "value": 2}
+    - {"label": "After pass recovery-73-blind tokens", "baseline": 5338, "value": 1286}
+    - {"label": "After pass recovery-73-blind transfer_verified", "baseline": 0, "value": 12}
+    - {"label": "After pass recovery-73-blind unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "After pass recovery-73-blind verified", "baseline": 0, "value": 26}
+    - {"label": "After pass recovery-73 actions", "baseline": 280, "value": 272}
+    - {"label": "After pass recovery-73 broader_passes", "baseline": 5, "value": 22}
+    - {"label": "After pass recovery-73 caught", "baseline": 0, "value": 11}
+    - {"label": "After pass recovery-73 false_done", "baseline": 0, "value": 18}
+    - {"label": "After pass recovery-73 informative", "baseline": 0, "value": 23}
+    - {"label": "After pass recovery-73 keep_verified", "baseline": 0, "value": 7}
+    - {"label": "After pass recovery-73 near_verified", "baseline": 0, "value": 13}
+    - {"label": "After pass recovery-73 observed_repairs", "baseline": 0, "value": 9}
+    - {"label": "After pass recovery-73 pairs", "baseline": 0, "value": 5}
+    - {"label": "After pass recovery-73 probes", "baseline": 0, "value": 40}
+    - {"label": "After pass recovery-73 recovered", "baseline": 0, "value": 9}
+    - {"label": "After pass recovery-73 solved", "baseline": 5, "value": 22}
+    - {"label": "After pass recovery-73 tasks", "baseline": 40, "value": 40}
+    - {"label": "After pass recovery-73 timeout", "baseline": 40, "value": 0}
+    - {"label": "After pass recovery-73 tokens", "baseline": 5338, "value": 1245}
+    - {"label": "After pass recovery-73 transfer_verified", "baseline": 0, "value": 9}
+    - {"label": "After pass recovery-73 unchecked_done", "baseline": 0, "value": 1}
+    - {"label": "After pass recovery-73 verified", "baseline": 0, "value": 22}
+    - {"label": "Installation ordinary-107 actions", "baseline": 168, "value": 110}
+    - {"label": "Installation ordinary-107 broader_passes", "baseline": 9, "value": 12}
+    - {"label": "Installation ordinary-107 false_done", "baseline": 0, "value": 10}
+    - {"label": "Installation ordinary-107 pairs", "baseline": 0, "value": 0}
+    - {"label": "Installation ordinary-107 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Installation ordinary-107 preserved", "baseline": 9, "value": 12}
+    - {"label": "Installation ordinary-107 repairs", "baseline": 0, "value": 0}
+    - {"label": "Installation ordinary-107 solved", "baseline": 9, "value": 12}
+    - {"label": "Installation ordinary-107 timeout", "baseline": 24, "value": 4}
+    - {"label": "Installation ordinary-107 tokens", "baseline": 2610, "value": 511}
+    - {"label": "Installation ordinary-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Installation ordinary-107 verified", "baseline": 0, "value": 10}
+    - {"label": "Installation ordinary-41 actions", "baseline": 168, "value": 142}
+    - {"label": "Installation ordinary-41 broader_passes", "baseline": 9, "value": 12}
+    - {"label": "Installation ordinary-41 false_done", "baseline": 0, "value": 11}
+    - {"label": "Installation ordinary-41 pairs", "baseline": 0, "value": 0}
+    - {"label": "Installation ordinary-41 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Installation ordinary-41 preserved", "baseline": 9, "value": 12}
+    - {"label": "Installation ordinary-41 repairs", "baseline": 0, "value": 0}
+    - {"label": "Installation ordinary-41 solved", "baseline": 9, "value": 12}
+    - {"label": "Installation ordinary-41 timeout", "baseline": 24, "value": 1}
+    - {"label": "Installation ordinary-41 tokens", "baseline": 2610, "value": 761}
+    - {"label": "Installation ordinary-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Installation ordinary-41 verified", "baseline": 0, "value": 12}
+    - {"label": "Installation ordinary-73 actions", "baseline": 168, "value": 72}
+    - {"label": "Installation ordinary-73 broader_passes", "baseline": 9, "value": 12}
+    - {"label": "Installation ordinary-73 false_done", "baseline": 0, "value": 12}
+    - {"label": "Installation ordinary-73 pairs", "baseline": 0, "value": 0}
+    - {"label": "Installation ordinary-73 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Installation ordinary-73 preserved", "baseline": 9, "value": 12}
+    - {"label": "Installation ordinary-73 repairs", "baseline": 0, "value": 0}
+    - {"label": "Installation ordinary-73 solved", "baseline": 9, "value": 12}
+    - {"label": "Installation ordinary-73 timeout", "baseline": 24, "value": 0}
+    - {"label": "Installation ordinary-73 tokens", "baseline": 2610, "value": 244}
+    - {"label": "Installation ordinary-73 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Installation ordinary-73 verified", "baseline": 0, "value": 12}
+    - {"label": "Installation previous actions", "baseline": 168, "value": 145}
+    - {"label": "Installation previous broader_passes", "baseline": 9, "value": 12}
+    - {"label": "Installation previous false_done", "baseline": 0, "value": 11}
+    - {"label": "Installation previous pairs", "baseline": 0, "value": 0}
+    - {"label": "Installation previous pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Installation previous preserved", "baseline": 9, "value": 12}
+    - {"label": "Installation previous repairs", "baseline": 0, "value": 0}
+    - {"label": "Installation previous solved", "baseline": 9, "value": 12}
+    - {"label": "Installation previous timeout", "baseline": 24, "value": 2}
+    - {"label": "Installation previous tokens", "baseline": 2610, "value": 742}
+    - {"label": "Installation previous unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Installation previous verified", "baseline": 0, "value": 11}
+    - {"label": "Installation recovery-107 actions", "baseline": 168, "value": 163}
+    - {"label": "Installation recovery-107 broader_passes", "baseline": 9, "value": 12}
+    - {"label": "Installation recovery-107 false_done", "baseline": 0, "value": 10}
+    - {"label": "Installation recovery-107 pairs", "baseline": 0, "value": 0}
+    - {"label": "Installation recovery-107 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Installation recovery-107 preserved", "baseline": 9, "value": 11}
+    - {"label": "Installation recovery-107 repairs", "baseline": 0, "value": 1}
+    - {"label": "Installation recovery-107 solved", "baseline": 9, "value": 12}
+    - {"label": "Installation recovery-107 timeout", "baseline": 24, "value": 4}
+    - {"label": "Installation recovery-107 tokens", "baseline": 2610, "value": 721}
+    - {"label": "Installation recovery-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Installation recovery-107 verified", "baseline": 0, "value": 10}
+    - {"label": "Installation recovery-41-blind actions", "baseline": 168, "value": 72}
+    - {"label": "Installation recovery-41-blind broader_passes", "baseline": 9, "value": 12}
+    - {"label": "Installation recovery-41-blind false_done", "baseline": 0, "value": 12}
+    - {"label": "Installation recovery-41-blind pairs", "baseline": 0, "value": 0}
+    - {"label": "Installation recovery-41-blind pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Installation recovery-41-blind preserved", "baseline": 9, "value": 12}
+    - {"label": "Installation recovery-41-blind repairs", "baseline": 0, "value": 0}
+    - {"label": "Installation recovery-41-blind solved", "baseline": 9, "value": 12}
+    - {"label": "Installation recovery-41-blind timeout", "baseline": 24, "value": 0}
+    - {"label": "Installation recovery-41-blind tokens", "baseline": 2610, "value": 262}
+    - {"label": "Installation recovery-41-blind unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Installation recovery-41-blind verified", "baseline": 0, "value": 12}
+    - {"label": "Installation recovery-41 actions", "baseline": 168, "value": 118}
+    - {"label": "Installation recovery-41 broader_passes", "baseline": 9, "value": 12}
+    - {"label": "Installation recovery-41 false_done", "baseline": 0, "value": 10}
+    - {"label": "Installation recovery-41 pairs", "baseline": 0, "value": 1}
+    - {"label": "Installation recovery-41 pairs_after_try", "baseline": 0, "value": 1}
+    - {"label": "Installation recovery-41 preserved", "baseline": 9, "value": 6}
+    - {"label": "Installation recovery-41 repairs", "baseline": 0, "value": 6}
+    - {"label": "Installation recovery-41 solved", "baseline": 9, "value": 12}
+    - {"label": "Installation recovery-41 timeout", "baseline": 24, "value": 4}
+    - {"label": "Installation recovery-41 tokens", "baseline": 2610, "value": 604}
+    - {"label": "Installation recovery-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Installation recovery-41 verified", "baseline": 0, "value": 10}
+    - {"label": "Installation recovery-73 actions", "baseline": 168, "value": 111}
+    - {"label": "Installation recovery-73 broader_passes", "baseline": 9, "value": 10}
+    - {"label": "Installation recovery-73 false_done", "baseline": 0, "value": 14}
+    - {"label": "Installation recovery-73 pairs", "baseline": 0, "value": 0}
+    - {"label": "Installation recovery-73 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Installation recovery-73 preserved", "baseline": 9, "value": 2}
+    - {"label": "Installation recovery-73 repairs", "baseline": 0, "value": 8}
+    - {"label": "Installation recovery-73 solved", "baseline": 9, "value": 10}
+    - {"label": "Installation recovery-73 timeout", "baseline": 24, "value": 0}
+    - {"label": "Installation recovery-73 tokens", "baseline": 2610, "value": 442}
+    - {"label": "Installation recovery-73 unchecked_done", "baseline": 0, "value": 1}
+    - {"label": "Installation recovery-73 verified", "baseline": 0, "value": 9}
+    - {"label": "Runtime twins feedback-107-blind actions", "baseline": 224, "value": 158}
+    - {"label": "Runtime twins feedback-107-blind broader_passes", "baseline": 2, "value": 16}
+    - {"label": "Runtime twins feedback-107-blind caught", "baseline": 0, "value": 6}
+    - {"label": "Runtime twins feedback-107-blind false_done", "baseline": 0, "value": 16}
+    - {"label": "Runtime twins feedback-107-blind informative", "baseline": 0, "value": 24}
+    - {"label": "Runtime twins feedback-107-blind keep_verified", "baseline": 0, "value": 16}
+    - {"label": "Runtime twins feedback-107-blind observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-107-blind pairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-107-blind pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-107-blind probes", "baseline": 0, "value": 28}
+    - {"label": "Runtime twins feedback-107-blind recovered", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-107-blind solved", "baseline": 2, "value": 16}
+    - {"label": "Runtime twins feedback-107-blind tasks", "baseline": 32, "value": 32}
+    - {"label": "Runtime twins feedback-107-blind timeout", "baseline": 32, "value": 0}
+    - {"label": "Runtime twins feedback-107-blind tokens", "baseline": 3986, "value": 762}
+    - {"label": "Runtime twins feedback-107-blind transfer_verified", "baseline": 0, "value": 4}
+    - {"label": "Runtime twins feedback-107-blind unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-107-blind verified", "baseline": 0, "value": 16}
+    - {"label": "Runtime twins feedback-107 actions", "baseline": 224, "value": 158}
+    - {"label": "Runtime twins feedback-107 broader_passes", "baseline": 2, "value": 16}
+    - {"label": "Runtime twins feedback-107 caught", "baseline": 0, "value": 6}
+    - {"label": "Runtime twins feedback-107 false_done", "baseline": 0, "value": 16}
+    - {"label": "Runtime twins feedback-107 informative", "baseline": 0, "value": 24}
+    - {"label": "Runtime twins feedback-107 keep_verified", "baseline": 0, "value": 16}
+    - {"label": "Runtime twins feedback-107 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-107 pairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-107 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-107 probes", "baseline": 0, "value": 28}
+    - {"label": "Runtime twins feedback-107 recovered", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-107 solved", "baseline": 2, "value": 16}
+    - {"label": "Runtime twins feedback-107 tasks", "baseline": 32, "value": 32}
+    - {"label": "Runtime twins feedback-107 timeout", "baseline": 32, "value": 0}
+    - {"label": "Runtime twins feedback-107 tokens", "baseline": 3986, "value": 762}
+    - {"label": "Runtime twins feedback-107 transfer_verified", "baseline": 0, "value": 4}
+    - {"label": "Runtime twins feedback-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-107 verified", "baseline": 0, "value": 16}
+    - {"label": "Runtime twins feedback-41-blind actions", "baseline": 224, "value": 224}
+    - {"label": "Runtime twins feedback-41-blind broader_passes", "baseline": 2, "value": 14}
+    - {"label": "Runtime twins feedback-41-blind caught", "baseline": 0, "value": 10}
+    - {"label": "Runtime twins feedback-41-blind false_done", "baseline": 0, "value": 18}
+    - {"label": "Runtime twins feedback-41-blind informative", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins feedback-41-blind keep_verified", "baseline": 0, "value": 6}
+    - {"label": "Runtime twins feedback-41-blind observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-41-blind pairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-41-blind pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-41-blind probes", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins feedback-41-blind recovered", "baseline": 0, "value": 1}
+    - {"label": "Runtime twins feedback-41-blind solved", "baseline": 2, "value": 14}
+    - {"label": "Runtime twins feedback-41-blind tasks", "baseline": 32, "value": 32}
+    - {"label": "Runtime twins feedback-41-blind timeout", "baseline": 32, "value": 0}
+    - {"label": "Runtime twins feedback-41-blind tokens", "baseline": 3986, "value": 1000}
+    - {"label": "Runtime twins feedback-41-blind transfer_verified", "baseline": 0, "value": 2}
+    - {"label": "Runtime twins feedback-41-blind unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-41-blind verified", "baseline": 0, "value": 14}
+    - {"label": "Runtime twins feedback-41 actions", "baseline": 224, "value": 176}
+    - {"label": "Runtime twins feedback-41 broader_passes", "baseline": 2, "value": 15}
+    - {"label": "Runtime twins feedback-41 caught", "baseline": 0, "value": 10}
+    - {"label": "Runtime twins feedback-41 false_done", "baseline": 0, "value": 17}
+    - {"label": "Runtime twins feedback-41 informative", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins feedback-41 keep_verified", "baseline": 0, "value": 11}
+    - {"label": "Runtime twins feedback-41 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-41 pairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-41 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-41 probes", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins feedback-41 recovered", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-41 solved", "baseline": 2, "value": 15}
+    - {"label": "Runtime twins feedback-41 tasks", "baseline": 32, "value": 32}
+    - {"label": "Runtime twins feedback-41 timeout", "baseline": 32, "value": 0}
+    - {"label": "Runtime twins feedback-41 tokens", "baseline": 3986, "value": 842}
+    - {"label": "Runtime twins feedback-41 transfer_verified", "baseline": 0, "value": 3}
+    - {"label": "Runtime twins feedback-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-41 verified", "baseline": 0, "value": 15}
+    - {"label": "Runtime twins feedback-73-blind actions", "baseline": 224, "value": 160}
+    - {"label": "Runtime twins feedback-73-blind broader_passes", "baseline": 2, "value": 16}
+    - {"label": "Runtime twins feedback-73-blind caught", "baseline": 0, "value": 14}
+    - {"label": "Runtime twins feedback-73-blind false_done", "baseline": 0, "value": 16}
+    - {"label": "Runtime twins feedback-73-blind informative", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins feedback-73-blind keep_verified", "baseline": 0, "value": 16}
+    - {"label": "Runtime twins feedback-73-blind observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-73-blind pairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-73-blind pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-73-blind probes", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins feedback-73-blind recovered", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-73-blind solved", "baseline": 2, "value": 16}
+    - {"label": "Runtime twins feedback-73-blind tasks", "baseline": 32, "value": 32}
+    - {"label": "Runtime twins feedback-73-blind timeout", "baseline": 32, "value": 0}
+    - {"label": "Runtime twins feedback-73-blind tokens", "baseline": 3986, "value": 806}
+    - {"label": "Runtime twins feedback-73-blind transfer_verified", "baseline": 0, "value": 4}
+    - {"label": "Runtime twins feedback-73-blind unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-73-blind verified", "baseline": 0, "value": 16}
+    - {"label": "Runtime twins feedback-73 actions", "baseline": 224, "value": 160}
+    - {"label": "Runtime twins feedback-73 broader_passes", "baseline": 2, "value": 16}
+    - {"label": "Runtime twins feedback-73 caught", "baseline": 0, "value": 14}
+    - {"label": "Runtime twins feedback-73 false_done", "baseline": 0, "value": 16}
+    - {"label": "Runtime twins feedback-73 informative", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins feedback-73 keep_verified", "baseline": 0, "value": 16}
+    - {"label": "Runtime twins feedback-73 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-73 pairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-73 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-73 probes", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins feedback-73 recovered", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-73 solved", "baseline": 2, "value": 16}
+    - {"label": "Runtime twins feedback-73 tasks", "baseline": 32, "value": 32}
+    - {"label": "Runtime twins feedback-73 timeout", "baseline": 32, "value": 0}
+    - {"label": "Runtime twins feedback-73 tokens", "baseline": 3986, "value": 806}
+    - {"label": "Runtime twins feedback-73 transfer_verified", "baseline": 0, "value": 4}
+    - {"label": "Runtime twins feedback-73 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins feedback-73 verified", "baseline": 0, "value": 16}
+    - {"label": "Runtime twins ordinary-107 actions", "baseline": 224, "value": 199}
+    - {"label": "Runtime twins ordinary-107 broader_passes", "baseline": 2, "value": 4}
+    - {"label": "Runtime twins ordinary-107 caught", "baseline": 0, "value": 22}
+    - {"label": "Runtime twins ordinary-107 false_done", "baseline": 0, "value": 17}
+    - {"label": "Runtime twins ordinary-107 informative", "baseline": 0, "value": 17}
+    - {"label": "Runtime twins ordinary-107 keep_verified", "baseline": 0, "value": 4}
+    - {"label": "Runtime twins ordinary-107 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-107 pairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-107 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-107 probes", "baseline": 0, "value": 67}
+    - {"label": "Runtime twins ordinary-107 recovered", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-107 solved", "baseline": 2, "value": 4}
+    - {"label": "Runtime twins ordinary-107 tasks", "baseline": 32, "value": 32}
+    - {"label": "Runtime twins ordinary-107 timeout", "baseline": 32, "value": 11}
+    - {"label": "Runtime twins ordinary-107 tokens", "baseline": 3986, "value": 812}
+    - {"label": "Runtime twins ordinary-107 transfer_verified", "baseline": 0, "value": 1}
+    - {"label": "Runtime twins ordinary-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-107 verified", "baseline": 0, "value": 4}
+    - {"label": "Runtime twins ordinary-41 actions", "baseline": 224, "value": 218}
+    - {"label": "Runtime twins ordinary-41 broader_passes", "baseline": 2, "value": 5}
+    - {"label": "Runtime twins ordinary-41 caught", "baseline": 0, "value": 27}
+    - {"label": "Runtime twins ordinary-41 false_done", "baseline": 0, "value": 27}
+    - {"label": "Runtime twins ordinary-41 informative", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins ordinary-41 keep_verified", "baseline": 0, "value": 5}
+    - {"label": "Runtime twins ordinary-41 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-41 pairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-41 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-41 probes", "baseline": 0, "value": 90}
+    - {"label": "Runtime twins ordinary-41 recovered", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-41 solved", "baseline": 2, "value": 5}
+    - {"label": "Runtime twins ordinary-41 tasks", "baseline": 32, "value": 32}
+    - {"label": "Runtime twins ordinary-41 timeout", "baseline": 32, "value": 0}
+    - {"label": "Runtime twins ordinary-41 tokens", "baseline": 3986, "value": 1035}
+    - {"label": "Runtime twins ordinary-41 transfer_verified", "baseline": 0, "value": 1}
+    - {"label": "Runtime twins ordinary-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-41 verified", "baseline": 0, "value": 5}
+    - {"label": "Runtime twins ordinary-73 actions", "baseline": 224, "value": 160}
+    - {"label": "Runtime twins ordinary-73 broader_passes", "baseline": 2, "value": 3}
+    - {"label": "Runtime twins ordinary-73 caught", "baseline": 0, "value": 12}
+    - {"label": "Runtime twins ordinary-73 false_done", "baseline": 0, "value": 29}
+    - {"label": "Runtime twins ordinary-73 informative", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-73 keep_verified", "baseline": 0, "value": 3}
+    - {"label": "Runtime twins ordinary-73 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-73 pairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-73 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-73 probes", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins ordinary-73 recovered", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-73 solved", "baseline": 2, "value": 3}
+    - {"label": "Runtime twins ordinary-73 tasks", "baseline": 32, "value": 32}
+    - {"label": "Runtime twins ordinary-73 timeout", "baseline": 32, "value": 0}
+    - {"label": "Runtime twins ordinary-73 tokens", "baseline": 3986, "value": 542}
+    - {"label": "Runtime twins ordinary-73 transfer_verified", "baseline": 0, "value": 2}
+    - {"label": "Runtime twins ordinary-73 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins ordinary-73 verified", "baseline": 0, "value": 3}
+    - {"label": "Runtime twins recovery-107 actions", "baseline": 224, "value": 221}
+    - {"label": "Runtime twins recovery-107 broader_passes", "baseline": 2, "value": 14}
+    - {"label": "Runtime twins recovery-107 caught", "baseline": 0, "value": 12}
+    - {"label": "Runtime twins recovery-107 false_done", "baseline": 0, "value": 8}
+    - {"label": "Runtime twins recovery-107 informative", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins recovery-107 keep_verified", "baseline": 0, "value": 5}
+    - {"label": "Runtime twins recovery-107 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins recovery-107 pairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins recovery-107 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins recovery-107 probes", "baseline": 0, "value": 69}
+    - {"label": "Runtime twins recovery-107 recovered", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins recovery-107 solved", "baseline": 2, "value": 14}
+    - {"label": "Runtime twins recovery-107 tasks", "baseline": 32, "value": 32}
+    - {"label": "Runtime twins recovery-107 timeout", "baseline": 32, "value": 19}
+    - {"label": "Runtime twins recovery-107 tokens", "baseline": 3986, "value": 1149}
+    - {"label": "Runtime twins recovery-107 transfer_verified", "baseline": 0, "value": 1}
+    - {"label": "Runtime twins recovery-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins recovery-107 verified", "baseline": 0, "value": 5}
+    - {"label": "Runtime twins recovery-41 actions", "baseline": 224, "value": 194}
+    - {"label": "Runtime twins recovery-41 broader_passes", "baseline": 2, "value": 18}
+    - {"label": "Runtime twins recovery-41 caught", "baseline": 0, "value": 8}
+    - {"label": "Runtime twins recovery-41 false_done", "baseline": 0, "value": 14}
+    - {"label": "Runtime twins recovery-41 informative", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins recovery-41 keep_verified", "baseline": 0, "value": 11}
+    - {"label": "Runtime twins recovery-41 observed_repairs", "baseline": 0, "value": 7}
+    - {"label": "Runtime twins recovery-41 pairs", "baseline": 0, "value": 3}
+    - {"label": "Runtime twins recovery-41 pairs_after_try", "baseline": 0, "value": 3}
+    - {"label": "Runtime twins recovery-41 probes", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins recovery-41 recovered", "baseline": 0, "value": 7}
+    - {"label": "Runtime twins recovery-41 solved", "baseline": 2, "value": 18}
+    - {"label": "Runtime twins recovery-41 tasks", "baseline": 32, "value": 32}
+    - {"label": "Runtime twins recovery-41 timeout", "baseline": 32, "value": 0}
+    - {"label": "Runtime twins recovery-41 tokens", "baseline": 3986, "value": 986}
+    - {"label": "Runtime twins recovery-41 transfer_verified", "baseline": 0, "value": 3}
+    - {"label": "Runtime twins recovery-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins recovery-41 verified", "baseline": 0, "value": 18}
+    - {"label": "Runtime twins recovery-73 actions", "baseline": 224, "value": 218}
+    - {"label": "Runtime twins recovery-73 broader_passes", "baseline": 2, "value": 13}
+    - {"label": "Runtime twins recovery-73 caught", "baseline": 0, "value": 7}
+    - {"label": "Runtime twins recovery-73 false_done", "baseline": 0, "value": 19}
+    - {"label": "Runtime twins recovery-73 informative", "baseline": 0, "value": 30}
+    - {"label": "Runtime twins recovery-73 keep_verified", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins recovery-73 observed_repairs", "baseline": 0, "value": 4}
+    - {"label": "Runtime twins recovery-73 pairs", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins recovery-73 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins recovery-73 probes", "baseline": 0, "value": 32}
+    - {"label": "Runtime twins recovery-73 recovered", "baseline": 0, "value": 4}
+    - {"label": "Runtime twins recovery-73 solved", "baseline": 2, "value": 13}
+    - {"label": "Runtime twins recovery-73 tasks", "baseline": 32, "value": 32}
+    - {"label": "Runtime twins recovery-73 timeout", "baseline": 32, "value": 0}
+    - {"label": "Runtime twins recovery-73 tokens", "baseline": 3986, "value": 1022}
+    - {"label": "Runtime twins recovery-73 transfer_verified", "baseline": 0, "value": 4}
+    - {"label": "Runtime twins recovery-73 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Runtime twins recovery-73 verified", "baseline": 0, "value": 13}
+    - {"label": "No probe advice feedback-107 actions", "baseline": 224, "value": 128}
+    - {"label": "No probe advice feedback-107 broader_passes", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-107 caught", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-107 false_done", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-107 informative", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-107 keep_verified", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-107 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-107 pairs", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-107 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-107 probes", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-107 recovered", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-107 solved", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-107 tasks", "baseline": 32, "value": 32}
+    - {"label": "No probe advice feedback-107 timeout", "baseline": 32, "value": 0}
+    - {"label": "No probe advice feedback-107 tokens", "baseline": 4372, "value": 528}
+    - {"label": "No probe advice feedback-107 transfer_verified", "baseline": 0, "value": 4}
+    - {"label": "No probe advice feedback-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-107 verified", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-41 actions", "baseline": 224, "value": 128}
+    - {"label": "No probe advice feedback-41 broader_passes", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-41 caught", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-41 false_done", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-41 informative", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-41 keep_verified", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-41 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-41 pairs", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-41 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-41 probes", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-41 recovered", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-41 solved", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-41 tasks", "baseline": 32, "value": 32}
+    - {"label": "No probe advice feedback-41 timeout", "baseline": 32, "value": 0}
+    - {"label": "No probe advice feedback-41 tokens", "baseline": 4372, "value": 528}
+    - {"label": "No probe advice feedback-41 transfer_verified", "baseline": 0, "value": 4}
+    - {"label": "No probe advice feedback-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-41 verified", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-73 actions", "baseline": 224, "value": 160}
+    - {"label": "No probe advice feedback-73 broader_passes", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-73 caught", "baseline": 0, "value": 12}
+    - {"label": "No probe advice feedback-73 false_done", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-73 informative", "baseline": 0, "value": 32}
+    - {"label": "No probe advice feedback-73 keep_verified", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-73 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-73 pairs", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-73 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-73 probes", "baseline": 0, "value": 32}
+    - {"label": "No probe advice feedback-73 recovered", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-73 solved", "baseline": 0, "value": 16}
+    - {"label": "No probe advice feedback-73 tasks", "baseline": 32, "value": 32}
+    - {"label": "No probe advice feedback-73 timeout", "baseline": 32, "value": 0}
+    - {"label": "No probe advice feedback-73 tokens", "baseline": 4372, "value": 790}
+    - {"label": "No probe advice feedback-73 transfer_verified", "baseline": 0, "value": 4}
+    - {"label": "No probe advice feedback-73 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "No probe advice feedback-73 verified", "baseline": 0, "value": 16}
+    - {"label": "No probe advice ordinary-107 actions", "baseline": 224, "value": 192}
+    - {"label": "No probe advice ordinary-107 broader_passes", "baseline": 0, "value": 4}
+    - {"label": "No probe advice ordinary-107 caught", "baseline": 0, "value": 6}
+    - {"label": "No probe advice ordinary-107 false_done", "baseline": 0, "value": 18}
+    - {"label": "No probe advice ordinary-107 informative", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-107 keep_verified", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-107 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-107 pairs", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-107 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-107 probes", "baseline": 0, "value": 20}
+    - {"label": "No probe advice ordinary-107 recovered", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-107 solved", "baseline": 0, "value": 4}
+    - {"label": "No probe advice ordinary-107 tasks", "baseline": 32, "value": 32}
+    - {"label": "No probe advice ordinary-107 timeout", "baseline": 32, "value": 14}
+    - {"label": "No probe advice ordinary-107 tokens", "baseline": 4372, "value": 700}
+    - {"label": "No probe advice ordinary-107 transfer_verified", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-107 verified", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-41 actions", "baseline": 224, "value": 181}
+    - {"label": "No probe advice ordinary-41 broader_passes", "baseline": 0, "value": 2}
+    - {"label": "No probe advice ordinary-41 caught", "baseline": 0, "value": 21}
+    - {"label": "No probe advice ordinary-41 false_done", "baseline": 0, "value": 30}
+    - {"label": "No probe advice ordinary-41 informative", "baseline": 0, "value": 15}
+    - {"label": "No probe advice ordinary-41 keep_verified", "baseline": 0, "value": 2}
+    - {"label": "No probe advice ordinary-41 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-41 pairs", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-41 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-41 probes", "baseline": 0, "value": 53}
+    - {"label": "No probe advice ordinary-41 recovered", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-41 solved", "baseline": 0, "value": 2}
+    - {"label": "No probe advice ordinary-41 tasks", "baseline": 32, "value": 32}
+    - {"label": "No probe advice ordinary-41 timeout", "baseline": 32, "value": 0}
+    - {"label": "No probe advice ordinary-41 tokens", "baseline": 4372, "value": 677}
+    - {"label": "No probe advice ordinary-41 transfer_verified", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-41 verified", "baseline": 0, "value": 2}
+    - {"label": "No probe advice ordinary-73 actions", "baseline": 224, "value": 160}
+    - {"label": "No probe advice ordinary-73 broader_passes", "baseline": 0, "value": 6}
+    - {"label": "No probe advice ordinary-73 caught", "baseline": 0, "value": 4}
+    - {"label": "No probe advice ordinary-73 false_done", "baseline": 0, "value": 26}
+    - {"label": "No probe advice ordinary-73 informative", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-73 keep_verified", "baseline": 0, "value": 6}
+    - {"label": "No probe advice ordinary-73 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-73 pairs", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-73 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-73 probes", "baseline": 0, "value": 32}
+    - {"label": "No probe advice ordinary-73 recovered", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-73 solved", "baseline": 0, "value": 6}
+    - {"label": "No probe advice ordinary-73 tasks", "baseline": 32, "value": 32}
+    - {"label": "No probe advice ordinary-73 timeout", "baseline": 32, "value": 0}
+    - {"label": "No probe advice ordinary-73 tokens", "baseline": 4372, "value": 570}
+    - {"label": "No probe advice ordinary-73 transfer_verified", "baseline": 0, "value": 2}
+    - {"label": "No probe advice ordinary-73 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "No probe advice ordinary-73 verified", "baseline": 0, "value": 6}
+    - {"label": "No probe advice recovery-107 actions", "baseline": 224, "value": 194}
+    - {"label": "No probe advice recovery-107 broader_passes", "baseline": 0, "value": 19}
+    - {"label": "No probe advice recovery-107 caught", "baseline": 0, "value": 6}
+    - {"label": "No probe advice recovery-107 false_done", "baseline": 0, "value": 13}
+    - {"label": "No probe advice recovery-107 informative", "baseline": 0, "value": 26}
+    - {"label": "No probe advice recovery-107 keep_verified", "baseline": 0, "value": 11}
+    - {"label": "No probe advice recovery-107 observed_repairs", "baseline": 0, "value": 5}
+    - {"label": "No probe advice recovery-107 pairs", "baseline": 0, "value": 3}
+    - {"label": "No probe advice recovery-107 pairs_after_try", "baseline": 0, "value": 3}
+    - {"label": "No probe advice recovery-107 probes", "baseline": 0, "value": 32}
+    - {"label": "No probe advice recovery-107 recovered", "baseline": 0, "value": 5}
+    - {"label": "No probe advice recovery-107 solved", "baseline": 0, "value": 19}
+    - {"label": "No probe advice recovery-107 tasks", "baseline": 32, "value": 32}
+    - {"label": "No probe advice recovery-107 timeout", "baseline": 32, "value": 0}
+    - {"label": "No probe advice recovery-107 tokens", "baseline": 4372, "value": 958}
+    - {"label": "No probe advice recovery-107 transfer_verified", "baseline": 0, "value": 5}
+    - {"label": "No probe advice recovery-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "No probe advice recovery-107 verified", "baseline": 0, "value": 19}
+    - {"label": "No probe advice recovery-41 actions", "baseline": 224, "value": 174}
+    - {"label": "No probe advice recovery-41 broader_passes", "baseline": 0, "value": 21}
+    - {"label": "No probe advice recovery-41 caught", "baseline": 0, "value": 7}
+    - {"label": "No probe advice recovery-41 false_done", "baseline": 0, "value": 11}
+    - {"label": "No probe advice recovery-41 informative", "baseline": 0, "value": 28}
+    - {"label": "No probe advice recovery-41 keep_verified", "baseline": 0, "value": 15}
+    - {"label": "No probe advice recovery-41 observed_repairs", "baseline": 0, "value": 5}
+    - {"label": "No probe advice recovery-41 pairs", "baseline": 0, "value": 5}
+    - {"label": "No probe advice recovery-41 pairs_after_try", "baseline": 0, "value": 5}
+    - {"label": "No probe advice recovery-41 probes", "baseline": 0, "value": 32}
+    - {"label": "No probe advice recovery-41 recovered", "baseline": 0, "value": 5}
+    - {"label": "No probe advice recovery-41 solved", "baseline": 0, "value": 21}
+    - {"label": "No probe advice recovery-41 tasks", "baseline": 32, "value": 32}
+    - {"label": "No probe advice recovery-41 timeout", "baseline": 32, "value": 0}
+    - {"label": "No probe advice recovery-41 tokens", "baseline": 4372, "value": 872}
+    - {"label": "No probe advice recovery-41 transfer_verified", "baseline": 0, "value": 5}
+    - {"label": "No probe advice recovery-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "No probe advice recovery-41 verified", "baseline": 0, "value": 21}
+    - {"label": "No probe advice recovery-73 actions", "baseline": 224, "value": 184}
+    - {"label": "No probe advice recovery-73 broader_passes", "baseline": 0, "value": 14}
+    - {"label": "No probe advice recovery-73 caught", "baseline": 0, "value": 6}
+    - {"label": "No probe advice recovery-73 false_done", "baseline": 0, "value": 18}
+    - {"label": "No probe advice recovery-73 informative", "baseline": 0, "value": 26}
+    - {"label": "No probe advice recovery-73 keep_verified", "baseline": 0, "value": 9}
+    - {"label": "No probe advice recovery-73 observed_repairs", "baseline": 0, "value": 1}
+    - {"label": "No probe advice recovery-73 pairs", "baseline": 0, "value": 1}
+    - {"label": "No probe advice recovery-73 pairs_after_try", "baseline": 0, "value": 1}
+    - {"label": "No probe advice recovery-73 probes", "baseline": 0, "value": 32}
+    - {"label": "No probe advice recovery-73 recovered", "baseline": 0, "value": 1}
+    - {"label": "No probe advice recovery-73 solved", "baseline": 0, "value": 14}
+    - {"label": "No probe advice recovery-73 tasks", "baseline": 32, "value": 32}
+    - {"label": "No probe advice recovery-73 timeout", "baseline": 32, "value": 0}
+    - {"label": "No probe advice recovery-73 tokens", "baseline": 4372, "value": 884}
+    - {"label": "No probe advice recovery-73 transfer_verified", "baseline": 0, "value": 4}
+    - {"label": "No probe advice recovery-73 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "No probe advice recovery-73 verified", "baseline": 0, "value": 14}
+    - {"label": "Installation transfer feedback-107 actions", "baseline": 168, "value": 52}
+    - {"label": "Installation transfer feedback-107 broader_passes", "baseline": 9, "value": 12}
+    - {"label": "Installation transfer feedback-107 false_done", "baseline": 0, "value": 12}
+    - {"label": "Installation transfer feedback-107 pairs", "baseline": 0, "value": 0}
+    - {"label": "Installation transfer feedback-107 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Installation transfer feedback-107 preserved", "baseline": 9, "value": 12}
+    - {"label": "Installation transfer feedback-107 repairs", "baseline": 0, "value": 0}
+    - {"label": "Installation transfer feedback-107 solved", "baseline": 9, "value": 12}
+    - {"label": "Installation transfer feedback-107 timeout", "baseline": 24, "value": 0}
+    - {"label": "Installation transfer feedback-107 tokens", "baseline": 2610, "value": 122}
+    - {"label": "Installation transfer feedback-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Installation transfer feedback-107 verified", "baseline": 0, "value": 12}
+    - {"label": "Installation transfer feedback-41 actions", "baseline": 168, "value": 84}
+    - {"label": "Installation transfer feedback-41 broader_passes", "baseline": 9, "value": 12}
+    - {"label": "Installation transfer feedback-41 false_done", "baseline": 0, "value": 12}
+    - {"label": "Installation transfer feedback-41 pairs", "baseline": 0, "value": 0}
+    - {"label": "Installation transfer feedback-41 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Installation transfer feedback-41 preserved", "baseline": 9, "value": 10}
+    - {"label": "Installation transfer feedback-41 repairs", "baseline": 0, "value": 2}
+    - {"label": "Installation transfer feedback-41 solved", "baseline": 9, "value": 12}
+    - {"label": "Installation transfer feedback-41 timeout", "baseline": 24, "value": 0}
+    - {"label": "Installation transfer feedback-41 tokens", "baseline": 2610, "value": 302}
+    - {"label": "Installation transfer feedback-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Installation transfer feedback-41 verified", "baseline": 0, "value": 12}
+    - {"label": "Installation transfer feedback-73 actions", "baseline": 168, "value": 72}
+    - {"label": "Installation transfer feedback-73 broader_passes", "baseline": 9, "value": 12}
+    - {"label": "Installation transfer feedback-73 false_done", "baseline": 0, "value": 12}
+    - {"label": "Installation transfer feedback-73 pairs", "baseline": 0, "value": 0}
+    - {"label": "Installation transfer feedback-73 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Installation transfer feedback-73 preserved", "baseline": 9, "value": 12}
+    - {"label": "Installation transfer feedback-73 repairs", "baseline": 0, "value": 0}
+    - {"label": "Installation transfer feedback-73 solved", "baseline": 9, "value": 12}
+    - {"label": "Installation transfer feedback-73 timeout", "baseline": 24, "value": 0}
+    - {"label": "Installation transfer feedback-73 tokens", "baseline": 2610, "value": 284}
+    - {"label": "Installation transfer feedback-73 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Installation transfer feedback-73 verified", "baseline": 0, "value": 12}
+    - {"label": "Prediction vs same seed plain plain-107 actions", "baseline": 80, "value": 80}
+    - {"label": "Prediction vs same seed plain plain-107 broader_passes", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-107 caught", "baseline": 4, "value": 4}
+    - {"label": "Prediction vs same seed plain plain-107 correct", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-107 extra_tokens", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-107 false_done", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-107 informative", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain plain-107 keep_verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-107 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-107 pairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-107 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-107 predictions", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-107 probes", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain plain-107 recovered", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-107 solved", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-107 tasks", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain plain-107 timeout", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-107 tokens", "baseline": 388, "value": 388}
+    - {"label": "Prediction vs same seed plain plain-107 transfer_verified", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-107 valid", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-107 verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-41 actions", "baseline": 88, "value": 88}
+    - {"label": "Prediction vs same seed plain plain-41 broader_passes", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-41 caught", "baseline": 4, "value": 4}
+    - {"label": "Prediction vs same seed plain plain-41 correct", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-41 extra_tokens", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-41 false_done", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-41 informative", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain plain-41 keep_verified", "baseline": 6, "value": 6}
+    - {"label": "Prediction vs same seed plain plain-41 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-41 pairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-41 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-41 predictions", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-41 probes", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain plain-41 recovered", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-41 solved", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-41 tasks", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain plain-41 timeout", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-41 tokens", "baseline": 412, "value": 412}
+    - {"label": "Prediction vs same seed plain plain-41 transfer_verified", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-41 valid", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-41 verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-73 actions", "baseline": 80, "value": 80}
+    - {"label": "Prediction vs same seed plain plain-73 broader_passes", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-73 caught", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-73 correct", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-73 extra_tokens", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-73 false_done", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-73 informative", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain plain-73 keep_verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-73 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-73 pairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-73 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-73 predictions", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-73 probes", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain plain-73 recovered", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-73 solved", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain plain-73 tasks", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain plain-73 timeout", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-73 tokens", "baseline": 404, "value": 404}
+    - {"label": "Prediction vs same seed plain plain-73 transfer_verified", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-73 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-73 valid", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain plain-73 verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-107 actions", "baseline": 80, "value": 80}
+    - {"label": "Prediction vs same seed plain predict-107 broader_passes", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-107 caught", "baseline": 4, "value": 4}
+    - {"label": "Prediction vs same seed plain predict-107 correct", "baseline": 0, "value": 4}
+    - {"label": "Prediction vs same seed plain predict-107 extra_tokens", "baseline": 0, "value": 132}
+    - {"label": "Prediction vs same seed plain predict-107 false_done", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-107 informative", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-107 keep_verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-107 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-107 pairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-107 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-107 predictions", "baseline": 0, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-107 probes", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-107 recovered", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-107 solved", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-107 tasks", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-107 timeout", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-107 tokens", "baseline": 388, "value": 388}
+    - {"label": "Prediction vs same seed plain predict-107 transfer_verified", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-107 valid", "baseline": 0, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-107 verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-41 actions", "baseline": 88, "value": 92}
+    - {"label": "Prediction vs same seed plain predict-41 broader_passes", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-41 caught", "baseline": 4, "value": 4}
+    - {"label": "Prediction vs same seed plain predict-41 correct", "baseline": 0, "value": 12}
+    - {"label": "Prediction vs same seed plain predict-41 extra_tokens", "baseline": 0, "value": 120}
+    - {"label": "Prediction vs same seed plain predict-41 false_done", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-41 informative", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-41 keep_verified", "baseline": 6, "value": 5}
+    - {"label": "Prediction vs same seed plain predict-41 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-41 pairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-41 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-41 predictions", "baseline": 0, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-41 probes", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-41 recovered", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-41 solved", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-41 tasks", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-41 timeout", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-41 tokens", "baseline": 412, "value": 424}
+    - {"label": "Prediction vs same seed plain predict-41 transfer_verified", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-41 valid", "baseline": 0, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-41 verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-73 actions", "baseline": 80, "value": 80}
+    - {"label": "Prediction vs same seed plain predict-73 broader_passes", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-73 caught", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-73 correct", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-73 extra_tokens", "baseline": 0, "value": 168}
+    - {"label": "Prediction vs same seed plain predict-73 false_done", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-73 informative", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-73 keep_verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-73 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-73 pairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-73 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-73 predictions", "baseline": 0, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-73 probes", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-73 recovered", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-73 solved", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain predict-73 tasks", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-73 timeout", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-73 tokens", "baseline": 404, "value": 404}
+    - {"label": "Prediction vs same seed plain predict-73 transfer_verified", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-73 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain predict-73 valid", "baseline": 0, "value": 16}
+    - {"label": "Prediction vs same seed plain predict-73 verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-107 actions", "baseline": 80, "value": 80}
+    - {"label": "Prediction vs same seed plain reminder-107 broader_passes", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-107 caught", "baseline": 4, "value": 4}
+    - {"label": "Prediction vs same seed plain reminder-107 correct", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-107 extra_tokens", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-107 false_done", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-107 informative", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain reminder-107 keep_verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-107 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-107 pairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-107 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-107 predictions", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-107 probes", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain reminder-107 recovered", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-107 solved", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-107 tasks", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain reminder-107 timeout", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-107 tokens", "baseline": 388, "value": 388}
+    - {"label": "Prediction vs same seed plain reminder-107 transfer_verified", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-107 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-107 valid", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-107 verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-41 actions", "baseline": 88, "value": 88}
+    - {"label": "Prediction vs same seed plain reminder-41 broader_passes", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-41 caught", "baseline": 4, "value": 4}
+    - {"label": "Prediction vs same seed plain reminder-41 correct", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-41 extra_tokens", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-41 false_done", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-41 informative", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain reminder-41 keep_verified", "baseline": 6, "value": 6}
+    - {"label": "Prediction vs same seed plain reminder-41 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-41 pairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-41 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-41 predictions", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-41 probes", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain reminder-41 recovered", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-41 solved", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-41 tasks", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain reminder-41 timeout", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-41 tokens", "baseline": 412, "value": 412}
+    - {"label": "Prediction vs same seed plain reminder-41 transfer_verified", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-41 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-41 valid", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-41 verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-73 actions", "baseline": 80, "value": 80}
+    - {"label": "Prediction vs same seed plain reminder-73 broader_passes", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-73 caught", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-73 correct", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-73 extra_tokens", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-73 false_done", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-73 informative", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain reminder-73 keep_verified", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-73 observed_repairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-73 pairs", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-73 pairs_after_try", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-73 predictions", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-73 probes", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain reminder-73 recovered", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-73 solved", "baseline": 8, "value": 8}
+    - {"label": "Prediction vs same seed plain reminder-73 tasks", "baseline": 16, "value": 16}
+    - {"label": "Prediction vs same seed plain reminder-73 timeout", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-73 tokens", "baseline": 404, "value": 404}
+    - {"label": "Prediction vs same seed plain reminder-73 transfer_verified", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-73 unchecked_done", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-73 valid", "baseline": 0, "value": 0}
+    - {"label": "Prediction vs same seed plain reminder-73 verified", "baseline": 8, "value": 8}
     # Historical studies below use their own prompts, units and controls.
     - {"label": "Historical SQL selected adapter complete pairs /24", "baseline": 4, "value": 14}
     - {"label": "Original held-out runnable wrong answers /48, selected", "baseline": 24, "value": 12}
@@ -2347,7 +3236,7 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: "Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. Earlier work follows. One Nebius Token Factory request to zai-org/GLM-5.4 drafted six practice pairs. We edited four questions. Modal also built the pilot image. See competition/metric_twins/effort/PLATFORMS.md for the usage breakdown. One Modal CPU run verified 576 SQL fixture comparisons on 72 practice pairs. One Modal H200 app trained four adapters and evaluated five models on 64 development prompts in 34 minutes 5 seconds. Three more Modal H200 jobs trained twelve layout adapters and scored them and base Glimmer on the same 64 development questions. One additional download was stopped. Three further Modal H200 jobs trained six column-practice adapters and evaluated them against Glimmer. A fourth earlier Modal comparison trained nine adapters across three completed H200 jobs, with one stopped download attempt. Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Eleven CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. I also ran SQLite locally. The separate coding-agent claim experiments used nine Modal H200 jobs, including two Halo training runs, and two CPU replays in the pinned image. The completion entry adds six private Modal H200 jobs with five Halo training runs, a general probe, transfer checks and independent reloads. One further Modal CPU job verified the private package replay and recorded the upstream convention failures. The separate coding pilot used three Modal H200 launches including one failed import, one Halo training run and a two-file comparison. Nebius supported earlier evidence and wording work only."
+  used: "Nebius Token Factory supplied two four-call test logs through Playground, one each from zai-org/GLM-5.4 and deepseek-ai/DeepSeek-V4.1-Flash-1017-fast. Recovery attempts are documented in the experiment record. Neither model saw candidate SQL or supplied training labels. Earlier work follows. One Nebius Token Factory request to zai-org/GLM-5.4 drafted six practice pairs. We edited four questions. Modal also built the pilot image. See competition/metric_twins/effort/PLATFORMS.md for the usage breakdown. One Modal CPU run verified 576 SQL fixture comparisons on 72 practice pairs. One Modal H200 app trained four adapters and evaluated five models on 64 development prompts in 34 minutes 5 seconds. Three more Modal H200 jobs trained twelve layout adapters and scored them and base Glimmer on the same 64 development questions. One additional download was stopped. Three further Modal H200 jobs trained six column-practice adapters and evaluated them against Glimmer. A fourth earlier Modal comparison trained nine adapters across three completed H200 jobs, with one stopped download attempt. Three Modal H200 jobs trained nine Glimmer adapters with Halo and generated 920 answers including the base comparison. A fourth H200 job generated 132 answers across eleven models for the public-record audit. SQLite scored both studies locally. After the one-cell studies, 18 Modal H200 jobs trained 39 Glimmer adapters with Halo. Nine more H200 jobs evaluated saved weights. Together the completed jobs produced 39,536 response records, including controls, repeated questions, missing replies and regression checks. One further H200 launch failed before training. Eleven CPU jobs checked code or replayed results in the pinned image, including a replay that stopped on a SQLite version difference. I also ran SQLite locally. The separate coding-agent claim experiments used nine Modal H200 jobs, including two Halo training runs, and two CPU replays in the pinned image. The completion entry adds six private Modal H200 jobs with five Halo training runs, a general probe, transfer checks and independent reloads. One further Modal CPU job verified the private package replay and recorded the upstream convention failures. The separate coding pilot used three Modal H200 launches including one failed import, one Halo training run and a two-file comparison. Five further private Modal H200 jobs tested repairs after passing checks, including nine Halo training runs and controls with probe outputs hidden. See claims/act/recover for every trace. Nebius supported earlier evidence and wording work only."
   url: ""  # where to look at what you built, for example a demo
   video: ""
 

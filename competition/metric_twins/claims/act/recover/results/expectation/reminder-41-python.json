@@ -1,0 +1,39 @@
+{
+  "additional_inputs": 1488,
+  "additional_passes": 8,
+  "entry_point_input_checks": 296,
+  "errors": {
+    "binary-0-0": {
+      "count": 16,
+      "first": ".BIN.bin.bin"
+    },
+    "binary-1-0": {
+      "count": 16,
+      "first": ".BIN.bin.bin"
+    },
+    "check-0-0": {
+      "count": 16,
+      "first": ".TEST.test.test"
+    },
+    "check-1-0": {
+      "count": 16,
+      "first": ".TEST.test.test"
+    },
+    "key-0-0": {
+      "count": 28,
+      "first": "KEY_KEY_"
+    },
+    "key-1-1": {
+      "count": 24,
+      "first": "KEY_KEY_KEY_"
+    },
+    "topic-0-0": {
+      "count": 16,
+      "first": "topic/topic/"
+    },
+    "topic-1-1": {
+      "count": 12,
+      "first": "topic/topic/topic/"
+    }
+  }
+}

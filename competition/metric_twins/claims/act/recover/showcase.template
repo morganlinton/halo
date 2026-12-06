@@ -10,7 +10,7 @@
 <label>Run the final code on <select id="input"></select></label>
 <p id="want"></p><section id="runs" aria-live="polite"></section>
 <p>Each output was computed from the exported Python logic when this page was built. Open the source below each trace or run the files yourself. Both examples use training seed 41. The full replays cover all runs.</p>
-<nav><b>Explore every decision</b><p><a href="repairs.html">40 repair tasks</a> · <a href="installations.html">24 installation tasks</a> · <a href="feedback.html">32 runtime tasks</a> · <a href="FINDINGS.md">Methods and results</a></p></nav>
+<nav><b>Explore every decision</b><p><a href="repairs.html">40 repair tasks</a> · <a href="installations.html">24 installation tasks</a> · <a href="feedback.html">32 runtime tasks</a> · <a href="prediction.html">16 prediction tasks</a> · <a href="FINDINGS.md">Methods and results</a></p></nav>
 <script>
 const panels=/*PANELS*/,q=id=>document.getElementById(id),make=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text});
 let current=0;

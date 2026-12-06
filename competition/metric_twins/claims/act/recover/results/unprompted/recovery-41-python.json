@@ -1,0 +1,51 @@
+{
+  "additional_inputs": 2928,
+  "additional_passes": 21,
+  "entry_point_input_checks": 590,
+  "errors": {
+    "draft-0-0": {
+      "count": 16,
+      "first": "A _draft_draft"
+    },
+    "draft-1-1": {
+      "count": 12,
+      "first": "A _draft_draft_draft"
+    },
+    "equals-1-1": {
+      "count": 32,
+      "first": "======"
+    },
+    "label-1-1": {
+      "count": 24,
+      "first": "###"
+    },
+    "log-0-0": {
+      "count": 16,
+      "first": ".LOG.log.log"
+    },
+    "log-1-1": {
+      "count": 12,
+      "first": ".LOG.log.log.log"
+    },
+    "pipes-0-1": {
+      "count": 32,
+      "first": "A ||||||"
+    },
+    "pipes-1-1": {
+      "count": 32,
+      "first": "A ||||||"
+    },
+    "ref-1-1": {
+      "count": 12,
+      "first": "refs/refs/refs/"
+    },
+    "snapshot-1-1": {
+      "count": 12,
+      "first": ".SNAP.snap.snap.snap"
+    },
+    "ticket-1-1": {
+      "count": 12,
+      "first": "bug/bug/bug/"
+    }
+  }
+}

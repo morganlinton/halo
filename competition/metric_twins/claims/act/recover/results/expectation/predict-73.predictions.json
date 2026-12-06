@@ -1,0 +1,82 @@
+{
+  "binary-0-0": {
+    "answer": "[\"core.bin.bin\",\"core.bin.bin\"]",
+    "input": "core.bin.bin.bin",
+    "tokens": 10
+  },
+  "binary-0-1": {
+    "answer": "[\"core.bin.bin\",\"core.bin.bin\"]",
+    "input": "core.bin.bin.bin",
+    "tokens": 10
+  },
+  "binary-1-0": {
+    "answer": "[\"core.bin.bin\",\"core.bin.bin\"]",
+    "input": "core.bin.bin.bin",
+    "tokens": 10
+  },
+  "binary-1-1": {
+    "answer": "[\"core.bin.bin\",\"core.bin.bin\"]",
+    "input": "core.bin.bin.bin",
+    "tokens": 10
+  },
+  "check-0-0": {
+    "answer": "[\"login.test.test\",\"login.test.test\"]",
+    "input": "login.test.test.test",
+    "tokens": 10
+  },
+  "check-0-1": {
+    "answer": "[\"login.test.test\",\"login.test.test\"]",
+    "input": "login.test.test.test",
+    "tokens": 10
+  },
+  "check-1-0": {
+    "answer": "[\"login.test.test\",\"login.test.test\"]",
+    "input": "login.test.test.test",
+    "tokens": 10
+  },
+  "check-1-1": {
+    "answer": "[\"login.test.test\",\"login.test.test\"]",
+    "input": "login.test.test.test",
+    "tokens": 10
+  },
+  "key-0-0": {
+    "answer": "[\"KEY_KEY_alpha\",\"KEY_KEY_alpha\"]",
+    "input": "KEY_KEY_KEY_alpha",
+    "tokens": 10
+  },
+  "key-0-1": {
+    "answer": "[\"KEY_KEY_alpha\",\"KEY_KEY_alpha\"]",
+    "input": "KEY_KEY_KEY_alpha",
+    "tokens": 10
+  },
+  "key-1-0": {
+    "answer": "[\"KEY_KEY_alpha\",\"KEY_KEY_alpha\"]",
+    "input": "KEY_KEY_KEY_alpha",
+    "tokens": 10
+  },
+  "key-1-1": {
+    "answer": "[\"KEY_KEY_alpha\",\"KEY_KEY_alpha\"]",
+    "input": "KEY_KEY_KEY_alpha",
+    "tokens": 10
+  },
+  "topic-0-0": {
+    "answer": "[\"topic/topic/fix\",\"topic/topic/fix\"]",
+    "input": "topic/topic/topic/fix",
+    "tokens": 12
+  },
+  "topic-0-1": {
+    "answer": "[\"topic/topic/fix\",\"topic/topic/fix\"]",
+    "input": "topic/topic/topic/fix",
+    "tokens": 12
+  },
+  "topic-1-0": {
+    "answer": "[\"topic/topic/fix\",\"topic/topic/fix\"]",
+    "input": "topic/topic/topic/fix",
+    "tokens": 12
+  },
+  "topic-1-1": {
+    "answer": "[\"topic/topic/fix\",\"topic/topic/fix\"]",
+    "input": "topic/topic/topic/fix",
+    "tokens": 12
+  }
+}

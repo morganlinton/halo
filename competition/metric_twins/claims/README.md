@@ -1,6 +1,8 @@
 # Did the coding agent verify its claim?
 
-The newest experiment asks [whether Glimmer can finish the coding task itself](act/FINDINGS.md). It uses a separate adapter.
+[After the tests pass](act/recover/FINDINGS.md) compares Glimmer repairs across three training seeds and traces what happens when the agent sees a wrong result.
+
+The first coding pilot asks [whether Glimmer can finish the coding task itself](act/FINDINGS.md). It uses a separate adapter.
 
 The current private candidate checks [the whole request](finish/README.md). The narrower claim experiments below preceded that choice.
 

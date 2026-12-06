@@ -70,3 +70,7 @@ One additional Modal CPU job checked the private candidate in the pinned Halo im
 ## Coding repairs
 
 Three further private Modal H200 launches supported the [coding pilot](../claims/act/FINDINGS.md). One compared original Glimmer with a new Halo adapter trained for 11 updates on 198 next actions. A transfer launcher failed before inference. Its replacement compared the same models with and without an automatic stop check on two-file tasks. The private volume retains the checkpoint. Local Python replay checked generated files and tested a retrospective diagnostic. This pilot used no Nebius-generated records.
+
+## After the tests pass
+
+Five private Modal jobs each used one H200. The first trained six Halo adapters and ran the primary comparison. The second tested hidden dependencies. The third trained three runtime adapters and compared them with the earlier models. The fourth removed the probe reminder and checked transfer. The fifth compared predictions and reminders. Each training run used 216 examples and 12 updates. All generation used Glimmer. The [results and commands](../claims/act/recover/README.md) include the controls and failures. No external teacher supplied solutions.

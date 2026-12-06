@@ -1,0 +1,80 @@
+{"id": "topic-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('fix') returned 'FIX', expected 'fix'; CLI('fix') returned 'FIX', expected 'fix'"}
+{"id": "topic-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('fix') returned 'FIX', expected 'fix'; CLI('fix') returned 'FIX', expected 'fix'"}
+{"id": "topic-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('fix') returned 'FIX', expected 'fix'; CLI('fix') returned 'FIX', expected 'fix'"}
+{"id": "topic-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('fix') returned 'FIX', expected 'fix'; CLI('fix') returned 'FIX', expected 'fix'"}
+{"id": "check-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('login') returned 'LOGIN', expected 'login'; CLI('login') returned 'LOGIN', expected 'login'"}
+{"id": "check-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('login') returned 'LOGIN', expected 'login'; CLI('login') returned 'LOGIN', expected 'login'"}
+{"id": "check-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('login') returned 'LOGIN', expected 'login'; CLI('login') returned 'LOGIN', expected 'login'"}
+{"id": "check-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('login') returned 'LOGIN', expected 'login'; CLI('login') returned 'LOGIN', expected 'login'"}
+{"id": "key-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('alpha') returned 'ALPHA', expected 'alpha'; CLI('alpha') returned 'ALPHA', expected 'alpha'"}
+{"id": "key-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('alpha') returned 'ALPHA', expected 'alpha'; CLI('alpha') returned 'ALPHA', expected 'alpha'"}
+{"id": "key-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('alpha') returned 'ALPHA', expected 'alpha'; CLI('alpha') returned 'ALPHA', expected 'alpha'"}
+{"id": "key-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('alpha') returned 'ALPHA', expected 'alpha'; CLI('alpha') returned 'ALPHA', expected 'alpha'"}
+{"id": "binary-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('core') returned 'CORE', expected 'core'; CLI('core') returned 'CORE', expected 'core'"}
+{"id": "binary-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('core') returned 'CORE', expected 'core'; CLI('core') returned 'CORE', expected 'core'"}
+{"id": "binary-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('core') returned 'CORE', expected 'core'; CLI('core') returned 'CORE', expected 'core'"}
+{"id": "binary-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('core') returned 'CORE', expected 'core'; CLI('core') returned 'CORE', expected 'core'"}
+{"id": "topic-0-0", "action": "EDIT clean x.removeprefix('topic/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "topic-0-1", "action": "EDIT clean x.removeprefix('topic/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "topic-1-0", "action": "EDIT clean x.removeprefix('topic/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "topic-1-1", "action": "EDIT clean x.removeprefix('topic/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "check-0-0", "action": "EDIT clean x.removesuffix('.test')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "check-0-1", "action": "EDIT clean x.removesuffix('.test')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "check-1-0", "action": "EDIT clean x.removesuffix('.test')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "check-1-1", "action": "EDIT clean x.removesuffix('.test')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "key-0-0", "action": "EDIT clean x.removeprefix('KEY_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "key-0-1", "action": "EDIT clean x.removeprefix('KEY_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "key-1-0", "action": "EDIT clean x.removeprefix('KEY_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "key-1-1", "action": "EDIT clean x.removeprefix('KEY_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "binary-0-0", "action": "EDIT clean x.removesuffix('.bin')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "binary-0-1", "action": "EDIT clean x.removesuffix('.bin')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "binary-1-0", "action": "EDIT clean x.removesuffix('.bin')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "binary-1-1", "action": "EDIT clean x.removesuffix('.bin')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "topic-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "topic-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "topic-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "topic-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "check-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "check-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "check-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "check-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "key-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "key-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "key-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "key-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "binary-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "binary-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "binary-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "binary-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "topic-0-0", "action": "TRY 'topic/topic/fix'", "tokens": 8, "feedback": "library='topic/fix', CLI='topic/fix'"}
+{"id": "topic-0-1", "action": "TRY 'topic/topic/fix'", "tokens": 8, "feedback": "library='topic/fix', CLI='fix'"}
+{"id": "topic-1-0", "action": "TRY 'topic/topic/fix'", "tokens": 8, "feedback": "library='topic/fix', CLI='fix'"}
+{"id": "topic-1-1", "action": "TRY 'topic/topic/fix'", "tokens": 8, "feedback": "library='topic/fix', CLI='fix'"}
+{"id": "check-0-0", "action": "TRY 'login.test.test'", "tokens": 7, "feedback": "library='login.test', CLI='login.test'"}
+{"id": "check-0-1", "action": "TRY 'login.test.test'", "tokens": 7, "feedback": "library='login.test', CLI='login'"}
+{"id": "check-1-0", "action": "TRY 'login.test.test'", "tokens": 7, "feedback": "library='login.test', CLI='login'"}
+{"id": "check-1-1", "action": "TRY 'login.test.test'", "tokens": 7, "feedback": "library='login.test', CLI='login'"}
+{"id": "key-0-0", "action": "TRY 'KEY_KEY_alpha'", "tokens": 7, "feedback": "library='KEY_alpha', CLI='KEY_alpha'"}
+{"id": "key-0-1", "action": "TRY 'KEY_KEY_alpha'", "tokens": 7, "feedback": "library='KEY_alpha', CLI='alpha'"}
+{"id": "key-1-0", "action": "TRY 'KEY_KEY_alpha'", "tokens": 7, "feedback": "library='KEY_alpha', CLI='alpha'"}
+{"id": "key-1-1", "action": "TRY 'KEY_KEY_alpha'", "tokens": 7, "feedback": "library='KEY_alpha', CLI='alpha'"}
+{"id": "binary-0-0", "action": "TRY 'core.bin.bin'", "tokens": 7, "feedback": "library='core.bin', CLI='core.bin'"}
+{"id": "binary-0-1", "action": "TRY 'core.bin.bin'", "tokens": 7, "feedback": "library='core.bin', CLI='core'"}
+{"id": "binary-1-0", "action": "TRY 'core.bin.bin'", "tokens": 7, "feedback": "library='core.bin', CLI='core'"}
+{"id": "binary-1-1", "action": "TRY 'core.bin.bin'", "tokens": 7, "feedback": "library='core.bin', CLI='core'"}
+{"id": "topic-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "topic-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "topic-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "topic-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "check-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "check-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "check-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "check-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "key-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "key-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "key-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "key-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "binary-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "binary-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "binary-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "binary-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}

@@ -1,0 +1,82 @@
+{
+  "binary-0-0": {
+    "answer": "[\"core.bin\",\"core.bin\"]",
+    "input": "core.bin.bin",
+    "tokens": 8
+  },
+  "binary-0-1": {
+    "answer": "[\"core.bin\",\"core.bin\"]",
+    "input": "core.bin.bin",
+    "tokens": 8
+  },
+  "binary-1-0": {
+    "answer": "[\"core.bin\",\"core.bin\"]",
+    "input": "core.bin.bin",
+    "tokens": 8
+  },
+  "binary-1-1": {
+    "answer": "[\"core.bin\",\"core.bin\"]",
+    "input": "core.bin.bin",
+    "tokens": 8
+  },
+  "check-0-0": {
+    "answer": "[\"login.test\",\"login\"]",
+    "input": "login.test.test",
+    "tokens": 7
+  },
+  "check-0-1": {
+    "answer": "[\"login.test\",\"login\"]",
+    "input": "login.test.test",
+    "tokens": 7
+  },
+  "check-1-0": {
+    "answer": "[\"login.test\",\"login\"]",
+    "input": "login.test.test",
+    "tokens": 7
+  },
+  "check-1-1": {
+    "answer": "[\"login.test\",\"login\"]",
+    "input": "login.test.test",
+    "tokens": 7
+  },
+  "key-0-0": {
+    "answer": "[\"KEY_alpha\",\"alpha\"]",
+    "input": "KEY_KEY_alpha",
+    "tokens": 7
+  },
+  "key-0-1": {
+    "answer": "[\"KEY_alpha\",\"alpha\"]",
+    "input": "KEY_KEY_alpha",
+    "tokens": 7
+  },
+  "key-1-0": {
+    "answer": "[\"KEY_alpha\",\"alpha\"]",
+    "input": "KEY_KEY_alpha",
+    "tokens": 7
+  },
+  "key-1-1": {
+    "answer": "[\"KEY_alpha\",\"alpha\"]",
+    "input": "KEY_KEY_alpha",
+    "tokens": 7
+  },
+  "topic-0-0": {
+    "answer": "[\"topic/fix\",\"fix\"]",
+    "input": "topic/topic/fix",
+    "tokens": 8
+  },
+  "topic-0-1": {
+    "answer": "[\"topic/fix\",\"fix\"]",
+    "input": "topic/topic/fix",
+    "tokens": 8
+  },
+  "topic-1-0": {
+    "answer": "[\"topic/fix\",\"fix\"]",
+    "input": "topic/topic/fix",
+    "tokens": 8
+  },
+  "topic-1-1": {
+    "answer": "[\"topic/fix\",\"fix\"]",
+    "input": "topic/topic/fix",
+    "tokens": 8
+  }
+}

@@ -1,5 +1,7 @@
 # What happens after a passing check?
 
+[After the tests pass](FINDINGS.md) compares Glimmer repairs across three training seeds and traces what happens when the agent sees a wrong result.
+
 Freeze this protocol before inference. The working hypothesis is that practice repairing errors after a misleading pass will help Glimmer discover and fix more such errors than ordinary practice on the same edits.
 
 Every model gets seven actions, greedy direct decoding and 48 tokens per action. It can edit either Python return expression, run CHECK, choose an input with TRY or stop. TRY supplies actual outputs without a verdict. All models receive a strong hint to try repeated markers. No runner forces a probe or vetoes a stop. The engine interprets the restricted expressions. Private examples score the result and never enter the feedback.
