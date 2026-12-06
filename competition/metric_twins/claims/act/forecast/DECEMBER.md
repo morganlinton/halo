@@ -558,3 +558,11 @@ Cells give verified / wrong / unresolved over identical attempts. Protecting the
 On the separate 128 scripted attempts, either vote already scored 100/0/28. Corroboration changed nothing. As a stress check without that initial vote filter, the same conflict rule moved 107/9/12 to 104/0/24, losing three verified finishes. Only first predictions are used from the incomplete writer trace. These cases were previously examined. A new blind set with actual residual errors would be needed before promoting the rule.
 
 Run `python -m competition.metric_twins.claims.act.forecast.scale.safeguards` to reproduce [all controls](scale/results/safeguards.json) without credentials. The current draft has 6,658 repair points. The frozen tag, adapter and primary results are unchanged. This pass spent $0.
+
+### Local publication rehearsal
+
+The private remote at `fe785493` passed 337 tests and 11 subtests. The documented preparation command regenerated the selected fit record exactly. After adding the safeguard analysis, a second clean clone at `50fab70d` passed 339 tests and 11 subtests. Full saved replay and all 14,416 manifest points matched. The frozen tag remains unchanged. No new training, inference or provider charges occurred.
+
+We pushed only to a temporary local Git destination for the mock public branch and cloned it back. A loopback server served the staged Space and artifacts. All 13 downloaded files matched the recorded hashes. The offline dataset loader opened 4,212 training rows, 48 validation pairs and 179 test pairs. The adapter config and digest matched the archive. The proposed Hub names were unused when checked. This verifies local packaging. Actual Hub uploads, clean anonymous downloads, live links and a new GPU refit remain unverified.
+
+The working history exceeds 96 MB. To stay below 100 MB, stage release links and final approval together. Before committing, count the union of unique changed historical blobs and new staged blobs relative to the manifest base. Check every file against the 10 MB limit. The private release checklist records the order and failure path.
