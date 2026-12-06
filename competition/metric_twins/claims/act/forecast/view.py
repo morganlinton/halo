@@ -36,6 +36,7 @@ def trace(e, r):
 
 def payload(root):
     data = {}
+    certificates = read(root / "certificates.json")
     for folder in (root, root / "follow"):
         for p in sorted(folder.glob("*.jsonl")):
             paired = p.stem.startswith("scope-")
@@ -45,7 +46,9 @@ def payload(root):
                 suite, k = key.split("/")
                 panel = data.setdefault(suite, {"tickets": {}, "runs": {}, "scores": {}})
                 panel["tickets"][k] = e.case.ticket.text
-                panel["runs"].setdefault(name, {})[k] = trace(e, report["records"][key])
+                item = trace(e, report["records"][key])
+                item["proof"] = certificates[p.stem]["exceptions"].get(key, {"status": "equivalent"})
+                panel["runs"].setdefault(name, {})[k] = item
                 panel["scores"][name] = report["totals"][suite]
     return data
 

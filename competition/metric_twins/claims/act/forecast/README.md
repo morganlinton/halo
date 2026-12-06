@@ -52,3 +52,13 @@ bash competition/metric_twins/claims/act/forecast/reproduce.sh /tmp/glimmer-pred
 ```
 
 Build the offline walkthrough with `python -m competition.metric_twins.claims.act.forecast.view /tmp/forecast.html`. It displays saved actions and separates the private grader's counterexample from the model's observations.
+
+## Searching for a smaller failing input
+
+The secondary audit compares each final function with a reference expression for its ticket. It covers identity, literal prefix and suffix removal, and nonempty literal replacement. It treats strings as unbounded and compares the exported Python functions. The interaction harness separately limits input and output sizes. Unsupported methods get an explicit status unless the other function already proves a difference.
+
+Each operation keeps only the pending part of a possible match. The checker passes emitted characters from the installed helper into the edited wrapper. At each candidate prefix it flushes both pipelines as if the string ended there. Unequal results give a counterexample. When the results agree, cancelling the shared emitted prefix leaves a remainder determined by the two flush strings. Revisiting that pair of states cannot reveal a new distinction. Breadth-first search therefore finds a shortest distinguishing string or exhausts the reachable pairs.
+
+The alphabet includes every literal character and two fresh representatives. Mapping all other characters to these representatives commutes with the supported operations. Any unequal outputs can retain a differing position under some such mapping. The checker replays witnesses in Python and compares the reference against the ticket oracle there. Equivalence is relative to the encoded reference. A mistaken specification can still be wrong.
+
+Run `python -m competition.metric_twins.claims.act.forecast.certify` to repeat the archived audit. This check uses the private reference after the run. It supplies no feedback to Glimmer and cannot improve its score.

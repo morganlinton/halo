@@ -32,7 +32,11 @@ function draw(){
  add(box,'pre',t.steps.map(([a,v],i)=>(i+1)+'  '+a+'\n   '+v).join('\n\n'));
  add(box,'h3','Grader view after the run');add(box,'pre',fmt(t.final));
  add(box,'pre','scan returns '+t.code.scan+'\nrender returns '+t.code.render);
- if(t.counter){add(box,'h3','A failing check');add(box,'pre',fmt(t.counter))}
+ if(t.proof.status==='different'){
+ add(box,'h3',t.proof.unsupported.length?'A failing input':'A shortest failing input');
+ add(box,'pre',fmt(t.proof));add(box,'p','Found after the run by comparing the final functions with the reference. Glimmer never saw this diagnostic.');
+ }else if(t.proof.status==='equivalent'){add(box,'p','Both final functions match the reference on every string in the supported language.')}
+ else{add(box,'p','This edit falls outside the exact checker.');if(t.counter)add(box,'pre',fmt(t.counter))}
  }}
 function reset(keep=false){
  const p=data[el('suite').value],runs=Object.keys(p.runs),items=runs.map(n=>[n,n]);

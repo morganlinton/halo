@@ -1,0 +1,57 @@
+from itertools import product
+
+import pytest
+
+from ..work import apply
+from .witness import Unsupported, shortest
+
+
+def run(chain, x):
+    for expr in chain:
+        x = apply(expr, x)
+    return x
+
+
+def test_literal_witnesses():
+    assert shortest(("x.replace('LOG/', '')",), "x.removeprefix('LOG/')") is not None
+    assert shortest(("x.removeprefix('ab')",) * 2, "x.removeprefix('ab')") == "abab"
+    assert shortest(("x.removesuffix('ab')",) * 2, "x.removesuffix('ab')") == "abab"
+    assert shortest(("x.replace('aa','a')",), "x") == "aa"
+    assert shortest(("x.replace('a','bb')", "x.replace('b','c')"), "x.replace('a','cc')") == "b"
+    assert shortest(("x.replace('a','b')", "x.replace('b','a')"), "x.replace('b','a')") is None
+    assert shortest(("x.removesuffix('')",), "x") is None
+    with pytest.raises(Unsupported):
+        shortest(("x.strip()",), "x")
+
+
+def test_exhaustive_small_strings():
+    ops = ["x", "x.removeprefix('ab')", "x.removesuffix('ba')", "x.replace('aa','b')", "x.replace('b','')"]
+    words = ["".join(v) for n in range(6) for v in product("abA", repeat=n)]
+    outputs = {chain: [run(chain, x) for x in words] for n in (1, 2) for chain in product(ops, repeat=n)}
+    for chain in product(ops, repeat=2):
+        for goal in ops:
+            w = shortest(chain, goal)
+            brute = next((x for x, a, b in zip(words, outputs[chain], outputs[(goal,)], strict=True) if a != b), None)
+            if w is not None:
+                assert run(chain, w) != apply(goal, w)
+            if brute is not None:
+                assert w is not None and len(w) == len(brute)
+            else:
+                assert w is None or len(w) > 5
+
+
+def test_exact_audit_catches_an_unseen_failure():
+    from .certify import inspect_case  # noqa: PLC0415
+    from .scope import sessions  # noqa: PLC0415
+
+    s = sessions()["simple/00-00"].case
+    s.code.update(scan="x.removeprefix('LOG/')", render="x.removeprefix('LOG/')")
+    assert inspect_case(s)["status"] == "equivalent"
+    # All finite checks pass this deliberately spurious extra edit on a working helper.
+    active = sessions()["simple/00-11"].case
+    active.code["scan"] = "x.removeprefix('rare_marker')"
+    assert active.solved()
+    result = inspect_case(active)
+    assert result["input"] == "rare_marker" and result["status"] == "different"
+    active.code["scan"] = "x.strip()"
+    assert inspect_case(active)["status"] == "unsupported"
