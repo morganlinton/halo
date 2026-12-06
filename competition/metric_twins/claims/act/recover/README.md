@@ -88,3 +88,7 @@ The [findings](FINDINGS.md) include a retrospective count of ignored counterexam
 After inspecting ignored counterexamples, freeze four additional prefix and suffix tasks with four variants each. Use all three runtime adapters. Compare the original prompt, a reminder to compare outputs after the first TRY, and the same reminder plus the model's own prediction. The prediction gets one additional greedy call of up to 48 tokens. It sees the public request and chosen input before the probe executes. Its raw answer is shown even when malformed. The model receives no correctness signal from the evaluator. Score exact two-string JSON predictions separately. Compare verified pairs, false claims and observed repairs. These 16 related tasks are an exploratory diagnostic.
 
 Run `python -m competition.metric_twins.claims.act.recover.expectation --generate /tmp/new-output /tmp/runtime` with an empty existing output directory. Omit the arguments to verify the archive.
+
+## Verification
+
+The [verification record](verification.json) identifies the tested revision. A clean private clone and the pinned Halo image passed 240 project tests and 11 subtests. The five rendered pages matched byte for byte. The upstream CPU conventions suite had the same 24 failures and 19 errors on the entry and its base. Those failures remain open.
