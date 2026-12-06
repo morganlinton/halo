@@ -8,9 +8,13 @@ Team lead: @morganlinton
 
 A wrong finish means the agent said “done” on a broken repair. We used Halo LoRA to train Glimmer to predict expected behavior before editing. Original Glimmer predicted it separately. A script checked the patch and could retry once.
 
-Across three writers on the same 179 pairs, we checked two extra adapters. Requiring at least one to agree withheld 122 wrong and 118 correct claims without changing any code. That left **3,324 verified, 2 wrong and 970 unresolved**. Wrong claims fell from 2.886% to 0.047% of all attempts. The paired reduction was 2.840 percentage points (95% bootstrap interval 2.025–3.678). Among accepted finishes, 0.060% were wrong.
+Across three writers on the same 179 pairs, review and retry produced 3,442 verified, 124 wrong and 730 unresolved attempts. We then checked two extra adapters. Requiring at least one to agree withheld 122 wrong and 118 correct claims. That left **3,324 verified, 2 wrong and 970 unresolved**. The vote only decides whether to report completion.
 
-**Both errors came from the same request and installation.** Writers 503 and 593 passed when voter 547 backed replacing `:` with `Q` instead of `Q` with `:`. [Intervals and family breakdown](metric_twins/claims/act/forecast/DECEMBER.md#uncertainty-and-shared-errors) keep repeated observations together. These exploratory estimates apply to the tested families.
+Wrong claims fell from 2.886% to 0.047% of all attempts. The paired reduction was 2.840 percentage points (95% bootstrap interval 2.025–3.678). Among accepted finishes, 0.060% were wrong. These [exploratory intervals](metric_twins/claims/act/forecast/DECEMBER.md#uncertainty-and-shared-errors) resample whole pairs within the tested families.
+
+**Both errors came from the same request and installation.** Voter 547 backed the reviewer’s reversed substitution. For input `Q-`, the request gives `:` and the reviewer predicts `Q`. Writer 503 was already wrong. Scripted retry replaced writer 593’s correct repair.
+
+**Training alone failed the safety criterion.** It produced 384 additional wrong finishes. The selected adapter solved 40/179 whole pairs. Full independent retraining remains unverified.
 
 ### Selected writer · 443 → 39 → 1 → 0 wrong finishes
 
@@ -28,9 +32,9 @@ Retrying fixed 357 wrong repairs but broke 3 correct ones. Unanimity withheld th
 
 All 39 wrong retries followed wrong predictions. Both helpers needed repair in 38. In 20 the reviewer predicted exactly the opposite request. [Replay an example](space/index.html). A [disagreement filter](metric_twins/claims/act/forecast/DECEMBER.md#combined-rules-and-the-decision-frontier) left 1,008 verified, 3 wrong and 421 unresolved.
 
-## The selected adapter solved 40/179 held-out pairs
+### What training achieved
 
-We chose seed 503 on development data. A whole pair requires verified finishes for both requests on all four installations. Original Glimmer timed out throughout. Guided original with scripted actions solved 134 pairs. All 443 wrong finishes from the selected writer began with a wrong prediction.
+We chose seed 503 on development data. It solved 40/179 held-out pairs. A whole pair requires verified finishes for both requests on all four installations. Original Glimmer timed out throughout. Guided original with scripted actions solved 134 pairs. All 443 wrong finishes from the selected writer began with a wrong prediction.
 
 **Prediction failed our safety criterion.** Across three seeds it solved 346 versus 271 of 537 pair attempts against ordinary training (+13.97 percentage points), with **384 more wrong finishes** (589 versus 205 across 4,296 installations per arm). Our primary experiment added explicit comparison labels and solved 144/537. For seed 547, review and retry increased wrong finishes from 27 to 42.
 
@@ -38,7 +42,7 @@ We chose seed 503 on development data. A whole pair requires verified finishes f
 
 **Full retraining remains unverified.** Three evaluations reproduced both saved action logs. A separate refit ran 20 of 234 steps. Loss first visibly differed at step three for an unknown reason.
 
-**Reproduce.** Replay saved votes on CPU. For the writer comparison, [mount weights in the pinned image](metric_twins/claims/act/forecast/scale/RERUN.md) and allow 42 minutes plus setup on one H200.
+**Reproduce.** Follow the [clean checkout, tests, replay and package checks](metric_twins/claims/act/forecast/scale/RERUN.md). The CPU commands read saved predictions. The writer comparison needs separate weights and one H200 for 42 minutes plus setup.
 
 ```sh
 python -m competition.metric_twins.claims.act.forecast.scale.risk

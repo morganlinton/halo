@@ -395,6 +395,42 @@ def check_brief(brief, ledger, extra):
         require(article, f"${spent} on {provider}")
 
 
+def check_packet(packet, brief, extra):
+    writers = read("scale/results/opposite-check.json")["final"]
+    pooled = frontier.pool(writers)
+    retry, either, both = (pooled[k] for k in ("retry", "either", "both"))
+    for label, counts in (("Review and retry", retry), ("Require either extra vote", either), ("Require both", both)):
+        require(packet, row(label, counts["verified"], counts["wrong"], counts["withheld_or_timeout"]))
+    accepted = either["verified"] + either["wrong"]
+    study = read("scale/results/risk.json")
+    rates = study["intervals"]["pooled"]
+    failures = study["failures"]
+    if len(failures) != either["wrong"] or len({f["key"] for f in failures}) != 1:
+        raise ValueError("Shared failure changed")
+    for doc in (packet, brief):
+        require(
+            doc,
+            f"{accepted:,} accepted finishes",
+            f"{rates['pairs']} pairs",
+            f"withheld {retry['wrong'] - either['wrong']} wrong and {retry['verified'] - either['verified']} correct",
+            f"{100 * rates['retry_all']:.3f}%",
+            f"{100 * rates['either_all']:.3f}%",
+            f"{100 * rates['reduction_all']:.3f} percentage points",
+            f"{100 * rates['reduction_all_low']:.3f}–{100 * rates['reduction_all_high']:.3f}",
+            "Writer 503 was already wrong. Scripted retry replaced writer 593’s correct repair.",
+            "384 additional wrong finishes",
+            "40/179",
+            "Full retraining remains unverified",
+        )
+    require(
+        packet,
+        f"{sum(either[k] for k in frontier.FIELDS):,} attempts",
+        f"{either['verified'] - both['verified']:,} correct finishes",
+        "December 13, 2026, 11:59 PM Pacific",
+    )
+    require(extra["safety_scope"], "Voter 547 supported the reversed substitution", "writer 593’s correct repair")
+
+
 def verify():
     manifest = yaml.safe_load((ENTRY / "submission.yaml").read_text())
     rows = manifest["result"]["points"]
@@ -406,7 +442,9 @@ def verify():
         raise ValueError("Unaccounted manifest points")
     ledger = (ROOT / "DECEMBER.md").read_text()
     require(ledger, f"{len(rows):,} checked points", f"{repair:,} repair points")
-    check_brief((ENTRY / "SUBMISSION.md").read_text(), ledger, manifest["extra"])
+    brief = (ENTRY / "SUBMISSION.md").read_text()
+    check_brief(brief, ledger, manifest["extra"])
+    check_packet((ENTRY / "MORGAN_REVIEW.md").read_text(), brief, manifest["extra"])
     sys.stdout.write(
         f"Checked {len(rows)} points ({earlier} earlier, {forecast} forecast, {repair} repair), brief figures and credit arithmetic.\n"
     )

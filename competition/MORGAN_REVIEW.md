@@ -1,24 +1,27 @@
 # Morgan’s release decision · Metric Twins
 
-**Keep candidate 1. Nothing submitted.** [Deadline](https://whitecircle.notion.site/p/How-to-submit-426c3dbe979081f7af37c3387c946dd8) · **December 13, 11:59 PM Pacific**. The [guide](https://whitecircle.notion.site/Halo-Competition-Participant-Guide-426c3dbe979081339184c8e3efef870d) supersedes the checkout date.
+**Keep candidate 1. Nothing submitted.** [Official cutoff](https://github.com/whitecircle/halo/tree/4a6c0a60) · **Sunday, December 13, 2026, 11:59 PM Pacific** (December 14, 07:59 UTC).
 
 **Read first** · [Judge brief](SUBMISSION.md) · [Article and interactive replay](space/index.html) · [X draft](X_DRAFT.md) · [Results and costs](metric_twins/claims/act/forecast/DECEMBER.md)
 
-**Lead with 2 wrong claims in 3,326 accepted finishes.** Both repeated the same reversed substitution. Across 4,296 replay attempts, either vote withheld 122 wrong and 118 correct claims, leaving 970 unresolved. The [paired reduction](metric_twins/claims/act/forecast/DECEMBER.md#uncertainty-and-shared-errors) was 2.840 percentage points (95% interval 2.025–3.678). Below is the selected writer alone.
+### What to claim
 
-| Selected writer 503 | Verified | Wrong | Unresolved |
+**Two wrong claims among 3,326 accepted finishes.** Across three writers on the same 179 pairs, either vote withheld 122 wrong and 118 correct claims. The wrong share of all 4,296 attempts fell from 2.886% to 0.047%. The [paired reduction](metric_twins/claims/act/forecast/DECEMBER.md#uncertainty-and-shared-errors) was 2.840 percentage points (95% interval 2.025–3.678).
+
+| Saved replay | Verified | Wrong | Unresolved |
 | --- | ---: | ---: | ---: |
-| Trained Glimmer alone | 686 | 443 | 303 |
-| Independent review and scripted retry | 1008 | 39 | 385 |
-| Also require either extra vote | 1004 | 1 | 427 |
-| Require both extra votes | 865 | 0 | 567 |
+| Review and retry | 3442 | 124 | 730 |
+| Require either extra vote | 3324 | 2 | 970 |
+| Require both | 1829 | 0 | 2467 |
 
-### Decisions before travel
+Both errors repeated one reversed substitution. Writer 503 was already wrong. Scripted retry replaced writer 593’s correct repair. These exploratory results cannot guarantee safety on new tasks.
 
-- [ ] **Timing.** Review December 6. Nothing publishes automatically. If waiting, reserve December 12 for every step below. That leaves one day for fixes. Allow at least 30 minutes for App collection.
-- [ ] **Claim.** Lead with review and retry. Keep [combined rules](metric_twins/claims/act/forecast/DECEMBER.md#combined-rules-and-the-decision-frontier) exploratory. Across three writers, reverse kept 3,442 verified and left 65 wrong. Adding disagreement left 3,422 and 47. Either vote gave 3,324 and 2 with or without reverse. Unanimity cost another 1,495 correct finishes for two fewer errors. Prefer either when false finishes are costly.
-- [ ] **Risk.** Accept and disclose the limits. Prediction training failed safety with 384 extra wrong finishes. Development choice 503 solved 40/179 held-out pairs. Three evaluations matched. [Independent retraining](metric_twins/claims/act/forecast/scale/RERUN.md) remains unverified after unexplained drift at step 3 of a 20/234-step check. Top-five entries face retraining.
-- [ ] **Release.** Approve team, attribution, teacher rights, licenses, article, X copy and redacted sessions. Explain omissions that may exclude agent-use awards.
+### Decisions
+
+- [ ] **Claim.** Recommend either vote. Unanimity withheld another 1,495 correct finishes to remove two errors.
+- [ ] **Risk.** Accept and disclose the failed training safety criterion (384 additional wrong finishes) and development choice 503 at 40/179 held-out pairs. [Full retraining remains unverified](metric_twins/claims/act/forecast/scale/RERUN.md). Three evaluations matched. Loss diverged at step 3 of a 20/234-step refit.
+- [ ] **Rights.** Confirm team, attribution, licenses, teacher use, redacted sessions, article and X copy. Explain omissions that may exclude agent-use awards.
+- [ ] **Timing.** Review today and authorize release when ready. If you do nothing, everything stays private. Reserve December 12 for all steps below. That leaves December 13 for fixes. Allow more than one 30-minute App collection cycle before cutoff.
 
 ### Proposed Hub destinations
 
@@ -38,4 +41,4 @@ Names remain unreserved. All three artifact cards declare Apache 2.0. The model 
 3. Fill links and branch. Push reviewed code including the updated brief to public `work` with final review off. Keep the private copy and tag private.
 4. Publish the Space. Test cards, links, demo and rerun signed out. Post the approved Space link on X.
 5. Complete [the manifest](submission.yaml), including post, writeup, partner links and session disclosure. Remove draft wording. Recheck schema, secrets and size.
-6. Read section 7 together. Only with separate approval enable final review. Push identical final commits to both copies. Verify hashes and public access.
+6. Read section 7 together. Only with separate approval set `final_review: true`. Push identical final commits to both copies. Verify hashes and public access.

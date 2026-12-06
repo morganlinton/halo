@@ -6,6 +6,7 @@ Use a full Git clone of the entry branch and run from its root. The duplicate-sc
 
 ```sh
 python -m competition.metric_twins.claims.act.forecast.scale.thresholds --selected
+python -m competition.metric_twins.claims.act.forecast.scale.risk
 python -m competition.metric_twins.claims.act.forecast.private_audit
 git cat-file -e 7229a27f^{commit}
 python -m pytest --import-mode=importlib -q competition/metric_twins
@@ -107,3 +108,15 @@ python -m competition.metric_twins.claims.act.forecast.scale.package /tmp/hub-dr
 ```
 
 The selected, training and evaluation folders map to the three [proposed Hub destinations](../../../../../MORGAN_REVIEW.md). Each contains a draft card and the Apache 2.0 text from the [pinned base license](https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/1297fd7dfeac4598948a5d15886968435c81c2b7/LICENSE). Confirm the Space link and release rights before use. The evaluation card maps dev.json to validation and final.json to test. Training uses only plan/vanilla.jsonl. No published revision exists for these three artifacts yet.
+
+### Check the private package snapshot
+
+From the checkout root, after the build above, compare the 13 files with the recorded SHA-256 digests. On macOS substitute `shasum -a 256 -c` for `sha256sum -c`.
+
+```sh
+checks="$PWD/competition/metric_twins/claims/act/forecast/scale/HUB_SHA256SUMS"
+(cd /tmp/hub-draft && sha256sum -c "$checks")
+git status --short
+```
+
+These digests describe the private draft. Record new digests if publication changes a card. The adapter file is a separate input. CPU replay uses archived predictions, including the extra voters whose weights are outside this package. Rebuilding the folders cannot verify a new training run.
