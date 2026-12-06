@@ -47,13 +47,18 @@ def payload(root, installed, runtime=False):
     cases = factory()
     data = {}
     names = INSTALLED if installed else PRIMARY + BLIND
+    extra = root / "unprompted"
     if runtime:
         root = root / "feedback"
         names = sorted(p.stem for p in root.glob("*.jsonl"))
     elif installed:
         root = root / "installed"
-    for name in names:
-        path = root / (name + ".jsonl")
+        extra = extra / "transfer"
+    paths = {n: root / (n + ".jsonl") for n in names}
+    if runtime or installed:
+        for path in sorted(extra.glob("*.jsonl")):
+            paths[path.stem + ("-nohint" if runtime else "")] = path
+    for name, path in paths.items():
         if not path.exists():
             continue
         states = (
