@@ -75,3 +75,12 @@ python -m "$m.challenge_score" --root "$out/reversed" --record
 python -m "$m.replay" "$out/first.html"
 python -m "$m.reversals" "$out/reversed.html"
 ```
+
+### Follow-up without a worked example
+
+After seeing the reversal scores, repeat all seven checkpoints with only the expected output sentence removed. Keep the same requests, installations, observations, decoding and scoring. Compare both directions verified with exactly the needed tools edited. Report all seeds and timeouts. This is an exploratory repeat on known tickets. No weight or prompt tuning follows from it here.
+
+```sh
+python -m "$m.challenge_run" "$out/inferred" "$out" --fresh --infer
+python -m "$m.challenge_score" --root "$out/inferred" --record
+```

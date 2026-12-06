@@ -10,7 +10,7 @@ from .run import digest
 from .world import ROOT
 
 
-def run(out, study, fresh=False):
+def run(out, study, fresh=False, infer=False):
     from peft import PeftModel  # noqa: PLC0415
 
     out.mkdir(parents=True, exist_ok=True)
@@ -29,7 +29,10 @@ def run(out, study, fresh=False):
         path = out / (name + ".jsonl")
         if path.exists():
             raise FileExistsError(path)
-        rollout(path, decoder(tok, model, None), states=sessions())
+        states = sessions()
+        for state in states.values():
+            state.omit_expected = infer
+        rollout(path, decoder(tok, model, None), states=states)
         path.with_suffix(".complete").write_text(digest(path) + "\n")
         print(name, "complete", flush=True)  # noqa: T201
 
@@ -39,5 +42,6 @@ if __name__ == "__main__":
     parser.add_argument("out", type=Path)
     parser.add_argument("study", type=Path)
     parser.add_argument("--fresh", action="store_true", help="Verify against the new training run's own digests")
+    parser.add_argument("--infer", action="store_true")
     args = parser.parse_args()
-    run(args.out, args.study, args.fresh)
+    run(args.out, args.study, args.fresh, args.infer)

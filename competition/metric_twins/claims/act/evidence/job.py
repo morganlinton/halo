@@ -28,7 +28,7 @@ app = modal.App("halo-evidence-to-edit")
     serialized=True,
     include_source=False,
 )
-def run(tag: str, study: str = ""):
+def run(tag: str, study: str = "", infer: bool = False):
     if not tag.isalnum():
         raise ValueError("Invalid run name")
     root = Path("/tmp/source")
@@ -43,7 +43,17 @@ def run(tag: str, study: str = ""):
         if not study.isalnum():
             raise ValueError("Invalid study name")
         subprocess.run(
-            ["python3", "-u", "-m", module + "challenge_run", out, Path("/results") / study], cwd=root, check=True
+            [
+                "python3",
+                "-u",
+                "-m",
+                module + "challenge_run",
+                out,
+                Path("/results") / study,
+                *(["--infer"] if infer else []),
+            ],
+            cwd=root,
+            check=True,
         )
         volume.commit()
         return

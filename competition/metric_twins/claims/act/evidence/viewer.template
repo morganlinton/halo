@@ -23,6 +23,7 @@ function draw(){
  el('helpers').textContent='Hidden from the agent · '+['scan','render'].map((n,i)=>n+(c.installed[i]?' already transforms':' passes through')).join(' · ');
  for(const [menu,id] of [['left','a'],['right','b']]){
   const name=el(menu).value,box=el(id),list=node('ol','');box.replaceChildren(list);
+   if(name.endsWith('-infer'))box.prepend(node('p','This run saw the written request and input. The expected output shown above was withheld.'));
   for(const [action,obs] of p.runs[name][k]){
    const li=node('li','');li.append(node('code',action),node('span',name.endsWith('-blind')&&action.endsWith('PROBE')?'Output withheld':obs));list.append(li)
   }
@@ -35,6 +36,7 @@ function reset(){
  fill('ticket',Object.entries(p.cases).filter(([k])=>k.endsWith('-00')).map(([k,c])=>[k.slice(0,2),k.slice(0,2)+' · '+c.kind+' · '+c.input]));
  fill('version',['00','01','10','11'].map((v,i)=>[v,'Installation '+(i+1)]));
  for(const id of ['left','right'])fill(id,names.map(n=>[n,n]));
+ if(split==='quiz')el('ticket').value='01';
  el('left').value=split==='quiz'?'direct-41':'direct';el('right').value=split==='quiz'?'compare-41':'compare';draw()
 }
 for(const [name,t] of Object.entries(data.scores)){let tr=node('tr','');tr.append(node('th',name));for(const f of ['verified','complete','false_done','timeout','transfer'])tr.append(node('td',t[f]));el('scores').append(tr)}
