@@ -5,7 +5,8 @@ import sys
 from collections import Counter, defaultdict
 
 from .finish_audit import opposite
-from .retry_review import agrees, decide, replay
+from .fresh import sessions
+from .retry_review import agrees, decide, replay, scripted
 from .review import plans
 from .world import ROOT, SEEDS, expression
 
@@ -19,9 +20,13 @@ def gates(prediction, reverse, forward_votes, reverse_votes):
         "retry": True,
         "either": forward >= 1,
         "forward_consensus_against_veto": not reject_forward,
+        "forward_plus_one_reverse": not (reject_forward and collisions >= 1),
+        "forward_plus_both_reverse": not (reject_forward and collisions == 2),
+        "forward_or_one_reverse": not reject_forward and collisions == 0,
         "combined_veto": not reject_forward and collisions < 2,
         "both": forward == 2,
         "guided_collision_veto": not same,
+        "one_reverse_veto": collisions == 0,
         "both_reverse_veto": collisions < 2,
         "any_reverse_veto": not same and not collisions,
         "either_guided_veto": forward >= 1 and not same,
@@ -72,9 +77,49 @@ def study(split, seed):
     return totals
 
 
+def transfer():
+    """Separate first-turn stress test. Never substitute the timed-out writer for scripted actions."""
+    root = ROOT / "fresh_results"
+    guided, second, third = [plans(root / f"{name}.jsonl.gz") for name in ("guided", "second", "third")]
+    states = sessions()
+    keys = {key for key in states if key.endswith("/00")}
+    if any(set(v) != keys for v in (guided, second, third)):
+        raise ValueError("Incomplete transfer predictions")
+    totals = defaultdict(Counter)
+    pairs = defaultdict(Counter)
+    for key, original in states.items():
+        first = key.rsplit("/", 1)[0] + "/00"
+        other = opposite(first)
+        keep = gates(guided[first], guided[other], [second[first], third[first]], [second[other], third[other]])
+        outcome = scripted(original, guided[first])
+        for name, accept in keep.items():
+            row = totals["scripted" if name == "retry" else name]
+            valid = bool(accept and outcome and outcome["verified"])
+            wrong = bool(accept and outcome and outcome["false_done"])
+            row["verified"] += int(valid)
+            row["wrong"] += int(wrong)
+            row["withheld_or_timeout"] += int(not valid and not wrong)
+            pairs["scripted" if name == "retry" else name][first.split("/")[0]] += int(valid)
+    for name, row in totals.items():
+        row["whole_pair"] = sum(n == 8 for n in pairs[name].values())
+    archive = json.loads((root / "control.json").read_text())
+    for name, original in (("scripted", "guided"), ("both", "agreement")):
+        expected = dict(archive[original])
+        expected["withheld_or_timeout"] = expected.pop("withheld")
+        if expected.pop("attempts") != len(states) or totals[name] != expected:
+            raise ValueError("Transfer controls differ from archive")
+    return totals
+
+
 def summarize():
     return {split: {str(seed): study(split, seed) for seed in SEEDS} for split in ("dev", "final")}
 
 
 if __name__ == "__main__":
-    sys.stdout.write(json.dumps(summarize(), indent=2, sort_keys=True) + "\n")
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--transfer", action="store_true")
+    sys.stdout.write(
+        json.dumps(transfer() if parser.parse_args().transfer else summarize(), indent=2, sort_keys=True) + "\n"
+    )

@@ -22,6 +22,8 @@ Retrying fixed 357 wrong repairs but broke 3 correct ones. Extra votes filter cl
 
 **Why agreement can fail.** All 39 wrong retries followed wrong reviewer predictions. Both helpers needed repair in 38. In 20 the reviewer predicted exactly the opposite request. In the [replayed example](space/index.html), two reviewers agreed to reverse a substitution.
 
+**Does disagreement travel?** When both extra reviewers agreed against the proposed behavior, withholding left 1,008 verified, 3 wrong and 421 unresolved for seed 503. It cost 12 and 8 verified finishes for the other writers. Checking the opposite request preserved every verified finish across writers, but neither detector caught any of nine errors on separate scripted tasks. [All seeds and transfer checks](metric_twins/claims/act/forecast/DECEMBER.md#decision-across-writers) are exploratory.
+
 ## The selected adapter solved 40/179 held-out pairs
 
 We chose seed 503 on development data. A whole pair requires verified finishes for both requests on all four installations. Original Glimmer timed out throughout. Guided original with scripted actions solved 134 pairs. All 443 wrong finishes from the selected writer began with a wrong prediction.

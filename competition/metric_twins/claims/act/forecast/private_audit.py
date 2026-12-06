@@ -108,7 +108,43 @@ def check_policy_tables(ledger, original, external, errors):
         require(ledger, row(label, *cells))
 
 
+def check_detectors(brief, ledger, extra):
+    writers = read("scale/results/opposite-check.json")["final"]
+    transfer = read("scale/results/veto-transfer.json")
+    versions = read("sources/results/veto.json")["normal"]
+
+    def counts(r, last="withheld_or_timeout"):
+        return f"{r['verified']}/{r['wrong']}/{r[last]}"
+
+    for policy, label in (
+        ("retry", "No filter"),
+        ("forward_consensus_against_veto", "Both agree against the proposed behavior"),
+        ("one_reverse_veto", "Withhold on one or more reverse matches"),
+        ("both_reverse_veto", "Withhold on two reverse matches"),
+        ("forward_or_one_reverse", "Withhold on disagreement or one reverse match"),
+        ("either", "Require either forward vote"),
+        ("both", "Require both forward votes"),
+    ):
+        values = [counts(writers[str(seed)][policy]) for seed in (503, 547, 593)]
+        require(ledger, row(label, *values))
+        if policy in ("forward_consensus_against_veto", "one_reverse_veto"):
+            require(extra["detector_scope"], ", ".join(values))
+    for policy in ("scripted", "forward_consensus_against_veto", "one_reverse_veto", "either", "both"):
+        require(ledger, counts(transfer[policy]))
+    for seed, votes in versions.items():
+        before, after = votes["writer"], votes["disagreement"]
+        if before["unchecked"] != after["unchecked"]:
+            raise ValueError("Version table needs separate unchecked counts")
+        require(ledger, row(seed, counts(before, "unresolved"), counts(after, "unresolved"), before["unchecked"]))
+    selected = writers["503"]["forward_consensus_against_veto"]
+    require(
+        brief,
+        f"{selected['verified']:,} verified, {selected['wrong']} wrong and {selected['withheld_or_timeout']} unresolved",
+    )
+
+
 def check_brief(brief, ledger, extra):
+    check_detectors(brief, ledger, extra)
     runs = read("scale/results/final.json")["runs"]
     totals = [0] * 4
     attempts = pairs = primary = 0

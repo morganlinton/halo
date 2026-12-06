@@ -1,6 +1,7 @@
 import json
 
-from .opposite_check import gates, summarize
+from ..sources import veto
+from .opposite_check import gates, summarize, transfer
 from .world import ROOT
 
 
@@ -28,3 +29,26 @@ def test_archived_opposite_controls():
                 )
                 assert row["verified"] <= rows["retry"]["verified"]
                 assert row["wrong"] <= rows["retry"]["wrong"]
+
+
+def test_thresholds_and_missing_reverse_vote():
+    other = "x.removeprefix('a')"
+    result = gates("x", None, [other, other], ["x", None])
+    assert not result["one_reverse_veto"]
+    assert result["both_reverse_veto"]
+    assert not result["forward_plus_one_reverse"]
+    assert result["forward_plus_both_reverse"]
+
+
+def test_saved_transfer_controls():
+    rows = transfer()
+    assert rows == json.loads((ROOT / "results/veto-transfer.json").read_text())
+    assert all(r["verified"] + r["wrong"] + r["withheld_or_timeout"] == 128 for r in rows.values())
+    versions = veto.summarize()
+    assert versions == json.loads((veto.ROOT / "veto.json").read_text())
+    for condition, writers in versions.items():
+        for policies in writers.values():
+            for row in policies.values():
+                assert sum(row[k] for k in ("verified", "wrong", "unchecked", "unresolved")) == (
+                    4 if "backport" in condition else 1576
+                )

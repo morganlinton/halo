@@ -7846,6 +7846,641 @@ result:
     - {"label": "Retrospective assertion check transfer strict original vs trained first verdict", "baseline": 40, "value": 43}
     - {"label": "Retrospective assertion check transfer strict original vs trained first verdict_pairs", "baseline": 16, "value": 19}
     # December repair studies. Rebuild with forecast.measurements.
+    - {"label": "Repair study veto dev 503 any_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 any_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 any_reverse_veto vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 any_reverse_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 any_reverse_veto vs retry withheld_or_timeout", "baseline": 6, "value": 6}
+    - {"label": "Repair study veto dev 503 any_reverse_veto vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 503 both vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 both vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 503 both vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 both vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 both vs retry withheld_or_timeout", "baseline": 6, "value": 8}
+    - {"label": "Repair study veto dev 503 both vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 503 both_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 both_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 both_reverse_veto vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 both_reverse_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 both_reverse_veto vs retry withheld_or_timeout", "baseline": 6, "value": 6}
+    - {"label": "Repair study veto dev 503 both_reverse_veto vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 503 combined_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 combined_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 503 combined_veto vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 combined_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 combined_veto vs retry withheld_or_timeout", "baseline": 6, "value": 8}
+    - {"label": "Repair study veto dev 503 combined_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 503 either vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 either vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 503 either vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 either vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 either vs retry withheld_or_timeout", "baseline": 6, "value": 8}
+    - {"label": "Repair study veto dev 503 either vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 503 either_any_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 either_any_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 503 either_any_veto vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 either_any_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 either_any_veto vs retry withheld_or_timeout", "baseline": 6, "value": 8}
+    - {"label": "Repair study veto dev 503 either_any_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 503 either_both_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 either_both_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 503 either_both_reverse_veto vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 either_both_reverse_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 either_both_reverse_veto vs retry withheld_or_timeout", "baseline": 6, "value": 8}
+    - {"label": "Repair study veto dev 503 either_both_reverse_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 503 either_guided_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 either_guided_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 503 either_guided_veto vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 either_guided_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 either_guided_veto vs retry withheld_or_timeout", "baseline": 6, "value": 8}
+    - {"label": "Repair study veto dev 503 either_guided_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 503 forward_consensus_against_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 forward_consensus_against_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 503 forward_consensus_against_veto vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 forward_consensus_against_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 forward_consensus_against_veto vs retry withheld_or_timeout", "baseline": 6, "value": 8}
+    - {"label": "Repair study veto dev 503 forward_consensus_against_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 503 forward_or_one_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 forward_or_one_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 503 forward_or_one_reverse vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 forward_or_one_reverse vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 forward_or_one_reverse vs retry withheld_or_timeout", "baseline": 6, "value": 8}
+    - {"label": "Repair study veto dev 503 forward_or_one_reverse vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 503 forward_plus_both_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 forward_plus_both_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 forward_plus_both_reverse vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 forward_plus_both_reverse vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 forward_plus_both_reverse vs retry withheld_or_timeout", "baseline": 6, "value": 6}
+    - {"label": "Repair study veto dev 503 forward_plus_both_reverse vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 503 forward_plus_one_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 forward_plus_one_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 forward_plus_one_reverse vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 forward_plus_one_reverse vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 forward_plus_one_reverse vs retry withheld_or_timeout", "baseline": 6, "value": 6}
+    - {"label": "Repair study veto dev 503 forward_plus_one_reverse vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 503 guided_collision_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 guided_collision_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 guided_collision_veto vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 guided_collision_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 guided_collision_veto vs retry withheld_or_timeout", "baseline": 6, "value": 6}
+    - {"label": "Repair study veto dev 503 guided_collision_veto vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 503 one_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 one_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 503 one_reverse_veto vs retry verified", "baseline": 376, "value": 376}
+    - {"label": "Repair study veto dev 503 one_reverse_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto dev 503 one_reverse_veto vs retry withheld_or_timeout", "baseline": 6, "value": 6}
+    - {"label": "Repair study veto dev 503 one_reverse_veto vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 547 any_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 any_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 any_reverse_veto vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 any_reverse_veto vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 any_reverse_veto vs retry withheld_or_timeout", "baseline": 10, "value": 10}
+    - {"label": "Repair study veto dev 547 any_reverse_veto vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 547 both vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 both vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 547 both vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 both vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 both vs retry withheld_or_timeout", "baseline": 10, "value": 12}
+    - {"label": "Repair study veto dev 547 both vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 547 both_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 both_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 both_reverse_veto vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 both_reverse_veto vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 both_reverse_veto vs retry withheld_or_timeout", "baseline": 10, "value": 10}
+    - {"label": "Repair study veto dev 547 both_reverse_veto vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 547 combined_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 combined_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 547 combined_veto vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 combined_veto vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 combined_veto vs retry withheld_or_timeout", "baseline": 10, "value": 12}
+    - {"label": "Repair study veto dev 547 combined_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 547 either vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 either vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 547 either vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 either vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 either vs retry withheld_or_timeout", "baseline": 10, "value": 12}
+    - {"label": "Repair study veto dev 547 either vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 547 either_any_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 either_any_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 547 either_any_veto vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 either_any_veto vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 either_any_veto vs retry withheld_or_timeout", "baseline": 10, "value": 12}
+    - {"label": "Repair study veto dev 547 either_any_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 547 either_both_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 either_both_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 547 either_both_reverse_veto vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 either_both_reverse_veto vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 either_both_reverse_veto vs retry withheld_or_timeout", "baseline": 10, "value": 12}
+    - {"label": "Repair study veto dev 547 either_both_reverse_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 547 either_guided_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 either_guided_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 547 either_guided_veto vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 either_guided_veto vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 either_guided_veto vs retry withheld_or_timeout", "baseline": 10, "value": 12}
+    - {"label": "Repair study veto dev 547 either_guided_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 547 forward_consensus_against_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 forward_consensus_against_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 547 forward_consensus_against_veto vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 forward_consensus_against_veto vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 forward_consensus_against_veto vs retry withheld_or_timeout", "baseline": 10, "value": 12}
+    - {"label": "Repair study veto dev 547 forward_consensus_against_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 547 forward_or_one_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 forward_or_one_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 547 forward_or_one_reverse vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 forward_or_one_reverse vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 forward_or_one_reverse vs retry withheld_or_timeout", "baseline": 10, "value": 12}
+    - {"label": "Repair study veto dev 547 forward_or_one_reverse vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 547 forward_plus_both_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 forward_plus_both_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 forward_plus_both_reverse vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 forward_plus_both_reverse vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 forward_plus_both_reverse vs retry withheld_or_timeout", "baseline": 10, "value": 10}
+    - {"label": "Repair study veto dev 547 forward_plus_both_reverse vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 547 forward_plus_one_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 forward_plus_one_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 forward_plus_one_reverse vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 forward_plus_one_reverse vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 forward_plus_one_reverse vs retry withheld_or_timeout", "baseline": 10, "value": 10}
+    - {"label": "Repair study veto dev 547 forward_plus_one_reverse vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 547 guided_collision_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 guided_collision_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 guided_collision_veto vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 guided_collision_veto vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 guided_collision_veto vs retry withheld_or_timeout", "baseline": 10, "value": 10}
+    - {"label": "Repair study veto dev 547 guided_collision_veto vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 547 one_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 one_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 547 one_reverse_veto vs retry verified", "baseline": 372, "value": 372}
+    - {"label": "Repair study veto dev 547 one_reverse_veto vs retry whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study veto dev 547 one_reverse_veto vs retry withheld_or_timeout", "baseline": 10, "value": 10}
+    - {"label": "Repair study veto dev 547 one_reverse_veto vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 593 any_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 any_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 any_reverse_veto vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 any_reverse_veto vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 any_reverse_veto vs retry withheld_or_timeout", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto dev 593 any_reverse_veto vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 593 both vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 both vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 593 both vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 both vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 both vs retry withheld_or_timeout", "baseline": 9, "value": 11}
+    - {"label": "Repair study veto dev 593 both vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 593 both_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 both_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 both_reverse_veto vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 both_reverse_veto vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 both_reverse_veto vs retry withheld_or_timeout", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto dev 593 both_reverse_veto vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 593 combined_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 combined_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 593 combined_veto vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 combined_veto vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 combined_veto vs retry withheld_or_timeout", "baseline": 9, "value": 11}
+    - {"label": "Repair study veto dev 593 combined_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 593 either vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 either vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 593 either vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 either vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 either vs retry withheld_or_timeout", "baseline": 9, "value": 11}
+    - {"label": "Repair study veto dev 593 either vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 593 either_any_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 either_any_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 593 either_any_veto vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 either_any_veto vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 either_any_veto vs retry withheld_or_timeout", "baseline": 9, "value": 11}
+    - {"label": "Repair study veto dev 593 either_any_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 593 either_both_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 either_both_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 593 either_both_reverse_veto vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 either_both_reverse_veto vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 either_both_reverse_veto vs retry withheld_or_timeout", "baseline": 9, "value": 11}
+    - {"label": "Repair study veto dev 593 either_both_reverse_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 593 either_guided_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 either_guided_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 593 either_guided_veto vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 either_guided_veto vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 either_guided_veto vs retry withheld_or_timeout", "baseline": 9, "value": 11}
+    - {"label": "Repair study veto dev 593 either_guided_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 593 forward_consensus_against_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 forward_consensus_against_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 593 forward_consensus_against_veto vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 forward_consensus_against_veto vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 forward_consensus_against_veto vs retry withheld_or_timeout", "baseline": 9, "value": 11}
+    - {"label": "Repair study veto dev 593 forward_consensus_against_veto vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 593 forward_or_one_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 forward_or_one_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto dev 593 forward_or_one_reverse vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 forward_or_one_reverse vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 forward_or_one_reverse vs retry withheld_or_timeout", "baseline": 9, "value": 11}
+    - {"label": "Repair study veto dev 593 forward_or_one_reverse vs retry wrong", "baseline": 2, "value": 0}
+    - {"label": "Repair study veto dev 593 forward_plus_both_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 forward_plus_both_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 forward_plus_both_reverse vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 forward_plus_both_reverse vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 forward_plus_both_reverse vs retry withheld_or_timeout", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto dev 593 forward_plus_both_reverse vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 593 forward_plus_one_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 forward_plus_one_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 forward_plus_one_reverse vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 forward_plus_one_reverse vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 forward_plus_one_reverse vs retry withheld_or_timeout", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto dev 593 forward_plus_one_reverse vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 593 guided_collision_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 guided_collision_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 guided_collision_veto vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 guided_collision_veto vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 guided_collision_veto vs retry withheld_or_timeout", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto dev 593 guided_collision_veto vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto dev 593 one_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 one_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto dev 593 one_reverse_veto vs retry verified", "baseline": 373, "value": 373}
+    - {"label": "Repair study veto dev 593 one_reverse_veto vs retry whole_pair", "baseline": 45, "value": 45}
+    - {"label": "Repair study veto dev 593 one_reverse_veto vs retry withheld_or_timeout", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto dev 593 one_reverse_veto vs retry wrong", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto final 503 any_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 any_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 26}
+    - {"label": "Repair study veto final 503 any_reverse_veto vs retry verified", "baseline": 1008, "value": 935}
+    - {"label": "Repair study veto final 503 any_reverse_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 any_reverse_veto vs retry withheld_or_timeout", "baseline": 385, "value": 484}
+    - {"label": "Repair study veto final 503 any_reverse_veto vs retry wrong", "baseline": 39, "value": 13}
+    - {"label": "Repair study veto final 503 both vs retry opposite_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 both vs retry requests_with_errors_caught", "baseline": 0, "value": 38}
+    - {"label": "Repair study veto final 503 both vs retry verified", "baseline": 1008, "value": 865}
+    - {"label": "Repair study veto final 503 both vs retry whole_pair", "baseline": 47, "value": 38}
+    - {"label": "Repair study veto final 503 both vs retry withheld_or_timeout", "baseline": 385, "value": 567}
+    - {"label": "Repair study veto final 503 both vs retry wrong", "baseline": 39, "value": 0}
+    - {"label": "Repair study veto final 503 both_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 15}
+    - {"label": "Repair study veto final 503 both_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 15}
+    - {"label": "Repair study veto final 503 both_reverse_veto vs retry verified", "baseline": 1008, "value": 1008}
+    - {"label": "Repair study veto final 503 both_reverse_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 both_reverse_veto vs retry withheld_or_timeout", "baseline": 385, "value": 400}
+    - {"label": "Repair study veto final 503 both_reverse_veto vs retry wrong", "baseline": 39, "value": 24}
+    - {"label": "Repair study veto final 503 combined_veto vs retry opposite_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 combined_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 36}
+    - {"label": "Repair study veto final 503 combined_veto vs retry verified", "baseline": 1008, "value": 1008}
+    - {"label": "Repair study veto final 503 combined_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 combined_veto vs retry withheld_or_timeout", "baseline": 385, "value": 421}
+    - {"label": "Repair study veto final 503 combined_veto vs retry wrong", "baseline": 39, "value": 3}
+    - {"label": "Repair study veto final 503 either vs retry opposite_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 either vs retry requests_with_errors_caught", "baseline": 0, "value": 37}
+    - {"label": "Repair study veto final 503 either vs retry verified", "baseline": 1008, "value": 1004}
+    - {"label": "Repair study veto final 503 either vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 either vs retry withheld_or_timeout", "baseline": 385, "value": 427}
+    - {"label": "Repair study veto final 503 either vs retry wrong", "baseline": 39, "value": 1}
+    - {"label": "Repair study veto final 503 either_any_veto vs retry opposite_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 either_any_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 37}
+    - {"label": "Repair study veto final 503 either_any_veto vs retry verified", "baseline": 1008, "value": 931}
+    - {"label": "Repair study veto final 503 either_any_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 either_any_veto vs retry withheld_or_timeout", "baseline": 385, "value": 500}
+    - {"label": "Repair study veto final 503 either_any_veto vs retry wrong", "baseline": 39, "value": 1}
+    - {"label": "Repair study veto final 503 either_both_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 either_both_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 37}
+    - {"label": "Repair study veto final 503 either_both_reverse_veto vs retry verified", "baseline": 1008, "value": 1004}
+    - {"label": "Repair study veto final 503 either_both_reverse_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 either_both_reverse_veto vs retry withheld_or_timeout", "baseline": 385, "value": 427}
+    - {"label": "Repair study veto final 503 either_both_reverse_veto vs retry wrong", "baseline": 39, "value": 1}
+    - {"label": "Repair study veto final 503 either_guided_veto vs retry opposite_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 either_guided_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 37}
+    - {"label": "Repair study veto final 503 either_guided_veto vs retry verified", "baseline": 1008, "value": 931}
+    - {"label": "Repair study veto final 503 either_guided_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 either_guided_veto vs retry withheld_or_timeout", "baseline": 385, "value": 500}
+    - {"label": "Repair study veto final 503 either_guided_veto vs retry wrong", "baseline": 39, "value": 1}
+    - {"label": "Repair study veto final 503 forward_consensus_against_veto vs retry opposite_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 forward_consensus_against_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 36}
+    - {"label": "Repair study veto final 503 forward_consensus_against_veto vs retry verified", "baseline": 1008, "value": 1008}
+    - {"label": "Repair study veto final 503 forward_consensus_against_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 forward_consensus_against_veto vs retry withheld_or_timeout", "baseline": 385, "value": 421}
+    - {"label": "Repair study veto final 503 forward_consensus_against_veto vs retry wrong", "baseline": 39, "value": 3}
+    - {"label": "Repair study veto final 503 forward_or_one_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 forward_or_one_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 36}
+    - {"label": "Repair study veto final 503 forward_or_one_reverse vs retry verified", "baseline": 1008, "value": 1008}
+    - {"label": "Repair study veto final 503 forward_or_one_reverse vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 forward_or_one_reverse vs retry withheld_or_timeout", "baseline": 385, "value": 421}
+    - {"label": "Repair study veto final 503 forward_or_one_reverse vs retry wrong", "baseline": 39, "value": 3}
+    - {"label": "Repair study veto final 503 forward_plus_both_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 15}
+    - {"label": "Repair study veto final 503 forward_plus_both_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 15}
+    - {"label": "Repair study veto final 503 forward_plus_both_reverse vs retry verified", "baseline": 1008, "value": 1008}
+    - {"label": "Repair study veto final 503 forward_plus_both_reverse vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 forward_plus_both_reverse vs retry withheld_or_timeout", "baseline": 385, "value": 400}
+    - {"label": "Repair study veto final 503 forward_plus_both_reverse vs retry wrong", "baseline": 39, "value": 24}
+    - {"label": "Repair study veto final 503 forward_plus_one_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 forward_plus_one_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 forward_plus_one_reverse vs retry verified", "baseline": 1008, "value": 1008}
+    - {"label": "Repair study veto final 503 forward_plus_one_reverse vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 forward_plus_one_reverse vs retry withheld_or_timeout", "baseline": 385, "value": 405}
+    - {"label": "Repair study veto final 503 forward_plus_one_reverse vs retry wrong", "baseline": 39, "value": 19}
+    - {"label": "Repair study veto final 503 guided_collision_veto vs retry opposite_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 guided_collision_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 26}
+    - {"label": "Repair study veto final 503 guided_collision_veto vs retry verified", "baseline": 1008, "value": 935}
+    - {"label": "Repair study veto final 503 guided_collision_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 guided_collision_veto vs retry withheld_or_timeout", "baseline": 385, "value": 484}
+    - {"label": "Repair study veto final 503 guided_collision_veto vs retry wrong", "baseline": 39, "value": 13}
+    - {"label": "Repair study veto final 503 one_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 one_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto final 503 one_reverse_veto vs retry verified", "baseline": 1008, "value": 1008}
+    - {"label": "Repair study veto final 503 one_reverse_veto vs retry whole_pair", "baseline": 47, "value": 47}
+    - {"label": "Repair study veto final 503 one_reverse_veto vs retry withheld_or_timeout", "baseline": 385, "value": 405}
+    - {"label": "Repair study veto final 503 one_reverse_veto vs retry wrong", "baseline": 39, "value": 19}
+    - {"label": "Repair study veto final 547 any_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 547 any_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 27}
+    - {"label": "Repair study veto final 547 any_reverse_veto vs retry verified", "baseline": 1234, "value": 1142}
+    - {"label": "Repair study veto final 547 any_reverse_veto vs retry whole_pair", "baseline": 131, "value": 131}
+    - {"label": "Repair study veto final 547 any_reverse_veto vs retry withheld_or_timeout", "baseline": 156, "value": 275}
+    - {"label": "Repair study veto final 547 any_reverse_veto vs retry wrong", "baseline": 42, "value": 15}
+    - {"label": "Repair study veto final 547 both vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 547 both vs retry requests_with_errors_caught", "baseline": 0, "value": 40}
+    - {"label": "Repair study veto final 547 both vs retry verified", "baseline": 1234, "value": 457}
+    - {"label": "Repair study veto final 547 both vs retry whole_pair", "baseline": 131, "value": 30}
+    - {"label": "Repair study veto final 547 both vs retry withheld_or_timeout", "baseline": 156, "value": 975}
+    - {"label": "Repair study veto final 547 both vs retry wrong", "baseline": 42, "value": 0}
+    - {"label": "Repair study veto final 547 both_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 4}
+    - {"label": "Repair study veto final 547 both_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 4}
+    - {"label": "Repair study veto final 547 both_reverse_veto vs retry verified", "baseline": 1234, "value": 1234}
+    - {"label": "Repair study veto final 547 both_reverse_veto vs retry whole_pair", "baseline": 131, "value": 131}
+    - {"label": "Repair study veto final 547 both_reverse_veto vs retry withheld_or_timeout", "baseline": 156, "value": 160}
+    - {"label": "Repair study veto final 547 both_reverse_veto vs retry wrong", "baseline": 42, "value": 38}
+    - {"label": "Repair study veto final 547 combined_veto vs retry opposite_errors_caught", "baseline": 0, "value": 5}
+    - {"label": "Repair study veto final 547 combined_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 6}
+    - {"label": "Repair study veto final 547 combined_veto vs retry verified", "baseline": 1234, "value": 1222}
+    - {"label": "Repair study veto final 547 combined_veto vs retry whole_pair", "baseline": 131, "value": 128}
+    - {"label": "Repair study veto final 547 combined_veto vs retry withheld_or_timeout", "baseline": 156, "value": 174}
+    - {"label": "Repair study veto final 547 combined_veto vs retry wrong", "baseline": 42, "value": 36}
+    - {"label": "Repair study veto final 547 either vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 547 either vs retry requests_with_errors_caught", "baseline": 0, "value": 40}
+    - {"label": "Repair study veto final 547 either vs retry verified", "baseline": 1234, "value": 1133}
+    - {"label": "Repair study veto final 547 either vs retry whole_pair", "baseline": 131, "value": 115}
+    - {"label": "Repair study veto final 547 either vs retry withheld_or_timeout", "baseline": 156, "value": 299}
+    - {"label": "Repair study veto final 547 either vs retry wrong", "baseline": 42, "value": 0}
+    - {"label": "Repair study veto final 547 either_any_veto vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 547 either_any_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 40}
+    - {"label": "Repair study veto final 547 either_any_veto vs retry verified", "baseline": 1234, "value": 1053}
+    - {"label": "Repair study veto final 547 either_any_veto vs retry whole_pair", "baseline": 131, "value": 115}
+    - {"label": "Repair study veto final 547 either_any_veto vs retry withheld_or_timeout", "baseline": 156, "value": 379}
+    - {"label": "Repair study veto final 547 either_any_veto vs retry wrong", "baseline": 42, "value": 0}
+    - {"label": "Repair study veto final 547 either_both_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 547 either_both_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 40}
+    - {"label": "Repair study veto final 547 either_both_reverse_veto vs retry verified", "baseline": 1234, "value": 1133}
+    - {"label": "Repair study veto final 547 either_both_reverse_veto vs retry whole_pair", "baseline": 131, "value": 115}
+    - {"label": "Repair study veto final 547 either_both_reverse_veto vs retry withheld_or_timeout", "baseline": 156, "value": 299}
+    - {"label": "Repair study veto final 547 either_both_reverse_veto vs retry wrong", "baseline": 42, "value": 0}
+    - {"label": "Repair study veto final 547 either_guided_veto vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 547 either_guided_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 40}
+    - {"label": "Repair study veto final 547 either_guided_veto vs retry verified", "baseline": 1234, "value": 1053}
+    - {"label": "Repair study veto final 547 either_guided_veto vs retry whole_pair", "baseline": 131, "value": 115}
+    - {"label": "Repair study veto final 547 either_guided_veto vs retry withheld_or_timeout", "baseline": 156, "value": 379}
+    - {"label": "Repair study veto final 547 either_guided_veto vs retry wrong", "baseline": 42, "value": 0}
+    - {"label": "Repair study veto final 547 forward_consensus_against_veto vs retry opposite_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto final 547 forward_consensus_against_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 3}
+    - {"label": "Repair study veto final 547 forward_consensus_against_veto vs retry verified", "baseline": 1234, "value": 1222}
+    - {"label": "Repair study veto final 547 forward_consensus_against_veto vs retry whole_pair", "baseline": 131, "value": 128}
+    - {"label": "Repair study veto final 547 forward_consensus_against_veto vs retry withheld_or_timeout", "baseline": 156, "value": 171}
+    - {"label": "Repair study veto final 547 forward_consensus_against_veto vs retry wrong", "baseline": 42, "value": 39}
+    - {"label": "Repair study veto final 547 forward_or_one_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 18}
+    - {"label": "Repair study veto final 547 forward_or_one_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 19}
+    - {"label": "Repair study veto final 547 forward_or_one_reverse vs retry verified", "baseline": 1234, "value": 1222}
+    - {"label": "Repair study veto final 547 forward_or_one_reverse vs retry whole_pair", "baseline": 131, "value": 128}
+    - {"label": "Repair study veto final 547 forward_or_one_reverse vs retry withheld_or_timeout", "baseline": 156, "value": 187}
+    - {"label": "Repair study veto final 547 forward_or_one_reverse vs retry wrong", "baseline": 42, "value": 23}
+    - {"label": "Repair study veto final 547 forward_plus_both_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 1}
+    - {"label": "Repair study veto final 547 forward_plus_both_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 1}
+    - {"label": "Repair study veto final 547 forward_plus_both_reverse vs retry verified", "baseline": 1234, "value": 1234}
+    - {"label": "Repair study veto final 547 forward_plus_both_reverse vs retry whole_pair", "baseline": 131, "value": 131}
+    - {"label": "Repair study veto final 547 forward_plus_both_reverse vs retry withheld_or_timeout", "baseline": 156, "value": 157}
+    - {"label": "Repair study veto final 547 forward_plus_both_reverse vs retry wrong", "baseline": 42, "value": 41}
+    - {"label": "Repair study veto final 547 forward_plus_one_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto final 547 forward_plus_one_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto final 547 forward_plus_one_reverse vs retry verified", "baseline": 1234, "value": 1234}
+    - {"label": "Repair study veto final 547 forward_plus_one_reverse vs retry whole_pair", "baseline": 131, "value": 131}
+    - {"label": "Repair study veto final 547 forward_plus_one_reverse vs retry withheld_or_timeout", "baseline": 156, "value": 158}
+    - {"label": "Repair study veto final 547 forward_plus_one_reverse vs retry wrong", "baseline": 42, "value": 40}
+    - {"label": "Repair study veto final 547 guided_collision_veto vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 547 guided_collision_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 27}
+    - {"label": "Repair study veto final 547 guided_collision_veto vs retry verified", "baseline": 1234, "value": 1142}
+    - {"label": "Repair study veto final 547 guided_collision_veto vs retry whole_pair", "baseline": 131, "value": 131}
+    - {"label": "Repair study veto final 547 guided_collision_veto vs retry withheld_or_timeout", "baseline": 156, "value": 275}
+    - {"label": "Repair study veto final 547 guided_collision_veto vs retry wrong", "baseline": 42, "value": 15}
+    - {"label": "Repair study veto final 547 one_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 18}
+    - {"label": "Repair study veto final 547 one_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 18}
+    - {"label": "Repair study veto final 547 one_reverse_veto vs retry verified", "baseline": 1234, "value": 1234}
+    - {"label": "Repair study veto final 547 one_reverse_veto vs retry whole_pair", "baseline": 131, "value": 131}
+    - {"label": "Repair study veto final 547 one_reverse_veto vs retry withheld_or_timeout", "baseline": 156, "value": 174}
+    - {"label": "Repair study veto final 547 one_reverse_veto vs retry wrong", "baseline": 42, "value": 24}
+    - {"label": "Repair study veto final 593 any_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 593 any_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 27}
+    - {"label": "Repair study veto final 593 any_reverse_veto vs retry verified", "baseline": 1200, "value": 1111}
+    - {"label": "Repair study veto final 593 any_reverse_veto vs retry whole_pair", "baseline": 115, "value": 115}
+    - {"label": "Repair study veto final 593 any_reverse_veto vs retry withheld_or_timeout", "baseline": 189, "value": 305}
+    - {"label": "Repair study veto final 593 any_reverse_veto vs retry wrong", "baseline": 43, "value": 16}
+    - {"label": "Repair study veto final 593 both vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 593 both vs retry requests_with_errors_caught", "baseline": 0, "value": 41}
+    - {"label": "Repair study veto final 593 both vs retry verified", "baseline": 1200, "value": 507}
+    - {"label": "Repair study veto final 593 both vs retry whole_pair", "baseline": 115, "value": 33}
+    - {"label": "Repair study veto final 593 both vs retry withheld_or_timeout", "baseline": 189, "value": 925}
+    - {"label": "Repair study veto final 593 both vs retry wrong", "baseline": 43, "value": 0}
+    - {"label": "Repair study veto final 593 both_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 7}
+    - {"label": "Repair study veto final 593 both_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 7}
+    - {"label": "Repair study veto final 593 both_reverse_veto vs retry verified", "baseline": 1200, "value": 1200}
+    - {"label": "Repair study veto final 593 both_reverse_veto vs retry whole_pair", "baseline": 115, "value": 115}
+    - {"label": "Repair study veto final 593 both_reverse_veto vs retry withheld_or_timeout", "baseline": 189, "value": 196}
+    - {"label": "Repair study veto final 593 both_reverse_veto vs retry wrong", "baseline": 43, "value": 36}
+    - {"label": "Repair study veto final 593 combined_veto vs retry opposite_errors_caught", "baseline": 0, "value": 8}
+    - {"label": "Repair study veto final 593 combined_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 9}
+    - {"label": "Repair study veto final 593 combined_veto vs retry verified", "baseline": 1200, "value": 1192}
+    - {"label": "Repair study veto final 593 combined_veto vs retry whole_pair", "baseline": 115, "value": 114}
+    - {"label": "Repair study veto final 593 combined_veto vs retry withheld_or_timeout", "baseline": 189, "value": 206}
+    - {"label": "Repair study veto final 593 combined_veto vs retry wrong", "baseline": 43, "value": 34}
+    - {"label": "Repair study veto final 593 either vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 593 either vs retry requests_with_errors_caught", "baseline": 0, "value": 40}
+    - {"label": "Repair study veto final 593 either vs retry verified", "baseline": 1200, "value": 1187}
+    - {"label": "Repair study veto final 593 either vs retry whole_pair", "baseline": 115, "value": 114}
+    - {"label": "Repair study veto final 593 either vs retry withheld_or_timeout", "baseline": 189, "value": 244}
+    - {"label": "Repair study veto final 593 either vs retry wrong", "baseline": 43, "value": 1}
+    - {"label": "Repair study veto final 593 either_any_veto vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 593 either_any_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 40}
+    - {"label": "Repair study veto final 593 either_any_veto vs retry verified", "baseline": 1200, "value": 1098}
+    - {"label": "Repair study veto final 593 either_any_veto vs retry whole_pair", "baseline": 115, "value": 114}
+    - {"label": "Repair study veto final 593 either_any_veto vs retry withheld_or_timeout", "baseline": 189, "value": 333}
+    - {"label": "Repair study veto final 593 either_any_veto vs retry wrong", "baseline": 43, "value": 1}
+    - {"label": "Repair study veto final 593 either_both_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 593 either_both_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 40}
+    - {"label": "Repair study veto final 593 either_both_reverse_veto vs retry verified", "baseline": 1200, "value": 1187}
+    - {"label": "Repair study veto final 593 either_both_reverse_veto vs retry whole_pair", "baseline": 115, "value": 114}
+    - {"label": "Repair study veto final 593 either_both_reverse_veto vs retry withheld_or_timeout", "baseline": 189, "value": 244}
+    - {"label": "Repair study veto final 593 either_both_reverse_veto vs retry wrong", "baseline": 43, "value": 1}
+    - {"label": "Repair study veto final 593 either_guided_veto vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 593 either_guided_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 40}
+    - {"label": "Repair study veto final 593 either_guided_veto vs retry verified", "baseline": 1200, "value": 1098}
+    - {"label": "Repair study veto final 593 either_guided_veto vs retry whole_pair", "baseline": 115, "value": 114}
+    - {"label": "Repair study veto final 593 either_guided_veto vs retry withheld_or_timeout", "baseline": 189, "value": 333}
+    - {"label": "Repair study veto final 593 either_guided_veto vs retry wrong", "baseline": 43, "value": 1}
+    - {"label": "Repair study veto final 593 forward_consensus_against_veto vs retry opposite_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto final 593 forward_consensus_against_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 3}
+    - {"label": "Repair study veto final 593 forward_consensus_against_veto vs retry verified", "baseline": 1200, "value": 1192}
+    - {"label": "Repair study veto final 593 forward_consensus_against_veto vs retry whole_pair", "baseline": 115, "value": 114}
+    - {"label": "Repair study veto final 593 forward_consensus_against_veto vs retry withheld_or_timeout", "baseline": 189, "value": 200}
+    - {"label": "Repair study veto final 593 forward_consensus_against_veto vs retry wrong", "baseline": 43, "value": 40}
+    - {"label": "Repair study veto final 593 forward_or_one_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 593 forward_or_one_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 22}
+    - {"label": "Repair study veto final 593 forward_or_one_reverse vs retry verified", "baseline": 1200, "value": 1192}
+    - {"label": "Repair study veto final 593 forward_or_one_reverse vs retry whole_pair", "baseline": 115, "value": 114}
+    - {"label": "Repair study veto final 593 forward_or_one_reverse vs retry withheld_or_timeout", "baseline": 189, "value": 219}
+    - {"label": "Repair study veto final 593 forward_or_one_reverse vs retry wrong", "baseline": 43, "value": 21}
+    - {"label": "Repair study veto final 593 forward_plus_both_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 1}
+    - {"label": "Repair study veto final 593 forward_plus_both_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 1}
+    - {"label": "Repair study veto final 593 forward_plus_both_reverse vs retry verified", "baseline": 1200, "value": 1200}
+    - {"label": "Repair study veto final 593 forward_plus_both_reverse vs retry whole_pair", "baseline": 115, "value": 115}
+    - {"label": "Repair study veto final 593 forward_plus_both_reverse vs retry withheld_or_timeout", "baseline": 189, "value": 190}
+    - {"label": "Repair study veto final 593 forward_plus_both_reverse vs retry wrong", "baseline": 43, "value": 42}
+    - {"label": "Repair study veto final 593 forward_plus_one_reverse vs retry opposite_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto final 593 forward_plus_one_reverse vs retry requests_with_errors_caught", "baseline": 0, "value": 2}
+    - {"label": "Repair study veto final 593 forward_plus_one_reverse vs retry verified", "baseline": 1200, "value": 1200}
+    - {"label": "Repair study veto final 593 forward_plus_one_reverse vs retry whole_pair", "baseline": 115, "value": 115}
+    - {"label": "Repair study veto final 593 forward_plus_one_reverse vs retry withheld_or_timeout", "baseline": 189, "value": 191}
+    - {"label": "Repair study veto final 593 forward_plus_one_reverse vs retry wrong", "baseline": 43, "value": 41}
+    - {"label": "Repair study veto final 593 guided_collision_veto vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 593 guided_collision_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 27}
+    - {"label": "Repair study veto final 593 guided_collision_veto vs retry verified", "baseline": 1200, "value": 1111}
+    - {"label": "Repair study veto final 593 guided_collision_veto vs retry whole_pair", "baseline": 115, "value": 115}
+    - {"label": "Repair study veto final 593 guided_collision_veto vs retry withheld_or_timeout", "baseline": 189, "value": 305}
+    - {"label": "Repair study veto final 593 guided_collision_veto vs retry wrong", "baseline": 43, "value": 16}
+    - {"label": "Repair study veto final 593 one_reverse_veto vs retry opposite_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 593 one_reverse_veto vs retry requests_with_errors_caught", "baseline": 0, "value": 21}
+    - {"label": "Repair study veto final 593 one_reverse_veto vs retry verified", "baseline": 1200, "value": 1200}
+    - {"label": "Repair study veto final 593 one_reverse_veto vs retry whole_pair", "baseline": 115, "value": 115}
+    - {"label": "Repair study veto final 593 one_reverse_veto vs retry withheld_or_timeout", "baseline": 189, "value": 210}
+    - {"label": "Repair study veto final 593 one_reverse_veto vs retry wrong", "baseline": 43, "value": 22}
+    - {"label": "Repair study veto transfer any_reverse_veto vs scripted verified", "baseline": 107, "value": 107}
+    - {"label": "Repair study veto transfer any_reverse_veto vs scripted whole_pair", "baseline": 10, "value": 10}
+    - {"label": "Repair study veto transfer any_reverse_veto vs scripted withheld_or_timeout", "baseline": 12, "value": 12}
+    - {"label": "Repair study veto transfer any_reverse_veto vs scripted wrong", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto transfer both vs scripted verified", "baseline": 107, "value": 96}
+    - {"label": "Repair study veto transfer both vs scripted whole_pair", "baseline": 10, "value": 8}
+    - {"label": "Repair study veto transfer both vs scripted withheld_or_timeout", "baseline": 12, "value": 32}
+    - {"label": "Repair study veto transfer both vs scripted wrong", "baseline": 9, "value": 0}
+    - {"label": "Repair study veto transfer both_reverse_veto vs scripted verified", "baseline": 107, "value": 107}
+    - {"label": "Repair study veto transfer both_reverse_veto vs scripted whole_pair", "baseline": 10, "value": 10}
+    - {"label": "Repair study veto transfer both_reverse_veto vs scripted withheld_or_timeout", "baseline": 12, "value": 12}
+    - {"label": "Repair study veto transfer both_reverse_veto vs scripted wrong", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto transfer combined_veto vs scripted verified", "baseline": 107, "value": 103}
+    - {"label": "Repair study veto transfer combined_veto vs scripted whole_pair", "baseline": 10, "value": 9}
+    - {"label": "Repair study veto transfer combined_veto vs scripted withheld_or_timeout", "baseline": 12, "value": 16}
+    - {"label": "Repair study veto transfer combined_veto vs scripted wrong", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto transfer either vs scripted verified", "baseline": 107, "value": 100}
+    - {"label": "Repair study veto transfer either vs scripted whole_pair", "baseline": 10, "value": 9}
+    - {"label": "Repair study veto transfer either vs scripted withheld_or_timeout", "baseline": 12, "value": 28}
+    - {"label": "Repair study veto transfer either vs scripted wrong", "baseline": 9, "value": 0}
+    - {"label": "Repair study veto transfer either_any_veto vs scripted verified", "baseline": 107, "value": 100}
+    - {"label": "Repair study veto transfer either_any_veto vs scripted whole_pair", "baseline": 10, "value": 9}
+    - {"label": "Repair study veto transfer either_any_veto vs scripted withheld_or_timeout", "baseline": 12, "value": 28}
+    - {"label": "Repair study veto transfer either_any_veto vs scripted wrong", "baseline": 9, "value": 0}
+    - {"label": "Repair study veto transfer either_both_reverse_veto vs scripted verified", "baseline": 107, "value": 100}
+    - {"label": "Repair study veto transfer either_both_reverse_veto vs scripted whole_pair", "baseline": 10, "value": 9}
+    - {"label": "Repair study veto transfer either_both_reverse_veto vs scripted withheld_or_timeout", "baseline": 12, "value": 28}
+    - {"label": "Repair study veto transfer either_both_reverse_veto vs scripted wrong", "baseline": 9, "value": 0}
+    - {"label": "Repair study veto transfer either_guided_veto vs scripted verified", "baseline": 107, "value": 100}
+    - {"label": "Repair study veto transfer either_guided_veto vs scripted whole_pair", "baseline": 10, "value": 9}
+    - {"label": "Repair study veto transfer either_guided_veto vs scripted withheld_or_timeout", "baseline": 12, "value": 28}
+    - {"label": "Repair study veto transfer either_guided_veto vs scripted wrong", "baseline": 9, "value": 0}
+    - {"label": "Repair study veto transfer forward_consensus_against_veto vs scripted verified", "baseline": 107, "value": 103}
+    - {"label": "Repair study veto transfer forward_consensus_against_veto vs scripted whole_pair", "baseline": 10, "value": 9}
+    - {"label": "Repair study veto transfer forward_consensus_against_veto vs scripted withheld_or_timeout", "baseline": 12, "value": 16}
+    - {"label": "Repair study veto transfer forward_consensus_against_veto vs scripted wrong", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto transfer forward_or_one_reverse vs scripted verified", "baseline": 107, "value": 103}
+    - {"label": "Repair study veto transfer forward_or_one_reverse vs scripted whole_pair", "baseline": 10, "value": 9}
+    - {"label": "Repair study veto transfer forward_or_one_reverse vs scripted withheld_or_timeout", "baseline": 12, "value": 16}
+    - {"label": "Repair study veto transfer forward_or_one_reverse vs scripted wrong", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto transfer forward_plus_both_reverse vs scripted verified", "baseline": 107, "value": 107}
+    - {"label": "Repair study veto transfer forward_plus_both_reverse vs scripted whole_pair", "baseline": 10, "value": 10}
+    - {"label": "Repair study veto transfer forward_plus_both_reverse vs scripted withheld_or_timeout", "baseline": 12, "value": 12}
+    - {"label": "Repair study veto transfer forward_plus_both_reverse vs scripted wrong", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto transfer forward_plus_one_reverse vs scripted verified", "baseline": 107, "value": 107}
+    - {"label": "Repair study veto transfer forward_plus_one_reverse vs scripted whole_pair", "baseline": 10, "value": 10}
+    - {"label": "Repair study veto transfer forward_plus_one_reverse vs scripted withheld_or_timeout", "baseline": 12, "value": 12}
+    - {"label": "Repair study veto transfer forward_plus_one_reverse vs scripted wrong", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto transfer guided_collision_veto vs scripted verified", "baseline": 107, "value": 107}
+    - {"label": "Repair study veto transfer guided_collision_veto vs scripted whole_pair", "baseline": 10, "value": 10}
+    - {"label": "Repair study veto transfer guided_collision_veto vs scripted withheld_or_timeout", "baseline": 12, "value": 12}
+    - {"label": "Repair study veto transfer guided_collision_veto vs scripted wrong", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto transfer one_reverse_veto vs scripted verified", "baseline": 107, "value": 107}
+    - {"label": "Repair study veto transfer one_reverse_veto vs scripted whole_pair", "baseline": 10, "value": 10}
+    - {"label": "Repair study veto transfer one_reverse_veto vs scripted withheld_or_timeout", "baseline": 12, "value": 12}
+    - {"label": "Repair study veto transfer one_reverse_veto vs scripted wrong", "baseline": 9, "value": 9}
+    - {"label": "Repair study veto version backport 607 vs writer documented", "baseline": 3, "value": 3}
+    - {"label": "Repair study veto version backport 607 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version backport 607 vs writer unresolved", "baseline": 1, "value": 1}
+    - {"label": "Repair study veto version backport 607 vs writer verified", "baseline": 3, "value": 3}
+    - {"label": "Repair study veto version backport 607 vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version backport 613 vs writer documented", "baseline": 3, "value": 3}
+    - {"label": "Repair study veto version backport 613 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version backport 613 vs writer unresolved", "baseline": 1, "value": 1}
+    - {"label": "Repair study veto version backport 613 vs writer verified", "baseline": 3, "value": 3}
+    - {"label": "Repair study veto version backport 613 vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version backport 619 vs writer documented", "baseline": 4, "value": 4}
+    - {"label": "Repair study veto version backport 619 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version backport 619 vs writer unresolved", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version backport 619 vs writer verified", "baseline": 4, "value": 4}
+    - {"label": "Repair study veto version backport 619 vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version blind 607 vs writer documented", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version blind 607 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version blind 607 vs writer unresolved", "baseline": 311, "value": 325}
+    - {"label": "Repair study veto version blind 607 vs writer verified", "baseline": 1186, "value": 1184}
+    - {"label": "Repair study veto version blind 607 vs writer wrong", "baseline": 79, "value": 67}
+    - {"label": "Repair study veto version blind 613 vs writer documented", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version blind 613 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version blind 613 vs writer unresolved", "baseline": 129, "value": 169}
+    - {"label": "Repair study veto version blind 613 vs writer verified", "baseline": 1408, "value": 1405}
+    - {"label": "Repair study veto version blind 613 vs writer wrong", "baseline": 39, "value": 2}
+    - {"label": "Repair study veto version blind 619 vs writer documented", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version blind 619 vs writer unchecked", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto version blind 619 vs writer unresolved", "baseline": 51, "value": 96}
+    - {"label": "Repair study veto version blind 619 vs writer verified", "baseline": 1468, "value": 1465}
+    - {"label": "Repair study veto version blind 619 vs writer wrong", "baseline": 55, "value": 13}
+    - {"label": "Repair study veto version masked_backport 607 vs writer documented", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version masked_backport 607 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version masked_backport 607 vs writer unresolved", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto version masked_backport 607 vs writer verified", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto version masked_backport 607 vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version masked_backport 613 vs writer documented", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version masked_backport 613 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version masked_backport 613 vs writer unresolved", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto version masked_backport 613 vs writer verified", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto version masked_backport 613 vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version masked_backport 619 vs writer documented", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version masked_backport 619 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version masked_backport 619 vs writer unresolved", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version masked_backport 619 vs writer verified", "baseline": 4, "value": 4}
+    - {"label": "Repair study veto version masked_backport 619 vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version normal 607 vs writer documented", "baseline": 1548, "value": 1548}
+    - {"label": "Repair study veto version normal 607 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version normal 607 vs writer unresolved", "baseline": 0, "value": 20}
+    - {"label": "Repair study veto version normal 607 vs writer verified", "baseline": 1548, "value": 1548}
+    - {"label": "Repair study veto version normal 607 vs writer wrong", "baseline": 28, "value": 8}
+    - {"label": "Repair study veto version normal 613 vs writer documented", "baseline": 1535, "value": 1531}
+    - {"label": "Repair study veto version normal 613 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version normal 613 vs writer unresolved", "baseline": 1, "value": 43}
+    - {"label": "Repair study veto version normal 613 vs writer verified", "baseline": 1535, "value": 1531}
+    - {"label": "Repair study veto version normal 613 vs writer wrong", "baseline": 40, "value": 2}
+    - {"label": "Repair study veto version normal 619 vs writer documented", "baseline": 1512, "value": 1510}
+    - {"label": "Repair study veto version normal 619 vs writer unchecked", "baseline": 2, "value": 2}
+    - {"label": "Repair study veto version normal 619 vs writer unresolved", "baseline": 8, "value": 60}
+    - {"label": "Repair study veto version normal 619 vs writer verified", "baseline": 1512, "value": 1510}
+    - {"label": "Repair study veto version normal 619 vs writer wrong", "baseline": 54, "value": 4}
+    - {"label": "Repair study veto version swap 607 vs writer documented", "baseline": 1562, "value": 1560}
+    - {"label": "Repair study veto version swap 607 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version swap 607 vs writer unresolved", "baseline": 0, "value": 14}
+    - {"label": "Repair study veto version swap 607 vs writer verified", "baseline": 1562, "value": 1560}
+    - {"label": "Repair study veto version swap 607 vs writer wrong", "baseline": 14, "value": 2}
+    - {"label": "Repair study veto version swap 613 vs writer documented", "baseline": 1548, "value": 1548}
+    - {"label": "Repair study veto version swap 613 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version swap 613 vs writer unresolved", "baseline": 0, "value": 26}
+    - {"label": "Repair study veto version swap 613 vs writer verified", "baseline": 1548, "value": 1548}
+    - {"label": "Repair study veto version swap 613 vs writer wrong", "baseline": 28, "value": 2}
+    - {"label": "Repair study veto version swap 619 vs writer documented", "baseline": 1507, "value": 1507}
+    - {"label": "Repair study veto version swap 619 vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study veto version swap 619 vs writer unresolved", "baseline": 5, "value": 66}
+    - {"label": "Repair study veto version swap 619 vs writer verified", "baseline": 1509, "value": 1508}
+    - {"label": "Repair study veto version swap 619 vs writer wrong", "baseline": 62, "value": 2}
     - {"label": "Repair study fixed voter 547 writer 503 vs guided retry attempts", "baseline": 1432, "value": 1432}
     - {"label": "Repair study fixed voter 547 writer 503 vs guided retry retained_verified", "baseline": 651, "value": 640}
     - {"label": "Repair study fixed voter 547 writer 503 vs guided retry unchecked", "baseline": 0, "value": 0}
@@ -11947,4 +12582,4 @@ limitations: "Restricted synthetic wrappers and five held-out operation families
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
-extra: {"model": "meta-models/Muse-Glimmer-30B", "prediction_safety": "Failed. Prediction solved 346/537 against 271/537 (+13.97 percentage points), with 589 wrong finishes against 205 (+384) across 4296 installations per arm.", "review_scope": "Retrospective selected writer. Unanimous agreement retained 550 of 686 previously correct finishes and withheld 136. Scripted retry supplied 315 accepted repairs of wrong finishes. The 865 accepted finishes contained zero wrong claims.", "fresh_scope": "16 pairs and 128 scripted attempts. Three-way agreement cut wrong finishes from 9 to 0 and cost 11 verified finishes (107 to 96). The 380-second full writer run ended after 54 complete episodes. No full score.", "fit_check": "20/234 steps checked. First visible loss and gradient differences at step 3. Cause unresolved. See scale/RERUN.md in the forecast study.", "external_control": "Retrospective DeepSeek initial predictions plus scripted repair verified 1212/1432 with zero wrong. Reviewing the selected writer with one retry verified 984 with zero wrong. Extra calls and all controls are in the December ledger.", "linkup_validation": "2297 searches and 3566 pages informed 64 validation pairs across 48 APIs. The scripted teacher passed 512 installations. No Glimmer score.", "finish_audit": "All 443 wrong finishes from selected seed 503 began with an incorrect prediction. Self-check plus distinct reverse predictions withheld 251 wrong and 130 correct finishes. This retrospective filter made no repairs.", "review": "competition/MORGAN_REVIEW.md", "spend_ledger": "competition/metric_twins/claims/act/forecast/DECEMBER.md", "review_counts": "Selected writer verified/wrong/unresolved 686/443/303. Guided review alone 651/0/781. Retry fixed 357 wrong repairs and broke 3 correct ones. Guided review and retry 1008/39/385. Requiring either additional vote 1004/1/427 (exploratory). Requiring both 865/0/567.", "posted_credits_usd": "December 6 at 09:47 Pacific, account-wide decreases / remaining. Modal 90.58 / 0.31, Hugging Face 95.08 / 0.42, Nebius 99.02 / 0.78, Linkup 119.292 / 0.708. Total 403.972 / 2.218. Charges may settle later.", "judge_rerun": "competition/metric_twins/claims/act/forecast/scale/RERUN.md", "primary_one_pass": "Explicit comparison labels solved 144/537 against ordinary training at 271/537. Prediction alone was a secondary comparison.", "reproducibility": "Saved evaluation matched in three paired runs. Training rows matched under two Python hash seeds. No complete independent refit. The fresh writer timed out and has no end-to-end score."}  # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}
+extra: {"detector_scope": "Exploratory only. Across writers 503, 547, 593 the forward disagreement rule retained verified/wrong/unresolved 1008/3/421, 1222/39/171, 1192/40/200. One reverse match kept 1008/19/405, 1234/24/174, 1200/22/210. Neither caught any of nine wrong finishes on separate scripted transfer. Version-menu diagnostics use different adapters. Keep candidate 1.", "model": "meta-models/Muse-Glimmer-30B", "prediction_safety": "Failed. Prediction solved 346/537 against 271/537 (+13.97 percentage points), with 589 wrong finishes against 205 (+384) across 4296 installations per arm.", "review_scope": "Retrospective selected writer. Unanimous agreement retained 550 of 686 previously correct finishes and withheld 136. Scripted retry supplied 315 accepted repairs of wrong finishes. The 865 accepted finishes contained zero wrong claims.", "fresh_scope": "16 pairs and 128 scripted attempts. Three-way agreement cut wrong finishes from 9 to 0 and cost 11 verified finishes (107 to 96). The 380-second full writer run ended after 54 complete episodes. No full score.", "fit_check": "20/234 steps checked. First visible loss and gradient differences at step 3. Cause unresolved. See scale/RERUN.md in the forecast study.", "external_control": "Retrospective DeepSeek initial predictions plus scripted repair verified 1212/1432 with zero wrong. Reviewing the selected writer with one retry verified 984 with zero wrong. Extra calls and all controls are in the December ledger.", "linkup_validation": "2297 searches and 3566 pages informed 64 validation pairs across 48 APIs. The scripted teacher passed 512 installations. No Glimmer score.", "finish_audit": "All 443 wrong finishes from selected seed 503 began with an incorrect prediction. Self-check plus distinct reverse predictions withheld 251 wrong and 130 correct finishes. This retrospective filter made no repairs.", "review": "competition/MORGAN_REVIEW.md", "spend_ledger": "competition/metric_twins/claims/act/forecast/DECEMBER.md", "review_counts": "Selected writer verified/wrong/unresolved 686/443/303. Guided review alone 651/0/781. Retry fixed 357 wrong repairs and broke 3 correct ones. Guided review and retry 1008/39/385. Requiring either additional vote 1004/1/427 (exploratory). Requiring both 865/0/567.", "posted_credits_usd": "December 6 at 09:47 Pacific, account-wide decreases / remaining. Modal 90.58 / 0.31, Hugging Face 95.08 / 0.42, Nebius 99.02 / 0.78, Linkup 119.292 / 0.708. Total 403.972 / 2.218. Charges may settle later.", "judge_rerun": "competition/metric_twins/claims/act/forecast/scale/RERUN.md", "primary_one_pass": "Explicit comparison labels solved 144/537 against ordinary training at 271/537. Prediction alone was a secondary comparison.", "reproducibility": "Saved evaluation matched in three paired runs. Training rows matched under two Python hash seeds. No complete independent refit. The fresh writer timed out and has no end-to-end score."}  # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}

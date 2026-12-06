@@ -73,7 +73,39 @@
         "withheld_or_timeout": 8,
         "wrong": 0
       },
+      "forward_or_one_reverse": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 376,
+        "whole_pair": 47,
+        "withheld_or_timeout": 8,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 0,
+        "verified": 376,
+        "whole_pair": 47,
+        "withheld_or_timeout": 6,
+        "wrong": 2
+      },
+      "forward_plus_one_reverse": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 0,
+        "verified": 376,
+        "whole_pair": 47,
+        "withheld_or_timeout": 6,
+        "wrong": 2
+      },
       "guided_collision_veto": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 0,
+        "verified": 376,
+        "whole_pair": 47,
+        "withheld_or_timeout": 6,
+        "wrong": 2
+      },
+      "one_reverse_veto": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 0,
         "verified": 376,
@@ -163,7 +195,39 @@
         "withheld_or_timeout": 12,
         "wrong": 0
       },
+      "forward_or_one_reverse": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 372,
+        "whole_pair": 46,
+        "withheld_or_timeout": 12,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 0,
+        "verified": 372,
+        "whole_pair": 46,
+        "withheld_or_timeout": 10,
+        "wrong": 2
+      },
+      "forward_plus_one_reverse": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 0,
+        "verified": 372,
+        "whole_pair": 46,
+        "withheld_or_timeout": 10,
+        "wrong": 2
+      },
       "guided_collision_veto": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 0,
+        "verified": 372,
+        "whole_pair": 46,
+        "withheld_or_timeout": 10,
+        "wrong": 2
+      },
+      "one_reverse_veto": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 0,
         "verified": 372,
@@ -253,7 +317,39 @@
         "withheld_or_timeout": 11,
         "wrong": 0
       },
+      "forward_or_one_reverse": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 2,
+        "verified": 373,
+        "whole_pair": 45,
+        "withheld_or_timeout": 11,
+        "wrong": 0
+      },
+      "forward_plus_both_reverse": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 0,
+        "verified": 373,
+        "whole_pair": 45,
+        "withheld_or_timeout": 9,
+        "wrong": 2
+      },
+      "forward_plus_one_reverse": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 0,
+        "verified": 373,
+        "whole_pair": 45,
+        "withheld_or_timeout": 9,
+        "wrong": 2
+      },
       "guided_collision_veto": {
+        "opposite_errors_caught": 0,
+        "requests_with_errors_caught": 0,
+        "verified": 373,
+        "whole_pair": 45,
+        "withheld_or_timeout": 9,
+        "wrong": 2
+      },
+      "one_reverse_veto": {
         "opposite_errors_caught": 0,
         "requests_with_errors_caught": 0,
         "verified": 373,
@@ -345,6 +441,30 @@
         "withheld_or_timeout": 421,
         "wrong": 3
       },
+      "forward_or_one_reverse": {
+        "opposite_errors_caught": 20,
+        "requests_with_errors_caught": 36,
+        "verified": 1008,
+        "whole_pair": 47,
+        "withheld_or_timeout": 421,
+        "wrong": 3
+      },
+      "forward_plus_both_reverse": {
+        "opposite_errors_caught": 15,
+        "requests_with_errors_caught": 15,
+        "verified": 1008,
+        "whole_pair": 47,
+        "withheld_or_timeout": 400,
+        "wrong": 24
+      },
+      "forward_plus_one_reverse": {
+        "opposite_errors_caught": 20,
+        "requests_with_errors_caught": 20,
+        "verified": 1008,
+        "whole_pair": 47,
+        "withheld_or_timeout": 405,
+        "wrong": 19
+      },
       "guided_collision_veto": {
         "opposite_errors_caught": 20,
         "requests_with_errors_caught": 26,
@@ -352,6 +472,14 @@
         "whole_pair": 47,
         "withheld_or_timeout": 484,
         "wrong": 13
+      },
+      "one_reverse_veto": {
+        "opposite_errors_caught": 20,
+        "requests_with_errors_caught": 20,
+        "verified": 1008,
+        "whole_pair": 47,
+        "withheld_or_timeout": 405,
+        "wrong": 19
       },
       "retry": {
         "opposite_errors_caught": 0,
@@ -435,6 +563,30 @@
         "withheld_or_timeout": 171,
         "wrong": 39
       },
+      "forward_or_one_reverse": {
+        "opposite_errors_caught": 18,
+        "requests_with_errors_caught": 19,
+        "verified": 1222,
+        "whole_pair": 128,
+        "withheld_or_timeout": 187,
+        "wrong": 23
+      },
+      "forward_plus_both_reverse": {
+        "opposite_errors_caught": 1,
+        "requests_with_errors_caught": 1,
+        "verified": 1234,
+        "whole_pair": 131,
+        "withheld_or_timeout": 157,
+        "wrong": 41
+      },
+      "forward_plus_one_reverse": {
+        "opposite_errors_caught": 2,
+        "requests_with_errors_caught": 2,
+        "verified": 1234,
+        "whole_pair": 131,
+        "withheld_or_timeout": 158,
+        "wrong": 40
+      },
       "guided_collision_veto": {
         "opposite_errors_caught": 21,
         "requests_with_errors_caught": 27,
@@ -442,6 +594,14 @@
         "whole_pair": 131,
         "withheld_or_timeout": 275,
         "wrong": 15
+      },
+      "one_reverse_veto": {
+        "opposite_errors_caught": 18,
+        "requests_with_errors_caught": 18,
+        "verified": 1234,
+        "whole_pair": 131,
+        "withheld_or_timeout": 174,
+        "wrong": 24
       },
       "retry": {
         "opposite_errors_caught": 0,
@@ -525,6 +685,30 @@
         "withheld_or_timeout": 200,
         "wrong": 40
       },
+      "forward_or_one_reverse": {
+        "opposite_errors_caught": 21,
+        "requests_with_errors_caught": 22,
+        "verified": 1192,
+        "whole_pair": 114,
+        "withheld_or_timeout": 219,
+        "wrong": 21
+      },
+      "forward_plus_both_reverse": {
+        "opposite_errors_caught": 1,
+        "requests_with_errors_caught": 1,
+        "verified": 1200,
+        "whole_pair": 115,
+        "withheld_or_timeout": 190,
+        "wrong": 42
+      },
+      "forward_plus_one_reverse": {
+        "opposite_errors_caught": 2,
+        "requests_with_errors_caught": 2,
+        "verified": 1200,
+        "whole_pair": 115,
+        "withheld_or_timeout": 191,
+        "wrong": 41
+      },
       "guided_collision_veto": {
         "opposite_errors_caught": 21,
         "requests_with_errors_caught": 27,
@@ -532,6 +716,14 @@
         "whole_pair": 115,
         "withheld_or_timeout": 305,
         "wrong": 16
+      },
+      "one_reverse_veto": {
+        "opposite_errors_caught": 21,
+        "requests_with_errors_caught": 21,
+        "verified": 1200,
+        "whole_pair": 115,
+        "withheld_or_timeout": 210,
+        "wrong": 22
       },
       "retry": {
         "opposite_errors_caught": 0,

@@ -368,3 +368,49 @@ Adding the two-vote reverse veto to existing either-vote approval changed no fin
 Keep candidate 1. The reverse veto merits a fresh paired trial when preserving verified finishes matters. It reduced errors for each writer in this replay. The forward control lost 12 and 8 verified finishes for the other writers. Neither justifies replacing the frozen comparison or claiming a new held-out win.
 
 Run `python -m competition.metric_twins.claims.act.forecast.scale.opposite_check` for [all policies on both splits](scale/results/opposite-check.json). The test compares the complete output with that file. These diagnostics sit outside the frozen manifest.
+
+### Decision across writers
+
+**Keep candidate 1.** The tag stays at `0f5ae4db`. This private revision adds evidence to the brief and manifest without changing the checkpoint, training, selected policy comparisons or frozen tag. The earlier note about diagnostics outside the manifest describes the first follow-up. This revision adds 635 comparisons for 12,412 checked points including 4,654 repair points. No new charges.
+
+#### Matched comparisons
+
+Each cell gives verified / wrong / unresolved. For each writer we replayed all 1,432 held-out installations with the same guided reviewer, retry and two other adapters. Only permission to claim completion changes. A withheld claim becomes unresolved. The same 179 request pairs recur across writers. The thresholds were explored after inspecting errors.
+
+| Rule after retry | 503 | 547 | 593 |
+| --- | --- | --- | --- |
+| No filter | 1008/39/385 | 1234/42/156 | 1200/43/189 |
+| Both agree against the proposed behavior | 1008/3/421 | 1222/39/171 | 1192/40/200 |
+| Withhold on one or more reverse matches | 1008/19/405 | 1234/24/174 | 1200/22/210 |
+| Withhold on two reverse matches | 1008/24/400 | 1234/38/160 | 1200/36/196 |
+| Withhold on disagreement or one reverse match | 1008/3/421 | 1222/23/187 | 1192/21/219 |
+| Require either forward vote | 1004/1/427 | 1133/0/299 | 1187/1/244 |
+| Require both forward votes | 865/0/567 | 457/0/975 | 507/0/925 |
+
+Disagreement means both other adapters predict the same alternative. It withheld 36, 3 and 3 wrong claims at a cost of 0, 12 and 8 verified finishes. A reverse match means an adapter predicted the proposed behavior when given the opposite request. One such match removed 20, 18 and 21 errors without withholding any verified finish. That leaves 65 of 124 wrong claims and all 3,442 verified finishes across repeated runs. It needs a valid opposite prompt. No tested rule kept the selected writer at three or fewer errors and preserved every verified finish for all writers.
+
+Development gave a different ranking. In 384 installations per writer, disagreement changed 376/2/6, 372/2/10 and 373/2/9 to 376/0/8, 372/0/12 and 373/0/11. The one-match reverse rule changed nothing. [All thresholds](scale/results/opposite-check.json) include whole pairs and combinations.
+
+#### Separate transfer and Linkup checks
+
+On 32 separate repair requests, each repeated on four installations, the scripted controller scored 107/9/12. Disagreement scored 103/9/16. One reverse match left 107/9/12 unchanged. Either forward vote scored 100/0/28 and unanimity 96/0/32. These nine errors came from three requests. [This replay](scale/results/veto-transfer.json) uses complete first predictions. It cannot recover the timed-out full agent run. These previously scored examples provide a stress test, not a new blind evaluation.
+
+The earlier Linkup version study supplies three other adapters with binary plans on 394 held-out pairs. We withheld a writer claim when both other first plans agreed against its plan. Normal-condition counts below separate unchecked finishes from unresolved cases. Verified means checked and functionally correct. The [complete results](sources/results/veto.json) also count documented success, swapped labels, hidden pins and both small backport controls. This tests the voting idea on another task. It cannot measure the selected repair adapter.
+
+| Version seed | Before | After disagreement | Unchecked in both |
+| --- | --- | --- | ---: |
+| 607 | 1548/28/0 | 1548/8/20 | 0 |
+| 613 | 1535/40/1 | 1531/2/43 | 0 |
+| 619 | 1512/54/8 | 1510/4/60 | 2 |
+
+The newer Linkup catalog replay checked 64 pairs, 512 scripted scenarios and 1,152 additional checks. It has no saved writer or reviewer predictions. Native version probes need a new model interface and matched rollouts. None of the individual GPU balances covers a verified run. Linkup search credit cannot run Glimmer. No synthetic votes were substituted.
+
+From the repository root, run the following offline commands. The full replay also checks these results against disk.
+
+```sh
+m=competition.metric_twins.claims.act.forecast
+python -m "$m.scale.opposite_check"
+python -m "$m.scale.opposite_check" --transfer
+python -m "$m.sources.veto"
+python -m "$m.boundaries.catalog"
+```

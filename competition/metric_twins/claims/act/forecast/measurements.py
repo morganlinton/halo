@@ -31,7 +31,23 @@ def retry_points(label, policies):
         )
 
 
+def detector_points():
+    for split, writers in read("scale/results/opposite-check.json").items():
+        for seed, rows in writers.items():
+            for name, counts in rows.items():
+                if name != "retry":
+                    yield from compare(f"veto {split} {seed} {name} vs retry", rows["retry"], counts)
+    rows = read("scale/results/veto-transfer.json")
+    for name, counts in rows.items():
+        if name != "scripted":
+            yield from compare(f"veto transfer {name} vs scripted", rows["scripted"], counts)
+    for condition, writers in read("sources/results/veto.json").items():
+        for seed, rows in writers.items():
+            yield from compare(f"veto version {condition} {seed} vs writer", rows["writer"], rows["disagreement"])
+
+
 def points():
+    yield from detector_points()
     thresholds = read("scale/results/thresholds.json")
     for seed, voters in read("scale/results/fixed-voters.json").items():
         for voter, counts in voters.items():
