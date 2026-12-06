@@ -14,7 +14,7 @@ bash competition/metric_twins/claims/finish/compare.sh /tmp/finish-evaluation /t
 
 [Reproduction](metric_twins/claims/finish/README.md) includes offline replay. The [verification record](metric_twins/claims/finish/verification.json) lists outstanding upstream convention failures. We reused Halo, Meta’s weights and ARC-Easy for a small general check. Modal ran the comparisons. [Platform history](metric_twins/effort/PLATFORMS.md) separates earlier Nebius and Hugging Face work. A [separate coding pilot](metric_twins/claims/act/FINDINGS.md) tests whether Glimmer can perform repairs itself. Public artifacts, the writeup, the post and the public fork branch remain pending.
 
-[Repair experiments](metric_twins/claims/act/forecast/FINDINGS.md) tested a separate adapter without worked answers. Executable predictions helped when the prediction itself could serve as the patch. Changed helpers broke that shortcut. Glimmer often stopped despite visible mismatches. An [independent check](metric_twins/claims/act/forecast/REVIEW.md) caught many false stops. Its advantage over original Glimmer varied by task.
+The [repair studies](metric_twins/claims/act/forecast/DECEMBER.md) test Glimmer as the coding agent itself. Changed helpers exposed a weakness. Varied practice reduced false stops but increased timeouts and cut successful repairs. The larger studies test independent predictions and version checks. [Private results and reproduction](metric_twins/claims/act/forecast/README.md).
 
 ## Acknowledgment
 

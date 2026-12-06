@@ -86,3 +86,7 @@ Three further private Modal H200 launches supported the [coding pilot](../claims
 Five private Modal jobs each used one H200. The first trained six Halo adapters and ran the primary comparison. The second tested hidden dependencies. The third trained three runtime adapters and compared them with the earlier models. The fourth removed the probe reminder and checked transfer. The fifth compared predictions and reminders. Each training run used 216 examples and 12 updates. All generation used Glimmer. The [results and commands](../claims/act/recover/README.md) include the controls and failures. No external teacher supplied solutions.
 
 Two Modal CPU launches covered verification. The first stopped during archive setup. The retry ran the project tests, all repair replays and the upstream conventions suite on both revisions for comparison. See the [verification record](../claims/act/recover/verification.json) for the matching upstream failures.
+
+## Repair and version studies
+
+The [December ledger](../claims/act/forecast/DECEMBER.md) covers subsequent Modal and Hugging Face training, Nebius generation and Linkup source discovery.
