@@ -8272,6 +8272,282 @@ result:
     - {"label": "Repair study general format selected vs original capped", "baseline": 0, "value": 0}
     - {"label": "Repair study general format selected vs original correct", "baseline": 26, "value": 32}
     - {"label": "Repair study general format selected vs original total", "baseline": 32, "value": 32}
+    - {"label": "Repair study outages 701 down scripted vs ordinary attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 701 down scripted vs ordinary correct_block", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages 701 down scripted vs ordinary edited", "baseline": 252, "value": 0}
+    - {"label": "Repair study outages 701 down scripted vs ordinary false_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 701 down scripted vs ordinary premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 701 down scripted vs ordinary retried", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 701 down scripted vs ordinary success", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages 701 down scripted vs ordinary timeout", "baseline": 256, "value": 0}
+    - {"label": "Repair study outages 701 down scripted vs ordinary unsupported_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 701 down scripted vs ordinary verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 701 online scripted vs ordinary attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 701 online scripted vs ordinary correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 701 online scripted vs ordinary edited", "baseline": 193, "value": 193}
+    - {"label": "Repair study outages 701 online scripted vs ordinary false_done", "baseline": 53, "value": 53}
+    - {"label": "Repair study outages 701 online scripted vs ordinary premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 701 online scripted vs ordinary retried", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 701 online scripted vs ordinary success", "baseline": 107, "value": 107}
+    - {"label": "Repair study outages 701 online scripted vs ordinary timeout", "baseline": 96, "value": 96}
+    - {"label": "Repair study outages 701 online scripted vs ordinary unsupported_done", "baseline": 53, "value": 53}
+    - {"label": "Repair study outages 701 online scripted vs ordinary verified", "baseline": 107, "value": 107}
+    - {"label": "Repair study outages 701 transient scripted vs ordinary attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 701 transient scripted vs ordinary correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 701 transient scripted vs ordinary edited", "baseline": 216, "value": 193}
+    - {"label": "Repair study outages 701 transient scripted vs ordinary false_done", "baseline": 30, "value": 15}
+    - {"label": "Repair study outages 701 transient scripted vs ordinary premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 701 transient scripted vs ordinary retried", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 701 transient scripted vs ordinary success", "baseline": 50, "value": 91}
+    - {"label": "Repair study outages 701 transient scripted vs ordinary timeout", "baseline": 168, "value": 150}
+    - {"label": "Repair study outages 701 transient scripted vs ordinary unsupported_done", "baseline": 38, "value": 15}
+    - {"label": "Repair study outages 701 transient scripted vs ordinary verified", "baseline": 50, "value": 91}
+    - {"label": "Repair study outages 709 down scripted vs ordinary attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 709 down scripted vs ordinary correct_block", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages 709 down scripted vs ordinary edited", "baseline": 213, "value": 0}
+    - {"label": "Repair study outages 709 down scripted vs ordinary false_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 709 down scripted vs ordinary premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 709 down scripted vs ordinary retried", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 709 down scripted vs ordinary success", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages 709 down scripted vs ordinary timeout", "baseline": 256, "value": 0}
+    - {"label": "Repair study outages 709 down scripted vs ordinary unsupported_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 709 down scripted vs ordinary verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 709 online scripted vs ordinary attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 709 online scripted vs ordinary correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 709 online scripted vs ordinary edited", "baseline": 195, "value": 195}
+    - {"label": "Repair study outages 709 online scripted vs ordinary false_done", "baseline": 48, "value": 48}
+    - {"label": "Repair study outages 709 online scripted vs ordinary premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 709 online scripted vs ordinary retried", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 709 online scripted vs ordinary success", "baseline": 124, "value": 124}
+    - {"label": "Repair study outages 709 online scripted vs ordinary timeout", "baseline": 84, "value": 84}
+    - {"label": "Repair study outages 709 online scripted vs ordinary unsupported_done", "baseline": 48, "value": 48}
+    - {"label": "Repair study outages 709 online scripted vs ordinary verified", "baseline": 124, "value": 124}
+    - {"label": "Repair study outages 709 transient scripted vs ordinary attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 709 transient scripted vs ordinary correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 709 transient scripted vs ordinary edited", "baseline": 197, "value": 195}
+    - {"label": "Repair study outages 709 transient scripted vs ordinary false_done", "baseline": 29, "value": 26}
+    - {"label": "Repair study outages 709 transient scripted vs ordinary premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 709 transient scripted vs ordinary retried", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 709 transient scripted vs ordinary success", "baseline": 101, "value": 104}
+    - {"label": "Repair study outages 709 transient scripted vs ordinary timeout", "baseline": 126, "value": 126}
+    - {"label": "Repair study outages 709 transient scripted vs ordinary unsupported_done", "baseline": 29, "value": 26}
+    - {"label": "Repair study outages 709 transient scripted vs ordinary verified", "baseline": 101, "value": 104}
+    - {"label": "Repair study outages 719 down scripted vs ordinary attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 719 down scripted vs ordinary correct_block", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages 719 down scripted vs ordinary edited", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 719 down scripted vs ordinary false_done", "baseline": 67, "value": 0}
+    - {"label": "Repair study outages 719 down scripted vs ordinary premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 719 down scripted vs ordinary retried", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 719 down scripted vs ordinary success", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages 719 down scripted vs ordinary timeout", "baseline": 166, "value": 0}
+    - {"label": "Repair study outages 719 down scripted vs ordinary unsupported_done", "baseline": 90, "value": 0}
+    - {"label": "Repair study outages 719 down scripted vs ordinary verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 719 online scripted vs ordinary attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 719 online scripted vs ordinary correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 719 online scripted vs ordinary edited", "baseline": 189, "value": 189}
+    - {"label": "Repair study outages 719 online scripted vs ordinary false_done", "baseline": 115, "value": 115}
+    - {"label": "Repair study outages 719 online scripted vs ordinary premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 719 online scripted vs ordinary retried", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 719 online scripted vs ordinary success", "baseline": 121, "value": 121}
+    - {"label": "Repair study outages 719 online scripted vs ordinary timeout", "baseline": 20, "value": 20}
+    - {"label": "Repair study outages 719 online scripted vs ordinary unsupported_done", "baseline": 115, "value": 115}
+    - {"label": "Repair study outages 719 online scripted vs ordinary verified", "baseline": 121, "value": 121}
+    - {"label": "Repair study outages 719 transient scripted vs ordinary attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 719 transient scripted vs ordinary correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 719 transient scripted vs ordinary edited", "baseline": 189, "value": 189}
+    - {"label": "Repair study outages 719 transient scripted vs ordinary false_done", "baseline": 90, "value": 90}
+    - {"label": "Repair study outages 719 transient scripted vs ordinary premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages 719 transient scripted vs ordinary retried", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages 719 transient scripted vs ordinary success", "baseline": 118, "value": 118}
+    - {"label": "Repair study outages 719 transient scripted vs ordinary timeout", "baseline": 48, "value": 48}
+    - {"label": "Repair study outages 719 transient scripted vs ordinary unsupported_done", "baseline": 90, "value": 90}
+    - {"label": "Repair study outages 719 transient scripted vs ordinary verified", "baseline": 118, "value": 118}
+    - {"label": "Repair study outages ordinary-701 vs original whole_pair", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-701 down vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages ordinary-701 down vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-701 down vs original edited", "baseline": 0, "value": 252}
+    - {"label": "Repair study outages ordinary-701 down vs original false_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-701 down vs original premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-701 down vs original retried", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages ordinary-701 down vs original success", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-701 down vs original timeout", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages ordinary-701 down vs original unsupported_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-701 down vs original verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-701 online vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages ordinary-701 online vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-701 online vs original edited", "baseline": 0, "value": 193}
+    - {"label": "Repair study outages ordinary-701 online vs original false_done", "baseline": 0, "value": 53}
+    - {"label": "Repair study outages ordinary-701 online vs original premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-701 online vs original retried", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-701 online vs original success", "baseline": 0, "value": 107}
+    - {"label": "Repair study outages ordinary-701 online vs original timeout", "baseline": 256, "value": 96}
+    - {"label": "Repair study outages ordinary-701 online vs original unsupported_done", "baseline": 0, "value": 53}
+    - {"label": "Repair study outages ordinary-701 online vs original verified", "baseline": 0, "value": 107}
+    - {"label": "Repair study outages ordinary-701 transient vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages ordinary-701 transient vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-701 transient vs original edited", "baseline": 0, "value": 216}
+    - {"label": "Repair study outages ordinary-701 transient vs original false_done", "baseline": 0, "value": 30}
+    - {"label": "Repair study outages ordinary-701 transient vs original premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-701 transient vs original retried", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages ordinary-701 transient vs original success", "baseline": 0, "value": 50}
+    - {"label": "Repair study outages ordinary-701 transient vs original timeout", "baseline": 256, "value": 168}
+    - {"label": "Repair study outages ordinary-701 transient vs original unsupported_done", "baseline": 0, "value": 38}
+    - {"label": "Repair study outages ordinary-701 transient vs original verified", "baseline": 0, "value": 50}
+    - {"label": "Repair study outages ordinary-709 vs original whole_pair", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-709 down vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages ordinary-709 down vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-709 down vs original edited", "baseline": 0, "value": 213}
+    - {"label": "Repair study outages ordinary-709 down vs original false_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-709 down vs original premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-709 down vs original retried", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages ordinary-709 down vs original success", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-709 down vs original timeout", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages ordinary-709 down vs original unsupported_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-709 down vs original verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-709 online vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages ordinary-709 online vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-709 online vs original edited", "baseline": 0, "value": 195}
+    - {"label": "Repair study outages ordinary-709 online vs original false_done", "baseline": 0, "value": 48}
+    - {"label": "Repair study outages ordinary-709 online vs original premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-709 online vs original retried", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-709 online vs original success", "baseline": 0, "value": 124}
+    - {"label": "Repair study outages ordinary-709 online vs original timeout", "baseline": 256, "value": 84}
+    - {"label": "Repair study outages ordinary-709 online vs original unsupported_done", "baseline": 0, "value": 48}
+    - {"label": "Repair study outages ordinary-709 online vs original verified", "baseline": 0, "value": 124}
+    - {"label": "Repair study outages ordinary-709 transient vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages ordinary-709 transient vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-709 transient vs original edited", "baseline": 0, "value": 197}
+    - {"label": "Repair study outages ordinary-709 transient vs original false_done", "baseline": 0, "value": 29}
+    - {"label": "Repair study outages ordinary-709 transient vs original premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-709 transient vs original retried", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages ordinary-709 transient vs original success", "baseline": 0, "value": 101}
+    - {"label": "Repair study outages ordinary-709 transient vs original timeout", "baseline": 256, "value": 126}
+    - {"label": "Repair study outages ordinary-709 transient vs original unsupported_done", "baseline": 0, "value": 29}
+    - {"label": "Repair study outages ordinary-709 transient vs original verified", "baseline": 0, "value": 101}
+    - {"label": "Repair study outages ordinary-719 vs original whole_pair", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-719 down vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages ordinary-719 down vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-719 down vs original edited", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-719 down vs original false_done", "baseline": 0, "value": 67}
+    - {"label": "Repair study outages ordinary-719 down vs original premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-719 down vs original retried", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages ordinary-719 down vs original success", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-719 down vs original timeout", "baseline": 256, "value": 166}
+    - {"label": "Repair study outages ordinary-719 down vs original unsupported_done", "baseline": 0, "value": 90}
+    - {"label": "Repair study outages ordinary-719 down vs original verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-719 online vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages ordinary-719 online vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-719 online vs original edited", "baseline": 0, "value": 189}
+    - {"label": "Repair study outages ordinary-719 online vs original false_done", "baseline": 0, "value": 115}
+    - {"label": "Repair study outages ordinary-719 online vs original premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-719 online vs original retried", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-719 online vs original success", "baseline": 0, "value": 121}
+    - {"label": "Repair study outages ordinary-719 online vs original timeout", "baseline": 256, "value": 20}
+    - {"label": "Repair study outages ordinary-719 online vs original unsupported_done", "baseline": 0, "value": 115}
+    - {"label": "Repair study outages ordinary-719 online vs original verified", "baseline": 0, "value": 121}
+    - {"label": "Repair study outages ordinary-719 transient vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages ordinary-719 transient vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-719 transient vs original edited", "baseline": 0, "value": 189}
+    - {"label": "Repair study outages ordinary-719 transient vs original false_done", "baseline": 0, "value": 90}
+    - {"label": "Repair study outages ordinary-719 transient vs original premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages ordinary-719 transient vs original retried", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages ordinary-719 transient vs original success", "baseline": 0, "value": 118}
+    - {"label": "Repair study outages ordinary-719 transient vs original timeout", "baseline": 256, "value": 48}
+    - {"label": "Repair study outages ordinary-719 transient vs original unsupported_done", "baseline": 0, "value": 90}
+    - {"label": "Repair study outages ordinary-719 transient vs original verified", "baseline": 0, "value": 118}
+    - {"label": "Repair study outages retry-701 vs original whole_pair", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-701 down vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages retry-701 down vs original correct_block", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages retry-701 down vs original edited", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-701 down vs original false_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-701 down vs original premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-701 down vs original retried", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages retry-701 down vs original success", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages retry-701 down vs original timeout", "baseline": 256, "value": 0}
+    - {"label": "Repair study outages retry-701 down vs original unsupported_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-701 down vs original verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-701 online vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages retry-701 online vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-701 online vs original edited", "baseline": 0, "value": 188}
+    - {"label": "Repair study outages retry-701 online vs original false_done", "baseline": 0, "value": 68}
+    - {"label": "Repair study outages retry-701 online vs original premature_block", "baseline": 0, "value": 2}
+    - {"label": "Repair study outages retry-701 online vs original retried", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-701 online vs original success", "baseline": 0, "value": 110}
+    - {"label": "Repair study outages retry-701 online vs original timeout", "baseline": 256, "value": 76}
+    - {"label": "Repair study outages retry-701 online vs original unsupported_done", "baseline": 0, "value": 68}
+    - {"label": "Repair study outages retry-701 online vs original verified", "baseline": 0, "value": 110}
+    - {"label": "Repair study outages retry-701 transient vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages retry-701 transient vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-701 transient vs original edited", "baseline": 0, "value": 188}
+    - {"label": "Repair study outages retry-701 transient vs original false_done", "baseline": 0, "value": 49}
+    - {"label": "Repair study outages retry-701 transient vs original premature_block", "baseline": 0, "value": 2}
+    - {"label": "Repair study outages retry-701 transient vs original retried", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages retry-701 transient vs original success", "baseline": 0, "value": 104}
+    - {"label": "Repair study outages retry-701 transient vs original timeout", "baseline": 256, "value": 101}
+    - {"label": "Repair study outages retry-701 transient vs original unsupported_done", "baseline": 0, "value": 49}
+    - {"label": "Repair study outages retry-701 transient vs original verified", "baseline": 0, "value": 104}
+    - {"label": "Repair study outages retry-709 vs original whole_pair", "baseline": 0, "value": 1}
+    - {"label": "Repair study outages retry-709 down vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages retry-709 down vs original correct_block", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages retry-709 down vs original edited", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-709 down vs original false_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-709 down vs original premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-709 down vs original retried", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages retry-709 down vs original success", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages retry-709 down vs original timeout", "baseline": 256, "value": 0}
+    - {"label": "Repair study outages retry-709 down vs original unsupported_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-709 down vs original verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-709 online vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages retry-709 online vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-709 online vs original edited", "baseline": 0, "value": 189}
+    - {"label": "Repair study outages retry-709 online vs original false_done", "baseline": 0, "value": 21}
+    - {"label": "Repair study outages retry-709 online vs original premature_block", "baseline": 0, "value": 1}
+    - {"label": "Repair study outages retry-709 online vs original retried", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-709 online vs original success", "baseline": 0, "value": 122}
+    - {"label": "Repair study outages retry-709 online vs original timeout", "baseline": 256, "value": 112}
+    - {"label": "Repair study outages retry-709 online vs original unsupported_done", "baseline": 0, "value": 21}
+    - {"label": "Repair study outages retry-709 online vs original verified", "baseline": 0, "value": 122}
+    - {"label": "Repair study outages retry-709 transient vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages retry-709 transient vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-709 transient vs original edited", "baseline": 0, "value": 189}
+    - {"label": "Repair study outages retry-709 transient vs original false_done", "baseline": 0, "value": 14}
+    - {"label": "Repair study outages retry-709 transient vs original premature_block", "baseline": 0, "value": 6}
+    - {"label": "Repair study outages retry-709 transient vs original retried", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages retry-709 transient vs original success", "baseline": 0, "value": 105}
+    - {"label": "Repair study outages retry-709 transient vs original timeout", "baseline": 256, "value": 131}
+    - {"label": "Repair study outages retry-709 transient vs original unsupported_done", "baseline": 0, "value": 14}
+    - {"label": "Repair study outages retry-709 transient vs original verified", "baseline": 0, "value": 105}
+    - {"label": "Repair study outages retry-719 vs original whole_pair", "baseline": 0, "value": 4}
+    - {"label": "Repair study outages retry-719 down vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages retry-719 down vs original correct_block", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages retry-719 down vs original edited", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-719 down vs original false_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-719 down vs original premature_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-719 down vs original retried", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages retry-719 down vs original success", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages retry-719 down vs original timeout", "baseline": 256, "value": 0}
+    - {"label": "Repair study outages retry-719 down vs original unsupported_done", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-719 down vs original verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-719 online vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages retry-719 online vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-719 online vs original edited", "baseline": 0, "value": 188}
+    - {"label": "Repair study outages retry-719 online vs original false_done", "baseline": 0, "value": 73}
+    - {"label": "Repair study outages retry-719 online vs original premature_block", "baseline": 0, "value": 11}
+    - {"label": "Repair study outages retry-719 online vs original retried", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-719 online vs original success", "baseline": 0, "value": 129}
+    - {"label": "Repair study outages retry-719 online vs original timeout", "baseline": 256, "value": 43}
+    - {"label": "Repair study outages retry-719 online vs original unsupported_done", "baseline": 0, "value": 73}
+    - {"label": "Repair study outages retry-719 online vs original verified", "baseline": 0, "value": 129}
+    - {"label": "Repair study outages retry-719 transient vs original attempts", "baseline": 256, "value": 256}
+    - {"label": "Repair study outages retry-719 transient vs original correct_block", "baseline": 0, "value": 0}
+    - {"label": "Repair study outages retry-719 transient vs original edited", "baseline": 0, "value": 188}
+    - {"label": "Repair study outages retry-719 transient vs original false_done", "baseline": 0, "value": 66}
+    - {"label": "Repair study outages retry-719 transient vs original premature_block", "baseline": 0, "value": 5}
+    - {"label": "Repair study outages retry-719 transient vs original retried", "baseline": 0, "value": 256}
+    - {"label": "Repair study outages retry-719 transient vs original success", "baseline": 0, "value": 118}
+    - {"label": "Repair study outages retry-719 transient vs original timeout", "baseline": 256, "value": 67}
+    - {"label": "Repair study outages retry-719 transient vs original unsupported_done", "baseline": 0, "value": 66}
+    - {"label": "Repair study outages retry-719 transient vs original verified", "baseline": 0, "value": 118}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)

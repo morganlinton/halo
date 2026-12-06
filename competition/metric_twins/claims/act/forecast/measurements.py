@@ -58,6 +58,11 @@ def points():
             )
     if (ROOT / "recovery/results/test.json").exists():
         runs = read("recovery/results/test.json")["runs"]
+        for seed, modes in read("recovery/results/rule.json").items():
+            for mode, totals in modes.items():
+                yield from compare(
+                    f"outages {seed} {mode} scripted vs ordinary", runs["ordinary-" + seed]["totals"][mode], totals
+                )
         for name, row in runs.items():
             if name == "base":
                 continue

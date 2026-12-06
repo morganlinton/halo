@@ -38,3 +38,9 @@ At 07:21 Pacific on December 6, posted credits had fallen from $90.89 to $39.95 
 Explicit disagreement labels hurt on average. Ordinary solved 148, 88 and 35 of 179 whole pairs. Comparison solved 14, 28 and 102. The mean paired change was −23.65 percentage points. Resampling tickets within each family gave a 95% interval from −27.37 to −19.93 points. Each family omission still gave a negative mean. With only five families the two-sided family sign-flip probability was 0.1875. One training seed reversed the direction. Across 4,296 installations per arm, wrong finishes rose from 205 to 1,575. These observations share training runs, families and requests.
 
 The [one-character counterexample](scale/README.md#a-passing-test-with-a-one-character-counterexample) shows the failure mechanism. A prediction can omit part of the requirement. Checking the implementation against that prediction can then reinforce the mistake.
+
+## Does an independent prediction catch shared mistakes?
+
+We replayed the same 1,575 wrong and 2,285 verified finishes from the explicit comparison arm. We excluded 436 timeouts from sign-off. Agreement between wrappers let 730 wrong claims through. Requiring agreement with the agent’s first prediction let 585 through and withheld 502 verified finishes. Using a separate prediction from original Glimmer with the syntax guide let 28 wrong claims through and withheld 309 verified finishes. A missing prediction withholds approval. This comparison changes the model and prompt together. It measures filtering on saved trajectories. A flagged task still needs repair.
+
+The [outage study](recovery/README.md) tests a different response to missing evidence. All retry-trained seeds learned to report a persistent outage. A scripted retry did equally well on that condition. After a transient failure, training added 14 verified repairs over the rule across 768 attempts. One seed supplied 13 of those gains.

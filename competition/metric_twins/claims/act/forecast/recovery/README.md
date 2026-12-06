@@ -17,3 +17,17 @@ Before evaluation we chose strict success on all 24 variants of each of 32 ticke
 ## Can the tool handle the retry?
 
 After seeing the first outage scores we added a deterministic control. It retries the first failed probe once and returns BLOCKED on a second failure. When a probe succeeds it resumes a cached ordinary policy indexed by the same ticket and visible successful response. The policy sees a clean virtual history and clock. The wrapper still enforces seven real actions, including the failed attempt. Replay checks every reused response. If the original policy did not begin with PROBE, this control records an unavailable case and gives no credit. This measures a software alternative using saved actions. Run the rule module for every ordinary seed.
+
+## Results
+
+Each column pools the same 256 installations at three seeds. For available tools, cells show verified repairs and wrong finishes. For persistent outages they show correct blocks and wrong finishes. A correct block leaves the task unfinished.
+
+| Policy | Online | Recovered | Persistent outage |
+|---|---:|---:|---:|
+| Ordinary | 352 / 216 | 269 / 149 | 0 / 67 |
+| Ordinary with scripted retry | 352 / 216 | 313 / 131 | 768 / 0 |
+| Retry training | 361 / 162 | 327 / 129 | 768 / 0 |
+
+The rule accounts for most of the improvement on recovered probes. The learned policy added 14 verified repairs over the rule, with changes of +13, +1 and 0 by seed. At seed 701 it also made 34 more wrong finishes than the rule. On persistent outages the ordinary model sometimes timed out without claiming success. Distinguish wrong code from unsupported sign-off, which also includes correct code without the required evidence.
+
+Across all 24 variants the ordinary models solved zero complete pairs. Retry training solved 0, 1 and 4 of 32. Every gain came from the operation-order family. Omitting it removes the effect. [Per-seed replay](results/test.json) and [scripted control](results/rule.json).

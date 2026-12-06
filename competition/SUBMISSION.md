@@ -6,6 +6,8 @@ We used Halo LoRA to teach Glimmer to write an executable prediction before it s
 
 **The primary comparison failed.** On 179 held-out pairs, ordinary training solved 148, 88 and 35 across three seeds. Adding prediction and explicit disagreement labels solved 14, 28 and 102. In a [replayable failure](metric_twins/claims/act/forecast/scale/README.md#a-passing-test-with-a-one-character-counterexample), both wrappers agree with a prediction that omits a requirement.
 
+A separate [outage study](metric_twins/claims/act/forecast/recovery/README.md) found that a scripted retry reproduced most of the benefit of training on tool failures.
+
 We chose prediction alone, seed 503, from development before reading final scores. Its held-out comparison is pending.
 
 The selected adapter scored 30 of 32 on ARC-Easy against 32 for original Glimmer. Formatting rose from 26 to 32 of 32. The tasks share operation families and restrict Python expressions and actions. Prompt sensitivity and scripted controls matter when interpreting gains.
