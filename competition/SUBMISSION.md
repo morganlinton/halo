@@ -6,11 +6,11 @@ Team lead: @morganlinton
 
 ## Two wrong claims among 3,326 accepted finishes
 
-A wrong finish means the agent said “done” on a broken repair. Halo LoRA taught Glimmer to predict two Python functions before editing. Original Glimmer independently predicted the goal. A script checked the patch and could retry once.
+A wrong finish means the agent said “done” on a broken repair. We used Halo LoRA to train Glimmer to predict expected behavior before editing. Original Glimmer predicted it separately. A script checked the patch and could retry once.
 
-Across three writers on the same 179 pairs, requiring either extra adapter to agree withheld 122 wrong and 118 correct claims. That left **3,324 verified, 2 wrong and 970 unresolved**. Wrong claims fell from 2.886% to 0.047% of all attempts. The paired reduction was 2.840 percentage points (95% bootstrap interval 2.025–3.678). Among accepted finishes, 0.060% were wrong.
+Across three writers on the same 179 pairs, we checked two extra adapters. Requiring at least one to agree withheld 122 wrong and 118 correct claims without changing any code. That left **3,324 verified, 2 wrong and 970 unresolved**. Wrong claims fell from 2.886% to 0.047% of all attempts. The paired reduction was 2.840 percentage points (95% bootstrap interval 2.025–3.678). Among accepted finishes, 0.060% were wrong.
 
-**Both errors repeated one installation.** Writers 503 and 593 passed when voter 547 backed replacing `:` with `Q` instead of `Q` with `:`. [Intervals and family breakdown](metric_twins/claims/act/forecast/DECEMBER.md#uncertainty-and-shared-errors) keep repeated observations together. These exploratory estimates apply to the tested families.
+**Both errors came from the same request and installation.** Writers 503 and 593 passed when voter 547 backed replacing `:` with `Q` instead of `Q` with `:`. [Intervals and family breakdown](metric_twins/claims/act/forecast/DECEMBER.md#uncertainty-and-shared-errors) keep repeated observations together. These exploratory estimates apply to the tested families.
 
 ### Selected writer · 443 → 39 → 1 → 0 wrong finishes
 
@@ -24,11 +24,9 @@ Across three writers on the same 179 pairs, requiring either extra adapter to ag
 | DeepSeek review and retry | 984 | 0 | 448 |
 | DeepSeek and script alone | 1212 | 0 | 220 |
 
-Retrying fixed 357 wrong repairs but broke 3 correct ones. Extra votes filter claims without editing code. The exploratory rule checks both extra adapters and accepts agreement from either. Requiring both withheld the last wrong finish and 139 more correct ones. Unresolved includes timeouts and withheld claims. DeepSeek used one prediction per request in this table. A separate exploratory second-call policy with Glimmer approval verified 1,336 finishes with zero wrong.
+Retrying fixed 357 wrong repairs but broke 3 correct ones. Unanimity withheld the last error and 139 more correct finishes. Unresolved includes timeouts and withheld claims. DeepSeek used one prediction and scripted repair. Allowing a second call with Glimmer approval verified 1,336 finishes with zero wrong.
 
-**Why agreement can fail.** All 39 wrong retries followed wrong reviewer predictions. Both helpers needed repair in 38. In 20 the reviewer predicted exactly the opposite request. In the [replayed example](space/index.html), two reviewers agreed to reverse a substitution.
-
-Disagreement left 1,008 verified, 3 wrong and 421 unresolved for seed 503. [Combined rules](metric_twins/claims/act/forecast/DECEMBER.md#combined-rules-and-the-decision-frontier) did not improve either-vote approval across writers.
+All 39 wrong retries followed wrong predictions. Both helpers needed repair in 38. In 20 the reviewer predicted exactly the opposite request. [Replay an example](space/index.html). A [disagreement filter](metric_twins/claims/act/forecast/DECEMBER.md#combined-rules-and-the-decision-frontier) left 1,008 verified, 3 wrong and 421 unresolved.
 
 ## The selected adapter solved 40/179 held-out pairs
 
@@ -40,9 +38,10 @@ We chose seed 503 on development data. A whole pair requires verified finishes f
 
 **Full retraining remains unverified.** Three evaluations reproduced both saved action logs. A separate refit ran 20 of 234 steps. Loss first visibly differed at step three for an unknown reason.
 
-**How to reproduce.** Replay review on CPU. For the writer comparison, [mount weights in the pinned image](metric_twins/claims/act/forecast/scale/RERUN.md) and allow 42 minutes plus setup on one H200. Training used length 1,024 and microbatch 1 with 18 accumulation steps. Greedy evaluation used seed 41 and batches up to 24.
+**Reproduce.** Replay saved votes on CPU. For the writer comparison, [mount weights in the pinned image](metric_twins/claims/act/forecast/scale/RERUN.md) and allow 42 minutes plus setup on one H200.
 
 ```sh
+python -m competition.metric_twins.claims.act.forecast.scale.risk
 python -m competition.metric_twins.claims.act.forecast.scale.thresholds --selected
 # H200 with the selected adapter mounted
 bash "${METRIC_TWINS_ROOT:-.}/competition/metric_twins/claims/act/forecast/scale/compare.sh" /tmp/repair-eval /tmp/selected
