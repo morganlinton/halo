@@ -14,7 +14,7 @@ Wrong claims fell from 2.886% to 0.047% of all attempts. The paired reduction wa
 
 **Both errors came from the same request and installation.** Voter 547 backed the reviewer’s reversed substitution. For input `Q-`, the request gives `:` and the reviewer predicts `Q`. Writer 503 was already wrong. Scripted retry replaced writer 593’s correct repair.
 
-A [post hoc DeepSeek check](metric_twins/claims/act/forecast/DECEMBER.md#can-another-model-catch-the-shared-error) withheld both errors without losing verified finishes, but both catches depended on adapter 593 and one installation. We kept the original rule.
+A [post hoc DeepSeek check](metric_twins/claims/act/forecast/DECEMBER.md#can-another-model-catch-the-shared-error) withheld both errors without losing verified finishes, but both catches depended on adapter 593 and one installation. Using longer retries for missing DeepSeek predictions withheld 38 correct finishes. We kept the original rule.
 
 **Training alone failed the safety criterion.** It produced 384 additional wrong finishes. The selected adapter solved 40/179 whole pairs. Full independent retraining remains unverified.
 

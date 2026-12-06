@@ -40,7 +40,7 @@ def check_control(rows, expected):
         raise ValueError("Either-vote control changed")
 
 
-def writers():
+def writers(observe=None):
     root = ROOT / "results"
     guided = plans(root / "base/guidedfinal.jsonl.gz")
     votes = {s: plans(root / f"plan1-{s}/final.jsonl.gz") for s in SEEDS}
@@ -71,6 +71,8 @@ def writers():
             rules["no_retry"] = not replacing
             # Grading is used only after computing the filters.
             result = decide({key: state}, guided, others, minimum_votes=1)["agreement"]
+            if observe is not None:
+                observe(seed, key, state.ticket, prediction, outside, [v[key] for v in votes.values()], result)
             record(totals, rules, result["verified"], result["wrong"], outside is None)
         check_control(totals, controls[str(seed)]["1"])
         results[str(seed)] = totals

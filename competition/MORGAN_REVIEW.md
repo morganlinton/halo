@@ -16,7 +16,7 @@ Both errors repeated one reversed substitution. Writer 503 was already wrong. Sc
 
 ### Morgan’s approvals
 
-- [ ] Keep either vote. Unanimity withheld another 1,495 correct finishes. The [DeepSeek check](metric_twins/claims/act/forecast/DECEMBER.md#can-another-model-catch-the-shared-error) caught both errors only with adapter 593. Keep it exploratory.
+- [ ] Keep either vote. Unanimity withheld another 1,495 correct finishes. The [DeepSeek check](metric_twins/claims/act/forecast/DECEMBER.md#can-another-model-catch-the-shared-error) caught both errors only with adapter 593. Longer retries withheld 38 correct finishes. Keep it exploratory.
 - [ ] Accept disclosure of the failed training safety criterion (384 additional wrong finishes) and 40/179 held-out pairs for writer 503. [Full retraining remains unverified](metric_twins/claims/act/forecast/scale/RERUN.md). Loss diverged at step 3 of a 20/234-step refit.
 - [ ] Confirm team, attribution, teacher rights, licenses and redacted session choices. Approve public code, artifacts, article and X copy. Reserve final review for step 6.
 
@@ -39,7 +39,7 @@ All times Pacific. Nothing publishes automatically. Review now or run steps 1–
 2. Publish artifacts. Pin revisions. Download signed out into empty folders. Verify [13 hashes](metric_twins/claims/act/forecast/scale/HUB_SHA256SUMS), licenses, adapter load and splits (4,212 train, 48 validation, 179 test).
 3. Push approved HEAD to verified public `work` with final review off. Local `work` is stale. Keep the private copy and tag private.
 4. **Afternoon.** Publish the Space. Test links and demo signed out. Post the approved Space link on X.
-5. Stage pinned instructions, branch, URLs above, `finetune.post`, `partner.url`, applicable video and session disclosures. Remove draft wording. Save one manifest commit for release. History exceeds 96 MB of 100 MB. Each revision adds about 1.6 MB.
+5. Stage pinned instructions, branch, URLs above, `finetune.post`, `partner.url`, applicable video and session disclosures. Remove draft wording. Save one manifest commit for release. History exceeds 98 MB of 100 MB. Reserve about 1.47 MB for the final manifest and check staged history before committing.
 6. **Before evening.** Read [section 7](submission.yaml) together. Only with separate approval set `final_review: true`. Check schema, replay, secrets and projected size. Commit once. Push identical commits privately and publicly. Verify hashes and access. Allow multiple App cycles. Stop pushes at cutoff.
 
 **Failure plan.** Keep final review off. Approve replacement names and update every link. Retry incomplete uploads and verify fresh downloads. Hold X and submission until checks pass. Never force-push.

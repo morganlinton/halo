@@ -566,3 +566,27 @@ The private remote at `fe785493` passed 337 tests and 11 subtests. The documente
 We pushed only to a temporary local Git destination for the mock public branch and cloned it back. A loopback server served the staged Space and artifacts. All 13 downloaded files matched the recorded hashes. The offline dataset loader opened 4,212 training rows, 48 validation pairs and 179 test pairs. The adapter config and digest matched the archive. The proposed Hub names were unused when checked. This verifies local packaging. Actual Hub uploads, clean anonymous downloads, live links and a new GPU refit remain unverified.
 
 The working history exceeds 96 MB. To stay below 100 MB, stage release links and final approval together. Before committing, count the union of unique changed historical blobs and new staged blobs relative to the manifest base. Check every file against the 10 MB limit. The private release checklist records the order and failure path.
+
+## Does the DeepSeek veto survive a change in coverage?
+
+**Keep candidate 1.** We designed this diagnostic after inspecting both errors. The rule compares predicted behavior and never reads a seed, ticket ID or expected answer. But we chose the corroboration threshold with the failures already visible. Both catches concern installation `96fc3131b4e731/0/00`. Leave that installation out and the rule changes no decision. These are two writers repeating one error.
+
+Starting with either vote, withhold a finish if DeepSeek disagrees and at least one adapter backs its alternative. Count the writer among possible corroborators. Missing predictions allow the finish through. The last column fills missing responses from saved calls with a longer output allowance (4,096 instead of 1,280 tokens). All cells show verified / wrong / unresolved.
+
+| Writer or operation | Either vote | First response veto | Retry missing |
+|---|---:|---:|---:|
+| 503 | 1004/1/427 | 1004/0/428 | 994/0/438 |
+| 547 | 1133/0/299 | 1133/0/299 | 1117/0/315 |
+| 593 | 1187/1/244 | 1187/0/245 | 1175/0/257 |
+| All | 3324/2/970 | 3324/0/972 | 3286/0/1010 |
+| Prefix or global deletion, replace | 365/0/163 | 365/0/163 | 365/0/163 |
+| Suffix or global deletion, replace | 970/2/372 | 970/0/374 | 970/0/374 |
+| Double and delete | 480/0/192 | 480/0/192 | 442/0/230 |
+| Delete and replace | 1264/0/80 | 1264/0/80 | 1264/0/80 |
+| Prefix or suffix removal, replace | 245/0/163 | 245/0/163 | 245/0/163 |
+
+The two sets of rows describe the same attempts. Filling missing answers cost 10, 16 and 12 good finishes respectively, all in double-and-delete. Those 38 losses cover 16 installations across four requests from four pairs. On every loss the original reviewer matched the reference function. DeepSeek and a corroborating adapter backed an incorrect alternative. We checked the reference only after the vote. A dispute only withholds a claim. It fixes no code. With zero corroborators required, the first responses cost 12 correct finishes. Requiring two or three restores both errors. Neither extreme reproduces the apparent free gain.
+
+Both catches were in direction 0 above the median of 23 words. The first-response veto left shorter requests at 1751/0/493 and changed longer requests from 1573/2/477 to 1573/0/479. None of the 358 configurations (family, letters, tools, direction and depth) has matched alternate wording. Length mixes wording and task difficulty. The separate scripted transfer above had no residual error after voting. The 64 Linkup validation pairs have scripted checks but lack matched writer and reviewer predictions. Neither establishes paraphrase robustness.
+
+Run `python -m competition.metric_twins.claims.act.forecast.scale.stress` for [seed by family counts](scale/results/stress.json), including thresholds 0 through 3 and both directions. Full replay checks this file. A new test would need a fixed missing-response policy, blind paraphrases and errors on independent tickets. This analysis spent $0. The frozen tag and evaluation policy are unchanged. Compact YAML preserves every prior measurement and reserves space for release links.

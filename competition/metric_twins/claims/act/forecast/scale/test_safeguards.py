@@ -1,6 +1,7 @@
 import json
 
 from .safeguards import external_rules, summarize
+from .stress import veto
 from .world import ROOT
 
 
@@ -26,3 +27,13 @@ def test_every_veto_only_withholds_and_replays():
                 assert sum(row[k] - baseline[k] for k in ("verified", "wrong", "unresolved")) == 0
     pooled = result["writers"]["pooled"]
     assert pooled["omit_593"] == pooled["either"]
+
+
+def test_conflict_counts_semantic_votes_and_leaves_missing_open():
+    plan = "x"
+    outside = "x.removesuffix('-')"
+    votes = [plan, 'x.removesuffix("-")', None]
+    assert veto(plan, outside, votes, 1)
+    assert not veto(plan, outside, votes, 2)
+    assert not veto(plan, None, votes, 0)
+    assert not veto(plan, plan, votes, 0)

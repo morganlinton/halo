@@ -21,6 +21,7 @@ from .scale import (
     retry_review,
     risk,
     safeguards,
+    stress,
     thresholds,
     transfer_check,
 )
@@ -73,6 +74,7 @@ def studies():
     check(ROOT / "scale/independent_results/fallback.json", fallback.summarize())
     check(root / "thresholds.json", thresholds.summarize())
     check(root / "safeguards.json", safeguards.summarize())
+    check(root / "stress.json", stress.summarize())
     check(root / "risk.json", risk.summarize())
     check(root / "opposite-check.json", opposite_check.summarize())
     check(root / "veto-transfer.json", opposite_check.transfer())
