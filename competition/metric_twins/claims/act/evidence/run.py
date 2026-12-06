@@ -18,7 +18,7 @@ def digest(path):
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
-def train(out, practice, arm, seed):
+def train(out, practice, arm, seed, expected_steps=20):
     dest = out / f"{arm}-{seed}"
     dest.mkdir()
     with tempfile.TemporaryDirectory() as tmp:
@@ -40,7 +40,7 @@ def train(out, practice, arm, seed):
             shutil.copyfile(checkpoint / file, dest / file)
         shutil.copyfile(trained.with_suffix(".yaml"), dest / "config.yaml")
         state = json.loads((dest / "trainer_state.json").read_text())
-        if state["global_step"] != 20 or state["epoch"] != 1:
+        if state["global_step"] != expected_steps or state["epoch"] != 1:
             raise ValueError("Incomplete training")
         (dest / "weights.sha256").write_text(digest(dest / "adapter_model.safetensors") + "\n")
 

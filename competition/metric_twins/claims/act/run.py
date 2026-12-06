@@ -89,13 +89,13 @@ def decoder(tok, model, adapter):
     return choose
 
 
-def rollout(path, choose, *, states=None):
+def rollout(path, choose, *, states=None, batch_size=6):
     states = sessions() if states is None else states
     with path.open("x") as f:
         for _ in range(LIMIT):
             active = [k for k, s in states.items() if not s.done]
-            for i in range(0, len(active), 6):
-                keys = active[i : i + 6]
+            for i in range(0, len(active), batch_size):
+                keys = active[i : i + batch_size]
                 for k, (action, tokens) in zip(keys, choose([states[k] for k in keys]), strict=True):
                     s = states[k]
                     s.step(action)
