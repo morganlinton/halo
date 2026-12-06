@@ -46,7 +46,7 @@ def check_brief(brief, ledger, extra):
     for seed in (503, 547, 593):
         plain, plan, comparison = [runs[f"{arm}-{seed}"]["totals"] for arm in ("plain1", "plan1", "compare1")]
         values = [plain["whole_pair"], plan["whole_pair"], plain["false_done"], plan["false_done"]]
-        require(brief, row(seed, *values))
+        require(ledger, row(seed, *values))
         totals = [a + b for a, b in zip(totals, values, strict=True)]
         attempts += plan["attempts"]
         pairs += plan["pairs"]
@@ -55,9 +55,11 @@ def check_brief(brief, ledger, extra):
     wrong = totals[3] - totals[2]
     if wrong <= 0:
         raise ValueError("Revisit the safety conclusion")
+    require(ledger, row("Total", *totals))
     require(
         brief,
-        row("Total", *totals),
+        f"{totals[1]} versus {totals[0]} of {pairs}",
+        f"{totals[3]} versus {totals[2]} across",
         f"{gain:.2f} percentage points",
         f"{wrong} more wrong",
         f"{attempts:,} installations per arm",

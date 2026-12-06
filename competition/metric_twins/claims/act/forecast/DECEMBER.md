@@ -1,5 +1,16 @@
 # Can Glimmer tell when its repair works?
 
+## One-pass comparison by training seed
+
+| One pass | Ordinary pairs | Prediction pairs | Ordinary wrong | Prediction wrong |
+| --- | ---: | ---: | ---: | ---: |
+| 503 | 148 | 40 | 26 | 443 |
+| 547 | 88 | 167 | 119 | 27 |
+| 593 | 35 | 139 | 60 | 119 |
+| Total | 271 | 346 | 205 | 589 |
+
+The same 179 pairs recur across seeds. Training ran on different providers for ordinary and prediction-only arms. The pooled difference does not imply a consistent seed effect.
+
 ## Which wrong finishes did review prevent?
 
 On the selected writer’s 1,432 installations, guided original Glimmer reviewed the proposed result against its own prediction. Review alone accepted 651 correct finishes and no wrong ones. It withheld 35 correct claims alongside all 443 wrong ones. The other 303 installations had timed out.
@@ -7,6 +18,21 @@ On the selected writer’s 1,432 installations, guided original Glimmer reviewed
 One scripted retry on rejected claims corrected 357 wrong repairs. Of the 443 initially wrong, 36 still ended wrong and 50 stayed unresolved. Of the 35 rejected correct repairs, the retry broke three and left 32 unresolved. That accounts for all 39 wrong finishes and 385 unresolved attempts after retry. A gate can therefore look safe by withholding work, and an automatic retry can damage working code. Report verified, wrong and unresolved together. These retrospective counts reuse the same installations.
 
 Replay the [saved decisions](scale/results/retry-review.json) from the checkout root with `python -m competition.metric_twins.claims.act.forecast.scale.thresholds --selected`. The output compares the writer, review, retry, at least one extra vote and both extra votes (agreement).
+
+### Where the reviewer still signed off incorrectly
+
+Replay the selected seed with `python -m competition.metric_twins.claims.act.forecast.scale.residuals`. Each row below includes the same 358 requests. A working helper already implements the requested behavior. The retry starts from the original installation.
+
+| Helpers initially working | Verified | Wrong | Unresolved |
+| --- | ---: | ---: | ---: |
+| Neither | 302 | 38 | 18 |
+| Second only | 232 | 1 | 125 |
+| First only | 179 | 0 | 179 |
+| Both | 295 | 0 | 63 |
+
+The 39 wrong finishes span 38 requests from 35 pairs. In every case the guided reviewer's predicted function differs from the requested function on some input. A retry can satisfy that mistaken prediction and still fail the independent grader. Requiring one more agreement lets one of those claims through. The concentration on two broken helpers is descriptive. Coverage varies sharply by installation, and the reviewer cannot see which helpers truly work. Using that hidden label to decide when to stop would invalidate the comparison.
+
+The three saved H200 repeats measure the same weights. They do not establish that an independent fit recovers this result. The [rerun record](scale/RERUN.md) separates offline reconstruction, new inference and retraining.
 
 ## Earlier studies
 
@@ -259,3 +285,11 @@ The previous manifest mistakenly reported the Hugging Face opening balance as sp
 The [rerun guide](scale/RERUN.md) separates checking recorded numbers, replaying saved actions, generating new predictions from the selected weights and fitting new weights. Only the last step could establish whether independent training reproduces the score.
 
 Local verification passed Ruff, the full saved-action replay, 321 project tests and 11 subtests. The point audit also passed from a clean export of the staged competition files. These later checks ran locally. The pinned image results above cover the earlier revision.
+
+### Private judge rehearsal on December 6
+
+Starting with a full clone at 893f75b9 and the proposed changes, we invoked the fit command with a fresh home directory, offline Hub access and a temporary output path. A local process guard stopped execution immediately before launching scripts/training/sft.py. The regenerated 4,212 rows matched the archived digest. The emitted trainer YAML matched selected.yaml after normalizing only the dataset and output paths. The Hub card reader parsed all three staged cards. Their split paths resolved to 4,212 training examples, 48 development pairs and 179 test pairs. The check ends before optimizer steps. No credits were spent and no public download of our artifacts was tested.
+
+A separate local check used Hugging Face Datasets 4.8.5 with Hub access disabled. Calling `load_dataset` on each staged dataset directory loaded exactly the train, validation and test counts above. The training split exposed only messages. The validation and test splits exposed the ticket fields. This packaging check adds no dependency to the Halo run. The proposed repository names in [Morgan’s checklist](../../../../MORGAN_REVIEW.md) were unused when checked.
+
+The local project suite passed 325 tests and 11 subtests. Full saved-action replay passed. The manifest audit matched 11,723 points. These checks ran locally after the earlier image rehearsals. They add no new GPU evidence.

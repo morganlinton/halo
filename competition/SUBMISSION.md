@@ -1,23 +1,14 @@
 # Metric Twins · Can a coding agent tell when it is done?
 
-Meta post-training (`ft-meta`) on `meta-models/Muse-Glimmer-30B`. Team lead: @morganlinton
+**Track** · Meta post-training (`ft-meta`), `meta-models/Muse-Glimmer-30B`. Modal and Nebius best-use entries. Proposed public branch `work`.
 
-**How often does an agent say “done” on a broken repair?** On the same 1,432 installations, guided review and one scripted retry cut wrong finishes from 443 to 39. This retrospective result depends on extra work at inference. Training alone failed the safety test below.
+Team lead: @morganlinton
 
-Two Python wrappers can pass a weak test and still be wrong. We used Halo LoRA to teach Glimmer to predict the requested behavior before probing, editing and checking its work. A separate checker searches for counterexamples. A whole pair requires verified finishes for both requests on all four installations.
+**What changed and why.** A passing test can miss a broken Python wrapper. We used Halo LoRA to teach Glimmer to predict behavior before editing. Guided original Glimmer independently predicts what to test. In retrospective replay, review and one scripted retry cut wrong finishes from **443 to 39**.
 
-**Prediction failed our safety criterion.** We required no increase in wrong finishes. Each seed saw the same 179 held-out pairs.
+**Result.** Prediction failed our safety criterion. Against ordinary training it solved 346 versus 271 of 537 pair attempts (+13.97 percentage points) but made **384 more wrong finishes** (589 versus 205 across 4,296 installations per arm). The same 179 held-out pairs recur across three seeds. Both requests must pass on all four installations. Our primary comparison added labels and solved 144/537.
 
-| One pass | Ordinary pairs | Prediction pairs | Ordinary wrong | Prediction wrong |
-| --- | ---: | ---: | ---: | ---: |
-| 503 | 148 | 40 | 26 | 443 |
-| 547 | 88 | 167 | 119 | 27 |
-| 593 | 35 | 139 | 60 | 119 |
-| Total | 271 | 346 | 205 | 589 |
-
-Prediction gained 13.97 percentage points across 537 pair attempts but made 384 more wrong claims across 4,296 installations per arm. Our primary experiment added comparison labels and solved 144/537 after one pass. Two passes reversed that ranking as ordinary training deteriorated. The two-pass arms used different providers.
-
-**We kept development seed 503 at 40/179.** Original Glimmer timed out throughout. Guided original with scripted actions solved 134 pairs. ARC-Easy fell from 32/32 to 30/32. All 443 wrong finishes from the selected writer began with an incorrect prediction.
+We kept development seed 503 at 40/179. Original Glimmer timed out throughout. Guided original with scripted actions solved 134 pairs. All 443 wrong finishes began with a wrong prediction.
 
 | Retrospective policy, 1,432 installations | Verified | Wrong | Unresolved |
 | --- | ---: | ---: | ---: |
@@ -29,19 +20,21 @@ Prediction gained 13.97 percentage points across 537 pair attempts but made 384 
 | DeepSeek review and retry | 984 | 0 | 448 |
 | DeepSeek and script alone | 1212 | 0 | 220 |
 
-Review alone withheld every wrong claim here. Retrying fixed 357 wrong repairs but broke 3 correct ones. DeepSeek with the script alone outperformed the reviewed writer. Unresolved includes withheld claims and timeouts. The middle threshold was exploratory. Requiring both votes withheld one more wrong finish and 139 more correct ones.
+Unresolved includes timeouts and withheld claims. Retrying fixed 357 wrong repairs but broke 3 correct ones. Extra votes only filter claims. The exploratory middle rule left one error. Unanimity withheld that error and 139 more correct finishes.
 
-On 16 fresh pairs, three-way agreement cut wrong finishes from 9 to 0 and cost 11 verified finishes (107 to 96) under scripted repair. The full fresh agent run timed out after 54 of 128 episodes. We report no full score. Separately, Linkup informed 64 Python version pairs. The scripted teacher passed 512 cases. Glimmer has no score on them.
+**Limits.** All 39 wrong retries followed incorrect reviewer predictions. Both helpers needed repair in 38. ARC-Easy fell from 32/32 to 30/32. On 16 fresh pairs with scripted repair, agreement cut errors from 9 to 0 and cost 11 verified finishes (107 to 96). The fresh writer finished 54 of 128 episodes before timeout, so has no full score. Linkup informed 64 Python version pairs. The scripted teacher passed 512 cases. Glimmer has no score there.
 
-**Reproduce from the checkout root.** The CPU command replays Glimmer review from saved actions. The H200 command scores the original and selected writer only. First follow the [mount and image instructions](metric_twins/claims/act/forecast/scale/RERUN.md). Three H200 evaluations matched both saved action logs exactly. The partial refit ran 20 of 234 steps. Loss first visibly differed at step three for an unresolved reason. Full retraining remains unverified.
+**Full retraining remains unverified.** Loss first visibly differed at step three of a 20/234-step refit. The cause is unknown. Three saved-weight evaluations matched both action logs.
+
+**How to reproduce.** Replay review on CPU. For the writer comparison, [mount weights in the pinned image](metric_twins/claims/act/forecast/scale/RERUN.md) and allow 42 minutes plus setup on one H200. Training used length 1,024 and microbatch 1 with 18 accumulation steps. Greedy evaluation used seed 41 and batches up to 24.
 
 ```sh
 python -m competition.metric_twins.claims.act.forecast.scale.thresholds --selected
 # H200 with the selected adapter mounted
-bash competition/metric_twins/claims/act/forecast/scale/compare.sh /tmp/repair-eval /tmp/selected
+bash "${METRIC_TWINS_ROOT:-.}/competition/metric_twins/claims/act/forecast/scale/compare.sh" /tmp/repair-eval /tmp/selected
 ```
 
-[Image and weights](metric_twins/claims/act/forecast/scale/RERUN.md) · [Results, attribution and spending](metric_twins/claims/act/forecast/DECEMBER.md) · [Review checklist](MORGAN_REVIEW.md). Public branch and links await approval.
+**What it builds on.** Halo’s Glimmer recipe, Meta weights and Nebius teacher outputs. See [all credits and revisions](submission.yaml), [seed results and spending](metric_twins/claims/act/forecast/DECEMBER.md) and [pending publication steps](MORGAN_REVIEW.md).
 
 ## Acknowledgment
 

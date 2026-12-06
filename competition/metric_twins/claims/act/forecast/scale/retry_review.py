@@ -42,7 +42,7 @@ def scripted(original, prediction):
     return grade(candidate)
 
 
-def evaluate(path, split, predictions, voters, *, minimum_votes=2):
+def replay(path, split):
     states = sessions(split)
     for line in gzip.decompress(path.read_bytes()).splitlines():
         row = json.loads(line)
@@ -50,7 +50,11 @@ def evaluate(path, split, predictions, voters, *, minimum_votes=2):
         state.step(row["action"])
         if state.history[-1][1] != row["feedback"]:
             raise ValueError("Replay mismatch")
-    return decide(states, predictions, voters, minimum_votes=minimum_votes)
+    return states
+
+
+def evaluate(path, split, predictions, voters, *, minimum_votes=2):
+    return decide(replay(path, split), predictions, voters, minimum_votes=minimum_votes)
 
 
 def decide(states, predictions, voters, *, minimum_votes=2):
