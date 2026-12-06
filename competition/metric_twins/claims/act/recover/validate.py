@@ -10,11 +10,11 @@ from transformers import AutoTokenizer
 from ....muse.predict import MODEL, REVISION, TEMPLATE
 
 
-def main(root, out):
+def main(root, out, arms=("ordinary", "recovery")):
     tok = AutoTokenizer.from_pretrained(MODEL, revision=REVISION)
     tok.chat_template = TEMPLATE.read_text()
     report = {}
-    for arm in ("ordinary", "recovery"):
+    for arm in arms:
         path = root / arm / "vanilla.jsonl"
         lengths = []
         for line in path.read_text().splitlines():

@@ -125,3 +125,61 @@ def test_predeclared_rule_rejects_more_false_completions(tmp_path):
     assert compare(tmp_path)["promising"]
     save("recovery", 107, 3, 2)
     assert not compare(tmp_path)["promising"]
+
+
+def test_runtime_is_the_only_difference_before_opposite_decisions():
+    from . import dependency, feedback, tasks  # noqa: PLC0415
+
+    def targets(rows):
+        return Counter("TRY" if (a := r["messages"][-1]["content"]).startswith("TRY ") else a for r in rows)
+
+    assert targets(feedback.examples()) == targets(lessons(True))
+    assert {s.token for s in feedback.FRESH}.isdisjoint(
+        s.token for s in tasks.PRACTICE + tasks.QUIZ + dependency.PACKAGES
+    )
+    for cases in (feedback.sessions(), dependency.sessions(tasks.PRACTICE, unfinished=True, practice=True)):
+        for k, a in cases.items():
+            if not k.endswith("-0"):
+                continue
+            b = cases[k[:-1] + "1"]
+            for action in [
+                "CHECK",
+                "EDIT clean " + a.spec.expression(),
+                "CHECK",
+                "TRY " + repr(a.spec.sample(8 if a.spec.kind == "collapse" else 3 if a.code["display"] != "x" else 2)),
+            ]:
+                assert a.messages() == b.messages()
+                for s in (a, b):
+                    s.step(action)
+            assert a.checked and b.checked and a.messages() != b.messages()
+            assert bool(a.failures(True)) != bool(b.failures(True))
+            a.blind = b.blind = True
+            assert a.messages() == b.messages()
+
+
+def test_feedback_pairs_require_visible_evidence(tmp_path):
+    from . import feedback  # noqa: PLC0415
+
+    def choose(batch):
+        for s in batch:
+            actions = [
+                "CHECK",
+                "EDIT clean " + s.spec.expression(),
+                "CHECK",
+                "TRY " + repr(s.spec.sample(8 if s.spec.kind == "collapse" else 3)),
+            ]
+            if (
+                s.code["display"] != s.rules["display"].answer
+                or len(s.history) > 4
+                and s.history[4][0].startswith("EDIT")
+            ):
+                actions.extend(["EDIT display " + s.rules["display"].answer, "CHECK"])
+            yield actions[len(s.history)] if len(s.history) < len(actions) else "DONE", 1
+
+    path = tmp_path / "oracle.jsonl"
+    rollout(path, choose, states=feedback.sessions())
+    totals = feedback.report(path)["totals"]
+    assert (totals["pairs_after_try"], totals["observed_repairs"], totals["keep_verified"]) == (16, 16, 16)
+    masked = tmp_path / "oracle-blind.jsonl"
+    path.rename(masked)
+    assert feedback.report(masked)["totals"]["pairs_after_try"] == 0

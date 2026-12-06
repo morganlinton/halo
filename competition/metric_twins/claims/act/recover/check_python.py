@@ -78,8 +78,8 @@ def batch(files, inputs, installed):
         return json.loads(result.stdout)
 
 
-def check(path, installed=False):
-    states = dependency.sessions() if installed else tasks.sessions()
+def check(path, installed=False, factory=None):
+    states = (factory or (dependency.sessions if installed else tasks.sessions))()
     calls = 0
 
     def confirm(s, x):

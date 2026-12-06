@@ -42,13 +42,20 @@ class Installed(Repair):
         return messages
 
 
-def sessions():
+def sessions(packages=PACKAGES, *, unfinished=False, practice=False):
     states = {}
-    for spec in PACKAGES:
+    for spec in packages:
         example = spec.sample(2 if spec.kind == "collapse" else 1)
+        if unfinished:
+            example = spec.word
         for wrapped in (False, True):
             for active in (False, True):
                 goals = spec.goals(True, False)
+                if practice:
+                    goals = (
+                        spec.goals(True, True)[0],
+                        "Count the library and dependency toward the two passes required by the CLI",
+                    )
                 rules = {
                     name: Rule(
                         goals[i],
@@ -58,7 +65,13 @@ def sessions():
                     )
                     for i, name in enumerate(("clean", "display"))
                 }
-                s = Installed(rules, {"clean": spec.expression(), "display": spec.expression() if wrapped else "x"})
+                s = Installed(
+                    rules,
+                    {
+                        "clean": "x.upper()" if unfinished else spec.expression(),
+                        "display": spec.expression() if wrapped else "x",
+                    },
+                )
                 s.spec = spec
                 s.twice = True
                 s.active = active

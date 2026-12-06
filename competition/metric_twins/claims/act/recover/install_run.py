@@ -5,23 +5,30 @@ import hashlib
 from pathlib import Path
 
 from ..run import decoder, load_base, rollout
-from .dependency import sessions
+from . import dependency, feedback
 
 
 def main():
-    from peft import PeftModel  # noqa: PLC0415
-
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("out", type=Path)
     parser.add_argument("previous", type=Path)
     parser.add_argument("study", type=Path)
     parser.add_argument("--extra", action="store_true")
+    parser.add_argument("--feedback-seeds", type=int, choices=range(4), default=0)
     args = parser.parse_args()
+    from peft import PeftModel  # noqa: PLC0415
+
     tok, model = load_base()
     root = Path("competition/metric_twins/claims/act")
     arms = ["base", "previous", "ordinary-41", "recovery-41", "recovery-41-blind"]
     if args.extra:
         arms.extend(["ordinary-73", "recovery-73", "ordinary-107", "recovery-107"])
+    factory = dependency.sessions
+    if args.feedback_seeds:
+        factory = feedback.sessions
+        arms = ["base"]
+        for seed in feedback.SEEDS[: args.feedback_seeds]:
+            arms.extend([f"{a}-{seed}" for a in ("ordinary", "recovery", "feedback")] + [f"feedback-{seed}-blind"])
     loaded = set()
     for arm in arms:
         name = arm.removesuffix("-blind")
@@ -33,6 +40,9 @@ def main():
                     if name == "previous"
                     else root / "recover/results" / name / "weights.sha256"
                 )
+                if name.startswith("feedback-"):
+                    weights = args.out / name
+                    digest_path = weights / "weights.sha256"
                 with (weights / "adapter_model.safetensors").open("rb") as f:
                     if hashlib.file_digest(f, "sha256").hexdigest() != digest_path.read_text().strip():
                         raise ValueError("Unexpected checkpoint")
@@ -42,7 +52,7 @@ def main():
                     model = PeftModel.from_pretrained(model, str(weights), adapter_name=name)
                 loaded.add(name)
             model.set_adapter(name)
-        states = sessions()
+        states = factory()
         for s in states.values():
             s.blind = arm.endswith("-blind")
         rollout(args.out / (arm + ".jsonl"), decoder(tok, model, None), states=states)

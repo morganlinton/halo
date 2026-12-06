@@ -10,8 +10,8 @@ from .tasks import sessions
 from .world import argument
 
 
-def replay(path):
-    states = sessions()
+def replay(path, factory=sessions):
+    states = factory()
     observations = {
         k: {"tokens": 0, "probes": 0, "informative": False, "caught": False, "repaired": False, "edited": False}
         for k in states

@@ -41,3 +41,30 @@ python -m "$m.score" /tmp/trained.jsonl
 The earlier coding pilot is a separate checkpoint. Use the same prediction command with its path. The private launchers expect the mounted checkpoints and a clean source archive. The installation runner takes a new output folder, the earlier pilot adapter and a folder containing the new adapters named by arm and seed. Its optional extra flag includes the remaining seeds. Only the installation implementation is hidden. The protocol tells every model that two possible versions exist.
 
 The independent replay regenerates the lesson bytes, checks the training schedules, rebuilds actions and executes the reconstructed Python entry points on every recorded observation and final grading input. Identical executions are cached. A second specification uses regular expressions on additional combinations of case, punctuation, Unicode and whitespace. This broader check was added during the run before inspecting predictions. It leaves the primary score unchanged. Blind traces retain actual observations for auditing. The prompt builder masks those observations before the next model call. A probe that would expose an error in a blind trace does not establish that the model saw it.
+
+## When only the output can tell you what to fix
+
+The installation check starts with a working library. A second, exploratory study starts with a broken library and teaches the model to use runtime evidence. We designed it after seeing the first recovery run. Freeze its new quiz before inference. No training uses any quiz trace.
+
+Each practice pair has identical code, request and ordinary test results through the first repair. The same extra input then produces different outputs. In one installation the correct next action is to stop. In the other it is to change the wrapper. Half the pairs start with a wrapper that already transforms its input. Some probes need three markers to expose an extra pass. Practice keeps the 216 targets matched by action type and exact edits. Probe strings, prompt lengths, starting bug and dependency context change, so this comparison tests the whole curriculum.
+
+Use eight new specifications with four variants each. Compare original Glimmer, ordinary, recovery, runtime twins and runtime twins with probe outputs withheld. Run seeds in order 41, 73, 107 as the remaining credit cap permits. Report incomplete runs. The main question is how often both installations finish correctly after the first differing observation comes from TRY (16 pairs). Count actual repairs after a passing check on the 16 starts needing a wrapper change, verified finishes on the other 16, false completions and timeouts. Show the two new delimiter tasks separately. Compare matched seeds and the hidden-output control. Repeated seeds share the quiz. This is a small mechanism test on restricted Python edits.
+
+Rebuild the archived scores and offline replays from the checkout root.
+
+```sh
+m=competition.metric_twins.claims.act.recover
+python -m "$m.verify"
+python -m "$m.verify" --installed
+python -m "$m.feedback"
+python -m "$m.demo" /tmp/repairs.html
+python -m "$m.demo" /tmp/installations.html --installed
+python -m "$m.demo" /tmp/feedback.html --feedback
+```
+
+For new runtime training in the pinned image, use an empty writable output directory and fresh temporary storage. Supply the earlier study directory with the original ordinary and recovery checkpoints. The previous pilot argument is unused in this mode. Match the seed count to the checkpoints being compared.
+
+```sh
+python -m "$m.feedback_train" /tmp/runtime 41 73 107
+python -m "$m.install_run" /tmp/runtime /tmp/unused /tmp/study --feedback-seeds 3
+```

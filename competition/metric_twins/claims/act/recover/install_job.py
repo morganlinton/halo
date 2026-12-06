@@ -26,7 +26,7 @@ app = modal.App("halo-installed-twins")
     serialized=True,
     include_source=False,
 )
-def run(tag: str, previous: str, study: str, extra: bool = False):
+def run(tag: str, previous: str, study: str, extra: bool = False, feedback_seeds: int = 0):
     if not all(s.isalnum() for s in (tag, previous, study)):
         raise ValueError("Use alphanumeric names")
     root = Path("/tmp/source")
@@ -36,6 +36,22 @@ def run(tag: str, previous: str, study: str, extra: bool = False):
     volume_root = Path("/results")
     out = volume_root / tag
     out.mkdir()
+    if feedback_seeds:
+        if feedback_seeds not in (1, 2, 3):
+            raise ValueError("Use one to three seeds")
+        subprocess.run(
+            [
+                "python3",
+                "-u",
+                "-m",
+                "competition.metric_twins.claims.act.recover.feedback_train",
+                out,
+                *["41", "73", "107"][:feedback_seeds],
+            ],
+            cwd=root,
+            check=True,
+        )
+        volume.commit()
     subprocess.run(
         [
             "python3",
@@ -45,6 +61,8 @@ def run(tag: str, previous: str, study: str, extra: bool = False):
             out,
             volume_root / previous,
             volume_root / study,
+            "--feedback-seeds",
+            str(feedback_seeds),
             *(["--extra"] if extra else []),
         ],
         cwd=root,

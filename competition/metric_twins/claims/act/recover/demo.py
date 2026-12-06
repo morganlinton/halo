@@ -4,13 +4,13 @@ import argparse
 import json
 from pathlib import Path
 
-from . import dependency, installed_score, score, tasks
+from . import dependency, feedback, installed_score, score, tasks
 from .verify import BLIND, INSTALLED, PRIMARY, ROOT, read
 from .world import argument
 
 
-def trace(key, end, blind, installed):
-    s = (dependency if installed else tasks).sessions()[key]
+def trace(key, end, blind, factory):
+    s = factory()[key]
     steps = [
         {
             "action": "Starting files",
@@ -18,11 +18,11 @@ def trace(key, end, blind, installed):
             "source": s.source(),
         }
     ]
-    for action, feedback in end.history:
+    for action, observation in end.history:
         s.step(action)
         if blind and argument(action) is not None:
-            feedback = "Outputs withheld"
-        steps.append({"action": action, "feedback": feedback, "source": s.source()})
+            observation = "Outputs withheld"
+        steps.append({"action": action, "feedback": observation, "source": s.source()})
     result = s.score()
     verdict = (
         "Verified finish"
@@ -42,24 +42,32 @@ def trace(key, end, blind, installed):
     }
 
 
-def payload(root, installed):
-    cases = (dependency if installed else tasks).sessions()
+def payload(root, installed, runtime=False):
+    factory = (feedback if runtime else dependency if installed else tasks).sessions
+    cases = factory()
     data = {}
-    if installed:
+    names = INSTALLED if installed else PRIMARY + BLIND
+    if runtime:
+        root = root / "feedback"
+        names = sorted(p.stem for p in root.glob("*.jsonl"))
+    elif installed:
         root = root / "installed"
-    for name in INSTALLED if installed else PRIMARY + BLIND:
+    for name in names:
         path = root / (name + ".jsonl")
         if not path.exists():
             continue
-        states = (installed_score if installed else score).replay(path)[0]
+        states = (
+            score.replay(path, factory)[0] if runtime else (installed_score if installed else score).replay(path)[0]
+        )
         report = read(path.with_suffix(".json"))
-        totals = report["totals"] if installed else report["slices"]["all"]
+        totals = report["totals"] if installed or runtime else report["slices"]["all"]
         data[name] = {
             "scores": totals,
-            "cases": {k: trace(k, s, name.endswith("-blind"), installed) for k, s in states.items()},
+            "cases": {k: trace(k, s, name.endswith("-blind"), factory) for k, s in states.items()},
         }
     return {
-        "installed": installed,
+        "installed": installed or runtime,
+        "runtime": runtime,
         "models": data,
         "cases": {
             k: {"goal": " ".join(r.goal + "." for r in s.rules.values()), "input": s.rules["clean"].visible[0]}
@@ -68,8 +76,8 @@ def payload(root, installed):
     }
 
 
-def render(root, installed):
-    data = json.dumps(payload(root, installed), ensure_ascii=True).replace("<", "\\u003c")
+def render(root, installed, runtime=False):
+    data = json.dumps(payload(root, installed, runtime), ensure_ascii=True).replace("<", "\\u003c")
     return Path(__file__).with_name("demo.template").read_text().replace("/*DATA*/", data)
 
 
@@ -77,5 +85,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("out", type=Path)
     parser.add_argument("--installed", action="store_true")
+    parser.add_argument("--feedback", action="store_true")
     args = parser.parse_args()
-    args.out.write_text(render(ROOT, args.installed))
+    args.out.write_text(render(ROOT, args.installed, args.feedback))

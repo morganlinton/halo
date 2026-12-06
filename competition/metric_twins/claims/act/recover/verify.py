@@ -78,6 +78,10 @@ def practice(root, partial):
 def verify(root, installed, partial, record):
     if not installed:
         practice(root, partial)
+        if not partial:
+            from .compare import compare  # noqa: PLC0415
+
+            match(root / "comparison.json", compare(root))
     else:
         root = root / "installed"
     for name in INSTALLED if installed else PRIMARY + BLIND:
