@@ -58,7 +58,7 @@ run:
   config: "competition/metric_twins/claims/act/forecast/scale/results/plan1-503/config.yaml"
   gpus: 1  # GPUs it needs, 1 to 8, on one node
   hardware: "H200"  # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: null
+  minutes: 35
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -72,7 +72,7 @@ result:
   unit: "pairs out of 179"
   baseline: 0
   value: 40
-  repeats: null  # how many times you measured each side. At least 3.
+  repeats: 2  # how many times you measured each side. At least 3.
   seed: 503
   conditions: "Both directions on all four installations must end in DONE with CHECK passed and equivalent behavior. Original and trained Glimmer use the same greedy action interface on H200. The selected adapter is the first prediction-only seed, chosen from development before reading final scores. The predeclared comparison tests explicit disagreement labels against ordinary training. Independent training seeds and repeated evaluations of one checkpoint are reported separately."
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
@@ -8110,6 +8110,32 @@ result:
     - {"label": "Repair study CI renamed ordinary-401 vs original verified", "baseline": 0, "value": 11}
     - {"label": "Repair study CI renamed ordinary-401 vs original whole_pair", "baseline": 0, "value": 0}
     - {"label": "Repair study CI renamed ordinary-401 vs original witness", "baseline": 0, "value": 0}
+    - {"label": "Repair study same-job paired6a prediction vs original attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study same-job paired6a prediction vs original both_requests", "baseline": 0, "value": 215}
+    - {"label": "Repair study same-job paired6a prediction vs original confirmed", "baseline": 0, "value": 556}
+    - {"label": "Repair study same-job paired6a prediction vs original exact_plan", "baseline": 444, "value": 556}
+    - {"label": "Repair study same-job paired6a prediction vs original false_done", "baseline": 0, "value": 443}
+    - {"label": "Repair study same-job paired6a prediction vs original invalid", "baseline": 9432, "value": 232}
+    - {"label": "Repair study same-job paired6a prediction vs original pairs", "baseline": 179, "value": 179}
+    - {"label": "Repair study same-job paired6a prediction vs original preserved", "baseline": 0, "value": 159}
+    - {"label": "Repair study same-job paired6a prediction vs original same_helpers", "baseline": 0, "value": 40}
+    - {"label": "Repair study same-job paired6a prediction vs original targeted", "baseline": 0, "value": 579}
+    - {"label": "Repair study same-job paired6a prediction vs original timeout", "baseline": 1432, "value": 303}
+    - {"label": "Repair study same-job paired6a prediction vs original verified", "baseline": 0, "value": 686}
+    - {"label": "Repair study same-job paired6a prediction vs original whole_pair", "baseline": 0, "value": 40}
+    - {"label": "Repair study same-job paired6b prediction vs original attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study same-job paired6b prediction vs original both_requests", "baseline": 0, "value": 215}
+    - {"label": "Repair study same-job paired6b prediction vs original confirmed", "baseline": 0, "value": 556}
+    - {"label": "Repair study same-job paired6b prediction vs original exact_plan", "baseline": 444, "value": 556}
+    - {"label": "Repair study same-job paired6b prediction vs original false_done", "baseline": 0, "value": 443}
+    - {"label": "Repair study same-job paired6b prediction vs original invalid", "baseline": 9432, "value": 232}
+    - {"label": "Repair study same-job paired6b prediction vs original pairs", "baseline": 179, "value": 179}
+    - {"label": "Repair study same-job paired6b prediction vs original preserved", "baseline": 0, "value": 159}
+    - {"label": "Repair study same-job paired6b prediction vs original same_helpers", "baseline": 0, "value": 40}
+    - {"label": "Repair study same-job paired6b prediction vs original targeted", "baseline": 0, "value": 579}
+    - {"label": "Repair study same-job paired6b prediction vs original timeout", "baseline": 1432, "value": 303}
+    - {"label": "Repair study same-job paired6b prediction vs original verified", "baseline": 0, "value": 686}
+    - {"label": "Repair study same-job paired6b prediction vs original whole_pair", "baseline": 0, "value": 40}
     - {"label": "Repair study external short guided_base reverse vs single passed wrong", "baseline": 0, "value": 0}
     - {"label": "Repair study external short guided_base challenge vs single passed wrong", "baseline": 0, "value": 0}
     - {"label": "Repair study external short guided_base reverse vs single passed correct", "baseline": 107, "value": 107}
@@ -8326,6 +8352,66 @@ result:
     - {"label": "Repair study replay plan1-593 plan503 reverse retained wrong", "baseline": 119, "value": 4}
     - {"label": "Repair study replay plan1-593 plan503 challenge retained verified", "baseline": 1266, "value": 490}
     - {"label": "Repair study replay plan1-593 plan503 challenge retained wrong", "baseline": 119, "value": 3}
+    - {"label": "Repair study replay compare1 pooled guided_base single retained verified", "baseline": 2285, "value": 1976}
+    - {"label": "Repair study replay compare1 pooled guided_base single retained wrong", "baseline": 1575, "value": 28}
+    - {"label": "Repair study replay compare1 pooled guided_base reverse retained verified", "baseline": 2285, "value": 1967}
+    - {"label": "Repair study replay compare1 pooled guided_base reverse retained wrong", "baseline": 1575, "value": 6}
+    - {"label": "Repair study replay compare1 pooled guided_base challenge retained verified", "baseline": 2285, "value": 1960}
+    - {"label": "Repair study replay compare1 pooled guided_base challenge retained wrong", "baseline": 1575, "value": 1}
+    - {"label": "Repair study replay compare1 pooled plan503 single retained verified", "baseline": 2285, "value": 848}
+    - {"label": "Repair study replay compare1 pooled plan503 single retained wrong", "baseline": 1575, "value": 170}
+    - {"label": "Repair study replay compare1 pooled plan503 reverse retained verified", "baseline": 2285, "value": 848}
+    - {"label": "Repair study replay compare1 pooled plan503 reverse retained wrong", "baseline": 1575, "value": 170}
+    - {"label": "Repair study replay compare1 pooled plan503 challenge retained verified", "baseline": 2285, "value": 848}
+    - {"label": "Repair study replay compare1 pooled plan503 challenge retained wrong", "baseline": 1575, "value": 168}
+    - {"label": "Repair study replay compare2 pooled guided_base single retained verified", "baseline": 3750, "value": 3372}
+    - {"label": "Repair study replay compare2 pooled guided_base single retained wrong", "baseline": 315, "value": 10}
+    - {"label": "Repair study replay compare2 pooled guided_base reverse retained verified", "baseline": 3750, "value": 3354}
+    - {"label": "Repair study replay compare2 pooled guided_base reverse retained wrong", "baseline": 315, "value": 3}
+    - {"label": "Repair study replay compare2 pooled guided_base challenge retained verified", "baseline": 3750, "value": 3348}
+    - {"label": "Repair study replay compare2 pooled guided_base challenge retained wrong", "baseline": 315, "value": 1}
+    - {"label": "Repair study replay compare2 pooled plan503 single retained verified", "baseline": 3750, "value": 1583}
+    - {"label": "Repair study replay compare2 pooled plan503 single retained wrong", "baseline": 315, "value": 110}
+    - {"label": "Repair study replay compare2 pooled plan503 reverse retained verified", "baseline": 3750, "value": 1583}
+    - {"label": "Repair study replay compare2 pooled plan503 reverse retained wrong", "baseline": 315, "value": 110}
+    - {"label": "Repair study replay compare2 pooled plan503 challenge retained verified", "baseline": 3750, "value": 1583}
+    - {"label": "Repair study replay compare2 pooled plan503 challenge retained wrong", "baseline": 315, "value": 106}
+    - {"label": "Repair study replay plain1 pooled guided_base single retained verified", "baseline": 3667, "value": 3230}
+    - {"label": "Repair study replay plain1 pooled guided_base single retained wrong", "baseline": 205, "value": 8}
+    - {"label": "Repair study replay plain1 pooled guided_base reverse retained verified", "baseline": 3667, "value": 3212}
+    - {"label": "Repair study replay plain1 pooled guided_base reverse retained wrong", "baseline": 205, "value": 8}
+    - {"label": "Repair study replay plain1 pooled guided_base challenge retained verified", "baseline": 3667, "value": 3208}
+    - {"label": "Repair study replay plain1 pooled guided_base challenge retained wrong", "baseline": 205, "value": 5}
+    - {"label": "Repair study replay plain1 pooled plan503 single retained verified", "baseline": 3667, "value": 1477}
+    - {"label": "Repair study replay plain1 pooled plan503 single retained wrong", "baseline": 205, "value": 76}
+    - {"label": "Repair study replay plain1 pooled plan503 reverse retained verified", "baseline": 3667, "value": 1477}
+    - {"label": "Repair study replay plain1 pooled plan503 reverse retained wrong", "baseline": 205, "value": 76}
+    - {"label": "Repair study replay plain1 pooled plan503 challenge retained verified", "baseline": 3667, "value": 1477}
+    - {"label": "Repair study replay plain1 pooled plan503 challenge retained wrong", "baseline": 205, "value": 76}
+    - {"label": "Repair study replay plain2 pooled guided_base single retained verified", "baseline": 2012, "value": 1632}
+    - {"label": "Repair study replay plain2 pooled guided_base single retained wrong", "baseline": 1810, "value": 2}
+    - {"label": "Repair study replay plain2 pooled guided_base reverse retained verified", "baseline": 2012, "value": 1619}
+    - {"label": "Repair study replay plain2 pooled guided_base reverse retained wrong", "baseline": 1810, "value": 2}
+    - {"label": "Repair study replay plain2 pooled guided_base challenge retained verified", "baseline": 2012, "value": 1615}
+    - {"label": "Repair study replay plain2 pooled guided_base challenge retained wrong", "baseline": 1810, "value": 0}
+    - {"label": "Repair study replay plain2 pooled plan503 single retained verified", "baseline": 2012, "value": 646}
+    - {"label": "Repair study replay plain2 pooled plan503 single retained wrong", "baseline": 1810, "value": 143}
+    - {"label": "Repair study replay plain2 pooled plan503 reverse retained verified", "baseline": 2012, "value": 646}
+    - {"label": "Repair study replay plain2 pooled plan503 reverse retained wrong", "baseline": 1810, "value": 143}
+    - {"label": "Repair study replay plain2 pooled plan503 challenge retained verified", "baseline": 2012, "value": 646}
+    - {"label": "Repair study replay plain2 pooled plan503 challenge retained wrong", "baseline": 1810, "value": 143}
+    - {"label": "Repair study replay plan1 pooled guided_base single retained verified", "baseline": 3342, "value": 2976}
+    - {"label": "Repair study replay plan1 pooled guided_base single retained wrong", "baseline": 589, "value": 45}
+    - {"label": "Repair study replay plan1 pooled guided_base reverse retained verified", "baseline": 3342, "value": 2958}
+    - {"label": "Repair study replay plan1 pooled guided_base reverse retained wrong", "baseline": 589, "value": 3}
+    - {"label": "Repair study replay plan1 pooled guided_base challenge retained verified", "baseline": 3342, "value": 2955}
+    - {"label": "Repair study replay plan1 pooled guided_base challenge retained wrong", "baseline": 589, "value": 1}
+    - {"label": "Repair study replay plan1 pooled plan503 single retained verified", "baseline": 3342, "value": 1590}
+    - {"label": "Repair study replay plan1 pooled plan503 single retained wrong", "baseline": 589, "value": 212}
+    - {"label": "Repair study replay plan1 pooled plan503 reverse retained verified", "baseline": 3342, "value": 1590}
+    - {"label": "Repair study replay plan1 pooled plan503 reverse retained wrong", "baseline": 589, "value": 212}
+    - {"label": "Repair study replay plan1 pooled plan503 challenge retained verified", "baseline": 3342, "value": 1590}
+    - {"label": "Repair study replay plan1 pooled plan503 challenge retained wrong", "baseline": 589, "value": 210}
     - {"label": "Repair study primary final 503 comparison vs ordinary attempts", "baseline": 1432, "value": 1432}
     - {"label": "Repair study primary final 503 comparison vs ordinary both_requests", "baseline": 665, "value": 237}
     - {"label": "Repair study primary final 503 comparison vs ordinary confirmed", "baseline": 0, "value": 193}

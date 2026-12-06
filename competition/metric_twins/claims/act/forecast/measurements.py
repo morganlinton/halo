@@ -1,6 +1,7 @@
 """Reconstruct the December repair-study points in the submission manifest."""
 
 import json
+from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -43,7 +44,15 @@ def points():
                         }
     reviews = ROOT / "scale/results/transfer-check.json"
     if reviews.exists():
-        for agent, reviewers in json.loads(reviews.read_text()).items():
+        by_agent = json.loads(reviews.read_text())
+        pooled = defaultdict(lambda: defaultdict(Counter))
+        for agent, reviewers in by_agent.items():
+            if agent == "base":
+                continue
+            arm, _ = agent.split("-")
+            for reviewer, counts in reviewers.items():
+                pooled[arm + " pooled"][reviewer].update(counts)
+        for agent, reviewers in (by_agent | pooled).items():
             for reviewer, counts in reviewers.items():
                 for policy in ("single", "reverse", "challenge"):
                     for outcome in ("verified", "wrong"):

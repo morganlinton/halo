@@ -74,3 +74,27 @@ We retained the development choice. Original Glimmer timed out on all 1,432 inst
 ## Can the agent use a release note?
 
 Linkup supplied the source material for the [version study](sources/README.md). On 394 held-out pairs, ordinary training solved 385, 381 and 388 in seed order 607, 613, 619. Prediction solved 379, 373 and 359. Swapping labels yielded 385, 382, 388 against 386, 380, 358. The control with the version hidden prevents documented success by construction. Functional successes out of 1,576 were 1,556, 1,176, 1,295 against 1,186, 1,408, 1,468. On the small backport check only prediction seed 619 solved a whole pair, and it solved just one. Strong scores on typical versions leave a real weakness at patch boundaries. [Every condition](sources/results/test.json).
+
+## Accounting scope
+
+The three studies contain 1,472 pairs, split into 819 practice, 48 development and 605 held-out pairs. Their scripted checks cover 9,112 installations including outage variants. Recovery reuses practice from the string study. We count its new quiz once. API backport diagnostics and external answers are separate. Across the studies Halo trained 27 adapters. We matched formatted token counts within each comparison. The number of supervised answer tokens differs.
+
+The external short, long and mixed Nebius calls reported 3,317,162, 8,047,098 and 14,251,689 tokens respectively. Recovery added 127,970 tokens from 16 generation replies and 48,215 from 14 audits. Two generation replies hit the length cap and yielded no rows. The frozen recovery file contains 14 batches. These totals cover returned usage. Browser calls, failed attempts and other studies can contribute to the account balance changes.
+
+## What an independent check costs
+
+We replayed every saved patch with the same two reviewers. An absent prediction withholds approval. The extra input comes from the public set of possible helper behaviors. A full equivalence check supplies the labels after the decision. The table pools the same tickets across seeds. Each cell gives correct and wrong finishes admitted. The [complete replay](scale/results/transfer-check.json) also reports timeouts, reversals and whole pairs.
+
+| Writer | Before review | Guided original, first input | Guided original, extra input | Selected adapter, extra input |
+| --- | --- | --- | --- | --- |
+| Ordinary, one pass | 3667 / 205 | 3230 / 8 | 3208 / 5 | 1477 / 76 |
+| Prediction, one pass | 3342 / 589 | 2976 / 45 | 2955 / 1 | 1590 / 210 |
+| Comparison, two passes | 3750 / 315 | 3372 / 10 | 3348 / 1 | 1583 / 106 |
+
+For the two-pass comparison writer, the extra input blocked nine more wrong claims and withheld 24 more correct finishes. Most of the reduction came from independent prediction on the first input. These figures measure a retrospective approval decision. We did not train on the rejected held-out patches or count rejection as repair.
+
+## Reproduction checks
+
+The [pinned image checks](december_verification.json) cover entry 586decca and upstream db5cca3f2 on Modal CPU. Ruff, recorded study replay and manifest measurement checks passed. Both clean archives produced the same 24 failures and 19 errors in upstream conventions. The first project test run failed one duplicate-screening test because an archive lacks Git history. Restoring the checkout and prior ticket commit 7229a27f gave 307 passing tests and 11 passing subtests in the image. Keep that commit available when rebuilding the quizzes.
+
+The GPU rehearsals use the evaluation code from 4cb7abdb and the same selected weights. Times measure the complete comparison command, including both model evaluations and trace verification. Each repetition measures reproducibility of one checkpoint. It adds no independent tickets or training seeds.

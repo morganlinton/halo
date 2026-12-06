@@ -89,3 +89,17 @@ We also applied this rule retrospectively to the final repair traces after seein
 Run `python -m competition.metric_twins.claims.act.forecast.replay_studies` for the selected comparison. Add `--all` to replay the other December studies. These commands use recorded actions on CPU. To regenerate the selected training rows in the pinned image, run `python -m competition.metric_twins.claims.act.forecast.scale.run prepare /tmp/practice plan 503` with a fresh output path.
 
 Run `python -m competition.metric_twins.claims.act.forecast.scale.probe_demo` for a single counterexample. The transfer check applies this probe retrospectively to saved finishes. The cross-dose contrast was added after seeing the second pass. It compares two comparison passes against one ordinary pass and uses unequal training budgets.
+
+### Running with the upstream checkout
+
+The entry supplies a private adapter and a task evaluator. Upstream Halo has neither. For a side-by-side checkout, export the evaluator from the entry once, then point both checkouts at that same copy. Mount the selected adapter directory at /tmp/selected. Use a fresh output directory for each run.
+
+```sh
+mkdir /tmp/repair-tools
+git archive HEAD competition/metric_twins | tar -x -C /tmp/repair-tools
+export PYTHONPATH=/tmp/repair-tools
+python -m competition.metric_twins.claims.act.forecast.replay_studies
+bash /tmp/repair-tools/competition/metric_twins/claims/act/forecast/scale/compare.sh /tmp/repair-eval /tmp/selected
+```
+
+We tested CPU replay and evaluator argument parsing from the clean upstream base with the exported tools. The full GPU rehearsals used the entry checkout. The original Glimmer arm loads the pinned model directly. The trained arm additionally checks and loads the adapter. Both arms need the model files available.

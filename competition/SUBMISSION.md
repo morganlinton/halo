@@ -8,6 +8,8 @@ We used Halo LoRA to teach Glimmer to write an executable prediction before it s
 
 **Selected model.** We chose prediction alone, seed 503, on development. It solved 40 pairs against zero for original Glimmer, which exhausted the action budget throughout. A stronger prompt with scripted actions solved 134 using original Glimmer. The selected adapter still signed off on 443 wrong repairs. On ARC-Easy it scored 30 of 32 against 32 for original Glimmer. Formatting rose from 26 to 32. These small checks and restricted Python tasks leave general coding ability open.
 
+**Independent review caught errors at a cost.** In a retrospective replay, prompted original Glimmer predicted the required function. A script searched for a distinguishing input under the simulator’s helper rules. Across the two-pass comparison runs, this check admitted 1 of 315 wrong finishes and retained 3,348 of 3,750 correct ones. Checking only the first input admitted 10 wrong finishes and retained 3,372 correct ones. Rejection still leaves a repair to do.
+
 In the pinned Halo image on an H200, place the adapter and its digest in `/tmp/selected` and run from the entry checkout.
 
 ```sh
