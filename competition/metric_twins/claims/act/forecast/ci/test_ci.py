@@ -57,3 +57,13 @@ def test_hidden_request_gives_identical_observations():
                 a.step(raw)
                 c.step(raw)
             assert a.messages() == c.messages()
+
+
+def test_native_python_agrees_and_rejects_unchecked_source():
+    import pytest  # noqa: PLC0415
+
+    from .crosscheck import native  # noqa: PLC0415
+
+    assert native("s[-1]=='X'", ("A", "X")) == [False, True]
+    with pytest.raises(ValueError):
+        native("False and open('x')", ("X",))

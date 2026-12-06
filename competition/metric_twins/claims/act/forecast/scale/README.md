@@ -1,0 +1,33 @@
+# Predict, compare and repair on a larger corpus
+
+## Frozen design
+
+The training set has 419 pairs, development has 48 and final has 179. Each pair changes a request about the same two Python functions. The four installations include two already working helpers, either one working alone and neither working. On the last installation both directions have identical dependencies. A faulty helper may insert a tilde before each occurrence of a character up to three times through nested transformations. Correct wrappers must undo the effect and implement the request. Punctuation includes Python quoting traps. All starter checks pass and the prompt supplies no expected output.
+
+Nebius Token Factory generated [paired proposals](proposals.json). Each batch includes its model label and verbatim generation prompt. The independent checker saw the two texts and the list of possible meanings without the assigned label. Recreate its prompt by appending the JSON arrays in the listed ID order, one per line. IDs are zero-based batch and row numbers. DeepSeek checked other teachers and Qwen checked DeepSeek. The export stores accepted response shapes and classifications, excluding intermediate reasoning. Endpoint aliases can change. Reproduction uses the saved outputs.
+
+The selector checks prior tracked project JSON and JSONL at 7229a27f, rejects repeated tool pairs, exact normalized prompts, similar four-word shingles (Jaccard at least 0.72), invalid slots and disagreement with the second teacher. It draws new punctuation, digit and uppercase literals until both ordered operations are unused. This screens near duplicates heuristically. It cannot prove that every natural-language rendering is unambiguous. Operation families 7–11 occur only in final. They combine transformations seen individually during training. Keep final.json and proposals.json outside training archives.
+
+The scripted teacher solves every installation before use. It derives a patch from the observed string, probes again and checks. The grader compares the composed helper and wrapper to a reference on all strings in the restricted language using finite-state equivalence. Source prose never reaches an interpreter. The independent string oracle checks representative inputs. See selection.json and solvable.json.
+
+## Comparison
+
+Use Halo's pinned Glimmer LoRA recipe, one H200 per fit, seeds 503, 547 and 593. Plain probes directly. Plan predicts a transformation first. Compare adds explicit mismatch bits. All three see identical inference instructions and tools, seven actions and 48 generated tokens per action, greedy decoding in batches of 24. Training uses both requests and one balanced installation per pair. All arms see every demonstration. Repeated decisions equalize formatted tokens within 1%. Supervised tokens and optimizer steps differ. See training.json. Two passes over compare are a separate dose experiment. Original Glimmer uses the same decoder.
+
+Primary comparison is one-pass compare against one-pass plain on the 179 held-out pairs. A pair succeeds only when both requests finish correctly on all four installations, with CHECK and DONE. Require a positive mean paired gain, improvement in at least two seeds, no pooled increase in false stops and a positive lower bound in a paired 95% bootstrap interval. Resample whole request pairs with replacement within each of the five operation families, keeping seeds and installations together. Use 10,000 draws and seed 673. This estimates uncertainty for more tickets from these families. Report each family and seed, verified finishes, wrong stops, timeouts and untouched working controls. Treat runs with hidden observations, additional passes and plan alone as secondary. Freeze candidates before opening final. Never tune on final scores.
+
+## Commands
+
+Run from the checkout. Selection needs Git history. Preparation and GPU commands use the pinned image and model in the parent study. Training reads train.json only. Use a fresh output directory for each command that creates data. For original Glimmer omit the weights option. For the dose experiment add `--passes 2` to fit.
+
+```sh
+m=competition.metric_twins.claims.act.forecast.scale
+d=competition/metric_twins/claims/act/forecast/scale
+python -m "$m.build" "$d/proposals.json" /tmp/selected
+python -m "$m.teacher"
+python -m "$m.teacher" --prepare /tmp/practice
+python -m "$m.run" fit /tmp/run compare 503
+python -m "$m.run" evaluate /tmp/dev dev --weights /tmp/run/compare-503
+python -m "$m.run" verify /tmp/dev dev
+python -m "$m.run" evaluate /tmp/final final --weights /tmp/run/compare-503
+```
