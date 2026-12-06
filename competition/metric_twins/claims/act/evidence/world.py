@@ -82,10 +82,20 @@ class Case:
     def smoke(self):
         return all(self.outputs(x) == (self.ticket.expected(x),) * 2 for x in ("", "UnChanged"))
 
+    description = "The two read-only installed helpers independently either implement the requested operation or leave the input unchanged. Their versions are unknown."
+
+    def helper(self, active, x):
+        return self.ticket.expected(x) if active else x
+
+    def helper_expr(self, active):
+        return self.ticket.expression() if active else "x"
+
+    def initially_correct(self, active):
+        return active
+
     def outputs(self, x):
         return tuple(
-            apply(self.code[n], self.ticket.expected(x) if active else x)
-            for n, active in zip(TOOLS, self.installed, strict=True)
+            apply(self.code[n], self.helper(active, x)) for n, active in zip(TOOLS, self.installed, strict=True)
         )
 
     def bits(self):
@@ -94,7 +104,7 @@ class Case:
 
     def files(self):
         helpers = "\n".join(
-            f"def {n}(x):\n    return {self.ticket.expression() if active else 'x'}\n"
+            f"def {n}(x):\n    return {self.helper_expr(active)}\n"
             for n, active in zip(TOOLS, self.installed, strict=True)
         )
         source = "import installed\n\n" + "\n".join(
@@ -113,7 +123,7 @@ class Case:
         )
         text = f"""Finish this Python ticket. {t.text}
 {example}
-The two read-only installed helpers independently either implement the requested operation or leave the input unchanged. Their versions are unknown. Only edit the return expressions in tools.py. A second application can be wrong.
+{self.description} Only edit the return expressions in tools.py. A second application can be wrong.
 {self.files()["tools.py"]}
 The initial CHECK passed. CHECK tests empty input and 'UnChanged' only. PROBE runs both tools on the customer input. Compare each actual output with the requirement. Repair only mismatches. Check the final version before DONE.
 Return one action per turn: PROBE, CHECK, DONE, or EDIT tool expression. Use x alone or one Python removeprefix, removesuffix or replace call on x with string literals. Replacement can at most double length.

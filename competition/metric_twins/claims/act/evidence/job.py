@@ -1,6 +1,7 @@
 """One bounded H200, independent Halo processes and durable per-arm outputs."""
 
 import hashlib
+import os
 import subprocess
 import tarfile
 import time
@@ -19,7 +20,7 @@ app = modal.App("halo-evidence-to-edit")
     cpu=(2, 4),
     memory=(32768, 81920),
     volumes={"/results": volume},
-    timeout=5050,
+    timeout=int(os.environ.get("EVIDENCE_TIMEOUT", "5050")),
     startup_timeout=180,
     retries=0,
     max_containers=1,
@@ -27,7 +28,7 @@ app = modal.App("halo-evidence-to-edit")
     serialized=True,
     include_source=False,
 )
-def run(tag: str):
+def run(tag: str, study: str = ""):
     if not tag.isalnum():
         raise ValueError("Invalid run name")
     root = Path("/tmp/source")
@@ -38,6 +39,14 @@ def run(tag: str):
     out.mkdir()
     start = time.monotonic()
     module = "competition.metric_twins.claims.act.evidence."
+    if study:
+        if not study.isalnum():
+            raise ValueError("Invalid study name")
+        subprocess.run(
+            ["python3", "-u", "-m", module + "challenge_run", out, Path("/results") / study], cwd=root, check=True
+        )
+        volume.commit()
+        return
     practice = Path("/tmp/practice")
 
     def save(name):

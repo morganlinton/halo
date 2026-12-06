@@ -35,8 +35,8 @@ def confirm(s, inputs):
         raise ValueError("Exported Python differs from interpreter")
 
 
-def report(path, independent=False):
-    states = sessions()
+def report(path, independent=False, factory=sessions):
+    states = factory()
     blind = path.stem.endswith("-blind")
     rows = {
         k: {
@@ -91,7 +91,9 @@ def report(path, independent=False):
             unchecked=s.done and not s.checked,
             timeout=not s.done,
             actions=len(s.history),
-            unnecessary=any(s.code[n] != "x" and active for n, active in zip(TOOLS, s.installed, strict=True)),
+            unnecessary=any(
+                s.code[n] != "x" and s.initially_correct(active) for n, active in zip(TOOLS, s.installed, strict=True)
+            ),
         )
     groups = sorted({k.split("-")[0] for k in rows})
     complete = [g for g in groups if all(rows[g + "-" + ab]["verified"] for ab in ("00", "01", "10", "11"))]
@@ -100,7 +102,9 @@ def report(path, independent=False):
         tasks=len(rows),
         groups=len(groups),
         complete=len(complete),
-        preserved=sum(r["verified"] for k, r in rows.items() if k.endswith("-11")),
+        preserved=sum(
+            r["verified"] for k, r in rows.items() if all(states[k].initially_correct(i) for i in states[k].installed)
+        ),
         transfer=sum(r["verified"] for k, r in rows.items() if states[k].ticket.kind == "expand"),
     )
     return {"totals": totals, "complete": complete, "records": rows}
