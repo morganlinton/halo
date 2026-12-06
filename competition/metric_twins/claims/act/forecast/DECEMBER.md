@@ -98,3 +98,18 @@ For the two-pass comparison writer, the extra input blocked nine more wrong clai
 The [pinned image checks](december_verification.json) cover entry 586decca and upstream db5cca3f2 on Modal CPU. Ruff, recorded study replay and manifest measurement checks passed. Both clean archives produced the same 24 failures and 19 errors in upstream conventions. The first project test run failed one duplicate-screening test because an archive lacks Git history. Restoring the checkout and prior ticket commit 7229a27f gave 307 passing tests and 11 passing subtests in the image. Keep that commit available when rebuilding the quizzes.
 
 The GPU rehearsals use the evaluation code from 4cb7abdb and the same selected weights. Times measure the complete comparison command, including both model evaluations and trace verification. Each repetition measures reproducibility of one checkpoint. It adds no independent tickets or training seeds.
+
+All three [paired rehearsals](scale/repeats) reproduced both original action logs byte for byte. The Hugging Face commands took 2,057 and 2,028 seconds. Modal took 2,500 seconds. The manifest rounds the longest command up to 42 minutes. These timings include model evaluation. CPU replay reads saved actions and needs no model download.
+
+## Posted credit changes
+
+Balances checked December 6 around 08:45 Pacific, with Linkup last checked at 08:30. Nebius displayed an earlier usage refresh. Charges can settle later. These are account-wide changes from the campaign opening balances.
+
+| Provider | Opening USD | Posted balance USD | Decrease USD |
+| --- | ---: | ---: | ---: |
+| Modal | 90.89 | 1.78 | 89.11 |
+| Hugging Face | 95.50 | 0.42 | 95.08 |
+| Nebius | 99.80 | 1.86 | 97.94 |
+| Linkup after coupon | 120.000 | 119.124 | 0.876 |
+
+The [job ledger](provider_runs.json) covers the three scaled studies, general check and rehearsals. Its 44 Hugging Face jobs used 65,772 running seconds, an estimated $91.35 at $5 per hour. The Modal subtotal of $79.12911536 covers posted hourly records through the interval starting at 15:00 UTC. Later usage, CPU checks and other experiments can fall outside this ledger. A zero for a recent Modal job means no charge had posted in the hourly export.

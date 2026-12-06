@@ -10,7 +10,7 @@ We used Halo LoRA to teach Glimmer to write an executable prediction before it s
 
 **Independent review caught errors at a cost.** In a retrospective replay, prompted original Glimmer predicted the required function. A script searched for a distinguishing input under the simulator’s helper rules. Across the two-pass comparison runs, this check admitted 1 of 315 wrong finishes and retained 3,348 of 3,750 correct ones. Checking only the first input admitted 10 wrong finishes and retained 3,372 correct ones. Rejection still leaves a repair to do.
 
-In the pinned Halo image on an H200, place the adapter and its digest in `/tmp/selected` and run from the entry checkout.
+Three paired H200 reruns reproduced both action logs byte for byte. In the pinned Halo image, place the adapter and its digest in `/tmp/selected` and run from the entry checkout.
 
 ```sh
 bash competition/metric_twins/claims/act/forecast/scale/compare.sh /tmp/repair-eval /tmp/selected

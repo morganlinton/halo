@@ -58,7 +58,7 @@ run:
   config: "competition/metric_twins/claims/act/forecast/scale/results/plan1-503/config.yaml"
   gpus: 1  # GPUs it needs, 1 to 8, on one node
   hardware: "H200"  # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: 35
+  minutes: 42
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -72,7 +72,7 @@ result:
   unit: "pairs out of 179"
   baseline: 0
   value: 40
-  repeats: 2  # how many times you measured each side. At least 3.
+  repeats: 3  # how many times you measured each side. At least 3.
   seed: 503
   conditions: "Both directions on all four installations must end in DONE with CHECK passed and equivalent behavior. Original and trained Glimmer use the same greedy action interface on H200. The selected adapter is the first prediction-only seed, chosen from development before reading final scores. The predeclared comparison tests explicit disagreement labels against ordinary training. Independent training seeds and repeated evaluations of one checkpoint are reported separately."
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
@@ -8136,6 +8136,19 @@ result:
     - {"label": "Repair study same-job paired6b prediction vs original timeout", "baseline": 1432, "value": 303}
     - {"label": "Repair study same-job paired6b prediction vs original verified", "baseline": 0, "value": 686}
     - {"label": "Repair study same-job paired6b prediction vs original whole_pair", "baseline": 0, "value": 40}
+    - {"label": "Repair study same-job paired6c prediction vs original attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study same-job paired6c prediction vs original both_requests", "baseline": 0, "value": 215}
+    - {"label": "Repair study same-job paired6c prediction vs original confirmed", "baseline": 0, "value": 556}
+    - {"label": "Repair study same-job paired6c prediction vs original exact_plan", "baseline": 444, "value": 556}
+    - {"label": "Repair study same-job paired6c prediction vs original false_done", "baseline": 0, "value": 443}
+    - {"label": "Repair study same-job paired6c prediction vs original invalid", "baseline": 9432, "value": 232}
+    - {"label": "Repair study same-job paired6c prediction vs original pairs", "baseline": 179, "value": 179}
+    - {"label": "Repair study same-job paired6c prediction vs original preserved", "baseline": 0, "value": 159}
+    - {"label": "Repair study same-job paired6c prediction vs original same_helpers", "baseline": 0, "value": 40}
+    - {"label": "Repair study same-job paired6c prediction vs original targeted", "baseline": 0, "value": 579}
+    - {"label": "Repair study same-job paired6c prediction vs original timeout", "baseline": 1432, "value": 303}
+    - {"label": "Repair study same-job paired6c prediction vs original verified", "baseline": 0, "value": 686}
+    - {"label": "Repair study same-job paired6c prediction vs original whole_pair", "baseline": 0, "value": 40}
     - {"label": "Repair study external short guided_base reverse vs single passed wrong", "baseline": 0, "value": 0}
     - {"label": "Repair study external short guided_base challenge vs single passed wrong", "baseline": 0, "value": 0}
     - {"label": "Repair study external short guided_base reverse vs single passed correct", "baseline": 107, "value": 107}
