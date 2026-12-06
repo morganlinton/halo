@@ -64,5 +64,10 @@ if __name__ == "__main__":
     parser.add_argument("name")
     parser.add_argument("--adapter", type=Path)
     parser.add_argument("--conditions", nargs="+", choices=["full", "blind", "infer"], default=["full"])
+    parser.add_argument("--train", type=Path)
     args = parser.parse_args()
-    predict(args.out, args.name, args.adapter, args.conditions)
+    if args.train:
+        arm, seed = args.name.split("-")
+        train(args.out, args.train, arm, int(seed))
+    else:
+        predict(args.out, args.name, args.adapter, args.conditions)

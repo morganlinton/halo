@@ -1,8 +1,7 @@
 """One bounded H200, independent Halo processes and durable per-arm outputs."""
 
-import os
+import hashlib
 import subprocess
-import sys
 import tarfile
 import time
 from pathlib import Path
@@ -35,11 +34,6 @@ def run(tag: str):
     root.mkdir()
     with tarfile.open("/input/source.tar.gz") as archive:
         archive.extractall(root, filter="data")
-    os.chdir(root)
-    sys.path.insert(0, str(root))
-    from competition.metric_twins.claims.act.evidence.practice import SEEDS  # noqa: PLC0415
-    from competition.metric_twins.claims.act.evidence.run import digest, train  # noqa: PLC0415
-
     out = Path("/results") / tag
     out.mkdir()
     start = time.monotonic()
@@ -52,20 +46,26 @@ def run(tag: str):
         volume.commit()
 
     def predict(name, *args):
-        subprocess.run(["python3", "-u", "-m", module + "run", out, name, *args], check=True)
+        subprocess.run(["python3", "-u", "-m", module + "run", out, name, *args], cwd=root, check=True)
         save(name)
 
-    subprocess.run(["python3", "-m", module + "practice", practice, "--measure", out / "training.json"], check=True)
+    subprocess.run(
+        ["python3", "-m", module + "practice", practice, "--measure", out / "training.json"], cwd=root, check=True
+    )
     save("practice")
     predict("base")
     old = Path("/results/recover01/recovery-41")
     expected = root / "competition/metric_twins/claims/act/recover/results/recovery-41/weights.sha256"
-    if digest(old / "adapter_model.safetensors") != expected.read_text().strip():
+    with (old / "adapter_model.safetensors").open("rb") as f:
+        digest = hashlib.file_digest(f, "sha256").hexdigest()
+    if digest != expected.read_text().strip():
         raise ValueError("Wrong earlier adapter")
     predict("previous", "--adapter", old)
-    for seed in SEEDS:
+    for seed in (41, 73, 107):
         for arm in ("direct", "compare") if seed == 73 else ("compare", "direct"):
             name = f"{arm}-{seed}"
-            train(out, practice, arm, seed)
+            subprocess.run(
+                ["python3", "-u", "-m", module + "run", out, name, "--train", practice], cwd=root, check=True
+            )
             save(name + "-trained")
             predict(name, "--adapter", out / name, "--conditions", "full", "blind", "infer")
