@@ -103,3 +103,7 @@ bash /tmp/repair-tools/competition/metric_twins/claims/act/forecast/scale/compar
 ```
 
 We tested CPU replay and evaluator argument parsing from the clean upstream base with the exported tools. The full GPU rehearsals used the entry checkout. The original Glimmer arm loads the pinned model directly. The trained arm additionally checks and loads the adapter. Both arms need the model files available.
+
+### Retrospective retry
+
+After examining the original results, we fixed four policies for all fifteen writers. Keep the original finish, require a passed check and the independent challenge, give rejected finishes one fresh scripted repair attempt, or additionally require agreement from two prediction adapters on all inputs. Exclude the writer from the vote. Guided original Glimmer supplies the first-turn prediction. The retry gets a fresh action budget and must pass the same review. Timeouts stay unresolved. Compare wrong finishes, correct finishes withheld, genuine repairs and regressions. This analysis uses previously examined tickets and additional inference and tools. Run `python -m competition.metric_twins.claims.act.forecast.scale.retry_review`.
