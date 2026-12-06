@@ -1,0 +1,55 @@
+{
+  "additional_inputs": 3600,
+  "additional_passes": 28,
+  "entry_point_input_checks": 794,
+  "errors": {
+    "archive-0-0": {
+      "count": 16,
+      "first": ".BAK.bak.bak"
+    },
+    "branch-0-0": {
+      "count": 16,
+      "first": "origin/origin/"
+    },
+    "fixture-0-0": {
+      "count": 16,
+      "first": "A _spec_spec"
+    },
+    "indent-0-0": {
+      "count": 13,
+      "first": "   "
+    },
+    "indent-1-1": {
+      "count": 32,
+      "first": "      "
+    },
+    "module-0-0": {
+      "count": 16,
+      "first": "pkg.pkg."
+    },
+    "option-0-0": {
+      "count": 28,
+      "first": "----"
+    },
+    "release-0-0": {
+      "count": 16,
+      "first": "-RC-rc-rc"
+    },
+    "route-1-0": {
+      "count": 48,
+      "first": "///"
+    },
+    "route-1-1": {
+      "count": 32,
+      "first": "//////"
+    },
+    "separator-1-0": {
+      "count": 48,
+      "first": "A ___"
+    },
+    "separator-1-1": {
+      "count": 32,
+      "first": "A ______"
+    }
+  }
+}

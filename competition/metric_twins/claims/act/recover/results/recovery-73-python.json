@@ -1,0 +1,79 @@
+{
+  "additional_inputs": 3600,
+  "additional_passes": 22,
+  "entry_point_input_checks": 792,
+  "errors": {
+    "archive-0-0": {
+      "count": 16,
+      "first": ".BAK.bak.bak"
+    },
+    "archive-1-1": {
+      "count": 16,
+      "first": ".BAK.bak.bak"
+    },
+    "branch-1-1": {
+      "count": 16,
+      "first": "origin/origin/"
+    },
+    "fixture-0-0": {
+      "count": 16,
+      "first": "A _spec_spec"
+    },
+    "fixture-0-1": {
+      "count": 16,
+      "first": "A _spec_spec"
+    },
+    "fixture-1-1": {
+      "count": 16,
+      "first": "A _spec_spec"
+    },
+    "indent-0-0": {
+      "count": 52,
+      "first": "   "
+    },
+    "indent-1-1": {
+      "count": 52,
+      "first": "   "
+    },
+    "module-0-1": {
+      "count": 16,
+      "first": "pkg.pkg."
+    },
+    "module-1-1": {
+      "count": 16,
+      "first": "pkg.pkg."
+    },
+    "namespace-1-1": {
+      "count": 48,
+      "first": ":::"
+    },
+    "option-1-0": {
+      "count": 28,
+      "first": "----"
+    },
+    "option-1-1": {
+      "count": 28,
+      "first": "----"
+    },
+    "release-1-1": {
+      "count": 16,
+      "first": "-RC-rc-rc"
+    },
+    "route-1-1": {
+      "count": 48,
+      "first": "///"
+    },
+    "separator-0-1": {
+      "count": 72,
+      "first": "A _"
+    },
+    "separator-1-0": {
+      "count": 48,
+      "first": "A ___"
+    },
+    "separator-1-1": {
+      "count": 48,
+      "first": "A ___"
+    }
+  }
+}
