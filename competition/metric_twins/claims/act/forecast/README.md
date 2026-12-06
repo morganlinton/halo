@@ -91,3 +91,12 @@ python -m competition.metric_twins.claims.act.forecast.evaluate /tmp/new-scores 
 ```
 
 Export readable tickets, initial prompts, teaching conversations and a separate grading file with `python -m competition.metric_twins.claims.act.forecast.export /tmp/forecast-data --program`. The prompts use the matched interface. The optional flag includes the pilot training conversations. Keep grading files out of model inputs.
+
+## Replicating the program pilot
+
+After seeing seed 137, repeat the identical curriculum and interface at seeds 181 and 223. Run all three program checkpoints on the existing scope requests as a transfer diagnostic. The pilot and subsequent repeats are exploratory. Report all seeds, hidden-observation failures and any repairs rejected by the exact checker. Use the pilot output directory created above.
+
+```sh
+python -m "$m.repeat" run "$out/program-repeat" --pilot "$out/program-pilot"
+python -m "$m.repeat" score "$out/program-repeat" --record
+```

@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from ..evidence.world import parse
-from . import scope
+from . import executable, scope
 from .audit import final_evidence, read, replay
 from .tasks import ROOT, sessions
 
@@ -37,12 +37,14 @@ def trace(e, r):
 def payload(root):
     data = {}
     certificates = read(root / "certificates.json")
-    for folder in (root, root / "follow"):
+    for folder in (root, root / "follow", root.parent / "pilot"):
         for p in sorted(folder.glob("*.jsonl")):
             paired = p.stem.startswith("scope-")
             name = p.stem.removeprefix("scope-")
             report = read(p.with_suffix(".json"))
-            for key, e in replay(p, scope.sessions if paired else sessions).items():
+            for key, e in replay(
+                p, scope.sessions if paired else executable.sessions if name == "program-137" else sessions
+            ).items():
                 suite, k = key.split("/")
                 panel = data.setdefault(suite, {"tickets": {}, "runs": {}, "scores": {}})
                 panel["tickets"][k] = e.case.ticket.text

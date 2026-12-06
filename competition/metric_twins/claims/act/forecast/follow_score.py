@@ -13,8 +13,8 @@ from .score import report
 from .tasks import ROOT, SEEDS, sessions
 
 
-def scope_counts(path, records):
-    states = replay(path, scope.sessions)
+def scope_counts(path, records, factory=scope.sessions):
+    states = replay(path, factory)
     result = {}
     for mode in ("simple", "revealing"):
         rows = {k: r for k, r in records.items() if k.startswith(mode + "/")}

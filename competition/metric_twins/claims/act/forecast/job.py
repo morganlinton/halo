@@ -27,7 +27,7 @@ app = modal.App("halo-predict-before-probing")
     serialized=True,
     include_source=False,
 )
-def run(tag: str, first: str = "", pilot_budget: int = 0):
+def run(tag: str, first: str = "", pilot_budget: int = 0, replicate: bool = False):
     start = time.monotonic()
     if not tag.isalnum():
         raise ValueError("Invalid tag")
@@ -40,6 +40,8 @@ def run(tag: str, first: str = "", pilot_budget: int = 0):
     if first and not first.isalnum():
         raise ValueError("Invalid study")
     args = [module + "follow", out, Path("/results") / first] if first else [module + "run", out]
+    if replicate:
+        args = [module + "repeat", "run", out, "--pilot", Path("/results") / first / "pilot"]
     with subprocess.Popen(["python3", "-u", "-m", *args], cwd=root) as proc:
         while True:
             try:

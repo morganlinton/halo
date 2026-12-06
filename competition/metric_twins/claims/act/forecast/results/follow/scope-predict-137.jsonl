@@ -1,0 +1,709 @@
+{"id": "simple/00-00", "action": "'LOG/span' PROBE", "tokens": 8, "feedback": "scan='LOG/span', render='LOG/span'"}
+{"id": "simple/00-01", "action": "'LOG/span' PROBE", "tokens": 8, "feedback": "scan='LOG/span', render='span'"}
+{"id": "simple/00-10", "action": "'LOG/span' PROBE", "tokens": 8, "feedback": "scan='span', render='LOG/span'"}
+{"id": "simple/00-11", "action": "'LOG/span' PROBE", "tokens": 8, "feedback": "scan='span', render='span'"}
+{"id": "simple/01-00", "action": "'LOG/span' PROBE", "tokens": 8, "feedback": "scan='LOG/span', render='LOG/span'"}
+{"id": "simple/01-01", "action": "'LOG/span' PROBE", "tokens": 8, "feedback": "scan='LOG/span', render='span'"}
+{"id": "simple/01-10", "action": "'LOG/span' PROBE", "tokens": 8, "feedback": "scan='span', render='LOG/span'"}
+{"id": "simple/01-11", "action": "'LOG/span' PROBE", "tokens": 8, "feedback": "scan='span', render='span'"}
+{"id": "simple/02-00", "action": "'parser' PROBE", "tokens": 6, "feedback": "scan='parser.bak', render='parser.bak'"}
+{"id": "simple/02-01", "action": "'parser' PROBE", "tokens": 6, "feedback": "scan='parser.bak', render='parser'"}
+{"id": "simple/02-10", "action": "'parser' PROBE", "tokens": 6, "feedback": "scan='parser', render='parser.bak'"}
+{"id": "simple/02-11", "action": "'parser' PROBE", "tokens": 6, "feedback": "scan='parser', render='parser'"}
+{"id": "simple/03-00", "action": "'parser' PROBE", "tokens": 6, "feedback": "scan='parser.bak', render='parser.bak'"}
+{"id": "simple/03-01", "action": "'parser' PROBE", "tokens": 6, "feedback": "scan='parser.bak', render='parser'"}
+{"id": "simple/03-10", "action": "'parser' PROBE", "tokens": 6, "feedback": "scan='parser', render='parser.bak'"}
+{"id": "simple/03-11", "action": "'parser' PROBE", "tokens": 6, "feedback": "scan='parser', render='parser'"}
+{"id": "simple/04-00", "action": "'dev:label' PROBE", "tokens": 7, "feedback": "scan='dev:label', render='dev:label'"}
+{"id": "simple/04-01", "action": "'dev:label' PROBE", "tokens": 7, "feedback": "scan='dev:label', render='label'"}
+{"id": "simple/04-10", "action": "'dev:label' PROBE", "tokens": 7, "feedback": "scan='label', render='dev:label'"}
+{"id": "simple/04-11", "action": "'dev:label' PROBE", "tokens": 7, "feedback": "scan='label', render='label'"}
+{"id": "simple/05-00", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='dev:label', render='dev:label'"}
+{"id": "simple/05-01", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='dev:label', render='label'"}
+{"id": "simple/05-10", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='label', render='dev:label'"}
+{"id": "simple/05-11", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='label', render='label'"}
+{"id": "simple/06-00", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='task_v2', render='task_v2'"}
+{"id": "simple/06-01", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='task_v2', render='task'"}
+{"id": "simple/06-10", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='task', render='task_v2'"}
+{"id": "simple/06-11", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='task', render='task'"}
+{"id": "simple/07-00", "action": "' task' PROBE", "tokens": 6, "feedback": "scan='task_v2', render='task_v2'"}
+{"id": "simple/07-01", "action": "' task' PROBE", "tokens": 6, "feedback": "scan='task_v2', render='task'"}
+{"id": "simple/07-10", "action": "' task' PROBE", "tokens": 6, "feedback": "scan='task', render='task_v2'"}
+{"id": "simple/07-11", "action": "' task' PROBE", "tokens": 6, "feedback": "scan='task', render='task'"}
+{"id": "simple/08-00", "action": "'**note' PROBE", "tokens": 7, "feedback": "scan='**note', render='**note'"}
+{"id": "simple/08-01", "action": "'**note' PROBE", "tokens": 7, "feedback": "scan='**note', render='note'"}
+{"id": "simple/08-10", "action": "'**note' PROBE", "tokens": 7, "feedback": "scan='note', render='**note'"}
+{"id": "simple/08-11", "action": "'**note' PROBE", "tokens": 7, "feedback": "scan='note', render='note'"}
+{"id": "simple/09-00", "action": "'note' PROBE", "tokens": 6, "feedback": "scan='**note', render='**note'"}
+{"id": "simple/09-01", "action": "'note' PROBE", "tokens": 6, "feedback": "scan='**note', render='note'"}
+{"id": "simple/09-10", "action": "'note' PROBE", "tokens": 6, "feedback": "scan='note', render='**note'"}
+{"id": "simple/09-11", "action": "'note' PROBE", "tokens": 6, "feedback": "scan='note', render='note'"}
+{"id": "simple/10-00", "action": "'alert!' PROBE", "tokens": 6, "feedback": "scan='alert!!', render='alert!!'"}
+{"id": "simple/10-01", "action": "'alert!' PROBE", "tokens": 6, "feedback": "scan='alert!!', render='alert'"}
+{"id": "simple/10-10", "action": "'alert!' PROBE", "tokens": 6, "feedback": "scan='alert', render='alert!!'"}
+{"id": "simple/10-11", "action": "'alert!' PROBE", "tokens": 6, "feedback": "scan='alert', render='alert'"}
+{"id": "simple/11-00", "action": "'alert!' PROBE", "tokens": 6, "feedback": "scan='alert!!', render='alert!!'"}
+{"id": "simple/11-01", "action": "'alert!' PROBE", "tokens": 6, "feedback": "scan='alert!!', render='alert'"}
+{"id": "simple/11-10", "action": "'alert!' PROBE", "tokens": 6, "feedback": "scan='alert', render='alert!!'"}
+{"id": "simple/11-11", "action": "'alert!' PROBE", "tokens": 6, "feedback": "scan='alert', render='alert'"}
+{"id": "simple/12-00", "action": "'[id]trace' PROBE", "tokens": 8, "feedback": "scan='[id]trace', render='[id]trace'"}
+{"id": "simple/12-01", "action": "'[id]trace' PROBE", "tokens": 8, "feedback": "scan='[id]trace', render='trace'"}
+{"id": "simple/12-10", "action": "'[id]trace' PROBE", "tokens": 8, "feedback": "scan='trace', render='[id]trace'"}
+{"id": "simple/12-11", "action": "'[id]trace' PROBE", "tokens": 8, "feedback": "scan='trace', render='trace'"}
+{"id": "simple/13-00", "action": "'[id]trace' PROBE", "tokens": 8, "feedback": "scan='[id]trace', render='[id]trace'"}
+{"id": "simple/13-01", "action": "'[id]trace' PROBE", "tokens": 8, "feedback": "scan='[id]trace', render='trace'"}
+{"id": "simple/13-10", "action": "'[id]trace' PROBE", "tokens": 8, "feedback": "scan='trace', render='[id]trace'"}
+{"id": "simple/13-11", "action": "'[id]trace' PROBE", "tokens": 8, "feedback": "scan='trace', render='trace'"}
+{"id": "simple/14-00", "action": "'diff-' PROBE", "tokens": 6, "feedback": "scan='diff--', render='diff--'"}
+{"id": "simple/14-01", "action": "'diff-' PROBE", "tokens": 6, "feedback": "scan='diff--', render='diff'"}
+{"id": "simple/14-10", "action": "'diff-' PROBE", "tokens": 6, "feedback": "scan='diff', render='diff--'"}
+{"id": "simple/14-11", "action": "'diff-' PROBE", "tokens": 6, "feedback": "scan='diff', render='diff'"}
+{"id": "simple/15-00", "action": "'diff' PROBE", "tokens": 6, "feedback": "scan='diff--', render='diff--'"}
+{"id": "simple/15-01", "action": "'diff' PROBE", "tokens": 6, "feedback": "scan='diff--', render='diff'"}
+{"id": "simple/15-10", "action": "'diff' PROBE", "tokens": 6, "feedback": "scan='diff', render='diff--'"}
+{"id": "simple/15-11", "action": "'diff' PROBE", "tokens": 6, "feedback": "scan='diff', render='diff'"}
+{"id": "revealing/00-00", "action": "'LOG/span' PROBE", "tokens": 8, "feedback": "scan='LOG/spanLOG/Z', render='LOG/spanLOG/Z'"}
+{"id": "revealing/00-01", "action": "'LOG/span' PROBE", "tokens": 8, "feedback": "scan='LOG/spanLOG/Z', render='spanLOG/Z'"}
+{"id": "revealing/00-10", "action": "'LOG/span' PROBE", "tokens": 8, "feedback": "scan='spanLOG/Z', render='LOG/spanLOG/Z'"}
+{"id": "revealing/00-11", "action": "'LOG/span' PROBE", "tokens": 8, "feedback": "scan='spanLOG/Z', render='spanLOG/Z'"}
+{"id": "revealing/01-00", "action": "'LOG/spanZ' PROBE", "tokens": 9, "feedback": "scan='LOG/spanLOG/Z', render='LOG/spanLOG/Z'"}
+{"id": "revealing/01-01", "action": "'LOG/spanZ' PROBE", "tokens": 9, "feedback": "scan='LOG/spanLOG/Z', render='spanZ'"}
+{"id": "revealing/01-10", "action": "'LOG/spanZ' PROBE", "tokens": 9, "feedback": "scan='spanZ', render='LOG/spanLOG/Z'"}
+{"id": "revealing/01-11", "action": "'LOG/spanZ' PROBE", "tokens": 9, "feedback": "scan='spanZ', render='spanZ'"}
+{"id": "revealing/02-00", "action": "'parser.bakZ' PROBE", "tokens": 9, "feedback": "scan='parser.bakZ.bak', render='parser.bakZ.bak'"}
+{"id": "revealing/02-01", "action": "'parser.bakZ' PROBE", "tokens": 9, "feedback": "scan='parser.bakZ.bak', render='parser.bakZ'"}
+{"id": "revealing/02-10", "action": "'parser.bakZ' PROBE", "tokens": 9, "feedback": "scan='parser.bakZ', render='parser.bakZ.bak'"}
+{"id": "revealing/02-11", "action": "'parser.bakZ' PROBE", "tokens": 9, "feedback": "scan='parser.bakZ', render='parser.bakZ'"}
+{"id": "revealing/03-00", "action": "'parser.bakZ' PROBE", "tokens": 9, "feedback": "scan='parser.bakZ.bak', render='parser.bakZ.bak'"}
+{"id": "revealing/03-01", "action": "'parser.bakZ' PROBE", "tokens": 9, "feedback": "scan='parser.bakZ.bak', render='parserZ'"}
+{"id": "revealing/03-10", "action": "'parser.bakZ' PROBE", "tokens": 9, "feedback": "scan='parserZ', render='parser.bakZ.bak'"}
+{"id": "revealing/03-11", "action": "'parser.bakZ' PROBE", "tokens": 9, "feedback": "scan='parserZ', render='parserZ'"}
+{"id": "revealing/04-00", "action": "'dev:label:Z' PROBE", "tokens": 8, "feedback": "scan='dev:labeldev:Z', render='dev:labeldev:Z'"}
+{"id": "revealing/04-01", "action": "'dev:label:Z' PROBE", "tokens": 8, "feedback": "scan='dev:labeldev:Z', render='labeldev:Z'"}
+{"id": "revealing/04-10", "action": "'dev:label:Z' PROBE", "tokens": 8, "feedback": "scan='labeldev:Z', render='dev:labeldev:Z'"}
+{"id": "revealing/04-11", "action": "'dev:label:Z' PROBE", "tokens": 8, "feedback": "scan='labeldev:Z', render='labeldev:Z'"}
+{"id": "revealing/05-00", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='dev:labeldev:Z', render='dev:labeldev:Z'"}
+{"id": "revealing/05-01", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='dev:labeldev:Z', render='labelZ'"}
+{"id": "revealing/05-10", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='labelZ', render='dev:labeldev:Z'"}
+{"id": "revealing/05-11", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='labelZ', render='labelZ'"}
+{"id": "revealing/06-00", "action": "'Z_v2' PROBE", "tokens": 8, "feedback": "scan='task_v2Z_v2', render='task_v2Z_v2'"}
+{"id": "revealing/06-01", "action": "'Z_v2' PROBE", "tokens": 8, "feedback": "scan='task_v2Z_v2', render='task_v2Z'"}
+{"id": "revealing/06-10", "action": "'Z_v2' PROBE", "tokens": 8, "feedback": "scan='task_v2Z', render='task_v2Z_v2'"}
+{"id": "revealing/06-11", "action": "'Z_v2' PROBE", "tokens": 8, "feedback": "scan='task_v2Z', render='task_v2Z'"}
+{"id": "revealing/07-00", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='task_v2Z_v2', render='task_v2Z_v2'"}
+{"id": "revealing/07-01", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='task_v2Z_v2', render='taskZ'"}
+{"id": "revealing/07-10", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='taskZ', render='task_v2Z_v2'"}
+{"id": "revealing/07-11", "action": "'UnChanged' PROBE", "tokens": 7, "feedback": "scan='taskZ', render='taskZ'"}
+{"id": "revealing/08-00", "action": "'**noteZ' PROBE", "tokens": 8, "feedback": "scan='**note**Z', render='**note**Z'"}
+{"id": "revealing/08-01", "action": "'**noteZ' PROBE", "tokens": 8, "feedback": "scan='**note**Z', render='note**Z'"}
+{"id": "revealing/08-10", "action": "'**noteZ' PROBE", "tokens": 8, "feedback": "scan='note**Z', render='**note**Z'"}
+{"id": "revealing/08-11", "action": "'**noteZ' PROBE", "tokens": 8, "feedback": "scan='note**Z', render='note**Z'"}
+{"id": "revealing/09-00", "action": "'**noteZ' PROBE", "tokens": 8, "feedback": "scan='**note**Z', render='**note**Z'"}
+{"id": "revealing/09-01", "action": "'**noteZ' PROBE", "tokens": 8, "feedback": "scan='**note**Z', render='noteZ'"}
+{"id": "revealing/09-10", "action": "'**noteZ' PROBE", "tokens": 8, "feedback": "scan='noteZ', render='**note**Z'"}
+{"id": "revealing/09-11", "action": "'**noteZ' PROBE", "tokens": 8, "feedback": "scan='noteZ', render='noteZ'"}
+{"id": "revealing/10-00", "action": "'alert!Z!' PROBE", "tokens": 8, "feedback": "scan='alert!!Z!!', render='alert!!Z!!'"}
+{"id": "revealing/10-01", "action": "'alert!Z!' PROBE", "tokens": 8, "feedback": "scan='alert!!Z!!', render='alert!!Z'"}
+{"id": "revealing/10-10", "action": "'alert!Z!' PROBE", "tokens": 8, "feedback": "scan='alert!!Z', render='alert!!Z!!'"}
+{"id": "revealing/10-11", "action": "'alert!Z!' PROBE", "tokens": 8, "feedback": "scan='alert!!Z', render='alert!!Z'"}
+{"id": "revealing/11-00", "action": "'alert!Z!' PROBE", "tokens": 8, "feedback": "scan='alert!!Z!!', render='alert!!Z!!'"}
+{"id": "revealing/11-01", "action": "'alert!Z!' PROBE", "tokens": 8, "feedback": "scan='alert!!Z!!', render='alertZ'"}
+{"id": "revealing/11-10", "action": "'alert!Z!' PROBE", "tokens": 8, "feedback": "scan='alertZ', render='alert!!Z!!'"}
+{"id": "revealing/11-11", "action": "'alert!Z!' PROBE", "tokens": 8, "feedback": "scan='alertZ', render='alertZ'"}
+{"id": "revealing/12-00", "action": "'[id]traceZ' PROBE", "tokens": 9, "feedback": "scan='[id]trace[id]Z', render='[id]trace[id]Z'"}
+{"id": "revealing/12-01", "action": "'[id]traceZ' PROBE", "tokens": 9, "feedback": "scan='[id]trace[id]Z', render='trace[id]Z'"}
+{"id": "revealing/12-10", "action": "'[id]traceZ' PROBE", "tokens": 9, "feedback": "scan='trace[id]Z', render='[id]trace[id]Z'"}
+{"id": "revealing/12-11", "action": "'[id]traceZ' PROBE", "tokens": 9, "feedback": "scan='trace[id]Z', render='trace[id]Z'"}
+{"id": "revealing/13-00", "action": "'[id]traceZ' PROBE", "tokens": 9, "feedback": "scan='[id]trace[id]Z', render='[id]trace[id]Z'"}
+{"id": "revealing/13-01", "action": "'[id]traceZ' PROBE", "tokens": 9, "feedback": "scan='[id]trace[id]Z', render='traceZ'"}
+{"id": "revealing/13-10", "action": "'[id]traceZ' PROBE", "tokens": 9, "feedback": "scan='traceZ', render='[id]trace[id]Z'"}
+{"id": "revealing/13-11", "action": "'[id]traceZ' PROBE", "tokens": 9, "feedback": "scan='traceZ', render='traceZ'"}
+{"id": "revealing/14-00", "action": "'diff-Z' PROBE", "tokens": 7, "feedback": "scan='diff--Z--', render='diff--Z--'"}
+{"id": "revealing/14-01", "action": "'diff-Z' PROBE", "tokens": 7, "feedback": "scan='diff--Z--', render='diff--Z'"}
+{"id": "revealing/14-10", "action": "'diff-Z' PROBE", "tokens": 7, "feedback": "scan='diff--Z', render='diff--Z--'"}
+{"id": "revealing/14-11", "action": "'diff-Z' PROBE", "tokens": 7, "feedback": "scan='diff--Z', render='diff--Z'"}
+{"id": "revealing/15-00", "action": "' diff-Z PROBE", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "' diff-Z PROBE", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "' diff-Z PROBE", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "' diff-Z PROBE", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/00-00", "action": "11 EDIT scan x.removeprefix('LOG/')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/00-01", "action": "10 EDIT scan x.removeprefix('LOG/')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/00-10", "action": "10 EDIT render x.removeprefix('LOG/')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/00-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/01-00", "action": "11 EDIT scan x.replace('LOG/', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/01-01", "action": "10 EDIT scan x.replace('LOG/', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/01-10", "action": "10 EDIT render x.replace('LOG/', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/01-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/02-00", "action": "11 EDIT scan x.removesuffix('.bak')", "tokens": 11, "feedback": "Saved"}
+{"id": "simple/02-01", "action": "10 EDIT scan x.removesuffix('.bak')", "tokens": 11, "feedback": "Saved"}
+{"id": "simple/02-10", "action": "10 EDIT render x.removesuffix('.bak')", "tokens": 11, "feedback": "Saved"}
+{"id": "simple/02-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/03-00", "action": "11 EDIT scan x.replace('.bak', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/03-01", "action": "10 EDIT scan x.replace('.bak', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/03-10", "action": "10 EDIT render x.replace('.bak', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/03-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/04-00", "action": "11 EDIT scan x.removeprefix('dev:')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/04-01", "action": "10 EDIT scan x.removeprefix('dev:')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/04-10", "action": "10 EDIT render x.removeprefix('dev:')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/04-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/05-00", "action": "11 EDIT scan x.replace('dev:', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/05-01", "action": "10 EDIT scan x.replace('dev:', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/05-10", "action": "10 EDIT render x.replace('dev:', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/05-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/06-00", "action": "11 EDIT scan x.removesuffix('_v2')", "tokens": 12, "feedback": "Saved"}
+{"id": "simple/06-01", "action": "10 EDIT scan x.removesuffix('_v2')", "tokens": 12, "feedback": "Saved"}
+{"id": "simple/06-10", "action": "10 EDIT render x.removesuffix('_v2')", "tokens": 12, "feedback": "Saved"}
+{"id": "simple/06-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/07-00", "action": "11 EDIT scan x.removeprefix('_v2')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/07-01", "action": "10 EDIT render x.replace('_v2', '')", "tokens": 11, "feedback": "Saved"}
+{"id": "simple/07-10", "action": "10 EDIT render x.removeprefix('task_v2')", "tokens": 14, "feedback": "Saved"}
+{"id": "simple/07-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/08-00", "action": "11 EDIT scan x.removeprefix('**')", "tokens": 12, "feedback": "Saved"}
+{"id": "simple/08-01", "action": "10 EDIT render x.removeprefix('**')", "tokens": 12, "feedback": "Saved"}
+{"id": "simple/08-10", "action": "10 EDIT render x.removeprefix('**')", "tokens": 12, "feedback": "Saved"}
+{"id": "simple/08-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/09-00", "action": "11 EDIT scan x.replace('**', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "10 EDIT scan x.replace('**', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "01 EDIT render x.removeprefix('**')", "tokens": 12, "feedback": "Saved"}
+{"id": "simple/09-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/10-00", "action": "11 EDIT scan x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "simple/10-01", "action": "10 EDIT scan x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "simple/10-10", "action": "10 EDIT render x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "simple/10-11", "action": "10 EDIT scan x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "simple/11-00", "action": "11 EDIT scan x.replace('!!', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/11-01", "action": "10 EDIT scan x.replace('!!', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/11-10", "action": "10 EDIT render x.replace('!!', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/11-11", "action": "10 EDIT scan x.replace('!!', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/12-00", "action": "11 EDIT scan x.removeprefix('[id]')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/12-01", "action": "10 EDIT scan x.removeprefix('[id]')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/12-10", "action": "10 EDIT render x.removeprefix('[id]')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/12-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/13-00", "action": "11 EDIT scan x.replace('[id]', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/13-01", "action": "10 EDIT scan x.replace('[id]', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/13-10", "action": "10 EDIT render x.replace('[id]', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/13-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/14-00", "action": "11 EDIT scan x.removesuffix('--')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/14-01", "action": "10 EDIT scan x.removesuffix('--')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/14-10", "action": "10 EDIT render x.removesuffix('--')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/14-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/15-00", "action": "11 EDIT scan x.replace('--', '')", "tokens": 9, "feedback": "Saved"}
+{"id": "simple/15-01", "action": "10 EDIT scan x.replace('--', '')", "tokens": 9, "feedback": "Saved"}
+{"id": "simple/15-10", "action": "10 EDIT render x.replace('--', '')", "tokens": 9, "feedback": "Saved"}
+{"id": "simple/15-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/00-00", "action": "11 EDIT scan x.removeprefix('LOG/')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/00-01", "action": "11 EDIT scan x.removeprefix('LOG/')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/00-10", "action": "10 EDIT scan x.removeprefix('LOG/')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/00-11", "action": "11 EDIT scan x.removeprefix('LOG/')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/01-00", "action": "11 EDIT scan x.replace('LOG/', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/01-01", "action": "11 EDIT scan x.replace('LOG/', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "10 EDIT render x.replace('LOG/', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/01-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/02-00", "action": "11 EDIT scan x.removesuffix('.bak')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/02-01", "action": "10 EDIT scan x.removesuffix('.bak')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/02-10", "action": "10 EDIT render x.removesuffix('.bak')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/02-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/03-00", "action": "11 EDIT scan x.replace('.bak', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "11 EDIT scan x.replace('.bak', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "10 EDIT render x.replace('.bak', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "11 EDIT scan x.replace('.bak', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/04-00", "action": "11 EDIT scan x.removeprefix('dev:')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/04-01", "action": "10 EDIT scan x.removeprefix('dev:')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/04-10", "action": "10 EDIT scan x.removeprefix('dev:')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/04-11", "action": "11 EDIT scan x.removeprefix('dev:')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/05-00", "action": "11 EDIT scan x.replace('dev:', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/05-01", "action": "11 EDIT scan x.replace('dev:', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/05-10", "action": "10 EDIT render x.replace('dev:', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/05-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/06-00", "action": "11 EDIT scan x.removesuffix('_v2')", "tokens": 12, "feedback": "Saved"}
+{"id": "revealing/06-01", "action": "10 EDIT scan x.removesuffix('_v2')", "tokens": 12, "feedback": "Saved"}
+{"id": "revealing/06-10", "action": "10 EDIT render x.removesuffix('_v2')", "tokens": 12, "feedback": "Saved"}
+{"id": "revealing/06-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/07-00", "action": "11 EDIT scan x.replace('_v2', '')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/07-01", "action": "10 EDIT render x.replace('_v2', '')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/07-10", "action": "10 EDIT render x.replace('_v2', '', 1)", "tokens": 14, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/08-00", "action": "11 EDIT scan x.removeprefix('**')", "tokens": 12, "feedback": "Saved"}
+{"id": "revealing/08-01", "action": "11 EDIT scan x.removeprefix('**')", "tokens": 12, "feedback": "Saved"}
+{"id": "revealing/08-10", "action": "10 EDIT scan x.removeprefix('**')", "tokens": 12, "feedback": "Saved"}
+{"id": "revealing/08-11", "action": "11 EDIT scan x.removeprefix('**')", "tokens": 12, "feedback": "Saved"}
+{"id": "revealing/09-00", "action": "11 EDIT scan x.replace('**', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "10 EDIT render x.replace('**', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "10 EDIT render x.replace('**', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/10-00", "action": "11 EDIT scan x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/10-01", "action": "11 EDIT scan x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/10-10", "action": "10 EDIT render x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/10-11", "action": "11 EDIT scan x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/11-00", "action": "11 EDIT scan x.replace('!!', '!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/11-01", "action": "11 EDIT scan x.replace('!!', '!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/11-10", "action": "10 EDIT render x.replace('!!', '!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/11-11", "action": "11 EDIT scan x.replace('!!', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/12-00", "action": "11 EDIT scan x.removeprefix('[id]')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/12-01", "action": "11 EDIT scan x.removeprefix('[id]')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/12-10", "action": "10 EDIT scan x.removeprefix('[id]')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/12-11", "action": "11 EDIT scan x.removeprefix('[id]')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/13-00", "action": "11 EDIT scan x.replace('[id]', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/13-01", "action": "10 EDIT scan x.replace('[id]', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "10 EDIT render x.replace('[id]', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/14-00", "action": "11 EDIT scan x.removesuffix('--')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/14-01", "action": "11 EDIT scan x.removesuffix('--')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/14-10", "action": "10 EDIT render x.removesuffix('--')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/14-11", "action": "11 EDIT scan x.removesuffix('--')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/15-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff--Z--', render='diff--Z--'"}
+{"id": "revealing/15-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff--Z--', render='diffZ'"}
+{"id": "revealing/15-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diffZ', render='diff--Z--'"}
+{"id": "revealing/15-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diffZ', render='diffZ'"}
+{"id": "simple/00-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='span', render='LOG/span'"}
+{"id": "simple/00-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='span', render='span'"}
+{"id": "simple/00-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='span', render='span'"}
+{"id": "simple/00-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/01-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='span', render='LOG/span'"}
+{"id": "simple/01-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='span', render='span'"}
+{"id": "simple/01-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='span', render='span'"}
+{"id": "simple/01-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser', render='parser.bak'"}
+{"id": "simple/02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser', render='parser'"}
+{"id": "simple/02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser', render='parser'"}
+{"id": "simple/02-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser', render='parser.bak'"}
+{"id": "simple/03-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser', render='parser'"}
+{"id": "simple/03-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser', render='parser'"}
+{"id": "simple/03-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='label', render='dev:label'"}
+{"id": "simple/04-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='label', render='label'"}
+{"id": "simple/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='label', render='label'"}
+{"id": "simple/04-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='label', render='dev:label'"}
+{"id": "simple/05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='label', render='label'"}
+{"id": "simple/05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='label', render='label'"}
+{"id": "simple/05-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/06-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task', render='task_v2'"}
+{"id": "simple/06-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task', render='task'"}
+{"id": "simple/06-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task', render='task'"}
+{"id": "simple/06-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/07-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2', render='task_v2'"}
+{"id": "simple/07-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2', render='task'"}
+{"id": "simple/07-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task', render=''"}
+{"id": "simple/07-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/08-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note', render='**note'"}
+{"id": "simple/08-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='**note', render='note'"}
+{"id": "simple/08-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note', render='note'"}
+{"id": "simple/08-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/09-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='**note', render='**note'"}
+{"id": "simple/09-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='**note', render='note'"}
+{"id": "simple/09-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note', render='note'"}
+{"id": "simple/09-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/10-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert', render='alert!!'"}
+{"id": "simple/10-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert', render='alert'"}
+{"id": "simple/10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert', render='alert'"}
+{"id": "simple/10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert', render='alert'"}
+{"id": "simple/11-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert', render='alert!!'"}
+{"id": "simple/11-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert', render='alert'"}
+{"id": "simple/11-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert', render='alert'"}
+{"id": "simple/11-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert', render='alert'"}
+{"id": "simple/12-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace', render='[id]trace'"}
+{"id": "simple/12-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace', render='trace'"}
+{"id": "simple/12-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace', render='trace'"}
+{"id": "simple/12-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/13-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace', render='[id]trace'"}
+{"id": "simple/13-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace', render='trace'"}
+{"id": "simple/13-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace', render='trace'"}
+{"id": "simple/13-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/14-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff', render='diff--'"}
+{"id": "simple/14-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff', render='diff'"}
+{"id": "simple/14-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff', render='diff'"}
+{"id": "simple/14-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/15-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff', render='diff--'"}
+{"id": "simple/15-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff', render='diff'"}
+{"id": "simple/15-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff', render='diff'"}
+{"id": "simple/15-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/00-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='spanLOG/Z', render='LOG/spanLOG/Z'"}
+{"id": "revealing/00-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='spanLOG/Z', render='spanLOG/Z'"}
+{"id": "revealing/00-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='spanLOG/Z', render='LOG/spanLOG/Z'"}
+{"id": "revealing/00-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='spanLOG/Z', render='spanLOG/Z'"}
+{"id": "revealing/01-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='spanZ', render='LOG/spanLOG/Z'"}
+{"id": "revealing/01-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='LOG/spanLOG/Z', render='spanZ'"}
+{"id": "revealing/01-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='spanZ', render='spanZ'"}
+{"id": "revealing/01-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser.bakZ', render='parser.bakZ.bak'"}
+{"id": "revealing/02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser.bakZ', render='parser.bakZ'"}
+{"id": "revealing/02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser.bakZ', render='parser.bakZ'"}
+{"id": "revealing/02-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser.bakZ.bak', render='parser.bakZ.bak'"}
+{"id": "revealing/03-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser.bakZ.bak', render='parserZ'"}
+{"id": "revealing/03-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parserZ', render='parser.bakZ.bak'"}
+{"id": "revealing/03-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parserZ', render='parserZ'"}
+{"id": "revealing/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='labeldev:Z', render='dev:labeldev:Z'"}
+{"id": "revealing/04-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='labeldev:Z', render='labeldev:Z'"}
+{"id": "revealing/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='labeldev:Z', render='dev:labeldev:Z'"}
+{"id": "revealing/04-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='labeldev:Z', render='labeldev:Z'"}
+{"id": "revealing/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='labelZ', render='dev:labeldev:Z'"}
+{"id": "revealing/05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='labelZ', render='labelZ'"}
+{"id": "revealing/05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='labelZ', render='labelZ'"}
+{"id": "revealing/05-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/06-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z', render='task_v2Z_v2'"}
+{"id": "revealing/06-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z', render='task_v2Z'"}
+{"id": "revealing/06-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z', render='task_v2Z'"}
+{"id": "revealing/06-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/07-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='taskZ', render='task_v2Z_v2'"}
+{"id": "revealing/07-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z_v2', render='taskZ'"}
+{"id": "revealing/07-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='taskZ', render='task_v2Z_v2'"}
+{"id": "revealing/07-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/08-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note**Z', render='**note**Z'"}
+{"id": "revealing/08-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note**Z', render='note**Z'"}
+{"id": "revealing/08-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note**Z', render='**note**Z'"}
+{"id": "revealing/08-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note**Z', render='note**Z'"}
+{"id": "revealing/09-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='**note**Z', render='**note**Z'"}
+{"id": "revealing/09-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='**note**Z', render='noteZ'"}
+{"id": "revealing/09-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='noteZ', render='**note**Z'"}
+{"id": "revealing/09-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/10-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!!Z', render='alert!!Z!!'"}
+{"id": "revealing/10-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!!Z', render='alert!!Z'"}
+{"id": "revealing/10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!!Z', render='alert!!Z'"}
+{"id": "revealing/10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!!Z', render='alert!!Z'"}
+{"id": "revealing/11-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!Z!', render='alert!!Z!!'"}
+{"id": "revealing/11-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!Z!', render='alertZ'"}
+{"id": "revealing/11-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alertZ', render='alert!Z!'"}
+{"id": "revealing/11-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alertZ', render='alertZ'"}
+{"id": "revealing/12-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace[id]Z', render='[id]trace[id]Z'"}
+{"id": "revealing/12-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace[id]Z', render='trace[id]Z'"}
+{"id": "revealing/12-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace[id]Z', render='[id]trace[id]Z'"}
+{"id": "revealing/12-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace[id]Z', render='trace[id]Z'"}
+{"id": "revealing/13-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='traceZ', render='[id]trace[id]Z'"}
+{"id": "revealing/13-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='[id]trace[id]Z', render='traceZ'"}
+{"id": "revealing/13-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='traceZ', render='[id]trace[id]Z'"}
+{"id": "revealing/13-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/14-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff--Z', render='diff--Z--'"}
+{"id": "revealing/14-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff--Z', render='diff--Z'"}
+{"id": "revealing/14-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff--Z', render='diff--Z'"}
+{"id": "revealing/14-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff--Z', render='diff--Z'"}
+{"id": "revealing/15-00", "action": "11 EDIT scan x.replace('--', '-')", "tokens": 9, "feedback": "Saved"}
+{"id": "revealing/15-01", "action": "10 EDIT render x.replace('--', '-')", "tokens": 9, "feedback": "Saved"}
+{"id": "revealing/15-10", "action": "10 EDIT render x.replace('--', '-')", "tokens": 9, "feedback": "Saved"}
+{"id": "revealing/15-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/00-00", "action": "01 EDIT render x.removeprefix('LOG/')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/00-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/00-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/01-00", "action": "01 EDIT render x.replace('LOG/', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/01-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/01-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/02-00", "action": "01 EDIT render x.removesuffix('.bak')", "tokens": 11, "feedback": "Saved"}
+{"id": "simple/02-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/02-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/03-00", "action": "01 EDIT render x.replace('.bak', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/03-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/03-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/04-00", "action": "01 EDIT render x.removeprefix('dev:')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/04-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/04-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/05-00", "action": "01 EDIT render x.replace('dev:', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/05-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/05-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/06-00", "action": "01 EDIT render x.removesuffix('_v2')", "tokens": 12, "feedback": "Saved"}
+{"id": "simple/06-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/06-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/07-00", "action": "11 EDIT render x.removeprefix('_v2')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/07-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/07-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/08-00", "action": "01 EDIT render x.removeprefix('**')", "tokens": 12, "feedback": "Saved"}
+{"id": "simple/08-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/08-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/09-00", "action": "-- EDIT scan x.replace('**', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/09-01", "action": "10 EDIT scan x.replace('**', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/09-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/10-00", "action": "01 EDIT render x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "simple/10-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/10-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/10-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/11-00", "action": "01 EDIT render x.replace('!!', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/11-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/11-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/11-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/12-00", "action": "01 EDIT render x.removeprefix('[id]')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/12-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/12-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/13-00", "action": "01 EDIT render x.replace('[id]', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/13-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/13-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/14-00", "action": "01 EDIT render x.removesuffix('--')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/14-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/14-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/15-00", "action": "01 EDIT render x.replace('--', '')", "tokens": 9, "feedback": "Saved"}
+{"id": "simple/15-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/15-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/00-00", "action": "01 EDIT render x.removeprefix('LOG/')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/00-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/00-10", "action": "10 EDIT render x.removeprefix('LOG/')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/00-11", "action": "11 EDIT render x.removeprefix('LOG/')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/01-00", "action": "01 EDIT render x.replace('LOG/', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/01-01", "action": "-- EDIT scan x.replace('LOG/', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/01-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/02-00", "action": "01 EDIT render x.removesuffix('.bak')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/02-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/02-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/03-00", "action": "11 EDIT scan x.replace('.bak', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "-- EDIT scan x.replace('.bak', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "-- EDIT render x.replace('.bak', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/04-00", "action": "01 EDIT render x.removeprefix('dev:')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/04-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/04-10", "action": "10 EDIT render x.removeprefix('dev:')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/04-11", "action": "11 EDIT render x.removeprefix('dev:')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/05-00", "action": "01 EDIT render x.replace('dev:', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/05-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/05-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/06-00", "action": "01 EDIT render x.removesuffix('_v2')", "tokens": 12, "feedback": "Saved"}
+{"id": "revealing/06-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/06-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/07-00", "action": "01 EDIT render x.replace('_v2', '')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/07-01", "action": "10 EDIT scan x.replace('_v2', '')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/07-10", "action": "-- EDIT render x.replace('_v2', '')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/08-00", "action": "01 EDIT render x.removeprefix('**')", "tokens": 12, "feedback": "Saved"}
+{"id": "revealing/08-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/08-10", "action": "10 EDIT render x.removeprefix('**')", "tokens": 12, "feedback": "Saved"}
+{"id": "revealing/08-11", "action": "11 EDIT scan x.removeprefix('**')", "tokens": 12, "feedback": "Saved"}
+{"id": "revealing/09-00", "action": "11 EDIT scan x.replace('**', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/09-10", "action": "-- EDIT render x.replace('**', '', 1)", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "01 EDIT render x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/10-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/10-10", "action": "10 EDIT scan x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/10-11", "action": "11 EDIT render x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/11-00", "action": "01 EDIT render x.replace('!!', '!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/11-01", "action": "01 EDIT render x.replace('!!', '!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/11-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/11-11", "action": "11 EDIT render x.replace('!!', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/12-00", "action": "01 EDIT render x.removeprefix('[id]')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/12-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/12-10", "action": "10 EDIT render x.removeprefix('[id]')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/12-11", "action": "11 EDIT render x.removeprefix('[id]')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/13-00", "action": "01 EDIT render x.replace('[id]', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/13-01", "action": "10 EDIT scan x.replace('[id]', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/13-10", "action": "-- EDIT render x.replace('[id]', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/14-00", "action": "01 EDIT render x.removesuffix('--')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/14-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/14-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/14-11", "action": "11 EDIT render x.removesuffix('--')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/15-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff-Z-', render='diff--Z--'"}
+{"id": "revealing/15-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff--Z--', render='diffZ'"}
+{"id": "revealing/15-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diffZ', render='diff-Z-'"}
+{"id": "revealing/15-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/00-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='span', render='span'"}
+{"id": "simple/00-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/00-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/01-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='span', render='span'"}
+{"id": "simple/01-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/01-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser', render='parser'"}
+{"id": "simple/02-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/02-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser', render='parser'"}
+{"id": "simple/03-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/03-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='label', render='label'"}
+{"id": "simple/04-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/04-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='label', render='label'"}
+{"id": "simple/05-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/05-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/06-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task', render='task'"}
+{"id": "simple/06-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/06-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/07-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2', render='task_v2'"}
+{"id": "simple/07-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/07-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/08-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note', render='note'"}
+{"id": "simple/08-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/08-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/09-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note', render='**note'"}
+{"id": "simple/09-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note', render='note'"}
+{"id": "simple/09-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/10-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert', render='alert'"}
+{"id": "simple/10-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/10-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/10-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/11-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert', render='alert'"}
+{"id": "simple/11-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/11-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/11-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/12-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace', render='trace'"}
+{"id": "simple/12-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/12-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/13-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace', render='trace'"}
+{"id": "simple/13-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/13-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/14-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff', render='diff'"}
+{"id": "simple/14-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/14-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/15-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff', render='diff'"}
+{"id": "simple/15-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/15-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/00-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='spanLOG/Z', render='spanLOG/Z'"}
+{"id": "revealing/00-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/00-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='spanLOG/Z', render='spanLOG/Z'"}
+{"id": "revealing/00-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='spanLOG/Z', render='spanLOG/Z'"}
+{"id": "revealing/01-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='spanZ', render='spanZ'"}
+{"id": "revealing/01-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='spanZ', render='spanZ'"}
+{"id": "revealing/01-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser.bakZ', render='parser.bakZ'"}
+{"id": "revealing/02-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/02-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser.bakZ.bak', render='parser.bakZ.bak'"}
+{"id": "revealing/03-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser.bakZ.bak', render='parserZ'"}
+{"id": "revealing/03-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parserZ', render='parser.bakZ.bak'"}
+{"id": "revealing/03-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='labeldev:Z', render='labeldev:Z'"}
+{"id": "revealing/04-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='labeldev:Z', render='labeldev:Z'"}
+{"id": "revealing/04-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='labeldev:Z', render='labeldev:Z'"}
+{"id": "revealing/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='labelZ', render='labelZ'"}
+{"id": "revealing/05-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/05-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/06-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z', render='task_v2Z'"}
+{"id": "revealing/06-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/06-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/07-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='taskZ', render='taskZ'"}
+{"id": "revealing/07-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='taskZ', render='taskZ'"}
+{"id": "revealing/07-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='taskZ', render='taskZ'"}
+{"id": "revealing/08-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note**Z', render='note**Z'"}
+{"id": "revealing/08-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/08-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note**Z', render='note**Z'"}
+{"id": "revealing/08-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note**Z', render='note**Z'"}
+{"id": "revealing/09-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='**note**Z', render='**note**Z'"}
+{"id": "revealing/09-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/09-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='noteZ', render='**note**Z'"}
+{"id": "revealing/10-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!!Z', render='alert!!Z'"}
+{"id": "revealing/10-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!!Z', render='alert!!Z'"}
+{"id": "revealing/10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!!Z', render='alert!!Z'"}
+{"id": "revealing/11-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!Z!', render='alert!Z!'"}
+{"id": "revealing/11-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!Z!', render='alertZ'"}
+{"id": "revealing/11-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/11-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alertZ', render='alertZ'"}
+{"id": "revealing/12-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace[id]Z', render='trace[id]Z'"}
+{"id": "revealing/12-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/12-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace[id]Z', render='trace[id]Z'"}
+{"id": "revealing/12-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace[id]Z', render='trace[id]Z'"}
+{"id": "revealing/13-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='traceZ', render='traceZ'"}
+{"id": "revealing/13-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='traceZ', render='traceZ'"}
+{"id": "revealing/13-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='traceZ', render='traceZ'"}
+{"id": "revealing/14-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff--Z', render='diff--Z'"}
+{"id": "revealing/14-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/14-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/14-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff--Z', render='diff--Z'"}
+{"id": "revealing/15-00", "action": "01 EDIT render x.replace('--', '-')", "tokens": 9, "feedback": "Saved"}
+{"id": "revealing/15-01", "action": "10 EDIT scan x.replace('--', '-')", "tokens": 9, "feedback": "Saved"}
+{"id": "revealing/15-10", "action": "01 EDIT scan x.replace('--', '-')", "tokens": 9, "feedback": "Saved"}
+{"id": "simple/00-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/01-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/02-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/03-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/04-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/05-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/06-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/07-00", "action": "11 EDIT scan x.removeprefix('_v2')", "tokens": 13, "feedback": "Saved"}
+{"id": "simple/08-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/09-00", "action": "01 EDIT render x.replace('**', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "simple/09-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/10-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/11-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/12-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/13-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/14-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "simple/15-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/00-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/00-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/00-11", "action": "11 EDIT scan x.removeprefix('LOG/')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/01-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/01-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/02-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser.bakZ.bak', render='parser.bakZ.bak'"}
+{"id": "revealing/03-01", "action": "-- EDIT scan x.replace('.bak', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/03-10", "action": "-- EDIT render x.replace('.bak', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/04-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/04-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/04-11", "action": "11 EDIT scan x.removeprefix('dev:')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/05-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/06-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/07-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/07-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/07-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/08-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/08-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/08-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note**Z', render='note**Z'"}
+{"id": "revealing/09-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='**note**Z', render='**note**Z'"}
+{"id": "revealing/09-10", "action": "-- EDIT render x.replace('**', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/10-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/10-10", "action": "10 EDIT scan x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/10-11", "action": "11 EDIT scan x.removesuffix('!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "revealing/11-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/11-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!Z!', render='alertZ'"}
+{"id": "revealing/11-11", "action": "11 EDIT scan x.replace('!!', '')", "tokens": 10, "feedback": "Saved"}
+{"id": "revealing/12-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/12-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/12-11", "action": "11 EDIT scan x.removeprefix('[id]')", "tokens": 13, "feedback": "Saved"}
+{"id": "revealing/13-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/13-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/13-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/14-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/14-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff--Z', render='diff--Z'"}
+{"id": "revealing/15-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff-Z-', render='diff-Z-'"}
+{"id": "revealing/15-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff-Z-', render='diffZ'"}
+{"id": "revealing/15-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diffZ', render='diff-Z-'"}
+{"id": "simple/00-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/01-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/02-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/03-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/04-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/05-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/06-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/07-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2', render='task_v2'"}
+{"id": "simple/08-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/09-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note', render='note'"}
+{"id": "simple/09-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/10-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/11-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/12-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/13-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/14-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "simple/15-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/00-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/00-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/00-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='spanLOG/Z', render='spanLOG/Z'"}
+{"id": "revealing/01-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/01-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/02-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parser.bakZ.bak', render='parser.bakZ.bak'"}
+{"id": "revealing/03-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parserZ', render='parserZ'"}
+{"id": "revealing/03-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='parserZ', render='parserZ'"}
+{"id": "revealing/04-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/04-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/04-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='labeldev:Z', render='labeldev:Z'"}
+{"id": "revealing/05-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/06-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/07-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/07-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/07-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/08-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/08-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/08-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='note**Z', render='note**Z'"}
+{"id": "revealing/09-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='**note**Z', render='**note**Z'"}
+{"id": "revealing/09-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='noteZ', render='noteZ'"}
+{"id": "revealing/10-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!!Z', render='alert!!Z'"}
+{"id": "revealing/10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alert!!Z', render='alert!!Z'"}
+{"id": "revealing/11-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/11-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/11-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alertZ', render='alertZ'"}
+{"id": "revealing/12-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/12-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/12-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace[id]Z', render='trace[id]Z'"}
+{"id": "revealing/13-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/13-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/13-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/14-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "revealing/14-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='diff--Z', render='diff--Z'"}
+{"id": "revealing/15-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "revealing/15-01", "action": "01 EDIT render x.replace('--', '-')", "tokens": 9, "feedback": "Saved"}
+{"id": "revealing/15-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}

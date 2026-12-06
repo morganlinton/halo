@@ -6,16 +6,10 @@ import sys
 
 from ..evidence.score import confirm
 from ..evidence.world import TOOLS
-from . import scope
+from . import executable, scope
 from .audit import read, replay
-from .tasks import ROOT, sessions
+from .tasks import ROOT, reference, sessions
 from .witness import Unsupported, shortest
-
-
-def reference(s):
-    if s.ticket.kind == "normalize":
-        return s.helper_expr(s.ticket.direction)
-    return s.ticket.expression()
 
 
 def inspect_case(s):
@@ -49,9 +43,16 @@ def inspect_case(s):
 
 def certify(root):
     results = {}
-    for folder in (root, root / "follow"):
+    for folder in (root, root / "follow", root.parent / "pilot"):
         for path in sorted(folder.glob("*.jsonl")):
-            states = replay(path, scope.sessions if path.stem.startswith("scope-") else sessions)
+            states = replay(
+                path,
+                scope.sessions
+                if path.stem.startswith("scope-")
+                else executable.sessions
+                if path.stem == "program-137"
+                else sessions,
+            )
             records = read(path.with_suffix(".json"))["records"]
             counts = {}
             failures = {}

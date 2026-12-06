@@ -5,16 +5,18 @@ import json
 import random
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
+
+import yaml
 
 from ...probe import write
 from ..evidence.run import digest, train
 from ..run import decoder, load_base, rollout
 from ..work import apply
-from .certify import reference
 from .practice import measure, teacher
 from .score import report
-from .tasks import ROOT, Episode, practice, suites
+from .tasks import ROOT, Episode, practice, reference, suites
 
 SEED = 137
 
@@ -94,8 +96,19 @@ def run(out):
     path.with_suffix(".complete").write_text(digest(path) + "\n")
 
 
-def score(root, record):
-    p = root / "program-137.jsonl"
+def score(root, record, seed=SEED):
+    folder = root / f"program-{seed}"
+    state = json.loads((folder / "trainer_state.json").read_text())
+    cfg = yaml.safe_load((folder / "config.yaml").read_text())
+    if state["global_step"] != 10 or state["epoch"] != 1 or cfg["seed"] != seed or cfg["data_seed"] != seed:
+        raise ValueError("Wrong pilot training record")
+    info = json.loads((root / "training.json").read_text())["program"]
+    with tempfile.TemporaryDirectory() as tmp:
+        data = Path(tmp) / "practice.jsonl"
+        write(data, lessons())
+        if digest(data) != info["sha256"] or info["rows"] != 180 or info["longest"] > 1024:
+            raise ValueError("Pilot practice changed")
+    p = root / f"program-{seed}.jsonl"
     if digest(p) != p.with_suffix(".complete").read_text().strip():
         raise ValueError("Trace changed")
     result = report(p, factory=sessions)

@@ -188,3 +188,9 @@ def sessions():
     return {
         name + "/" + key: Episode(s, name == "blind") for name, group in suites().items() for key, s in group.items()
     }
+
+
+def reference(s):
+    if s.ticket.kind == "normalize":
+        return s.helper_expr(s.ticket.direction)
+    return s.ticket.expression()
