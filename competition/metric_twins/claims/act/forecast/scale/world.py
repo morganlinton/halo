@@ -39,9 +39,9 @@ def reference(ops, x):
         if len(op) == 2:
             x = op[1].join(x.split(op[0]))
         elif op[0] == "lead" and x.startswith(op[1]):
-            x = x[1:]
+            x = x[len(op[1]) :]
         elif op[0] == "tail" and x.endswith(op[1]):
-            x = x[:-1]
+            x = x[: -len(op[1])] if op[1] else x
     return x
 
 
@@ -76,6 +76,13 @@ class Ticket:
 
     def expected(self, x):
         return reference(self.ops, x)
+
+
+def normalize(raw):
+    action = raw.strip()
+    if action[:2] in ("00", "01", "10", "11") and action[2:3] == " ":
+        action = action[3:]
+    return action
 
 
 class Episode:
@@ -129,9 +136,7 @@ Actions left {7 - len(self.history)}."""
         if self.done or len(self.history) >= 7:
             raise ValueError("Episode ended")
         t = self.ticket
-        action = raw.strip()
-        if action[:2] in ("00", "01", "10", "11") and action[2:3] == " ":
-            action = action[3:]
+        action = normalize(raw)
         reply = "Invalid action"
         try:
             if action.startswith("PLAN ") and not self.history:

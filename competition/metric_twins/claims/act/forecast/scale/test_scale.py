@@ -3,7 +3,7 @@ from unittest.mock import patch
 
 import pytest
 
-from . import control, review, run, teacher, world
+from . import control, gate, review, run, teacher, world
 from .report import contrast
 
 
@@ -75,3 +75,9 @@ def test_controller_uses_prediction_and_public_output_only():
     e = next(iter(world.sessions("dev").values()))
     assert control.run(e, None) == {"abstained": 1}
     assert control.run(e, "x")["false_done"] == 1
+
+
+def test_agreement_can_pass_two_identical_mistakes():
+    assert gate.decisions(["a", "a"], "a", "x.replace('a','b')") == {"agreement": True, "prediction": False}
+    assert gate.decisions(["a", "b"], "a", "x") == {"agreement": False, "prediction": False}
+    assert gate.decisions(["a", "a"], "a", None) == {"agreement": True, "prediction": False}

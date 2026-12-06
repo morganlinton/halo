@@ -9,7 +9,7 @@ from pathlib import Path
 
 from ...work import apply
 from ..witness import operation, shortest
-from .world import expression, sessions
+from .world import expression, normalize, sessions
 
 
 def parse(value):
@@ -32,7 +32,7 @@ def plans(path):
         row = json.loads(line)
         if row["id"] in result:
             continue
-        action = row["action"].strip()
+        action = normalize(row["action"])
         expr = action[5:] if action.startswith("PLAN ") else ""
         valid = parse([expr, "x", "x", True])
         result[row["id"]] = expr if valid else None

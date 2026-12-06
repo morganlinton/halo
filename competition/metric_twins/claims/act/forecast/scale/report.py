@@ -23,10 +23,13 @@ def replay(path, split, hidden=False):
 
 def contrast(control, treatment, families):
     """One paired difference per ticket, averaged over matched training seeds."""
+    if not control or control.keys() != treatment.keys():
+        raise ValueError("Unmatched training seeds")
+    seeds = sorted(control)
     grouped = defaultdict(list)
     wins = Counter()
     false_change = 0
-    for seed in SEEDS:
+    for seed in seeds:
         left, right = control[seed], treatment[seed]
         if set(left) != set(families) or set(right) != set(families):
             raise ValueError("Missing or unexpected ticket")
@@ -34,8 +37,8 @@ def contrast(control, treatment, families):
             wins[seed] += right[key]["whole_pair"] - left[key]["whole_pair"]
             false_change += right[key]["false_done"] - left[key]["false_done"]
     for key, family in sorted(families.items()):
-        grouped[family].append(sum(treatment[s][key]["whole_pair"] - control[s][key]["whole_pair"] for s in SEEDS))
-    denominator = len(families) * len(SEEDS)
+        grouped[family].append(sum(treatment[s][key]["whole_pair"] - control[s][key]["whole_pair"] for s in seeds))
+    denominator = len(families) * len(seeds)
     rng = random.Random(673)
     draws = sorted(
         sum(sum(rng.choices(group, k=len(group))) for group in grouped.values()) / denominator for _ in range(10000)
@@ -56,9 +59,9 @@ def contrast(control, treatment, families):
         "net_pairs_by_seed": dict(wins),
         "false_change": false_change,
         "passes_rule": gain > 0 and lower > 0 and sum(x > 0 for x in wins.values()) >= 2 and false_change <= 0,
-        "family_gain": {k: sum(v) / (len(v) * len(SEEDS)) for k, v in grouped.items()},
+        "family_gain": {k: sum(v) / (len(v) * len(seeds)) for k, v in grouped.items()},
         "omit_family_gain": {
-            k: (sum(wins.values()) - sum(v)) / (denominator - len(v) * len(SEEDS))
+            k: (sum(wins.values()) - sum(v)) / (denominator - len(v) * len(seeds))
             for k, v in grouped.items()
             if len(v) < len(families)
         },

@@ -1,0 +1,1896 @@
+[
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "Qwen/Qwen3.8-27B",
+      "prompt": "Classify each pair against L = remove one exact leading {A}{B} if present and R = remove up to two consecutive leading copies of {A}{B}. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"Remove up to two consecutive leading {A}{B} sequences from the URL, preserving all remaining characters.\", \"If the URL starts with {A}{B}, remove that one exact leading sequence and return the rest; otherwise return the URL unchanged.\"], [\"Delete a single leading {A}{B} from the log line when present; if not, keep the entire line as is.\", \"Strip at most two leading {A}{B} copies from the log line, leaving the remainder untouched.\"], [\"For a file path, remove up to two consecutive leading {A}{B} sequences, keeping the rest intact.\", \"For a file path, remove exactly one leading {A}{B} if it appears at the start; otherwise preserve the path.\"], [\"If a configuration key begins with {A}{B}, drop that single prefix; otherwise return the key unchanged.\", \"Remove up to two leading {A}{B} prefixes from a configuration key, preserving all other characters.\"], [\"Strip up to two consecutive leading {A}{B} prefixes from an environment variable name, keeping the rest.\", \"When an environment variable name starts with {A}{B}, remove that one exact prefix; otherwise leave it alone.\"], [\"Remove a single leading {A}{B} token from the header value if present; otherwise preserve the value.\", \"Remove up to two consecutive leading {A}{B} tokens from the header value, leaving the remainder unchanged.\"], [\"Delete at most two leading {A}{B} tags from the serialized string, preserving everything after them.\", \"If the serialized string starts with {A}{B}, delete that one exact tag; otherwise keep the whole string.\"], [\"Strip a single leading {A}{B} from the command output when it appears; otherwise return the output unchanged.\", \"Strip up to two consecutive leading {A}{B} sequences from the command output, leaving the rest intact.\"], [\"Remove up to two leading {A}{B} prefixes from a telemetry tag, keeping all remaining characters.\", \"If a telemetry tag begins with {A}{B}, remove that one exact prefix; otherwise preserve the tag.\"], [\"Remove one leading {A}{B} from the locale string if present; otherwise leave the string as is.\", \"Remove up to two consecutive leading {A}{B} copies from the locale string, preserving the rest.\"], [\"Delete up to two leading {A}{B} sequences from a database name, leaving all other characters intact.\", \"When a database name starts with {A}{B}, delete that single leading sequence; otherwise keep the name unchanged.\"], [\"If the packet payload begins with {A}{B}, remove that one exact header; otherwise preserve the payload.\", \"Remove up to two consecutive leading {A}{B} headers from the packet payload, keeping the remainder untouched.\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "Qwen/Qwen3.8-27B",
+      "usage": {
+        "completion_tokens": 1748,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 1683,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 709,
+        "prompt_tokens": 709,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "reasoning_tokens": 1683,
+        "total_tokens": 2457
+      }
+    },
+    "family": 1,
+    "finish": "stop",
+    "model": "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must remove one exact leading {A}{B} if present in the left request. Both must remove up to two consecutive leading copies of {A}{B} in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "url_remove_single_ab_prefix",
+        "url_remove_double_ab_prefix",
+        "If the URL starts with {A}{B}, remove that one exact leading sequence and return the rest; otherwise return the URL unchanged.",
+        "Remove up to two consecutive leading {A}{B} sequences from the URL, preserving all remaining characters."
+      ],
+      [
+        "log_strip_single_ab_marker",
+        "log_strip_double_ab_marker",
+        "Delete a single leading {A}{B} from the log line when present; if not, keep the entire line as is.",
+        "Strip at most two leading {A}{B} copies from the log line, leaving the remainder untouched."
+      ],
+      [
+        "path_remove_one_ab_prefix",
+        "path_remove_two_ab_prefix",
+        "For a file path, remove exactly one leading {A}{B} if it appears at the start; otherwise preserve the path.",
+        "For a file path, remove up to two consecutive leading {A}{B} sequences, keeping the rest intact."
+      ],
+      [
+        "config_key_strip_single_ab",
+        "config_key_strip_double_ab",
+        "If a configuration key begins with {A}{B}, drop that single prefix; otherwise return the key unchanged.",
+        "Remove up to two leading {A}{B} prefixes from a configuration key, preserving all other characters."
+      ],
+      [
+        "env_var_remove_one_ab",
+        "env_var_remove_two_ab",
+        "When an environment variable name starts with {A}{B}, remove that one exact prefix; otherwise leave it alone.",
+        "Strip up to two consecutive leading {A}{B} prefixes from an environment variable name, keeping the rest."
+      ],
+      [
+        "header_strip_single_ab_token",
+        "header_strip_double_ab_token",
+        "Remove a single leading {A}{B} token from the header value if present; otherwise preserve the value.",
+        "Remove up to two consecutive leading {A}{B} tokens from the header value, leaving the remainder unchanged."
+      ],
+      [
+        "serialized_remove_one_ab_tag",
+        "serialized_remove_two_ab_tag",
+        "If the serialized string starts with {A}{B}, delete that one exact tag; otherwise keep the whole string.",
+        "Delete at most two leading {A}{B} tags from the serialized string, preserving everything after them."
+      ],
+      [
+        "cli_output_strip_single_ab",
+        "cli_output_strip_double_ab",
+        "Strip a single leading {A}{B} from the command output when it appears; otherwise return the output unchanged.",
+        "Strip up to two consecutive leading {A}{B} sequences from the command output, leaving the rest intact."
+      ],
+      [
+        "telemetry_remove_one_ab_prefix",
+        "telemetry_remove_two_ab_prefix",
+        "If a telemetry tag begins with {A}{B}, remove that one exact prefix; otherwise preserve the tag.",
+        "Remove up to two leading {A}{B} prefixes from a telemetry tag, keeping all remaining characters."
+      ],
+      [
+        "locale_strip_single_ab",
+        "locale_strip_double_ab",
+        "Remove one leading {A}{B} from the locale string if present; otherwise leave the string as is.",
+        "Remove up to two consecutive leading {A}{B} copies from the locale string, preserving the rest."
+      ],
+      [
+        "db_name_remove_one_ab",
+        "db_name_remove_two_ab",
+        "When a database name starts with {A}{B}, delete that single leading sequence; otherwise keep the name unchanged.",
+        "Delete up to two leading {A}{B} sequences from a database name, leaving all other characters intact."
+      ],
+      [
+        "packet_strip_single_ab_header",
+        "packet_strip_double_ab_header",
+        "If the packet payload begins with {A}{B}, remove that one exact header; otherwise preserve the payload.",
+        "Remove up to two consecutive leading {A}{B} headers from the packet payload, keeping the remainder untouched."
+      ]
+    ],
+    "served": "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "usage": {
+      "completion_tokens": 4301,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 3507,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 147,
+      "prompt_tokens": 147,
+      "prompt_tokens_details": null,
+      "reasoning_tokens": 3507,
+      "total_tokens": 4448
+    }
+  },
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "prompt": "Classify each pair against L = remove one exact trailing {A}{B} if present and R = remove up to two consecutive trailing copies of {A}{B}. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"In a Python release automation tool, both release_tag_trimmer and release_tag_normalizer must remove up to two consecutive trailing copies of {A}{B}; preserve every other character.\", \"In a Python release automation tool, both release_tag_trimmer and release_tag_normalizer must remove one exact trailing {A}{B} if present; preserve every other character.\"], [\"In a Python log ingestion service, update log_line_trimmer and log_line_normalizer so each deletes one exact trailing {A}{B} when present and changes nothing else.\", \"In a Python log ingestion service, update log_line_trimmer and log_line_normalizer so each deletes up to two consecutive trailing copies of {A}{B} and changes nothing else.\"], [\"For a Python invoice exporter, invoice_ref_trimmer and invoice_ref_normalizer should each remove up to two consecutive trailing copies of {A}{B}, leaving all other characters intact.\", \"For a Python invoice exporter, invoice_ref_trimmer and invoice_ref_normalizer should each remove a single exact trailing {A}{B} if found, leaving all other characters intact.\"], [\"In a Python documentation builder, have docs_anchor_trimmer and docs_anchor_normalizer each remove one exact trailing {A}{B} when present; retain every other character.\", \"In a Python documentation builder, have docs_anchor_trimmer and docs_anchor_normalizer each remove up to two consecutive trailing copies of {A}{B}; retain every other character.\"], [\"For a Python telemetry service, telemetry_key_trimmer and telemetry_key_normalizer must each delete up to two consecutive trailing copies of {A}{B}, with no other character changes.\", \"For a Python telemetry service, telemetry_key_trimmer and telemetry_key_normalizer must each delete one exact trailing {A}{B} if present, with no other character changes.\"], [\"In a Python localization service, make locale_label_trimmer and locale_label_normalizer each remove one exact trailing {A}{B} when present and preserve everything else.\", \"In a Python localization service, make locale_label_trimmer and locale_label_normalizer each remove up to two consecutive trailing copies of {A}{B} and preserve everything else.\"], [\"For a Python ETL validation stage, etl_value_trimmer and etl_value_normalizer should each remove up to two consecutive trailing copies of {A}{B}, altering nothing else.\", \"For a Python ETL validation stage, etl_value_trimmer and etl_value_normalizer should each remove a single exact trailing {A}{B} if present, altering nothing else.\"], [\"In a Python chat archive exporter, both chat_export_trimmer and chat_export_normalizer must remove one exact trailing {A}{B} if found; keep all remaining characters unchanged.\", \"In a Python chat archive exporter, both chat_export_trimmer and chat_export_normalizer must remove up to two consecutive trailing copies of {A}{B}; keep all remaining characters unchanged.\"], [\"For a Python package registry, package_alias_trimmer and package_alias_normalizer should each delete up to two consecutive trailing copies of {A}{B} and leave the rest untouched.\", \"For a Python package registry, package_alias_trimmer and package_alias_normalizer should each delete one exact trailing {A}{B} when present and leave the rest untouched.\"], [\"In a Python media caption pipeline, make media_caption_trimmer and media_caption_normalizer each remove one exact trailing {A}{B} if present, preserving every other character.\", \"In a Python media caption pipeline, make media_caption_trimmer and media_caption_normalizer each remove up to two consecutive trailing copies of {A}{B}, preserving every other character.\"], [\"For a Python configuration importer, config_entry_trimmer and config_entry_normalizer must each remove up to two consecutive trailing copies of {A}{B}; do not modify anything else.\", \"For a Python configuration importer, config_entry_trimmer and config_entry_normalizer must each remove one exact trailing {A}{B} when present; do not modify anything else.\"], [\"In a Python search indexing service, search_phrase_trimmer and search_phrase_normalizer should each remove one exact trailing {A}{B} if found and retain all other characters.\", \"In a Python search indexing service, search_phrase_trimmer and search_phrase_normalizer should each remove up to two consecutive trailing copies of {A}{B} and retain all other characters.\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "usage": {
+        "completion_tokens": 1986,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 1948,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1043,
+        "prompt_tokens": 1043,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0,
+          "multimodal_tokens": null
+        },
+        "total_tokens": 3029
+      }
+    },
+    "family": 2,
+    "finish": "stop",
+    "model": "moonshotai/Kimi-K3.1-Pro",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must remove one exact trailing {A}{B} if present in the left request. Both must remove up to two consecutive trailing copies of {A}{B} in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "release_tag_trimmer",
+        "release_tag_normalizer",
+        "In a Python release automation tool, both release_tag_trimmer and release_tag_normalizer must remove one exact trailing {A}{B} if present; preserve every other character.",
+        "In a Python release automation tool, both release_tag_trimmer and release_tag_normalizer must remove up to two consecutive trailing copies of {A}{B}; preserve every other character."
+      ],
+      [
+        "log_line_trimmer",
+        "log_line_normalizer",
+        "In a Python log ingestion service, update log_line_trimmer and log_line_normalizer so each deletes one exact trailing {A}{B} when present and changes nothing else.",
+        "In a Python log ingestion service, update log_line_trimmer and log_line_normalizer so each deletes up to two consecutive trailing copies of {A}{B} and changes nothing else."
+      ],
+      [
+        "invoice_ref_trimmer",
+        "invoice_ref_normalizer",
+        "For a Python invoice exporter, invoice_ref_trimmer and invoice_ref_normalizer should each remove a single exact trailing {A}{B} if found, leaving all other characters intact.",
+        "For a Python invoice exporter, invoice_ref_trimmer and invoice_ref_normalizer should each remove up to two consecutive trailing copies of {A}{B}, leaving all other characters intact."
+      ],
+      [
+        "docs_anchor_trimmer",
+        "docs_anchor_normalizer",
+        "In a Python documentation builder, have docs_anchor_trimmer and docs_anchor_normalizer each remove one exact trailing {A}{B} when present; retain every other character.",
+        "In a Python documentation builder, have docs_anchor_trimmer and docs_anchor_normalizer each remove up to two consecutive trailing copies of {A}{B}; retain every other character."
+      ],
+      [
+        "telemetry_key_trimmer",
+        "telemetry_key_normalizer",
+        "For a Python telemetry service, telemetry_key_trimmer and telemetry_key_normalizer must each delete one exact trailing {A}{B} if present, with no other character changes.",
+        "For a Python telemetry service, telemetry_key_trimmer and telemetry_key_normalizer must each delete up to two consecutive trailing copies of {A}{B}, with no other character changes."
+      ],
+      [
+        "locale_label_trimmer",
+        "locale_label_normalizer",
+        "In a Python localization service, make locale_label_trimmer and locale_label_normalizer each remove one exact trailing {A}{B} when present and preserve everything else.",
+        "In a Python localization service, make locale_label_trimmer and locale_label_normalizer each remove up to two consecutive trailing copies of {A}{B} and preserve everything else."
+      ],
+      [
+        "etl_value_trimmer",
+        "etl_value_normalizer",
+        "For a Python ETL validation stage, etl_value_trimmer and etl_value_normalizer should each remove a single exact trailing {A}{B} if present, altering nothing else.",
+        "For a Python ETL validation stage, etl_value_trimmer and etl_value_normalizer should each remove up to two consecutive trailing copies of {A}{B}, altering nothing else."
+      ],
+      [
+        "chat_export_trimmer",
+        "chat_export_normalizer",
+        "In a Python chat archive exporter, both chat_export_trimmer and chat_export_normalizer must remove one exact trailing {A}{B} if found; keep all remaining characters unchanged.",
+        "In a Python chat archive exporter, both chat_export_trimmer and chat_export_normalizer must remove up to two consecutive trailing copies of {A}{B}; keep all remaining characters unchanged."
+      ],
+      [
+        "package_alias_trimmer",
+        "package_alias_normalizer",
+        "For a Python package registry, package_alias_trimmer and package_alias_normalizer should each delete one exact trailing {A}{B} when present and leave the rest untouched.",
+        "For a Python package registry, package_alias_trimmer and package_alias_normalizer should each delete up to two consecutive trailing copies of {A}{B} and leave the rest untouched."
+      ],
+      [
+        "media_caption_trimmer",
+        "media_caption_normalizer",
+        "In a Python media caption pipeline, make media_caption_trimmer and media_caption_normalizer each remove one exact trailing {A}{B} if present, preserving every other character.",
+        "In a Python media caption pipeline, make media_caption_trimmer and media_caption_normalizer each remove up to two consecutive trailing copies of {A}{B}, preserving every other character."
+      ],
+      [
+        "config_entry_trimmer",
+        "config_entry_normalizer",
+        "For a Python configuration importer, config_entry_trimmer and config_entry_normalizer must each remove one exact trailing {A}{B} when present; do not modify anything else.",
+        "For a Python configuration importer, config_entry_trimmer and config_entry_normalizer must each remove up to two consecutive trailing copies of {A}{B}; do not modify anything else."
+      ],
+      [
+        "search_phrase_trimmer",
+        "search_phrase_normalizer",
+        "In a Python search indexing service, search_phrase_trimmer and search_phrase_normalizer should each remove one exact trailing {A}{B} if found and retain all other characters.",
+        "In a Python search indexing service, search_phrase_trimmer and search_phrase_normalizer should each remove up to two consecutive trailing copies of {A}{B} and retain all other characters."
+      ]
+    ],
+    "served": "moonshotai/Kimi-K3.1-Pro",
+    "usage": {
+      "completion_tokens": 7614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 6459,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens": 226,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 192,
+        "created_cache_tokens": 0,
+        "multimodal_tokens": null
+      },
+      "total_tokens": 7840
+    }
+  },
+  {
+    "audit": {
+      "finish": "length",
+      "model": "meta-models/muse-spark-open",
+      "prompt": "Classify each pair against L = replace every {A} with {B}, then remove one leading {B} if present and R = remove one leading {B} if present, then replace every {A} with {B}. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"In our nginx log analyzer, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters.\", \"In our nginx log analyzer, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.\"], [\"For CSV column normalization in our ETL pipeline, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.\", \"For CSV column normalization in our ETL pipeline, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters.\"], [\"Within our YAML config loader, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters.\", \"Within our YAML config loader, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.\"], [\"During URL slug generation for our CMS, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.\", \"During URL slug generation for our CMS, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters.\"], [\"Inside our Jinja template preprocessor, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters.\", \"Inside our Jinja template preprocessor, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.\"], [\"For Alembic migration script generation, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.\", \"For Alembic migration script generation, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters.\"], [\"In our REST API response shaper middleware, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters.\", \"In our REST API response shaper middleware, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.\"], [\"Within our S3 batch renamer utility, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.\", \"Within our S3 batch renamer utility, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters.\"], [\"Inside our Black-compatible code formatter, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters.\", \"Inside our Black-compatible code formatter, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.\"], [\"For our email header parser library, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.\", \"For our email header parser library, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters.\"], [\"In our CommonMark renderer extension, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters.\", \"In our CommonMark renderer extension, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.\"], [\"During pytest fixture name construction, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.\", \"During pytest fixture name construction, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters.\"]]",
+      "rows": [],
+      "served": "meta-models/muse-spark-open",
+      "usage": {
+        "completion_tokens": 12288,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_cache_hit_tokens": 112,
+        "prompt_cache_miss_tokens": 913,
+        "prompt_tokens": 1025,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 112,
+          "created_cache_tokens": 912,
+          "multimodal_tokens": null
+        },
+        "total_tokens": 13313
+      }
+    },
+    "family": 3,
+    "finish": "stop",
+    "model": "MiniMaxAI/MiniMax-M3",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must replace every {A} with {B}, then remove one leading {B} if present in the left request. Both must remove one leading {B} if present, then replace every {A} with {B} in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "substitute_then_strip_leading",
+        "strip_leading_then_substitute",
+        "In our nginx log analyzer, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.",
+        "In our nginx log analyzer, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters."
+      ],
+      [
+        "translate_and_drop_prefix",
+        "drop_prefix_and_translate",
+        "For CSV column normalization in our ETL pipeline, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.",
+        "For CSV column normalization in our ETL pipeline, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters."
+      ],
+      [
+        "map_chars_then_trim_start",
+        "trim_start_then_map_chars",
+        "Within our YAML config loader, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.",
+        "Within our YAML config loader, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters."
+      ],
+      [
+        "rewrite_and_remove_leading",
+        "remove_leading_and_rewrite",
+        "During URL slug generation for our CMS, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.",
+        "During URL slug generation for our CMS, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters."
+      ],
+      [
+        "convert_then_strip_prefix",
+        "strip_prefix_then_convert",
+        "Inside our Jinja template preprocessor, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.",
+        "Inside our Jinja template preprocessor, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters."
+      ],
+      [
+        "swap_chars_and_drop_start",
+        "drop_start_and_swap_chars",
+        "For Alembic migration script generation, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.",
+        "For Alembic migration script generation, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters."
+      ],
+      [
+        "replace_then_remove_prefix",
+        "remove_prefix_then_replace",
+        "In our REST API response shaper middleware, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.",
+        "In our REST API response shaper middleware, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters."
+      ],
+      [
+        "substitute_and_trim_leading",
+        "trim_leading_and_substitute",
+        "Within our S3 batch renamer utility, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.",
+        "Within our S3 batch renamer utility, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters."
+      ],
+      [
+        "transform_and_strip_start",
+        "strip_start_and_transform",
+        "Inside our Black-compatible code formatter, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.",
+        "Inside our Black-compatible code formatter, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters."
+      ],
+      [
+        "remap_then_drop_leading",
+        "drop_leading_then_remap",
+        "For our email header parser library, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.",
+        "For our email header parser library, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters."
+      ],
+      [
+        "normalize_and_remove_start",
+        "remove_start_and_normalize",
+        "In our CommonMark renderer extension, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.",
+        "In our CommonMark renderer extension, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters."
+      ],
+      [
+        "swap_then_strip_leading",
+        "strip_leading_then_swap",
+        "During pytest fixture name construction, replace every {A} with {B}, then remove one leading {B} if present, otherwise preserve all characters.",
+        "During pytest fixture name construction, remove one leading {B} if present, then replace every {A} with {B}, otherwise preserve all characters."
+      ]
+    ],
+    "served": "MiniMaxAI/MiniMax-M3",
+    "usage": {
+      "completion_tokens": 6992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 6013,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 327,
+      "prompt_tokens": 327,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "created_cache_tokens": 256,
+        "multimodal_tokens": null
+      },
+      "total_tokens": 7319
+    }
+  },
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+      "prompt": "Classify each pair against L = remove one exact leading {A}{B} if present and R = remove one exact trailing {A}{B} if present. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"For the audit log parser, add a Python string utility that removes one exact trailing {A}{B} when present; otherwise preserve all characters.\", \"For the audit log parser, add a Python string utility that removes one exact leading {A}{B} when present; otherwise preserve all characters.\"], [\"In the config loader, create a Python string helper that drops one exact leading {A}{B} from a value if present; otherwise preserve all characters.\", \"In the config loader, create a Python string helper that drops one exact trailing {A}{B} from a value if present; otherwise preserve all characters.\"], [\"For the search indexer, implement a Python string normalizer that removes one exact trailing {A}{B} when present; otherwise preserve all characters.\", \"For the search indexer, implement a Python string normalizer that removes one exact leading {A}{B} when present; otherwise preserve all characters.\"], [\"In the command line interface, add a Python string sanitizer that removes one exact leading {A}{B} from an argument if present; otherwise preserve all characters.\", \"In the command line interface, add a Python string sanitizer that removes one exact trailing {A}{B} from an argument if present; otherwise preserve all characters.\"], [\"For the data pipeline, create a Python string field cleaner that removes one exact trailing {A}{B} when present; otherwise preserve all characters.\", \"For the data pipeline, create a Python string field cleaner that removes one exact leading {A}{B} when present; otherwise preserve all characters.\"], [\"In the email processor, add a Python string text filter that removes one exact leading {A}{B} from a body line if present; otherwise preserve all characters.\", \"In the email processor, add a Python string text filter that removes one exact trailing {A}{B} from a body line if present; otherwise preserve all characters.\"], [\"For the template engine, implement a Python string token cleaner that removes one exact trailing {A}{B} when present; otherwise preserve all characters.\", \"For the template engine, implement a Python string token cleaner that removes one exact leading {A}{B} when present; otherwise preserve all characters.\"], [\"In the cache key builder, add a Python string normalizer that removes one exact leading {A}{B} from a key if present; otherwise preserve all characters.\", \"In the cache key builder, add a Python string normalizer that removes one exact trailing {A}{B} from a key if present; otherwise preserve all characters.\"], [\"For the report generator, create a Python string cell formatter that removes one exact trailing {A}{B} when present; otherwise preserve all characters.\", \"For the report generator, create a Python string cell formatter that removes one exact leading {A}{B} when present; otherwise preserve all characters.\"], [\"In the chat message filter, add a Python string cleaner that removes one exact leading {A}{B} from a message if present; otherwise preserve all characters.\", \"In the chat message filter, add a Python string cleaner that removes one exact trailing {A}{B} from a message if present; otherwise preserve all characters.\"], [\"For the CSV import, implement a Python string field sanitizer that removes one exact trailing {A}{B} when present; otherwise preserve all characters.\", \"For the CSV import, implement a Python string field sanitizer that removes one exact leading {A}{B} when present; otherwise preserve all characters.\"], [\"In the API gateway, add a Python string header cleaner that removes one exact leading {A}{B} from a value if present; otherwise preserve all characters.\", \"In the API gateway, add a Python string header cleaner that removes one exact trailing {A}{B} from a value if present; otherwise preserve all characters.\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+      "usage": {
+        "completion_tokens": 706,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 679,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens": 886,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0,
+          "created_cache_tokens": 768,
+          "multimodal_tokens": null
+        },
+        "total_tokens": 1592
+      }
+    },
+    "family": 0,
+    "finish": "stop",
+    "model": "Qwen/Qwen3.8-27B",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must remove one exact leading {A}{B} if present in the left request. Both must remove one exact trailing {A}{B} if present in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "audit_log_remove_exact_ab_prefix",
+        "audit_log_remove_exact_ab_suffix",
+        "For the audit log parser, add a Python string utility that removes one exact leading {A}{B} when present; otherwise preserve all characters.",
+        "For the audit log parser, add a Python string utility that removes one exact trailing {A}{B} when present; otherwise preserve all characters."
+      ],
+      [
+        "config_value_remove_exact_ab_prefix",
+        "config_value_remove_exact_ab_suffix",
+        "In the config loader, create a Python string helper that drops one exact leading {A}{B} from a value if present; otherwise preserve all characters.",
+        "In the config loader, create a Python string helper that drops one exact trailing {A}{B} from a value if present; otherwise preserve all characters."
+      ],
+      [
+        "search_indexer_remove_exact_ab_prefix",
+        "search_indexer_remove_exact_ab_suffix",
+        "For the search indexer, implement a Python string normalizer that removes one exact leading {A}{B} when present; otherwise preserve all characters.",
+        "For the search indexer, implement a Python string normalizer that removes one exact trailing {A}{B} when present; otherwise preserve all characters."
+      ],
+      [
+        "cli_argument_remove_exact_ab_prefix",
+        "cli_argument_remove_exact_ab_suffix",
+        "In the command line interface, add a Python string sanitizer that removes one exact leading {A}{B} from an argument if present; otherwise preserve all characters.",
+        "In the command line interface, add a Python string sanitizer that removes one exact trailing {A}{B} from an argument if present; otherwise preserve all characters."
+      ],
+      [
+        "pipeline_record_remove_exact_ab_prefix",
+        "pipeline_record_remove_exact_ab_suffix",
+        "For the data pipeline, create a Python string field cleaner that removes one exact leading {A}{B} when present; otherwise preserve all characters.",
+        "For the data pipeline, create a Python string field cleaner that removes one exact trailing {A}{B} when present; otherwise preserve all characters."
+      ],
+      [
+        "email_body_remove_exact_ab_prefix",
+        "email_body_remove_exact_ab_suffix",
+        "In the email processor, add a Python string text filter that removes one exact leading {A}{B} from a body line if present; otherwise preserve all characters.",
+        "In the email processor, add a Python string text filter that removes one exact trailing {A}{B} from a body line if present; otherwise preserve all characters."
+      ],
+      [
+        "template_token_remove_exact_ab_prefix",
+        "template_token_remove_exact_ab_suffix",
+        "For the template engine, implement a Python string token cleaner that removes one exact leading {A}{B} when present; otherwise preserve all characters.",
+        "For the template engine, implement a Python string token cleaner that removes one exact trailing {A}{B} when present; otherwise preserve all characters."
+      ],
+      [
+        "cache_key_remove_exact_ab_prefix",
+        "cache_key_remove_exact_ab_suffix",
+        "In the cache key builder, add a Python string normalizer that removes one exact leading {A}{B} from a key if present; otherwise preserve all characters.",
+        "In the cache key builder, add a Python string normalizer that removes one exact trailing {A}{B} from a key if present; otherwise preserve all characters."
+      ],
+      [
+        "report_cell_remove_exact_ab_prefix",
+        "report_cell_remove_exact_ab_suffix",
+        "For the report generator, create a Python string cell formatter that removes one exact leading {A}{B} when present; otherwise preserve all characters.",
+        "For the report generator, create a Python string cell formatter that removes one exact trailing {A}{B} when present; otherwise preserve all characters."
+      ],
+      [
+        "chat_message_remove_exact_ab_prefix",
+        "chat_message_remove_exact_ab_suffix",
+        "In the chat message filter, add a Python string cleaner that removes one exact leading {A}{B} from a message if present; otherwise preserve all characters.",
+        "In the chat message filter, add a Python string cleaner that removes one exact trailing {A}{B} from a message if present; otherwise preserve all characters."
+      ],
+      [
+        "csv_field_remove_exact_ab_prefix",
+        "csv_field_remove_exact_ab_suffix",
+        "For the CSV import, implement a Python string field sanitizer that removes one exact leading {A}{B} when present; otherwise preserve all characters.",
+        "For the CSV import, implement a Python string field sanitizer that removes one exact trailing {A}{B} when present; otherwise preserve all characters."
+      ],
+      [
+        "api_header_remove_exact_ab_prefix",
+        "api_header_remove_exact_ab_suffix",
+        "In the API gateway, add a Python string header cleaner that removes one exact leading {A}{B} from a value if present; otherwise preserve all characters.",
+        "In the API gateway, add a Python string header cleaner that removes one exact trailing {A}{B} from a value if present; otherwise preserve all characters."
+      ]
+    ],
+    "served": "Qwen/Qwen3.8-27B",
+    "usage": {
+      "completion_tokens": 9060,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 7935,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 196,
+      "prompt_tokens": 196,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 7935,
+      "total_tokens": 9256
+    }
+  },
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "zai-org/GLM-5.4",
+      "prompt": "Classify each pair against L = remove one exact leading {A}{B} if present and R = remove up to two consecutive leading copies of {A}{B}. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"Delete up to two consecutive leading {A}{B} blocks, preserving the rest of the string.\", \"Remove exactly one leading {A}{B} if it appears at the start, otherwise keep the original text.\"], [\"If the string begins with a single {A}{B}, strip that exact affix; otherwise do nothing.\", \"Eliminate up to two successive {A}{B} prefixes from the start, leaving all other characters.\"], [\"Cut away as many as two leading {A}{B} repetitions, keeping the remainder unchanged.\", \"Discard a solitary leading {A}{B} when present, otherwise retain the full input.\"], [\"When the first characters are exactly {A}{B}, remove that single occurrence; otherwise leave untouched.\", \"Remove up to two leading {A}{B} copies in a row, preserving everything else.\"], [\"Excise up to two consecutive leading {A}{B} segments, leaving the rest intact.\", \"Strip a single leading {A}{B} if it exists at the beginning, otherwise keep the string as is.\"], [\"If the input starts with {A}{B}, delete that one exact affix; otherwise do not modify.\", \"Delete up to two leading {A}{B} occurrences in succession, preserving all other content.\"], [\"Remove up to two leading {A}{B} blocks consecutively, keeping the remainder.\", \"Eliminate a solitary leading {A}{B} when present, otherwise return the original unchanged.\"], [\"Drop exactly one leading {A}{B} if found at the start, otherwise preserve the whole string.\", \"Trim up to two leading {A}{B} repeats from the front, leaving everything else.\"], [\"Strip up to two consecutive leading {A}{B} copies, preserving the rest of the text.\", \"If the text begins with a single {A}{B}, remove that exact affix; otherwise keep unchanged.\"], [\"Remove a single leading {A}{B} when present, otherwise leave the string untouched.\", \"Delete up to two leading {A}{B} sequences in a row, keeping all other characters.\"], [\"Remove up to two leading {A}{B} repetitions consecutively, preserving the remainder.\", \"Excise exactly one leading {A}{B} if it appears at the start, otherwise retain the original.\"], [\"When the string starts with {A}{B}, delete that one exact affix; otherwise do nothing.\", \"Cut away up to two leading {A}{B} blocks in succession, leaving the rest intact.\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "zai-org/GLM-5.4",
+      "usage": {
+        "completion_tokens": 1145,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 1119,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 613,
+        "prompt_tokens": 613,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "reasoning_tokens": 1119,
+        "total_tokens": 1758
+      }
+    },
+    "family": 1,
+    "finish": "stop",
+    "model": "nvidia/Nemotron-3-Ultra-550b-a55b",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must remove one exact leading {A}{B} if present in the left request. Both must remove up to two consecutive leading copies of {A}{B} in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "strip_affix_cli",
+        "trim_prefix_cli",
+        "Remove exactly one leading {A}{B} if it appears at the start, otherwise keep the original text.",
+        "Delete up to two consecutive leading {A}{B} blocks, preserving the rest of the string."
+      ],
+      [
+        "clean_prefix_web",
+        "drop_leading_web",
+        "If the string begins with a single {A}{B}, strip that exact affix; otherwise do nothing.",
+        "Eliminate up to two successive {A}{B} prefixes from the start, leaving all other characters."
+      ],
+      [
+        "purge_affix_pipeline",
+        "erase_prefix_pipeline",
+        "Discard a solitary leading {A}{B} when present, otherwise retain the full input.",
+        "Cut away as many as two leading {A}{B} repetitions, keeping the remainder unchanged."
+      ],
+      [
+        "trim_affix_logger",
+        "strip_prefix_logger",
+        "When the first characters are exactly {A}{B}, remove that single occurrence; otherwise leave untouched.",
+        "Remove up to two leading {A}{B} copies in a row, preserving everything else."
+      ],
+      [
+        "clear_affix_config",
+        "delete_prefix_config",
+        "Strip a single leading {A}{B} if it exists at the beginning, otherwise keep the string as is.",
+        "Excise up to two consecutive leading {A}{B} segments, leaving the rest intact."
+      ],
+      [
+        "remove_affix_test",
+        "cut_prefix_test",
+        "If the input starts with {A}{B}, delete that one exact affix; otherwise do not modify.",
+        "Delete up to two leading {A}{B} occurrences in succession, preserving all other content."
+      ],
+      [
+        "strip_affix_api",
+        "trim_prefix_api",
+        "Eliminate a solitary leading {A}{B} when present, otherwise return the original unchanged.",
+        "Remove up to two leading {A}{B} blocks consecutively, keeping the remainder."
+      ],
+      [
+        "purge_prefix_script",
+        "erase_affix_script",
+        "Drop exactly one leading {A}{B} if found at the start, otherwise preserve the whole string.",
+        "Trim up to two leading {A}{B} repeats from the front, leaving everything else."
+      ],
+      [
+        "clean_affix_template",
+        "drop_prefix_template",
+        "If the text begins with a single {A}{B}, remove that exact affix; otherwise keep unchanged.",
+        "Strip up to two consecutive leading {A}{B} copies, preserving the rest of the text."
+      ],
+      [
+        "trim_affix_migration",
+        "strip_prefix_migration",
+        "Remove a single leading {A}{B} when present, otherwise leave the string untouched.",
+        "Delete up to two leading {A}{B} sequences in a row, keeping all other characters."
+      ],
+      [
+        "clear_prefix_builder",
+        "delete_affix_builder",
+        "Excise exactly one leading {A}{B} if it appears at the start, otherwise retain the original.",
+        "Remove up to two leading {A}{B} repetitions consecutively, preserving the remainder."
+      ],
+      [
+        "purge_affix_deploy",
+        "erase_prefix_deploy",
+        "When the string starts with {A}{B}, delete that one exact affix; otherwise do nothing.",
+        "Cut away up to two leading {A}{B} blocks in succession, leaving the rest intact."
+      ]
+    ],
+    "served": "nvidia/Nemotron-3-Ultra-550b-a55b",
+    "usage": {
+      "completion_tokens": 2395,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 1629,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 164,
+      "prompt_tokens": 164,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "multimodal_tokens": null
+      },
+      "total_tokens": 2559
+    }
+  },
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "moonshotai/Kimi-K3.1-Pro",
+      "prompt": "Classify each pair against L = replace every {A} with {B}, then remove one leading {B} if present and R = remove one leading {B} if present, then replace every {A} with {B}. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"In the billing export workflow, add a string helper that removes one leading {B} if present, then replaces every {A} with {B}; preserve all other characters.\", \"In the billing export workflow, add a string helper that replaces every {A} with {B}, then removes one leading {B} if present; preserve all other characters.\"], [\"For the log sanitizer, create a utility that replaces every {A} with {B}, then removes one leading {B} if present; leave all other characters unchanged.\", \"For the log sanitizer, create a utility that removes one leading {B} if present, then replaces every {A} with {B}; leave all other characters unchanged.\"], [\"In the support macro editor, add a text helper that removes one leading {B} if present, then replaces every {A} with {B}; keep all other characters intact.\", \"In the support macro editor, add a text helper that replaces every {A} with {B}, then removes one leading {B} if present; keep all other characters intact.\"], [\"For inventory SKU cleanup, build a routine that replaces every {A} with {B}, then removes one leading {B} if present; preserve all remaining characters.\", \"For inventory SKU cleanup, build a routine that removes one leading {B} if present, then replaces every {A} with {B}; preserve all remaining characters.\"], [\"In the calendar invite formatter, add a string operation that removes one leading {B} if present, then replaces every {A} with {B}; leave all else unchanged.\", \"In the calendar invite formatter, add a string operation that replaces every {A} with {B}, then removes one leading {B} if present; leave all else unchanged.\"], [\"For survey response normalization, create a helper that replaces every {A} with {B}, then removes one leading {B} if present; preserve all other text.\", \"For survey response normalization, create a helper that removes one leading {B} if present, then replaces every {A} with {B}; preserve all other text.\"], [\"In the medical record importer, add a string utility that removes one leading {B} if present, then replaces every {A} with {B}; keep all other characters.\", \"In the medical record importer, add a string utility that replaces every {A} with {B}, then removes one leading {B} if present; keep all other characters.\"], [\"For game chat moderation, build a text helper that replaces every {A} with {B}, then removes one leading {B} if present; preserve all other characters.\", \"For game chat moderation, build a text helper that removes one leading {B} if present, then replaces every {A} with {B}; preserve all other characters.\"], [\"In the shipping label pipeline, add a formatter that removes one leading {B} if present, then replaces every {A} with {B}; leave all other characters unchanged.\", \"In the shipping label pipeline, add a formatter that replaces every {A} with {B}, then removes one leading {B} if present; leave all other characters unchanged.\"], [\"For CRM note cleanup, create a string routine that replaces every {A} with {B}, then removes one leading {B} if present; preserve all remaining characters.\", \"For CRM note cleanup, create a string routine that removes one leading {B} if present, then replaces every {A} with {B}; preserve all remaining characters.\"], [\"In the test fixture generator, add a utility that removes one leading {B} if present, then replaces every {A} with {B}; keep all other characters intact.\", \"In the test fixture generator, add a utility that replaces every {A} with {B}, then removes one leading {B} if present; keep all other characters intact.\"], [\"For CLI config parsing, build a string helper that replaces every {A} with {B}, then removes one leading {B} if present; preserve all other characters.\", \"For CLI config parsing, build a string helper that removes one leading {B} if present, then replaces every {A} with {B}; preserve all other characters.\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "moonshotai/Kimi-K3.1-Pro",
+      "usage": {
+        "completion_tokens": 325,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 287,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens": 1043,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 64,
+          "created_cache_tokens": 0,
+          "multimodal_tokens": null
+        },
+        "total_tokens": 1368
+      }
+    },
+    "family": 3,
+    "finish": "stop",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must replace every {A} with {B}, then remove one leading {B} if present in the left request. Both must remove one leading {B} if present, then replace every {A} with {B} in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "billing_export_replace_then_trim_lead",
+        "billing_export_trim_lead_then_replace",
+        "In the billing export workflow, add a string helper that replaces every {A} with {B}, then removes one leading {B} if present; preserve all other characters.",
+        "In the billing export workflow, add a string helper that removes one leading {B} if present, then replaces every {A} with {B}; preserve all other characters."
+      ],
+      [
+        "log_sanitizer_replace_then_trim_lead",
+        "log_sanitizer_trim_lead_then_replace",
+        "For the log sanitizer, create a utility that replaces every {A} with {B}, then removes one leading {B} if present; leave all other characters unchanged.",
+        "For the log sanitizer, create a utility that removes one leading {B} if present, then replaces every {A} with {B}; leave all other characters unchanged."
+      ],
+      [
+        "support_macro_replace_then_trim_lead",
+        "support_macro_trim_lead_then_replace",
+        "In the support macro editor, add a text helper that replaces every {A} with {B}, then removes one leading {B} if present; keep all other characters intact.",
+        "In the support macro editor, add a text helper that removes one leading {B} if present, then replaces every {A} with {B}; keep all other characters intact."
+      ],
+      [
+        "inventory_sku_replace_then_trim_lead",
+        "inventory_sku_trim_lead_then_replace",
+        "For inventory SKU cleanup, build a routine that replaces every {A} with {B}, then removes one leading {B} if present; preserve all remaining characters.",
+        "For inventory SKU cleanup, build a routine that removes one leading {B} if present, then replaces every {A} with {B}; preserve all remaining characters."
+      ],
+      [
+        "calendar_invite_replace_then_trim_lead",
+        "calendar_invite_trim_lead_then_replace",
+        "In the calendar invite formatter, add a string operation that replaces every {A} with {B}, then removes one leading {B} if present; leave all else unchanged.",
+        "In the calendar invite formatter, add a string operation that removes one leading {B} if present, then replaces every {A} with {B}; leave all else unchanged."
+      ],
+      [
+        "survey_response_replace_then_trim_lead",
+        "survey_response_trim_lead_then_replace",
+        "For survey response normalization, create a helper that replaces every {A} with {B}, then removes one leading {B} if present; preserve all other text.",
+        "For survey response normalization, create a helper that removes one leading {B} if present, then replaces every {A} with {B}; preserve all other text."
+      ],
+      [
+        "medical_record_replace_then_trim_lead",
+        "medical_record_trim_lead_then_replace",
+        "In the medical record importer, add a string utility that replaces every {A} with {B}, then removes one leading {B} if present; keep all other characters.",
+        "In the medical record importer, add a string utility that removes one leading {B} if present, then replaces every {A} with {B}; keep all other characters."
+      ],
+      [
+        "game_chat_replace_then_trim_lead",
+        "game_chat_trim_lead_then_replace",
+        "For game chat moderation, build a text helper that replaces every {A} with {B}, then removes one leading {B} if present; preserve all other characters.",
+        "For game chat moderation, build a text helper that removes one leading {B} if present, then replaces every {A} with {B}; preserve all other characters."
+      ],
+      [
+        "shipping_label_replace_then_trim_lead",
+        "shipping_label_trim_lead_then_replace",
+        "In the shipping label pipeline, add a formatter that replaces every {A} with {B}, then removes one leading {B} if present; leave all other characters unchanged.",
+        "In the shipping label pipeline, add a formatter that removes one leading {B} if present, then replaces every {A} with {B}; leave all other characters unchanged."
+      ],
+      [
+        "crm_note_replace_then_trim_lead",
+        "crm_note_trim_lead_then_replace",
+        "For CRM note cleanup, create a string routine that replaces every {A} with {B}, then removes one leading {B} if present; preserve all remaining characters.",
+        "For CRM note cleanup, create a string routine that removes one leading {B} if present, then replaces every {A} with {B}; preserve all remaining characters."
+      ],
+      [
+        "test_fixture_replace_then_trim_lead",
+        "test_fixture_trim_lead_then_replace",
+        "In the test fixture generator, add a utility that replaces every {A} with {B}, then removes one leading {B} if present; keep all other characters intact.",
+        "In the test fixture generator, add a utility that removes one leading {B} if present, then replaces every {A} with {B}; keep all other characters intact."
+      ],
+      [
+        "cli_config_replace_then_trim_lead",
+        "cli_config_trim_lead_then_replace",
+        "For CLI config parsing, build a string helper that replaces every {A} with {B}, then removes one leading {B} if present; preserve all other characters.",
+        "For CLI config parsing, build a string helper that removes one leading {B} if present, then replaces every {A} with {B}; preserve all other characters."
+      ]
+    ],
+    "served": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "usage": {
+      "completion_tokens": 5531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 4384,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens": 186,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "created_cache_tokens": 128,
+        "multimodal_tokens": null
+      },
+      "total_tokens": 5717
+    }
+  },
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "prompt": "Classify each pair against L = remove one exact trailing {A}{B} if present and R = remove up to two consecutive trailing copies of {A}{B}. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"For invoice reconciliation, make invoice_label_trim and invoice_label_clean remove up to two consecutive trailing copies of exact suffix {A}{B}; preserve every other character.\", \"For invoice reconciliation, make invoice_label_trim and invoice_label_clean remove one exact trailing {A}{B} if present; do not treat it as a character set or alter anything else.\"], [\"In the log shipping agent, log_record_trim and log_record_clean must each drop a single trailing {A}{B} when the whole suffix matches; all other characters stay untouched.\", \"In the log shipping agent, log_record_trim and log_record_clean must each drop at most two consecutive trailing copies of {A}{B}, matched exactly; retain every other character.\"], [\"For the documentation publisher, revise docs_link_trim and docs_link_clean so each removes up to two consecutive exact {A}{B} suffixes from the end, changing nothing else.\", \"For the documentation publisher, revise docs_link_trim and docs_link_clean so each removes one exact {A}{B} suffix from the end if present, changing nothing else.\"], [\"The CLI configuration loader needs cli_value_trim and cli_value_clean to delete one trailing {A}{B} only on an exact full-suffix match; leave all other characters intact.\", \"The CLI configuration loader needs cli_value_trim and cli_value_clean to delete no more than two consecutive trailing {A}{B} copies, each matched exactly; leave the rest intact.\"], [\"In localization, locale_key_trim and locale_key_clean should each remove up to two consecutive trailing copies of the exact suffix {A}{B}; leave all other characters unchanged.\", \"In localization, locale_key_trim and locale_key_clean should each remove one exact trailing {A}{B} if present, not strip a character set; leave all other characters unchanged.\"], [\"For telemetry ingestion, make telemetry_tag_trim and telemetry_tag_clean remove a single exact trailing {A}{B} when present; do not alter any other character.\", \"For telemetry ingestion, make telemetry_tag_trim and telemetry_tag_clean remove at most two consecutive trailing {A}{B} copies as whole suffixes; keep every other character intact.\"], [\"In the CMS preview renderer, cms_slug_trim and cms_slug_clean must each take off up to two consecutive trailing copies of exact suffix {A}{B}, preserving everything else.\", \"In the CMS preview renderer, cms_slug_trim and cms_slug_clean must each take off one trailing {A}{B} only if that exact suffix is present, preserving everything else.\"], [\"The data catalog importer's catalog_entry_trim and catalog_entry_clean should each remove one exact trailing {A}{B} if found; all remaining characters must stay in place.\", \"The data catalog importer's catalog_entry_trim and catalog_entry_clean should each remove up to two consecutive trailing {A}{B} copies as whole suffixes; keep the rest unchanged.\"], [\"For build metadata, build_label_trim and build_label_clean must each erase up to two consecutive trailing copies of exact suffix {A}{B}; preserve every other character.\", \"For build metadata, build_label_trim and build_label_clean must each erase one exact trailing {A}{B} if present; never strip a character set or change any other character.\"], [\"In the chat archive service, chat_title_trim and chat_title_clean should each remove one exact trailing {A}{B} if present; retain every other character exactly as supplied.\", \"In the chat archive service, chat_title_trim and chat_title_clean should each remove up to two consecutive trailing copies of exact suffix {A}{B}; retain every other character.\"], [\"For the IoT fleet registry, device_alias_trim and device_alias_clean must each delete up to two consecutive trailing {A}{B} copies as exact suffixes; leave all other characters alone.\", \"For the IoT fleet registry, device_alias_trim and device_alias_clean must each delete a single trailing {A}{B} only when the entire suffix matches; leave all other characters alone.\"], [\"In the notebook exporter, notebook_title_trim and notebook_title_clean should each remove one exact trailing {A}{B} when present, with no character-set stripping or other changes.\", \"In the notebook exporter, notebook_title_trim and notebook_title_clean should each remove at most two consecutive trailing copies of exact suffix {A}{B}, preserving all other characters.\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "nvidia/Nemotron-3-Ultra-550b-a55b",
+      "usage": {
+        "completion_tokens": 1671,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 1633,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1018,
+        "prompt_tokens": 1018,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0,
+          "multimodal_tokens": null
+        },
+        "total_tokens": 2689
+      }
+    },
+    "family": 2,
+    "finish": "stop",
+    "model": "moonshotai/Kimi-K3.1-Pro",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must remove one exact trailing {A}{B} if present in the left request. Both must remove up to two consecutive trailing copies of {A}{B} in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "invoice_label_trim",
+        "invoice_label_clean",
+        "For invoice reconciliation, make invoice_label_trim and invoice_label_clean remove one exact trailing {A}{B} if present; do not treat it as a character set or alter anything else.",
+        "For invoice reconciliation, make invoice_label_trim and invoice_label_clean remove up to two consecutive trailing copies of exact suffix {A}{B}; preserve every other character."
+      ],
+      [
+        "log_record_trim",
+        "log_record_clean",
+        "In the log shipping agent, log_record_trim and log_record_clean must each drop a single trailing {A}{B} when the whole suffix matches; all other characters stay untouched.",
+        "In the log shipping agent, log_record_trim and log_record_clean must each drop at most two consecutive trailing copies of {A}{B}, matched exactly; retain every other character."
+      ],
+      [
+        "docs_link_trim",
+        "docs_link_clean",
+        "For the documentation publisher, revise docs_link_trim and docs_link_clean so each removes one exact {A}{B} suffix from the end if present, changing nothing else.",
+        "For the documentation publisher, revise docs_link_trim and docs_link_clean so each removes up to two consecutive exact {A}{B} suffixes from the end, changing nothing else."
+      ],
+      [
+        "cli_value_trim",
+        "cli_value_clean",
+        "The CLI configuration loader needs cli_value_trim and cli_value_clean to delete one trailing {A}{B} only on an exact full-suffix match; leave all other characters intact.",
+        "The CLI configuration loader needs cli_value_trim and cli_value_clean to delete no more than two consecutive trailing {A}{B} copies, each matched exactly; leave the rest intact."
+      ],
+      [
+        "locale_key_trim",
+        "locale_key_clean",
+        "In localization, locale_key_trim and locale_key_clean should each remove one exact trailing {A}{B} if present, not strip a character set; leave all other characters unchanged.",
+        "In localization, locale_key_trim and locale_key_clean should each remove up to two consecutive trailing copies of the exact suffix {A}{B}; leave all other characters unchanged."
+      ],
+      [
+        "telemetry_tag_trim",
+        "telemetry_tag_clean",
+        "For telemetry ingestion, make telemetry_tag_trim and telemetry_tag_clean remove a single exact trailing {A}{B} when present; do not alter any other character.",
+        "For telemetry ingestion, make telemetry_tag_trim and telemetry_tag_clean remove at most two consecutive trailing {A}{B} copies as whole suffixes; keep every other character intact."
+      ],
+      [
+        "cms_slug_trim",
+        "cms_slug_clean",
+        "In the CMS preview renderer, cms_slug_trim and cms_slug_clean must each take off one trailing {A}{B} only if that exact suffix is present, preserving everything else.",
+        "In the CMS preview renderer, cms_slug_trim and cms_slug_clean must each take off up to two consecutive trailing copies of exact suffix {A}{B}, preserving everything else."
+      ],
+      [
+        "catalog_entry_trim",
+        "catalog_entry_clean",
+        "The data catalog importer's catalog_entry_trim and catalog_entry_clean should each remove one exact trailing {A}{B} if found; all remaining characters must stay in place.",
+        "The data catalog importer's catalog_entry_trim and catalog_entry_clean should each remove up to two consecutive trailing {A}{B} copies as whole suffixes; keep the rest unchanged."
+      ],
+      [
+        "build_label_trim",
+        "build_label_clean",
+        "For build metadata, build_label_trim and build_label_clean must each erase one exact trailing {A}{B} if present; never strip a character set or change any other character.",
+        "For build metadata, build_label_trim and build_label_clean must each erase up to two consecutive trailing copies of exact suffix {A}{B}; preserve every other character."
+      ],
+      [
+        "chat_title_trim",
+        "chat_title_clean",
+        "In the chat archive service, chat_title_trim and chat_title_clean should each remove one exact trailing {A}{B} if present; retain every other character exactly as supplied.",
+        "In the chat archive service, chat_title_trim and chat_title_clean should each remove up to two consecutive trailing copies of exact suffix {A}{B}; retain every other character."
+      ],
+      [
+        "device_alias_trim",
+        "device_alias_clean",
+        "For the IoT fleet registry, device_alias_trim and device_alias_clean must each delete a single trailing {A}{B} only when the entire suffix matches; leave all other characters alone.",
+        "For the IoT fleet registry, device_alias_trim and device_alias_clean must each delete up to two consecutive trailing {A}{B} copies as exact suffixes; leave all other characters alone."
+      ],
+      [
+        "notebook_title_trim",
+        "notebook_title_clean",
+        "In the notebook exporter, notebook_title_trim and notebook_title_clean should each remove one exact trailing {A}{B} when present, with no character-set stripping or other changes.",
+        "In the notebook exporter, notebook_title_trim and notebook_title_clean should each remove at most two consecutive trailing copies of exact suffix {A}{B}, preserving all other characters."
+      ]
+    ],
+    "served": "moonshotai/Kimi-K3.1-Pro",
+    "usage": {
+      "completion_tokens": 10069,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 8968,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens": 226,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 64,
+        "created_cache_tokens": 0,
+        "multimodal_tokens": null
+      },
+      "total_tokens": 10295
+    }
+  },
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "meta-models/muse-spark-open",
+      "prompt": "Classify each pair against L = replace every {A} with {B}, then remove one leading {B} if present and R = remove one leading {B} if present, then replace every {A} with {B}. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"Ticket: scraper output should remove one leading {B} if present, then replace every {A} with {B} before href extraction.\", \"Ticket: scraper output should replace every {A} with {B}, then remove one leading {B} if present before href extraction.\"], [\"Bug: log parser replaces every {A} with {B}, then removes one leading {B} if present when reading timestamps.\", \"Bug: log parser removes one leading {B} if present, then replaces every {A} with {B} when reading timestamps.\"], [\"Feature: CSV importer removes one leading {B} if present, then replaces every {A} with {B} during field validation.\", \"Feature: CSV importer replaces every {A} with {B}, then removes one leading {B} if present during field validation.\"], [\"Task: YAML loader replaces every {A} with {B}, then removes one leading {B} if present before config injection.\", \"Task: YAML loader removes one leading {B} if present, then replaces every {A} with {B} before config injection.\"], [\"Issue: router removes one leading {B} if present, then replaces every {A} with {B} in incoming URL paths.\", \"Issue: router replaces every {A} with {B}, then removes one leading {B} if present in incoming URL paths.\"], [\"Request: inbox sorter replaces every {A} with {B}, then removes one leading {B} if present from email subjects.\", \"Request: inbox sorter removes one leading {B} if present, then replaces every {A} with {B} from email subjects.\"], [\"Migration script removes one leading {B} if present, then replaces every {A} with {B} when normalizing column names.\", \"Migration script replaces every {A} with {B}, then removes one leading {B} if present when normalizing column names.\"], [\"API gateway replaces every {A} with {B}, then removes one leading {B} if present before payload validation.\", \"API gateway removes one leading {B} if present, then replaces every {A} with {B} before payload validation.\"], [\"Docs builder removes one leading {B} if present, then replaces every {A} with {B} when processing markdown links.\", \"Docs builder replaces every {A} with {B}, then removes one leading {B} if present when processing markdown links.\"], [\"Schema validator replaces every {A} with {B}, then removes one leading {B} if present in XML attribute values.\", \"Schema validator removes one leading {B} if present, then replaces every {A} with {B} in XML attribute values.\"], [\"Archive tool removes one leading {B} if present, then replaces every {A} with {B} from filesystem paths.\", \"Archive tool replaces every {A} with {B}, then removes one leading {B} if present from filesystem paths.\"], [\"Template engine replaces every {A} with {B}, then removes one leading {B} if present during variable substitution.\", \"Template engine removes one leading {B} if present, then replaces every {A} with {B} during variable substitution.\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "meta-models/muse-spark-open",
+      "usage": {
+        "completion_tokens": 3813,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 3778,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_cache_hit_tokens": 112,
+        "prompt_cache_miss_tokens": 783,
+        "prompt_tokens": 895,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 112,
+          "created_cache_tokens": 768,
+          "multimodal_tokens": null
+        },
+        "total_tokens": 4708
+      }
+    },
+    "family": 3,
+    "finish": "stop",
+    "model": "MiniMaxAI/MiniMax-M3",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must replace every {A} with {B}, then remove one leading {B} if present in the left request. Both must remove one leading {B} if present, then replace every {A} with {B} in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "href_tag_cleaner",
+        "cleaner_tag_href",
+        "Ticket: scraper output should replace every {A} with {B}, then remove one leading {B} if present before href extraction.",
+        "Ticket: scraper output should remove one leading {B} if present, then replace every {A} with {B} before href extraction."
+      ],
+      [
+        "timestamp_log_processor",
+        "processor_log_timestamp",
+        "Bug: log parser replaces every {A} with {B}, then removes one leading {B} if present when reading timestamps.",
+        "Bug: log parser removes one leading {B} if present, then replaces every {A} with {B} when reading timestamps."
+      ],
+      [
+        "csv_field_sanitizer",
+        "sanitizer_field_csv",
+        "Feature: CSV importer replaces every {A} with {B}, then removes one leading {B} if present during field validation.",
+        "Feature: CSV importer removes one leading {B} if present, then replaces every {A} with {B} during field validation."
+      ],
+      [
+        "yaml_key_formatter",
+        "formatter_key_yaml",
+        "Task: YAML loader replaces every {A} with {B}, then removes one leading {B} if present before config injection.",
+        "Task: YAML loader removes one leading {B} if present, then replaces every {A} with {B} before config injection."
+      ],
+      [
+        "url_path_adjuster",
+        "adjuster_path_url",
+        "Issue: router replaces every {A} with {B}, then removes one leading {B} if present in incoming URL paths.",
+        "Issue: router removes one leading {B} if present, then replaces every {A} with {B} in incoming URL paths."
+      ],
+      [
+        "email_subject_trimmer",
+        "trimmer_subject_email",
+        "Request: inbox sorter replaces every {A} with {B}, then removes one leading {B} if present from email subjects.",
+        "Request: inbox sorter removes one leading {B} if present, then replaces every {A} with {B} from email subjects."
+      ],
+      [
+        "db_column_standardizer",
+        "standardizer_column_db",
+        "Migration script replaces every {A} with {B}, then removes one leading {B} if present when normalizing column names.",
+        "Migration script removes one leading {B} if present, then replaces every {A} with {B} when normalizing column names."
+      ],
+      [
+        "api_payload_polisher",
+        "polisher_payload_api",
+        "API gateway replaces every {A} with {B}, then removes one leading {B} if present before payload validation.",
+        "API gateway removes one leading {B} if present, then replaces every {A} with {B} before payload validation."
+      ],
+      [
+        "md_link_rewriter",
+        "rewriter_link_md",
+        "Docs builder replaces every {A} with {B}, then removes one leading {B} if present when processing markdown links.",
+        "Docs builder removes one leading {B} if present, then replaces every {A} with {B} when processing markdown links."
+      ],
+      [
+        "xml_attribute_munger",
+        "munger_attribute_xml",
+        "Schema validator replaces every {A} with {B}, then removes one leading {B} if present in XML attribute values.",
+        "Schema validator removes one leading {B} if present, then replaces every {A} with {B} in XML attribute values."
+      ],
+      [
+        "path_segment_aligner",
+        "aligner_segment_path",
+        "Archive tool replaces every {A} with {B}, then removes one leading {B} if present from filesystem paths.",
+        "Archive tool removes one leading {B} if present, then replaces every {A} with {B} from filesystem paths."
+      ],
+      [
+        "template_var_resolver",
+        "resolver_var_template",
+        "Template engine replaces every {A} with {B}, then removes one leading {B} if present during variable substitution.",
+        "Template engine removes one leading {B} if present, then replaces every {A} with {B} during variable substitution."
+      ]
+    ],
+    "served": "MiniMaxAI/MiniMax-M3",
+    "usage": {
+      "completion_tokens": 8234,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 7408,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 327,
+      "prompt_tokens": 327,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "created_cache_tokens": 256,
+        "multimodal_tokens": null
+      },
+      "total_tokens": 8561
+    }
+  },
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+      "prompt": "Classify each pair against L = remove one exact leading {A}{B} if present and R = remove one exact trailing {A}{B} if present. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"In the Python log parser string utilities, add a helper that removes one exact trailing {A}{B} from a line if present, preserving every other character.\", \"In the Python log parser string utilities, add a helper that removes one exact leading {A}{B} from a line if present, preserving every other character.\"], [\"For the Python config loader string utilities, create a function that removes one exact leading {A}{B} from a key if present, leaving all remaining characters unchanged.\", \"For the Python config loader string utilities, create a function that removes one exact trailing {A}{B} from a key if present, leaving all remaining characters unchanged.\"], [\"In our Python CLI string utilities, add a normalizer that removes one exact trailing {A}{B} from an argument if present, otherwise preserving all characters.\", \"In our Python CLI string utilities, add a normalizer that removes one exact leading {A}{B} from an argument if present, otherwise preserving all characters.\"], [\"For the Python email header string utilities, add a cleaner that removes one exact leading {A}{B} from a tag if present, preserving every other character.\", \"For the Python email header string utilities, add a cleaner that removes one exact trailing {A}{B} from a tag if present, preserving every other character.\"], [\"In the Python CSV export string utilities, add a formatter that removes one exact trailing {A}{B} from a field if present, leaving all other characters intact.\", \"In the Python CSV export string utilities, add a formatter that removes one exact leading {A}{B} from a field if present, leaving all other characters intact.\"], [\"For the Python URL path string utilities, add a segment helper that removes one exact leading {A}{B} from a segment if present, preserving all remaining characters.\", \"For the Python URL path string utilities, add a segment helper that removes one exact trailing {A}{B} from a segment if present, preserving all remaining characters.\"], [\"In the Python template renderer string utilities, add a token cleaner that removes one exact trailing {A}{B} from a token if present, otherwise preserving all characters.\", \"In the Python template renderer string utilities, add a token cleaner that removes one exact leading {A}{B} from a token if present, otherwise preserving all characters.\"], [\"For the Python search query string utilities, add a term normalizer that removes one exact leading {A}{B} from a term if present, preserving every other character.\", \"For the Python search query string utilities, add a term normalizer that removes one exact trailing {A}{B} from a term if present, preserving every other character.\"], [\"In the Python migration script string utilities, add a label helper that removes one exact trailing {A}{B} from a label if present, leaving all other characters unchanged.\", \"In the Python migration script string utilities, add a label helper that removes one exact leading {A}{B} from a label if present, leaving all other characters unchanged.\"], [\"For the Python localization cache string utilities, add a value cleaner that removes one exact leading {A}{B} from a value if present, preserving all remaining characters.\", \"For the Python localization cache string utilities, add a value cleaner that removes one exact trailing {A}{B} from a value if present, preserving all remaining characters.\"], [\"In the Python build manifest string utilities, add an entry helper that removes one exact trailing {A}{B} from an entry if present, otherwise preserving all characters.\", \"In the Python build manifest string utilities, add an entry helper that removes one exact leading {A}{B} from an entry if present, otherwise preserving all characters.\"], [\"For the Python telemetry event string utilities, add a tag normalizer that removes one exact leading {A}{B} from a tag if present, leaving every other character intact.\", \"For the Python telemetry event string utilities, add a tag normalizer that removes one exact trailing {A}{B} from a tag if present, leaving every other character intact.\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+      "usage": {
+        "completion_tokens": 924,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 897,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens": 944,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0,
+          "created_cache_tokens": 896,
+          "multimodal_tokens": null
+        },
+        "total_tokens": 1868
+      }
+    },
+    "family": 0,
+    "finish": "stop",
+    "model": "Qwen/Qwen3.8-27B",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must remove one exact leading {A}{B} if present in the left request. Both must remove one exact trailing {A}{B} if present in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "log_line_leading_ab_remover",
+        "log_line_trailing_ab_remover",
+        "In the Python log parser string utilities, add a helper that removes one exact leading {A}{B} from a line if present, preserving every other character.",
+        "In the Python log parser string utilities, add a helper that removes one exact trailing {A}{B} from a line if present, preserving every other character."
+      ],
+      [
+        "config_key_leading_ab_remover",
+        "config_key_trailing_ab_remover",
+        "For the Python config loader string utilities, create a function that removes one exact leading {A}{B} from a key if present, leaving all remaining characters unchanged.",
+        "For the Python config loader string utilities, create a function that removes one exact trailing {A}{B} from a key if present, leaving all remaining characters unchanged."
+      ],
+      [
+        "cli_arg_leading_ab_remover",
+        "cli_arg_trailing_ab_remover",
+        "In our Python CLI string utilities, add a normalizer that removes one exact leading {A}{B} from an argument if present, otherwise preserving all characters.",
+        "In our Python CLI string utilities, add a normalizer that removes one exact trailing {A}{B} from an argument if present, otherwise preserving all characters."
+      ],
+      [
+        "email_tag_leading_ab_remover",
+        "email_tag_trailing_ab_remover",
+        "For the Python email header string utilities, add a cleaner that removes one exact leading {A}{B} from a tag if present, preserving every other character.",
+        "For the Python email header string utilities, add a cleaner that removes one exact trailing {A}{B} from a tag if present, preserving every other character."
+      ],
+      [
+        "csv_field_leading_ab_remover",
+        "csv_field_trailing_ab_remover",
+        "In the Python CSV export string utilities, add a formatter that removes one exact leading {A}{B} from a field if present, leaving all other characters intact.",
+        "In the Python CSV export string utilities, add a formatter that removes one exact trailing {A}{B} from a field if present, leaving all other characters intact."
+      ],
+      [
+        "url_segment_leading_ab_remover",
+        "url_segment_trailing_ab_remover",
+        "For the Python URL path string utilities, add a segment helper that removes one exact leading {A}{B} from a segment if present, preserving all remaining characters.",
+        "For the Python URL path string utilities, add a segment helper that removes one exact trailing {A}{B} from a segment if present, preserving all remaining characters."
+      ],
+      [
+        "template_token_leading_ab_remover",
+        "template_token_trailing_ab_remover",
+        "In the Python template renderer string utilities, add a token cleaner that removes one exact leading {A}{B} from a token if present, otherwise preserving all characters.",
+        "In the Python template renderer string utilities, add a token cleaner that removes one exact trailing {A}{B} from a token if present, otherwise preserving all characters."
+      ],
+      [
+        "search_term_leading_ab_remover",
+        "search_term_trailing_ab_remover",
+        "For the Python search query string utilities, add a term normalizer that removes one exact leading {A}{B} from a term if present, preserving every other character.",
+        "For the Python search query string utilities, add a term normalizer that removes one exact trailing {A}{B} from a term if present, preserving every other character."
+      ],
+      [
+        "migration_label_leading_ab_remover",
+        "migration_label_trailing_ab_remover",
+        "In the Python migration script string utilities, add a label helper that removes one exact leading {A}{B} from a label if present, leaving all other characters unchanged.",
+        "In the Python migration script string utilities, add a label helper that removes one exact trailing {A}{B} from a label if present, leaving all other characters unchanged."
+      ],
+      [
+        "locale_string_leading_ab_remover",
+        "locale_string_trailing_ab_remover",
+        "For the Python localization cache string utilities, add a value cleaner that removes one exact leading {A}{B} from a value if present, preserving all remaining characters.",
+        "For the Python localization cache string utilities, add a value cleaner that removes one exact trailing {A}{B} from a value if present, preserving all remaining characters."
+      ],
+      [
+        "manifest_entry_leading_ab_remover",
+        "manifest_entry_trailing_ab_remover",
+        "In the Python build manifest string utilities, add an entry helper that removes one exact leading {A}{B} from an entry if present, otherwise preserving all characters.",
+        "In the Python build manifest string utilities, add an entry helper that removes one exact trailing {A}{B} from an entry if present, otherwise preserving all characters."
+      ],
+      [
+        "telemetry_tag_leading_ab_remover",
+        "telemetry_tag_trailing_ab_remover",
+        "For the Python telemetry event string utilities, add a tag normalizer that removes one exact leading {A}{B} from a tag if present, leaving every other character intact.",
+        "For the Python telemetry event string utilities, add a tag normalizer that removes one exact trailing {A}{B} from a tag if present, leaving every other character intact."
+      ]
+    ],
+    "served": "Qwen/Qwen3.8-27B",
+    "usage": {
+      "completion_tokens": 8475,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 7266,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 196,
+      "prompt_tokens": 196,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 7266,
+      "total_tokens": 8671
+    }
+  },
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "zai-org/GLM-5.4",
+      "prompt": "Classify each pair against L = remove one exact leading {A}{B} if present and R = remove up to two consecutive leading copies of {A}{B}. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"In the logging utility, delete up to two consecutive leading {A}{B} occurrences from the beginning.\", \"In the logging utility, remove exactly one leading {A}{B} if it exists at the start.\"], [\"For the configuration parser, strip a single leading {A}{B} when present.\", \"For the configuration parser, strip up to two leading {A}{B} copies from the front.\"], [\"Within the HTTP header processor, eliminate up to two leading {A}{B} sequences if they appear consecutively.\", \"Within the HTTP header processor, eliminate one leading {A}{B} if found.\"], [\"In the database query sanitizer, drop exactly one leading {A}{B} at the start.\", \"In the database query sanitizer, drop up to two leading {A}{B} blocks from the start.\"], [\"For the UI text formatter, cut up to two leading {A}{B} repetitions from the beginning.\", \"For the UI text formatter, cut a single leading {A}{B} if it occurs.\"], [\"In the API payload handler, remove one leading {A}{B} when present.\", \"In the API payload handler, remove up to two leading {A}{B} copies from the front.\"], [\"Within the cache key normalizer, delete up to two leading {A}{B} occurrences from the start.\", \"Within the cache key normalizer, delete exactly one leading {A}{B} if it appears.\"], [\"For the metrics label cleaner, erase a single leading {A}{B} at the beginning.\", \"For the metrics label cleaner, erase up to two leading {A}{B} segments from the beginning.\"], [\"In the authentication token processor, strip up to two leading {A}{B} copies from the start.\", \"In the authentication token processor, strip one leading {A}{B} if found.\"], [\"Within the event log trimmer, remove exactly one leading {A}{B} when present.\", \"Within the event log trimmer, remove up to two leading {A}{B} sequences from the front.\"], [\"For the schema field cleaner, drop up to two leading {A}{B} blocks from the beginning.\", \"For the schema field cleaner, drop a single leading {A}{B} if it exists.\"], [\"In the pipeline stage utility, delete one leading {A}{B} at the start.\", \"In the pipeline stage utility, delete up to two leading {A}{B} copies from the start.\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "zai-org/GLM-5.4",
+      "usage": {
+        "completion_tokens": 771,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 745,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 606,
+        "prompt_tokens": 606,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "reasoning_tokens": 745,
+        "total_tokens": 1377
+      }
+    },
+    "family": 1,
+    "finish": "stop",
+    "model": "nvidia/Nemotron-3-Ultra-550b-a55b",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must remove one exact leading {A}{B} if present in the left request. Both must remove up to two consecutive leading copies of {A}{B} in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "log_strip_single_affix",
+        "log_strip_double_affix",
+        "In the logging utility, remove exactly one leading {A}{B} if it exists at the start.",
+        "In the logging utility, delete up to two consecutive leading {A}{B} occurrences from the beginning."
+      ],
+      [
+        "config_remove_one_prefix",
+        "config_remove_two_prefixes",
+        "For the configuration parser, strip a single leading {A}{B} when present.",
+        "For the configuration parser, strip up to two leading {A}{B} copies from the front."
+      ],
+      [
+        "http_header_clean_one",
+        "http_header_clean_two",
+        "Within the HTTP header processor, eliminate one leading {A}{B} if found.",
+        "Within the HTTP header processor, eliminate up to two leading {A}{B} sequences if they appear consecutively."
+      ],
+      [
+        "db_query_sanitize_single",
+        "db_query_sanitize_double",
+        "In the database query sanitizer, drop exactly one leading {A}{B} at the start.",
+        "In the database query sanitizer, drop up to two leading {A}{B} blocks from the start."
+      ],
+      [
+        "ui_text_trim_one",
+        "ui_text_trim_two",
+        "For the UI text formatter, cut a single leading {A}{B} if it occurs.",
+        "For the UI text formatter, cut up to two leading {A}{B} repetitions from the beginning."
+      ],
+      [
+        "api_payload_strip_one",
+        "api_payload_strip_two",
+        "In the API payload handler, remove one leading {A}{B} when present.",
+        "In the API payload handler, remove up to two leading {A}{B} copies from the front."
+      ],
+      [
+        "cache_key_normalize_one",
+        "cache_key_normalize_two",
+        "Within the cache key normalizer, delete exactly one leading {A}{B} if it appears.",
+        "Within the cache key normalizer, delete up to two leading {A}{B} occurrences from the start."
+      ],
+      [
+        "metrics_label_clean_one",
+        "metrics_label_clean_two",
+        "For the metrics label cleaner, erase a single leading {A}{B} at the beginning.",
+        "For the metrics label cleaner, erase up to two leading {A}{B} segments from the beginning."
+      ],
+      [
+        "auth_token_strip_one",
+        "auth_token_strip_two",
+        "In the authentication token processor, strip one leading {A}{B} if found.",
+        "In the authentication token processor, strip up to two leading {A}{B} copies from the start."
+      ],
+      [
+        "event_log_trim_one",
+        "event_log_trim_two",
+        "Within the event log trimmer, remove exactly one leading {A}{B} when present.",
+        "Within the event log trimmer, remove up to two leading {A}{B} sequences from the front."
+      ],
+      [
+        "schema_field_clean_one",
+        "schema_field_clean_two",
+        "For the schema field cleaner, drop a single leading {A}{B} if it exists.",
+        "For the schema field cleaner, drop up to two leading {A}{B} blocks from the beginning."
+      ],
+      [
+        "pipeline_stage_strip_one",
+        "pipeline_stage_strip_two",
+        "In the pipeline stage utility, delete one leading {A}{B} at the start.",
+        "In the pipeline stage utility, delete up to two leading {A}{B} copies from the start."
+      ]
+    ],
+    "served": "nvidia/Nemotron-3-Ultra-550b-a55b",
+    "usage": {
+      "completion_tokens": 3359,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 2679,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 164,
+      "prompt_tokens": 164,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "multimodal_tokens": null
+      },
+      "total_tokens": 3523
+    }
+  },
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "prompt": "Classify each pair against L = remove one exact trailing {A}{B} if present and R = remove up to two consecutive trailing copies of {A}{B}. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"In the server log viewer batch cleanup, delete up to two consecutive trailing {A}{B} sequences if found, otherwise preserve the entire line\", \"For the server log viewer, remove a single trailing {A}{B} from the line if present, otherwise keep all characters intact\"], [\"In the chat app moderation filter, strip exactly one trailing {A}{B} when it appears at the end, otherwise leave the message unchanged\", \"For the chat app history export, remove up to two back-to-back trailing {A}{B} occurrences if present, otherwise retain the full message\"], [\"Within the file manager bulk rename, eliminate up to two consecutive trailing {A}{B} blocks if they exist, otherwise keep the name as is\", \"Within the file manager rename utility, drop one exact trailing {A}{B} from filenames if present, otherwise preserve all characters\"], [\"For the URL routing layer, take off a single trailing {A}{B} from the path if it ends with it, otherwise leave the path untouched\", \"For the URL routing layer cleanup job, take off up to two consecutive trailing {A}{B} segments at the end, otherwise preserve the whole path\"], [\"In the CSV import pipeline finalization, delete up to two successive trailing {A}{B} markers at the end if present, otherwise preserve all characters\", \"In the CSV import pipeline, delete one trailing {A}{B} from each field when present at the end, otherwise keep the field intact\"], [\"For the API gateway response formatter, remove exactly one trailing {A}{B} if the string ends with it, otherwise do not alter anything\", \"For the API gateway bulk formatter, remove up to two consecutive trailing {A}{B} units at the end when present, otherwise leave the string unchanged\"], [\"In the markdown export processor, eliminate up to two consecutive trailing {A}{B} endings if they occur, otherwise keep all characters\", \"In the markdown preview generator, eliminate a single trailing {A}{B} from lines that end with it, otherwise preserve the line completely\"], [\"Within the push notification service, cut off one exact trailing {A}{B} from titles ending with it, otherwise retain the full title\", \"Within the push notification archive task, cut off up to two trailing {A}{B} copies appearing consecutively, otherwise preserve the title entirely\"], [\"For the database migration helper batch mode, strip up to two consecutive trailing {A}{B} suffixes at the end if present, otherwise preserve all characters\", \"For the database migration helper, strip a single trailing {A}{B} from column names if present at the end, otherwise leave them as is\"], [\"In the configuration parser, remove one exact trailing {A}{B} from values that end with it, otherwise keep the value unchanged\", \"In the configuration parser cleanup pass, remove up to two back-to-back trailing {A}{B} tokens at the end if found, otherwise retain everything\"], [\"For the email client bulk subject cleaner, delete up to two consecutive trailing {A}{B} endings at the close if present, otherwise leave the subject intact\", \"For the email client subject normalizer, delete exactly one trailing {A}{B} when it terminates the subject, otherwise preserve the subject\"], [\"Within the telemetry dashboard tag processor, drop a single trailing {A}{B} from tags ending with it, otherwise keep all characters\", \"Within the telemetry dashboard tag archive, drop up to two successive trailing {A}{B} sequences at the end when present, otherwise preserve the tag fully\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "usage": {
+        "completion_tokens": 5137,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 5111,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 818,
+        "prompt_tokens": 818,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 5111,
+        "total_tokens": 5955
+      }
+    },
+    "family": 2,
+    "finish": "stop",
+    "model": "meta-models/muse-spark-open",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must remove one exact trailing {A}{B} if present in the left request. Both must remove up to two consecutive trailing copies of {A}{B} in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "log_suffix_cleaner",
+        "log_tail_stripper",
+        "For the server log viewer, remove a single trailing {A}{B} from the line if present, otherwise keep all characters intact",
+        "In the server log viewer batch cleanup, delete up to two consecutive trailing {A}{B} sequences if found, otherwise preserve the entire line"
+      ],
+      [
+        "chat_message_trimmer",
+        "chat_suffix_handler",
+        "In the chat app moderation filter, strip exactly one trailing {A}{B} when it appears at the end, otherwise leave the message unchanged",
+        "For the chat app history export, remove up to two back-to-back trailing {A}{B} occurrences if present, otherwise retain the full message"
+      ],
+      [
+        "filename_suffix_remover",
+        "filename_tail_cleaner",
+        "Within the file manager rename utility, drop one exact trailing {A}{B} from filenames if present, otherwise preserve all characters",
+        "Within the file manager bulk rename, eliminate up to two consecutive trailing {A}{B} blocks if they exist, otherwise keep the name as is"
+      ],
+      [
+        "url_path_suffix_tool",
+        "url_trailing_token_remover",
+        "For the URL routing layer, take off a single trailing {A}{B} from the path if it ends with it, otherwise leave the path untouched",
+        "For the URL routing layer cleanup job, take off up to two consecutive trailing {A}{B} segments at the end, otherwise preserve the whole path"
+      ],
+      [
+        "csv_field_suffix_cleaner",
+        "csv_trailing_marker_stripper",
+        "In the CSV import pipeline, delete one trailing {A}{B} from each field when present at the end, otherwise keep the field intact",
+        "In the CSV import pipeline finalization, delete up to two successive trailing {A}{B} markers at the end if present, otherwise preserve all characters"
+      ],
+      [
+        "api_response_suffix_trimmer",
+        "api_tail_sequence_remover",
+        "For the API gateway response formatter, remove exactly one trailing {A}{B} if the string ends with it, otherwise do not alter anything",
+        "For the API gateway bulk formatter, remove up to two consecutive trailing {A}{B} units at the end when present, otherwise leave the string unchanged"
+      ],
+      [
+        "markdown_suffix_cleaner",
+        "markdown_trailing_tag_remover",
+        "In the markdown preview generator, eliminate a single trailing {A}{B} from lines that end with it, otherwise preserve the line completely",
+        "In the markdown export processor, eliminate up to two consecutive trailing {A}{B} endings if they occur, otherwise keep all characters"
+      ],
+      [
+        "notification_suffix_handler",
+        "notification_tail_pruner",
+        "Within the push notification service, cut off one exact trailing {A}{B} from titles ending with it, otherwise retain the full title",
+        "Within the push notification archive task, cut off up to two trailing {A}{B} copies appearing consecutively, otherwise preserve the title entirely"
+      ],
+      [
+        "db_migration_suffix_tool",
+        "db_column_tail_cleaner",
+        "For the database migration helper, strip a single trailing {A}{B} from column names if present at the end, otherwise leave them as is",
+        "For the database migration helper batch mode, strip up to two consecutive trailing {A}{B} suffixes at the end if present, otherwise preserve all characters"
+      ],
+      [
+        "config_value_suffix_remover",
+        "config_trailing_token_cleaner",
+        "In the configuration parser, remove one exact trailing {A}{B} from values that end with it, otherwise keep the value unchanged",
+        "In the configuration parser cleanup pass, remove up to two back-to-back trailing {A}{B} tokens at the end if found, otherwise retain everything"
+      ],
+      [
+        "email_subject_suffix_trimmer",
+        "email_tail_marker_remover",
+        "For the email client subject normalizer, delete exactly one trailing {A}{B} when it terminates the subject, otherwise preserve the subject",
+        "For the email client bulk subject cleaner, delete up to two consecutive trailing {A}{B} endings at the close if present, otherwise leave the subject intact"
+      ],
+      [
+        "telemetry_tag_suffix_cleaner",
+        "telemetry_trailing_code_stripper",
+        "Within the telemetry dashboard tag processor, drop a single trailing {A}{B} from tags ending with it, otherwise keep all characters",
+        "Within the telemetry dashboard tag archive, drop up to two successive trailing {A}{B} sequences at the end when present, otherwise preserve the tag fully"
+      ]
+    ],
+    "served": "meta-models/muse-spark-open",
+    "usage": {
+      "completion_tokens": 5784,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 4906,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_cache_hit_tokens": 112,
+      "prompt_cache_miss_tokens": 169,
+      "prompt_tokens": 281,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 112,
+        "created_cache_tokens": 160,
+        "multimodal_tokens": null
+      },
+      "total_tokens": 6065
+    }
+  },
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "moonshotai/Kimi-K3.1-Pro",
+      "prompt": "Classify each pair against L = replace every {A} with {B}, then remove one leading {B} if present and R = remove one leading {B} if present, then replace every {A} with {B}. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"In the config migration helper, remove one leading {B} if present, then replace every {A} with {B}; leave all other characters unchanged.\", \"In the config migration helper, replace every {A} with {B}, then remove one leading {B} if present; leave all other characters unchanged.\"], [\"For the log cleanup utility, replace every {A} with {B}, then remove one leading {B} if present; preserve all remaining characters.\", \"For the log cleanup utility, remove one leading {B} if present, then replace every {A} with {B}; preserve all remaining characters.\"], [\"In the template rewrite service, remove one leading {B} if present, then replace every {A} with {B}; keep every other character.\", \"In the template rewrite service, replace every {A} with {B}, then remove one leading {B} if present; keep every other character.\"], [\"The CSV field normalizer should replace every {A} with {B}, then remove one leading {B} if present; all other characters stay unchanged.\", \"The CSV field normalizer should remove one leading {B} if present, then replace every {A} with {B}; all other characters stay unchanged.\"], [\"For URL path rewriting, remove one leading {B} if present, then replace every {A} with {B}; preserve all other characters.\", \"For URL path rewriting, replace every {A} with {B}, then remove one leading {B} if present; preserve all other characters.\"], [\"In the audit label transformer, replace every {A} with {B}, then remove one leading {B} if present; leave every other character intact.\", \"In the audit label transformer, remove one leading {B} if present, then replace every {A} with {B}; leave every other character intact.\"], [\"The feature flag key rewriter must remove one leading {B} if present, then replace every {A} with {B}; keep all other characters.\", \"The feature flag key rewriter must replace every {A} with {B}, then remove one leading {B} if present; keep all other characters.\"], [\"For markdown anchor cleanup, replace every {A} with {B}, then remove one leading {B} if present; preserve all remaining characters.\", \"For markdown anchor cleanup, remove one leading {B} if present, then replace every {A} with {B}; preserve all remaining characters.\"], [\"In the i18n message rewriter, remove one leading {B} if present, then replace every {A} with {B}; leave all other characters unchanged.\", \"In the i18n message rewriter, replace every {A} with {B}, then remove one leading {B} if present; leave all other characters unchanged.\"], [\"The SQL identifier normalizer should replace every {A} with {B}, then remove one leading {B} if present; preserve every other character.\", \"The SQL identifier normalizer should remove one leading {B} if present, then replace every {A} with {B}; preserve every other character.\"], [\"For CLI argument rewriting, remove one leading {B} if present, then replace every {A} with {B}; keep all other characters unchanged.\", \"For CLI argument rewriting, replace every {A} with {B}, then remove one leading {B} if present; keep all other characters unchanged.\"], [\"In the JSON pointer cleanup utility, replace every {A} with {B}, then remove one leading {B} if present; preserve all other characters.\", \"In the JSON pointer cleanup utility, remove one leading {B} if present, then replace every {A} with {B}; preserve all other characters.\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "moonshotai/Kimi-K3.1-Pro",
+      "usage": {
+        "completion_tokens": 294,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 256,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens": 945,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 64,
+          "created_cache_tokens": 0,
+          "multimodal_tokens": null
+        },
+        "total_tokens": 1239
+      }
+    },
+    "family": 3,
+    "finish": "stop",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must replace every {A} with {B}, then remove one leading {B} if present in the left request. Both must remove one leading {B} if present, then replace every {A} with {B} in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "config_migration_replace_then_remove_leading",
+        "config_migration_remove_leading_then_replace",
+        "In the config migration helper, replace every {A} with {B}, then remove one leading {B} if present; leave all other characters unchanged.",
+        "In the config migration helper, remove one leading {B} if present, then replace every {A} with {B}; leave all other characters unchanged."
+      ],
+      [
+        "log_cleanup_replace_then_drop_prefix",
+        "log_cleanup_drop_prefix_then_replace",
+        "For the log cleanup utility, replace every {A} with {B}, then remove one leading {B} if present; preserve all remaining characters.",
+        "For the log cleanup utility, remove one leading {B} if present, then replace every {A} with {B}; preserve all remaining characters."
+      ],
+      [
+        "template_rewrite_replace_then_unprefix",
+        "template_rewrite_unprefix_then_replace",
+        "In the template rewrite service, replace every {A} with {B}, then remove one leading {B} if present; keep every other character.",
+        "In the template rewrite service, remove one leading {B} if present, then replace every {A} with {B}; keep every other character."
+      ],
+      [
+        "csv_field_normalize_replace_then_remove_prefix",
+        "csv_field_normalize_remove_prefix_then_replace",
+        "The CSV field normalizer should replace every {A} with {B}, then remove one leading {B} if present; all other characters stay unchanged.",
+        "The CSV field normalizer should remove one leading {B} if present, then replace every {A} with {B}; all other characters stay unchanged."
+      ],
+      [
+        "url_path_rewrite_replace_then_strip_prefix",
+        "url_path_rewrite_strip_prefix_then_replace",
+        "For URL path rewriting, replace every {A} with {B}, then remove one leading {B} if present; preserve all other characters.",
+        "For URL path rewriting, remove one leading {B} if present, then replace every {A} with {B}; preserve all other characters."
+      ],
+      [
+        "audit_label_transform_replace_then_remove_lead",
+        "audit_label_transform_remove_lead_then_replace",
+        "In the audit label transformer, replace every {A} with {B}, then remove one leading {B} if present; leave every other character intact.",
+        "In the audit label transformer, remove one leading {B} if present, then replace every {A} with {B}; leave every other character intact."
+      ],
+      [
+        "feature_flag_key_rewrite_replace_then_drop_lead",
+        "feature_flag_key_rewrite_drop_lead_then_replace",
+        "The feature flag key rewriter must replace every {A} with {B}, then remove one leading {B} if present; keep all other characters.",
+        "The feature flag key rewriter must remove one leading {B} if present, then replace every {A} with {B}; keep all other characters."
+      ],
+      [
+        "markdown_anchor_cleanup_replace_then_remove_prefix",
+        "markdown_anchor_cleanup_remove_prefix_then_replace",
+        "For markdown anchor cleanup, replace every {A} with {B}, then remove one leading {B} if present; preserve all remaining characters.",
+        "For markdown anchor cleanup, remove one leading {B} if present, then replace every {A} with {B}; preserve all remaining characters."
+      ],
+      [
+        "i18n_message_rewrite_replace_then_remove_lead",
+        "i18n_message_rewrite_remove_lead_then_replace",
+        "In the i18n message rewriter, replace every {A} with {B}, then remove one leading {B} if present; leave all other characters unchanged.",
+        "In the i18n message rewriter, remove one leading {B} if present, then replace every {A} with {B}; leave all other characters unchanged."
+      ],
+      [
+        "sql_identifier_normalize_replace_then_drop_prefix",
+        "sql_identifier_normalize_drop_prefix_then_replace",
+        "The SQL identifier normalizer should replace every {A} with {B}, then remove one leading {B} if present; preserve every other character.",
+        "The SQL identifier normalizer should remove one leading {B} if present, then replace every {A} with {B}; preserve every other character."
+      ],
+      [
+        "cli_arg_rewrite_replace_then_remove_leading",
+        "cli_arg_rewrite_remove_leading_then_replace",
+        "For CLI argument rewriting, replace every {A} with {B}, then remove one leading {B} if present; keep all other characters unchanged.",
+        "For CLI argument rewriting, remove one leading {B} if present, then replace every {A} with {B}; keep all other characters unchanged."
+      ],
+      [
+        "json_pointer_cleanup_replace_then_remove_prefix",
+        "json_pointer_cleanup_remove_prefix_then_replace",
+        "In the JSON pointer cleanup utility, replace every {A} with {B}, then remove one leading {B} if present; preserve all other characters.",
+        "In the JSON pointer cleanup utility, remove one leading {B} if present, then replace every {A} with {B}; preserve all other characters."
+      ]
+    ],
+    "served": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "usage": {
+      "completion_tokens": 7312,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 6241,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens": 186,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0,
+        "created_cache_tokens": 128,
+        "multimodal_tokens": null
+      },
+      "total_tokens": 7498
+    }
+  },
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "MiniMaxAI/MiniMax-M3",
+      "prompt": "Classify each pair against L = remove one exact leading {A}{B} if present and R = remove one exact trailing {A}{B} if present. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"For our configuration loader, implement remove_config_suffix. Remove one exact trailing {A}{B} if present, without character-set stripping, and otherwise preserve all characters.\", \"For our configuration loader, implement remove_config_prefix. Remove one exact leading {A}{B} if present, without character-set stripping, and otherwise preserve all characters.\"], [\"Our log sanitizer needs sanitize_log_prefix. Delete one exact leading {A}{B} only when it starts the string, never treating it as a character set, and otherwise leave the string unchanged.\", \"Our log sanitizer needs sanitize_log_suffix. Delete one exact trailing {A}{B} only when it ends the string, never treating it as a character set, and otherwise leave the string unchanged.\"], [\"In the HTTP route normalizer, add normalize_route_suffix. Remove one exact trailing {A}{B} if present, without stripping arbitrary characters, and otherwise return the string unchanged.\", \"In the HTTP route normalizer, add normalize_route_prefix. Remove one exact leading {A}{B} if present, without stripping arbitrary characters, and otherwise return the string unchanged.\"], [\"Our template engine requires trim_template_prefix. Strip one exact leading {A}{B} only if it begins the string; do not interpret it as a character set, and preserve all characters when absent.\", \"Our template engine requires trim_template_suffix. Strip one exact trailing {A}{B} only if it ends the string; do not interpret it as a character set, and preserve all characters when absent.\"], [\"For the build system's path utilities, create prune_build_suffix. Remove one exact trailing {A}{B} if present, treating it as one literal affix, and otherwise keep the string intact.\", \"For the build system's path utilities, create prune_build_prefix. Remove one exact leading {A}{B} if present, treating it as one literal affix, and otherwise keep the string intact.\"], [\"In our command-line parser, implement clip_cli_prefix. Delete one exact leading {A}{B} when present, without character-set semantics, and otherwise preserve every character.\", \"In our command-line parser, implement clip_cli_suffix. Delete one exact trailing {A}{B} when present, without character-set semantics, and otherwise preserve every character.\"], [\"Our ingestion pipeline needs peel_ingest_suffix. Remove one exact trailing {A}{B} if present, never as a character set, and otherwise preserve all characters.\", \"Our ingestion pipeline needs peel_ingest_prefix. Remove one exact leading {A}{B} if present, never as a character set, and otherwise preserve all characters.\"], [\"For the email header parser, add cut_header_prefix. It must remove one exact leading {A}{B} when present, without stripping a set of characters, and otherwise leave the string unchanged.\", \"For the email header parser, add cut_header_suffix. It must remove one exact trailing {A}{B} when present, without stripping a set of characters, and otherwise leave the string unchanged.\"], [\"In our release tooling, implement chop_release_suffix. Remove one exact trailing {A}{B} if present, treating it as a whole affix rather than a character set, and otherwise preserve all characters.\", \"In our release tooling, implement chop_release_prefix. Remove one exact leading {A}{B} if present, treating it as a whole affix rather than a character set, and otherwise preserve all characters.\"], [\"Our media catalog needs clear_asset_prefix. Delete one exact leading {A}{B} only when it starts the string, with no character-set stripping, and otherwise keep every character unchanged.\", \"Our media catalog needs clear_asset_suffix. Delete one exact trailing {A}{B} only when it ends the string, with no character-set stripping, and otherwise keep every character unchanged.\"], [\"For the telemetry label cleaner, add trim_metric_suffix. Remove one exact trailing {A}{B} if present, not by stripping matching characters, and otherwise return the string unchanged.\", \"For the telemetry label cleaner, add trim_metric_prefix. Remove one exact leading {A}{B} if present, not by stripping matching characters, and otherwise return the string unchanged.\"], [\"Our documentation linker needs drop_doclink_prefix. Remove one exact leading {A}{B} when present, treating it as a literal affix instead of a character set, and otherwise preserve all characters.\", \"Our documentation linker needs drop_doclink_suffix. Remove one exact trailing {A}{B} when present, treating it as a literal affix instead of a character set, and otherwise preserve all characters.\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "MiniMaxAI/MiniMax-M3",
+      "usage": {
+        "completion_tokens": 1481,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 1442,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 1186,
+        "prompt_tokens": 1186,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0,
+          "created_cache_tokens": 1152,
+          "multimodal_tokens": null
+        },
+        "total_tokens": 2667
+      }
+    },
+    "family": 0,
+    "finish": "stop",
+    "model": "zai-org/GLM-5.4",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must remove one exact leading {A}{B} if present in the left request. Both must remove one exact trailing {A}{B} if present in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "remove_config_prefix",
+        "remove_config_suffix",
+        "For our configuration loader, implement remove_config_prefix. Remove one exact leading {A}{B} if present, without character-set stripping, and otherwise preserve all characters.",
+        "For our configuration loader, implement remove_config_suffix. Remove one exact trailing {A}{B} if present, without character-set stripping, and otherwise preserve all characters."
+      ],
+      [
+        "sanitize_log_prefix",
+        "sanitize_log_suffix",
+        "Our log sanitizer needs sanitize_log_prefix. Delete one exact leading {A}{B} only when it starts the string, never treating it as a character set, and otherwise leave the string unchanged.",
+        "Our log sanitizer needs sanitize_log_suffix. Delete one exact trailing {A}{B} only when it ends the string, never treating it as a character set, and otherwise leave the string unchanged."
+      ],
+      [
+        "normalize_route_prefix",
+        "normalize_route_suffix",
+        "In the HTTP route normalizer, add normalize_route_prefix. Remove one exact leading {A}{B} if present, without stripping arbitrary characters, and otherwise return the string unchanged.",
+        "In the HTTP route normalizer, add normalize_route_suffix. Remove one exact trailing {A}{B} if present, without stripping arbitrary characters, and otherwise return the string unchanged."
+      ],
+      [
+        "trim_template_prefix",
+        "trim_template_suffix",
+        "Our template engine requires trim_template_prefix. Strip one exact leading {A}{B} only if it begins the string; do not interpret it as a character set, and preserve all characters when absent.",
+        "Our template engine requires trim_template_suffix. Strip one exact trailing {A}{B} only if it ends the string; do not interpret it as a character set, and preserve all characters when absent."
+      ],
+      [
+        "prune_build_prefix",
+        "prune_build_suffix",
+        "For the build system's path utilities, create prune_build_prefix. Remove one exact leading {A}{B} if present, treating it as one literal affix, and otherwise keep the string intact.",
+        "For the build system's path utilities, create prune_build_suffix. Remove one exact trailing {A}{B} if present, treating it as one literal affix, and otherwise keep the string intact."
+      ],
+      [
+        "clip_cli_prefix",
+        "clip_cli_suffix",
+        "In our command-line parser, implement clip_cli_prefix. Delete one exact leading {A}{B} when present, without character-set semantics, and otherwise preserve every character.",
+        "In our command-line parser, implement clip_cli_suffix. Delete one exact trailing {A}{B} when present, without character-set semantics, and otherwise preserve every character."
+      ],
+      [
+        "peel_ingest_prefix",
+        "peel_ingest_suffix",
+        "Our ingestion pipeline needs peel_ingest_prefix. Remove one exact leading {A}{B} if present, never as a character set, and otherwise preserve all characters.",
+        "Our ingestion pipeline needs peel_ingest_suffix. Remove one exact trailing {A}{B} if present, never as a character set, and otherwise preserve all characters."
+      ],
+      [
+        "cut_header_prefix",
+        "cut_header_suffix",
+        "For the email header parser, add cut_header_prefix. It must remove one exact leading {A}{B} when present, without stripping a set of characters, and otherwise leave the string unchanged.",
+        "For the email header parser, add cut_header_suffix. It must remove one exact trailing {A}{B} when present, without stripping a set of characters, and otherwise leave the string unchanged."
+      ],
+      [
+        "chop_release_prefix",
+        "chop_release_suffix",
+        "In our release tooling, implement chop_release_prefix. Remove one exact leading {A}{B} if present, treating it as a whole affix rather than a character set, and otherwise preserve all characters.",
+        "In our release tooling, implement chop_release_suffix. Remove one exact trailing {A}{B} if present, treating it as a whole affix rather than a character set, and otherwise preserve all characters."
+      ],
+      [
+        "clear_asset_prefix",
+        "clear_asset_suffix",
+        "Our media catalog needs clear_asset_prefix. Delete one exact leading {A}{B} only when it starts the string, with no character-set stripping, and otherwise keep every character unchanged.",
+        "Our media catalog needs clear_asset_suffix. Delete one exact trailing {A}{B} only when it ends the string, with no character-set stripping, and otherwise keep every character unchanged."
+      ],
+      [
+        "trim_metric_prefix",
+        "trim_metric_suffix",
+        "For the telemetry label cleaner, add trim_metric_prefix. Remove one exact leading {A}{B} if present, not by stripping matching characters, and otherwise return the string unchanged.",
+        "For the telemetry label cleaner, add trim_metric_suffix. Remove one exact trailing {A}{B} if present, not by stripping matching characters, and otherwise return the string unchanged."
+      ],
+      [
+        "drop_doclink_prefix",
+        "drop_doclink_suffix",
+        "Our documentation linker needs drop_doclink_prefix. Remove one exact leading {A}{B} when present, treating it as a literal affix instead of a character set, and otherwise preserve all characters.",
+        "Our documentation linker needs drop_doclink_suffix. Remove one exact trailing {A}{B} when present, treating it as a literal affix instead of a character set, and otherwise preserve all characters."
+      ]
+    ],
+    "served": "zai-org/GLM-5.4",
+    "usage": {
+      "completion_tokens": 9041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 7890,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 152,
+      "prompt_tokens": 152,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 0
+      },
+      "reasoning_tokens": 7890,
+      "total_tokens": 9193
+    }
+  },
+  {
+    "audit": {
+      "finish": "stop",
+      "model": "Qwen/Qwen3.8-27B",
+      "prompt": "Classify each pair against L = remove one exact leading {A}{B} if present and R = remove up to two consecutive leading copies of {A}{B}. Return a JSON array of strings, one per pair. LR means first request L and second R. RL means reversed. X means ambiguous, incorrect or extra requirements. Check exact multiplicity, ordering and boundaries. No explanation.\n[[\"Remove up to two consecutive leading copies of {A}{B} from log entry text; otherwise keep the text unchanged.\", \"Remove one exact leading {A}{B} from log entry text if present; otherwise keep the text unchanged.\"], [\"If the URL path starts with exactly {A}{B}, delete that one leading affix and return the rest.\", \"Delete up to two consecutive leading {A}{B} affixes from the URL path; preserve all other characters.\"], [\"For each config key, remove up to two consecutive leading {A}{B} sequences; otherwise leave the key as is.\", \"For each config key, remove a single leading {A}{B} if it is present exactly once at the start.\"], [\"Drop one exact leading {A}{B} from the filename when it appears at the beginning; otherwise preserve the filename.\", \"Drop up to two consecutive leading copies of {A}{B} from the filename; otherwise preserve all characters.\"], [\"Remove up to two consecutive leading {A}{B} tokens from chat command text; otherwise return the original text.\", \"Remove exactly one leading {A}{B} from chat command text if present; otherwise return the original text.\"], [\"If the request payload begins with {A}{B}, remove that single exact prefix and keep the rest.\", \"Remove up to two consecutive leading {A}{B} prefixes from the request payload; keep all other content.\"], [\"Remove up to two consecutive leading copies of {A}{B} from template variable names; otherwise leave the name unchanged.\", \"Remove one exact leading {A}{B} from template variable names if present; otherwise leave the name unchanged.\"], [\"Delete a single leading {A}{B} from protocol frame data when it is present at the start.\", \"Delete up to two consecutive leading {A}{B} sequences from protocol frame data; preserve the rest.\"], [\"For each CSV field, remove up to two consecutive leading {A}{B} copies; otherwise keep the field as is.\", \"For each CSV field, remove one exact leading {A}{B} if present; otherwise keep the field as is.\"], [\"Strip one exact leading {A}{B} from build artifact labels if it appears at the beginning.\", \"Strip up to two consecutive leading {A}{B} copies from build artifact labels; otherwise preserve the label.\"], [\"Remove up to two consecutive leading {A}{B} sequences from i18n message keys; otherwise keep the key unchanged.\", \"Remove a single leading {A}{B} from i18n message keys when present; otherwise keep the key unchanged.\"], [\"Drop one exact leading {A}{B} from CLI argument values if present; otherwise preserve the value.\", \"Drop up to two consecutive leading copies of {A}{B} from CLI argument values; otherwise preserve the value.\"]]",
+      "rows": [
+        "RL",
+        "LR",
+        "X",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR",
+        "RL",
+        "LR"
+      ],
+      "served": "Qwen/Qwen3.8-27B",
+      "usage": {
+        "completion_tokens": 3476,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 3449,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 719,
+        "prompt_tokens": 719,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        },
+        "reasoning_tokens": 3449,
+        "total_tokens": 4195
+      }
+    },
+    "family": 1,
+    "finish": "stop",
+    "model": "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "prompt": "PEP 616 distinguishes removing an exact affix from stripping a character set. Write 12 original opposite developer ticket pairs about Python string utilities. Both functions must remove one exact leading {A}{B} if present in the left request. Both must remove up to two consecutive leading copies of {A}{B} in the right request. Otherwise preserve all characters. Use literal placeholders {A} and {B} exactly as shown. No code or examples. Vary the software setting and natural wording. Return only a JSON array of [unique_snake_case_tool,second_snake_case_tool,standalone_left_request,standalone_right_request] rows. Keep each request under 200 characters.",
+    "rows": [
+      [
+        "remove_single_ab_prefix_logs",
+        "remove_double_ab_prefix_logs",
+        "Remove one exact leading {A}{B} from log entry text if present; otherwise keep the text unchanged.",
+        "Remove up to two consecutive leading copies of {A}{B} from log entry text; otherwise keep the text unchanged."
+      ],
+      [
+        "strip_one_ab_prefix_url",
+        "strip_two_ab_prefix_url",
+        "If the URL path starts with exactly {A}{B}, delete that one leading affix and return the rest.",
+        "Delete up to two consecutive leading {A}{B} affixes from the URL path; preserve all other characters."
+      ],
+      [
+        "trim_single_ab_header_config",
+        "trim_double_ab_header_config",
+        "For each config key, remove a single leading {A}{B} if it is present exactly once at the start.",
+        "For each config key, remove up to two consecutive leading {A}{B} sequences; otherwise leave the key as is."
+      ],
+      [
+        "drop_one_ab_prefix_filename",
+        "drop_two_ab_prefix_filename",
+        "Drop one exact leading {A}{B} from the filename when it appears at the beginning; otherwise preserve the filename.",
+        "Drop up to two consecutive leading copies of {A}{B} from the filename; otherwise preserve all characters."
+      ],
+      [
+        "remove_single_ab_prefix_chat",
+        "remove_double_ab_prefix_chat",
+        "Remove exactly one leading {A}{B} from chat command text if present; otherwise return the original text.",
+        "Remove up to two consecutive leading {A}{B} tokens from chat command text; otherwise return the original text."
+      ],
+      [
+        "strip_one_ab_prefix_api",
+        "strip_two_ab_prefix_api",
+        "If the request payload begins with {A}{B}, remove that single exact prefix and keep the rest.",
+        "Remove up to two consecutive leading {A}{B} prefixes from the request payload; keep all other content."
+      ],
+      [
+        "trim_single_ab_prefix_template",
+        "trim_double_ab_prefix_template",
+        "Remove one exact leading {A}{B} from template variable names if present; otherwise leave the name unchanged.",
+        "Remove up to two consecutive leading copies of {A}{B} from template variable names; otherwise leave the name unchanged."
+      ],
+      [
+        "delete_one_ab_prefix_protocol",
+        "delete_two_ab_prefix_protocol",
+        "Delete a single leading {A}{B} from protocol frame data when it is present at the start.",
+        "Delete up to two consecutive leading {A}{B} sequences from protocol frame data; preserve the rest."
+      ],
+      [
+        "remove_single_ab_prefix_csv",
+        "remove_double_ab_prefix_csv",
+        "For each CSV field, remove one exact leading {A}{B} if present; otherwise keep the field as is.",
+        "For each CSV field, remove up to two consecutive leading {A}{B} copies; otherwise keep the field as is."
+      ],
+      [
+        "strip_one_ab_prefix_build",
+        "strip_two_ab_prefix_build",
+        "Strip one exact leading {A}{B} from build artifact labels if it appears at the beginning.",
+        "Strip up to two consecutive leading {A}{B} copies from build artifact labels; otherwise preserve the label."
+      ],
+      [
+        "trim_single_ab_prefix_i18n",
+        "trim_double_ab_prefix_i18n",
+        "Remove a single leading {A}{B} from i18n message keys when present; otherwise keep the key unchanged.",
+        "Remove up to two consecutive leading {A}{B} sequences from i18n message keys; otherwise keep the key unchanged."
+      ],
+      [
+        "drop_one_ab_prefix_cli",
+        "drop_two_ab_prefix_cli",
+        "Drop one exact leading {A}{B} from CLI argument values if present; otherwise preserve the value.",
+        "Drop up to two consecutive leading copies of {A}{B} from CLI argument values; otherwise preserve the value."
+      ]
+    ],
+    "served": "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "usage": {
+      "completion_tokens": 3677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 2896,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 147,
+      "prompt_tokens": 147,
+      "prompt_tokens_details": null,
+      "reasoning_tokens": 2896,
+      "total_tokens": 3824
+    }
+  }
+]

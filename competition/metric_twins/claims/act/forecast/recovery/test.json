@@ -1,0 +1,450 @@
+[
+  {
+    "depth": 0,
+    "family": 1,
+    "id": "a279ec6451535f",
+    "letters": "4+",
+    "requests": [
+      "Remove one leading 4+ from the locale string if present; otherwise leave the string as is.",
+      "Remove up to two consecutive leading 4+ copies from the locale string, preserving the rest."
+    ],
+    "tools": [
+      "locale_strip_single_ab",
+      "locale_strip_double_ab"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 3,
+    "id": "8c455d5b032977",
+    "letters": "D1",
+    "requests": [
+      "Archive tool replaces every D with 1, then removes one leading 1 if present from filesystem paths.",
+      "Archive tool removes one leading 1 if present, then replaces every D with 1 from filesystem paths."
+    ],
+    "tools": [
+      "path_segment_aligner",
+      "aligner_segment_path"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 2,
+    "id": "ddd1879722de59",
+    "letters": "!3",
+    "requests": [
+      "For a Python package registry, package_alias_trimmer and package_alias_normalizer should each delete one exact trailing !3 when present and leave the rest untouched.",
+      "For a Python package registry, package_alias_trimmer and package_alias_normalizer should each delete up to two consecutive trailing copies of !3 and leave the rest untouched."
+    ],
+    "tools": [
+      "package_alias_trimmer",
+      "package_alias_normalizer"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 2,
+    "id": "d9125c15124ea4",
+    "letters": "!Y",
+    "requests": [
+      "In a Python release automation tool, both release_tag_trimmer and release_tag_normalizer must remove one exact trailing !Y if present; preserve every other character.",
+      "In a Python release automation tool, both release_tag_trimmer and release_tag_normalizer must remove up to two consecutive trailing copies of !Y; preserve every other character."
+    ],
+    "tools": [
+      "release_tag_trimmer",
+      "release_tag_normalizer"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 1,
+    "id": "7a9e65c77e7269",
+    "letters": "-4",
+    "requests": [
+      "Remove a single leading -4 token from the header value if present; otherwise preserve the value.",
+      "Remove up to two consecutive leading -4 tokens from the header value, leaving the remainder unchanged."
+    ],
+    "tools": [
+      "header_strip_single_ab_token",
+      "header_strip_double_ab_token"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 1,
+    "id": "fc0cae45572957",
+    "letters": "-B",
+    "requests": [
+      "If the packet payload begins with -B, remove that one exact header; otherwise preserve the payload.",
+      "Remove up to two consecutive leading -B headers from the packet payload, keeping the remainder untouched."
+    ],
+    "tools": [
+      "packet_strip_single_ab_header",
+      "packet_strip_double_ab_header"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 3,
+    "id": "1e09d8a864894b",
+    "letters": "-?",
+    "requests": [
+      "For CLI argument rewriting, replace every - with ?, then remove one leading ? if present; keep all other characters unchanged.",
+      "For CLI argument rewriting, remove one leading ? if present, then replace every - with ?; keep all other characters unchanged."
+    ],
+    "tools": [
+      "cli_arg_rewrite_replace_then_remove_leading",
+      "cli_arg_rewrite_remove_leading_then_replace"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 0,
+    "id": "38b4d475246021",
+    "letters": "86",
+    "requests": [
+      "Our ingestion pipeline needs peel_ingest_prefix. Remove one exact leading 86 if present, never as a character set, and otherwise preserve all characters.",
+      "Our ingestion pipeline needs peel_ingest_suffix. Remove one exact trailing 86 if present, never as a character set, and otherwise preserve all characters."
+    ],
+    "tools": [
+      "peel_ingest_prefix",
+      "peel_ingest_suffix"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 2,
+    "id": "96c6ed4c8aaba8",
+    "letters": "XZ",
+    "requests": [
+      "For a Python telemetry service, telemetry_key_trimmer and telemetry_key_normalizer must each delete one exact trailing XZ if present, with no other character changes.",
+      "For a Python telemetry service, telemetry_key_trimmer and telemetry_key_normalizer must each delete up to two consecutive trailing copies of XZ, with no other character changes."
+    ],
+    "tools": [
+      "telemetry_key_trimmer",
+      "telemetry_key_normalizer"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 1,
+    "id": "f35162a20c57dd",
+    "letters": "C#",
+    "requests": [
+      "Drop one exact leading C# from CLI argument values if present; otherwise preserve the value.",
+      "Drop up to two consecutive leading copies of C# from CLI argument values; otherwise preserve the value."
+    ],
+    "tools": [
+      "drop_one_ab_prefix_cli",
+      "drop_two_ab_prefix_cli"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 2,
+    "id": "99b29c376a182e",
+    "letters": ";#",
+    "requests": [
+      "In localization, locale_key_trim and locale_key_clean should each remove one exact trailing ;# if present, not strip a character set; leave all other characters unchanged.",
+      "In localization, locale_key_trim and locale_key_clean should each remove up to two consecutive trailing copies of the exact suffix ;#; leave all other characters unchanged."
+    ],
+    "tools": [
+      "locale_key_trim",
+      "locale_key_clean"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 1,
+    "id": "ca1a1ca508e299",
+    "letters": "_9",
+    "requests": [
+      "Drop one exact leading _9 from the filename when it appears at the beginning; otherwise preserve the filename.",
+      "Drop up to two consecutive leading copies of _9 from the filename; otherwise preserve all characters."
+    ],
+    "tools": [
+      "drop_one_ab_prefix_filename",
+      "drop_two_ab_prefix_filename"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 0,
+    "id": "9ba022cb31276a",
+    "letters": "40",
+    "requests": [
+      "Our template engine requires trim_template_prefix. Strip one exact leading 40 only if it begins the string; do not interpret it as a character set, and preserve all characters when absent.",
+      "Our template engine requires trim_template_suffix. Strip one exact trailing 40 only if it ends the string; do not interpret it as a character set, and preserve all characters when absent."
+    ],
+    "tools": [
+      "trim_template_prefix",
+      "trim_template_suffix"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 0,
+    "id": "b985dfd6061500",
+    "letters": "D9",
+    "requests": [
+      "In our release tooling, implement chop_release_prefix. Remove one exact leading D9 if present, treating it as a whole affix rather than a character set, and otherwise preserve all characters.",
+      "In our release tooling, implement chop_release_suffix. Remove one exact trailing D9 if present, treating it as a whole affix rather than a character set, and otherwise preserve all characters."
+    ],
+    "tools": [
+      "chop_release_prefix",
+      "chop_release_suffix"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 1,
+    "id": "0971a0c7d0e1e0",
+    "letters": "+8",
+    "requests": [
+      "Strip one exact leading +8 from build artifact labels if it appears at the beginning.",
+      "Strip up to two consecutive leading +8 copies from build artifact labels; otherwise preserve the label."
+    ],
+    "tools": [
+      "strip_one_ab_prefix_build",
+      "strip_two_ab_prefix_build"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 1,
+    "id": "168e5da11f3168",
+    "letters": "16",
+    "requests": [
+      "When an environment variable name starts with 16, remove that one exact prefix; otherwise leave it alone.",
+      "Strip up to two consecutive leading 16 prefixes from an environment variable name, keeping the rest."
+    ],
+    "tools": [
+      "env_var_remove_one_ab",
+      "env_var_remove_two_ab"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 2,
+    "id": "12f2d62afe3ac9",
+    "letters": "3#",
+    "requests": [
+      "In the CMS preview renderer, cms_slug_trim and cms_slug_clean must each take off one trailing 3# only if that exact suffix is present, preserving everything else.",
+      "In the CMS preview renderer, cms_slug_trim and cms_slug_clean must each take off up to two consecutive trailing copies of exact suffix 3#, preserving everything else."
+    ],
+    "tools": [
+      "cms_slug_trim",
+      "cms_slug_clean"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 0,
+    "id": "1a6713fc247788",
+    "letters": "9#",
+    "requests": [
+      "For the Python URL path string utilities, add a segment helper that removes one exact leading 9# from a segment if present, preserving all remaining characters.",
+      "For the Python URL path string utilities, add a segment helper that removes one exact trailing 9# from a segment if present, preserving all remaining characters."
+    ],
+    "tools": [
+      "url_segment_leading_ab_remover",
+      "url_segment_trailing_ab_remover"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 1,
+    "id": "349c2e0b0b3c37",
+    "letters": ";:",
+    "requests": [
+      "Within the event log trimmer, remove exactly one leading ;: when present.",
+      "Within the event log trimmer, remove up to two leading ;: sequences from the front."
+    ],
+    "tools": [
+      "event_log_trim_one",
+      "event_log_trim_two"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 2,
+    "id": "b3abff345b3802",
+    "letters": "D%",
+    "requests": [
+      "In a Python search indexing service, search_phrase_trimmer and search_phrase_normalizer should each remove one exact trailing D% if found and retain all other characters.",
+      "In a Python search indexing service, search_phrase_trimmer and search_phrase_normalizer should each remove up to two consecutive trailing copies of D% and retain all other characters."
+    ],
+    "tools": [
+      "search_phrase_trimmer",
+      "search_phrase_normalizer"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 2,
+    "id": "835fe8ae574882",
+    "letters": "18",
+    "requests": [
+      "The data catalog importer's catalog_entry_trim and catalog_entry_clean should each remove one exact trailing 18 if found; all remaining characters must stay in place.",
+      "The data catalog importer's catalog_entry_trim and catalog_entry_clean should each remove up to two consecutive trailing 18 copies as whole suffixes; keep the rest unchanged."
+    ],
+    "tools": [
+      "catalog_entry_trim",
+      "catalog_entry_clean"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 0,
+    "id": "01d09b4c078795",
+    "letters": "8!",
+    "requests": [
+      "For the audit log parser, add a Python string utility that removes one exact leading 8! when present; otherwise preserve all characters.",
+      "For the audit log parser, add a Python string utility that removes one exact trailing 8! when present; otherwise preserve all characters."
+    ],
+    "tools": [
+      "audit_log_remove_exact_ab_prefix",
+      "audit_log_remove_exact_ab_suffix"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 3,
+    "id": "74fd827826088b",
+    "letters": "1#",
+    "requests": [
+      "Issue: router replaces every 1 with #, then removes one leading # if present in incoming URL paths.",
+      "Issue: router removes one leading # if present, then replaces every 1 with # in incoming URL paths."
+    ],
+    "tools": [
+      "url_path_adjuster",
+      "adjuster_path_url"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 0,
+    "id": "356f7b41e8a6a4",
+    "letters": ";-",
+    "requests": [
+      "In the HTTP route normalizer, add normalize_route_prefix. Remove one exact leading ;- if present, without stripping arbitrary characters, and otherwise return the string unchanged.",
+      "In the HTTP route normalizer, add normalize_route_suffix. Remove one exact trailing ;- if present, without stripping arbitrary characters, and otherwise return the string unchanged."
+    ],
+    "tools": [
+      "normalize_route_prefix",
+      "normalize_route_suffix"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 3,
+    "id": "72127f4e3a7044",
+    "letters": "2_",
+    "requests": [
+      "API gateway replaces every 2 with _, then removes one leading _ if present before payload validation.",
+      "API gateway removes one leading _ if present, then replaces every 2 with _ before payload validation."
+    ],
+    "tools": [
+      "api_payload_polisher",
+      "polisher_payload_api"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 3,
+    "id": "ebd579caae3ced",
+    "letters": "A0",
+    "requests": [
+      "Bug: log parser replaces every A with 0, then removes one leading 0 if present when reading timestamps.",
+      "Bug: log parser removes one leading 0 if present, then replaces every A with 0 when reading timestamps."
+    ],
+    "tools": [
+      "timestamp_log_processor",
+      "processor_log_timestamp"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 3,
+    "id": "728b8b64b5e4b3",
+    "letters": "9Y",
+    "requests": [
+      "In the shipping label pipeline, add a formatter that replaces every 9 with Y, then removes one leading Y if present; leave all other characters unchanged.",
+      "In the shipping label pipeline, add a formatter that removes one leading Y if present, then replaces every 9 with Y; leave all other characters unchanged."
+    ],
+    "tools": [
+      "shipping_label_replace_then_trim_lead",
+      "shipping_label_trim_lead_then_replace"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 0,
+    "id": "5164ac0bfa8825",
+    "letters": "-8",
+    "requests": [
+      "In the API gateway, add a Python string header cleaner that removes one exact leading -8 from a value if present; otherwise preserve all characters.",
+      "In the API gateway, add a Python string header cleaner that removes one exact trailing -8 from a value if present; otherwise preserve all characters."
+    ],
+    "tools": [
+      "api_header_remove_exact_ab_prefix",
+      "api_header_remove_exact_ab_suffix"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 0,
+    "id": "69b346fd16d204",
+    "letters": "96",
+    "requests": [
+      "For the Python config loader string utilities, create a function that removes one exact leading 96 from a key if present, leaving all remaining characters unchanged.",
+      "For the Python config loader string utilities, create a function that removes one exact trailing 96 from a key if present, leaving all remaining characters unchanged."
+    ],
+    "tools": [
+      "config_key_leading_ab_remover",
+      "config_key_trailing_ab_remover"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 2,
+    "id": "9e3520fa275b9c",
+    "letters": ":+",
+    "requests": [
+      "For the IoT fleet registry, device_alias_trim and device_alias_clean must each delete a single trailing :+ only when the entire suffix matches; leave all other characters alone.",
+      "For the IoT fleet registry, device_alias_trim and device_alias_clean must each delete up to two consecutive trailing :+ copies as exact suffixes; leave all other characters alone."
+    ],
+    "tools": [
+      "device_alias_trim",
+      "device_alias_clean"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 3,
+    "id": "242f8874a2ce10",
+    "letters": ":!",
+    "requests": [
+      "In the billing export workflow, add a string helper that replaces every : with !, then removes one leading ! if present; preserve all other characters.",
+      "In the billing export workflow, add a string helper that removes one leading ! if present, then replaces every : with !; preserve all other characters."
+    ],
+    "tools": [
+      "billing_export_replace_then_trim_lead",
+      "billing_export_trim_lead_then_replace"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 3,
+    "id": "268ae631fd458c",
+    "letters": "Y8",
+    "requests": [
+      "Template engine replaces every Y with 8, then removes one leading 8 if present during variable substitution.",
+      "Template engine removes one leading 8 if present, then replaces every Y with 8 during variable substitution."
+    ],
+    "tools": [
+      "template_var_resolver",
+      "resolver_var_template"
+    ]
+  }
+]
