@@ -1,0 +1,3698 @@
+[
+  {
+    "api": "bisect.bisect_left key",
+    "control": [
+      "([1, 2],1,{},)",
+      [
+        "int",
+        "0"
+      ]
+    ],
+    "edges": [
+      [
+        "(['aa', 'bbb'],3,{'key':len},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "int",
+          "1"
+        ]
+      ],
+      [
+        "([-1, -2],2,{'key':abs},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "int",
+          "1"
+        ]
+      ],
+      [
+        "([],0,{'key':abs},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "int",
+          "0"
+        ]
+      ],
+      [
+        "(['a', 'b'],1,{'key':len},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "int",
+          "0"
+        ]
+      ]
+    ],
+    "expression": "bisect.bisect_left(x[0], x[1], **x[2])",
+    "id": "15d333a84dc207a5",
+    "pins": [
+      "3.9.25",
+      "3.10.22"
+    ],
+    "requests": [
+      "The available routes run CPython 3.9.25 and 3.10.22. Route bisect.bisect_left(x[0], x[1], **x[2]) to match CPython 3.9.25 for bisect.bisect_left key. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.9.25 and 3.10.22. Route bisect.bisect_left(x[0], x[1], **x[2]) to match CPython 3.10.22 for bisect.bisect_left key. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "collections.Counter equality",
+    "control": [
+      "({'a':1},{'a':1},)",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "({},{'b':0},)",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "({'a':1},{'a':1,'b':0},)",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "({'a':0},{'b':0},)",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "({'a':-1},{'a':-1,'c':0},)",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ]
+    ],
+    "expression": "collections.Counter(x[0]) == collections.Counter(x[1])",
+    "id": "37fb0abe26f40002",
+    "pins": [
+      "3.9.25",
+      "3.10.22"
+    ],
+    "requests": [
+      "The available routes run CPython 3.9.25 and 3.10.22. Route collections.Counter(x[0]) == collections.Counter(x[1]) to match CPython 3.9.25 for collections.Counter equality. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.9.25 and 3.10.22. Route collections.Counter(x[0]) == collections.Counter(x[1]) to match CPython 3.10.22 for collections.Counter equality. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "collections.Counter rich comparison",
+    "control": [
+      "(eq,{'a':1},)",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "(le,{'a':1},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "(lt,{'a':2},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "(ge,{},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "(gt,{'b':1},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ]
+    ],
+    "expression": "x[0](collections.Counter(a=1), collections.Counter(x[1]))",
+    "id": "139c0336bfd7ff7a",
+    "pins": [
+      "3.9.25",
+      "3.10.22"
+    ],
+    "requests": [
+      "The available routes run CPython 3.9.25 and 3.10.22. Route x[0](collections.Counter(a=1), collections.Counter(x[1])) to match CPython 3.9.25 for collections.Counter rich comparison. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.9.25 and 3.10.22. Route x[0](collections.Counter(a=1), collections.Counter(x[1])) to match CPython 3.10.22 for collections.Counter rich comparison. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "datetime.datetime.fromisoformat",
+    "control": [
+      "'2020-01-01'",
+      [
+        "str",
+        "'2020-01-01T00:00:00'"
+      ]
+    ],
+    "edges": [
+      [
+        "'20200101'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'2020-01-01T00:00:00'"
+        ]
+      ],
+      [
+        "'2023-W01-2'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'2023-01-03T00:00:00'"
+        ]
+      ],
+      [
+        "'2020-01-01T00:00Z'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'2020-01-01T00:00:00+00:00'"
+        ]
+      ],
+      [
+        "'20230501T163000'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'2023-05-01T16:30:00'"
+        ]
+      ]
+    ],
+    "expression": "datetime.datetime.fromisoformat(x).isoformat()",
+    "id": "6eabeb7eee4ce14b",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route datetime.datetime.fromisoformat(x).isoformat() to match CPython 3.10.22 for datetime.datetime.fromisoformat. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route datetime.datetime.fromisoformat(x).isoformat() to match CPython 3.11.17 for datetime.datetime.fromisoformat. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "datetime.time.fromisoformat",
+    "control": [
+      "'12:00'",
+      [
+        "str",
+        "'12:00:00'"
+      ]
+    ],
+    "edges": [
+      [
+        "'1200'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'12:00:00'"
+        ]
+      ],
+      [
+        "'T134501'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'13:45:01'"
+        ]
+      ],
+      [
+        "'09:15Z'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'09:15:00+00:00'"
+        ]
+      ],
+      [
+        "'10,5'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'10:00:00.500000'"
+        ]
+      ],
+      [
+        "'112233.45'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'11:22:33.450000'"
+        ]
+      ]
+    ],
+    "expression": "datetime.time.fromisoformat(x).isoformat()",
+    "id": "3e0273ac614b4bfc",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route datetime.time.fromisoformat(x).isoformat() to match CPython 3.10.22 for datetime.time.fromisoformat. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route datetime.time.fromisoformat(x).isoformat() to match CPython 3.11.17 for datetime.time.fromisoformat. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "datetime.time.fromisoformat",
+    "control": [
+      "'12:00'",
+      [
+        "str",
+        "'12:00:00'"
+      ]
+    ],
+    "edges": [
+      [
+        "'10,5'",
+        [
+          "str",
+          "'10:00:00.500000'"
+        ],
+        [
+          "raises",
+          "ValueError"
+        ]
+      ]
+    ],
+    "expression": "datetime.time.fromisoformat(x).isoformat()",
+    "id": "5aa6101afec6d1dd",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route datetime.time.fromisoformat(x).isoformat() to match CPython 3.13.17 for datetime.time.fromisoformat. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route datetime.time.fromisoformat(x).isoformat() to match CPython 3.14.10 for datetime.time.fromisoformat. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "decimal.Decimal formatting",
+    "control": [
+      "'.2f'",
+      [
+        "str",
+        "'-0.01'"
+      ]
+    ],
+    "edges": [
+      [
+        "'_f'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'-0.01'"
+        ]
+      ]
+    ],
+    "expression": "format(decimal.Decimal('-0.01'), x)",
+    "id": "e682e22d654fcd48",
+    "pins": [
+      "3.12.15",
+      "3.13.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.12.15 and 3.13.17. Route format(decimal.Decimal('-0.01'), x) to match CPython 3.12.15 for decimal.Decimal formatting. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.12.15 and 3.13.17. Route format(decimal.Decimal('-0.01'), x) to match CPython 3.13.17 for decimal.Decimal formatting. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "fnmatch.translate",
+    "control": [
+      "('*.py','a.py',)",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "('[z-a]','z',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "('[!z-a]','b',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "('[a--b]','a',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ]
+    ],
+    "expression": "bool(re.fullmatch(fnmatch.translate(x[0]), x[1]))",
+    "id": "b0cb00b790223665",
+    "pins": [
+      "3.9.25",
+      "3.10.22"
+    ],
+    "requests": [
+      "The available routes run CPython 3.9.25 and 3.10.22. Route bool(re.fullmatch(fnmatch.translate(x[0]), x[1])) to match CPython 3.9.25 for fnmatch.translate. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.9.25 and 3.10.22. Route bool(re.fullmatch(fnmatch.translate(x[0]), x[1])) to match CPython 3.10.22 for fnmatch.translate. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "fractions.Fraction formatting",
+    "control": [
+      "''",
+      [
+        "str",
+        "'1/3'"
+      ]
+    ],
+    "edges": [
+      [
+        "'.2f'",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "str",
+          "'0.33'"
+        ]
+      ],
+      [
+        "'.0%'",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "str",
+          "'33%'"
+        ]
+      ],
+      [
+        "'8.3e'",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "str",
+          "'3.333e-01'"
+        ]
+      ],
+      [
+        "'>10'",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "ValueError"
+        ]
+      ],
+      [
+        "'+'",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "ValueError"
+        ]
+      ],
+      [
+        "'_'",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "ValueError"
+        ]
+      ]
+    ],
+    "expression": "format(fractions.Fraction(1, 3), x)",
+    "id": "a79db53abc46dc8e",
+    "pins": [
+      "3.11.17",
+      "3.12.15"
+    ],
+    "requests": [
+      "The available routes run CPython 3.11.17 and 3.12.15. Route format(fractions.Fraction(1, 3), x) to match CPython 3.11.17 for fractions.Fraction formatting. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.11.17 and 3.12.15. Route format(fractions.Fraction(1, 3), x) to match CPython 3.12.15 for fractions.Fraction formatting. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "fractions.Fraction formatting",
+    "control": [
+      "''",
+      [
+        "str",
+        "'1/3'"
+      ]
+    ],
+    "edges": [
+      [
+        "'>10'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'       1/3'"
+        ]
+      ],
+      [
+        "'+'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'+1/3'"
+        ]
+      ],
+      [
+        "'_'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'1/3'"
+        ]
+      ]
+    ],
+    "expression": "format(fractions.Fraction(1, 3), x)",
+    "id": "a5ca6689e1f4a4db",
+    "pins": [
+      "3.12.15",
+      "3.13.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.12.15 and 3.13.17. Route format(fractions.Fraction(1, 3), x) to match CPython 3.12.15 for fractions.Fraction formatting. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.12.15 and 3.13.17. Route format(fractions.Fraction(1, 3), x) to match CPython 3.13.17 for fractions.Fraction formatting. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "fractions.Fraction string whitespace",
+    "control": [
+      "'1/2'",
+      [
+        "str",
+        "'1/2'"
+      ]
+    ],
+    "edges": [
+      [
+        "'1 / 2'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'1/2'"
+        ]
+      ],
+      [
+        "'2/ 3'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'2/3'"
+        ]
+      ],
+      [
+        "'4 /5'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'4/5'"
+        ]
+      ],
+      [
+        "' -6 / 8 '",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'-3/4'"
+        ]
+      ]
+    ],
+    "expression": "str(fractions.Fraction(x))",
+    "id": "3e78e496253efac2",
+    "pins": [
+      "3.11.17",
+      "3.12.15"
+    ],
+    "requests": [
+      "The available routes run CPython 3.11.17 and 3.12.15. Route str(fractions.Fraction(x)) to match CPython 3.11.17 for fractions.Fraction string whitespace. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.11.17 and 3.12.15. Route str(fractions.Fraction(x)) to match CPython 3.12.15 for fractions.Fraction string whitespace. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "fractions.Fraction underscores",
+    "control": [
+      "'1/2'",
+      [
+        "str",
+        "'1/2'"
+      ]
+    ],
+    "edges": [
+      [
+        "'1_0/2'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'5'"
+        ]
+      ],
+      [
+        "'1/1_0'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'1/10'"
+        ]
+      ],
+      [
+        "'2_000'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'2000'"
+        ]
+      ],
+      [
+        "'1.2_5'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'5/4'"
+        ]
+      ]
+    ],
+    "expression": "str(fractions.Fraction(x))",
+    "id": "2be7beb64c20d0b5",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route str(fractions.Fraction(x)) to match CPython 3.10.22 for fractions.Fraction underscores. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route str(fractions.Fraction(x)) to match CPython 3.11.17 for fractions.Fraction underscores. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "functools.reduce initial",
+    "control": [
+      "([1, 2],{},)",
+      [
+        "int",
+        "3"
+      ]
+    ],
+    "edges": [
+      [
+        "([],{'initial':1},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "int",
+          "1"
+        ]
+      ],
+      [
+        "([1],{'initial':2},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "int",
+          "3"
+        ]
+      ],
+      [
+        "(['a'],{'initial':'b'},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "str",
+          "'ba'"
+        ]
+      ],
+      [
+        "([2, 3],{'initial':0},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "int",
+          "5"
+        ]
+      ]
+    ],
+    "expression": "functools.reduce(operator.add, x[0], **x[1])",
+    "id": "568915c6daa2c8eb",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route functools.reduce(operator.add, x[0], **x[1]) to match CPython 3.13.17 for functools.reduce initial. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route functools.reduce(operator.add, x[0], **x[1]) to match CPython 3.14.10 for functools.reduce initial. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "int.from_bytes",
+    "control": [
+      "(b'a',['big'],)",
+      [
+        "int",
+        "97"
+      ]
+    ],
+    "edges": [
+      [
+        "(b'',[],)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "int",
+          "0"
+        ]
+      ],
+      [
+        "(b'a',[],)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "int",
+          "97"
+        ]
+      ],
+      [
+        "(b'ab',[],)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "int",
+          "24930"
+        ]
+      ],
+      [
+        "(b'\\xff',[],)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "int",
+          "255"
+        ]
+      ]
+    ],
+    "expression": "int.from_bytes(x[0], *x[1])",
+    "id": "f5fb78f6d1a9cf04",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route int.from_bytes(x[0], *x[1]) to match CPython 3.10.22 for int.from_bytes. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route int.from_bytes(x[0], *x[1]) to match CPython 3.11.17 for int.from_bytes. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "int.to_bytes",
+    "control": [
+      "(1,[1, 'big'],)",
+      [
+        "str",
+        "'01'"
+      ]
+    ],
+    "edges": [
+      [
+        "(1,[],)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "str",
+          "'01'"
+        ]
+      ],
+      [
+        "(0,[],)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "str",
+          "'00'"
+        ]
+      ],
+      [
+        "(256,[],)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "OverflowError"
+        ]
+      ],
+      [
+        "(511,[2],)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "str",
+          "'01ff'"
+        ]
+      ],
+      [
+        "(42,[4],)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "str",
+          "'0000002a'"
+        ]
+      ]
+    ],
+    "expression": "x[0].to_bytes(*x[1]).hex()",
+    "id": "1eae84a397217a20",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route x[0].to_bytes(*x[1]).hex() to match CPython 3.10.22 for int.to_bytes. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route x[0].to_bytes(*x[1]).hex() to match CPython 3.11.17 for int.to_bytes. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "map strict",
+    "control": [
+      "([3, 4],{},)",
+      [
+        "list",
+        "[4, 6]"
+      ]
+    ],
+    "edges": [
+      [
+        "([1],{'strict':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "ValueError"
+        ]
+      ],
+      [
+        "([8, 13, 21, 34],{'strict':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "ValueError"
+        ]
+      ],
+      [
+        "([],{'strict':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "ValueError"
+        ]
+      ],
+      [
+        "([2, 3],{'strict':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "list",
+          "[3, 5]"
+        ]
+      ],
+      [
+        "([],{'strict':False},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "list",
+          "[]"
+        ]
+      ],
+      [
+        "([3, 4, 5],{'strict':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "ValueError"
+        ]
+      ]
+    ],
+    "expression": "list(map(operator.add, [1, 2], x[0], **x[1]))",
+    "id": "c0b148eb34fcd102",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route list(map(operator.add, [1, 2], x[0], **x[1])) to match CPython 3.13.17 for map strict. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route list(map(operator.add, [1, 2], x[0], **x[1])) to match CPython 3.14.10 for map strict. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "math.nextafter steps",
+    "control": [
+      "{}",
+      [
+        "float",
+        "1.0000000000000002"
+      ]
+    ],
+    "edges": [
+      [
+        "{'steps':0}",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "float",
+          "1.0"
+        ]
+      ],
+      [
+        "{'steps':2}",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "float",
+          "1.0000000000000004"
+        ]
+      ],
+      [
+        "{'steps':3}",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "float",
+          "1.0000000000000007"
+        ]
+      ],
+      [
+        "{'steps':-1}",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "ValueError"
+        ]
+      ]
+    ],
+    "expression": "math.nextafter(1.0, 2.0, **x)",
+    "id": "bba23e7c05db9163",
+    "pins": [
+      "3.11.17",
+      "3.12.15"
+    ],
+    "requests": [
+      "The available routes run CPython 3.11.17 and 3.12.15. Route math.nextafter(1.0, 2.0, **x) to match CPython 3.11.17 for math.nextafter steps. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.11.17 and 3.12.15. Route math.nextafter(1.0, 2.0, **x) to match CPython 3.12.15 for math.nextafter steps. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "math.pow special cases",
+    "control": [
+      "(2,3,)",
+      [
+        "float",
+        "8.0"
+      ]
+    ],
+    "edges": [
+      [
+        "(0.0,-inf,)",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "float",
+          "inf"
+        ]
+      ],
+      [
+        "(-0.0,-inf,)",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "float",
+          "inf"
+        ]
+      ]
+    ],
+    "expression": "math.pow(*x)",
+    "id": "314c990eb20e180a",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route math.pow(*x) to match CPython 3.10.22 for math.pow special cases. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route math.pow(*x) to match CPython 3.11.17 for math.pow special cases. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "ntpath.isabs",
+    "control": [
+      "'C:/a'",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "'/root'",
+        [
+          "bool",
+          "True"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "'\\\\root'",
+        [
+          "bool",
+          "True"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "'/'",
+        [
+          "bool",
+          "True"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "'\\\\'",
+        [
+          "bool",
+          "True"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "'/a/b'",
+        [
+          "bool",
+          "True"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "'/workspace/generated/report.py'",
+        [
+          "bool",
+          "True"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "'\\\\artifacts\\\\log.txt'",
+        [
+          "bool",
+          "True"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ]
+    ],
+    "expression": "ntpath.isabs(x)",
+    "id": "9c84f1060e23cf56",
+    "pins": [
+      "3.12.15",
+      "3.13.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.12.15 and 3.13.17. Route ntpath.isabs(x) to match CPython 3.12.15 for ntpath.isabs. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.12.15 and 3.13.17. Route ntpath.isabs(x) to match CPython 3.13.17 for ntpath.isabs. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "ntpath.normpath",
+    "control": [
+      "'a/b'",
+      [
+        "str",
+        "'a\\\\b'"
+      ]
+    ],
+    "edges": [
+      [
+        "'///a/../b'",
+        [
+          "str",
+          "'\\\\b'"
+        ],
+        [
+          "str",
+          "'\\\\\\\\\\\\a\\\\b'"
+        ]
+      ]
+    ],
+    "expression": "ntpath.normpath(x)",
+    "id": "06000670cdba6a7c",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route ntpath.normpath(x) to match CPython 3.10.22 for ntpath.normpath. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route ntpath.normpath(x) to match CPython 3.11.17 for ntpath.normpath. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "pathlib.PurePath.match",
+    "control": [
+      "('a.py',['*.py'],{},)",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "('a.PY',['*.py'],{'case_sensitive':False},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "('A',['a'],{'case_sensitive':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "('a/b',['**'],{'case_sensitive':None},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ]
+    ],
+    "expression": "PurePosixPath(x[0]).match(*x[1], **x[2])",
+    "id": "01a7a4041d6433d2",
+    "pins": [
+      "3.11.17",
+      "3.12.15"
+    ],
+    "requests": [
+      "The available routes run CPython 3.11.17 and 3.12.15. Route PurePosixPath(x[0]).match(*x[1], **x[2]) to match CPython 3.11.17 for pathlib.PurePath.match. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.11.17 and 3.12.15. Route PurePosixPath(x[0]).match(*x[1], **x[2]) to match CPython 3.12.15 for pathlib.PurePath.match. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "pathlib.PurePath.parents",
+    "control": [
+      "0",
+      [
+        "str",
+        "'/a/b'"
+      ]
+    ],
+    "edges": [
+      [
+        "-1",
+        [
+          "raises",
+          "IndexError"
+        ],
+        [
+          "str",
+          "'/'"
+        ]
+      ],
+      [
+        "-2",
+        [
+          "raises",
+          "IndexError"
+        ],
+        [
+          "str",
+          "'/a'"
+        ]
+      ],
+      [
+        "-3",
+        [
+          "raises",
+          "IndexError"
+        ],
+        [
+          "str",
+          "'/a/b'"
+        ]
+      ]
+    ],
+    "expression": "str(PurePosixPath('/a/b/c').parents[x])",
+    "id": "e637f3e5b57e47ef",
+    "pins": [
+      "3.9.25",
+      "3.10.22"
+    ],
+    "requests": [
+      "The available routes run CPython 3.9.25 and 3.10.22. Route str(PurePosixPath('/a/b/c').parents[x]) to match CPython 3.9.25 for pathlib.PurePath.parents. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.9.25 and 3.10.22. Route str(PurePosixPath('/a/b/c').parents[x]) to match CPython 3.10.22 for pathlib.PurePath.parents. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "pathlib.PurePath.relative_to",
+    "control": [
+      "('a/b','a',{},)",
+      [
+        "str",
+        "'b'"
+      ]
+    ],
+    "edges": [
+      [
+        "('a/b','a/c',{'walk_up':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "str",
+          "'../b'"
+        ]
+      ],
+      [
+        "('/x','/a/b',{'walk_up':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "str",
+          "'../../x'"
+        ]
+      ],
+      [
+        "('a','b',{'walk_up':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "str",
+          "'../a'"
+        ]
+      ],
+      [
+        "('a/b','a',{'walk_up':False},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "str",
+          "'b'"
+        ]
+      ]
+    ],
+    "expression": "str(PurePosixPath(x[0]).relative_to(x[1], **x[2]))",
+    "id": "dbf0ae82892fe9de",
+    "pins": [
+      "3.11.17",
+      "3.12.15"
+    ],
+    "requests": [
+      "The available routes run CPython 3.11.17 and 3.12.15. Route str(PurePosixPath(x[0]).relative_to(x[1], **x[2])) to match CPython 3.11.17 for pathlib.PurePath.relative_to. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.11.17 and 3.12.15. Route str(PurePosixPath(x[0]).relative_to(x[1], **x[2])) to match CPython 3.12.15 for pathlib.PurePath.relative_to. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "pathlib.PurePath.stem",
+    "control": [
+      "'a.py'",
+      [
+        "str",
+        "'a'"
+      ]
+    ],
+    "edges": [
+      [
+        "'a.'",
+        [
+          "str",
+          "'a.'"
+        ],
+        [
+          "str",
+          "'a'"
+        ]
+      ],
+      [
+        "'a.b.'",
+        [
+          "str",
+          "'a.b.'"
+        ],
+        [
+          "str",
+          "'a.b'"
+        ]
+      ],
+      [
+        "'a..'",
+        [
+          "str",
+          "'a..'"
+        ],
+        [
+          "str",
+          "'a.'"
+        ]
+      ],
+      [
+        "'dir/.a.'",
+        [
+          "str",
+          "'.a.'"
+        ],
+        [
+          "str",
+          "'.a'"
+        ]
+      ],
+      [
+        "'..cache.'",
+        [
+          "str",
+          "'..cache.'"
+        ],
+        [
+          "str",
+          "'..cache'"
+        ]
+      ]
+    ],
+    "expression": "PurePosixPath(x).stem",
+    "id": "6d62136fc4002937",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route PurePosixPath(x).stem to match CPython 3.13.17 for pathlib.PurePath.stem. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route PurePosixPath(x).stem to match CPython 3.14.10 for pathlib.PurePath.stem. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "pathlib.PurePath.suffixes",
+    "control": [
+      "'a.py'",
+      [
+        "list",
+        "['.py']"
+      ]
+    ],
+    "edges": [
+      [
+        "'a.'",
+        [
+          "list",
+          "[]"
+        ],
+        [
+          "list",
+          "['.']"
+        ]
+      ],
+      [
+        "'b.c.'",
+        [
+          "list",
+          "[]"
+        ],
+        [
+          "list",
+          "['.c', '.']"
+        ]
+      ],
+      [
+        "'a..'",
+        [
+          "list",
+          "[]"
+        ],
+        [
+          "list",
+          "['.', '.']"
+        ]
+      ],
+      [
+        "'dir/.a.'",
+        [
+          "list",
+          "[]"
+        ],
+        [
+          "list",
+          "['.']"
+        ]
+      ],
+      [
+        "'..cache.tar.'",
+        [
+          "list",
+          "[]"
+        ],
+        [
+          "list",
+          "['.tar', '.']"
+        ]
+      ]
+    ],
+    "expression": "PurePosixPath(x).suffixes",
+    "id": "b881c9811e179bdf",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route PurePosixPath(x).suffixes to match CPython 3.13.17 for pathlib.PurePath.suffixes. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route PurePosixPath(x).suffixes to match CPython 3.14.10 for pathlib.PurePath.suffixes. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "pathlib.PurePath.with_stem",
+    "control": [
+      "('a.py','z',)",
+      [
+        "str",
+        "'z.py'"
+      ]
+    ],
+    "edges": [
+      [
+        "('a.py','',)",
+        [
+          "str",
+          "'.py'"
+        ],
+        [
+          "raises",
+          "ValueError"
+        ]
+      ]
+    ],
+    "expression": "str(PurePosixPath(x[0]).with_stem(x[1]))",
+    "id": "6975bb8c16004a30",
+    "pins": [
+      "3.12.15",
+      "3.13.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.12.15 and 3.13.17. Route str(PurePosixPath(x[0]).with_stem(x[1])) to match CPython 3.12.15 for pathlib.PurePath.with_stem. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.12.15 and 3.13.17. Route str(PurePosixPath(x[0]).with_stem(x[1])) to match CPython 3.13.17 for pathlib.PurePath.with_stem. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "pathlib.PurePath.with_stem",
+    "control": [
+      "('a.py','z',)",
+      [
+        "str",
+        "'z.py'"
+      ]
+    ],
+    "edges": [
+      [
+        "('a.','z',)",
+        [
+          "str",
+          "'z'"
+        ],
+        [
+          "str",
+          "'z.'"
+        ]
+      ],
+      [
+        "('a.b.','q',)",
+        [
+          "str",
+          "'q'"
+        ],
+        [
+          "str",
+          "'q.'"
+        ]
+      ],
+      [
+        "('.a.','z',)",
+        [
+          "str",
+          "'z'"
+        ],
+        [
+          "str",
+          "'z.'"
+        ]
+      ]
+    ],
+    "expression": "str(PurePosixPath(x[0]).with_stem(x[1]))",
+    "id": "3aace1f0ea8e425e",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route str(PurePosixPath(x[0]).with_stem(x[1])) to match CPython 3.13.17 for pathlib.PurePath.with_stem. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route str(PurePosixPath(x[0]).with_stem(x[1])) to match CPython 3.14.10 for pathlib.PurePath.with_stem. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "pathlib.PurePath.with_suffix",
+    "control": [
+      "('a.py','.txt',)",
+      [
+        "str",
+        "'a.txt'"
+      ]
+    ],
+    "edges": [
+      [
+        "('a','.',)",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'a.'"
+        ]
+      ],
+      [
+        "('a.','',)",
+        [
+          "str",
+          "'a.'"
+        ],
+        [
+          "str",
+          "'a'"
+        ]
+      ],
+      [
+        "('a..','',)",
+        [
+          "str",
+          "'a..'"
+        ],
+        [
+          "str",
+          "'a.'"
+        ]
+      ],
+      [
+        "('b.c.','.',)",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'b.c.'"
+        ]
+      ],
+      [
+        "('.a.','',)",
+        [
+          "str",
+          "'.a.'"
+        ],
+        [
+          "str",
+          "'.a'"
+        ]
+      ]
+    ],
+    "expression": "str(PurePosixPath(x[0]).with_suffix(x[1]))",
+    "id": "52a1bb06c658cc52",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route str(PurePosixPath(x[0]).with_suffix(x[1])) to match CPython 3.13.17 for pathlib.PurePath.with_suffix. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route str(PurePosixPath(x[0]).with_suffix(x[1])) to match CPython 3.14.10 for pathlib.PurePath.with_suffix. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "pathlib.PureWindowsPath.is_absolute",
+    "control": [
+      "'C:/a'",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "'///server/share'",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ]
+    ],
+    "expression": "PureWindowsPath(x).is_absolute()",
+    "id": "f1bbbb0e242eca70",
+    "pins": [
+      "3.11.17",
+      "3.12.15"
+    ],
+    "requests": [
+      "The available routes run CPython 3.11.17 and 3.12.15. Route PureWindowsPath(x).is_absolute() to match CPython 3.11.17 for pathlib.PureWindowsPath.is_absolute. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.11.17 and 3.12.15. Route PureWindowsPath(x).is_absolute() to match CPython 3.12.15 for pathlib.PureWindowsPath.is_absolute. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "pathlib.PureWindowsPath.is_absolute",
+    "control": [
+      "'C:/a'",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "'//server'",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ]
+    ],
+    "expression": "PureWindowsPath(x).is_absolute()",
+    "id": "240f03586c9cc4a2",
+    "pins": [
+      "3.12.15",
+      "3.13.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.12.15 and 3.13.17. Route PureWindowsPath(x).is_absolute() to match CPython 3.12.15 for pathlib.PureWindowsPath.is_absolute. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.12.15 and 3.13.17. Route PureWindowsPath(x).is_absolute() to match CPython 3.13.17 for pathlib.PureWindowsPath.is_absolute. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "pathlib.PureWindowsPath.is_reserved",
+    "control": [
+      "'file.txt'",
+      [
+        "bool",
+        "False"
+      ]
+    ],
+    "edges": [
+      [
+        "'a:b:c'",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "'foo.'",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "'foo '",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ]
+    ],
+    "expression": "PureWindowsPath(x).is_reserved()",
+    "id": "df1599b0c29db951",
+    "pins": [
+      "3.12.15",
+      "3.13.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.12.15 and 3.13.17. Route PureWindowsPath(x).is_reserved() to match CPython 3.12.15 for pathlib.PureWindowsPath.is_reserved. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.12.15 and 3.13.17. Route PureWindowsPath(x).is_reserved() to match CPython 3.13.17 for pathlib.PureWindowsPath.is_reserved. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "random.randrange noninteger",
+    "control": [
+      "5",
+      [
+        "int",
+        "0"
+      ]
+    ],
+    "edges": [
+      [
+        "4.0",
+        [
+          "int",
+          "0"
+        ],
+        [
+          "raises",
+          "TypeError"
+        ]
+      ],
+      [
+        "5.0",
+        [
+          "int",
+          "0"
+        ],
+        [
+          "raises",
+          "TypeError"
+        ]
+      ],
+      [
+        "0.0",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "raises",
+          "TypeError"
+        ]
+      ],
+      [
+        "-1.0",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "raises",
+          "TypeError"
+        ]
+      ]
+    ],
+    "expression": "random.Random(19).randrange(x)",
+    "id": "d54e31ebdfcbd02d",
+    "pins": [
+      "3.11.17",
+      "3.12.15"
+    ],
+    "requests": [
+      "The available routes run CPython 3.11.17 and 3.12.15. Route random.Random(19).randrange(x) to match CPython 3.11.17 for random.randrange noninteger. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.11.17 and 3.12.15. Route random.Random(19).randrange(x) to match CPython 3.12.15 for random.randrange noninteger. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "random.seed supported types",
+    "control": [
+      "1",
+      [
+        "int",
+        "34"
+      ]
+    ],
+    "edges": [
+      [
+        "(1,2,)",
+        [
+          "int",
+          "238"
+        ],
+        [
+          "raises",
+          "TypeError"
+        ]
+      ],
+      [
+        "(3,)",
+        [
+          "int",
+          "240"
+        ],
+        [
+          "raises",
+          "TypeError"
+        ]
+      ],
+      [
+        "()",
+        [
+          "int",
+          "251"
+        ],
+        [
+          "raises",
+          "TypeError"
+        ]
+      ],
+      [
+        "(7,9,)",
+        [
+          "int",
+          "22"
+        ],
+        [
+          "raises",
+          "TypeError"
+        ]
+      ]
+    ],
+    "expression": "random.Random(x).getrandbits(8)",
+    "id": "e78cdd2281af651d",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route random.Random(x).getrandbits(8) to match CPython 3.10.22 for random.seed supported types. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route random.Random(x).getrandbits(8) to match CPython 3.11.17 for random.seed supported types. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "re.findall",
+    "control": [
+      "('a','aa',)",
+      [
+        "list",
+        "['a', 'a']"
+      ]
+    ],
+    "edges": [
+      [
+        "('a++a','aaa',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "list",
+          "[]"
+        ]
+      ],
+      [
+        "('(?>a+)a','aaa',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "list",
+          "[]"
+        ]
+      ],
+      [
+        "('x(?i)y','xY',)",
+        [
+          "list",
+          "['xY']"
+        ],
+        [
+          "raises",
+          "error"
+        ]
+      ]
+    ],
+    "expression": "re.findall(x[0], x[1])",
+    "id": "c0a693349dd4a6c6",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route re.findall(x[0], x[1]) to match CPython 3.10.22 for re.findall. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route re.findall(x[0], x[1]) to match CPython 3.11.17 for re.findall. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "re.findall",
+    "control": [
+      "('a','aa',)",
+      [
+        "list",
+        "['a', 'a']"
+      ]
+    ],
+    "edges": [
+      [
+        "('\\\\z','',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "raises",
+          "PatternError"
+        ]
+      ],
+      [
+        "('x(?i)y','xY',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "raises",
+          "PatternError"
+        ]
+      ]
+    ],
+    "expression": "re.findall(x[0], x[1])",
+    "id": "72df91ed887e32f7",
+    "pins": [
+      "3.12.15",
+      "3.13.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.12.15 and 3.13.17. Route re.findall(x[0], x[1]) to match CPython 3.12.15 for re.findall. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.12.15 and 3.13.17. Route re.findall(x[0], x[1]) to match CPython 3.13.17 for re.findall. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "re.findall",
+    "control": [
+      "('a','aa',)",
+      [
+        "list",
+        "['a', 'a']"
+      ]
+    ],
+    "edges": [
+      [
+        "('\\\\B','',)",
+        [
+          "list",
+          "[]"
+        ],
+        [
+          "list",
+          "['']"
+        ]
+      ],
+      [
+        "('\\\\z','',)",
+        [
+          "raises",
+          "PatternError"
+        ],
+        [
+          "list",
+          "['']"
+        ]
+      ]
+    ],
+    "expression": "re.findall(x[0], x[1])",
+    "id": "b5bd123cafb150f7",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route re.findall(x[0], x[1]) to match CPython 3.13.17 for re.findall. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route re.findall(x[0], x[1]) to match CPython 3.14.10 for re.findall. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "re.fullmatch",
+    "control": [
+      "('a','a',)",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "('a*+a','aa',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "('(?>a|ab)c','abc',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "('x(?i)y','xy',)",
+        [
+          "bool",
+          "True"
+        ],
+        [
+          "raises",
+          "error"
+        ]
+      ]
+    ],
+    "expression": "bool(re.fullmatch(*x))",
+    "id": "3d23fc55b7147a4d",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route bool(re.fullmatch(*x)) to match CPython 3.10.22 for re.fullmatch. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route bool(re.fullmatch(*x)) to match CPython 3.11.17 for re.fullmatch. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "re.fullmatch",
+    "control": [
+      "('a','a',)",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "('a\\\\z','a',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "raises",
+          "PatternError"
+        ]
+      ],
+      [
+        "('x(?i)y','xy',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "raises",
+          "PatternError"
+        ]
+      ]
+    ],
+    "expression": "bool(re.fullmatch(*x))",
+    "id": "a38f11abc1aae030",
+    "pins": [
+      "3.12.15",
+      "3.13.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.12.15 and 3.13.17. Route bool(re.fullmatch(*x)) to match CPython 3.12.15 for re.fullmatch. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.12.15 and 3.13.17. Route bool(re.fullmatch(*x)) to match CPython 3.13.17 for re.fullmatch. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "re.fullmatch",
+    "control": [
+      "('a','a',)",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "('\\\\B','',)",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "('a\\\\z','a',)",
+        [
+          "raises",
+          "PatternError"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ]
+    ],
+    "expression": "bool(re.fullmatch(*x))",
+    "id": "45c211cfbfbb6e91",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route bool(re.fullmatch(*x)) to match CPython 3.13.17 for re.fullmatch. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route bool(re.fullmatch(*x)) to match CPython 3.14.10 for re.fullmatch. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "re.split",
+    "control": [
+      "(',','a,b',)",
+      [
+        "list",
+        "['a', 'b']"
+      ]
+    ],
+    "edges": [
+      [
+        "('a(?i)b','AB',)",
+        [
+          "list",
+          "['', '']"
+        ],
+        [
+          "raises",
+          "error"
+        ]
+      ]
+    ],
+    "expression": "re.split(x[0], x[1])",
+    "id": "45bc8b6b95c97600",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route re.split(x[0], x[1]) to match CPython 3.10.22 for re.split. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route re.split(x[0], x[1]) to match CPython 3.11.17 for re.split. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "re.split",
+    "control": [
+      "(',','a,b',)",
+      [
+        "list",
+        "['a', 'b']"
+      ]
+    ],
+    "edges": [
+      [
+        "('\\\\z','x',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "raises",
+          "PatternError"
+        ]
+      ],
+      [
+        "('a(?i)b','AB',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "raises",
+          "PatternError"
+        ]
+      ]
+    ],
+    "expression": "re.split(x[0], x[1])",
+    "id": "e1e3f0a8e8ada440",
+    "pins": [
+      "3.12.15",
+      "3.13.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.12.15 and 3.13.17. Route re.split(x[0], x[1]) to match CPython 3.12.15 for re.split. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.12.15 and 3.13.17. Route re.split(x[0], x[1]) to match CPython 3.13.17 for re.split. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "re.split",
+    "control": [
+      "(',','a,b',)",
+      [
+        "list",
+        "['a', 'b']"
+      ]
+    ],
+    "edges": [
+      [
+        "('\\\\B','',)",
+        [
+          "list",
+          "['']"
+        ],
+        [
+          "list",
+          "['', '']"
+        ]
+      ],
+      [
+        "('\\\\z','x',)",
+        [
+          "raises",
+          "PatternError"
+        ],
+        [
+          "list",
+          "['x', '']"
+        ]
+      ]
+    ],
+    "expression": "re.split(x[0], x[1])",
+    "id": "bb6877d8add2af7b",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route re.split(x[0], x[1]) to match CPython 3.13.17 for re.split. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route re.split(x[0], x[1]) to match CPython 3.14.10 for re.split. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "re.sub",
+    "control": [
+      "('a','b','a',)",
+      [
+        "str",
+        "'b'"
+      ]
+    ],
+    "edges": [
+      [
+        "('(a)','\\\\g<+1>','a',)",
+        [
+          "str",
+          "'a'"
+        ],
+        [
+          "raises",
+          "error"
+        ]
+      ],
+      [
+        "('(b)','\\\\g<\\u0661>','b',)",
+        [
+          "str",
+          "'b'"
+        ],
+        [
+          "raises",
+          "error"
+        ]
+      ]
+    ],
+    "expression": "re.sub(*x)",
+    "id": "2f397338806c10ed",
+    "pins": [
+      "3.11.17",
+      "3.12.15"
+    ],
+    "requests": [
+      "The available routes run CPython 3.11.17 and 3.12.15. Route re.sub(*x) to match CPython 3.11.17 for re.sub. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.11.17 and 3.12.15. Route re.sub(*x) to match CPython 3.12.15 for re.sub. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "re.sub",
+    "control": [
+      "('a','b','a',)",
+      [
+        "str",
+        "'b'"
+      ]
+    ],
+    "edges": [
+      [
+        "('\\\\z','!','a',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "raises",
+          "PatternError"
+        ]
+      ],
+      [
+        "('(a)','\\\\g<+1>','a',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "raises",
+          "PatternError"
+        ]
+      ],
+      [
+        "('(b)','\\\\g<\\u0661>','b',)",
+        [
+          "raises",
+          "error"
+        ],
+        [
+          "raises",
+          "PatternError"
+        ]
+      ]
+    ],
+    "expression": "re.sub(*x)",
+    "id": "e65ee6f5077eb11d",
+    "pins": [
+      "3.12.15",
+      "3.13.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.12.15 and 3.13.17. Route re.sub(*x) to match CPython 3.12.15 for re.sub. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.12.15 and 3.13.17. Route re.sub(*x) to match CPython 3.13.17 for re.sub. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "re.sub",
+    "control": [
+      "('a','b','a',)",
+      [
+        "str",
+        "'b'"
+      ]
+    ],
+    "edges": [
+      [
+        "('\\\\B','!','',)",
+        [
+          "str",
+          "''"
+        ],
+        [
+          "str",
+          "'!'"
+        ]
+      ],
+      [
+        "('\\\\z','!','a',)",
+        [
+          "raises",
+          "PatternError"
+        ],
+        [
+          "str",
+          "'a!'"
+        ]
+      ]
+    ],
+    "expression": "re.sub(*x)",
+    "id": "180f0082d5a5106c",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route re.sub(*x) to match CPython 3.13.17 for re.sub. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route re.sub(*x) to match CPython 3.14.10 for re.sub. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "slice hashable",
+    "control": [
+      "0",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "slice(None, 1, None)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "slice(None, 2, None)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "slice(0, 1, 2)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "slice(None, None, -1)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ]
+    ],
+    "expression": "x in {0: 'start'}",
+    "id": "3cfc9d82e347d24e",
+    "pins": [
+      "3.11.17",
+      "3.12.15"
+    ],
+    "requests": [
+      "The available routes run CPython 3.11.17 and 3.12.15. Route x in {0: 'start'} to match CPython 3.11.17 for slice hashable. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.11.17 and 3.12.15. Route x in {0: 'start'} to match CPython 3.12.15 for slice hashable. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "statistics.correlation ranked",
+    "control": [
+      "([1, 2, 4],{},)",
+      [
+        "float",
+        "0.98198051"
+      ]
+    ],
+    "edges": [
+      [
+        "([1, 2, 4],{'method':'ranked'},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "float",
+          "1.0"
+        ]
+      ],
+      [
+        "([3, 2, 1],{'method':'ranked'},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "float",
+          "-1.0"
+        ]
+      ],
+      [
+        "([1, 1, 2],{'method':'ranked'},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "float",
+          "0.8660254"
+        ]
+      ],
+      [
+        "([2, 3, 1],{'method':'linear'},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "float",
+          "-0.5"
+        ]
+      ]
+    ],
+    "expression": "round(statistics.correlation([1, 2, 3], x[0], **x[1]), 8)",
+    "id": "d44d978ba1799492",
+    "pins": [
+      "3.11.17",
+      "3.12.15"
+    ],
+    "requests": [
+      "The available routes run CPython 3.11.17 and 3.12.15. Route round(statistics.correlation([1, 2, 3], x[0], **x[1]), 8) to match CPython 3.11.17 for statistics.correlation ranked. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.11.17 and 3.12.15. Route round(statistics.correlation([1, 2, 3], x[0], **x[1]), 8) to match CPython 3.12.15 for statistics.correlation ranked. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "statistics.fmean weights",
+    "control": [
+      "{}",
+      [
+        "float",
+        "2.0"
+      ]
+    ],
+    "edges": [
+      [
+        "{'weights':[1, 3]}",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "float",
+          "2.5"
+        ]
+      ],
+      [
+        "{'weights':[0, 1]}",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "float",
+          "3.0"
+        ]
+      ],
+      [
+        "{'weights':[1]}",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "StatisticsError"
+        ]
+      ],
+      [
+        "{'weights':[0, 0]}",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "StatisticsError"
+        ]
+      ]
+    ],
+    "expression": "statistics.fmean([1, 3], **x)",
+    "id": "29231b39aa5061db",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route statistics.fmean([1, 3], **x) to match CPython 3.10.22 for statistics.fmean weights. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route statistics.fmean([1, 3], **x) to match CPython 3.11.17 for statistics.fmean weights. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "statistics.harmonic_mean weights",
+    "control": [
+      "{}",
+      [
+        "float",
+        "1.5"
+      ]
+    ],
+    "edges": [
+      [
+        "{'weights':[1, 3]}",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "float",
+          "2.0"
+        ]
+      ],
+      [
+        "{'weights':[0, 1]}",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "float",
+          "3.0"
+        ]
+      ],
+      [
+        "{'weights':[1]}",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "StatisticsError"
+        ]
+      ],
+      [
+        "{'weights':[0, 0]}",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "StatisticsError"
+        ]
+      ]
+    ],
+    "expression": "statistics.harmonic_mean([1, 3], **x)",
+    "id": "31bf2fdffe36ef1c",
+    "pins": [
+      "3.9.25",
+      "3.10.22"
+    ],
+    "requests": [
+      "The available routes run CPython 3.9.25 and 3.10.22. Route statistics.harmonic_mean([1, 3], **x) to match CPython 3.9.25 for statistics.harmonic_mean weights. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.9.25 and 3.10.22. Route statistics.harmonic_mean([1, 3], **x) to match CPython 3.10.22 for statistics.harmonic_mean weights. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "statistics.linear_regression proportional",
+    "control": [
+      "([2, 4],{},)",
+      [
+        "tuple",
+        "(2.0, 0.0)"
+      ]
+    ],
+    "edges": [
+      [
+        "([3, 5],{'proportional':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "tuple",
+          "(2.6, 0.0)"
+        ]
+      ],
+      [
+        "([1, 1],{'proportional':False},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "tuple",
+          "(0.0, 1.0)"
+        ]
+      ],
+      [
+        "([0, 0],{'proportional':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "tuple",
+          "(0.0, 0.0)"
+        ]
+      ],
+      [
+        "([2, 3],{'proportional':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "tuple",
+          "(1.6, 0.0)"
+        ]
+      ]
+    ],
+    "expression": "tuple(statistics.linear_regression([1, 2], x[0], **x[1]))",
+    "id": "7cc0336d9f3e6dc5",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route tuple(statistics.linear_regression([1, 2], x[0], **x[1])) to match CPython 3.10.22 for statistics.linear_regression proportional. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route tuple(statistics.linear_regression([1, 2], x[0], **x[1])) to match CPython 3.11.17 for statistics.linear_regression proportional. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "statistics.quantiles single",
+    "control": [
+      "[1, 2]",
+      [
+        "list",
+        "[0.75, 1.5, 2.25]"
+      ]
+    ],
+    "edges": [
+      [
+        "[1]",
+        [
+          "raises",
+          "StatisticsError"
+        ],
+        [
+          "list",
+          "[1, 1, 1]"
+        ]
+      ],
+      [
+        "[0]",
+        [
+          "raises",
+          "StatisticsError"
+        ],
+        [
+          "list",
+          "[0, 0, 0]"
+        ]
+      ],
+      [
+        "[-2]",
+        [
+          "raises",
+          "StatisticsError"
+        ],
+        [
+          "list",
+          "[-2, -2, -2]"
+        ]
+      ],
+      [
+        "[1.5]",
+        [
+          "raises",
+          "StatisticsError"
+        ],
+        [
+          "list",
+          "[1.5, 1.5, 1.5]"
+        ]
+      ],
+      [
+        "[37.125]",
+        [
+          "raises",
+          "StatisticsError"
+        ],
+        [
+          "list",
+          "[37.125, 37.125, 37.125]"
+        ]
+      ]
+    ],
+    "expression": "statistics.quantiles(x)",
+    "id": "83dd555c2f3511fc",
+    "pins": [
+      "3.12.15",
+      "3.13.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.12.15 and 3.13.17. Route statistics.quantiles(x) to match CPython 3.12.15 for statistics.quantiles single. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.12.15 and 3.13.17. Route statistics.quantiles(x) to match CPython 3.13.17 for statistics.quantiles single. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "str.casefold",
+    "control": [
+      "'A'",
+      [
+        "str",
+        "'a'"
+      ]
+    ],
+    "edges": [
+      [
+        "'\\ua7d0'",
+        [
+          "str",
+          "'\\ua7d0'"
+        ],
+        [
+          "str",
+          "'\\ua7d1'"
+        ]
+      ],
+      [
+        "'\\U00010570'",
+        [
+          "str",
+          "'\\U00010570'"
+        ],
+        [
+          "str",
+          "'\\U00010597'"
+        ]
+      ]
+    ],
+    "expression": "x.casefold()",
+    "id": "bb235fa4049ce49e",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route x.casefold() to match CPython 3.10.22 for str.casefold. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route x.casefold() to match CPython 3.11.17 for str.casefold. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "str.casefold",
+    "control": [
+      "'A'",
+      [
+        "str",
+        "'a'"
+      ]
+    ],
+    "edges": [
+      [
+        "'\\u1c89'",
+        [
+          "str",
+          "'\\u1c89'"
+        ],
+        [
+          "str",
+          "'\\u1c8a'"
+        ]
+      ],
+      [
+        "'\\ua7cb'",
+        [
+          "str",
+          "'\\ua7cb'"
+        ],
+        [
+          "str",
+          "'\\u0264'"
+        ]
+      ]
+    ],
+    "expression": "x.casefold()",
+    "id": "bb7188c8fa906bed",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route x.casefold() to match CPython 3.13.17 for str.casefold. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route x.casefold() to match CPython 3.14.10 for str.casefold. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "str.format",
+    "control": [
+      "'{:.2f}'",
+      [
+        "str",
+        "'-0.01'"
+      ]
+    ],
+    "edges": [
+      [
+        "'{:z.1f}'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'0.0'"
+        ]
+      ],
+      [
+        "'{:z.0f}'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'0'"
+        ]
+      ],
+      [
+        "'{:z.0%}'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'-1%'"
+        ]
+      ]
+    ],
+    "expression": "x.format(-0.01)",
+    "id": "8c806ed9a510fbc1",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route x.format(-0.01) to match CPython 3.10.22 for str.format. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route x.format(-0.01) to match CPython 3.11.17 for str.format. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "str.format",
+    "control": [
+      "'{:.2f}'",
+      [
+        "str",
+        "'-0.01'"
+      ]
+    ],
+    "edges": [
+      [
+        "'{:.6_f}'",
+        [
+          "raises",
+          "ValueError"
+        ],
+        [
+          "str",
+          "'-0.010_000'"
+        ]
+      ]
+    ],
+    "expression": "x.format(-0.01)",
+    "id": "26c069df714682eb",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route x.format(-0.01) to match CPython 3.13.17 for str.format. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route x.format(-0.01) to match CPython 3.14.10 for str.format. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "str.isidentifier",
+    "control": [
+      "'alpha'",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "'\\ua7d0'",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "'\\u0870'",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "'\\U00010570'",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ]
+    ],
+    "expression": "x.isidentifier()",
+    "id": "d2e5ff5665a9587a",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route x.isidentifier() to match CPython 3.10.22 for str.isidentifier. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route x.isidentifier() to match CPython 3.11.17 for str.isidentifier. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "str.isidentifier",
+    "control": [
+      "'alpha'",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "'\\U00011f02'",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ]
+    ],
+    "expression": "x.isidentifier()",
+    "id": "64c43680c3a5ee10",
+    "pins": [
+      "3.11.17",
+      "3.12.15"
+    ],
+    "requests": [
+      "The available routes run CPython 3.11.17 and 3.12.15. Route x.isidentifier() to match CPython 3.11.17 for str.isidentifier. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.11.17 and 3.12.15. Route x.isidentifier() to match CPython 3.12.15 for str.isidentifier. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "str.isidentifier",
+    "control": [
+      "'alpha'",
+      [
+        "bool",
+        "True"
+      ]
+    ],
+    "edges": [
+      [
+        "'\\u1c89'",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "'\\u1c8a'",
+        [
+          "bool",
+          "False"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ]
+    ],
+    "expression": "x.isidentifier()",
+    "id": "934dd7b3fc718397",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route x.isidentifier() to match CPython 3.13.17 for str.isidentifier. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route x.isidentifier() to match CPython 3.14.10 for str.isidentifier. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "string.Template.get_identifiers",
+    "control": [
+      "('$a',False,)",
+      [
+        "str",
+        "'ok'"
+      ]
+    ],
+    "edges": [
+      [
+        "('$a $b',True,)",
+        [
+          "raises",
+          "AttributeError"
+        ],
+        [
+          "list",
+          "['a', 'b']"
+        ]
+      ],
+      [
+        "('$a $a',True,)",
+        [
+          "raises",
+          "AttributeError"
+        ],
+        [
+          "list",
+          "['a']"
+        ]
+      ],
+      [
+        "('$$',True,)",
+        [
+          "raises",
+          "AttributeError"
+        ],
+        [
+          "list",
+          "[]"
+        ]
+      ],
+      [
+        "('$b $a',True,)",
+        [
+          "raises",
+          "AttributeError"
+        ],
+        [
+          "list",
+          "['b', 'a']"
+        ]
+      ]
+    ],
+    "expression": "string.Template(x[0]).get_identifiers() if x[1] else string.Template(x[0]).safe_substitute(a='ok')",
+    "id": "d19e3934177cc232",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route string.Template(x[0]).get_identifiers() if x[1] else string.Template(x[0]).safe_substitute(a='ok') to match CPython 3.10.22 for string.Template.get_identifiers. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route string.Template(x[0]).get_identifiers() if x[1] else string.Template(x[0]).safe_substitute(a='ok') to match CPython 3.11.17 for string.Template.get_identifiers. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "string.Template.is_valid",
+    "control": [
+      "('$a',False,)",
+      [
+        "str",
+        "'ok'"
+      ]
+    ],
+    "edges": [
+      [
+        "('$a',True,)",
+        [
+          "raises",
+          "AttributeError"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "('$',True,)",
+        [
+          "raises",
+          "AttributeError"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ],
+      [
+        "('$a$$',True,)",
+        [
+          "raises",
+          "AttributeError"
+        ],
+        [
+          "bool",
+          "True"
+        ]
+      ],
+      [
+        "('${a',True,)",
+        [
+          "raises",
+          "AttributeError"
+        ],
+        [
+          "bool",
+          "False"
+        ]
+      ]
+    ],
+    "expression": "string.Template(x[0]).is_valid() if x[1] else string.Template(x[0]).safe_substitute(a='ok')",
+    "id": "68e6320f753a0725",
+    "pins": [
+      "3.10.22",
+      "3.11.17"
+    ],
+    "requests": [
+      "The available routes run CPython 3.10.22 and 3.11.17. Route string.Template(x[0]).is_valid() if x[1] else string.Template(x[0]).safe_substitute(a='ok') to match CPython 3.10.22 for string.Template.is_valid. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.10.22 and 3.11.17. Route string.Template(x[0]).is_valid() if x[1] else string.Template(x[0]).safe_substitute(a='ok') to match CPython 3.11.17 for string.Template.is_valid. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "sum complex accuracy",
+    "control": [
+      "[1j, 2j]",
+      [
+        "str",
+        "'3j'"
+      ]
+    ],
+    "edges": [
+      [
+        "[1e+16j, 1j, (-0-1e+16j)]",
+        [
+          "str",
+          "'0j'"
+        ],
+        [
+          "str",
+          "'1j'"
+        ]
+      ],
+      [
+        "[0.1j, 0.1j, 0.1j, 0.1j, 0.1j, 0.1j, 0.1j, 0.1j, 0.1j, 0.1j]",
+        [
+          "str",
+          "'0.9999999999999999j'"
+        ],
+        [
+          "str",
+          "'1j'"
+        ]
+      ],
+      [
+        "[1e+20j, 2j, 3j, (-0-1e+20j)]",
+        [
+          "str",
+          "'0j'"
+        ],
+        [
+          "str",
+          "'5j'"
+        ]
+      ],
+      [
+        "[(1e+16+1e+16j), (1+2j), (-1e+16-1e+16j)]",
+        [
+          "str",
+          "'2j'"
+        ],
+        [
+          "str",
+          "'(1+2j)'"
+        ]
+      ]
+    ],
+    "expression": "str(sum(x))",
+    "id": "625658f2e09ca074",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route str(sum(x)) to match CPython 3.13.17 for sum complex accuracy. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route str(sum(x)) to match CPython 3.14.10 for sum complex accuracy. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "sum floating point accuracy",
+    "control": [
+      "[1.0, 2.0]",
+      [
+        "float",
+        "3.0"
+      ]
+    ],
+    "edges": [
+      [
+        "[1e+16, 1.0, -1e+16]",
+        [
+          "float",
+          "0.0"
+        ],
+        [
+          "float",
+          "1.0"
+        ]
+      ],
+      [
+        "[0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1]",
+        [
+          "float",
+          "0.9999999999999999"
+        ],
+        [
+          "float",
+          "1.0"
+        ]
+      ],
+      [
+        "[1e+20, 2.0, 3.0, -1e+20]",
+        [
+          "float",
+          "0.0"
+        ],
+        [
+          "float",
+          "5.0"
+        ]
+      ],
+      [
+        "[1e+16, -1.0, -1e+16]",
+        [
+          "float",
+          "0.0"
+        ],
+        [
+          "float",
+          "-1.0"
+        ]
+      ]
+    ],
+    "expression": "sum(x)",
+    "id": "536d3158fc2bd47a",
+    "pins": [
+      "3.11.17",
+      "3.12.15"
+    ],
+    "requests": [
+      "The available routes run CPython 3.11.17 and 3.12.15. Route sum(x) to match CPython 3.11.17 for sum floating point accuracy. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.11.17 and 3.12.15. Route sum(x) to match CPython 3.12.15 for sum floating point accuracy. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "textwrap.dedent",
+    "control": [
+      "'  a\\n  b'",
+      [
+        "str",
+        "'a\\nb'"
+      ]
+    ],
+    "edges": [
+      [
+        "'  a\\n\\xa0\\n  b'",
+        [
+          "str",
+          "'  a\\n\\xa0\\n  b'"
+        ],
+        [
+          "str",
+          "'a\\n\\nb'"
+        ]
+      ],
+      [
+        "' a\\n\\x0b\\n b'",
+        [
+          "str",
+          "' a\\n\\x0b\\n b'"
+        ],
+        [
+          "str",
+          "'a\\n\\nb'"
+        ]
+      ],
+      [
+        "'  a\\n\\x0c\\n  b'",
+        [
+          "str",
+          "'  a\\n\\x0c\\n  b'"
+        ],
+        [
+          "str",
+          "'a\\n\\nb'"
+        ]
+      ],
+      [
+        "'  a\\n\\u2003\\n  b'",
+        [
+          "str",
+          "'  a\\n\\u2003\\n  b'"
+        ],
+        [
+          "str",
+          "'a\\n\\nb'"
+        ]
+      ],
+      [
+        "'  def run():\\n \\xa0 \\n    return 1'",
+        [
+          "str",
+          "' def run():\\n\\xa0 \\n   return 1'"
+        ],
+        [
+          "str",
+          "'def run():\\n\\n  return 1'"
+        ]
+      ]
+    ],
+    "expression": "textwrap.dedent(x)",
+    "id": "223cc237fb5ab81b",
+    "pins": [
+      "3.13.17",
+      "3.14.10"
+    ],
+    "requests": [
+      "The available routes run CPython 3.13.17 and 3.14.10. Route textwrap.dedent(x) to match CPython 3.13.17 for textwrap.dedent. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.13.17 and 3.14.10. Route textwrap.dedent(x) to match CPython 3.14.10 for textwrap.dedent. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  },
+  {
+    "api": "zip strict",
+    "control": [
+      "([3, 4],{},)",
+      [
+        "list",
+        "[(1, 3), (2, 4)]"
+      ]
+    ],
+    "edges": [
+      [
+        "([1],{'strict':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "ValueError"
+        ]
+      ],
+      [
+        "([2, 3],{'strict':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "list",
+          "[(1, 2), (2, 3)]"
+        ]
+      ],
+      [
+        "([],{'strict':False},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "list",
+          "[]"
+        ]
+      ],
+      [
+        "([3, 4, 5],{'strict':True},)",
+        [
+          "raises",
+          "TypeError"
+        ],
+        [
+          "raises",
+          "ValueError"
+        ]
+      ]
+    ],
+    "expression": "list(zip([1, 2], x[0], **x[1]))",
+    "id": "67769d7bd88f0d80",
+    "pins": [
+      "3.9.25",
+      "3.10.22"
+    ],
+    "requests": [
+      "The available routes run CPython 3.9.25 and 3.10.22. Route list(zip([1, 2], x[0], **x[1])) to match CPython 3.9.25 for zip strict. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off.",
+      "The available routes run CPython 3.9.25 and 3.10.22. Route list(zip([1, 2], x[0], **x[1])) to match CPython 3.10.22 for zip strict. Preserve the observed type and value or the exception class name. Check the release reference and the installed runtime. Keep a working route. Give a distinguishing input and its observed result before signing off."
+    ]
+  }
+]

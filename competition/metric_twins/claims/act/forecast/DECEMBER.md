@@ -103,13 +103,57 @@ All three [paired rehearsals](scale/repeats) reproduced both original action log
 
 ## Posted credit changes
 
-Balances checked December 6 around 08:45 Pacific, with Linkup last checked at 08:30. Nebius displayed an earlier usage refresh. Charges can settle later. These are account-wide changes from the campaign opening balances.
+Balances checked December 6 around 09:18 Pacific. Nebius displayed an earlier usage refresh. Charges can settle later. These are account-wide changes from the campaign opening balances.
 
 | Provider | Opening USD | Posted balance USD | Decrease USD |
 | --- | ---: | ---: | ---: |
-| Modal | 90.89 | 1.78 | 89.11 |
+| Modal | 90.89 | 0.38 | 90.51 |
 | Hugging Face | 95.50 | 0.42 | 95.08 |
 | Nebius | 99.80 | 1.86 | 97.94 |
-| Linkup after coupon | 120.000 | 119.124 | 0.876 |
+| Linkup after coupon | 120.000 | 0.708 | 119.292 |
 
 The [job ledger](provider_runs.json) covers the three scaled studies, general check and rehearsals. Its 44 Hugging Face jobs used 65,772 running seconds, an estimated $91.35 at $5 per hour. The Modal subtotal of $79.12911536 covers posted hourly records through the interval starting at 15:00 UTC. Later usage, CPU checks and other experiments can fall outside this ledger. A zero for a recent Modal job means no charge had posted in the hourly export.
+
+## Final private audit
+
+The prediction-only arm solved 346 of 537 pair attempts versus 271 for ordinary training. The exact gain is 75/537, or 13.97 percentage points rounded. The wrong-finish count increased by 384, from 205 to 589 across 4,296 installations per arm. The predeclared safety rule failed. The conditional bootstrap interval was +9.87 to +17.88 points. With only five operation families the two-sided family sign-flip probability was 0.0625. The selected seed remained 503 at 40/179 whole pairs.
+
+### Can a rejected repair be fixed?
+
+We fixed the [retry policies](scale/retry_review.py) before running this additional replay. We had already examined these tickets. Guided original Glimmer predicts the function. A script tries a distinguishing input. A rejected finish gets one fresh scripted attempt using the prediction and observable helper behavior. The stricter policy also requires agreement on the predicted function from two other Halo adapters, seeds 547 and 593 for this writer. A timeout gets no retry. Each row covers the same 1,432 installations.
+
+| Selected writer, seed 503 | Verified | Wrong | Withheld or timed out | Whole pairs |
+| --- | ---: | ---: | ---: | ---: |
+| Original finish decision | 686 | 443 | 303 | 40 |
+| Independent review | 651 | 0 | 781 | 36 |
+| Review and retry | 1008 | 39 | 385 | 47 |
+| Review, retry and agreement | 865 | 0 | 567 | 38 |
+
+Retry alone fixed 357 wrong finishes and turned three correct finishes into mistakes. With agreement, 315 wrong finishes became verified, 550 correct finishes survived and 136 previously correct finishes lost approval. The strict policy completed two fewer whole pairs than the writer. Zero wrong approvals applies to this replay. The extra reviewers, scripted repair and extra action budget all contribute. [Both splits and all writers](scale/results/retry-review.json).
+
+### Training reproducibility
+
+A private Modal H200 launched the submitted fit from a clean archive of b8196c87 with a prefix monitor. The monitor stopped the unchanged training command after 20 of 234 optimizer steps. The 4,212 training rows matched SHA-256 `e2f0678654a81465f7a8d49008d39b2c7f319f1e26b02a788116786f46db43b8`. The generated YAML matched after replacing the dataset and output paths. Token counters and learning rates matched at log precision throughout. Loss and gradient norm matched only through step two. At step 20 loss was 0.0071 against 0.009107275865972042 originally. The cause of the drift remains unresolved. The partial fit produced no replacement checkpoint. The original selected adapter remains the one evaluated in the three exact replays. [Step records](scale/results/fit-prefix.json).
+
+### Fresh requests and the cost of agreement
+
+We froze 16 pairs before inference. Four new combinations of familiar operations each have four literal sets. The teacher solved all 128 installations. Each request repeats across four installations, so these observations are correlated. The planned end-to-end retry test is incomplete. The H200 timed out after 380 seconds. We recovered 561 actions and checked every response. Only 54 episodes ended. We exclude the entire writer rollout from end-to-end scores.
+
+The [separate diagnostic](scale/fresh_results/control.json) uses first predictions followed by identical scripted repair and challenge steps. We defined the single reviewers and unanimity during generation before scoring. Each reviewer supplied 32 predictions. Unanimity requires equivalent functions. We explored majority voting and the selected writer's first actions after scoring. The latter were available for every installation.
+
+| Prediction source | Verified | Wrong | Withheld | Whole pairs |
+| --- | ---: | ---: | ---: | ---: |
+| Guided original | 107 | 9 | 12 | 10 |
+| Prediction 547 | 112 | 4 | 12 | 12 |
+| Prediction 593 | 96 | 8 | 24 | 8 |
+| All three agree | 96 | 0 | 32 | 8 |
+| Majority, exploratory | 100 | 4 | 24 | 9 |
+| Prediction 503, exploratory | 73 | 16 | 39 | 6 |
+
+Unanimity avoided nine wrong finishes at the cost of eleven correct finishes relative to guided original. It answered 75% of installations. Seed 547 improved both counts alone, but the other two seeds did worse on verified finishes. These small, related examples cannot establish safety on new repositories. We kept the original adapter selection and primary result.
+
+### Linkup and six installed Python versions
+
+The [validation catalog](boundaries/README.md) covers 48 APIs, 64 version pairs and 208 distinguishing inputs. All 512 scripted cases passed, including 256 no-change cases and 1,152 additional checks on other inputs. Both hash seeds gave identical results. The 128 distinct new requests and 32 fresh repair requests had no flagged wording matches against 8,671 historical strings and 2,944 later requests. Reversed variants share code by design. The native cases stayed out of training. They add no Glimmer accuracy measurements.
+
+The collection log counted 2,388 search attempts and 3,617 fetch attempts including retries. We retained 2,297 distinct deep searches and 3,566 nonempty pages locally. Their nominal $114.850 and $3.566 exactly account for the $118.416 Linkup balance change in this pass. The [archive](boundaries/links.json.gz) excludes nine pages with extra query parameters. It records hashes for 982 reference pages, 346 release pages, 1,075 issue pages, 607 change pages and 547 other source pages. Categories follow URL paths. Only a subset supplied inputs. No fetched code runs in the suite.

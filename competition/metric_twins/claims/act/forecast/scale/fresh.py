@@ -111,14 +111,21 @@ def generate(out, weights):
             model = model.unload()
 
 
-def score(root):
+def replay_writer(path):
     states = sessions()
-    for line in gzip.decompress((root / "writer.jsonl.gz").read_bytes()).splitlines():
+    for line in gzip.decompress(path.read_bytes()).splitlines():
         row = json.loads(line)
         state = states[row["id"]]
         state.step(row["action"])
         if state.history[-1][1] != row["feedback"]:
             raise ValueError("Feedback mismatch")
+    return states
+
+
+def score(root):
+    states = replay_writer(root / "writer.jsonl.gz")
+    if any(not e.done and len(e.history) != 7 for e in states.values()):
+        raise ValueError("Incomplete writer rollout")
     reviews = []
     for name in ("guided", "second", "third"):
         predictions = plans(root / (name + ".jsonl.gz"))

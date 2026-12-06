@@ -1,22 +1,24 @@
-# Metric Twins · Can a coding agent tell when it is done?
+# Metric Twins · When should a coding agent say it is done?
 
-Meta post-training (`ft-meta`) on `meta-models/Muse-Glimmer-30B`. Two Python wrappers pass the public check. Either one may still be wrong. We reverse the request and change the installed helpers to see whether the agent fixes exactly what needs fixing.
+Meta post-training (`ft-meta`) on `meta-models/Muse-Glimmer-30B`. Team lead: @morganlinton
 
-We used Halo LoRA to teach Glimmer to write an executable prediction before it sees the wrappers’ outputs. It can probe, edit, check and stop. An independent checker searches for an input that disproves the repair. A whole pair requires correct finishes in both directions on every installation.
+Two Python wrappers pass a weak public test. Either can still be wrong. We used Halo LoRA to teach Glimmer to predict the requested function before observing the installed helpers. It can probe, edit, check and stop. An independent checker searches for a counterexample. A whole pair requires correct finishes in both directions on all four installations.
 
-**Training duration reversed the result.** On 179 held-out pairs, ordinary training solved 148, 88 and 35 across three seeds. Adding prediction and explicit disagreement labels solved 14, 28 and 102. Our primary comparison failed. With two passes, comparison solved 171, 148 and 75 against 0, 21 and 28 for ordinary training. The second study used different providers per arm. Ordinary training deteriorated sharply. A [one-character counterexample](metric_twins/claims/act/forecast/scale/README.md#a-passing-test-with-a-one-character-counterexample) shows how a mistaken prediction can certify a broken patch.
+**The safety criterion failed.** Across three seeds on the same 179 held-out pairs, prediction alone solved 346 of 537 pair attempts against 271 for ordinary training (+13.97 percentage points). Wrong finishes rose from 205 to 589 across 4,296 installations per arm, an increase of 384. Adding explicit comparison labels, our primary experiment, also lost to ordinary training after one pass. Two passes reversed that ranking as ordinary training deteriorated. Providers differed in the second comparison.
 
-**Selected model.** We chose prediction alone, seed 503, on development. It solved 40 pairs against zero for original Glimmer, which exhausted the action budget throughout. A stronger prompt with scripted actions solved 134 using original Glimmer. The selected adapter still signed off on 443 wrong repairs. On ARC-Easy it scored 30 of 32 against 32 for original Glimmer. Formatting rose from 26 to 32. These small checks and restricted Python tasks leave general coding ability open.
+**The selected adapter** (prediction seed 503, chosen on development) solved 40/179 pairs. It verified 686 repairs, made 443 wrong claims and timed out 303 times. Original Glimmer exhausted the action budget throughout. Guided original Glimmer with scripted actions solved 134 pairs. The selected adapter scored 30/32 on ARC-Easy against 32/32 for original Glimmer.
 
-**Independent review caught errors at a cost.** In a retrospective replay, prompted original Glimmer predicted the required function. A script searched for a distinguishing input under the simulator’s helper rules. Across the two-pass comparison runs, this check admitted 1 of 315 wrong finishes and retained 3,348 of 3,750 correct ones. Checking only the first input admitted 10 wrong finishes and retained 3,372 correct ones. Rejection still leaves a repair to do.
+**Can a second opinion help?** In retrospective replay, guided original Glimmer predicted the required behavior. A script tested a distinguishing input and retried rejected finishes. Requiring two other adapters to agree admitted 865 verified finishes and zero wrong ones. It repaired 315 mistakes, withheld 136 previously correct finishes and solved 38 whole pairs. This uses extra models and actions on previously examined synthetic tasks.
 
-Three paired H200 reruns reproduced both action logs byte for byte. In the pinned Halo image, place the adapter and its digest in `/tmp/selected` and run from the entry checkout.
+On 16 fresh pairs with scripted repair, unanimity reduced wrong finishes from 9 to 0 and verified finishes from 107 to 96. The full agent run timed out.
+
+Three H200 reruns reproduced the selected and original action logs exactly. A partial retraining check matched the data and configuration. Loss diverged at step three. Mount the adapter with its digest at `/tmp/selected` in the pinned Halo image and run from the entry checkout.
 
 ```sh
 bash competition/metric_twins/claims/act/forecast/scale/compare.sh /tmp/repair-eval /tmp/selected
 ```
 
-[Recipe and controls](metric_twins/claims/act/forecast/scale/README.md) · [Results and platforms](metric_twins/claims/act/forecast/DECEMBER.md). We reused Halo, Meta’s weights, Python API references and ARC-Easy. Nebius supplied synthetic requests. Linkup found version changes. Modal and Hugging Face ran training and evaluation. Public artifacts, writeup, post and public fork branch await review.
+[Recipe and controls](metric_twins/claims/act/forecast/scale/README.md) · [Results and platforms](metric_twins/claims/act/forecast/DECEMBER.md). We reused Halo, Meta weights, ARC-Easy and Python references. Nebius generated requests. Linkup found version changes. Modal and Hugging Face ran experiments. Public fork branch and publication links await review.
 
 ## Acknowledgment
 

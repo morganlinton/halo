@@ -1,0 +1,1237 @@
+{
+  "pages": 3557,
+  "searches": 2297,
+  "topics": {
+    "bisect.bisect_left key": {
+      "issue": {
+        "length": 15137,
+        "sha256": "a0cb4fd884f6955df211627d9504ac6aee278387ecdd76c979e3caf82faa1c20",
+        "url": "https://github.com/python/cpython/issues/91966"
+      },
+      "reference": {
+        "length": 12891,
+        "sha256": "c18a12dac99b831d864ec20b7781ec2013c7d016af64302485659f4811c9cecb",
+        "url": "https://docs.python.org/3.10/library/bisect.html"
+      }
+    },
+    "collections.Counter equality": {
+      "change": {
+        "length": 8211,
+        "sha256": "8edb1da2d1efb43c660b5afcb7fea4e10449a340dfb52399237ecd511763033c",
+        "url": "https://github.com/python/cpython/pull/20548"
+      },
+      "issue": {
+        "length": 10718,
+        "sha256": "4fa4883fa645c8bfe3f39e45ac3b67ef7e577a7e157441980144daff1e7de46c",
+        "url": "https://github.com/python/cpython/issues/66723"
+      },
+      "reference": {
+        "length": 63680,
+        "sha256": "8b4db120e00ce3085c6d7e22dbffe21e8d317dfc8afcb4745358c785f494b564",
+        "url": "https://docs.python.org/3.10/library/collections.html"
+      },
+      "release": {
+        "length": 141749,
+        "sha256": "9824945fae7d149b866b2f2651fd74f9823770074d0ed5538d1520c1a16cac7a",
+        "url": "https://docs.python.org/3/whatsnew/3.10.html"
+      },
+      "source": {
+        "length": 47097,
+        "sha256": "9a628cf73c79ac76b532893af46dbd0f9edd49109353763f64584b809d821223",
+        "url": "https://github.com/python/cpython/blob/main/Doc/library/collections.rst"
+      }
+    },
+    "collections.Counter rich comparison": {
+      "change": {
+        "length": 8211,
+        "sha256": "8edb1da2d1efb43c660b5afcb7fea4e10449a340dfb52399237ecd511763033c",
+        "url": "https://github.com/python/cpython/pull/20548"
+      },
+      "issue": {
+        "length": 13302,
+        "sha256": "04ce9fe32b15c1aad9e559af4927cbebcd80b412dcba73bc7ffbb4377cdbbafb",
+        "url": "https://github.com/python/cpython/issues/84932"
+      },
+      "reference": {
+        "length": 63680,
+        "sha256": "8b4db120e00ce3085c6d7e22dbffe21e8d317dfc8afcb4745358c785f494b564",
+        "url": "https://docs.python.org/3.10/library/collections.html"
+      },
+      "release": {
+        "length": 2543008,
+        "sha256": "f7a45d030a79681e8e9002550b9b678090ecef62f1e5b3a0fc4a786e81f721b7",
+        "url": "https://docs.python.org/3.11/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 40457,
+        "sha256": "305ff6d6221169cad9366e20233684373f5a300fdbc69f03083c30a6a9d26cf3",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_collections.py"
+      }
+    },
+    "datetime.datetime.fromisoformat": {
+      "change": {
+        "length": 23941,
+        "sha256": "d73f005d10e7f1835530aecab8cab22cb1efc8f083be7b5191b9347992c3ea4e",
+        "url": "https://github.com/python/cpython/pull/160737"
+      },
+      "issue": {
+        "length": 19527,
+        "sha256": "46a28e3432c21790e52631e4baf105f925f695aa1a04a0ac698b6c768d02f756",
+        "url": "https://github.com/python/cpython/issues/107779"
+      },
+      "reference": {
+        "length": 122696,
+        "sha256": "374ce0a97b02845224897d1e65e4a0d7ce01977eae1c80afe14c65df424281ec",
+        "url": "https://docs.python.org/3.11/library/datetime.html"
+      },
+      "release": {
+        "length": 170474,
+        "sha256": "a28a9a0c6a63bcdfa83f56a70374c2673a6b2e41b6ce082126b5ece862726535",
+        "url": "https://docs.python.org/3.11/whatsnew/3.11.html"
+      },
+      "source": {
+        "length": 104331,
+        "sha256": "9ecf844f771724f792d686172cb3864d2168586e7ffc2b1e786b2bd45a19301e",
+        "url": "https://github.com/python/cpython/blob/main/Doc/whatsnew/3.11.rst"
+      }
+    },
+    "datetime.time.fromisoformat": {
+      "change": {
+        "length": 12491,
+        "sha256": "f48b8f95d74ac417806f91bce4360913a24c5b936b00c4527fcd2e0ed5e87667",
+        "url": "https://github.com/python/cpython/pull/155177"
+      },
+      "issue": {
+        "length": 7004,
+        "sha256": "b57370e11ef9ec1280ee7188e37591085535d5aeea86d23e268d001efa0eff62",
+        "url": "https://github.com/python/cpython/issues/161017"
+      },
+      "reference": {
+        "length": 122696,
+        "sha256": "374ce0a97b02845224897d1e65e4a0d7ce01977eae1c80afe14c65df424281ec",
+        "url": "https://docs.python.org/3.11/library/datetime.html"
+      },
+      "release": {
+        "length": 158297,
+        "sha256": "381605d6d0e17bc6b9c1870ead39f3884aa439992dcf9db094595e24202fe637",
+        "url": "https://docs.python.org/3/whatsnew/3.11.html"
+      },
+      "source": {
+        "length": 91673,
+        "sha256": "ae8d9f6813ac449e9a8661fb1b077c91473f6c7b18eb81cbe2a03f1bf580bc77",
+        "url": "https://github.com/python/cpython/blob/main/Misc/NEWS.d/3.14.0a1.rst"
+      }
+    },
+    "decimal.Decimal formatting": {
+      "change": {
+        "length": 42647,
+        "sha256": "a4e7b2a5ccd54b6b09d73dcbf58ac749557c59fc3995bb6578b7b9f1c7d931a2",
+        "url": "https://github.com/python/cpython/pull/125304"
+      },
+      "issue": {
+        "length": 23476,
+        "sha256": "f92a88ba2e620d8b141474c9a1885c6c5bd5049c5719c16630b1d9897c10982b",
+        "url": "https://github.com/python/cpython/issues/130664"
+      },
+      "reference": {
+        "length": 96698,
+        "sha256": "bcfe28469e5bd8e24340c4baca2f62ba41677626b3bc19b0cc405e6f6491ae67",
+        "url": "https://docs.python.org/3/library/decimal.html"
+      },
+      "release": {
+        "length": 227770,
+        "sha256": "0fefd1ddcf41f53bcbdbd43201bed7dc7200f0cebe80f5b923c05e777ee2093c",
+        "url": "https://docs.python.org/3.13/whatsnew/3.13.html"
+      },
+      "source": {
+        "length": 37258,
+        "sha256": "0bcfca660053e06253e3d239dab35568d4cbda58532ceb96bf144a5e14434631",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_decimal.py"
+      }
+    },
+    "fnmatch.translate": {
+      "change": {
+        "length": 56314,
+        "sha256": "9efb396c0ea9d7b4e47a582603a792e7dd8b9b8e0a317957fdbe82ca304ea4a3",
+        "url": "https://github.com/python/cpython/pull/130989"
+      },
+      "issue": {
+        "length": 10471,
+        "sha256": "5497c8c8c4fa1be402d281ea4c309e4213e1403c76f14b675fba62c116a8eaf4",
+        "url": "https://github.com/python/cpython/issues/140922"
+      },
+      "reference": {
+        "length": 7103,
+        "sha256": "8dbef73311e14248046f36921272281b36a326734252b821af9d7f51131525b9",
+        "url": "https://docs.python.org/3/library/fnmatch.html"
+      },
+      "release": {
+        "length": 3588159,
+        "sha256": "ac7c5693e8e1532d634e342da32b6636db95abc2f6019ea7c55a5b969c3d5dc7",
+        "url": "https://docs.python.org/release/3.14.2/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 17676,
+        "sha256": "f9bbba0cef62466ddaaa2b3be1d0035f239cf07d4b375f445ae2e4af37268dad",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_fnmatch.py"
+      }
+    },
+    "fractions.Fraction formatting": {
+      "change": {
+        "length": 36151,
+        "sha256": "970359b4ec83ba09ac1b99eaf75305dc1e3ebd116724f27dd87710ffd557c72b",
+        "url": "https://github.com/python/cpython/pull/130663"
+      },
+      "issue": {
+        "length": 7016,
+        "sha256": "25713f7df61b270add7a760898373d1b680a8169827907b038216c454ac68a60",
+        "url": "https://github.com/python/cpython/issues/130716"
+      },
+      "reference": {
+        "length": 12888,
+        "sha256": "6445c8a372d4fd7c5181e0cd1a38a0875840c3b422bdb323f0174315502e9745",
+        "url": "https://docs.python.org/3.13/library/fractions.html"
+      },
+      "release": {
+        "length": 242636,
+        "sha256": "e0197d7e631d425f03082d6c6e6a51ad5dcec5fcb29c958ac1469192bbcf7715",
+        "url": "https://docs.python.org/3/whatsnew/3.13.html"
+      },
+      "source": {
+        "length": 43966,
+        "sha256": "026df83caf2856497607da39db33ffc4537317e61520bdf89343e10a34a2780a",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_fractions.py"
+      }
+    },
+    "fractions.Fraction string whitespace": {
+      "change": {
+        "length": 9781,
+        "sha256": "b2e4c4581fcd883bce4a38d2ec8bfb9aa4874a2d456ed96493cf013c3719d206",
+        "url": "https://github.com/python/cpython/pull/130717"
+      },
+      "issue": {
+        "length": 7155,
+        "sha256": "de7c4763c0db4094b897d288993eea18bb4fbd49003347255ce058ccec4f55a9",
+        "url": "https://github.com/python/cpython/issues/96432"
+      },
+      "reference": {
+        "length": 12607,
+        "sha256": "d96311ad8e9d5b7155bbf523bf85c4b6f7261d7972e01e3d541a8e8d23c79ad8",
+        "url": "https://docs.python.org/3.12/library/fractions.html"
+      },
+      "release": {
+        "length": 3511827,
+        "sha256": "b18f36fbe8539ced56dab5ff37fae9310528b1757a0685b4f9d6fa3059c0b84d",
+        "url": "https://docs.python.org/3.13/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 43966,
+        "sha256": "026df83caf2856497607da39db33ffc4537317e61520bdf89343e10a34a2780a",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_fractions.py"
+      }
+    },
+    "fractions.Fraction underscores": {
+      "change": {
+        "length": 20360,
+        "sha256": "3218bbc78a78fb84b7cfbf03c25895788f49b78a22a23893729d60223791e8ac",
+        "url": "https://github.com/python/cpython/pull/26422"
+      },
+      "issue": {
+        "length": 7155,
+        "sha256": "de7c4763c0db4094b897d288993eea18bb4fbd49003347255ce058ccec4f55a9",
+        "url": "https://github.com/python/cpython/issues/96432"
+      },
+      "reference": {
+        "length": 10965,
+        "sha256": "d492b7673f64a5ad00f2df534de617b29fa46bddd0036bfaccefdca8ccfe4b29",
+        "url": "https://docs.python.org/3.11/library/fractions.html"
+      },
+      "release": {
+        "length": 158297,
+        "sha256": "381605d6d0e17bc6b9c1870ead39f3884aa439992dcf9db094595e24202fe637",
+        "url": "https://docs.python.org/3/whatsnew/3.11.html"
+      },
+      "source": {
+        "length": 11228,
+        "sha256": "d795d52357832ba69c784aacfcdbe8f9ee804767b9f2ad1a528e4520ccd5180d",
+        "url": "https://github.com/python/cpython/blob/main/Doc/library/fractions.rst"
+      }
+    },
+    "functools.reduce initial": {
+      "change": {
+        "length": 36584,
+        "sha256": "0eba3c94a5796411cbab6c30eaf73f60b423092f99085cbb35cbe0b3c32befe4",
+        "url": "https://github.com/python/cpython/pull/125999"
+      },
+      "issue": {
+        "length": 12679,
+        "sha256": "e104f6fef3aeb8f994a7e7c47f6cea42e9d9802b44a92760560aed27a293ee96",
+        "url": "https://github.com/python/cpython/issues/125916"
+      },
+      "reference": {
+        "length": 36803,
+        "sha256": "c2706423e9bfba02cdceb17a68b505a9da962a562e2b878d824821eb51e2d3cb",
+        "url": "https://docs.python.org/3/library/functools.html"
+      },
+      "release": {
+        "length": 269975,
+        "sha256": "c406c1c7e514a17028611fa69c5f4ee02eff3f6ab795aea71ae3e3d73a321949",
+        "url": "https://docs.python.org/3/whatsnew/3.14.html"
+      },
+      "source": {
+        "length": 136754,
+        "sha256": "4f6907fb18b8e2b8f7d342d734a14035eafe1cae13045984828728cf1aa58e31",
+        "url": "https://github.com/python/cpython/blob/main/Doc/whatsnew/3.14.rst"
+      }
+    },
+    "int.from_bytes": {
+      "change": {
+        "length": 54683,
+        "sha256": "b6b4d7a488b4f33f0198f2f3c9d8efde1b7b681c2bdccc2965c6de9db3434db6",
+        "url": "https://github.com/python/cpython/pull/132109"
+      },
+      "issue": {
+        "length": 15660,
+        "sha256": "7169f5250b316aace936c50c4eb17911fc26df2b9d4584b1204ad640e5483a20",
+        "url": "https://github.com/python/cpython/issues/98783"
+      },
+      "reference": {
+        "length": 216115,
+        "sha256": "51f30822471c7822823e2e7853aff2692bcfeed5e1d9a6142e7c1af2a78c807a",
+        "url": "https://docs.python.org/3.11/library/stdtypes.html"
+      },
+      "release": {
+        "length": 2543008,
+        "sha256": "f7a45d030a79681e8e9002550b9b678090ecef62f1e5b3a0fc4a786e81f721b7",
+        "url": "https://docs.python.org/3.11/whatsnew/changelog.html"
+      }
+    },
+    "int.to_bytes": {
+      "change": {
+        "length": 30180,
+        "sha256": "af87d46b386d7cc7df6c07f48b904bcada3ba1c6d97c06c43d2922e64605b614",
+        "url": "https://github.com/python/cpython/pull/101595"
+      },
+      "issue": {
+        "length": 26530,
+        "sha256": "bcc0998c540b8eeb1a4dca7510f94c23ddbf812e0330a5ae1f4a142420553b22",
+        "url": "https://github.com/python/cpython/issues/89318"
+      },
+      "reference": {
+        "length": 216115,
+        "sha256": "51f30822471c7822823e2e7853aff2692bcfeed5e1d9a6142e7c1af2a78c807a",
+        "url": "https://docs.python.org/3.11/library/stdtypes.html"
+      },
+      "release": {
+        "length": 2543008,
+        "sha256": "f7a45d030a79681e8e9002550b9b678090ecef62f1e5b3a0fc4a786e81f721b7",
+        "url": "https://docs.python.org/3.11/whatsnew/changelog.html"
+      }
+    },
+    "map strict": {
+      "change": {
+        "length": 40321,
+        "sha256": "fa5e4aae59e2a3cb358e32f8af61fbd7714f7085ce073e41946825f857e7e618",
+        "url": "https://github.com/python/cpython/pull/120471"
+      },
+      "issue": {
+        "length": 27904,
+        "sha256": "81442fe22b0c87f516ac3fc24cd99f2b1030fdab0ca40d5b9ff1666b9cd6b8ba",
+        "url": "https://github.com/python/cpython/issues/119793"
+      },
+      "reference": {
+        "length": 107754,
+        "sha256": "47ed89d8cbb498bb103935fd2c3cafa59ccecbbf6942d22b7cd3b01b4cbdb1d7",
+        "url": "https://docs.python.org/3.14/builtins/functions.html"
+      },
+      "release": {
+        "length": 269975,
+        "sha256": "c406c1c7e514a17028611fa69c5f4ee02eff3f6ab795aea71ae3e3d73a321949",
+        "url": "https://docs.python.org/3/whatsnew/3.14.html"
+      },
+      "source": {
+        "length": 136754,
+        "sha256": "4f6907fb18b8e2b8f7d342d734a14035eafe1cae13045984828728cf1aa58e31",
+        "url": "https://github.com/python/cpython/blob/main/Doc/whatsnew/3.14.rst"
+      }
+    },
+    "math.nextafter steps": {
+      "change": {
+        "length": 37515,
+        "sha256": "d1e9d0ba32d10cd78501784aa1fe3d053e1853d5016ab999f5652fc2b2c71626",
+        "url": "https://github.com/python/cpython/pull/103881"
+      },
+      "issue": {
+        "length": 23739,
+        "sha256": "69e063c33cbba0667a9dcd3231c22fd590eed69945816f6cef97e10fc731a647",
+        "url": "https://github.com/python/cpython/issues/94906"
+      },
+      "reference": {
+        "length": 28521,
+        "sha256": "05f9b60e61c778eeb52a908fd1bbb7aaf09fb2bbebb3c4f7132f5cb6328940e6",
+        "url": "https://docs.python.org/3.12/library/math.html"
+      },
+      "release": {
+        "length": 218093,
+        "sha256": "3d152d8a5a5c15ed1f5db950f4ab86796bad0156bf007ab3f7265462c379583e",
+        "url": "https://docs.python.org/dev/whatsnew/3.12.html"
+      },
+      "source": {
+        "length": 98169,
+        "sha256": "b40138444ff04247da231350ed6fa84435835fda0c1e94f2e4b2343e2d674912",
+        "url": "https://github.com/python/cpython/blob/main/Doc/whatsnew/3.12.rst"
+      }
+    },
+    "math.pow special cases": {
+      "change": {
+        "length": 14769,
+        "sha256": "0db5773c72dc4ba8343f256e3b85bfaa6c18bc358abe68af3c922c7775c68ede",
+        "url": "https://github.com/python/cpython/pull/26606"
+      },
+      "issue": {
+        "length": 11746,
+        "sha256": "79aae01d86bb1fc3342c5587eab254032e4940167b5efe7369925ff26c1ee4bc",
+        "url": "https://github.com/python/cpython/issues/88505"
+      },
+      "reference": {
+        "length": 27788,
+        "sha256": "f0e021fcba8dfac701aef173f85bdc002b7c444e86e923d16dc8c34c9292aa47",
+        "url": "https://docs.python.org/3.11/library/math.html"
+      },
+      "release": {
+        "length": 2543008,
+        "sha256": "f7a45d030a79681e8e9002550b9b678090ecef62f1e5b3a0fc4a786e81f721b7",
+        "url": "https://docs.python.org/3.11/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 8746,
+        "sha256": "cfc67726d77d88f5b2eece5d629b3f71fae336c1f23744e55d9c3f114243d538",
+        "url": "https://github.com/python/cpython/commit/4a42cebf6dd769e2fa4e234a9e91093b3ad1cb63"
+      }
+    },
+    "ntpath.isabs": {
+      "change": {
+        "length": 29642,
+        "sha256": "6c3b609e95065c7bd5062abe268d8a164c593f9a43e09376a8be48d958b2bb02",
+        "url": "https://github.com/python/cpython/pull/113829"
+      },
+      "issue": {
+        "length": 15189,
+        "sha256": "d27cd92f4bfef709ab8e237a64f22fd3c94400518f2c4f215414bbae8374eb4c",
+        "url": "https://github.com/python/cpython/issues/125283"
+      },
+      "reference": {
+        "length": 29881,
+        "sha256": "14b0d7068117be420f2e9c7ae8752baed3690fb1aba0795637059fb3b7edb9e7",
+        "url": "https://docs.python.org/3/library/os.path.html"
+      },
+      "release": {
+        "length": 242636,
+        "sha256": "e0197d7e631d425f03082d6c6e6a51ad5dcec5fcb29c958ac1469192bbcf7715",
+        "url": "https://docs.python.org/3/whatsnew/3.13.html"
+      },
+      "source": {
+        "length": 52097,
+        "sha256": "10827ff1702cf51536c31aa9c8ffc1008ee9711659030a12863deff41d8f2ac7",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_ntpath.py"
+      }
+    },
+    "ntpath.normpath": {
+      "change": {
+        "length": 42988,
+        "sha256": "90c93dfc0c38c31c0f4e449ce801decdb6af1c42791c47e7cd8f5305354b8c40",
+        "url": "https://github.com/python/cpython/pull/30362"
+      },
+      "issue": {
+        "length": 27676,
+        "sha256": "e35b0622720763f8427e5775695cde533f987a3d173ad58ab745758bfd1b2091",
+        "url": "https://github.com/python/cpython/issues/96290"
+      },
+      "reference": {
+        "length": 24749,
+        "sha256": "e53a360d41d2017b937447747bc46b17ed84c825d8387478e1a68729c44a8e60",
+        "url": "https://docs.python.org/3.11/library/os.path.html"
+      },
+      "release": {
+        "length": 2543008,
+        "sha256": "f7a45d030a79681e8e9002550b9b678090ecef62f1e5b3a0fc4a786e81f721b7",
+        "url": "https://docs.python.org/3.11/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 52097,
+        "sha256": "10827ff1702cf51536c31aa9c8ffc1008ee9711659030a12863deff41d8f2ac7",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_ntpath.py"
+      }
+    },
+    "pathlib.PurePath.match": {
+      "change": {
+        "length": 30340,
+        "sha256": "98db4823538aa44cc0b3fd9ce573d4f45a592effd504f887d37c0fb8a4d035b6",
+        "url": "https://github.com/python/cpython/pull/101398"
+      },
+      "issue": {
+        "length": 15427,
+        "sha256": "13f64772144f4c6644cd40775b4e89cb221a38a51e3420b981fec9af05017252",
+        "url": "https://github.com/python/cpython/issues/104484"
+      },
+      "reference": {
+        "length": 63381,
+        "sha256": "f076606191a3d01cef20a1be7b5184b3e31c02c71cfb9971db1a6d764933415a",
+        "url": "https://docs.python.org/3.12/library/pathlib.html"
+      },
+      "release": {
+        "length": 215063,
+        "sha256": "ff4fead4bda9690fb826d26d19ed5b01b11c0b1e526d122e87da38e510aa03d5",
+        "url": "https://docs.python.org/3/whatsnew/3.12.html"
+      },
+      "source": {
+        "length": 71614,
+        "sha256": "717727455352c22229bf85097d7d6bbe6376e2e81017b3eb812ee2bdadda64f9",
+        "url": "https://github.com/python/cpython/blob/main/Doc/library/pathlib.rst"
+      }
+    },
+    "pathlib.PurePath.parents": {
+      "change": {
+        "length": 8884,
+        "sha256": "373bc1c37b1404fc1811d8c2c782dacb90c0e51894294b47ee007457429a9e61",
+        "url": "https://github.com/python/cpython/pull/1126/files"
+      },
+      "issue": {
+        "length": 21548,
+        "sha256": "cc646a41b351db8349ba68d04da0380fd94fbdf0f3651bce9c496cbf5e5e70a0",
+        "url": "https://github.com/python/cpython/issues/65240"
+      },
+      "reference": {
+        "length": 50928,
+        "sha256": "ded0a45ca029ab5817e0584bd6309ef514ba8843a0e24b210133af35f4b74874",
+        "url": "https://docs.python.org/3.10/library/pathlib.html"
+      },
+      "release": {
+        "length": 141749,
+        "sha256": "9824945fae7d149b866b2f2651fd74f9823770074d0ed5538d1520c1a16cac7a",
+        "url": "https://docs.python.org/3/whatsnew/3.10.html"
+      },
+      "source": {
+        "length": 34620,
+        "sha256": "793d6a6f32a7cdfea9a0b1ecd4b82f47d20370543057933036abddd7943753e5",
+        "url": "https://github.com/python/cpython/blob/3.9/Lib/pathlib.py"
+      }
+    },
+    "pathlib.PurePath.relative_to": {
+      "change": {
+        "length": 41468,
+        "sha256": "937303abffa132b7207c3c794af7c54a1b2325a406307019f8bf5392f79d1f3c",
+        "url": "https://github.com/python/cpython/pull/19813"
+      },
+      "issue": {
+        "length": 10056,
+        "sha256": "91088726cc5162aeb187c2b87c87102884c1faa8f223888d5858efb25ea41d0c",
+        "url": "https://github.com/python/cpython/issues/105002"
+      },
+      "reference": {
+        "length": 63381,
+        "sha256": "f076606191a3d01cef20a1be7b5184b3e31c02c71cfb9971db1a6d764933415a",
+        "url": "https://docs.python.org/3.12/library/pathlib.html"
+      },
+      "release": {
+        "length": 186110,
+        "sha256": "73d87016f59e55bec9654414a789ee9d82367928c620498f23ffc83db9fbdb3f",
+        "url": "https://docs.python.org/ja/3/whatsnew/3.12.html"
+      },
+      "source": {
+        "length": 23398,
+        "sha256": "e4cccfa22d008a22c2f12519b821893cbeefec783ced9c7660633ee9ae8132a0",
+        "url": "https://github.com/python/cpython/commit/e089f23bbbb27a84c6354147b99f7ec897ca9925"
+      }
+    },
+    "pathlib.PurePath.stem": {
+      "change": {
+        "length": 16123,
+        "sha256": "dc14f8b2e75ea805dc8323ae551998e976ffced61f416c377c1144e825947bd3",
+        "url": "https://github.com/python/cpython/pull/19295"
+      },
+      "issue": {
+        "length": 11571,
+        "sha256": "766219b3c3c233aa1ccf9a8a610899d7eac8a39907a169b12ef04ae8b44dc146",
+        "url": "https://github.com/python/cpython/issues/140490"
+      },
+      "reference": {
+        "length": 85530,
+        "sha256": "deee897bb09a7d17dfc6dae92c626d78e393fc494629fb48dbec12f836242f70",
+        "url": "https://docs.python.org/3/library/pathlib.html"
+      },
+      "release": {
+        "length": 3854598,
+        "sha256": "fc16f5899ed9679b202519e19f782f2fbf96934d0d8b1917886546fcda8f9b3d",
+        "url": "https://docs.python.org/release/3.14.8/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 71614,
+        "sha256": "717727455352c22229bf85097d7d6bbe6376e2e81017b3eb812ee2bdadda64f9",
+        "url": "https://github.com/python/cpython/blob/main/Doc/library/pathlib.rst"
+      }
+    },
+    "pathlib.PurePath.suffixes": {
+      "change": {
+        "length": 11680,
+        "sha256": "4288a494769ad8dc32bdc7e386779f72db2a7be2d12c93eb5050e0fb2c2b5e6f",
+        "url": "https://github.com/python/cpython/pull/118952"
+      },
+      "issue": {
+        "length": 16491,
+        "sha256": "caa6d45c502e60879c702c80ec93a66090bbc3a72dde61f26ad669229fd66e90",
+        "url": "https://github.com/python/cpython/issues/82805"
+      },
+      "reference": {
+        "length": 85530,
+        "sha256": "deee897bb09a7d17dfc6dae92c626d78e393fc494629fb48dbec12f836242f70",
+        "url": "https://docs.python.org/3/library/pathlib.html"
+      },
+      "release": {
+        "length": 3524481,
+        "sha256": "c2f676c790b3997afd7493ee7869fb50b869cbfa339c0682d450cf7b5d1972b4",
+        "url": "https://docs.python.org/release/3.14.0/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 71614,
+        "sha256": "717727455352c22229bf85097d7d6bbe6376e2e81017b3eb812ee2bdadda64f9",
+        "url": "https://github.com/python/cpython/blob/main/Doc/library/pathlib.rst"
+      }
+    },
+    "pathlib.PurePath.with_stem": {
+      "change": {
+        "length": 16123,
+        "sha256": "dc14f8b2e75ea805dc8323ae551998e976ffced61f416c377c1144e825947bd3",
+        "url": "https://github.com/python/cpython/pull/19295"
+      },
+      "issue": {
+        "length": 12356,
+        "sha256": "94ebc4203d9428c94cc74bc7ef7ddeb84f5d949c7903bc93b5fcab7a4d5f84e6",
+        "url": "https://github.com/python/cpython/issues/114610"
+      },
+      "reference": {
+        "length": 85530,
+        "sha256": "deee897bb09a7d17dfc6dae92c626d78e393fc494629fb48dbec12f836242f70",
+        "url": "https://docs.python.org/3/library/pathlib.html"
+      },
+      "release": {
+        "length": 3088336,
+        "sha256": "c305e7239572058a96eb0afa152b4426fa9026ef9d02e39f2be12f3fdd23d941",
+        "url": "https://docs.python.org/release/3.13.0/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 8261,
+        "sha256": "a4eac047337e244e8dfe59aab4270438dd0322d68a75c5d68f71c64c939f7176",
+        "url": "https://github.com/python/cpython/commit/8aea4b3605059e243f1827d9328d6fc8d698c0a7"
+      }
+    },
+    "pathlib.PurePath.with_suffix": {
+      "change": {
+        "length": 22723,
+        "sha256": "a22b58043f6e4892c71a87a7f0b4dd32cad5a64743a4d4d0543d0d4c646df8ef",
+        "url": "https://github.com/python/cpython/pull/8655"
+      },
+      "issue": {
+        "length": 10430,
+        "sha256": "5eca0ee85dfde3277b26249500137e3af1827dd1206e54c32c5b00e33d38787d",
+        "url": "https://github.com/python/cpython/issues/119113"
+      },
+      "reference": {
+        "length": 85530,
+        "sha256": "deee897bb09a7d17dfc6dae92c626d78e393fc494629fb48dbec12f836242f70",
+        "url": "https://docs.python.org/3/library/pathlib.html"
+      },
+      "release": {
+        "length": 3141145,
+        "sha256": "7344f5de3edb1509ce7e0bcfb371ba3a7a5713013d5fba7c64cae110a19781d7",
+        "url": "https://docs.python.org/release/3.13.1/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 8261,
+        "sha256": "a4eac047337e244e8dfe59aab4270438dd0322d68a75c5d68f71c64c939f7176",
+        "url": "https://github.com/python/cpython/commit/8aea4b3605059e243f1827d9328d6fc8d698c0a7"
+      }
+    },
+    "pathlib.PureWindowsPath.is_absolute": {
+      "change": {
+        "length": 29642,
+        "sha256": "6c3b609e95065c7bd5062abe268d8a164c593f9a43e09376a8be48d958b2bb02",
+        "url": "https://github.com/python/cpython/pull/113829"
+      },
+      "issue": {
+        "length": 9281,
+        "sha256": "fce119bcb115235058a13db0a3156c3e29267970cfaf82717a10a95ba6691ae1",
+        "url": "https://github.com/python/cpython/issues/103548"
+      },
+      "reference": {
+        "length": 63381,
+        "sha256": "f076606191a3d01cef20a1be7b5184b3e31c02c71cfb9971db1a6d764933415a",
+        "url": "https://docs.python.org/3.12/library/pathlib.html"
+      },
+      "release": {
+        "length": 3088336,
+        "sha256": "c305e7239572058a96eb0afa152b4426fa9026ef9d02e39f2be12f3fdd23d941",
+        "url": "https://docs.python.org/release/3.13.0/whatsnew/changelog.html"
+      }
+    },
+    "pathlib.PureWindowsPath.is_reserved": {
+      "change": {
+        "length": 7858,
+        "sha256": "8d3f2e82a6c0111d3981e2312dd56537e420add70847a6bfb99c9f3a0743620c",
+        "url": "https://github.com/python/cpython/pull/27421"
+      },
+      "issue": {
+        "length": 9264,
+        "sha256": "af90eeb46ee57b16ae1361c0381d0d4caadecc4dbb68582a3066d8d372fda8b0",
+        "url": "https://github.com/python/cpython/issues/133875"
+      },
+      "reference": {
+        "length": 63381,
+        "sha256": "f076606191a3d01cef20a1be7b5184b3e31c02c71cfb9971db1a6d764933415a",
+        "url": "https://docs.python.org/3.12/library/pathlib.html"
+      },
+      "release": {
+        "length": 242636,
+        "sha256": "e0197d7e631d425f03082d6c6e6a51ad5dcec5fcb29c958ac1469192bbcf7715",
+        "url": "https://docs.python.org/3/whatsnew/3.13.html"
+      }
+    },
+    "random.randrange noninteger": {
+      "change": {
+        "length": 17969,
+        "sha256": "e6e6d56aa66304f19c253ffbd6af1318b43964531c4e5eb27d3dae905edbf1d4",
+        "url": "https://github.com/python/cpython/pull/11620"
+      },
+      "issue": {
+        "length": 22123,
+        "sha256": "3fe6d946c1179f44836b282acdc434ef7f95ff551c6ee84ccd53d0ed0fc9c4ce",
+        "url": "https://github.com/python/cpython/issues/81500"
+      },
+      "reference": {
+        "length": 32094,
+        "sha256": "08cb51e59bbe6c50de9ce742808598a37f83160e2325a7bae72a44fc5d642621",
+        "url": "https://docs.python.org/3.11/library/random.html?highlight=randrange"
+      },
+      "release": {
+        "length": 2918482,
+        "sha256": "9d7a9427e652c2927b080fcac0f298447124d5d7d43b8145f541a30eb2f2248d",
+        "url": "https://docs.python.org/3.12/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 41451,
+        "sha256": "421de63f548f42be71ab5123269bbbd0e552678757145508ed2cc151615be6e8",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_random.py"
+      }
+    },
+    "random.seed supported types": {
+      "change": {
+        "length": 24297,
+        "sha256": "07396f7a68ce64e58bc633c9ddc5db9ef20566e5e372b2127a2bfc4086cb3ae8",
+        "url": "https://github.com/python/cpython/pull/15382"
+      },
+      "issue": {
+        "length": 16324,
+        "sha256": "120d3babdfc0675448a2049512e77f773a87b44f425b04aa5f80e374b31305e5",
+        "url": "https://github.com/python/cpython/issues/76735"
+      },
+      "reference": {
+        "length": 32094,
+        "sha256": "08cb51e59bbe6c50de9ce742808598a37f83160e2325a7bae72a44fc5d642621",
+        "url": "https://docs.python.org/3.11/library/random.html"
+      },
+      "release": {
+        "length": 107574,
+        "sha256": "64d768b54ea06f1913e8089ff5964f895f0c95bcf6068357ce120cb90c51c6fe",
+        "url": "https://docs.python.org/3/whatsnew/3.9.html"
+      },
+      "source": {
+        "length": 11912,
+        "sha256": "f88b081e0e2821d55ab1346be7c5bda58d3757b94117ba3d345e6988311dc388",
+        "url": "https://github.com/python/cpython/commit/70a071d9e1d65f8c168b4b96a18c86d5230789c5"
+      }
+    },
+    "re.findall": {
+      "change": {
+        "length": 25889,
+        "sha256": "7a6464ed0c7419bb6f16132d5291a28184211b03b58142eb547b3edd657fe92b",
+        "url": "https://github.com/python/cpython/pull/31982"
+      },
+      "issue": {
+        "length": 12167,
+        "sha256": "9629fae000003b3e2174f8424d9b0b6cb3a7ce3a0920e93052300aee087c4745",
+        "url": "https://github.com/python/cpython/issues/66549"
+      },
+      "reference": {
+        "length": 85408,
+        "sha256": "191cad259eeed13fde673ccfe6d91c559416609ff983240f646584b57dc8af14",
+        "url": "https://docs.python.org/3/library/re.html"
+      },
+      "release": {
+        "length": 2543008,
+        "sha256": "f7a45d030a79681e8e9002550b9b678090ecef62f1e5b3a0fc4a786e81f721b7",
+        "url": "https://docs.python.org/3.11/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 50271,
+        "sha256": "c8a107109d7c3ba9120c7983ac692f4caf8e91ddef6b931806537c683c23a653",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_re.py"
+      }
+    },
+    "re.fullmatch": {
+      "change": {
+        "length": 60919,
+        "sha256": "02011303fc7c167bfd5de7b2da9f126866e639e2759b70d682a7d9c1d54c1a37",
+        "url": "https://github.com/python/cpython/pull/98916"
+      },
+      "issue": {
+        "length": 22715,
+        "sha256": "4d0feed309db50669a5fc83a01271adfb15a10f54bfd50736fb2e125e9b64d60",
+        "url": "https://github.com/python/cpython/issues/60407"
+      },
+      "reference": {
+        "length": 85408,
+        "sha256": "191cad259eeed13fde673ccfe6d91c559416609ff983240f646584b57dc8af14",
+        "url": "https://docs.python.org/3/library/re.html"
+      },
+      "release": {
+        "length": 172549,
+        "sha256": "080b66accab8045985422bb67c880d9414d29791ef3457ebade14842ee4823c3",
+        "url": "https://docs.python.org/3/whatsnew/3.4.html"
+      },
+      "source": {
+        "length": 50271,
+        "sha256": "c8a107109d7c3ba9120c7983ac692f4caf8e91ddef6b931806537c683c23a653",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_re.py"
+      }
+    },
+    "re.split": {
+      "change": {
+        "length": 57713,
+        "sha256": "4d97beb494daff53803f4544a6a78144bcf049c053ed1a0132182cb62876e16a",
+        "url": "https://github.com/python/cpython/pull/2475"
+      },
+      "issue": {
+        "length": 16422,
+        "sha256": "390f9ebe561cff5881ff3ad82227fa2d6937aba8839a1de5aa0f2efabf5a047d",
+        "url": "https://github.com/python/cpython/issues/67007"
+      },
+      "reference": {
+        "length": 85408,
+        "sha256": "191cad259eeed13fde673ccfe6d91c559416609ff983240f646584b57dc8af14",
+        "url": "https://docs.python.org/3/library/re.html"
+      },
+      "release": {
+        "length": 242636,
+        "sha256": "e0197d7e631d425f03082d6c6e6a51ad5dcec5fcb29c958ac1469192bbcf7715",
+        "url": "https://docs.python.org/3/whatsnew/3.13.html"
+      },
+      "source": {
+        "length": 50271,
+        "sha256": "c8a107109d7c3ba9120c7983ac692f4caf8e91ddef6b931806537c683c23a653",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_re.py"
+      }
+    },
+    "re.sub": {
+      "change": {
+        "length": 22401,
+        "sha256": "1aa6a5e93b091f73d3bf44603ffafd81f99b85a5a368966561b5c93fc6520aba",
+        "url": "https://github.com/python/cpython/pull/91792"
+      },
+      "issue": {
+        "length": 11071,
+        "sha256": "0d9139700de0d3c024020481d8c925cda6a6d6afb845777cd6f6dce3fbe456b3",
+        "url": "https://github.com/python/cpython/issues/91760"
+      },
+      "reference": {
+        "length": 85408,
+        "sha256": "191cad259eeed13fde673ccfe6d91c559416609ff983240f646584b57dc8af14",
+        "url": "https://docs.python.org/3/library/re.html"
+      },
+      "release": {
+        "length": 242636,
+        "sha256": "e0197d7e631d425f03082d6c6e6a51ad5dcec5fcb29c958ac1469192bbcf7715",
+        "url": "https://docs.python.org/3/whatsnew/3.13.html"
+      },
+      "source": {
+        "length": 50271,
+        "sha256": "c8a107109d7c3ba9120c7983ac692f4caf8e91ddef6b931806537c683c23a653",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_re.py"
+      }
+    },
+    "slice hashable": {
+      "change": {
+        "length": 45024,
+        "sha256": "06c0b0799532ea56fb23b68965aa03793f2a782a06783868493a58819cd841db",
+        "url": "https://github.com/python/cpython/pull/101264"
+      },
+      "issue": {
+        "length": 16613,
+        "sha256": "6d34c3276657a6d253a463ce26d02b531fd60e1c347031b83943c09f1ca74987",
+        "url": "https://github.com/python/cpython/issues/84783"
+      },
+      "reference": {
+        "length": 101975,
+        "sha256": "3e09e4a81a784a13fb954bbdc56bb17be3f2291eeb516d18d00c9d2c9ebd325a",
+        "url": "https://docs.python.org/3.12/library/functions.html"
+      },
+      "release": {
+        "length": 215063,
+        "sha256": "ff4fead4bda9690fb826d26d19ed5b01b11c0b1e526d122e87da38e510aa03d5",
+        "url": "https://docs.python.org/3/whatsnew/3.12.html"
+      },
+      "source": {
+        "length": 11478,
+        "sha256": "0587aa30eaf0bc52cf6851ed1b552da222749d13258a43af5cab5ddfe86b25a8",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_slice.py"
+      }
+    },
+    "statistics.correlation ranked": {
+      "change": {
+        "length": 11988,
+        "sha256": "b3c8b0088fc8fa5f86cdef728869f37d04bc511a8dc7db9d89fcab1798f9f4d4",
+        "url": "https://github.com/python/cpython/pull/162801"
+      },
+      "issue": {
+        "length": 14744,
+        "sha256": "c4ec6ef966da344b526598d20aeca629f03a6cdefed163d767a21320d868ebc2",
+        "url": "https://github.com/python/cpython/issues/95861"
+      },
+      "reference": {
+        "length": 49479,
+        "sha256": "3abf07f2874f328a580301d3ca17daef942990b4d359f407122bcc3366fdeae1",
+        "url": "https://docs.python.org/3/library/statistics.html"
+      },
+      "release": {
+        "length": 218093,
+        "sha256": "3d152d8a5a5c15ed1f5db950f4ab86796bad0156bf007ab3f7265462c379583e",
+        "url": "https://docs.python.org/dev/whatsnew/3.12.html"
+      },
+      "source": {
+        "length": 37195,
+        "sha256": "1b98a8fd025b577c6c907e04378d6ce4d5c0275831dcc30d5c57fb8747efad79",
+        "url": "https://github.com/python/cpython/blob/3.12/Lib/statistics.py"
+      }
+    },
+    "statistics.fmean weights": {
+      "change": {
+        "length": 7611,
+        "sha256": "ba370d15e1f892f8223156e81c7782735ec6408af44da3e373ba94ddd4ddd3b6",
+        "url": "https://github.com/python/cpython/pull/102626"
+      },
+      "issue": {
+        "length": 6087,
+        "sha256": "c8fbe08d696df9a3b9f475312de49d724464d6235acdce2a1c491d9f188f1b0e",
+        "url": "https://github.com/python/cpython/issues/158756"
+      },
+      "reference": {
+        "length": 42327,
+        "sha256": "7fe12d53e01febe11592a72e2fd85bd72d6b7689fb741bb5490b6da96b4c3af9",
+        "url": "https://docs.python.org/3.11/library/statistics.html"
+      },
+      "release": {
+        "length": 2543008,
+        "sha256": "f7a45d030a79681e8e9002550b9b678090ecef62f1e5b3a0fc4a786e81f721b7",
+        "url": "https://docs.python.org/3.11/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 36993,
+        "sha256": "6f3c9cd77d3a4a538e55d755a4a76ba421b636c6707d069a251051a6fcdff9b1",
+        "url": "https://github.com/python/cpython/blob/3.11/Lib/statistics.py"
+      }
+    },
+    "statistics.harmonic_mean weights": {
+      "change": {
+        "length": 10615,
+        "sha256": "cafec70ff527b69158f8d96dd2a1b31a27812e21db6fda32878c79fab35cc323",
+        "url": "https://github.com/python/cpython/pull/23914"
+      },
+      "issue": {
+        "length": 18748,
+        "sha256": "d39fc6a5f418ce6fbab480e9e9cd6f2d58d281405d6f088a9c1c0041f68ea605",
+        "url": "https://github.com/python/cpython/issues/82489"
+      },
+      "reference": {
+        "length": 41703,
+        "sha256": "612426415ca1b240d09da079967f0225b5cbc4f7831ddbe2fda6d1d9eaf01931",
+        "url": "https://docs.python.org/3.10/library/statistics.html"
+      },
+      "release": {
+        "length": 148421,
+        "sha256": "b5e00363adf6469d4c9467f7a08902f335c0affe3c8a57f159f454cb7163522c",
+        "url": "https://docs.python.org/3/whatsnew/3.6.html"
+      }
+    },
+    "statistics.linear_regression proportional": {
+      "change": {
+        "length": 34787,
+        "sha256": "d951303541d5dcc449476592a9340706401e957c2077e5493b464787b3d25c03",
+        "url": "https://github.com/python/cpython/pull/16813"
+      },
+      "issue": {
+        "length": 24464,
+        "sha256": "20e513c0e5f3ddae1e621b6971e6fb1169391b6f5bc78afa5df62fc977dc28bd",
+        "url": "https://github.com/python/cpython/issues/82671"
+      },
+      "reference": {
+        "length": 42327,
+        "sha256": "7fe12d53e01febe11592a72e2fd85bd72d6b7689fb741bb5490b6da96b4c3af9",
+        "url": "https://docs.python.org/3.11/library/statistics.html"
+      },
+      "release": {
+        "length": 2543008,
+        "sha256": "f7a45d030a79681e8e9002550b9b678090ecef62f1e5b3a0fc4a786e81f721b7",
+        "url": "https://docs.python.org/3.11/whatsnew/changelog.html"
+      }
+    },
+    "statistics.quantiles single": {
+      "change": {
+        "length": 74827,
+        "sha256": "9a606ec58a943dd818d423836e12d546f07c79201142b25f40e4506de7e8510d",
+        "url": "https://github.com/python/cpython/pull/110151"
+      },
+      "issue": {
+        "length": 6027,
+        "sha256": "0b2ecf5f7357486ea53022a0eb8ab3748b115f7bba10c021ea47dade8383ec1b",
+        "url": "https://github.com/python/cpython/issues/110150"
+      },
+      "reference": {
+        "length": 49479,
+        "sha256": "3abf07f2874f328a580301d3ca17daef942990b4d359f407122bcc3366fdeae1",
+        "url": "https://docs.python.org/3/library/statistics.html"
+      },
+      "release": {
+        "length": 3511827,
+        "sha256": "b18f36fbe8539ced56dab5ff37fae9310528b1757a0685b4f9d6fa3059c0b84d",
+        "url": "https://docs.python.org/3.13/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 22213,
+        "sha256": "c67af396c2f4ed627777dbfea5661bf7db51652729c48df8f9f2a886cfa8cee4",
+        "url": "https://github.com/python/cpython/commit/9013ccf6d8037f6ae78145a42d194141cb10d332"
+      }
+    },
+    "str.casefold": {
+      "change": {
+        "length": 35838,
+        "sha256": "87849135429809f8195f5bbc6b52bce53cef821e593a5dcc462726f172bcc785",
+        "url": "https://github.com/python/cpython/pull/134272"
+      },
+      "issue": {
+        "length": 72860,
+        "sha256": "0c3dc748c208067683bf58c20865ecf12341ce51994f5fb321e270c52982c194",
+        "url": "https://github.com/python/cpython/issues/56945"
+      },
+      "reference": {
+        "length": 214530,
+        "sha256": "67444da201e135a39327796294f80cc2e52b9aae08136f5795edbd21d642aec1",
+        "url": "https://docs.python.org/3.10/library/stdtypes.html"
+      },
+      "release": {
+        "length": 155354,
+        "sha256": "e2d3852d9b3729dcaadadcbe00361b46946e3f4ff8c25827431de7796b2498a0",
+        "url": "https://docs.python.org/3/whatsnew/3.3.html"
+      },
+      "source": {
+        "length": 47646,
+        "sha256": "223f980630d04596082149a2e66cabfc4e8be5d4412a156493132c07bef75b26",
+        "url": "https://github.com/python/cpython/blob/3.4/Lib/test/test_unicode.py"
+      }
+    },
+    "str.format": {
+      "change": {
+        "length": 39145,
+        "sha256": "77ccfeff83bc41f3e7cf026995d544c0b7b56e2fbdc4313a3bfb828571d93075",
+        "url": "https://github.com/python/cpython/pull/30049"
+      },
+      "issue": {
+        "length": 24858,
+        "sha256": "fc6068ea11295e39e1f08dd6b5fd90f8b467c91b6b7dbf59b90ca6a01530a9de",
+        "url": "https://github.com/python/cpython/issues/90153"
+      },
+      "reference": {
+        "length": 47319,
+        "sha256": "d0bbfa79c094ee4f4ea047ce256e8177490b936531682e9ef9a0ec2a0fdc3d75",
+        "url": "https://docs.python.org/3/library/string.html"
+      },
+      "release": {
+        "length": 170474,
+        "sha256": "a28a9a0c6a63bcdfa83f56a70374c2673a6b2e41b6ce082126b5ece862726535",
+        "url": "https://docs.python.org/3.11/whatsnew/3.11.html"
+      },
+      "source": {
+        "length": 41074,
+        "sha256": "e251e01386fbf60656eded68c2126b690a3ab2535e790e0727a61670eb1fa048",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_format.py"
+      }
+    },
+    "str.isidentifier": {
+      "change": {
+        "length": 218623,
+        "sha256": "d1298e7f549544d52152922640818c0c91c5efcd4f10a8d485dd2f049f29164d",
+        "url": "https://github.com/python/cpython/pull/20033"
+      },
+      "issue": {
+        "length": 13562,
+        "sha256": "1604a2e0ab792be10744fbfa4be3529cad2da89eebe5d53217f0e790eb24f8a6",
+        "url": "https://github.com/python/cpython/issues/129117"
+      },
+      "reference": {
+        "length": 216115,
+        "sha256": "51f30822471c7822823e2e7853aff2692bcfeed5e1d9a6142e7c1af2a78c807a",
+        "url": "https://docs.python.org/3.11/library/stdtypes.html"
+      },
+      "release": {
+        "length": 2543008,
+        "sha256": "f7a45d030a79681e8e9002550b9b678090ecef62f1e5b3a0fc4a786e81f721b7",
+        "url": "https://docs.python.org/3.11/whatsnew/changelog.html"
+      },
+      "source": {
+        "length": 18152,
+        "sha256": "7f3885a0696ee360288c9d677614e9df51fd04ec1ec903272601e80837c41ebd",
+        "url": "https://github.com/python/cpython/commit/47383403a0a11259acb640406a8efc38981d2255"
+      }
+    },
+    "string.Template.get_identifiers": {
+      "change": {
+        "length": 28486,
+        "sha256": "7d9eb00f4b5f8ecc6a618ad238e3ed09a1d850512e14ea8da3bf2f2a812d3835",
+        "url": "https://github.com/python/cpython/pull/30493"
+      },
+      "issue": {
+        "length": 19971,
+        "sha256": "2e260bac5b002bebfa554f0d5c11c62651914fe1200c92417d69219f48f68db1",
+        "url": "https://github.com/python/cpython/issues/90465"
+      },
+      "reference": {
+        "length": 42398,
+        "sha256": "ac5f4f36c3b89839cd3696def5bfb35022be7d0b3ba17b4f7ad7fa591439f2ca",
+        "url": "https://docs.python.org/3.11/library/string.html"
+      },
+      "release": {
+        "length": 158297,
+        "sha256": "381605d6d0e17bc6b9c1870ead39f3884aa439992dcf9db094595e24202fe637",
+        "url": "https://docs.python.org/3/whatsnew/3.11.html"
+      }
+    },
+    "string.Template.is_valid": {
+      "reference": {
+        "length": 42398,
+        "sha256": "ac5f4f36c3b89839cd3696def5bfb35022be7d0b3ba17b4f7ad7fa591439f2ca",
+        "url": "https://docs.python.org/3.11/library/string.html"
+      },
+      "release": {
+        "length": 158297,
+        "sha256": "381605d6d0e17bc6b9c1870ead39f3884aa439992dcf9db094595e24202fe637",
+        "url": "https://docs.python.org/3/whatsnew/3.11.html"
+      }
+    },
+    "sum complex accuracy": {
+      "change": {
+        "length": 37117,
+        "sha256": "6d57dfdc154535b991beeb460cfef9aeb7831dde6b3dbf4c2dd065bfcc0e3cba",
+        "url": "https://github.com/python/cpython/pull/151063"
+      },
+      "issue": {
+        "length": 22697,
+        "sha256": "54f73659da449c41e143d8d0c71b08db4c457a6f82d0eaffbd71db6e69092489",
+        "url": "https://github.com/python/cpython/issues/121149"
+      },
+      "reference": {
+        "length": 110524,
+        "sha256": "a0e15c6d4f91098dfd10a36e878197492d0f6106f388c8366c493bcc4433c077",
+        "url": "https://docs.python.org/3/library/functions.html?highlight=sum"
+      },
+      "release": {
+        "length": 4300074,
+        "sha256": "68249720e91817e2d0414a495dfc1181eaef3da8f711eeb6909785af7a4d26ef",
+        "url": "https://docs.python.org/3/whatsnew/changelog.html?highlight=comprehension"
+      },
+      "source": {
+        "length": 41721,
+        "sha256": "087e0d3637da100ffc305bc547f41a59bb62a68a73b356f03b0c4fb10faf83c3",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_complex.py"
+      }
+    },
+    "sum floating point accuracy": {
+      "change": {
+        "length": 37117,
+        "sha256": "6d57dfdc154535b991beeb460cfef9aeb7831dde6b3dbf4c2dd065bfcc0e3cba",
+        "url": "https://github.com/python/cpython/pull/151063"
+      },
+      "issue": {
+        "length": 49286,
+        "sha256": "116d0bdb198a3fc2c5ee68478f9d89b3b6c0b41f7d283e4c21f2e2a7f6a395f4",
+        "url": "https://github.com/python/cpython/issues/100425"
+      },
+      "reference": {
+        "length": 28521,
+        "sha256": "05f9b60e61c778eeb52a908fd1bbb7aaf09fb2bbebb3c4f7132f5cb6328940e6",
+        "url": "https://docs.python.org/3.12/library/math.html"
+      },
+      "release": {
+        "length": 215063,
+        "sha256": "ff4fead4bda9690fb826d26d19ed5b01b11c0b1e526d122e87da38e510aa03d5",
+        "url": "https://docs.python.org/3/whatsnew/3.12.html"
+      },
+      "source": {
+        "length": 43311,
+        "sha256": "5654130a0d9fda4d03b2cf10173b870ea6837107ca04db850177aef16521101a",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_math.py"
+      }
+    },
+    "textwrap.dedent": {
+      "change": {
+        "length": 64976,
+        "sha256": "d2a86eb6f8d3b810cdf35a81a25ba87bb8a8d2aedddc017349f77b88f9e5bd09",
+        "url": "https://github.com/python/cpython/pull/131792"
+      },
+      "issue": {
+        "length": 40602,
+        "sha256": "9d03298f210ec2edc953bbc14cdc6d0a5bed947f2eebaec8c05130588beb0e3d",
+        "url": "https://github.com/python/cpython/issues/131791"
+      },
+      "reference": {
+        "length": 15608,
+        "sha256": "59ba8a09d3c522ca552a38ea3768861f46e23db7b906302ca7da60736ac388d4",
+        "url": "https://docs.python.org/3/library/textwrap.html"
+      },
+      "release": {
+        "length": 260749,
+        "sha256": "09d6d432f7e2cd117656172be5906b692d0cfe64d5423f42095e5d3e2355322e",
+        "url": "https://docs.python.org/3.14/whatsnew/3.14.html"
+      },
+      "source": {
+        "length": 136754,
+        "sha256": "4f6907fb18b8e2b8f7d342d734a14035eafe1cae13045984828728cf1aa58e31",
+        "url": "https://github.com/python/cpython/blob/main/Doc/whatsnew/3.14.rst"
+      }
+    },
+    "zip strict": {
+      "change": {
+        "length": 44420,
+        "sha256": "39f80c579e2bed872156b0f239bae896363e463e891bf36716ff21706dd6d53d",
+        "url": "https://github.com/python/cpython/pull/20921"
+      },
+      "issue": {
+        "length": 15823,
+        "sha256": "41b12e673a44e6529a84b2677c87da14fc247adb649e967b249b14e9dca7e6e6",
+        "url": "https://github.com/python/cpython/issues/84533"
+      },
+      "reference": {
+        "length": 20559,
+        "sha256": "4d89b2ac27a769607f20733b5e17ba52288ec1cb85038aa801399e650b79dc04",
+        "url": "https://peps.python.org/pep-0618/"
+      },
+      "release": {
+        "length": 141749,
+        "sha256": "9824945fae7d149b866b2f2651fd74f9823770074d0ed5538d1520c1a16cac7a",
+        "url": "https://docs.python.org/3/whatsnew/3.10.html"
+      },
+      "source": {
+        "length": 36227,
+        "sha256": "34c2bff7955d39463c961f117add9ebbb68f1fc80bb00e8fa71699dc64d64c4e",
+        "url": "https://github.com/python/cpython/blob/main/Lib/test/test_enum.py"
+      }
+    }
+  }
+}

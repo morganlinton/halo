@@ -17,7 +17,49 @@ def compare(label, control, run):
             yield {"label": "Repair study " + label + " " + key, "baseline": control[key], "value": value}
 
 
+def retry_points(label, policies):
+    for name, counts in policies.items():
+        if name == "writer":
+            continue
+        keys = sorted(set(counts) | set(policies["writer"]))
+        yield from compare(
+            f"{label} {name} vs writer",
+            {k: policies["writer"].get(k, 0) for k in keys},
+            {k: counts.get(k, 0) for k in keys},
+        )
+
+
 def points():
+    history = read("scale/results/plan1-503/trainer_state.json")["log_history"]
+    for row in read("scale/results/fit-prefix.json")["steps"]:
+        step = row["step"]
+        original = history[step - 1]
+        if original["step"] != step:
+            raise ValueError("Training step mismatch")
+        yield from compare(
+            f"partial refit step {step}", original, {k: v for k, v in row.items() if k in original and k != "step"}
+        )
+    controls = read("scale/fresh_results/control.json")
+    for name, counts in controls.items():
+        if name != "guided":
+            yield from compare(f"fresh scripted {name} vs guided", controls["guided"], counts)
+    final = read("scale/results/final.json")
+    pooled = defaultdict(Counter)
+    for name, row in final["runs"].items():
+        pooled[name.split("-")[0]].update(row["totals"])
+    for arm in ("plan1", "compare1", "compare2"):
+        control = pooled["plain" + arm[-1]]
+        yield from compare(f"pooled {arm} vs ordinary", control, pooled[arm])
+    yield {
+        "label": "Repair study prediction vs ordinary pooled whole-pair percentage",
+        "baseline": 100 * pooled["plain1"]["whole_pair"] / pooled["plain1"]["pairs"],
+        "value": 100 * pooled["plan1"]["whole_pair"] / pooled["plan1"]["pairs"],
+    }
+    for split, runs in read("scale/results/retry-review.json").items():
+        for writer, policies in runs.items():
+            yield from retry_points(f"retrospective {split} {writer}", policies)
+    if (ROOT / "scale/fresh_results/summary.json").exists():
+        yield from retry_points("fresh", read("scale/fresh_results/summary.json")["policies"])
     for seed, runs in read("transfer_results/comparison.json")["per_seed"].items():
         for name in ("ordinary", "varied"):
             yield from compare(f"transfer {seed} {name} vs original", runs["base"], runs[name])

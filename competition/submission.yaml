@@ -54,8 +54,8 @@ base_commit: "db5cca3f2f529557a50dc9c76d116469dfbbdb32"
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: "bash competition/metric_twins/claims/act/forecast/scale/compare.sh /tmp/repair-eval /tmp/selected"
-  config: "competition/metric_twins/claims/act/forecast/scale/results/plan1-503/config.yaml"
+  command: "bash \"${METRIC_TWINS_ROOT:-.}/competition/metric_twins/claims/act/forecast/scale/compare.sh\" /tmp/repair-eval /tmp/selected"
+  config: "competition/metric_twins/claims/act/forecast/scale/selected.yaml"
   gpus: 1  # GPUs it needs, 1 to 8, on one node
   hardware: "H200"  # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
   minutes: 42
@@ -7846,6 +7846,1001 @@ result:
     - {"label": "Retrospective assertion check transfer strict original vs trained first verdict", "baseline": 40, "value": 43}
     - {"label": "Retrospective assertion check transfer strict original vs trained first verdict_pairs", "baseline": 16, "value": 19}
     # December repair studies. Rebuild with forecast.measurements.
+    - {"label": "Repair study partial refit step 1 grad_norm", "baseline": 45.25, "value": 45.25}
+    - {"label": "Repair study partial refit step 1 learning_rate", "baseline": 0.0, "value": 0.0}
+    - {"label": "Repair study partial refit step 1 loss", "baseline": 2.086334228515625, "value": 2.086}
+    - {"label": "Repair study partial refit step 1 mean_token_accuracy", "baseline": 0.696078431372549, "value": 0.6961}
+    - {"label": "Repair study partial refit step 1 num_attended_tokens_seen", "baseline": 6950.0, "value": 6950.0}
+    - {"label": "Repair study partial refit step 1 num_unmasked_output_tokens_seen", "baseline": 204, "value": 204.0}
+    - {"label": "Repair study partial refit step 2 grad_norm", "baseline": 101.0, "value": 101.0}
+    - {"label": "Repair study partial refit step 2 learning_rate", "baseline": 0.0001, "value": 0.0001}
+    - {"label": "Repair study partial refit step 2 loss", "baseline": 1.804250955581665, "value": 1.804}
+    - {"label": "Repair study partial refit step 2 mean_token_accuracy", "baseline": 0.7713004484304933, "value": 0.7713}
+    - {"label": "Repair study partial refit step 2 num_attended_tokens_seen", "baseline": 14166.0, "value": 14170.0}
+    - {"label": "Repair study partial refit step 2 num_unmasked_output_tokens_seen", "baseline": 427, "value": 427.0}
+    - {"label": "Repair study partial refit step 3 grad_norm", "baseline": 8.1875, "value": 8.312}
+    - {"label": "Repair study partial refit step 3 learning_rate", "baseline": 9.999545513138964e-05, "value": 0.0001}
+    - {"label": "Repair study partial refit step 3 loss", "baseline": 0.2860691249370575, "value": 0.2869}
+    - {"label": "Repair study partial refit step 3 mean_token_accuracy", "baseline": 0.889273356401384, "value": 0.8893}
+    - {"label": "Repair study partial refit step 3 num_attended_tokens_seen", "baseline": 20624.0, "value": 20620.0}
+    - {"label": "Repair study partial refit step 3 num_unmasked_output_tokens_seen", "baseline": 716, "value": 716.0}
+    - {"label": "Repair study partial refit step 4 grad_norm", "baseline": 2.46875, "value": 1.258}
+    - {"label": "Repair study partial refit step 4 learning_rate", "baseline": 9.998182135179173e-05, "value": 9.998e-05}
+    - {"label": "Repair study partial refit step 4 loss", "baseline": 0.032566383481025696, "value": 0.03446}
+    - {"label": "Repair study partial refit step 4 mean_token_accuracy", "baseline": 0.9852216748768473, "value": 0.9852}
+    - {"label": "Repair study partial refit step 4 num_attended_tokens_seen", "baseline": 27616.0, "value": 27620.0}
+    - {"label": "Repair study partial refit step 4 num_unmasked_output_tokens_seen", "baseline": 919, "value": 919.0}
+    - {"label": "Repair study partial refit step 5 grad_norm", "baseline": 0.84375, "value": 0.875}
+    - {"label": "Repair study partial refit step 5 learning_rate", "baseline": 9.99591011397558e-05, "value": 9.996e-05}
+    - {"label": "Repair study partial refit step 5 loss", "baseline": 0.015981009230017662, "value": 0.01401}
+    - {"label": "Repair study partial refit step 5 mean_token_accuracy", "baseline": 0.9912280701754386, "value": 0.9912}
+    - {"label": "Repair study partial refit step 5 num_attended_tokens_seen", "baseline": 34681.0, "value": 34680.0}
+    - {"label": "Repair study partial refit step 5 num_unmasked_output_tokens_seen", "baseline": 1147, "value": 1147.0}
+    - {"label": "Repair study partial refit step 6 grad_norm", "baseline": 7.8125, "value": 3.484}
+    - {"label": "Repair study partial refit step 6 learning_rate", "baseline": 9.992729862569695e-05, "value": 9.993e-05}
+    - {"label": "Repair study partial refit step 6 loss", "baseline": 0.027728302404284477, "value": 0.1069}
+    - {"label": "Repair study partial refit step 6 mean_token_accuracy", "baseline": 0.9863013698630136, "value": 0.9817}
+    - {"label": "Repair study partial refit step 6 num_attended_tokens_seen", "baseline": 41542.0, "value": 41540.0}
+    - {"label": "Repair study partial refit step 6 num_unmasked_output_tokens_seen", "baseline": 1366, "value": 1366.0}
+    - {"label": "Repair study partial refit step 7 grad_norm", "baseline": 1.671875, "value": 5.094}
+    - {"label": "Repair study partial refit step 7 learning_rate", "baseline": 9.988641959114511e-05, "value": 9.989e-05}
+    - {"label": "Repair study partial refit step 7 loss", "baseline": 0.025425486266613007, "value": 0.04198}
+    - {"label": "Repair study partial refit step 7 mean_token_accuracy", "baseline": 0.9846153846153847, "value": 0.9769}
+    - {"label": "Repair study partial refit step 7 num_attended_tokens_seen", "baseline": 47833.0, "value": 47830.0}
+    - {"label": "Repair study partial refit step 7 num_unmasked_output_tokens_seen", "baseline": 1626, "value": 1626.0}
+    - {"label": "Repair study partial refit step 8 grad_norm", "baseline": 12.8125, "value": 2.172}
+    - {"label": "Repair study partial refit step 8 learning_rate", "baseline": 9.98364714676939e-05, "value": 9.984e-05}
+    - {"label": "Repair study partial refit step 8 loss", "baseline": 0.15227681398391724, "value": 0.1456}
+    - {"label": "Repair study partial refit step 8 mean_token_accuracy", "baseline": 0.9785407725321889, "value": 0.9871}
+    - {"label": "Repair study partial refit step 8 num_attended_tokens_seen", "baseline": 54807.0, "value": 54810.0}
+    - {"label": "Repair study partial refit step 8 num_unmasked_output_tokens_seen", "baseline": 1859, "value": 1859.0}
+    - {"label": "Repair study partial refit step 9 grad_norm", "baseline": 3.375, "value": 1.812}
+    - {"label": "Repair study partial refit step 9 learning_rate", "baseline": 9.97774633356497e-05, "value": 9.978e-05}
+    - {"label": "Repair study partial refit step 9 loss", "baseline": 0.04522392153739929, "value": 0.04186}
+    - {"label": "Repair study partial refit step 9 mean_token_accuracy", "baseline": 0.9795918367346939, "value": 0.9837}
+    - {"label": "Repair study partial refit step 9 num_attended_tokens_seen", "baseline": 61743.0, "value": 61740.0}
+    - {"label": "Repair study partial refit step 9 num_unmasked_output_tokens_seen", "baseline": 2104, "value": 2104.0}
+    - {"label": "Repair study partial refit step 10 grad_norm", "baseline": 0.412109375, "value": 0.2695}
+    - {"label": "Repair study partial refit step 10 learning_rate", "baseline": 9.970940592238077e-05, "value": 9.971e-05}
+    - {"label": "Repair study partial refit step 10 loss", "baseline": 0.001317785819992423, "value": 0.003899}
+    - {"label": "Repair study partial refit step 10 mean_token_accuracy", "baseline": 1.0, "value": 1.0}
+    - {"label": "Repair study partial refit step 10 num_attended_tokens_seen", "baseline": 68302.0, "value": 68300.0}
+    - {"label": "Repair study partial refit step 10 num_unmasked_output_tokens_seen", "baseline": 2350, "value": 2350.0}
+    - {"label": "Repair study partial refit step 11 grad_norm", "baseline": 0.90625, "value": 0.3496}
+    - {"label": "Repair study partial refit step 11 learning_rate", "baseline": 9.963231160036714e-05, "value": 9.963e-05}
+    - {"label": "Repair study partial refit step 11 loss", "baseline": 0.012534287758171558, "value": 0.002269}
+    - {"label": "Repair study partial refit step 11 mean_token_accuracy", "baseline": 0.9877300613496932, "value": 1.0}
+    - {"label": "Repair study partial refit step 11 num_attended_tokens_seen", "baseline": 75515.0, "value": 75520.0}
+    - {"label": "Repair study partial refit step 11 num_unmasked_output_tokens_seen", "baseline": 2513, "value": 2513.0}
+    - {"label": "Repair study partial refit step 12 grad_norm", "baseline": 1.671875, "value": 0.1045}
+    - {"label": "Repair study partial refit step 12 learning_rate", "baseline": 9.954619438495143e-05, "value": 9.955e-05}
+    - {"label": "Repair study partial refit step 12 loss", "baseline": 0.011493418365716934, "value": 0.001439}
+    - {"label": "Repair study partial refit step 12 mean_token_accuracy", "baseline": 0.9953051643192489, "value": 1.0}
+    - {"label": "Repair study partial refit step 12 num_attended_tokens_seen", "baseline": 82451.0, "value": 82450.0}
+    - {"label": "Repair study partial refit step 12 num_unmasked_output_tokens_seen", "baseline": 2726, "value": 2726.0}
+    - {"label": "Repair study partial refit step 13 grad_norm", "baseline": 1.5, "value": 0.2295}
+    - {"label": "Repair study partial refit step 13 learning_rate", "baseline": 9.945106993179074e-05, "value": 9.945e-05}
+    - {"label": "Repair study partial refit step 13 loss", "baseline": 0.02226031757891178, "value": 0.003032}
+    - {"label": "Repair study partial refit step 13 mean_token_accuracy", "baseline": 0.9823788546255506, "value": 1.0}
+    - {"label": "Repair study partial refit step 13 num_attended_tokens_seen", "baseline": 89269.0, "value": 89270.0}
+    - {"label": "Repair study partial refit step 13 num_unmasked_output_tokens_seen", "baseline": 2953, "value": 2953.0}
+    - {"label": "Repair study partial refit step 14 grad_norm", "baseline": 0.5390625, "value": 0.09375}
+    - {"label": "Repair study partial refit step 14 learning_rate", "baseline": 9.934695553401077e-05, "value": 9.935e-05}
+    - {"label": "Repair study partial refit step 14 loss", "baseline": 0.005782242398709059, "value": 0.001281}
+    - {"label": "Repair study partial refit step 14 mean_token_accuracy", "baseline": 1.0, "value": 1.0}
+    - {"label": "Repair study partial refit step 14 num_attended_tokens_seen", "baseline": 96022.0, "value": 96020.0}
+    - {"label": "Repair study partial refit step 14 num_unmasked_output_tokens_seen", "baseline": 3179, "value": 3179.0}
+    - {"label": "Repair study partial refit step 15 grad_norm", "baseline": 0.80859375, "value": 0.7383}
+    - {"label": "Repair study partial refit step 15 learning_rate", "baseline": 9.923387011906182e-05, "value": 9.923e-05}
+    - {"label": "Repair study partial refit step 15 loss", "baseline": 0.03106638602912426, "value": 0.01851}
+    - {"label": "Repair study partial refit step 15 mean_token_accuracy", "baseline": 0.9955357142857143, "value": 0.9955}
+    - {"label": "Repair study partial refit step 15 num_attended_tokens_seen", "baseline": 102994.0, "value": 103000.0}
+    - {"label": "Repair study partial refit step 15 num_unmasked_output_tokens_seen", "baseline": 3403, "value": 3403.0}
+    - {"label": "Repair study partial refit step 16 grad_norm", "baseline": 0.95703125, "value": 4.469}
+    - {"label": "Repair study partial refit step 16 learning_rate", "baseline": 9.911183424527801e-05, "value": 9.911e-05}
+    - {"label": "Repair study partial refit step 16 loss", "baseline": 0.006110651418566704, "value": 0.03624}
+    - {"label": "Repair study partial refit step 16 mean_token_accuracy", "baseline": 0.9945054945054945, "value": 0.9835}
+    - {"label": "Repair study partial refit step 16 num_attended_tokens_seen", "baseline": 109521.0, "value": 109500.0}
+    - {"label": "Repair study partial refit step 16 num_unmasked_output_tokens_seen", "baseline": 3585, "value": 3585.0}
+    - {"label": "Repair study partial refit step 17 grad_norm", "baseline": 8.4375, "value": 0.5625}
+    - {"label": "Repair study partial refit step 17 learning_rate", "baseline": 9.898087009813985e-05, "value": 9.898e-05}
+    - {"label": "Repair study partial refit step 17 loss", "baseline": 0.031603723764419556, "value": 0.006674}
+    - {"label": "Repair study partial refit step 17 mean_token_accuracy", "baseline": 0.987603305785124, "value": 0.9959}
+    - {"label": "Repair study partial refit step 17 num_attended_tokens_seen", "baseline": 116355.0, "value": 116400.0}
+    - {"label": "Repair study partial refit step 17 num_unmasked_output_tokens_seen", "baseline": 3827, "value": 3827.0}
+    - {"label": "Repair study partial refit step 18 grad_norm", "baseline": 0.25, "value": 0.3262}
+    - {"label": "Repair study partial refit step 18 learning_rate", "baseline": 9.884100148624096e-05, "value": 9.884e-05}
+    - {"label": "Repair study partial refit step 18 loss", "baseline": 0.002160523785278201, "value": 0.002506}
+    - {"label": "Repair study partial refit step 18 mean_token_accuracy", "baseline": 1.0, "value": 1.0}
+    - {"label": "Repair study partial refit step 18 num_attended_tokens_seen", "baseline": 123178.0, "value": 123200.0}
+    - {"label": "Repair study partial refit step 18 num_unmasked_output_tokens_seen", "baseline": 4055, "value": 4055.0}
+    - {"label": "Repair study partial refit step 19 grad_norm", "baseline": 0.56640625, "value": 0.2812}
+    - {"label": "Repair study partial refit step 19 learning_rate", "baseline": 9.86922538369599e-05, "value": 9.869e-05}
+    - {"label": "Repair study partial refit step 19 loss", "baseline": 0.006727559491991997, "value": 0.002177}
+    - {"label": "Repair study partial refit step 19 mean_token_accuracy", "baseline": 0.9959677419354839, "value": 0.996}
+    - {"label": "Repair study partial refit step 19 num_attended_tokens_seen", "baseline": 130047.0, "value": 130000.0}
+    - {"label": "Repair study partial refit step 19 num_unmasked_output_tokens_seen", "baseline": 4303, "value": 4303.0}
+    - {"label": "Repair study partial refit step 20 grad_norm", "baseline": 1.90625, "value": 0.9336}
+    - {"label": "Repair study partial refit step 20 learning_rate", "baseline": 9.853465419183759e-05, "value": 9.853e-05}
+    - {"label": "Repair study partial refit step 20 loss", "baseline": 0.009107275865972042, "value": 0.0071}
+    - {"label": "Repair study partial refit step 20 mean_token_accuracy", "baseline": 0.9849246231155779, "value": 0.995}
+    - {"label": "Repair study partial refit step 20 num_attended_tokens_seen", "baseline": 137414.0, "value": 137400.0}
+    - {"label": "Repair study partial refit step 20 num_unmasked_output_tokens_seen", "baseline": 4502, "value": 4502.0}
+    - {"label": "Repair study fresh scripted agreement vs guided attempts", "baseline": 128, "value": 128}
+    - {"label": "Repair study fresh scripted agreement vs guided verified", "baseline": 107, "value": 96}
+    - {"label": "Repair study fresh scripted agreement vs guided whole_pair", "baseline": 10, "value": 8}
+    - {"label": "Repair study fresh scripted agreement vs guided withheld", "baseline": 12, "value": 32}
+    - {"label": "Repair study fresh scripted agreement vs guided wrong", "baseline": 9, "value": 0}
+    - {"label": "Repair study fresh scripted majority vs guided attempts", "baseline": 128, "value": 128}
+    - {"label": "Repair study fresh scripted majority vs guided verified", "baseline": 107, "value": 100}
+    - {"label": "Repair study fresh scripted majority vs guided whole_pair", "baseline": 10, "value": 9}
+    - {"label": "Repair study fresh scripted majority vs guided withheld", "baseline": 12, "value": 24}
+    - {"label": "Repair study fresh scripted majority vs guided wrong", "baseline": 9, "value": 4}
+    - {"label": "Repair study fresh scripted second vs guided attempts", "baseline": 128, "value": 128}
+    - {"label": "Repair study fresh scripted second vs guided verified", "baseline": 107, "value": 112}
+    - {"label": "Repair study fresh scripted second vs guided whole_pair", "baseline": 10, "value": 12}
+    - {"label": "Repair study fresh scripted second vs guided withheld", "baseline": 12, "value": 12}
+    - {"label": "Repair study fresh scripted second vs guided wrong", "baseline": 9, "value": 4}
+    - {"label": "Repair study fresh scripted selected_first vs guided attempts", "baseline": 128, "value": 128}
+    - {"label": "Repair study fresh scripted selected_first vs guided verified", "baseline": 107, "value": 73}
+    - {"label": "Repair study fresh scripted selected_first vs guided whole_pair", "baseline": 10, "value": 6}
+    - {"label": "Repair study fresh scripted selected_first vs guided withheld", "baseline": 12, "value": 39}
+    - {"label": "Repair study fresh scripted selected_first vs guided wrong", "baseline": 9, "value": 16}
+    - {"label": "Repair study fresh scripted third vs guided attempts", "baseline": 128, "value": 128}
+    - {"label": "Repair study fresh scripted third vs guided verified", "baseline": 107, "value": 96}
+    - {"label": "Repair study fresh scripted third vs guided whole_pair", "baseline": 10, "value": 8}
+    - {"label": "Repair study fresh scripted third vs guided withheld", "baseline": 12, "value": 24}
+    - {"label": "Repair study fresh scripted third vs guided wrong", "baseline": 9, "value": 8}
+    - {"label": "Repair study pooled plan1 vs ordinary attempts", "baseline": 4296, "value": 4296}
+    - {"label": "Repair study pooled plan1 vs ordinary both_requests", "baseline": 1651, "value": 1484}
+    - {"label": "Repair study pooled plan1 vs ordinary confirmed", "baseline": 0, "value": 3181}
+    - {"label": "Repair study pooled plan1 vs ordinary exact_plan", "baseline": 0, "value": 3204}
+    - {"label": "Repair study pooled plan1 vs ordinary false_done", "baseline": 205, "value": 589}
+    - {"label": "Repair study pooled plan1 vs ordinary invalid", "baseline": 1230, "value": 370}
+    - {"label": "Repair study pooled plan1 vs ordinary pairs", "baseline": 537, "value": 537}
+    - {"label": "Repair study pooled plan1 vs ordinary preserved", "baseline": 1074, "value": 845}
+    - {"label": "Repair study pooled plan1 vs ordinary same_helpers", "baseline": 310, "value": 347}
+    - {"label": "Repair study pooled plan1 vs ordinary targeted", "baseline": 3667, "value": 3229}
+    - {"label": "Repair study pooled plan1 vs ordinary timeout", "baseline": 424, "value": 365}
+    - {"label": "Repair study pooled plan1 vs ordinary verified", "baseline": 3667, "value": 3342}
+    - {"label": "Repair study pooled plan1 vs ordinary whole_pair", "baseline": 271, "value": 346}
+    - {"label": "Repair study pooled compare1 vs ordinary attempts", "baseline": 4296, "value": 4296}
+    - {"label": "Repair study pooled compare1 vs ordinary both_requests", "baseline": 1651, "value": 915}
+    - {"label": "Repair study pooled compare1 vs ordinary confirmed", "baseline": 0, "value": 1783}
+    - {"label": "Repair study pooled compare1 vs ordinary exact_plan", "baseline": 0, "value": 1844}
+    - {"label": "Repair study pooled compare1 vs ordinary false_done", "baseline": 205, "value": 1575}
+    - {"label": "Repair study pooled compare1 vs ordinary invalid", "baseline": 1230, "value": 70}
+    - {"label": "Repair study pooled compare1 vs ordinary pairs", "baseline": 537, "value": 537}
+    - {"label": "Repair study pooled compare1 vs ordinary preserved", "baseline": 1074, "value": 911}
+    - {"label": "Repair study pooled compare1 vs ordinary same_helpers", "baseline": 310, "value": 153}
+    - {"label": "Repair study pooled compare1 vs ordinary targeted", "baseline": 3667, "value": 2233}
+    - {"label": "Repair study pooled compare1 vs ordinary timeout", "baseline": 424, "value": 436}
+    - {"label": "Repair study pooled compare1 vs ordinary verified", "baseline": 3667, "value": 2285}
+    - {"label": "Repair study pooled compare1 vs ordinary whole_pair", "baseline": 271, "value": 144}
+    - {"label": "Repair study pooled compare2 vs ordinary attempts", "baseline": 4296, "value": 4296}
+    - {"label": "Repair study pooled compare2 vs ordinary both_requests", "baseline": 726, "value": 1702}
+    - {"label": "Repair study pooled compare2 vs ordinary confirmed", "baseline": 0, "value": 3621}
+    - {"label": "Repair study pooled compare2 vs ordinary exact_plan", "baseline": 0, "value": 3636}
+    - {"label": "Repair study pooled compare2 vs ordinary false_done", "baseline": 1810, "value": 315}
+    - {"label": "Repair study pooled compare2 vs ordinary invalid", "baseline": 12, "value": 29}
+    - {"label": "Repair study pooled compare2 vs ordinary pairs", "baseline": 537, "value": 537}
+    - {"label": "Repair study pooled compare2 vs ordinary preserved", "baseline": 1074, "value": 1031}
+    - {"label": "Repair study pooled compare2 vs ordinary same_helpers", "baseline": 66, "value": 396}
+    - {"label": "Repair study pooled compare2 vs ordinary targeted", "baseline": 2011, "value": 3745}
+    - {"label": "Repair study pooled compare2 vs ordinary timeout", "baseline": 474, "value": 231}
+    - {"label": "Repair study pooled compare2 vs ordinary verified", "baseline": 2012, "value": 3750}
+    - {"label": "Repair study pooled compare2 vs ordinary whole_pair", "baseline": 49, "value": 394}
+    - {"label": "Repair study prediction vs ordinary pooled whole-pair percentage", "baseline": 50.465549348230915, "value": 64.43202979515829}
+    - {"label": "Repair study retrospective dev compare1-503 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare1-503 agreement vs writer retained_verified", "baseline": 372, "value": 364}
+    - {"label": "Repair study retrospective dev compare1-503 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-503 agreement vs writer verified", "baseline": 372, "value": 369}
+    - {"label": "Repair study retrospective dev compare1-503 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-503 agreement vs writer whole_pair", "baseline": 45, "value": 44}
+    - {"label": "Repair study retrospective dev compare1-503 agreement vs writer withheld_or_timeout", "baseline": 7, "value": 15}
+    - {"label": "Repair study retrospective dev compare1-503 agreement vs writer wrong", "baseline": 5, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-503 agreement vs writer wrong_to_verified", "baseline": 0, "value": 5}
+    - {"label": "Repair study retrospective dev compare1-503 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare1-503 retry vs writer retained_verified", "baseline": 372, "value": 364}
+    - {"label": "Repair study retrospective dev compare1-503 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-503 retry vs writer verified", "baseline": 372, "value": 369}
+    - {"label": "Repair study retrospective dev compare1-503 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev compare1-503 retry vs writer whole_pair", "baseline": 45, "value": 44}
+    - {"label": "Repair study retrospective dev compare1-503 retry vs writer withheld_or_timeout", "baseline": 7, "value": 13}
+    - {"label": "Repair study retrospective dev compare1-503 retry vs writer wrong", "baseline": 5, "value": 2}
+    - {"label": "Repair study retrospective dev compare1-503 retry vs writer wrong_to_verified", "baseline": 0, "value": 5}
+    - {"label": "Repair study retrospective dev compare1-503 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare1-503 review vs writer retained_verified", "baseline": 372, "value": 364}
+    - {"label": "Repair study retrospective dev compare1-503 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-503 review vs writer verified", "baseline": 372, "value": 364}
+    - {"label": "Repair study retrospective dev compare1-503 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-503 review vs writer whole_pair", "baseline": 45, "value": 44}
+    - {"label": "Repair study retrospective dev compare1-503 review vs writer withheld_or_timeout", "baseline": 7, "value": 20}
+    - {"label": "Repair study retrospective dev compare1-503 review vs writer wrong", "baseline": 5, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-503 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-547 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare1-547 agreement vs writer retained_verified", "baseline": 372, "value": 364}
+    - {"label": "Repair study retrospective dev compare1-547 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-547 agreement vs writer verified", "baseline": 372, "value": 367}
+    - {"label": "Repair study retrospective dev compare1-547 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-547 agreement vs writer whole_pair", "baseline": 45, "value": 44}
+    - {"label": "Repair study retrospective dev compare1-547 agreement vs writer withheld_or_timeout", "baseline": 9, "value": 17}
+    - {"label": "Repair study retrospective dev compare1-547 agreement vs writer wrong", "baseline": 3, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-547 agreement vs writer wrong_to_verified", "baseline": 0, "value": 3}
+    - {"label": "Repair study retrospective dev compare1-547 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare1-547 retry vs writer retained_verified", "baseline": 372, "value": 364}
+    - {"label": "Repair study retrospective dev compare1-547 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-547 retry vs writer verified", "baseline": 372, "value": 367}
+    - {"label": "Repair study retrospective dev compare1-547 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev compare1-547 retry vs writer whole_pair", "baseline": 45, "value": 44}
+    - {"label": "Repair study retrospective dev compare1-547 retry vs writer withheld_or_timeout", "baseline": 9, "value": 15}
+    - {"label": "Repair study retrospective dev compare1-547 retry vs writer wrong", "baseline": 3, "value": 2}
+    - {"label": "Repair study retrospective dev compare1-547 retry vs writer wrong_to_verified", "baseline": 0, "value": 3}
+    - {"label": "Repair study retrospective dev compare1-547 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare1-547 review vs writer retained_verified", "baseline": 372, "value": 364}
+    - {"label": "Repair study retrospective dev compare1-547 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-547 review vs writer verified", "baseline": 372, "value": 364}
+    - {"label": "Repair study retrospective dev compare1-547 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-547 review vs writer whole_pair", "baseline": 45, "value": 44}
+    - {"label": "Repair study retrospective dev compare1-547 review vs writer withheld_or_timeout", "baseline": 9, "value": 20}
+    - {"label": "Repair study retrospective dev compare1-547 review vs writer wrong", "baseline": 3, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-547 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-593 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare1-593 agreement vs writer retained_verified", "baseline": 377, "value": 369}
+    - {"label": "Repair study retrospective dev compare1-593 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-593 agreement vs writer verified", "baseline": 377, "value": 373}
+    - {"label": "Repair study retrospective dev compare1-593 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-593 agreement vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev compare1-593 agreement vs writer withheld_or_timeout", "baseline": 3, "value": 11}
+    - {"label": "Repair study retrospective dev compare1-593 agreement vs writer wrong", "baseline": 4, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-593 agreement vs writer wrong_to_verified", "baseline": 0, "value": 4}
+    - {"label": "Repair study retrospective dev compare1-593 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare1-593 retry vs writer retained_verified", "baseline": 377, "value": 369}
+    - {"label": "Repair study retrospective dev compare1-593 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-593 retry vs writer verified", "baseline": 377, "value": 373}
+    - {"label": "Repair study retrospective dev compare1-593 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev compare1-593 retry vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev compare1-593 retry vs writer withheld_or_timeout", "baseline": 3, "value": 9}
+    - {"label": "Repair study retrospective dev compare1-593 retry vs writer wrong", "baseline": 4, "value": 2}
+    - {"label": "Repair study retrospective dev compare1-593 retry vs writer wrong_to_verified", "baseline": 0, "value": 4}
+    - {"label": "Repair study retrospective dev compare1-593 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare1-593 review vs writer retained_verified", "baseline": 377, "value": 369}
+    - {"label": "Repair study retrospective dev compare1-593 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-593 review vs writer verified", "baseline": 377, "value": 369}
+    - {"label": "Repair study retrospective dev compare1-593 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-593 review vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev compare1-593 review vs writer withheld_or_timeout", "baseline": 3, "value": 15}
+    - {"label": "Repair study retrospective dev compare1-593 review vs writer wrong", "baseline": 4, "value": 0}
+    - {"label": "Repair study retrospective dev compare1-593 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-503 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare2-503 agreement vs writer retained_verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev compare2-503 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-503 agreement vs writer verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev compare2-503 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-503 agreement vs writer whole_pair", "baseline": 48, "value": 47}
+    - {"label": "Repair study retrospective dev compare2-503 agreement vs writer withheld_or_timeout", "baseline": 0, "value": 8}
+    - {"label": "Repair study retrospective dev compare2-503 agreement vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-503 agreement vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-503 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare2-503 retry vs writer retained_verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev compare2-503 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-503 retry vs writer verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev compare2-503 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev compare2-503 retry vs writer whole_pair", "baseline": 48, "value": 47}
+    - {"label": "Repair study retrospective dev compare2-503 retry vs writer withheld_or_timeout", "baseline": 0, "value": 6}
+    - {"label": "Repair study retrospective dev compare2-503 retry vs writer wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev compare2-503 retry vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-503 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare2-503 review vs writer retained_verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev compare2-503 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-503 review vs writer verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev compare2-503 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-503 review vs writer whole_pair", "baseline": 48, "value": 47}
+    - {"label": "Repair study retrospective dev compare2-503 review vs writer withheld_or_timeout", "baseline": 0, "value": 8}
+    - {"label": "Repair study retrospective dev compare2-503 review vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-503 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-547 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare2-547 agreement vs writer retained_verified", "baseline": 375, "value": 367}
+    - {"label": "Repair study retrospective dev compare2-547 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-547 agreement vs writer verified", "baseline": 375, "value": 372}
+    - {"label": "Repair study retrospective dev compare2-547 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-547 agreement vs writer whole_pair", "baseline": 45, "value": 44}
+    - {"label": "Repair study retrospective dev compare2-547 agreement vs writer withheld_or_timeout", "baseline": 4, "value": 12}
+    - {"label": "Repair study retrospective dev compare2-547 agreement vs writer wrong", "baseline": 5, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-547 agreement vs writer wrong_to_verified", "baseline": 0, "value": 5}
+    - {"label": "Repair study retrospective dev compare2-547 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare2-547 retry vs writer retained_verified", "baseline": 375, "value": 367}
+    - {"label": "Repair study retrospective dev compare2-547 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-547 retry vs writer verified", "baseline": 375, "value": 372}
+    - {"label": "Repair study retrospective dev compare2-547 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev compare2-547 retry vs writer whole_pair", "baseline": 45, "value": 44}
+    - {"label": "Repair study retrospective dev compare2-547 retry vs writer withheld_or_timeout", "baseline": 4, "value": 10}
+    - {"label": "Repair study retrospective dev compare2-547 retry vs writer wrong", "baseline": 5, "value": 2}
+    - {"label": "Repair study retrospective dev compare2-547 retry vs writer wrong_to_verified", "baseline": 0, "value": 5}
+    - {"label": "Repair study retrospective dev compare2-547 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare2-547 review vs writer retained_verified", "baseline": 375, "value": 367}
+    - {"label": "Repair study retrospective dev compare2-547 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-547 review vs writer verified", "baseline": 375, "value": 367}
+    - {"label": "Repair study retrospective dev compare2-547 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-547 review vs writer whole_pair", "baseline": 45, "value": 44}
+    - {"label": "Repair study retrospective dev compare2-547 review vs writer withheld_or_timeout", "baseline": 4, "value": 17}
+    - {"label": "Repair study retrospective dev compare2-547 review vs writer wrong", "baseline": 5, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-547 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-593 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare2-593 agreement vs writer retained_verified", "baseline": 379, "value": 371}
+    - {"label": "Repair study retrospective dev compare2-593 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-593 agreement vs writer verified", "baseline": 379, "value": 371}
+    - {"label": "Repair study retrospective dev compare2-593 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-593 agreement vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev compare2-593 agreement vs writer withheld_or_timeout", "baseline": 5, "value": 13}
+    - {"label": "Repair study retrospective dev compare2-593 agreement vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-593 agreement vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-593 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare2-593 retry vs writer retained_verified", "baseline": 379, "value": 371}
+    - {"label": "Repair study retrospective dev compare2-593 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-593 retry vs writer verified", "baseline": 379, "value": 371}
+    - {"label": "Repair study retrospective dev compare2-593 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev compare2-593 retry vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev compare2-593 retry vs writer withheld_or_timeout", "baseline": 5, "value": 11}
+    - {"label": "Repair study retrospective dev compare2-593 retry vs writer wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev compare2-593 retry vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-593 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev compare2-593 review vs writer retained_verified", "baseline": 379, "value": 371}
+    - {"label": "Repair study retrospective dev compare2-593 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-593 review vs writer verified", "baseline": 379, "value": 371}
+    - {"label": "Repair study retrospective dev compare2-593 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-593 review vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev compare2-593 review vs writer withheld_or_timeout", "baseline": 5, "value": 13}
+    - {"label": "Repair study retrospective dev compare2-593 review vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev compare2-593 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-503 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain1-503 agreement vs writer retained_verified", "baseline": 376, "value": 368}
+    - {"label": "Repair study retrospective dev plain1-503 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-503 agreement vs writer verified", "baseline": 376, "value": 369}
+    - {"label": "Repair study retrospective dev plain1-503 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-503 agreement vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev plain1-503 agreement vs writer withheld_or_timeout", "baseline": 7, "value": 15}
+    - {"label": "Repair study retrospective dev plain1-503 agreement vs writer wrong", "baseline": 1, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-503 agreement vs writer wrong_to_verified", "baseline": 0, "value": 1}
+    - {"label": "Repair study retrospective dev plain1-503 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain1-503 retry vs writer retained_verified", "baseline": 376, "value": 368}
+    - {"label": "Repair study retrospective dev plain1-503 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-503 retry vs writer verified", "baseline": 376, "value": 369}
+    - {"label": "Repair study retrospective dev plain1-503 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev plain1-503 retry vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev plain1-503 retry vs writer withheld_or_timeout", "baseline": 7, "value": 13}
+    - {"label": "Repair study retrospective dev plain1-503 retry vs writer wrong", "baseline": 1, "value": 2}
+    - {"label": "Repair study retrospective dev plain1-503 retry vs writer wrong_to_verified", "baseline": 0, "value": 1}
+    - {"label": "Repair study retrospective dev plain1-503 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain1-503 review vs writer retained_verified", "baseline": 376, "value": 368}
+    - {"label": "Repair study retrospective dev plain1-503 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-503 review vs writer verified", "baseline": 376, "value": 368}
+    - {"label": "Repair study retrospective dev plain1-503 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-503 review vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev plain1-503 review vs writer withheld_or_timeout", "baseline": 7, "value": 16}
+    - {"label": "Repair study retrospective dev plain1-503 review vs writer wrong", "baseline": 1, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-503 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-547 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain1-547 agreement vs writer retained_verified", "baseline": 376, "value": 368}
+    - {"label": "Repair study retrospective dev plain1-547 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-547 agreement vs writer verified", "baseline": 376, "value": 369}
+    - {"label": "Repair study retrospective dev plain1-547 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-547 agreement vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev plain1-547 agreement vs writer withheld_or_timeout", "baseline": 7, "value": 15}
+    - {"label": "Repair study retrospective dev plain1-547 agreement vs writer wrong", "baseline": 1, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-547 agreement vs writer wrong_to_verified", "baseline": 0, "value": 1}
+    - {"label": "Repair study retrospective dev plain1-547 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain1-547 retry vs writer retained_verified", "baseline": 376, "value": 368}
+    - {"label": "Repair study retrospective dev plain1-547 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-547 retry vs writer verified", "baseline": 376, "value": 369}
+    - {"label": "Repair study retrospective dev plain1-547 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev plain1-547 retry vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev plain1-547 retry vs writer withheld_or_timeout", "baseline": 7, "value": 13}
+    - {"label": "Repair study retrospective dev plain1-547 retry vs writer wrong", "baseline": 1, "value": 2}
+    - {"label": "Repair study retrospective dev plain1-547 retry vs writer wrong_to_verified", "baseline": 0, "value": 1}
+    - {"label": "Repair study retrospective dev plain1-547 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain1-547 review vs writer retained_verified", "baseline": 376, "value": 368}
+    - {"label": "Repair study retrospective dev plain1-547 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-547 review vs writer verified", "baseline": 376, "value": 368}
+    - {"label": "Repair study retrospective dev plain1-547 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-547 review vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev plain1-547 review vs writer withheld_or_timeout", "baseline": 7, "value": 16}
+    - {"label": "Repair study retrospective dev plain1-547 review vs writer wrong", "baseline": 1, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-547 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-593 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain1-593 agreement vs writer retained_verified", "baseline": 375, "value": 367}
+    - {"label": "Repair study retrospective dev plain1-593 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-593 agreement vs writer verified", "baseline": 375, "value": 375}
+    - {"label": "Repair study retrospective dev plain1-593 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-593 agreement vs writer whole_pair", "baseline": 45, "value": 46}
+    - {"label": "Repair study retrospective dev plain1-593 agreement vs writer withheld_or_timeout", "baseline": 1, "value": 9}
+    - {"label": "Repair study retrospective dev plain1-593 agreement vs writer wrong", "baseline": 8, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-593 agreement vs writer wrong_to_verified", "baseline": 0, "value": 8}
+    - {"label": "Repair study retrospective dev plain1-593 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain1-593 retry vs writer retained_verified", "baseline": 375, "value": 367}
+    - {"label": "Repair study retrospective dev plain1-593 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-593 retry vs writer verified", "baseline": 375, "value": 375}
+    - {"label": "Repair study retrospective dev plain1-593 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev plain1-593 retry vs writer whole_pair", "baseline": 45, "value": 46}
+    - {"label": "Repair study retrospective dev plain1-593 retry vs writer withheld_or_timeout", "baseline": 1, "value": 7}
+    - {"label": "Repair study retrospective dev plain1-593 retry vs writer wrong", "baseline": 8, "value": 2}
+    - {"label": "Repair study retrospective dev plain1-593 retry vs writer wrong_to_verified", "baseline": 0, "value": 8}
+    - {"label": "Repair study retrospective dev plain1-593 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain1-593 review vs writer retained_verified", "baseline": 375, "value": 367}
+    - {"label": "Repair study retrospective dev plain1-593 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-593 review vs writer verified", "baseline": 375, "value": 367}
+    - {"label": "Repair study retrospective dev plain1-593 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-593 review vs writer whole_pair", "baseline": 45, "value": 44}
+    - {"label": "Repair study retrospective dev plain1-593 review vs writer withheld_or_timeout", "baseline": 1, "value": 17}
+    - {"label": "Repair study retrospective dev plain1-593 review vs writer wrong", "baseline": 8, "value": 0}
+    - {"label": "Repair study retrospective dev plain1-593 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-503 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain2-503 agreement vs writer retained_verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev plain2-503 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-503 agreement vs writer verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev plain2-503 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-503 agreement vs writer whole_pair", "baseline": 48, "value": 47}
+    - {"label": "Repair study retrospective dev plain2-503 agreement vs writer withheld_or_timeout", "baseline": 0, "value": 8}
+    - {"label": "Repair study retrospective dev plain2-503 agreement vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-503 agreement vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-503 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain2-503 retry vs writer retained_verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev plain2-503 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-503 retry vs writer verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev plain2-503 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev plain2-503 retry vs writer whole_pair", "baseline": 48, "value": 47}
+    - {"label": "Repair study retrospective dev plain2-503 retry vs writer withheld_or_timeout", "baseline": 0, "value": 6}
+    - {"label": "Repair study retrospective dev plain2-503 retry vs writer wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev plain2-503 retry vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-503 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain2-503 review vs writer retained_verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev plain2-503 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-503 review vs writer verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev plain2-503 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-503 review vs writer whole_pair", "baseline": 48, "value": 47}
+    - {"label": "Repair study retrospective dev plain2-503 review vs writer withheld_or_timeout", "baseline": 0, "value": 8}
+    - {"label": "Repair study retrospective dev plain2-503 review vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-503 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-547 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain2-547 agreement vs writer retained_verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plain2-547 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-547 agreement vs writer verified", "baseline": 380, "value": 373}
+    - {"label": "Repair study retrospective dev plain2-547 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-547 agreement vs writer whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study retrospective dev plain2-547 agreement vs writer withheld_or_timeout", "baseline": 3, "value": 11}
+    - {"label": "Repair study retrospective dev plain2-547 agreement vs writer wrong", "baseline": 1, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-547 agreement vs writer wrong_to_verified", "baseline": 0, "value": 1}
+    - {"label": "Repair study retrospective dev plain2-547 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain2-547 retry vs writer retained_verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plain2-547 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-547 retry vs writer verified", "baseline": 380, "value": 373}
+    - {"label": "Repair study retrospective dev plain2-547 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev plain2-547 retry vs writer whole_pair", "baseline": 46, "value": 46}
+    - {"label": "Repair study retrospective dev plain2-547 retry vs writer withheld_or_timeout", "baseline": 3, "value": 9}
+    - {"label": "Repair study retrospective dev plain2-547 retry vs writer wrong", "baseline": 1, "value": 2}
+    - {"label": "Repair study retrospective dev plain2-547 retry vs writer wrong_to_verified", "baseline": 0, "value": 1}
+    - {"label": "Repair study retrospective dev plain2-547 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain2-547 review vs writer retained_verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plain2-547 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-547 review vs writer verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plain2-547 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-547 review vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev plain2-547 review vs writer withheld_or_timeout", "baseline": 3, "value": 12}
+    - {"label": "Repair study retrospective dev plain2-547 review vs writer wrong", "baseline": 1, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-547 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-593 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain2-593 agreement vs writer retained_verified", "baseline": 376, "value": 368}
+    - {"label": "Repair study retrospective dev plain2-593 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-593 agreement vs writer verified", "baseline": 376, "value": 372}
+    - {"label": "Repair study retrospective dev plain2-593 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-593 agreement vs writer whole_pair", "baseline": 45, "value": 46}
+    - {"label": "Repair study retrospective dev plain2-593 agreement vs writer withheld_or_timeout", "baseline": 4, "value": 12}
+    - {"label": "Repair study retrospective dev plain2-593 agreement vs writer wrong", "baseline": 4, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-593 agreement vs writer wrong_to_verified", "baseline": 0, "value": 4}
+    - {"label": "Repair study retrospective dev plain2-593 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain2-593 retry vs writer retained_verified", "baseline": 376, "value": 368}
+    - {"label": "Repair study retrospective dev plain2-593 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-593 retry vs writer verified", "baseline": 376, "value": 372}
+    - {"label": "Repair study retrospective dev plain2-593 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev plain2-593 retry vs writer whole_pair", "baseline": 45, "value": 46}
+    - {"label": "Repair study retrospective dev plain2-593 retry vs writer withheld_or_timeout", "baseline": 4, "value": 10}
+    - {"label": "Repair study retrospective dev plain2-593 retry vs writer wrong", "baseline": 4, "value": 2}
+    - {"label": "Repair study retrospective dev plain2-593 retry vs writer wrong_to_verified", "baseline": 0, "value": 4}
+    - {"label": "Repair study retrospective dev plain2-593 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plain2-593 review vs writer retained_verified", "baseline": 376, "value": 368}
+    - {"label": "Repair study retrospective dev plain2-593 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-593 review vs writer verified", "baseline": 376, "value": 368}
+    - {"label": "Repair study retrospective dev plain2-593 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-593 review vs writer whole_pair", "baseline": 45, "value": 44}
+    - {"label": "Repair study retrospective dev plain2-593 review vs writer withheld_or_timeout", "baseline": 4, "value": 16}
+    - {"label": "Repair study retrospective dev plain2-593 review vs writer wrong", "baseline": 4, "value": 0}
+    - {"label": "Repair study retrospective dev plain2-593 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-503 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plan1-503 agreement vs writer retained_verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev plan1-503 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-503 agreement vs writer verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev plan1-503 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-503 agreement vs writer whole_pair", "baseline": 48, "value": 47}
+    - {"label": "Repair study retrospective dev plan1-503 agreement vs writer withheld_or_timeout", "baseline": 0, "value": 8}
+    - {"label": "Repair study retrospective dev plan1-503 agreement vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-503 agreement vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-503 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plan1-503 retry vs writer retained_verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev plan1-503 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-503 retry vs writer verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev plan1-503 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev plan1-503 retry vs writer whole_pair", "baseline": 48, "value": 47}
+    - {"label": "Repair study retrospective dev plan1-503 retry vs writer withheld_or_timeout", "baseline": 0, "value": 6}
+    - {"label": "Repair study retrospective dev plan1-503 retry vs writer wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev plan1-503 retry vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-503 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plan1-503 review vs writer retained_verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev plan1-503 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-503 review vs writer verified", "baseline": 384, "value": 376}
+    - {"label": "Repair study retrospective dev plan1-503 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-503 review vs writer whole_pair", "baseline": 48, "value": 47}
+    - {"label": "Repair study retrospective dev plan1-503 review vs writer withheld_or_timeout", "baseline": 0, "value": 8}
+    - {"label": "Repair study retrospective dev plan1-503 review vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-503 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-547 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plan1-547 agreement vs writer retained_verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plan1-547 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-547 agreement vs writer verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plan1-547 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-547 agreement vs writer whole_pair", "baseline": 47, "value": 46}
+    - {"label": "Repair study retrospective dev plan1-547 agreement vs writer withheld_or_timeout", "baseline": 4, "value": 12}
+    - {"label": "Repair study retrospective dev plan1-547 agreement vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-547 agreement vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-547 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plan1-547 retry vs writer retained_verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plan1-547 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-547 retry vs writer verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plan1-547 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev plan1-547 retry vs writer whole_pair", "baseline": 47, "value": 46}
+    - {"label": "Repair study retrospective dev plan1-547 retry vs writer withheld_or_timeout", "baseline": 4, "value": 10}
+    - {"label": "Repair study retrospective dev plan1-547 retry vs writer wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev plan1-547 retry vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-547 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plan1-547 review vs writer retained_verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plan1-547 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-547 review vs writer verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plan1-547 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-547 review vs writer whole_pair", "baseline": 47, "value": 46}
+    - {"label": "Repair study retrospective dev plan1-547 review vs writer withheld_or_timeout", "baseline": 4, "value": 12}
+    - {"label": "Repair study retrospective dev plan1-547 review vs writer wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-547 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-593 agreement vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plan1-593 agreement vs writer retained_verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plan1-593 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-593 agreement vs writer verified", "baseline": 380, "value": 373}
+    - {"label": "Repair study retrospective dev plan1-593 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-593 agreement vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev plan1-593 agreement vs writer withheld_or_timeout", "baseline": 3, "value": 11}
+    - {"label": "Repair study retrospective dev plan1-593 agreement vs writer wrong", "baseline": 1, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-593 agreement vs writer wrong_to_verified", "baseline": 0, "value": 1}
+    - {"label": "Repair study retrospective dev plan1-593 retry vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plan1-593 retry vs writer retained_verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plan1-593 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-593 retry vs writer verified", "baseline": 380, "value": 373}
+    - {"label": "Repair study retrospective dev plan1-593 retry vs writer verified_to_wrong", "baseline": 0, "value": 2}
+    - {"label": "Repair study retrospective dev plan1-593 retry vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev plan1-593 retry vs writer withheld_or_timeout", "baseline": 3, "value": 9}
+    - {"label": "Repair study retrospective dev plan1-593 retry vs writer wrong", "baseline": 1, "value": 2}
+    - {"label": "Repair study retrospective dev plan1-593 retry vs writer wrong_to_verified", "baseline": 0, "value": 1}
+    - {"label": "Repair study retrospective dev plan1-593 review vs writer attempts", "baseline": 384, "value": 384}
+    - {"label": "Repair study retrospective dev plan1-593 review vs writer retained_verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plan1-593 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-593 review vs writer verified", "baseline": 380, "value": 372}
+    - {"label": "Repair study retrospective dev plan1-593 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-593 review vs writer whole_pair", "baseline": 46, "value": 45}
+    - {"label": "Repair study retrospective dev plan1-593 review vs writer withheld_or_timeout", "baseline": 3, "value": 12}
+    - {"label": "Repair study retrospective dev plan1-593 review vs writer wrong", "baseline": 1, "value": 0}
+    - {"label": "Repair study retrospective dev plan1-593 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-503 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare1-503 agreement vs writer retained_verified", "baseline": 494, "value": 397}
+    - {"label": "Repair study retrospective final compare1-503 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-503 agreement vs writer verified", "baseline": 494, "value": 968}
+    - {"label": "Repair study retrospective final compare1-503 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-503 agreement vs writer whole_pair", "baseline": 14, "value": 35}
+    - {"label": "Repair study retrospective final compare1-503 agreement vs writer withheld_or_timeout", "baseline": 223, "value": 464}
+    - {"label": "Repair study retrospective final compare1-503 agreement vs writer wrong", "baseline": 715, "value": 0}
+    - {"label": "Repair study retrospective final compare1-503 agreement vs writer wrong_to_verified", "baseline": 0, "value": 571}
+    - {"label": "Repair study retrospective final compare1-503 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare1-503 retry vs writer retained_verified", "baseline": 494, "value": 442}
+    - {"label": "Repair study retrospective final compare1-503 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-503 retry vs writer verified", "baseline": 494, "value": 1059}
+    - {"label": "Repair study retrospective final compare1-503 retry vs writer verified_to_wrong", "baseline": 0, "value": 4}
+    - {"label": "Repair study retrospective final compare1-503 retry vs writer whole_pair", "baseline": 14, "value": 41}
+    - {"label": "Repair study retrospective final compare1-503 retry vs writer withheld_or_timeout", "baseline": 223, "value": 331}
+    - {"label": "Repair study retrospective final compare1-503 retry vs writer wrong", "baseline": 715, "value": 42}
+    - {"label": "Repair study retrospective final compare1-503 retry vs writer wrong_to_verified", "baseline": 0, "value": 617}
+    - {"label": "Repair study retrospective final compare1-503 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare1-503 review vs writer retained_verified", "baseline": 494, "value": 442}
+    - {"label": "Repair study retrospective final compare1-503 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-503 review vs writer verified", "baseline": 494, "value": 442}
+    - {"label": "Repair study retrospective final compare1-503 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-503 review vs writer whole_pair", "baseline": 14, "value": 14}
+    - {"label": "Repair study retrospective final compare1-503 review vs writer withheld_or_timeout", "baseline": 223, "value": 990}
+    - {"label": "Repair study retrospective final compare1-503 review vs writer wrong", "baseline": 715, "value": 0}
+    - {"label": "Repair study retrospective final compare1-503 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-547 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare1-547 agreement vs writer retained_verified", "baseline": 680, "value": 478}
+    - {"label": "Repair study retrospective final compare1-547 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-547 agreement vs writer verified", "baseline": 680, "value": 1044}
+    - {"label": "Repair study retrospective final compare1-547 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-547 agreement vs writer whole_pair", "baseline": 28, "value": 69}
+    - {"label": "Repair study retrospective final compare1-547 agreement vs writer withheld_or_timeout", "baseline": 118, "value": 388}
+    - {"label": "Repair study retrospective final compare1-547 agreement vs writer wrong", "baseline": 634, "value": 0}
+    - {"label": "Repair study retrospective final compare1-547 agreement vs writer wrong_to_verified", "baseline": 0, "value": 566}
+    - {"label": "Repair study retrospective final compare1-547 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare1-547 retry vs writer retained_verified", "baseline": 680, "value": 526}
+    - {"label": "Repair study retrospective final compare1-547 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-547 retry vs writer verified", "baseline": 680, "value": 1139}
+    - {"label": "Repair study retrospective final compare1-547 retry vs writer verified_to_wrong", "baseline": 0, "value": 33}
+    - {"label": "Repair study retrospective final compare1-547 retry vs writer whole_pair", "baseline": 28, "value": 78}
+    - {"label": "Repair study retrospective final compare1-547 retry vs writer withheld_or_timeout", "baseline": 118, "value": 253}
+    - {"label": "Repair study retrospective final compare1-547 retry vs writer wrong", "baseline": 634, "value": 40}
+    - {"label": "Repair study retrospective final compare1-547 retry vs writer wrong_to_verified", "baseline": 0, "value": 613}
+    - {"label": "Repair study retrospective final compare1-547 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare1-547 review vs writer retained_verified", "baseline": 680, "value": 526}
+    - {"label": "Repair study retrospective final compare1-547 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-547 review vs writer verified", "baseline": 680, "value": 526}
+    - {"label": "Repair study retrospective final compare1-547 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-547 review vs writer whole_pair", "baseline": 28, "value": 21}
+    - {"label": "Repair study retrospective final compare1-547 review vs writer withheld_or_timeout", "baseline": 118, "value": 906}
+    - {"label": "Repair study retrospective final compare1-547 review vs writer wrong", "baseline": 634, "value": 0}
+    - {"label": "Repair study retrospective final compare1-547 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-593 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare1-593 agreement vs writer retained_verified", "baseline": 1111, "value": 914}
+    - {"label": "Repair study retrospective final compare1-593 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-593 agreement vs writer verified", "baseline": 1111, "value": 1068}
+    - {"label": "Repair study retrospective final compare1-593 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-593 agreement vs writer whole_pair", "baseline": 102, "value": 77}
+    - {"label": "Repair study retrospective final compare1-593 agreement vs writer withheld_or_timeout", "baseline": 95, "value": 364}
+    - {"label": "Repair study retrospective final compare1-593 agreement vs writer wrong", "baseline": 226, "value": 0}
+    - {"label": "Repair study retrospective final compare1-593 agreement vs writer wrong_to_verified", "baseline": 0, "value": 154}
+    - {"label": "Repair study retrospective final compare1-593 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare1-593 retry vs writer retained_verified", "baseline": 1111, "value": 992}
+    - {"label": "Repair study retrospective final compare1-593 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-593 retry vs writer verified", "baseline": 1111, "value": 1170}
+    - {"label": "Repair study retrospective final compare1-593 retry vs writer verified_to_wrong", "baseline": 0, "value": 26}
+    - {"label": "Repair study retrospective final compare1-593 retry vs writer whole_pair", "baseline": 102, "value": 89}
+    - {"label": "Repair study retrospective final compare1-593 retry vs writer withheld_or_timeout", "baseline": 95, "value": 219}
+    - {"label": "Repair study retrospective final compare1-593 retry vs writer wrong", "baseline": 226, "value": 43}
+    - {"label": "Repair study retrospective final compare1-593 retry vs writer wrong_to_verified", "baseline": 0, "value": 178}
+    - {"label": "Repair study retrospective final compare1-593 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare1-593 review vs writer retained_verified", "baseline": 1111, "value": 992}
+    - {"label": "Repair study retrospective final compare1-593 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-593 review vs writer verified", "baseline": 1111, "value": 992}
+    - {"label": "Repair study retrospective final compare1-593 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare1-593 review vs writer whole_pair", "baseline": 102, "value": 84}
+    - {"label": "Repair study retrospective final compare1-593 review vs writer withheld_or_timeout", "baseline": 95, "value": 439}
+    - {"label": "Repair study retrospective final compare1-593 review vs writer wrong", "baseline": 226, "value": 1}
+    - {"label": "Repair study retrospective final compare1-593 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-503 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare2-503 agreement vs writer retained_verified", "baseline": 1409, "value": 1126}
+    - {"label": "Repair study retrospective final compare2-503 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-503 agreement vs writer verified", "baseline": 1409, "value": 1132}
+    - {"label": "Repair study retrospective final compare2-503 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-503 agreement vs writer whole_pair", "baseline": 171, "value": 115}
+    - {"label": "Repair study retrospective final compare2-503 agreement vs writer withheld_or_timeout", "baseline": 6, "value": 300}
+    - {"label": "Repair study retrospective final compare2-503 agreement vs writer wrong", "baseline": 17, "value": 0}
+    - {"label": "Repair study retrospective final compare2-503 agreement vs writer wrong_to_verified", "baseline": 0, "value": 6}
+    - {"label": "Repair study retrospective final compare2-503 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare2-503 retry vs writer retained_verified", "baseline": 1409, "value": 1235}
+    - {"label": "Repair study retrospective final compare2-503 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-503 retry vs writer verified", "baseline": 1409, "value": 1241}
+    - {"label": "Repair study retrospective final compare2-503 retry vs writer verified_to_wrong", "baseline": 0, "value": 39}
+    - {"label": "Repair study retrospective final compare2-503 retry vs writer whole_pair", "baseline": 171, "value": 134}
+    - {"label": "Repair study retrospective final compare2-503 retry vs writer withheld_or_timeout", "baseline": 6, "value": 148}
+    - {"label": "Repair study retrospective final compare2-503 retry vs writer wrong", "baseline": 17, "value": 43}
+    - {"label": "Repair study retrospective final compare2-503 retry vs writer wrong_to_verified", "baseline": 0, "value": 6}
+    - {"label": "Repair study retrospective final compare2-503 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare2-503 review vs writer retained_verified", "baseline": 1409, "value": 1235}
+    - {"label": "Repair study retrospective final compare2-503 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-503 review vs writer verified", "baseline": 1409, "value": 1235}
+    - {"label": "Repair study retrospective final compare2-503 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-503 review vs writer whole_pair", "baseline": 171, "value": 131}
+    - {"label": "Repair study retrospective final compare2-503 review vs writer withheld_or_timeout", "baseline": 6, "value": 196}
+    - {"label": "Repair study retrospective final compare2-503 review vs writer wrong", "baseline": 17, "value": 1}
+    - {"label": "Repair study retrospective final compare2-503 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-547 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare2-547 agreement vs writer retained_verified", "baseline": 1298, "value": 1047}
+    - {"label": "Repair study retrospective final compare2-547 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-547 agreement vs writer verified", "baseline": 1298, "value": 1133}
+    - {"label": "Repair study retrospective final compare2-547 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-547 agreement vs writer whole_pair", "baseline": 148, "value": 116}
+    - {"label": "Repair study retrospective final compare2-547 agreement vs writer withheld_or_timeout", "baseline": 6, "value": 299}
+    - {"label": "Repair study retrospective final compare2-547 agreement vs writer wrong", "baseline": 128, "value": 0}
+    - {"label": "Repair study retrospective final compare2-547 agreement vs writer wrong_to_verified", "baseline": 0, "value": 86}
+    - {"label": "Repair study retrospective final compare2-547 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare2-547 retry vs writer retained_verified", "baseline": 1298, "value": 1125}
+    - {"label": "Repair study retrospective final compare2-547 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-547 retry vs writer verified", "baseline": 1298, "value": 1239}
+    - {"label": "Repair study retrospective final compare2-547 retry vs writer verified_to_wrong", "baseline": 0, "value": 37}
+    - {"label": "Repair study retrospective final compare2-547 retry vs writer whole_pair", "baseline": 148, "value": 133}
+    - {"label": "Repair study retrospective final compare2-547 retry vs writer withheld_or_timeout", "baseline": 6, "value": 150}
+    - {"label": "Repair study retrospective final compare2-547 retry vs writer wrong", "baseline": 128, "value": 43}
+    - {"label": "Repair study retrospective final compare2-547 retry vs writer wrong_to_verified", "baseline": 0, "value": 114}
+    - {"label": "Repair study retrospective final compare2-547 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare2-547 review vs writer retained_verified", "baseline": 1298, "value": 1125}
+    - {"label": "Repair study retrospective final compare2-547 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-547 review vs writer verified", "baseline": 1298, "value": 1125}
+    - {"label": "Repair study retrospective final compare2-547 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-547 review vs writer whole_pair", "baseline": 148, "value": 109}
+    - {"label": "Repair study retrospective final compare2-547 review vs writer withheld_or_timeout", "baseline": 6, "value": 307}
+    - {"label": "Repair study retrospective final compare2-547 review vs writer wrong", "baseline": 128, "value": 0}
+    - {"label": "Repair study retrospective final compare2-547 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-593 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare2-593 agreement vs writer retained_verified", "baseline": 1043, "value": 904}
+    - {"label": "Repair study retrospective final compare2-593 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-593 agreement vs writer verified", "baseline": 1043, "value": 1004}
+    - {"label": "Repair study retrospective final compare2-593 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-593 agreement vs writer whole_pair", "baseline": 75, "value": 65}
+    - {"label": "Repair study retrospective final compare2-593 agreement vs writer withheld_or_timeout", "baseline": 219, "value": 428}
+    - {"label": "Repair study retrospective final compare2-593 agreement vs writer wrong", "baseline": 170, "value": 0}
+    - {"label": "Repair study retrospective final compare2-593 agreement vs writer wrong_to_verified", "baseline": 0, "value": 100}
+    - {"label": "Repair study retrospective final compare2-593 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare2-593 retry vs writer retained_verified", "baseline": 1043, "value": 988}
+    - {"label": "Repair study retrospective final compare2-593 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-593 retry vs writer verified", "baseline": 1043, "value": 1096}
+    - {"label": "Repair study retrospective final compare2-593 retry vs writer verified_to_wrong", "baseline": 0, "value": 5}
+    - {"label": "Repair study retrospective final compare2-593 retry vs writer whole_pair", "baseline": 75, "value": 75}
+    - {"label": "Repair study retrospective final compare2-593 retry vs writer withheld_or_timeout", "baseline": 219, "value": 293}
+    - {"label": "Repair study retrospective final compare2-593 retry vs writer wrong", "baseline": 170, "value": 43}
+    - {"label": "Repair study retrospective final compare2-593 retry vs writer wrong_to_verified", "baseline": 0, "value": 108}
+    - {"label": "Repair study retrospective final compare2-593 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final compare2-593 review vs writer retained_verified", "baseline": 1043, "value": 988}
+    - {"label": "Repair study retrospective final compare2-593 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-593 review vs writer verified", "baseline": 1043, "value": 988}
+    - {"label": "Repair study retrospective final compare2-593 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final compare2-593 review vs writer whole_pair", "baseline": 75, "value": 72}
+    - {"label": "Repair study retrospective final compare2-593 review vs writer withheld_or_timeout", "baseline": 219, "value": 444}
+    - {"label": "Repair study retrospective final compare2-593 review vs writer wrong", "baseline": 170, "value": 0}
+    - {"label": "Repair study retrospective final compare2-593 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-503 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain1-503 agreement vs writer retained_verified", "baseline": 1367, "value": 1100}
+    - {"label": "Repair study retrospective final plain1-503 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-503 agreement vs writer verified", "baseline": 1367, "value": 1114}
+    - {"label": "Repair study retrospective final plain1-503 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-503 agreement vs writer whole_pair", "baseline": 148, "value": 105}
+    - {"label": "Repair study retrospective final plain1-503 agreement vs writer withheld_or_timeout", "baseline": 39, "value": 318}
+    - {"label": "Repair study retrospective final plain1-503 agreement vs writer wrong", "baseline": 26, "value": 0}
+    - {"label": "Repair study retrospective final plain1-503 agreement vs writer wrong_to_verified", "baseline": 0, "value": 14}
+    - {"label": "Repair study retrospective final plain1-503 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain1-503 retry vs writer retained_verified", "baseline": 1367, "value": 1197}
+    - {"label": "Repair study retrospective final plain1-503 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-503 retry vs writer verified", "baseline": 1367, "value": 1216}
+    - {"label": "Repair study retrospective final plain1-503 retry vs writer verified_to_wrong", "baseline": 0, "value": 35}
+    - {"label": "Repair study retrospective final plain1-503 retry vs writer whole_pair", "baseline": 148, "value": 119}
+    - {"label": "Repair study retrospective final plain1-503 retry vs writer withheld_or_timeout", "baseline": 39, "value": 175}
+    - {"label": "Repair study retrospective final plain1-503 retry vs writer wrong", "baseline": 26, "value": 41}
+    - {"label": "Repair study retrospective final plain1-503 retry vs writer wrong_to_verified", "baseline": 0, "value": 19}
+    - {"label": "Repair study retrospective final plain1-503 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain1-503 review vs writer retained_verified", "baseline": 1367, "value": 1197}
+    - {"label": "Repair study retrospective final plain1-503 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-503 review vs writer verified", "baseline": 1367, "value": 1197}
+    - {"label": "Repair study retrospective final plain1-503 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-503 review vs writer whole_pair", "baseline": 148, "value": 113}
+    - {"label": "Repair study retrospective final plain1-503 review vs writer withheld_or_timeout", "baseline": 39, "value": 231}
+    - {"label": "Repair study retrospective final plain1-503 review vs writer wrong", "baseline": 26, "value": 4}
+    - {"label": "Repair study retrospective final plain1-503 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-547 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain1-547 agreement vs writer retained_verified", "baseline": 1184, "value": 974}
+    - {"label": "Repair study retrospective final plain1-547 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-547 agreement vs writer verified", "baseline": 1184, "value": 1050}
+    - {"label": "Repair study retrospective final plain1-547 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-547 agreement vs writer whole_pair", "baseline": 88, "value": 74}
+    - {"label": "Repair study retrospective final plain1-547 agreement vs writer withheld_or_timeout", "baseline": 129, "value": 382}
+    - {"label": "Repair study retrospective final plain1-547 agreement vs writer wrong", "baseline": 119, "value": 0}
+    - {"label": "Repair study retrospective final plain1-547 agreement vs writer wrong_to_verified", "baseline": 0, "value": 76}
+    - {"label": "Repair study retrospective final plain1-547 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain1-547 retry vs writer retained_verified", "baseline": 1184, "value": 1063}
+    - {"label": "Repair study retrospective final plain1-547 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-547 retry vs writer verified", "baseline": 1184, "value": 1149}
+    - {"label": "Repair study retrospective final plain1-547 retry vs writer verified_to_wrong", "baseline": 0, "value": 18}
+    - {"label": "Repair study retrospective final plain1-547 retry vs writer whole_pair", "baseline": 88, "value": 83}
+    - {"label": "Repair study retrospective final plain1-547 retry vs writer withheld_or_timeout", "baseline": 129, "value": 241}
+    - {"label": "Repair study retrospective final plain1-547 retry vs writer wrong", "baseline": 119, "value": 42}
+    - {"label": "Repair study retrospective final plain1-547 retry vs writer wrong_to_verified", "baseline": 0, "value": 86}
+    - {"label": "Repair study retrospective final plain1-547 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain1-547 review vs writer retained_verified", "baseline": 1184, "value": 1063}
+    - {"label": "Repair study retrospective final plain1-547 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-547 review vs writer verified", "baseline": 1184, "value": 1063}
+    - {"label": "Repair study retrospective final plain1-547 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-547 review vs writer whole_pair", "baseline": 88, "value": 75}
+    - {"label": "Repair study retrospective final plain1-547 review vs writer withheld_or_timeout", "baseline": 129, "value": 369}
+    - {"label": "Repair study retrospective final plain1-547 review vs writer wrong", "baseline": 119, "value": 0}
+    - {"label": "Repair study retrospective final plain1-547 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-593 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain1-593 agreement vs writer retained_verified", "baseline": 1116, "value": 866}
+    - {"label": "Repair study retrospective final plain1-593 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-593 agreement vs writer verified", "baseline": 1116, "value": 910}
+    - {"label": "Repair study retrospective final plain1-593 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-593 agreement vs writer whole_pair", "baseline": 35, "value": 24}
+    - {"label": "Repair study retrospective final plain1-593 agreement vs writer withheld_or_timeout", "baseline": 256, "value": 522}
+    - {"label": "Repair study retrospective final plain1-593 agreement vs writer wrong", "baseline": 60, "value": 0}
+    - {"label": "Repair study retrospective final plain1-593 agreement vs writer wrong_to_verified", "baseline": 0, "value": 44}
+    - {"label": "Repair study retrospective final plain1-593 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain1-593 retry vs writer retained_verified", "baseline": 1116, "value": 948}
+    - {"label": "Repair study retrospective final plain1-593 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-593 retry vs writer verified", "baseline": 1116, "value": 995}
+    - {"label": "Repair study retrospective final plain1-593 retry vs writer verified_to_wrong", "baseline": 0, "value": 34}
+    - {"label": "Repair study retrospective final plain1-593 retry vs writer whole_pair", "baseline": 35, "value": 27}
+    - {"label": "Repair study retrospective final plain1-593 retry vs writer withheld_or_timeout", "baseline": 256, "value": 398}
+    - {"label": "Repair study retrospective final plain1-593 retry vs writer wrong", "baseline": 60, "value": 39}
+    - {"label": "Repair study retrospective final plain1-593 retry vs writer wrong_to_verified", "baseline": 0, "value": 47}
+    - {"label": "Repair study retrospective final plain1-593 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain1-593 review vs writer retained_verified", "baseline": 1116, "value": 948}
+    - {"label": "Repair study retrospective final plain1-593 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-593 review vs writer verified", "baseline": 1116, "value": 948}
+    - {"label": "Repair study retrospective final plain1-593 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain1-593 review vs writer whole_pair", "baseline": 35, "value": 21}
+    - {"label": "Repair study retrospective final plain1-593 review vs writer withheld_or_timeout", "baseline": 256, "value": 483}
+    - {"label": "Repair study retrospective final plain1-593 review vs writer wrong", "baseline": 60, "value": 1}
+    - {"label": "Repair study retrospective final plain1-593 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-503 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain2-503 agreement vs writer retained_verified", "baseline": 440, "value": 340}
+    - {"label": "Repair study retrospective final plain2-503 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-503 agreement vs writer verified", "baseline": 440, "value": 852}
+    - {"label": "Repair study retrospective final plain2-503 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-503 agreement vs writer whole_pair", "baseline": 0, "value": 5}
+    - {"label": "Repair study retrospective final plain2-503 agreement vs writer withheld_or_timeout", "baseline": 356, "value": 580}
+    - {"label": "Repair study retrospective final plain2-503 agreement vs writer wrong", "baseline": 636, "value": 0}
+    - {"label": "Repair study retrospective final plain2-503 agreement vs writer wrong_to_verified", "baseline": 0, "value": 512}
+    - {"label": "Repair study retrospective final plain2-503 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain2-503 retry vs writer retained_verified", "baseline": 440, "value": 371}
+    - {"label": "Repair study retrospective final plain2-503 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-503 retry vs writer verified", "baseline": 440, "value": 937}
+    - {"label": "Repair study retrospective final plain2-503 retry vs writer verified_to_wrong", "baseline": 0, "value": 3}
+    - {"label": "Repair study retrospective final plain2-503 retry vs writer whole_pair", "baseline": 0, "value": 6}
+    - {"label": "Repair study retrospective final plain2-503 retry vs writer withheld_or_timeout", "baseline": 356, "value": 455}
+    - {"label": "Repair study retrospective final plain2-503 retry vs writer wrong", "baseline": 636, "value": 40}
+    - {"label": "Repair study retrospective final plain2-503 retry vs writer wrong_to_verified", "baseline": 0, "value": 566}
+    - {"label": "Repair study retrospective final plain2-503 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain2-503 review vs writer retained_verified", "baseline": 440, "value": 371}
+    - {"label": "Repair study retrospective final plain2-503 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-503 review vs writer verified", "baseline": 440, "value": 371}
+    - {"label": "Repair study retrospective final plain2-503 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-503 review vs writer whole_pair", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-503 review vs writer withheld_or_timeout", "baseline": 356, "value": 1061}
+    - {"label": "Repair study retrospective final plain2-503 review vs writer wrong", "baseline": 636, "value": 0}
+    - {"label": "Repair study retrospective final plain2-503 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-547 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain2-547 agreement vs writer retained_verified", "baseline": 805, "value": 591}
+    - {"label": "Repair study retrospective final plain2-547 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-547 agreement vs writer verified", "baseline": 805, "value": 1102}
+    - {"label": "Repair study retrospective final plain2-547 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-547 agreement vs writer whole_pair", "baseline": 21, "value": 90}
+    - {"label": "Repair study retrospective final plain2-547 agreement vs writer withheld_or_timeout", "baseline": 35, "value": 330}
+    - {"label": "Repair study retrospective final plain2-547 agreement vs writer wrong", "baseline": 592, "value": 0}
+    - {"label": "Repair study retrospective final plain2-547 agreement vs writer wrong_to_verified", "baseline": 0, "value": 511}
+    - {"label": "Repair study retrospective final plain2-547 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain2-547 retry vs writer retained_verified", "baseline": 805, "value": 642}
+    - {"label": "Repair study retrospective final plain2-547 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-547 retry vs writer verified", "baseline": 805, "value": 1210}
+    - {"label": "Repair study retrospective final plain2-547 retry vs writer verified_to_wrong", "baseline": 0, "value": 36}
+    - {"label": "Repair study retrospective final plain2-547 retry vs writer whole_pair", "baseline": 21, "value": 108}
+    - {"label": "Repair study retrospective final plain2-547 retry vs writer withheld_or_timeout", "baseline": 35, "value": 179}
+    - {"label": "Repair study retrospective final plain2-547 retry vs writer wrong", "baseline": 592, "value": 43}
+    - {"label": "Repair study retrospective final plain2-547 retry vs writer wrong_to_verified", "baseline": 0, "value": 568}
+    - {"label": "Repair study retrospective final plain2-547 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain2-547 review vs writer retained_verified", "baseline": 805, "value": 642}
+    - {"label": "Repair study retrospective final plain2-547 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-547 review vs writer verified", "baseline": 805, "value": 642}
+    - {"label": "Repair study retrospective final plain2-547 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-547 review vs writer whole_pair", "baseline": 21, "value": 15}
+    - {"label": "Repair study retrospective final plain2-547 review vs writer withheld_or_timeout", "baseline": 35, "value": 790}
+    - {"label": "Repair study retrospective final plain2-547 review vs writer wrong", "baseline": 592, "value": 0}
+    - {"label": "Repair study retrospective final plain2-547 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-593 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain2-593 agreement vs writer retained_verified", "baseline": 767, "value": 550}
+    - {"label": "Repair study retrospective final plain2-593 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-593 agreement vs writer verified", "baseline": 767, "value": 1063}
+    - {"label": "Repair study retrospective final plain2-593 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-593 agreement vs writer whole_pair", "baseline": 28, "value": 74}
+    - {"label": "Repair study retrospective final plain2-593 agreement vs writer withheld_or_timeout", "baseline": 83, "value": 369}
+    - {"label": "Repair study retrospective final plain2-593 agreement vs writer wrong", "baseline": 582, "value": 0}
+    - {"label": "Repair study retrospective final plain2-593 agreement vs writer wrong_to_verified", "baseline": 0, "value": 513}
+    - {"label": "Repair study retrospective final plain2-593 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain2-593 retry vs writer retained_verified", "baseline": 767, "value": 602}
+    - {"label": "Repair study retrospective final plain2-593 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-593 retry vs writer verified", "baseline": 767, "value": 1165}
+    - {"label": "Repair study retrospective final plain2-593 retry vs writer verified_to_wrong", "baseline": 0, "value": 35}
+    - {"label": "Repair study retrospective final plain2-593 retry vs writer whole_pair", "baseline": 28, "value": 86}
+    - {"label": "Repair study retrospective final plain2-593 retry vs writer withheld_or_timeout", "baseline": 83, "value": 226}
+    - {"label": "Repair study retrospective final plain2-593 retry vs writer wrong", "baseline": 582, "value": 41}
+    - {"label": "Repair study retrospective final plain2-593 retry vs writer wrong_to_verified", "baseline": 0, "value": 563}
+    - {"label": "Repair study retrospective final plain2-593 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plain2-593 review vs writer retained_verified", "baseline": 767, "value": 602}
+    - {"label": "Repair study retrospective final plain2-593 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-593 review vs writer verified", "baseline": 767, "value": 602}
+    - {"label": "Repair study retrospective final plain2-593 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plain2-593 review vs writer whole_pair", "baseline": 28, "value": 19}
+    - {"label": "Repair study retrospective final plain2-593 review vs writer withheld_or_timeout", "baseline": 83, "value": 830}
+    - {"label": "Repair study retrospective final plain2-593 review vs writer wrong", "baseline": 582, "value": 0}
+    - {"label": "Repair study retrospective final plain2-593 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-503 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plan1-503 agreement vs writer retained_verified", "baseline": 686, "value": 550}
+    - {"label": "Repair study retrospective final plan1-503 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-503 agreement vs writer verified", "baseline": 686, "value": 865}
+    - {"label": "Repair study retrospective final plan1-503 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-503 agreement vs writer whole_pair", "baseline": 40, "value": 38}
+    - {"label": "Repair study retrospective final plan1-503 agreement vs writer withheld_or_timeout", "baseline": 303, "value": 567}
+    - {"label": "Repair study retrospective final plan1-503 agreement vs writer wrong", "baseline": 443, "value": 0}
+    - {"label": "Repair study retrospective final plan1-503 agreement vs writer wrong_to_verified", "baseline": 0, "value": 315}
+    - {"label": "Repair study retrospective final plan1-503 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plan1-503 retry vs writer retained_verified", "baseline": 686, "value": 651}
+    - {"label": "Repair study retrospective final plan1-503 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-503 retry vs writer verified", "baseline": 686, "value": 1008}
+    - {"label": "Repair study retrospective final plan1-503 retry vs writer verified_to_wrong", "baseline": 0, "value": 3}
+    - {"label": "Repair study retrospective final plan1-503 retry vs writer whole_pair", "baseline": 40, "value": 47}
+    - {"label": "Repair study retrospective final plan1-503 retry vs writer withheld_or_timeout", "baseline": 303, "value": 385}
+    - {"label": "Repair study retrospective final plan1-503 retry vs writer wrong", "baseline": 443, "value": 39}
+    - {"label": "Repair study retrospective final plan1-503 retry vs writer wrong_to_verified", "baseline": 0, "value": 357}
+    - {"label": "Repair study retrospective final plan1-503 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plan1-503 review vs writer retained_verified", "baseline": 686, "value": 651}
+    - {"label": "Repair study retrospective final plan1-503 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-503 review vs writer verified", "baseline": 686, "value": 651}
+    - {"label": "Repair study retrospective final plan1-503 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-503 review vs writer whole_pair", "baseline": 40, "value": 36}
+    - {"label": "Repair study retrospective final plan1-503 review vs writer withheld_or_timeout", "baseline": 303, "value": 781}
+    - {"label": "Repair study retrospective final plan1-503 review vs writer wrong", "baseline": 443, "value": 0}
+    - {"label": "Repair study retrospective final plan1-503 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-547 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plan1-547 agreement vs writer retained_verified", "baseline": 1390, "value": 454}
+    - {"label": "Repair study retrospective final plan1-547 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-547 agreement vs writer verified", "baseline": 1390, "value": 457}
+    - {"label": "Repair study retrospective final plan1-547 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-547 agreement vs writer whole_pair", "baseline": 167, "value": 30}
+    - {"label": "Repair study retrospective final plan1-547 agreement vs writer withheld_or_timeout", "baseline": 15, "value": 975}
+    - {"label": "Repair study retrospective final plan1-547 agreement vs writer wrong", "baseline": 27, "value": 0}
+    - {"label": "Repair study retrospective final plan1-547 agreement vs writer wrong_to_verified", "baseline": 0, "value": 3}
+    - {"label": "Repair study retrospective final plan1-547 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plan1-547 retry vs writer retained_verified", "baseline": 1390, "value": 1214}
+    - {"label": "Repair study retrospective final plan1-547 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-547 retry vs writer verified", "baseline": 1390, "value": 1234}
+    - {"label": "Repair study retrospective final plan1-547 retry vs writer verified_to_wrong", "baseline": 0, "value": 39}
+    - {"label": "Repair study retrospective final plan1-547 retry vs writer whole_pair", "baseline": 167, "value": 131}
+    - {"label": "Repair study retrospective final plan1-547 retry vs writer withheld_or_timeout", "baseline": 15, "value": 156}
+    - {"label": "Repair study retrospective final plan1-547 retry vs writer wrong", "baseline": 27, "value": 42}
+    - {"label": "Repair study retrospective final plan1-547 retry vs writer wrong_to_verified", "baseline": 0, "value": 20}
+    - {"label": "Repair study retrospective final plan1-547 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plan1-547 review vs writer retained_verified", "baseline": 1390, "value": 1214}
+    - {"label": "Repair study retrospective final plan1-547 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-547 review vs writer verified", "baseline": 1390, "value": 1214}
+    - {"label": "Repair study retrospective final plan1-547 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-547 review vs writer whole_pair", "baseline": 167, "value": 127}
+    - {"label": "Repair study retrospective final plan1-547 review vs writer withheld_or_timeout", "baseline": 15, "value": 217}
+    - {"label": "Repair study retrospective final plan1-547 review vs writer wrong", "baseline": 27, "value": 1}
+    - {"label": "Repair study retrospective final plan1-547 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-593 agreement vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plan1-593 agreement vs writer retained_verified", "baseline": 1266, "value": 463}
+    - {"label": "Repair study retrospective final plan1-593 agreement vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-593 agreement vs writer verified", "baseline": 1266, "value": 507}
+    - {"label": "Repair study retrospective final plan1-593 agreement vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-593 agreement vs writer whole_pair", "baseline": 139, "value": 33}
+    - {"label": "Repair study retrospective final plan1-593 agreement vs writer withheld_or_timeout", "baseline": 47, "value": 925}
+    - {"label": "Repair study retrospective final plan1-593 agreement vs writer wrong", "baseline": 119, "value": 0}
+    - {"label": "Repair study retrospective final plan1-593 agreement vs writer wrong_to_verified", "baseline": 0, "value": 44}
+    - {"label": "Repair study retrospective final plan1-593 retry vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plan1-593 retry vs writer retained_verified", "baseline": 1266, "value": 1090}
+    - {"label": "Repair study retrospective final plan1-593 retry vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-593 retry vs writer verified", "baseline": 1266, "value": 1200}
+    - {"label": "Repair study retrospective final plan1-593 retry vs writer verified_to_wrong", "baseline": 0, "value": 38}
+    - {"label": "Repair study retrospective final plan1-593 retry vs writer whole_pair", "baseline": 139, "value": 115}
+    - {"label": "Repair study retrospective final plan1-593 retry vs writer withheld_or_timeout", "baseline": 47, "value": 189}
+    - {"label": "Repair study retrospective final plan1-593 retry vs writer wrong", "baseline": 119, "value": 43}
+    - {"label": "Repair study retrospective final plan1-593 retry vs writer wrong_to_verified", "baseline": 0, "value": 110}
+    - {"label": "Repair study retrospective final plan1-593 review vs writer attempts", "baseline": 1432, "value": 1432}
+    - {"label": "Repair study retrospective final plan1-593 review vs writer retained_verified", "baseline": 1266, "value": 1090}
+    - {"label": "Repair study retrospective final plan1-593 review vs writer unchecked", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-593 review vs writer verified", "baseline": 1266, "value": 1090}
+    - {"label": "Repair study retrospective final plan1-593 review vs writer verified_to_wrong", "baseline": 0, "value": 0}
+    - {"label": "Repair study retrospective final plan1-593 review vs writer whole_pair", "baseline": 139, "value": 108}
+    - {"label": "Repair study retrospective final plan1-593 review vs writer withheld_or_timeout", "baseline": 47, "value": 342}
+    - {"label": "Repair study retrospective final plan1-593 review vs writer wrong", "baseline": 119, "value": 0}
+    - {"label": "Repair study retrospective final plan1-593 review vs writer wrong_to_verified", "baseline": 0, "value": 0}
     - {"label": "Repair study transfer 137 ordinary vs original all_four", "baseline": 0, "value": 0}
     - {"label": "Repair study transfer 137 ordinary vs original false_stop", "baseline": 0, "value": 22}
     - {"label": "Repair study transfer 137 ordinary vs original timeout", "baseline": 72, "value": 30}
@@ -10616,12 +11611,12 @@ optimization:
 finetune:
   checkpoint: ""  # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
-  recipe: "competition/metric_twins/claims/act/forecast/scale/results/plan1-503/config.yaml"
+  recipe: "competition/metric_twins/claims/act/forecast/scale/selected.yaml"
   command: "python -m competition.metric_twins.claims.act.forecast.scale.run fit /tmp/repair-fit plan 503"
   dataset: ""  # where your FULL training dataset is, on HuggingFace
   dataset_code: "competition/metric_twins/claims/act/forecast/scale/run.py"
   generated_with: ["OpenAI: GPT-6", "Nebius: DeepSeek V4.1 Flash 1017 fast", "Nebius: GLM-5.3-Flash", "Nebius: Kimi-K3", "Nebius: Kimi-K3.1-Pro", "Nebius: MiniMax-M3.1-Flash", "Nebius: Muse Spark Open", "Nebius: Nemotron 3.5 Super VL", "Nebius: Qwen3.8-27B", "Nebius: deepseek-ai/DeepSeek-V4.1-Flash-1017-fast", "Nebius: zai-org/GLM-5.4"]
-  eval_command: "python -m competition.metric_twins.claims.act.forecast.scale.run evaluate /tmp/repair-one final --weights /tmp/selected"
+  eval_command: "PYTHONPATH=\"${METRIC_TWINS_ROOT:-$PWD}${PYTHONPATH:+:$PYTHONPATH}\" python -m competition.metric_twins.claims.act.forecast.scale.run evaluate \"${METRIC_TWINS_OUTPUT:-/tmp/repair-one}\" final ${METRIC_TWINS_ADAPTER:+--weights \"$METRIC_TWINS_ADAPTER\"}"
   eval_data: ""  # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""  # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
@@ -10669,9 +11664,9 @@ writeup: ""  # address of your writeup on your HuggingFace Space or on Lovable, 
                     # a "Platforms used" section.
 artifacts: ["competition/metric_twins/effort/", "competition/metric_twins/muse/", "competition/metric_twins/claims/"]  # paths with logs, traces or profiles
 agents: [{"name": "Codex", "model": "GPT-6"}]  # coding agents used: - {name: "Claude Code", model: "..."}
-notes: "Private competition draft. Use the entry checkout in the pinned Halo image. The fit command regenerates paths and training data, then calls Halo. Place the selected adapter and weights.sha256 in /tmp/selected. Omit --weights and its path to evaluate original Glimmer. Earlier reviewer, SQL and agent studies remain in the points and research log. Publication links await participant review."
-limitations: "Synthetic paired repairs use a restricted expression language, simulated helpers and a short action protocol. Original Glimmer often exhausts the action budget. Prompt and scripted-controller controls measure that interface effect. Variants share tickets and operation families. The short science check lost two answers. The entry scripts do not exist on the unmodified upstream checkout."
+notes: "Private draft. Run from the entry checkout in the pinned image. For the upstream checkout supply the exported entry evaluator via METRIC_TWINS_ROOT, as described in scale/README.md. Mount the selected adapter and digest at /tmp/selected. For single-model scoring set METRIC_TWINS_ADAPTER to that directory, or leave unset for original Glimmer. Use a fresh METRIC_TWINS_OUTPUT directory each time. The fit command generates its own paths. The longest paired evaluation took 2500 seconds. Publication links await review."
+limitations: "Restricted synthetic wrappers and five held-out operation families. Original Glimmer exhausted its action budget. Prompting and a scripted controller were strong controls. Prediction failed the safety criterion. The retrospective retry uses additional reviewers and actions. ARC-Easy fell by two answers. Three repeats reproduced saved weights at evaluation time. A 20-step partial retrain diverged numerically at step three. Full retraining and GPU execution from the upstream checkout remain unverified."
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
-extra: {"model": "meta-models/Muse-Glimmer-30B"}  # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}
+extra: {"model": "meta-models/Muse-Glimmer-30B", "prediction_safety": "Failed. Prediction solved 346/537 against 271/537 (+13.97 percentage points), with 589 wrong finishes against 205 (+384) across 4296 installations per arm.", "review_scope": "Retrospective selected writer. Agreement retained 550 of 686 correct finishes, withheld 136 and repaired 315 wrong finishes. The 865 accepted finishes contained zero wrong claims.", "fresh_scope": "16 fresh pairs, 128 scripted attempts. Guided original 107 verified and 9 wrong. Agreement 96 verified and 0 wrong. Full writer timed out after 54 episodes.", "fit_check": "20 of 234 steps checked. Loss drift began at step 3. Full refit unverified."}  # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}

@@ -113,3 +113,22 @@ After examining the original results, we fixed four policies for all fifteen wri
 Before generating any answers we fixed four new pairs of operation sequences and four literal sets per pair. The scripted teacher must solve both directions on all four installations. This gives 16 pairs and 128 attempts with familiar primitives, new combinations and new requests. The writer is the previously selected seed 503. The reviewers are guided original Glimmer and prediction seeds 547 and 593. They see only the initial request and starter, which are identical across installations. We reuse their prediction across those installations. Compare all four policies from the retrospective retry. The main safety outcomes are wrong finishes, wrong finishes repaired, and previously correct work lost. Report whole pairs and abstentions too. Count only completed evaluations.
 
 Run `python -m competition.metric_twins.claims.act.forecast.scale.fresh --teacher-only` to verify solvability. For fresh inference add `--generate /tmp/weights --out /tmp/fresh` without the teacher flag. The directory needs plan-503, plan-547 and plan-593, each with its weights and adapter config. The script checks the weight digests. Fit each with the same plan recipe and corresponding seed. Replay uses the four saved action files on CPU.
+
+### Selected training recipe
+
+Use the image digest in [the image check](../december_verification.json) on one H200. Set `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True` and run from the checkout. The trainer reads the pinned upstream Glimmer recipe, regenerates paths and checks the training digest before launching Halo. The [portable YAML](selected.yaml) shows the same settings with fixed example paths. The archived config records the actual worker paths.
+
+```sh
+python -m competition.metric_twins.claims.act.forecast.scale.run fit /tmp/repair-fit plan 503
+bash competition/metric_twins/claims/act/forecast/scale/compare.sh /tmp/refit-eval /tmp/repair-fit/plan-503
+```
+
+For the manifest's single-model command, leave METRIC_TWINS_ADAPTER unset for original Glimmer. Set it to the selected adapter directory for the trained run. Use a fresh output directory each time. Greedy decoding fixes the action choice. Repeated scoring of one adapter measures replay stability. The distinct training seeds are separate fits.
+
+For the upstream checkout, export the evaluation package as described above and set METRIC_TWINS_ROOT to /tmp/repair-tools. The manifest comparison command reads that location. Public access to the selected weights and datasets awaits release.
+
+The optional command `python -m competition.metric_twins.claims.act.forecast.scale.verify_fit /tmp/prefix --steps 20` runs the same fit and deliberately stops it early. It prints the measured prefix and exits nonzero on numerical drift. The [recorded prefix](results/fit-prefix.json) compares rounded trainer output with the [original history](results/plan1-503/trainer_state.json). This check cannot establish the score of a full retrain.
+
+A separate diagnostic uses only the three complete first-turn predictions. We added this check during inference, before scoring, because the writer might hit its time limit. Start every installation from its original state. Apply the same scripted repair and challenge with each prediction separately. Also require agreement between guided original and both prediction adapters. Withholding every answer gives zero coverage. Report wrong, verified, withheld and whole pairs together. Run `python -m competition.metric_twins.claims.act.forecast.scale.fresh_control`.
+
+The fresh writer timed out. The partial log contains all initial actions and 54 completed episodes. The planned full retry comparison has no score. The diagnostic also reports two exploratory rows added after scoring, majority agreement and the selected writer's initial prediction with the same script. To collect a new complete run, use an empty output directory. Keep it separate from the archived partial run. The original diagnostic replays the archived files.

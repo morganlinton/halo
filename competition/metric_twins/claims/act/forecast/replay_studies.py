@@ -8,7 +8,7 @@ from pathlib import Path
 from ...finish import regression
 from .recovery import report as recovery
 from .recovery import rule
-from .scale import challenge, checks, external_report, transfer_check
+from .scale import challenge, checks, external_report, fresh, fresh_control, retry_review, transfer_check
 from .scale import report as scale
 from .sources import report as sources
 
@@ -51,6 +51,11 @@ def studies():
                     raise ValueError(f"Primary scores changed for {name}")
         check(root / f"{split}-checks.json", checks.summarize(root, split))
     check(root / "transfer-check.json", transfer_check.summarize())
+    check(root / "retry-review.json", {s: retry_review.summarize(s) for s in ("dev", "final")})
+    prospective = ROOT / "scale/fresh_results"
+    check(prospective / "control.json", fresh_control.summarize(prospective))
+    if (prospective / "summary.json").exists():
+        check(prospective / "summary.json", {"teacher": fresh.verify(), "policies": fresh.score(prospective)})
     for folder in sorted((ROOT / "scale/repeats").glob("paired*")):
         saved = json.loads((folder / "summary.json").read_text())
         for arm in ("base", "trained"):

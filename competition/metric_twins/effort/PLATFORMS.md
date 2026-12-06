@@ -90,3 +90,5 @@ Two Modal CPU launches covered verification. The first stopped during archive se
 ## Repair and version studies
 
 The [December ledger](../claims/act/forecast/DECEMBER.md) covers subsequent Modal and Hugging Face training, Nebius generation and Linkup source discovery.
+
+Linkup also supplied 2,297 searches for the [Python version checks](../claims/act/forecast/boundaries/README.md). The December ledger separates retrieval costs from training and records the incomplete Modal runs.

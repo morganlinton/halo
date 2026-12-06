@@ -3,6 +3,7 @@
 set -euo pipefail
 out=${1:?output directory}
 weights=${2:?adapter directory}
+export PYTHONPATH="${METRIC_TWINS_ROOT:-$PWD}${PYTHONPATH:+:$PYTHONPATH}"
 module=competition.metric_twins.claims.act.forecast.scale
 mkdir "$out"
 python3 -m "$module.run" evaluate "$out/base" final

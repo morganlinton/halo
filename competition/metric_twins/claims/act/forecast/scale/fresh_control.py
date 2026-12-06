@@ -4,9 +4,10 @@ import argparse
 import json
 import sys
 from collections import Counter
+from itertools import combinations
 from pathlib import Path
 
-from .fresh import sessions, verify
+from .fresh import replay_writer, sessions, verify
 from .retry_review import agrees, approve, retry
 from .review import plans
 from .world import ROOT, Episode, grade
@@ -22,13 +23,24 @@ def summarize(root):
         if set(values) != keys:
             raise ValueError("Incomplete predictions")
         reviewers[name] = values
+    partial = root / "writer-partial.jsonl.gz"
+    trace = replay_writer(partial)
+    selected = plans(partial)
+    if set(selected) != set(states) or sum(e.done or len(e.history) == 7 for e in trace.values()) != 54:
+        raise ValueError("Unexpected partial writer coverage")
     result = {}
-    for name in (*reviewers, "agreement"):
+    for name in (*reviewers, "agreement", "selected_first", "majority"):
         totals = Counter(attempts=len(states), wrong=0, verified=0, withheld=0)
         pairs = Counter()
         for key, original in states.items():
             first = key.rsplit("/", 1)[0] + "/00"
-            prediction = reviewers["guided" if name == "agreement" else name][first]
+            votes = [values[first] for values in reviewers.values()]
+            if name == "selected_first":
+                prediction = selected[key]
+            elif name == "majority":
+                prediction = next((a for a, b in combinations(votes, 2) if agrees(a, b)), None)
+            else:
+                prediction = reviewers["guided" if name == "agreement" else name][first]
             if name == "agreement" and not all(agrees(prediction, reviewers[v][first]) for v in ("second", "third")):
                 totals["withheld"] += 1
                 continue

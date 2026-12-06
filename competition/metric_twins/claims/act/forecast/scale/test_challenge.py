@@ -1,4 +1,6 @@
 from .challenge import challenge, review
+from .fresh import sessions, verify
+from .retry_review import agrees
 
 
 def test_probe_exposes_loss_of_preexisting_tildes():
@@ -15,16 +17,12 @@ def test_probe_exposes_loss_of_preexisting_tildes():
 
 
 def test_agreement_requires_more_than_a_matching_example():
-    from .retry_review import agrees
-
     assert agrees("x.replace('a','b')", "x.replace('a','b').replace('a','b')")
     assert not agrees("x.removeprefix('a')", "x.replace('a','')")
     assert not agrees(None, "x")
 
 
 def test_fresh_teacher_and_identical_initial_observations():
-    from .fresh import sessions, verify
-
     assert verify() == 128
     states = sessions()
     for key, state in states.items():
