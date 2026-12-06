@@ -17,15 +17,15 @@ Prediction gained 13.97 percentage points across 537 pair attempts and made 384 
 
 **We kept the development choice**, prediction seed 503. It verified 686 finishes and timed out 303 times. Original Glimmer timed out throughout. Guided original with scripted actions solved 134 pairs. The selected adapter scored 30/32 on ARC-Easy against 32/32 originally.
 
-**Independent review trades coverage for safety.** In retrospective replay, guided Glimmer and two agreeing adapters plus a scripted retry verified 865 finishes with zero wrong. They repaired 315 mistakes, withheld 136 previously correct finishes and solved 38 pairs. On 16 fresh pairs, requiring agreement cut wrong finishes from nine to zero and verified finishes from 107 to 96 with scripted repair. The full fresh agent run timed out. In a separate replay, DeepSeek and the script alone verified 1,212 of 1,432 with zero wrong. The trained writer added no demonstrated safety advantage.
+**All 443 selected wrong finishes began with an incorrect prediction.** In retrospective replay, guided Glimmer and two agreeing adapters plus a scripted retry verified 865 finishes with zero wrong. They repaired 315 mistakes, withheld 136 previously correct finishes and solved 38 pairs. On 16 fresh pairs, requiring three predictions to agree cut wrong finishes from 9 to 0 and cost 11 verified finishes (107 to 96) with scripted repair. The full fresh agent run timed out. In a separate replay, DeepSeek and the script alone verified 1,212 of 1,432 with zero wrong. The trained writer added no demonstrated safety advantage.
 
-Three H200 reruns matched both action logs exactly. Retraining matched the data and configuration but loss diverged at step three. Mount the adapter and digest at `/tmp/selected` in the pinned Halo image.
+Three H200 reruns matched both action logs exactly. The partial refit diverged at step three for an unresolved reason. Full retraining remains unverified. Mount the adapter and digest at `/tmp/selected` in the pinned Halo image.
 
 ```sh
 bash competition/metric_twins/claims/act/forecast/scale/compare.sh /tmp/repair-eval /tmp/selected
 ```
 
-[Recipe](metric_twins/claims/act/forecast/scale/README.md) · [Results, sources and platforms](metric_twins/claims/act/forecast/DECEMBER.md). We reused Halo, Meta weights, ARC-Easy and Python references. Public fork branch and publication links await review.
+[Judge rerun](metric_twins/claims/act/forecast/scale/RERUN.md) · [Review checklist](MORGAN_REVIEW.md) · [Results, sources and platforms](metric_twins/claims/act/forecast/DECEMBER.md). We reused Halo, Meta weights, ARC-Easy and Python references. Linkup informed 64 separate Python version pairs. The scripted teacher passed 512 cases. Glimmer has no score on them. Public links and branch await review.
 
 ## Acknowledgment
 

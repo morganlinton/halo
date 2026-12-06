@@ -103,13 +103,13 @@ All three [paired rehearsals](scale/repeats) reproduced both original action log
 
 ## Posted credit changes
 
-Balances checked December 6 around 09:27–09:29 Pacific. Nebius still displayed its 16:02 UTC refresh, before the external review calls. The last Modal reading followed CPU verification. Charges can settle later. These are account-wide changes from the campaign opening balances.
+Balances checked December 6 around 09:40 Pacific before the last CPU check. The balances include account-wide activity and may lag. Charges can settle later. These are account-wide changes from the campaign opening balances.
 
 | Provider | Opening USD | Posted balance USD | Decrease USD |
 | --- | ---: | ---: | ---: |
-| Modal | 90.89 | 0.36 | 90.53 |
+| Modal | 90.89 | 0.34 | 90.55 |
 | Hugging Face | 95.50 | 0.42 | 95.08 |
-| Nebius | 99.80 | 1.86 | 97.94 |
+| Nebius | 99.80 | 0.78 | 99.02 |
 | Linkup after coupon | 120.000 | 0.708 | 119.292 |
 
 The [job ledger](provider_runs.json) covers the three scaled studies, general check and rehearsals. Its 44 Hugging Face jobs used 65,772 running seconds, an estimated $91.35 at $5 per hour. The Modal subtotal of $79.12911536 covers posted hourly records through the interval starting at 15:00 UTC. Later usage, CPU checks and other experiments can fall outside this ledger. A zero for a recent Modal job means no charge had posted in the hourly export.
@@ -184,7 +184,7 @@ First-call review and retry fixed 391 wrong claims and withheld 93 previously co
 
 We also explored asking Glimmer to approve only the additional predictions. Keeping the original 304 plans and requiring guided original agreement on additions yielded 1,324 verified, zero wrong and 161 whole pairs. Prediction seeds 503, 547 and 593 yielded 1,264/4/146, 1,336/0/165 and 1,320/0/161 respectively in that same order of metrics. Only one beat guided original on verified finishes with no wrong claims. The chosen seed let four mistakes through. The [complete comparison](scale/independent_results/fallback.json) includes ordinary and comparison training. An absent first-turn plan cannot vote, which disadvantages policies that start with another action. We made no new checkpoint selection.
 
-The larger first pass used 159,652 input and 261,161 output tokens. The second calls used 24,239 input tokens including 3,456 cached, and 115,246 output tokens. At the [listed Nebius rates](https://nebius.com/models/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast), retained responses cost an estimated $0.0653832 on the fresh check, $0.7225776 on the larger check and $0.289101672 on second calls. The total estimate is $1.077062472. A collection interrupted by HTTP 529 resumed from saved replies. Billing can include attempts without saved usage. Do not add this estimate to an account balance change without checking settlement.
+The larger first pass used 159,652 input and 261,161 output tokens. The second calls used 24,239 input tokens including 3,456 cached, and 115,246 output tokens. At the [listed Nebius rates](https://nebius.com/models/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast), retained responses cost an estimated $0.0653832 on the fresh check, $0.7225776 on the larger check and $0.289101672 on second calls. The total estimate is $1.077062472. A collection interrupted by HTTP 529 resumed from saved replies. Billing can include attempts without saved usage. The posted balance subsequently dropped from $1.86 to $0.78, consistent with the estimate rounded to cents. The table already includes that decrease.
 
 ### What a clean checkout reproduced
 
@@ -195,3 +195,19 @@ With the entry evaluator exported beside clean upstream db5cca3f2, the training 
 The private handoff keeps publication fields empty. Before release, confirm attribution and team membership, the public fork branch and App access, model and dataset destinations, the public writeup, post and partner demonstration links. Check which partner materials and trajectories apply. Keep the development selection and the failed safety outcome visible. The [competition page](https://whitecircle.com/halo/competition) lists December 13 while the repository README still lists December 10. Confirm the exact cutoff against the latest organizer announcement.
 
 The [final pinned image check](private_verification.json) ran on Modal CPU at the same commit. Ruff passed. The project suite reported 315 passed, three warnings and 11 passing subtests. Full offline replay passed in 194.47 seconds. We checked the frozen version catalog, reference hashes and overlap screen separately. The upstream conventions failures described above remain outside this project test count. Subsequent edits record the checks and clarify the draft. GitHub showed one collaborator and one commit author. No public remote was configured.
+
+### Why did the writer stop incorrectly?
+
+We replayed all three one-pass prediction seeds. The [audit](scale/results/finish-audit.json) classifies each wrong finish using the first prediction and verifies each incorrect plan with a concrete counterexample. Reference answers enter grading only. Of 589 wrong finishes, 578 began with a wrong plan and 11 began with a correct one. None of the incorrect plans exactly implemented the reversed request. This association cannot prove causation.
+
+For seed 503 all 443 wrong finishes across 210 distinct requests began with an incorrect plan. In one case the request required deleting C and replacing L with #. The prediction only deleted C. On input L both wrappers and the prediction returned L. The required output was #. Testing against the same mistaken plan could never identify that omission.
+
+We retrospectively tried two approval rules without changing any edits. The first challenges the final patch against the writer's own prediction. The second requires different predicted functions for the two opposing requests on the same installation. This second rule requires access to paired prompts. Rejected finishes count as unresolved. Run `python -m competition.metric_twins.claims.act.forecast.scale.finish_audit`.
+
+| Seed | Original verified / wrong | Self-check | Distinct plans | Both |
+| --- | ---: | ---: | ---: | ---: |
+| 503 | 686 / 443 | 556 / 205 | 675 / 414 | 556 / 192 |
+| 547 | 1385 / 27 | 1382 / 7 | 1385 / 27 | 1378 / 7 |
+| 593 | 1266 / 119 | 1243 / 58 | 1250 / 119 | 1227 / 58 |
+
+Together the rules withheld 332 wrong and 176 correct finishes. Whole pairs stayed at 40, 167 and 139. The rules repaired no code. These results reuse examined traces. A future test should derive independent checks for each requested operation and freeze them before collecting new predictions. The original safety criterion remains failed.

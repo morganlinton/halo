@@ -1,4 +1,5 @@
 from .challenge import challenge, review
+from .finish_audit import distinct, opposite
 from .fresh import sessions, verify
 from .fresh_control import matched
 from .retry_review import agrees
@@ -34,3 +35,12 @@ def test_fresh_teacher_and_identical_initial_observations():
 def test_random_control_keeps_installations_of_each_request_together():
     groups = {"a": (4, 3), "b": (2, 0), "c": (2, 1)}
     assert matched(groups, 4) == {"1": 1, "3": 1}
+
+
+def test_reversal_requires_two_semantically_distinct_plans():
+    key = "pair/0/01"
+    assert opposite(key) == "pair/1/01"
+    assert opposite(opposite(key)) == key
+    assert not distinct("x", None)
+    assert not distinct("x", "x.replace('a','a')")
+    assert distinct("x.removeprefix('a')", "x.removesuffix('a')")

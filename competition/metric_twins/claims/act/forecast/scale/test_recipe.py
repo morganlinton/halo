@@ -6,6 +6,7 @@ import yaml
 
 from competition.metric_twins.muse import train
 
+from .drift import FIELDS, compare
 from .run import prepare
 from .world import ROOT
 
@@ -30,3 +31,11 @@ def test_actual_halo_launch_matches_portable_recipe(tmp_path, monkeypatch):
     expected = yaml.safe_load((ROOT / "selected.yaml").read_text())
     expected.update(dataset=[str(tmp_path.resolve() / "vanilla.jsonl")], output_dir=str(target.resolve()))
     assert yaml.safe_load(recipe.read_text()) == expected
+
+
+def test_training_prefix_distinguishes_rounding_from_drift():
+    original = [{**dict.fromkeys(FIELDS, 1.23449), "step": 1}]
+    replay = [{**dict.fromkeys(FIELDS, 1.234), "step": 1, "matches": True}]
+    assert not any(compare(original, replay)["first_displayed_difference"].values())
+    replay[0].update(loss=1.235, matches=False)
+    assert compare(original, replay)["first_displayed_difference"]["loss"]["step"] == 1

@@ -32,6 +32,8 @@ def retry_points(label, policies):
 
 
 def points():
+    for seed, audit in read("scale/results/finish-audit.json").items():
+        yield from retry_points(f"finish audit seed {seed}", audit["policies"])
     history = read("scale/results/plan1-503/trainer_state.json")["log_history"]
     for row in read("scale/results/fit-prefix.json")["steps"]:
         step = row["step"]
