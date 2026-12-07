@@ -21,3 +21,23 @@ At the same retry budget, stricter voting sacrificed 187 verified finishes and 4
 The interrupted transfer job recorded no natural seven-action timeouts among its 54 complete episodes. The other 74 are censored. Four actions is the longest common horizon observed for every unfinished writer. Replaying only those prefixes across 128 installations gave 17/0/111 under either vote, 100/0/28 with recovery and 96/0/32 with strict recovery. Three actions gave identical totals. Starting directly with the script and either vote also gave 100/0/28. These are previously examined requests and simulated early stops. We have no full seven-action transfer score.
 
 For a decisive test, fix the retry allowance and thresholds before collecting independent tickets. Compare with the script alone at the same budget. Measure wrong finishes, handoffs and whole pairs, including every timeout.
+
+## What if the writer stops earlier?
+
+We proposed retrying timeouts after inspecting handoffs and the shared error. The rule uses only a timeout, the original installation, the guided prediction and the usual vote. It contains no exception for a request, family or seed. Its selection and evaluation reuse the same evidence.
+
+Run `python -m competition.metric_twins.claims.act.forecast.scale.interruptions`. Each row counts only interrupted attempts. Compare retry with handing all of them off at the same external stop. The prompt always allowed seven actions. These prefixes cannot predict how a writer told about a shorter deadline would adapt.
+
+| Stop after action | Extra verified | Extra wrong | Still unresolved among interrupted |
+| --- | ---: | ---: | ---: |
+| 1 or 2 | 3592 | 2 | 702 |
+| 3 or 4 | 2873 | 2 | 576 |
+| 5 | 1382 | 2 | 290 |
+| 6 | 1379 | 2 | 290 |
+| 7 | 290 | 0 | 75 |
+
+At every earlier stop the fallback admits the same reversed substitution for writers 503 and 593. At seven actions these writers already finished that installation, so the two errors count against candidate 1 before timeout recovery runs. The zero incremental errors at seven depend on which cases time out. Counting the earlier errors again on top of the two at seven would double count them.
+
+Development replay recovered all seven natural timeouts (0, 4 and 3 by seed). We used development for selection. On the separate transfer run, none of 54 complete traces timed out. Of 74 interrupted traces, the frozen fallback would verify 59 and withhold 15 if all timed out. The actual incremental gain at seven is bounded by **0 to 59**. Zero remains possible. This bound uses the saved votes and says nothing about errors in eventual writer finishes.
+
+The 64 Linkup pairs check version behavior with a scripted teacher. They lack matched Glimmer actions and votes. More sources or substitute teachers cannot measure this timeout policy. A prospective test needs disjoint source families, scripted solvability, frozen thresholds, complete writer traces and the same reviewers. Keep candidate 1 pending that test.

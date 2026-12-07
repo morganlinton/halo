@@ -14,7 +14,7 @@
 
 Writer 503 went from **443 wrong alone → 39 with retry → 1 with either → 0 with both**. Unanimity cost 1,495 correct finishes pooled. Both errors repeated one reversed substitution. Writer 503 was already wrong. Scripted retry replaced writer 593’s correct repair.
 
-**Why keep either vote?** Of 970 handoffs, 365 timed out, 365 failed retry and 240 lacked a vote. Retrying timeouts recovered 290 correct finishes in replay. The [stricter replacement rule](metric_twins/claims/act/forecast/COVERAGE.md#require-both-votes-on-replacement-repairs) with timeout retries gave 3,427 / 0 / 869. We designed it after seeing both errors and it lost correct finishes on two seeds. Keep it and the DeepSeek veto exploratory.
+**Why keep either vote?** Of 970 handoffs, 365 timed out, 365 failed retry and 240 lacked a vote. [Timeout recovery](metric_twins/claims/act/forecast/scale/ROBUSTNESS.md#what-if-the-writer-stops-earlier) reached 3,614 / 2 / 680. Keep it exploratory. At shorter simulated cutoffs the retry itself admitted both familiar errors. The [stricter replacement rule](metric_twins/claims/act/forecast/COVERAGE.md#require-both-votes-on-replacement-repairs) with timeout retries gave 3,427 / 0 / 869. We designed it after seeing both errors and it lost correct finishes on two seeds. Keep it and the DeepSeek veto exploratory.
 
 ### Morgan’s approvals
 
