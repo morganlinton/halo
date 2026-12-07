@@ -27,3 +27,23 @@ Across the other four training conditions, keeping missing also catches two per 
 Development had no flagged approvals (1121/0/31) and no external predictions here. On different operations only 54 writer episodes finished (41/0/13, no flags). The other 74 are censored. A separate scripted repair with voting covers all 128 (100/0/28, four flags, unchanged). Without voting the script scores 107/9/12. Even checking every approval with the true answer misses all nine errors. Each passes that input and fails on another. Requiring an external prediction there leaves 103/9/16.
 
 Before promotion, freeze the queue and missing policy, collect predictions on unseen requests before grading, and test multiple distinguishing inputs. Count distinct failures and correct approvals lost.
+
+## Which evidence came first?
+
+The external prediction archive (68a56cb8) precedes the shared-error report (27bc54b9) in Git history. The veto analysis (9893ea92) follows both. The predictions were available independently of this analysis, but the choice to check these approvals on this input was retrospective.
+
+We also searched the raw message content from `independent.prompts` for each exact expected output. None appeared in 358 final prompts. Eight of 32 transfer outputs occurred as substrings of the supplied input itself. Masking that input removed all eight matches. This checks literal exposure only. The reference-disabled test and the transfer failures are stronger evidence about what the rule actually does.
+
+## Does transfer reuse a known solution?
+
+Run `python -m competition.metric_twins.claims.act.forecast.scale.probe_overlap`. We compare train, development, final and transfer in that order. None repeats earlier request text or probe strings. We also rename literal characters in order of first appearance while preserving operation order, prefix and suffix operators, multiplicity and reuse. All 96 development requests share a training pattern. None of the 358 final requests matches an earlier pattern. Four of 32 transfer requests match a final pattern. This screen cannot establish semantic independence or exclude teacher pretraining exposure.
+
+Removing those four leaves 112 installations. The ungated script gives 91 correct, nine wrong and 12 open before and after a perfect single-input check. All nine misses survive, spanning three requests. This tests input coverage. It does not estimate a fresh end-to-end writer score.
+
+## What belongs in the headline?
+
+For writer 503, review and one scripted retry cut wrong finishes from 443 to 39. Across three writers the vote rule left 3,324 correct, two wrong and 970 open. Prediction training alone failed the safety criterion with 384 extra wrong finishes. The development-selected writer solved 40/179 held-out whole pairs.
+
+Independent retraining remains unverified. Loss and gradient norm first differed at step three for unknown reasons. The repeat stopped at step 20 of 234. A fresh seed-503 fit and paired evaluation of those new weights is estimated at $7.51–$7.66. See [rerun details](RERUN.md).
+
+For private release preparation, run `python -m competition.metric_twins.claims.act.forecast.scale.release_draft /tmp/halo-review` from the pre-release root with PyYAML and an unused output directory. This renders both submission documents together. It checks every measurement survives the more compact YAML layout. It leaves publication fields unchanged and review off. The historical size limit leaves room for one final manifest revision.
