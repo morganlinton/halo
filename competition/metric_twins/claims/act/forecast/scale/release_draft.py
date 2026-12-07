@@ -7,22 +7,30 @@ from pathlib import Path
 
 import yaml
 
+TRANSFER = (
+    "On a separate repair script without voting, we excluded four requests with repeated operation patterns. "
+    "Before and after checking one input against its true answer, the same 112 attempts gave "
+    "91 correct, nine wrong and 12 unresolved. All nine mistakes passed that input."
+)
 PROBE = (
-    "Exploratory veto after inspecting both errors. Correct/wrong/open across seeds 503, 547 and 593 "
-    "went from 3324/2/970 to 3324/0/972 if missing predictions pass, or 3299/0/997 if held. "
-    "91 of 116 flagged approvals had predictions. Both catches repeat one installation. "
-    "Excluding four transfer requests with repeated operation patterns leaves 91/9/12 on 112 scripted attempts, even with perfect probe answers. See scale/EXPECTED.md."
+    "Keep the vote rule. Exploratory veto designed after inspecting both errors. Correct/wrong/open across "
+    "seeds 503, 547 and 593 went from 3324/2/970 to 3324/0/972 if missing predictions pass, or 3299/0/997 "
+    "if held. Only 91 of 116 flagged approvals had predictions. Both catches repeat one installation. "
+    + TRANSFER
+    + " See competition/metric_twins/claims/act/forecast/scale/EXPECTED.md."
 )
 HANDOFF = (
+    "Prediction training failed the safety criterion with 384 additional wrong finishes. The development-selected "
+    "writer solved 40/179 held-out whole pairs. Independent retraining remains unverified. Loss and gradient "
+    "norm diverged at step three for unknown reasons. The repeat stopped at step 20 of 234. A new seed-503 "
+    "fit and paired evaluation is estimated at $7.51–$7.66. See scale/RERUN.md. "
     "970 unresolved attempts comprise 365 writer timeouts, 365 retries without approval and 240 claims "
-    "without agreement. A new seed-503 fit through step 234 plus paired evaluation is estimated at "
-    "$7.51–$7.66. See scale/RERUN.md and scale/DECISION.md."
+    "without agreement. See scale/DECISION.md."
 )
 NOTE = (
-    "We kept the vote rule. A [retrospective output check](metric_twins/claims/act/forecast/scale/EXPECTED.md) "
-    "caught both repeats. Allowing missing predictions left 3,324 correct, zero wrong and 972 open. "
-    "Withholding those claims left 3,299 correct, zero wrong and 997 open. Even perfect answers on one input "
-    "missed all nine errors in 112 scripted transfer attempts after excluding repeated operation patterns."
+    "We kept the vote rule. We designed the [output check](metric_twins/claims/act/forecast/scale/EXPECTED.md) "
+    "after seeing both errors. It caught only those repeats. Accepting 25 claims without predictions left "
+    "3,324 correct, zero wrong and 972 open. Withholding them left 3,299 correct, zero wrong and 997 open. " + TRANSFER
 )
 OPEN = (
     "Of 970 unresolved attempts, 365 timed out, 365 still lacked approval after retry and 240 lacked a matching "
