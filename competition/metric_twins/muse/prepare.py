@@ -7,16 +7,17 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from transformers import AutoTokenizer
-
 from ..questions import messages
-from .predict import MODEL, REVISION, TEMPLATE
 
 # Same text Glimmer's official template supplies when the conversation has no system turn.
 DEFAULT = {"role": "system", "content": "You are a helpful AI assistant.\nKnowledge cutoff: 2026-01-04."}
 
 
 def render_training(training, out, snapshot, expected):
+    from transformers import AutoTokenizer  # noqa: PLC0415
+
+    from .predict import MODEL, REVISION, TEMPLATE  # noqa: PLC0415
+
     out.mkdir(exist_ok=True, parents=True)
     tokenizer = AutoTokenizer.from_pretrained(snapshot or MODEL, revision=REVISION)
     tokenizer.chat_template = TEMPLATE.read_text()

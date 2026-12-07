@@ -69,6 +69,17 @@ def render(entry, output):
     if json.dumps(yaml.safe_load(raw), sort_keys=True) != json.dumps(expected, sort_keys=True):
         raise ValueError("Manifest changed beyond the two disclosures")
     for prefix, replacement in (
+        (
+            "Run saved replay locally.",
+            "For CPU replay use a full clone, Python 3.12 and PyYAML. The tests also use pytest "
+            "(verified with PyYAML 6.0.4 and pytest 9.2.0). The first command below replays saved votes. "
+            "The second compares the writer with base on one H200 in the "
+            "[pinned image](metric_twins/claims/act/forecast/scale/RERUN.md). "
+            "Only writer 503 ships. For the final entry use `finetune.checkpoint` at the selected revision "
+            "in `extra.release_revisions`. The private status in the rehearsal notes predates publication. "
+            "Mount the adapter at `/tmp/selected`, verify the config and digest as documented, "
+            "and use a fresh output directory each time.",
+        ),
         ("## What post-training contributed", NOTE + "\n\n## What post-training contributed"),
         ("The strongest use of trained predictions", OPEN),
         ("**Full retraining remains unverified.", REFIT),
