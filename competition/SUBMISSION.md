@@ -18,7 +18,7 @@ I picked the model before testing, using the first seed of the training method t
 
 ## Reproduce
 
-Use the entry checkout and the pinned Halo Hopper image with one H200. The command downloads the selected adapter without a token. For a staged copy set `MT_ADAPTER` to its absolute directory. Set `MT_OUTPUT` to a fresh directory outside the checkout or let the command create one. The comparison checks both files and runs both models at seeds 41, 42 and 43. The measured H200 comparison took 773 seconds with staged weights. I tested the new download wrapper separately on CPU. Cold runtime is unknown. For upstream, point `METRIC_TWINS_ROOT` at the full entry checkout. For offline replay use the held-out results link above.
+Use the entry checkout and the pinned Halo Hopper image with one H200. The command downloads the selected adapter without a token. For a staged copy set `MT_ADAPTER` to its absolute directory. Set `MT_OUTPUT` to a fresh directory outside the checkout or let the command create one. The comparison checks both files and runs both models at seeds 41, 42 and 43. The comparison took 773 seconds on Hugging Face Jobs with staged weights. I used Modal for separate tests of longer answers and ranking. I tested the new download wrapper separately on CPU. Cold runtime is unknown. For upstream, point `METRIC_TWINS_ROOT` at the full entry checkout. For offline replay use the held-out results link above.
 
 ```sh
 (cd "${METRIC_TWINS_ROOT:-$PWD}" && python -B -m competition.metric_twins.effort.score --paired)
