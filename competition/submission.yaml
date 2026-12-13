@@ -539,7 +539,7 @@ builds_on:
 - https://huggingface.co/meta-models/Muse-Glimmer-30B/tree/1297fd7dfeac4598948a5d15886968435c81c2b7
 - examples/sft/muse_glimmer/muse-glimmer-30b-ultrachat-lora.yaml
 - https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2
-writeup: "https://huggingface.co/spaces/morganlinton/metric-twins-sql"
+writeup: "https://huggingface.co/spaces/morganlinton/what-counts-as-done"
 artifacts:
 - competition/metric_twins/effort/
 agents:

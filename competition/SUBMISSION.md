@@ -14,7 +14,7 @@ I picked the model before testing, using the first seed of the training method t
 
 **Limits.** The result depends on the prompt and budget. With worked examples on a separate routing quiz, base led 9 pairs to 5. On changed requests with 8,192 tokens and a choice of response channel, base answered 29 correctly and the adapter 13. A same-seed refit solved 11 development pairs versus 14 for the original. These synthetic logs cannot rank real agents. My separate repair writer failed its safety criterion. I make no safety claim here.
 
-[Fixed plan](metric_twins/effort/FINAL_PROTOCOL.md) · [All held-out results](metric_twins/effort/held_out/README.md) · [Later controls](metric_twins/effort/transfer-counts.json) · [Reused work and versions](submission.yaml)
+[Interactive writeup](https://huggingface.co/spaces/morganlinton/what-counts-as-done) · [Fixed plan](metric_twins/effort/FINAL_PROTOCOL.md) · [All held-out results](metric_twins/effort/held_out/README.md) · [Later controls](metric_twins/effort/transfer-counts.json) · [Reused work and versions](submission.yaml)
 
 ## Reproduce
 
