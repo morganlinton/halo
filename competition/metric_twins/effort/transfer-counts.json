@@ -1,0 +1,190 @@
+{
+  "scope": "Supplementary archived controls on the same SQL adapter. Only summary counts are included for these later, separate experiments. They are outside the reproduce command.",
+  "points": [
+    {
+      "label": "Held-out answerable_single_accuracy /48",
+      "baseline": 19,
+      "value": 36
+    },
+    {
+      "label": "Held-out valid_sql_per_answerable /48",
+      "baseline": 43,
+      "value": 48
+    },
+    {
+      "label": "Held-out runnable wrong /48",
+      "baseline": 24,
+      "value": 12
+    },
+    {
+      "label": "Routing plain pairs",
+      "baseline": 2,
+      "value": 5
+    },
+    {
+      "label": "Routing plain singles",
+      "baseline": 10,
+      "value": 13
+    },
+    {
+      "label": "Routing plain runnable",
+      "baseline": 17,
+      "value": 19
+    },
+    {
+      "label": "Routing plain wrong",
+      "baseline": 7,
+      "value": 6
+    },
+    {
+      "label": "Routing worked pairs",
+      "baseline": 9,
+      "value": 5
+    },
+    {
+      "label": "Routing worked singles",
+      "baseline": 19,
+      "value": 14
+    },
+    {
+      "label": "Routing worked runnable",
+      "baseline": 19,
+      "value": 19
+    },
+    {
+      "label": "Routing worked wrong",
+      "baseline": 0,
+      "value": 5
+    },
+    {
+      "label": "Fresh fit on original SQL quiz pairs",
+      "baseline": 4,
+      "value": 14
+    },
+    {
+      "label": "Fresh fit on original SQL quiz singles",
+      "baseline": 19,
+      "value": 37
+    },
+    {
+      "label": "Fresh fit on original SQL quiz runnable",
+      "baseline": 43,
+      "value": 48
+    },
+    {
+      "label": "Fresh fit on original SQL quiz wrong",
+      "baseline": 24,
+      "value": 11
+    },
+    {
+      "label": "Generation cap 1024, free, familiar, pairs",
+      "baseline": 0,
+      "value": 5
+    },
+    {
+      "label": "Generation cap 1024, free, familiar, correct",
+      "baseline": 0,
+      "value": 25
+    },
+    {
+      "label": "Generation cap 1024, free, familiar, wrong",
+      "baseline": 0,
+      "value": 1
+    },
+    {
+      "label": "Generation cap 1024, free, familiar, invalid",
+      "baseline": 32,
+      "value": 6
+    },
+    {
+      "label": "Generation cap 1024, free, changed, pairs",
+      "baseline": 0,
+      "value": 2
+    },
+    {
+      "label": "Generation cap 1024, free, changed, correct",
+      "baseline": 0,
+      "value": 13
+    },
+    {
+      "label": "Generation cap 1024, free, changed, wrong",
+      "baseline": 0,
+      "value": 9
+    },
+    {
+      "label": "Generation cap 1024, free, changed, invalid",
+      "baseline": 32,
+      "value": 10
+    },
+    {
+      "label": "Generation cap 1024, direct, familiar, pairs",
+      "baseline": 2,
+      "value": 4
+    },
+    {
+      "label": "Generation cap 1024, direct, familiar, correct",
+      "baseline": 20,
+      "value": 26
+    },
+    {
+      "label": "Generation cap 1024, direct, familiar, wrong",
+      "baseline": 8,
+      "value": 2
+    },
+    {
+      "label": "Generation cap 1024, direct, familiar, invalid",
+      "baseline": 4,
+      "value": 4
+    },
+    {
+      "label": "Generation cap 1024, direct, changed, pairs",
+      "baseline": 0,
+      "value": 2
+    },
+    {
+      "label": "Generation cap 1024, direct, changed, correct",
+      "baseline": 13,
+      "value": 13
+    },
+    {
+      "label": "Generation cap 1024, direct, changed, wrong",
+      "baseline": 9,
+      "value": 10
+    },
+    {
+      "label": "Generation cap 1024, direct, changed, invalid",
+      "baseline": 10,
+      "value": 9
+    },
+    {
+      "label": "Generation cap 8192, free, changed, pairs",
+      "baseline": 6,
+      "value": 2
+    },
+    {
+      "label": "Generation cap 8192, free, changed, correct",
+      "baseline": 29,
+      "value": 13
+    },
+    {
+      "label": "Generation cap 8192, free, changed, wrong",
+      "baseline": 0,
+      "value": 9
+    },
+    {
+      "label": "Generation cap 8192, free, changed, invalid",
+      "baseline": 3,
+      "value": 10
+    },
+    {
+      "label": "Aggregation complete pairs /32",
+      "baseline": 3,
+      "value": 0
+    },
+    {
+      "label": "METR comparison executions correct /2280",
+      "baseline": 1710,
+      "value": 190
+    }
+  ]
+}

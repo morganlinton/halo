@@ -1,0 +1,12 @@
+{
+  "vanilla": {
+    "rows": 192,
+    "tokens": 64700,
+    "longest": 372
+  },
+  "paired": {
+    "rows": 96,
+    "tokens": 64604,
+    "longest": 736
+  }
+}

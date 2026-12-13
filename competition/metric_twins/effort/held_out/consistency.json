@@ -1,0 +1,63 @@
+{
+  "vanilla": {
+    "total_across_seeds": 50,
+    "solved_every_seed": [
+      "test-attempt_meta-0-retry",
+      "test-attempt_meta-0-review",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-1-rate",
+      "test-attempt_meta-1-review",
+      "test-attempt_meta-2-retry",
+      "test-attempt_meta-2-review",
+      "test-campaign-0-retry",
+      "test-campaign-0-review",
+      "test-campaign-1-cost",
+      "test-campaign-1-rate",
+      "test-campaign-1-review",
+      "test-campaign-2-retry",
+      "test-campaign-2-review"
+    ],
+    "missed_every_seed": [
+      "test-attempt_meta-0-cost",
+      "test-attempt_meta-2-cost",
+      "test-campaign-0-cost",
+      "test-campaign-0-rate",
+      "test-campaign-2-cost",
+      "test-campaign-2-rate"
+    ]
+  },
+  "paired": {
+    "total_across_seeds": 56,
+    "solved_every_seed": [
+      "test-attempt_meta-0-rate",
+      "test-attempt_meta-0-retry",
+      "test-attempt_meta-0-review",
+      "test-attempt_meta-1-cost",
+      "test-attempt_meta-1-rate",
+      "test-attempt_meta-1-review",
+      "test-attempt_meta-2-rate",
+      "test-attempt_meta-2-retry",
+      "test-attempt_meta-2-review",
+      "test-campaign-0-retry",
+      "test-campaign-0-review",
+      "test-campaign-1-cost",
+      "test-campaign-1-rate",
+      "test-campaign-1-review",
+      "test-campaign-2-retry",
+      "test-campaign-2-review"
+    ],
+    "missed_every_seed": [
+      "test-attempt_meta-0-cost",
+      "test-attempt_meta-2-cost",
+      "test-campaign-0-cost",
+      "test-campaign-2-cost"
+    ]
+  },
+  "identical_repeat_files": {
+    "base-repeat-42": true,
+    "vanilla-41-repeat-42": true,
+    "base-repeat-43": true,
+    "vanilla-41-repeat-43": true
+  },
+  "selected": "vanilla-41"
+}

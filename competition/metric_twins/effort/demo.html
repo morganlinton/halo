@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metric Twins | Coding agent effort</title>
+<style>
+*{box-sizing:border-box}body{max-width:1000px;margin:42px auto;padding:0 20px;background:#101922;color:#edf4fa;font:17px/1.5 system-ui}
+small{color:#9cded2;font:600 13px monospace;letter-spacing:.06em}h1{font-size:clamp(32px,5vw,56px);line-height:1.07;letter-spacing:-.035em;margin:16px 0}p{max-width: 70ch;color:#c3d0de}nav{display:flex;flex-wrap:wrap;gap:18px}label{flex:1;min-width:155px;font-size:14px}
+select,button{display:block;width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid #64798c;border-radius:8px;color:inherit;background:#192936;margin-top:6px}button{width:auto;cursor:pointer;color:#99f0cf}
+section{margin:24px 0;background:#183334;border:1px solid #467878;padding:22px;border-radius:14px}h2{margin:0;font-size:30px}section p{margin:5px 0}article{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:12px;border-bottom:1px solid #334350;white-space:nowrap}th{font-size:14px;color:#aec0cf}tr.best{color:#95efc6;background:#172d2e}summary{cursor:pointer}details{margin:22px 0}strong{color:white}
+</style>
+<small>METRIC TWINS &nbsp; / &nbsp; SYNTHETIC CODING TRIALS</small>
+<h1>How much effort does this fix need?</h1>
+<p>Four settings tackled the same ten bug fixes. Choose the cheapest setting that passes enough issues. Change just the retry rule and watch the recommendation flip.</p>
+<nav>
+<label>Required pass rate<select id="floor"><option>50</option><option>60</option><option>70</option><option selected>80</option><option>90</option><option>100</option></select></label>
+<label>Attempts per issue<select id="tries"><option value="1">First try only</option><option value="2">Allow one retry</option></select></label>
+<label>Deadline per issue<select id="limit"><option value="0">No deadline</option><option value="30">30 seconds</option><option value="60">60 seconds</option><option value="120">120 seconds</option></select></label>
+</nav>
+<section aria-live="polite" id="answer"></section><article id="scores"></article>
+<button id="flip">Change only the retry rule</button>
+<p><strong>How the score works</strong> · An issue counts once if its tests pass in time. A failed attempt still costs money. A retry starts only if time remains. A late attempt costs its full price and earns no pass.</p>
+<details><summary>Inspect the underlying attempt log</summary><article id="raw"></article></details>
+<p>Finch and Heron are fictional. Prices, effort settings, times and outcomes are invented for this example. These are exact calculations on ten examples. They cannot tell you which real model to buy. The prototype has no trained model behind its recommendations.</p>
+<script>
+const data=/*DATA*/null;
+const el=id=>document.getElementById(id),cash=n=>'$'+(n/100).toFixed(2)
+function add(p,t,v){const x=document.createElement(t);if(v!==undefined)x.textContent=v;p.append(x);return x}
+function table(id,headers){el(id).replaceChildren();const t=add(el(id),'table'),r=add(t,'tr');headers.forEach(h=>add(r,'th',h));return t}
+function row(t,values,best){const r=add(t,'tr');if(best)r.className='best';values.forEach(v=>add(r,'td',v))}
+function draw(){
+ const f=Number(el('floor').value),c=data.cases[el('tries').value+'-'+el('limit').value],w=c.winners[f],a=el('answer')
+ a.replaceChildren();add(a,'small','LOWEST TOTAL COST AT '+f+'% OR BETTER');add(a,'h2',w.join(' or ')||'No setting qualifies')
+ const t=table('scores',['Model / effort','Issues passed','Attempts','Total cost','Cost per pass','Meets goal'])
+ for(const r of [...c.rows].sort((a,b)=>a.cents-b.cents)){
+ const best=w.includes(r.name),ok=r.solved*100>=r.issues*f
+ if(best)add(a,'p',r.solved+' of '+r.issues+' fixes passed across '+r.attempts+' attempts for '+cash(r.cents)+' total.')
+ row(t,[r.name,r.solved+' / '+r.issues,r.attempts,cash(r.cents),r.solved?cash(r.cents/r.solved):'—',best?'Cheapest eligible':ok?'Yes':'No'],best)}
+}
+document.querySelectorAll('select').forEach(s=>s.onchange=draw)
+el('flip').onclick=()=>{el('tries').value=el('tries').value==='1'?'2':'1';draw()}
+const logs=table('raw',['Issue','Model','Effort','Try','Tests','Time','Cost'])
+for(const r of data.attempts)row(logs,[r.issue,r.model,r.effort,r.attempt,r.passed?'Pass':'Fail',r.seconds+' s',cash(r.cents)])
+draw()
+</script></html>

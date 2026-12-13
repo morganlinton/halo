@@ -1,0 +1,21 @@
+{
+  "training": {
+    "vanilla": {
+      "rows": 192,
+      "tokens": 63164,
+      "longest": 372
+    },
+    "paired": {
+      "rows": 96,
+      "tokens": 63068,
+      "longest": 736
+    }
+  },
+  "sha256": {
+    "inputs/vanilla.jsonl": "cf6e125d736f6cc6ecc88687063a84dc304b464625c13cb191a9ae4d8c9cf366",
+    "inputs/paired.jsonl": "69370441cc6fbf4ec4f32d6056e7d2a3d0f97855da674a3bdd72ea6b3d43c46e",
+    "prompts.jsonl": "b8ea777465e8264528a5b663139eee408fc136d3b410e54e270b6f2435694308",
+    "glossary.jsonl": "1e672ed7630f3a941f54f1445ae69c12cd34bbf72575c90b01d8ceb084c5b690",
+    "mix/ids.jsonl": "89793e2bf6e5ea4cdd2b1ef526ceb1271978feabf2903c5808687860dfb71027"
+  }
+}

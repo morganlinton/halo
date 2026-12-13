@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metric Twins · Teaching AI to measure AI</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#132e37;background:#f7f6ef;font:17px/1.55 system-ui}
+main{max-width:1050px;margin:auto;padding:32px clamp(18px,5vw,64px) 56px}
+header,footer{display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;font-size:.86rem}
+header{padding-bottom:18px;border-bottom:1px solid #acbcb8}header b,small{letter-spacing:.12em}
+h1,h2{font-family:Georgia,serif;line-height:1.07;font-weight:normal;text-wrap:balance}
+h1{font-size:clamp(42px,7vw,79px);max-width:850px;margin:48px 0 16px}
+h2{font-size:clamp(30px,4vw,45px);margin:15px 0}
+p{max-width:72ch}a{color:#075c56;text-underline-offset:4px}
+section{margin:36px 0;padding:30px 0;border-top:1px solid #acbcb8}
+.lab{background:#143640;color:white;padding:clamp(18px,4vw,38px);border-radius:16px}
+.lab small{color:#9ee2c4}button,.cta{font:inherit;font-weight:650;cursor:pointer;border-radius:7px;padding:10px 16px;display:inline-block}
+button{color:white;border:1px solid #8fb5b5;background:transparent;margin:5px 5px 5px 0}
+button[aria-pressed=true]{color:#102d31;background:#a8eac6;border-color:#a8eac6}
+button:focus-visible,a:focus-visible{outline:4px solid #f5ad41;outline-offset:4px}
+#answer{font:clamp(36px,6vw,60px) Georgia;margin:20px 0 4px}
+#tickets{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.ticket{background:#204852;border:1px solid #648891;border-radius:8px;padding:10px;min-width:94px}
+.ticket b{display:block;font-size:13px}.mark{display:inline-block;text-align:center;width:24px;margin:6px 2px 0 0;border-radius:4px;color:#142e38;background:#f3b99a;font-weight:bold}
+.pass{background:#a8eac6}.cta{background:#075c56;color:white;text-decoration:none}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:12px 6px;text-align:right;border-bottom:1px solid #ccd3cd}th:first-child{text-align:left}
+footer{padding-top:20px;border-top:1px solid #acbcb8}small{font-size:.75rem;font-weight:700;color:#075c56}
+@media(max-width:440px){
+ main{padding-inline:14px}table{font-size:14px;table-layout:fixed}td,th{padding:10px 2px;overflow-wrap:anywhere}
+ button{min-height:44px}.cta{overflow-wrap:anywhere}h1{font-size:36px}
+}
+code{font-family:ui-monospace,monospace;overflow-wrap:anywhere;font-size:.92em}pre{padding:1rem;white-space:pre-wrap;background:#e4ece6;border-left:4px solid #075c56}summary{cursor:pointer;font-weight:650}p{overflow-wrap:anywhere}.finding{font:normal clamp(25px,3.3vw,38px)/1.2 Georgia,serif;color:#075c56}.loss{padding:1rem 1.2rem;background:#f4e5d4;border-left:4px solid #904415}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ad6b21;outline-offset:4px}
+</style>
+<main>
+<header><b>METRIC TWINS</b><span>White Circle Halo Competition · Meta post-training</span></header>
+<h1>Did the coding agent succeed 27% or 57% of the time?</h1>
+<p>Both numbers are right. It depends on what you count. We trained Muse Glimmer 30B with Halo to answer questions about coding agents, then checked its SQL against synthetic logs.</p>
+<p class="finding">Training raised Glimmer’s score from 4 to 14 complete pairs out of 24. Runnable wrong answers fell from 24 to 12 out of 48.</p>
+<p>We scored each pair on four versions of the log. Both answers had to survive all four. The selected adapter still failed the ticket question in this example. On a separate quiz with worked examples, the base model beat it 9 pairs to 5.</p>
+<section class="lab">
+<small>TRY THE HELD-OUT EXAMPLE · FINCH · HIGH EFFORT</small>
+<h2>What counts as one opportunity?</h2>
+<button id="attempt" aria-pressed="true">One attempt</button>
+<button id="issue" aria-pressed="false">One ticket</button>
+<div id="answer" aria-live="polite"></div>
+<div id="tickets"></div>
+<p id="explain"></p>
+<p>✓ passed tests &nbsp; × failed tests. Each ticket stops after success or three attempts.</p>
+</section>
+<p>With training seed 41, both trained models got the attempt rate right. On the ticket question, ordinary training produced SQL that summed distinct zeroes and ones. It counted just one success. Twin training counted distinct successful ticket IDs and got four.</p>
+<a class="cta" href="explorer.html">Inspect the SQL and all 24 pairs →</a>
+<section><small>THE HELD-OUT COMPARISON</small><h2>Pairing helped on pass rates.</h2>
+<p>We used the same 192 answers in both training methods. Ordinary training showed one question at a time. Twin training grouped related questions in one conversation. At evaluation, every model saw one question at a time.</p>
+<table><thead><tr><th>Training seed</th><th>Ordinary</th><th>Twins</th><th>Change</th></tr></thead><tbody id="scores"></tbody></table>
+<p>Each score is out of 24 pairs. Both answers must work on four versions of the log. Original Glimmer solved four pairs. We selected ordinary seed 41 before opening this quiz because ordinary training led on development consistency. That adapter solved fourteen.</p>
+<p>Twins averaged two more pairs than ordinary training on the held-out quiz. Every extra win involved pass rates. Four cost pairs defeated every adapter. These runs share questions and just two database layouts, so the result needs an independent replication.</p>
+</section>
+<section><small>WHY FOUR LOGS?</small><h2>A query can run and still be wrong.</h2>
+<p>On the easy log alone, original Glimmer appeared to solve 14 pairs. Ten of those fell apart when we changed the data. In the explorer, choose a yellow square to see a mistake the easy log concealed.</p>
+<p>We checked reference SQL against independent Python calculations. We measured whether each answer ran and returned the right rows. We did not measure confidence. Finch and Heron are fictional agents.</p>
+<a href="explorer.html">Explore every recorded answer</a>
+</section>
+<section><small>LIMITS</small><h2>When the base model won</h2>
+<p class="loss">On a separate routing quiz with worked examples, base Glimmer solved 9 of 10 pairs and our selected adapter solved 5. On 32 changed requests with up to 8,192 tokens and a choice of response channel, base got 29 right and the adapter got 13. Our main result concerns short, direct SQL answers.</p>
+<p>Our original question was whether putting two related questions together in training would help. Across training seeds, ordinary training led on development consistency, so we fixed its first seed before running the held-out evaluation. We kept that choice when another adapter reached 20 of 24. The 24 pairs share two layouts, recurring concepts and synthetic logs.</p>
+<p>A same-seed training repeat solved 11 development pairs instead of 14. Both runs and base answered 32 of 32 ARC-Easy probe questions correctly. This small check has a ceiling. It cannot rule out regressions. In a separate study of a repair writer, training failed our safety criterion. That model and its retrospective voting system are outside this evaluation.</p>
+<details><summary>Other transfer failures</summary><p>On a harder aggregation quiz, the adapter solved none of 32 pairs against three for base. On a separate ranking exercise with METR records, base returned both correct numbers on 1,710 of 2,280 executions and the adapter on 190. The executions reuse queries and overlap in records. These follow-ups are archived summaries, outside the paired scoring command.</p></details></section>
+<p><a href="https://huggingface.co/morganlinton/metric-twins-sql-glimmer-30b">Adapter</a> · <a href="https://huggingface.co/datasets/morganlinton/metric-twins-sql-training">Training data</a> · <a href="https://huggingface.co/datasets/morganlinton/metric-twins-sql-evaluation">Evaluation fixtures</a> · <a href="https://github.com/morganlinton/halo/blob/work/competition/submission.yaml">Manifest</a></p>
+<section><small>REPRODUCTION</small><h2>Check every answer</h2>
+<p>The ordinary adapter is a rank-64 LoRA trained for one epoch with Halo. Ordinary and paired training used 64,700 and 64,604 formatted tokens respectively. The evaluator requests a direct reply with a 256-token ceiling and runs the SQL in an isolated worker. The training and test generators use different layouts and question phrasings. They share metric concepts.</p>
+<p>Use the entry checkout in the Halo Hopper 1.3.0 image on one H200. The command fetches and verifies the adapter. For a local copy point <code>MT_ADAPTER</code> at its directory. From unmodified upstream, set <code>METRIC_TWINS_ROOT</code> to the absolute entry checkout. The following command runs from the entry root. Use a fresh output path. The script verifies the adapter and runs original and trained Glimmer at inference seeds 41, 42 and 43. Greedy predictions matched across repeats. The independent clean scoring job ran for 773 seconds with staged files. The new download wrapper was tested separately on CPU. Cold download time is unknown.</p>
+<pre><code>(cd &quot;${METRIC_TWINS_ROOT:-$PWD}&quot; &amp;&amp; python -B -m competition.metric_twins.effort.score --paired)</code></pre>
+<p>For CPU replay see the <a href="https://github.com/morganlinton/halo/blob/work/competition/metric_twins/effort/held_out/README.md">archived predictions and commands</a>. The explorer above uses archived predictions and makes no model calls.</p>
+<p>We used <a href="https://github.com/whitecircle/halo/tree/db5cca3f2f529557a50dc9c76d116469dfbbdb32">Halo and its Glimmer recipe</a>, <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/tree/1297fd7dfeac4598948a5d15886968435c81c2b7">Meta Muse Glimmer 30B</a>, <a href="https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453">ARC-Easy validation</a> (Allen Institute for AI, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, selected IDs and answer labels) and, in the separate ranking check, <a href="https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2">METR Time Horizon 1.1</a>. Codex (GPT-6) helped develop the synthetic generator and analysis.</p>
+</section><section><h2>Platforms used</h2><p>Hugging Face Jobs ran the original six fits and comparison on one H200 in 1,281 provider seconds. The held-out job took 1,435 seconds and the independent scoring replay took 773. The reload and retraining rehearsal took 494. These durations include setup. The local explorer runs entirely in the browser.</p></section>
+<footer><span>Team lead: @morganlinton</span><span>December 2026</span></footer>
+</main>
+<script>
+const data=/*EVIDENCE*/;
+const el=id=>document.getElementById(id);
+function add(parent,tag,value){const node=document.createElement(tag);node.textContent=value;parent.append(node);return node}
+function draw(byTicket){
+ el('issue').setAttribute('aria-pressed',String(byTicket));el('attempt').setAttribute('aria-pressed',String(!byTicket));
+ const grid=el('tickets');grid.replaceChildren();let passed=0,total=0;
+ for(const [id,attempts] of Object.entries(data.tickets)){
+  const card=add(grid,'div','');card.className='ticket';add(card,'b','Ticket '+id);
+  for(const ok of byTicket?[attempts.some(Boolean)]:attempts){
+   const mark=add(card,'span',ok?'✓':'×');mark.className='mark'+(ok?' pass':'');mark.setAttribute('aria-label',ok?'Passed':'Failed');
+   passed+=Number(ok);total++;
+  }
+ }
+ el('answer').textContent=passed+' / '+total+' = '+(100*passed/total).toFixed(2)+'%';
+ el('explain').textContent=byTicket?'Each ticket counts once. Any passing attempt makes that ticket a success.':'Each execution counts once. Failed retries stay in the denominator.';
+}
+el('attempt').onclick=()=>draw(false);el('issue').onclick=()=>draw(true);draw(false);
+for(const [seed,ordinary,paired] of data.scores){
+ const row=add(el('scores'),'tr','');add(row,'th',seed);add(row,'td',ordinary);add(row,'td',paired);add(row,'td',(paired>ordinary?'+':'')+(paired-ordinary));
+}
+</script></html>

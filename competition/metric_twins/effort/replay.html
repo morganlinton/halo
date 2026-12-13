@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metric Twins · Teaching AI to measure AI</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1150px;padding:4vw;color:#17253a;background:#f5f6f2;font:16px/1.5 system-ui}h1{font: bold clamp(36px,6vw,66px)/1.1 Georgia;margin:.2em 0}small,label,strong{font-weight:650}small{letter-spacing:.1em;color:#076456}nav,main,.tables{display:flex;gap:16px;flex-wrap:wrap}nav{margin:24px 0}label,article,.tables>div{flex:1;min-width:min(100%,210px)}select{display:block;width:100%;padding:10px;margin-top:5px;border:1px solid #819496;background:white;border-radius:6px;font:inherit}article{background:white;border-radius:14px;padding:22px;border:1px solid #d4dcd7;min-width:min(100%,375px)}h2{font:23px/1.35 Georgia;min-height:4em}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}td,th{text-align:left;border-bottom:1px solid #dce4e1;padding:6px}td:last-child{text-align:right}details{margin-top:20px;overflow:auto}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere}.yes{color:#04644d}.no{color:#ac351c}button{background:#144b49;color:white;padding:10px 14px;border:0;border-radius:6px;font:inherit;cursor:pointer;margin:0 6px 6px 0}button:hover{background:#09695b}footer{margin-top:30px;color:#495861}
+
+#matrix{overflow:auto;margin:1.5rem 0;padding:1rem;background:white;border:1px solid #d1dad6;border-radius:12px}
+#matrix table{width:auto;white-space:nowrap}#matrix td,#matrix th{padding:4px;border:0;text-align:center}
+#matrix th:first-child{text-align:left;position:sticky;left:0;background:white}
+#matrix button{margin:0;padding:0;width:26px;height:30px;font-weight:bold}
+#matrix button.miss{background:#f7dbcc;color:#803213}
+#matrix button[aria-pressed=true]{outline:3px solid #152037;outline-offset:1px}
+#matrix button.hiddenMiss{background:#f9da87;color:#503713}
+#matrix button:focus-visible{outline:3px solid #236ed5}
+#matrix p{margin:.4rem 0}#matrix h2{margin:0}
+#events{overflow:auto}select{max-width:100%}
+@media(max-width:680px){main,.tables,nav{display:block}article{margin-bottom:1rem}label{display:block}}
+#board{overflow:auto;scroll-padding-left:195px}
+#board:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #236ed5;outline-offset:2px}
+@media(max-width:680px){
+ #matrix{padding:10px}#matrix th:first-child{white-space:normal;min-width:76px;max-width:76px;overflow-wrap:anywhere}
+ #board{scroll-padding-left:90px}#matrix button{width:40px;height:44px}
+ #matrix h2,h2{min-height:0}select,button,summary{min-height:44px}
+ article{padding:14px}#totals{overflow:auto}
+}
+</style>
+<small>METRIC TWINS &nbsp; / &nbsp; <span id="split"></span></small>
+<h1>Teaching AI to measure AI</h1>
+<p>Two questions, one coding log. Can Glimmer tell what changed? Try the simple log first, then switch to mixed outcomes. The questions and the model’s SQL stay fixed.</p>
+<section id="matrix"><h2>Which pairs did each model solve?</h2>
+<p>Compare the easy log alone with the official score across all four logs. Each numbered square is one pair. ✓ passed all four. ! looked right on the easy log and failed elsewhere. × already failed on the easy log. Select a square to inspect it.</p></section>
+<div id="examples"></div>
+<nav><label>Question pair<select id="pair"></select></label><label>Analyst<select id="model"></select></label><label>Agent log<select id="fixture"></select></label></nav>
+<p id="score" tabindex="-1" aria-live="polite"></p><p id="lesson"></p><main></main>
+<details><summary>See the database description Glimmer received</summary><pre id="schema"></pre></details><details><summary>Inspect the underlying attempts</summary><p>Only the requested project is shown. A 1 means yes. Each row costs money, including failed attempts.</p><div id="events"></div></details>
+<details><summary>How did every analyst score?</summary><p>Each column counts pairs correct on all four logs.</p><div id="totals"></div></details>
+<footer>All logs are synthetic. Finch and Heron are fictional coding agents. Glimmer writes the SQL that measures their work. The reference answers were checked independently in Python. A pair earns a point only when both answers match on all four logs.</footer>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id),pair=el('pair'),model=el('model'),fixture=el('fixture');
+function add(parent,tag,text){const n=document.createElement(tag);n.textContent=text??'';parent.append(n);return n}
+function table(parent,rows,headers=['Model','Effort','Value']){
+ const t=add(parent,'table'),h=add(t,'tr');headers.forEach(x=>add(h,'th',x));
+ for(const row of rows){const tr=add(t,'tr');row.forEach(x=>add(tr,'td',x===null?'Undefined':String(x)))}
+ if(!rows.length)add(parent,'p','No rows returned')
+}
+const topics={retry:'First try or eventual success',review:'Tests or reviewer acceptance',cost:'Full bill or passing attempts',rate:'Attempts or issues'};
+for(const key of Object.keys(data).sort()){
+ const [,layout,form,topic]=key.split('-');
+ pair.add(new Option(topics[topic]+' · '+layout+' '+(Number(form)+1),key))
+}
+const dev=Object.keys(data)[0].startsWith('dev-');
+el('split').textContent=dev?'DEVELOPMENT QUIZ':'HELD-OUT QUIZ';
+pair.value=dev?'dev-issues-0-retry':pair.options[0].value;
+for(const key of Object.keys(Object.values(data[pair.value])[0].models))model.add(new Option(key.replace('base','Original Glimmer').replace('paired-','Twin training · seed ').replace('vanilla-','Regular training · seed '),key));
+for(const [key,label] of Object.entries({simple:'Simple',mixed:'Mixed outcomes',retries:'Retries',none:'No successful issues'}))fixture.add(new Option(label,key));
+fixture.value='mixed';
+function draw(){
+ for(const b of el('matrix').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.pair===pair.value&&b.dataset.arm===model.value));
+ const main=document.querySelector('main'),qs=Object.values(data[pair.value]),f=fixture.value;main.replaceChildren();let total=0;
+ for(const [i,q] of qs.entries()){
+ const a=add(main,'article'),m=q.models[model.value],r=m.results[f],n=Object.values(m.results).filter(x=>x.correct).length;total+=n;
+ add(a,'small','QUESTION '+(i+1));add(a,'h2',q.question);
+ add(a,'strong',(r.correct?'Matches':'Misses')+' this log · '+n+'/4 logs correct').className=r.correct?'yes':'no';
+ const grid=add(a,'div');grid.className='tables';const gold=add(grid,'div'),actual=add(grid,'div');
+ add(gold,'h3','Reference');table(gold,q.logs[f].gold);add(actual,'h3','Glimmer');
+ if(r.actual.rows)table(actual,r.actual.rows);else add(actual,'p',r.actual.error);
+ for(const [label,sql] of [['Glimmer’s SQL',m.sql],['Reference SQL',q.sql]]){const d=add(a,'details');add(d,'summary',label);add(d,'pre',sql)}
+ }
+ el('score').textContent=(total===8?'Pair passed':'Pair missed')+' · '+total+' of 8 answers match across all logs.';
+ el('schema').textContent=qs[0].schema;el('lesson').textContent=(pair.value==='dev-outcomes-0-review' && model.value==='paired-43' && f==='mixed')?'Look at Finch low. Six different issues passed tests and five received approval. Glimmer reports two and one. Open the attempts below and compare the issue IDs with call_key. Several issues share the same outcome code.':'';if(pair.value==='test-attempt_meta-0-review'&&model.value==='base'){
+  if(f==='simple')el('lesson').textContent='Finch high gets seven and seven. Open both queries. Each counts tickets with a first attempt. What happens when some changes fail tests or review?';
+  if(f==='mixed')el('lesson').textContent='Finch high still gets seven and seven from Glimmer. Only five tickets passed tests and two received approval. Switch to trained Glimmer to see which columns it used.';
+ }
+ if(pair.value==='test-attempt_meta-0-review'&&model.value==='vanilla-41'&&f==='mixed')el('lesson').textContent='The trained model checks suite_pass for the first question and human_accept for the second. Both counts now match.';
+ if(pair.value==='test-campaign-0-rate'&&f==='mixed'){
+  if(model.value==='vanilla-41')el('lesson').textContent='Finch high made 15 attempts on seven tickets. Four attempts passed, each on a different ticket. Ordinary training gets 4/15 right. Its second query sums distinct yes/no flags and reports 1/7.';
+  if(model.value==='paired-41')el('lesson').textContent='Twin training counts distinct successful tickets. The same four successes give 4/15 per attempt (26.67%) and 4/7 per ticket (57.14%). Open the attempts below to check.';
+ }
+ if(pair.value==='test-attempt_meta-0-cost'&&model.value==='vanilla-41'&&f==='mixed')el('lesson').textContent='Training still leaves costly mistakes. For Finch high, the full bill per successful ticket is 144 cents. Glimmer reports 34.4. Inspect which attempts enter the sum.';
+ el('events').replaceChildren();table(el('events'),qs[0].logs[f].events,['Model','Effort','Issue','Try','Tests passed','Accepted','Cents',qs[0].key])
+}
+const totals=[];
+for(const option of model.options){
+ const counts={retry:0,review:0,cost:0,rate:0};
+ for(const [key,questions] of Object.entries(data)){
+  if(Object.values(questions).every(q=>Object.values(q.models[option.value].results).every(r=>r.correct)))counts[key.split('-').pop()]++
+ }
+ const values=Object.values(counts);totals.push([option.text,...values,values.reduce((a,b)=>a+b,0)])
+}
+table(el('totals'),totals,['Analyst','Retries','Review','Cost','Rates','Total']);
+for(const [label,id,arm] of [['Original · counting retries','dev-issues-0-retry','base'],['Why seed 43 stumbled','dev-outcomes-0-review','paired-43'],['Regular · counting review codes','dev-outcomes-0-review','vanilla-41'],['Twins · missing failed costs','dev-issues-1-cost','paired-41']]){
+ if(data[id] && Array.from(model.options).some(o=>o.value===arm))add(el('examples'),'button',label).onclick=()=>{pair.value=id;model.value=arm;fixture.value='mixed';draw()}
+}
+if(!dev){
+ const expected=['base','vanilla-41','paired-41','vanilla-42','paired-42','vanilla-43','paired-43'];
+ const recorded=Array.from(model.options).map(o=>o.value);
+ if(expected.every(k=>recorded.includes(k))){
+  const intro=add(el('matrix'),'p','Read each ordinary row against the twin row with the same training seed. The candidate was chosen on development data before this quiz. Each numbered column uses the same questions and logs for every model.');
+  el('matrix').prepend(intro);
+ }
+ const review='test-attempt_meta-0-review';
+ const steps=[
+  ['1 · Start with an easy log',review,'base','simple'],
+  ['2 · Change the log',review,'base','mixed'],
+  ['3 · Try trained Glimmer',review,'vanilla-41','mixed'],
+  ['4 · Compare ordinary training','test-campaign-0-rate','vanilla-41','mixed'],
+  ['5 · Compare twin training','test-campaign-0-rate','paired-41','mixed'],
+  ['6 · Find a remaining error','test-attempt_meta-0-cost','vanilla-41','mixed']
+ ];
+ for(const [label,id,arm,log] of steps){
+  if(!data[id]||!Array.from(model.options).some(o=>o.value===arm))continue;
+  add(el('examples'),'button',label).onclick=()=>{pair.value=id;model.value=arm;fixture.value=log;draw()};
+ }
+ if(data[review]&&Array.from(model.options).some(o=>o.value==='base')){
+  pair.value=review;model.value='base';fixture.value='simple';
+ }
+}
+const scroller=add(el('matrix'),'div');scroller.id='board';scroller.tabIndex=0;
+scroller.setAttribute('role','region');scroller.setAttribute('aria-label','Pair scores. Scroll sideways for more questions.');
+const board=add(scroller,'table'),head=add(board,'tr');
+add(head,'th','Analyst');add(head,'th','Easy only');add(head,'th','All four');
+const columns=Array.from(pair.options);
+columns.forEach((opt,i)=>{add(head,'th',String(i+1)).title=opt.text});
+for(const arm of model.options){
+ const row=add(board,'tr');add(row,'th',arm.text);const easy=add(row,'td'),score=add(row,'td');let count=0,easyCount=0;
+ for(const [i,opt] of columns.entries()){
+  const questions=Object.values(data[opt.value]);
+  const failed=Object.keys(questions[0].logs).find(f=>questions.some(q=>!q.models[arm.value].results[f].correct));
+  const easyPass=questions.every(q=>q.models[arm.value].results.simple.correct);
+  if(easyPass)easyCount++;
+  if(!failed)count++;
+  const b=add(add(row,'td'),'button',failed?(easyPass?'!':'×'):'✓');
+  if(failed)b.className=easyPass?'hiddenMiss':'miss';
+  b.dataset.arm=arm.value;b.dataset.pair=opt.value;
+  b.title=arm.text+' · '+(i+1)+' · '+opt.text+' · '+(failed?(easyPass?'passed easy log, missed full check':'missed'):'passed');
+  b.setAttribute('aria-label',b.title);
+  b.onclick=()=>{pair.value=opt.value;model.value=arm.value;fixture.value=failed||'mixed';draw();el('score').focus({preventScroll:true});el('score').scrollIntoView({block:'center'})};
+ }
+ easy.textContent=easyCount+'/'+columns.length;
+ score.textContent=count+'/'+columns.length;
+}
+for(const s of [pair,model,fixture])s.onchange=draw;draw()
+</script></html>
