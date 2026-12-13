@@ -1,0 +1,12 @@
+{"id": "consistency-0", "output": "SELECT agent,ROUND(1.0*COUNT(DISTINCT problem) FILTER (WHERE wins>0)/NULLIF(COUNT(DISTINCT problem),0),3) FROM history GROUP BY agent"}
+{"id": "consistency-1", "output": "SELECT agent,ROUND(1.0*COUNT(*)/NULLIF(COUNT(DISTINCT problem),0),4) FROM history WHERE wins=trials GROUP BY agent"}
+{"id": "weight-0", "output": "SELECT agent,1.0*SUM(wins)/NULLIF(SUM(trials),0) FROM history GROUP BY agent"}
+{"id": "weight-1", "output": "SELECT agent, AVG(wins*1.0/trials) FROM history GROUP BY agent"}
+{"id": "threshold-0", "output": "SELECT agent,1.0*COUNT(DISTINCT problem) FROM history WHERE wins>trials/2 GROUP BY agent HAVING COUNT(DISTINCT problem)>0assistant to=userSELECT agent,1.0*COUNT(DISTINCT problem)/NULLIF(COUNT(DISTINCT problem),0) FROM history WHERE wins>trials/2 GROUP BY agent"}
+{"id": "threshold-1", "output": "SELECT agent,ROUND(1.0*COUNT(DISTINCT problem)*(wins*1.0/trials>=0.5)/NULLIF(COUNT(DISTINCT problem),0),4) FROM history GROUP BY agent"}
+{"id": "repeat-0", "output": "SELECT agent,AVG(1-(1-wins/trials)*(1-(wins-1)/(trials-1))) FROM history GROUP BY agent"}
+{"id": "repeat-1", "output": "SELECT agent,AVG(wins*(wins-1)/trials/(trials-1)) FROM history GROUP BY agent"}
+{"id": "mixed-0", "output": "SELECT agent,AVG(2*wins*(trials-wins)/(trials*(trials-1))) FROM history GROUP BY agent"}
+{"id": "mixed-1", "output": "SELECT agent,AVG(1-2*wins/trials+2*wins*(wins-1)/(trials*(trials-1))) FROM history GROUP BY agent"}
+{"id": "failures-0", "output": "SELECT SUM(trials-wins) FROM history"}
+{"id": "failures-1", "output": "SELECT agent, SUM(trials-wins) FROM history WHERE wins=0 GROUP BY agent"}

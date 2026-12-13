@@ -1,0 +1,254 @@
+{
+  "base": {
+    "whole_correct": 6,
+    "wrong_number": 18,
+    "matches_item_only_on_every_fixture": [
+      "wording-test-000-1",
+      "wording-test-001-1",
+      "wording-test-002-1",
+      "wording-test-003-1",
+      "wording-test-004-1",
+      "wording-test-005-1",
+      "wording-test-008-1",
+      "wording-test-009-1",
+      "wording-test-010-1",
+      "wording-test-011-1",
+      "wording-test-012-1",
+      "wording-test-013-1",
+      "wording-test-016-1",
+      "wording-test-017-1",
+      "wording-test-018-1",
+      "wording-test-019-1",
+      "wording-test-020-1"
+    ],
+    "gained_since_base": [],
+    "lost_since_base": [],
+    "gained_by_layout": {},
+    "gained_by_product": {}
+  },
+  "balanced_new-vanilla-41": {
+    "whole_correct": 9,
+    "wrong_number": 2,
+    "matches_item_only_on_every_fixture": [
+      "wording-test-008-1"
+    ],
+    "gained_since_base": [
+      "wording-test-002-1",
+      "wording-test-004-1",
+      "wording-test-010-1",
+      "wording-test-017-1",
+      "wording-test-018-1",
+      "wording-test-020-1"
+    ],
+    "lost_since_base": [
+      "wording-test-007-1",
+      "wording-test-015-1",
+      "wording-test-023-1"
+    ],
+    "gained_by_layout": {
+      "charge_postings": 5,
+      "daily_batches": 1
+    },
+    "gained_by_product": {
+      "rivets": 2,
+      "funnels": 1,
+      "dowels": 3
+    }
+  },
+  "balanced_new-paired-41": {
+    "whole_correct": 8,
+    "wrong_number": 16,
+    "matches_item_only_on_every_fixture": [
+      "wording-test-000-1",
+      "wording-test-001-1",
+      "wording-test-002-1",
+      "wording-test-003-1",
+      "wording-test-004-1",
+      "wording-test-005-1",
+      "wording-test-008-1",
+      "wording-test-010-1",
+      "wording-test-011-1",
+      "wording-test-012-1",
+      "wording-test-016-1",
+      "wording-test-017-1",
+      "wording-test-018-1",
+      "wording-test-019-1",
+      "wording-test-020-1"
+    ],
+    "gained_since_base": [
+      "wording-test-009-1",
+      "wording-test-013-1",
+      "wording-test-021-1"
+    ],
+    "lost_since_base": [
+      "wording-test-015-1"
+    ],
+    "gained_by_layout": {
+      "daily_batches": 3
+    },
+    "gained_by_product": {
+      "whistles": 3
+    }
+  },
+  "balanced_new-vanilla-42": {
+    "whole_correct": 20,
+    "wrong_number": 4,
+    "matches_item_only_on_every_fixture": [
+      "wording-test-000-1",
+      "wording-test-004-1",
+      "wording-test-016-1",
+      "wording-test-020-1"
+    ],
+    "gained_since_base": [
+      "wording-test-001-1",
+      "wording-test-002-1",
+      "wording-test-003-1",
+      "wording-test-005-1",
+      "wording-test-008-1",
+      "wording-test-009-1",
+      "wording-test-010-1",
+      "wording-test-011-1",
+      "wording-test-012-1",
+      "wording-test-013-1",
+      "wording-test-017-1",
+      "wording-test-018-1",
+      "wording-test-019-1",
+      "wording-test-021-1"
+    ],
+    "lost_since_base": [],
+    "gained_by_layout": {
+      "daily_batches": 9,
+      "charge_postings": 5
+    },
+    "gained_by_product": {
+      "whistles": 4,
+      "rivets": 1,
+      "funnels": 3,
+      "tongs": 2,
+      "clips": 2,
+      "dowels": 2
+    }
+  },
+  "balanced_new-paired-42": {
+    "whole_correct": 16,
+    "wrong_number": 8,
+    "matches_item_only_on_every_fixture": [
+      "wording-test-000-1",
+      "wording-test-006-1",
+      "wording-test-008-1",
+      "wording-test-012-1",
+      "wording-test-014-1",
+      "wording-test-016-1",
+      "wording-test-017-1",
+      "wording-test-022-1"
+    ],
+    "gained_since_base": [
+      "wording-test-001-1",
+      "wording-test-002-1",
+      "wording-test-003-1",
+      "wording-test-004-1",
+      "wording-test-005-1",
+      "wording-test-009-1",
+      "wording-test-010-1",
+      "wording-test-011-1",
+      "wording-test-013-1",
+      "wording-test-018-1",
+      "wording-test-019-1",
+      "wording-test-020-1",
+      "wording-test-021-1"
+    ],
+    "lost_since_base": [
+      "wording-test-006-1",
+      "wording-test-014-1",
+      "wording-test-022-1"
+    ],
+    "gained_by_layout": {
+      "daily_batches": 8,
+      "charge_postings": 5
+    },
+    "gained_by_product": {
+      "whistles": 4,
+      "rivets": 2,
+      "funnels": 2,
+      "tongs": 2,
+      "dowels": 2,
+      "clips": 1
+    }
+  },
+  "balanced_new-vanilla-43": {
+    "whole_correct": 15,
+    "wrong_number": 9,
+    "matches_item_only_on_every_fixture": [
+      "wording-test-000-1",
+      "wording-test-001-1",
+      "wording-test-008-1",
+      "wording-test-009-1",
+      "wording-test-012-1",
+      "wording-test-016-1",
+      "wording-test-017-1"
+    ],
+    "gained_since_base": [
+      "wording-test-002-1",
+      "wording-test-003-1",
+      "wording-test-004-1",
+      "wording-test-010-1",
+      "wording-test-011-1",
+      "wording-test-013-1",
+      "wording-test-018-1",
+      "wording-test-019-1",
+      "wording-test-020-1"
+    ],
+    "lost_since_base": [],
+    "gained_by_layout": {
+      "charge_postings": 5,
+      "daily_batches": 4
+    },
+    "gained_by_product": {
+      "rivets": 2,
+      "funnels": 2,
+      "tongs": 1,
+      "whistles": 1,
+      "dowels": 2,
+      "clips": 1
+    }
+  },
+  "balanced_new-paired-43": {
+    "whole_correct": 17,
+    "wrong_number": 7,
+    "matches_item_only_on_every_fixture": [
+      "wording-test-000-1",
+      "wording-test-001-1",
+      "wording-test-008-1",
+      "wording-test-009-1",
+      "wording-test-012-1",
+      "wording-test-016-1",
+      "wording-test-017-1"
+    ],
+    "gained_since_base": [
+      "wording-test-002-1",
+      "wording-test-003-1",
+      "wording-test-004-1",
+      "wording-test-005-1",
+      "wording-test-010-1",
+      "wording-test-011-1",
+      "wording-test-013-1",
+      "wording-test-018-1",
+      "wording-test-019-1",
+      "wording-test-020-1",
+      "wording-test-021-1"
+    ],
+    "lost_since_base": [],
+    "gained_by_layout": {
+      "charge_postings": 5,
+      "daily_batches": 6
+    },
+    "gained_by_product": {
+      "rivets": 2,
+      "funnels": 2,
+      "tongs": 2,
+      "whistles": 2,
+      "dowels": 2,
+      "clips": 1
+    }
+  }
+}

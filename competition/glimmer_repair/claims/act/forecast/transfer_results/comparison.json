@@ -1,0 +1,83 @@
+{
+  "per_seed": {
+    "137": {
+      "base": {
+        "verified": 0,
+        "false_stop": 0,
+        "unresolved": 0,
+        "timeout": 72,
+        "all_four": 0
+      },
+      "ordinary": {
+        "verified": 20,
+        "false_stop": 22,
+        "unresolved": 0,
+        "timeout": 30,
+        "all_four": 0
+      },
+      "varied": {
+        "verified": 9,
+        "false_stop": 32,
+        "unresolved": 0,
+        "timeout": 31,
+        "all_four": 0
+      }
+    },
+    "181": {
+      "base": {
+        "verified": 0,
+        "false_stop": 0,
+        "unresolved": 0,
+        "timeout": 72,
+        "all_four": 0
+      },
+      "ordinary": {
+        "verified": 22,
+        "false_stop": 29,
+        "unresolved": 0,
+        "timeout": 21,
+        "all_four": 0
+      },
+      "varied": {
+        "verified": 6,
+        "false_stop": 18,
+        "unresolved": 0,
+        "timeout": 48,
+        "all_four": 0
+      }
+    },
+    "223": {
+      "base": {
+        "verified": 0,
+        "false_stop": 0,
+        "unresolved": 0,
+        "timeout": 72,
+        "all_four": 0
+      },
+      "ordinary": {
+        "verified": 19,
+        "false_stop": 34,
+        "unresolved": 0,
+        "timeout": 19,
+        "all_four": 0
+      },
+      "varied": {
+        "verified": 7,
+        "false_stop": 21,
+        "unresolved": 0,
+        "timeout": 44,
+        "all_four": 0
+      }
+    }
+  },
+  "decision": {
+    "group_gains": [
+      0,
+      0,
+      0
+    ],
+    "false_stop_change": -14,
+    "unresolved": 0,
+    "passed": false
+  }
+}

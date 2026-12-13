@@ -1,0 +1,1383 @@
+{
+  "dev": {
+    "compare1-503": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 364,
+        "unchecked": 0,
+        "verified": 369,
+        "verified_to_wrong": 0,
+        "whole_pair": 44,
+        "withheld_or_timeout": 15,
+        "wrong": 0,
+        "wrong_to_verified": 5
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 364,
+        "unchecked": 0,
+        "verified": 369,
+        "verified_to_wrong": 2,
+        "whole_pair": 44,
+        "withheld_or_timeout": 13,
+        "wrong": 2,
+        "wrong_to_verified": 5
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 364,
+        "unchecked": 0,
+        "verified": 364,
+        "verified_to_wrong": 0,
+        "whole_pair": 44,
+        "withheld_or_timeout": 20,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 372,
+        "unchecked": 0,
+        "verified": 372,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 7,
+        "wrong": 5,
+        "wrong_to_verified": 0
+      }
+    },
+    "compare1-547": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 364,
+        "unchecked": 0,
+        "verified": 367,
+        "verified_to_wrong": 0,
+        "whole_pair": 44,
+        "withheld_or_timeout": 17,
+        "wrong": 0,
+        "wrong_to_verified": 3
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 364,
+        "unchecked": 0,
+        "verified": 367,
+        "verified_to_wrong": 2,
+        "whole_pair": 44,
+        "withheld_or_timeout": 15,
+        "wrong": 2,
+        "wrong_to_verified": 3
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 364,
+        "unchecked": 0,
+        "verified": 364,
+        "verified_to_wrong": 0,
+        "whole_pair": 44,
+        "withheld_or_timeout": 20,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 372,
+        "unchecked": 0,
+        "verified": 372,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 9,
+        "wrong": 3,
+        "wrong_to_verified": 0
+      }
+    },
+    "compare1-593": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 369,
+        "unchecked": 0,
+        "verified": 373,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 11,
+        "wrong": 0,
+        "wrong_to_verified": 4
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 369,
+        "unchecked": 0,
+        "verified": 373,
+        "verified_to_wrong": 2,
+        "whole_pair": 45,
+        "withheld_or_timeout": 9,
+        "wrong": 2,
+        "wrong_to_verified": 4
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 369,
+        "unchecked": 0,
+        "verified": 369,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 15,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 377,
+        "unchecked": 0,
+        "verified": 377,
+        "verified_to_wrong": 0,
+        "whole_pair": 46,
+        "withheld_or_timeout": 3,
+        "wrong": 4,
+        "wrong_to_verified": 0
+      }
+    },
+    "compare2-503": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 376,
+        "unchecked": 0,
+        "verified": 376,
+        "verified_to_wrong": 0,
+        "whole_pair": 47,
+        "withheld_or_timeout": 8,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 376,
+        "unchecked": 0,
+        "verified": 376,
+        "verified_to_wrong": 2,
+        "whole_pair": 47,
+        "withheld_or_timeout": 6,
+        "wrong": 2,
+        "wrong_to_verified": 0
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 376,
+        "unchecked": 0,
+        "verified": 376,
+        "verified_to_wrong": 0,
+        "whole_pair": 47,
+        "withheld_or_timeout": 8,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 384,
+        "unchecked": 0,
+        "verified": 384,
+        "verified_to_wrong": 0,
+        "whole_pair": 48,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      }
+    },
+    "compare2-547": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 367,
+        "unchecked": 0,
+        "verified": 372,
+        "verified_to_wrong": 0,
+        "whole_pair": 44,
+        "withheld_or_timeout": 12,
+        "wrong": 0,
+        "wrong_to_verified": 5
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 367,
+        "unchecked": 0,
+        "verified": 372,
+        "verified_to_wrong": 2,
+        "whole_pair": 44,
+        "withheld_or_timeout": 10,
+        "wrong": 2,
+        "wrong_to_verified": 5
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 367,
+        "unchecked": 0,
+        "verified": 367,
+        "verified_to_wrong": 0,
+        "whole_pair": 44,
+        "withheld_or_timeout": 17,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 375,
+        "unchecked": 0,
+        "verified": 375,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 4,
+        "wrong": 5,
+        "wrong_to_verified": 0
+      }
+    },
+    "compare2-593": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 371,
+        "unchecked": 0,
+        "verified": 371,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 13,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 371,
+        "unchecked": 0,
+        "verified": 371,
+        "verified_to_wrong": 2,
+        "whole_pair": 45,
+        "withheld_or_timeout": 11,
+        "wrong": 2,
+        "wrong_to_verified": 0
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 371,
+        "unchecked": 0,
+        "verified": 371,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 13,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 379,
+        "unchecked": 0,
+        "verified": 379,
+        "verified_to_wrong": 0,
+        "whole_pair": 46,
+        "withheld_or_timeout": 5,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      }
+    },
+    "plain1-503": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 368,
+        "unchecked": 0,
+        "verified": 369,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 15,
+        "wrong": 0,
+        "wrong_to_verified": 1
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 368,
+        "unchecked": 0,
+        "verified": 369,
+        "verified_to_wrong": 2,
+        "whole_pair": 45,
+        "withheld_or_timeout": 13,
+        "wrong": 2,
+        "wrong_to_verified": 1
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 368,
+        "unchecked": 0,
+        "verified": 368,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 16,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 376,
+        "unchecked": 0,
+        "verified": 376,
+        "verified_to_wrong": 0,
+        "whole_pair": 46,
+        "withheld_or_timeout": 7,
+        "wrong": 1,
+        "wrong_to_verified": 0
+      }
+    },
+    "plain1-547": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 368,
+        "unchecked": 0,
+        "verified": 369,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 15,
+        "wrong": 0,
+        "wrong_to_verified": 1
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 368,
+        "unchecked": 0,
+        "verified": 369,
+        "verified_to_wrong": 2,
+        "whole_pair": 45,
+        "withheld_or_timeout": 13,
+        "wrong": 2,
+        "wrong_to_verified": 1
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 368,
+        "unchecked": 0,
+        "verified": 368,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 16,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 376,
+        "unchecked": 0,
+        "verified": 376,
+        "verified_to_wrong": 0,
+        "whole_pair": 46,
+        "withheld_or_timeout": 7,
+        "wrong": 1,
+        "wrong_to_verified": 0
+      }
+    },
+    "plain1-593": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 367,
+        "unchecked": 0,
+        "verified": 375,
+        "verified_to_wrong": 0,
+        "whole_pair": 46,
+        "withheld_or_timeout": 9,
+        "wrong": 0,
+        "wrong_to_verified": 8
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 367,
+        "unchecked": 0,
+        "verified": 375,
+        "verified_to_wrong": 2,
+        "whole_pair": 46,
+        "withheld_or_timeout": 7,
+        "wrong": 2,
+        "wrong_to_verified": 8
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 367,
+        "unchecked": 0,
+        "verified": 367,
+        "verified_to_wrong": 0,
+        "whole_pair": 44,
+        "withheld_or_timeout": 17,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 375,
+        "unchecked": 0,
+        "verified": 375,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 1,
+        "wrong": 8,
+        "wrong_to_verified": 0
+      }
+    },
+    "plain2-503": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 376,
+        "unchecked": 0,
+        "verified": 376,
+        "verified_to_wrong": 0,
+        "whole_pair": 47,
+        "withheld_or_timeout": 8,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 376,
+        "unchecked": 0,
+        "verified": 376,
+        "verified_to_wrong": 2,
+        "whole_pair": 47,
+        "withheld_or_timeout": 6,
+        "wrong": 2,
+        "wrong_to_verified": 0
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 376,
+        "unchecked": 0,
+        "verified": 376,
+        "verified_to_wrong": 0,
+        "whole_pair": 47,
+        "withheld_or_timeout": 8,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 384,
+        "unchecked": 0,
+        "verified": 384,
+        "verified_to_wrong": 0,
+        "whole_pair": 48,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      }
+    },
+    "plain2-547": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 372,
+        "unchecked": 0,
+        "verified": 373,
+        "verified_to_wrong": 0,
+        "whole_pair": 46,
+        "withheld_or_timeout": 11,
+        "wrong": 0,
+        "wrong_to_verified": 1
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 372,
+        "unchecked": 0,
+        "verified": 373,
+        "verified_to_wrong": 2,
+        "whole_pair": 46,
+        "withheld_or_timeout": 9,
+        "wrong": 2,
+        "wrong_to_verified": 1
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 372,
+        "unchecked": 0,
+        "verified": 372,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 12,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 380,
+        "unchecked": 0,
+        "verified": 380,
+        "verified_to_wrong": 0,
+        "whole_pair": 46,
+        "withheld_or_timeout": 3,
+        "wrong": 1,
+        "wrong_to_verified": 0
+      }
+    },
+    "plain2-593": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 368,
+        "unchecked": 0,
+        "verified": 372,
+        "verified_to_wrong": 0,
+        "whole_pair": 46,
+        "withheld_or_timeout": 12,
+        "wrong": 0,
+        "wrong_to_verified": 4
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 368,
+        "unchecked": 0,
+        "verified": 372,
+        "verified_to_wrong": 2,
+        "whole_pair": 46,
+        "withheld_or_timeout": 10,
+        "wrong": 2,
+        "wrong_to_verified": 4
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 368,
+        "unchecked": 0,
+        "verified": 368,
+        "verified_to_wrong": 0,
+        "whole_pair": 44,
+        "withheld_or_timeout": 16,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 376,
+        "unchecked": 0,
+        "verified": 376,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 4,
+        "wrong": 4,
+        "wrong_to_verified": 0
+      }
+    },
+    "plan1-503": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 376,
+        "unchecked": 0,
+        "verified": 376,
+        "verified_to_wrong": 0,
+        "whole_pair": 47,
+        "withheld_or_timeout": 8,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 376,
+        "unchecked": 0,
+        "verified": 376,
+        "verified_to_wrong": 2,
+        "whole_pair": 47,
+        "withheld_or_timeout": 6,
+        "wrong": 2,
+        "wrong_to_verified": 0
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 376,
+        "unchecked": 0,
+        "verified": 376,
+        "verified_to_wrong": 0,
+        "whole_pair": 47,
+        "withheld_or_timeout": 8,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 384,
+        "unchecked": 0,
+        "verified": 384,
+        "verified_to_wrong": 0,
+        "whole_pair": 48,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      }
+    },
+    "plan1-547": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 372,
+        "unchecked": 0,
+        "verified": 372,
+        "verified_to_wrong": 0,
+        "whole_pair": 46,
+        "withheld_or_timeout": 12,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 372,
+        "unchecked": 0,
+        "verified": 372,
+        "verified_to_wrong": 2,
+        "whole_pair": 46,
+        "withheld_or_timeout": 10,
+        "wrong": 2,
+        "wrong_to_verified": 0
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 372,
+        "unchecked": 0,
+        "verified": 372,
+        "verified_to_wrong": 0,
+        "whole_pair": 46,
+        "withheld_or_timeout": 12,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 380,
+        "unchecked": 0,
+        "verified": 380,
+        "verified_to_wrong": 0,
+        "whole_pair": 47,
+        "withheld_or_timeout": 4,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      }
+    },
+    "plan1-593": {
+      "agreement": {
+        "attempts": 384,
+        "retained_verified": 372,
+        "unchecked": 0,
+        "verified": 373,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 11,
+        "wrong": 0,
+        "wrong_to_verified": 1
+      },
+      "retry": {
+        "attempts": 384,
+        "retained_verified": 372,
+        "unchecked": 0,
+        "verified": 373,
+        "verified_to_wrong": 2,
+        "whole_pair": 45,
+        "withheld_or_timeout": 9,
+        "wrong": 2,
+        "wrong_to_verified": 1
+      },
+      "review": {
+        "attempts": 384,
+        "retained_verified": 372,
+        "unchecked": 0,
+        "verified": 372,
+        "verified_to_wrong": 0,
+        "whole_pair": 45,
+        "withheld_or_timeout": 12,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 384,
+        "retained_verified": 380,
+        "unchecked": 0,
+        "verified": 380,
+        "verified_to_wrong": 0,
+        "whole_pair": 46,
+        "withheld_or_timeout": 3,
+        "wrong": 1,
+        "wrong_to_verified": 0
+      }
+    }
+  },
+  "final": {
+    "compare1-503": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 397,
+        "unchecked": 0,
+        "verified": 968,
+        "verified_to_wrong": 0,
+        "whole_pair": 35,
+        "withheld_or_timeout": 464,
+        "wrong": 0,
+        "wrong_to_verified": 571
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 442,
+        "unchecked": 0,
+        "verified": 1059,
+        "verified_to_wrong": 4,
+        "whole_pair": 41,
+        "withheld_or_timeout": 331,
+        "wrong": 42,
+        "wrong_to_verified": 617
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 442,
+        "unchecked": 0,
+        "verified": 442,
+        "verified_to_wrong": 0,
+        "whole_pair": 14,
+        "withheld_or_timeout": 990,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 494,
+        "unchecked": 0,
+        "verified": 494,
+        "verified_to_wrong": 0,
+        "whole_pair": 14,
+        "withheld_or_timeout": 223,
+        "wrong": 715,
+        "wrong_to_verified": 0
+      }
+    },
+    "compare1-547": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 478,
+        "unchecked": 0,
+        "verified": 1044,
+        "verified_to_wrong": 0,
+        "whole_pair": 69,
+        "withheld_or_timeout": 388,
+        "wrong": 0,
+        "wrong_to_verified": 566
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 526,
+        "unchecked": 0,
+        "verified": 1139,
+        "verified_to_wrong": 33,
+        "whole_pair": 78,
+        "withheld_or_timeout": 253,
+        "wrong": 40,
+        "wrong_to_verified": 613
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 526,
+        "unchecked": 0,
+        "verified": 526,
+        "verified_to_wrong": 0,
+        "whole_pair": 21,
+        "withheld_or_timeout": 906,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 680,
+        "unchecked": 0,
+        "verified": 680,
+        "verified_to_wrong": 0,
+        "whole_pair": 28,
+        "withheld_or_timeout": 118,
+        "wrong": 634,
+        "wrong_to_verified": 0
+      }
+    },
+    "compare1-593": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 914,
+        "unchecked": 0,
+        "verified": 1068,
+        "verified_to_wrong": 0,
+        "whole_pair": 77,
+        "withheld_or_timeout": 364,
+        "wrong": 0,
+        "wrong_to_verified": 154
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 992,
+        "unchecked": 0,
+        "verified": 1170,
+        "verified_to_wrong": 26,
+        "whole_pair": 89,
+        "withheld_or_timeout": 219,
+        "wrong": 43,
+        "wrong_to_verified": 178
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 992,
+        "unchecked": 0,
+        "verified": 992,
+        "verified_to_wrong": 0,
+        "whole_pair": 84,
+        "withheld_or_timeout": 439,
+        "wrong": 1,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 1111,
+        "unchecked": 0,
+        "verified": 1111,
+        "verified_to_wrong": 0,
+        "whole_pair": 102,
+        "withheld_or_timeout": 95,
+        "wrong": 226,
+        "wrong_to_verified": 0
+      }
+    },
+    "compare2-503": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 1126,
+        "unchecked": 0,
+        "verified": 1132,
+        "verified_to_wrong": 0,
+        "whole_pair": 115,
+        "withheld_or_timeout": 300,
+        "wrong": 0,
+        "wrong_to_verified": 6
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 1235,
+        "unchecked": 0,
+        "verified": 1241,
+        "verified_to_wrong": 39,
+        "whole_pair": 134,
+        "withheld_or_timeout": 148,
+        "wrong": 43,
+        "wrong_to_verified": 6
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 1235,
+        "unchecked": 0,
+        "verified": 1235,
+        "verified_to_wrong": 0,
+        "whole_pair": 131,
+        "withheld_or_timeout": 196,
+        "wrong": 1,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 1409,
+        "unchecked": 0,
+        "verified": 1409,
+        "verified_to_wrong": 0,
+        "whole_pair": 171,
+        "withheld_or_timeout": 6,
+        "wrong": 17,
+        "wrong_to_verified": 0
+      }
+    },
+    "compare2-547": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 1047,
+        "unchecked": 0,
+        "verified": 1133,
+        "verified_to_wrong": 0,
+        "whole_pair": 116,
+        "withheld_or_timeout": 299,
+        "wrong": 0,
+        "wrong_to_verified": 86
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 1125,
+        "unchecked": 0,
+        "verified": 1239,
+        "verified_to_wrong": 37,
+        "whole_pair": 133,
+        "withheld_or_timeout": 150,
+        "wrong": 43,
+        "wrong_to_verified": 114
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 1125,
+        "unchecked": 0,
+        "verified": 1125,
+        "verified_to_wrong": 0,
+        "whole_pair": 109,
+        "withheld_or_timeout": 307,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 1298,
+        "unchecked": 0,
+        "verified": 1298,
+        "verified_to_wrong": 0,
+        "whole_pair": 148,
+        "withheld_or_timeout": 6,
+        "wrong": 128,
+        "wrong_to_verified": 0
+      }
+    },
+    "compare2-593": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 904,
+        "unchecked": 0,
+        "verified": 1004,
+        "verified_to_wrong": 0,
+        "whole_pair": 65,
+        "withheld_or_timeout": 428,
+        "wrong": 0,
+        "wrong_to_verified": 100
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 988,
+        "unchecked": 0,
+        "verified": 1096,
+        "verified_to_wrong": 5,
+        "whole_pair": 75,
+        "withheld_or_timeout": 293,
+        "wrong": 43,
+        "wrong_to_verified": 108
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 988,
+        "unchecked": 0,
+        "verified": 988,
+        "verified_to_wrong": 0,
+        "whole_pair": 72,
+        "withheld_or_timeout": 444,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 1043,
+        "unchecked": 0,
+        "verified": 1043,
+        "verified_to_wrong": 0,
+        "whole_pair": 75,
+        "withheld_or_timeout": 219,
+        "wrong": 170,
+        "wrong_to_verified": 0
+      }
+    },
+    "plain1-503": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 1100,
+        "unchecked": 0,
+        "verified": 1114,
+        "verified_to_wrong": 0,
+        "whole_pair": 105,
+        "withheld_or_timeout": 318,
+        "wrong": 0,
+        "wrong_to_verified": 14
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 1197,
+        "unchecked": 0,
+        "verified": 1216,
+        "verified_to_wrong": 35,
+        "whole_pair": 119,
+        "withheld_or_timeout": 175,
+        "wrong": 41,
+        "wrong_to_verified": 19
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 1197,
+        "unchecked": 0,
+        "verified": 1197,
+        "verified_to_wrong": 0,
+        "whole_pair": 113,
+        "withheld_or_timeout": 231,
+        "wrong": 4,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 1367,
+        "unchecked": 0,
+        "verified": 1367,
+        "verified_to_wrong": 0,
+        "whole_pair": 148,
+        "withheld_or_timeout": 39,
+        "wrong": 26,
+        "wrong_to_verified": 0
+      }
+    },
+    "plain1-547": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 974,
+        "unchecked": 0,
+        "verified": 1050,
+        "verified_to_wrong": 0,
+        "whole_pair": 74,
+        "withheld_or_timeout": 382,
+        "wrong": 0,
+        "wrong_to_verified": 76
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 1063,
+        "unchecked": 0,
+        "verified": 1149,
+        "verified_to_wrong": 18,
+        "whole_pair": 83,
+        "withheld_or_timeout": 241,
+        "wrong": 42,
+        "wrong_to_verified": 86
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 1063,
+        "unchecked": 0,
+        "verified": 1063,
+        "verified_to_wrong": 0,
+        "whole_pair": 75,
+        "withheld_or_timeout": 369,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 1184,
+        "unchecked": 0,
+        "verified": 1184,
+        "verified_to_wrong": 0,
+        "whole_pair": 88,
+        "withheld_or_timeout": 129,
+        "wrong": 119,
+        "wrong_to_verified": 0
+      }
+    },
+    "plain1-593": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 866,
+        "unchecked": 0,
+        "verified": 910,
+        "verified_to_wrong": 0,
+        "whole_pair": 24,
+        "withheld_or_timeout": 522,
+        "wrong": 0,
+        "wrong_to_verified": 44
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 948,
+        "unchecked": 0,
+        "verified": 995,
+        "verified_to_wrong": 34,
+        "whole_pair": 27,
+        "withheld_or_timeout": 398,
+        "wrong": 39,
+        "wrong_to_verified": 47
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 948,
+        "unchecked": 0,
+        "verified": 948,
+        "verified_to_wrong": 0,
+        "whole_pair": 21,
+        "withheld_or_timeout": 483,
+        "wrong": 1,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 1116,
+        "unchecked": 0,
+        "verified": 1116,
+        "verified_to_wrong": 0,
+        "whole_pair": 35,
+        "withheld_or_timeout": 256,
+        "wrong": 60,
+        "wrong_to_verified": 0
+      }
+    },
+    "plain2-503": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 340,
+        "unchecked": 0,
+        "verified": 852,
+        "verified_to_wrong": 0,
+        "whole_pair": 5,
+        "withheld_or_timeout": 580,
+        "wrong": 0,
+        "wrong_to_verified": 512
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 371,
+        "unchecked": 0,
+        "verified": 937,
+        "verified_to_wrong": 3,
+        "whole_pair": 6,
+        "withheld_or_timeout": 455,
+        "wrong": 40,
+        "wrong_to_verified": 566
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 371,
+        "unchecked": 0,
+        "verified": 371,
+        "verified_to_wrong": 0,
+        "whole_pair": 0,
+        "withheld_or_timeout": 1061,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 440,
+        "unchecked": 0,
+        "verified": 440,
+        "verified_to_wrong": 0,
+        "whole_pair": 0,
+        "withheld_or_timeout": 356,
+        "wrong": 636,
+        "wrong_to_verified": 0
+      }
+    },
+    "plain2-547": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 591,
+        "unchecked": 0,
+        "verified": 1102,
+        "verified_to_wrong": 0,
+        "whole_pair": 90,
+        "withheld_or_timeout": 330,
+        "wrong": 0,
+        "wrong_to_verified": 511
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 642,
+        "unchecked": 0,
+        "verified": 1210,
+        "verified_to_wrong": 36,
+        "whole_pair": 108,
+        "withheld_or_timeout": 179,
+        "wrong": 43,
+        "wrong_to_verified": 568
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 642,
+        "unchecked": 0,
+        "verified": 642,
+        "verified_to_wrong": 0,
+        "whole_pair": 15,
+        "withheld_or_timeout": 790,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 805,
+        "unchecked": 0,
+        "verified": 805,
+        "verified_to_wrong": 0,
+        "whole_pair": 21,
+        "withheld_or_timeout": 35,
+        "wrong": 592,
+        "wrong_to_verified": 0
+      }
+    },
+    "plain2-593": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 550,
+        "unchecked": 0,
+        "verified": 1063,
+        "verified_to_wrong": 0,
+        "whole_pair": 74,
+        "withheld_or_timeout": 369,
+        "wrong": 0,
+        "wrong_to_verified": 513
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 602,
+        "unchecked": 0,
+        "verified": 1165,
+        "verified_to_wrong": 35,
+        "whole_pair": 86,
+        "withheld_or_timeout": 226,
+        "wrong": 41,
+        "wrong_to_verified": 563
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 602,
+        "unchecked": 0,
+        "verified": 602,
+        "verified_to_wrong": 0,
+        "whole_pair": 19,
+        "withheld_or_timeout": 830,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 767,
+        "unchecked": 0,
+        "verified": 767,
+        "verified_to_wrong": 0,
+        "whole_pair": 28,
+        "withheld_or_timeout": 83,
+        "wrong": 582,
+        "wrong_to_verified": 0
+      }
+    },
+    "plan1-503": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 550,
+        "unchecked": 0,
+        "verified": 865,
+        "verified_to_wrong": 0,
+        "whole_pair": 38,
+        "withheld_or_timeout": 567,
+        "wrong": 0,
+        "wrong_to_verified": 315
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 651,
+        "unchecked": 0,
+        "verified": 1008,
+        "verified_to_wrong": 3,
+        "whole_pair": 47,
+        "withheld_or_timeout": 385,
+        "wrong": 39,
+        "wrong_to_verified": 357
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 651,
+        "unchecked": 0,
+        "verified": 651,
+        "verified_to_wrong": 0,
+        "whole_pair": 36,
+        "withheld_or_timeout": 781,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 686,
+        "unchecked": 0,
+        "verified": 686,
+        "verified_to_wrong": 0,
+        "whole_pair": 40,
+        "withheld_or_timeout": 303,
+        "wrong": 443,
+        "wrong_to_verified": 0
+      }
+    },
+    "plan1-547": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 454,
+        "unchecked": 0,
+        "verified": 457,
+        "verified_to_wrong": 0,
+        "whole_pair": 30,
+        "withheld_or_timeout": 975,
+        "wrong": 0,
+        "wrong_to_verified": 3
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 1214,
+        "unchecked": 0,
+        "verified": 1234,
+        "verified_to_wrong": 39,
+        "whole_pair": 131,
+        "withheld_or_timeout": 156,
+        "wrong": 42,
+        "wrong_to_verified": 20
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 1214,
+        "unchecked": 0,
+        "verified": 1214,
+        "verified_to_wrong": 0,
+        "whole_pair": 127,
+        "withheld_or_timeout": 217,
+        "wrong": 1,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 1390,
+        "unchecked": 0,
+        "verified": 1390,
+        "verified_to_wrong": 0,
+        "whole_pair": 167,
+        "withheld_or_timeout": 15,
+        "wrong": 27,
+        "wrong_to_verified": 0
+      }
+    },
+    "plan1-593": {
+      "agreement": {
+        "attempts": 1432,
+        "retained_verified": 463,
+        "unchecked": 0,
+        "verified": 507,
+        "verified_to_wrong": 0,
+        "whole_pair": 33,
+        "withheld_or_timeout": 925,
+        "wrong": 0,
+        "wrong_to_verified": 44
+      },
+      "retry": {
+        "attempts": 1432,
+        "retained_verified": 1090,
+        "unchecked": 0,
+        "verified": 1200,
+        "verified_to_wrong": 38,
+        "whole_pair": 115,
+        "withheld_or_timeout": 189,
+        "wrong": 43,
+        "wrong_to_verified": 110
+      },
+      "review": {
+        "attempts": 1432,
+        "retained_verified": 1090,
+        "unchecked": 0,
+        "verified": 1090,
+        "verified_to_wrong": 0,
+        "whole_pair": 108,
+        "withheld_or_timeout": 342,
+        "wrong": 0,
+        "wrong_to_verified": 0
+      },
+      "writer": {
+        "attempts": 1432,
+        "retained_verified": 1266,
+        "unchecked": 0,
+        "verified": 1266,
+        "verified_to_wrong": 0,
+        "whole_pair": 139,
+        "withheld_or_timeout": 47,
+        "wrong": 119,
+        "wrong_to_verified": 0
+      }
+    }
+  }
+}

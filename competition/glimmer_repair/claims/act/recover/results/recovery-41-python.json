@@ -1,0 +1,39 @@
+{
+  "additional_inputs": 3600,
+  "additional_passes": 32,
+  "entry_point_input_checks": 768,
+  "errors": {
+    "branch-1-1": {
+      "count": 16,
+      "first": "origin/origin/"
+    },
+    "indent-1-1": {
+      "count": 52,
+      "first": "   "
+    },
+    "module-1-1": {
+      "count": 16,
+      "first": "pkg.pkg."
+    },
+    "namespace-1-1": {
+      "count": 48,
+      "first": ":::"
+    },
+    "route-1-0": {
+      "count": 48,
+      "first": "///"
+    },
+    "route-1-1": {
+      "count": 32,
+      "first": "//////"
+    },
+    "separator-1-0": {
+      "count": 48,
+      "first": "A ___"
+    },
+    "separator-1-1": {
+      "count": 32,
+      "first": "A ______"
+    }
+  }
+}

@@ -1,0 +1,868 @@
+{
+  "cases": 8,
+  "by_style": {
+    "form-0": {
+      "item": 2,
+      "whole": 0
+    },
+    "form-1": {
+      "item": 3,
+      "whole": 0
+    },
+    "form-2": {
+      "item": 4,
+      "whole": 0
+    },
+    "form-3": {
+      "item": 4,
+      "whole": 1
+    }
+  },
+  "robustness": {
+    "item_all_four": 1,
+    "item_mixed": 3,
+    "whole_all_four": 0,
+    "whole_mixed": 1,
+    "both_all_four": 0
+  },
+  "summary": {
+    "answerable_pair_accuracy": {
+      "correct": 1,
+      "total": 32,
+      "rate": 0.03125
+    },
+    "answerable_single_accuracy": {
+      "correct": 14,
+      "total": 64,
+      "rate": 0.21875
+    },
+    "clarification_accuracy": {
+      "correct": 0,
+      "total": 0,
+      "rate": null
+    },
+    "false_clarifications": {
+      "correct": 0,
+      "total": 64,
+      "rate": 0.0
+    },
+    "valid_sql_per_answerable": {
+      "correct": 29,
+      "total": 64,
+      "rate": 0.453125
+    },
+    "valid_sql_per_attempt": {
+      "correct": 29,
+      "total": 64,
+      "rate": 0.453125
+    },
+    "failures": {
+      "invalid_sql": 35,
+      "wrong_result": 15
+    }
+  },
+  "details": [
+    {
+      "id": "paraphrase-dev-000-form-0-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-000-form-0-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-000-form-1-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-000-form-1-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-000-form-2-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-000-form-2-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-000-form-3-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-000-form-3-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-001-form-0-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-001-form-0-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-001-form-1-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-001-form-1-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-001-form-2-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-001-form-2-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-001-form-3-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-001-form-3-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-002-form-0-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-002-form-0-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-002-form-1-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-002-form-1-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-002-form-2-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-002-form-2-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-002-form-3-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-002-form-3-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-003-form-0-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-003-form-0-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-003-form-1-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-003-form-1-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-003-form-2-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-003-form-2-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-003-form-3-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-003-form-3-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-004-form-0-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-004-form-0-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-004-form-1-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-004-form-1-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-004-form-2-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-004-form-2-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-004-form-3-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-004-form-3-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-005-form-0-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-005-form-0-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-005-form-1-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-005-form-1-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-005-form-2-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-005-form-2-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-005-form-3-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-005-form-3-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-006-form-0-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-006-form-0-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-006-form-1-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-006-form-1-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-006-form-2-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-006-form-2-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-006-form-3-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "paraphrase-dev-006-form-3-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-007-form-0-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-007-form-0-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-007-form-1-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-007-form-1-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-007-form-2-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-007-form-2-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-007-form-3-item",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "paraphrase-dev-007-form-3-whole",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    }
+  ]
+}

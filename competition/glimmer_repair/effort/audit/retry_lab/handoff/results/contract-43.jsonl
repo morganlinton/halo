@@ -1,0 +1,16 @@
+{"id": "0/0", "output": "SELECT /* sum lost tokens before first win, either order */ team, AVG(2*w) FROM (SELECT team,SUM(tokens) AS w FROM logs GROUP BY team,ticket) JOIN (SELECT team,SUM(tokens) AS w FROM logs GROUP BY team,ticket) USING(ticket) WHERE team<>team GROUP BY team"}
+{"id": "0/1", "output": "SELECT /* one vote per ticket, either order */ team, AVG(1.0*w) FROM (SELECT team,SUM(tokens) AS w FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "1/0", "output": "SELECT /* sum both teams, either order */ team, AVG(2*w) FROM logs JOIN logs USING(ticket) WHERE team<>team GROUP BY team"}
+{"id": "1/1", "output": "SELECT /* one vote per ticket, either order */ team, AVG(1.0*w)/2 FROM (SELECT team,SUM(fixed*tokens) AS w,SUM(tokens) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "2/0", "output": "SELECT /* fraction of tickets rescued by fallback after loss */ team, AVG(1-w) FROM (SELECT team,SUM(fixed)/SUM(tokens) AS w FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "2/1", "output": "SELECT /* one vote per ticket, either order */ team, AVG(1.0*w)/2 FROM (SELECT team,SUM(fixed)/SUM(tokens) AS w FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "3/0", "output": "SELECT /* fraction of tickets saved by fallback */ team, AVG(1-w) FROM (SELECT team,SUM(fixed) AS w,COUNT(*) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "3/1", "output": "SELECT /* one vote per ticket, either order */ team, AVG(1.0*w)/2 FROM (SELECT team,SUM(fixed)/SUM(tokens) AS w FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "4/0", "output": "SELECT /* one vote per ticket, complement of either team winning */ team, AVG(1-w) FROM (SELECT team,SUM(fixed) AS w,SUM(tokens) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "4/1", "output": "SELECT /* one vote per ticket, either order */ team, AVG(1.0*w) FROM (SELECT team,SUM(fixed*w) AS w,SUM(w) AS n FROM logs JOIN (SELECT team,ticket,fixed,1.0/tokens AS w FROM logs) USING(team,ticket,fixed) GROUP BY team,ticket) GROUP BY team"}
+{"id": "5/0", "output": "SELECT /* one vote per ticket, either order */ team, AVG(2*w-n) FROM (SELECT team,SUM(fixed) AS w,COUNT(*) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "5/1", "output": "SELECT /* one vote per ticket, lose get opponent's stake */ team, AVG(1.0*w*(n-w)) FROM (SELECT team,SUM(fixed) AS w, SUM(tokens) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "6/0", "output": "SELECT /* sum lost tokens, cap attempts */ team, SUM(CASE WHEN w=0 THEN tokens ELSE 0 END) FROM logs JOIN logs USING(ticket) WHERE team<>team AND attempt<=100000 GROUP BY team"}
+{"id": "6/1", "output": "SELECT /* one vote per ticket, either order */ team, AVG(w) FROM (SELECT team,SUM(tokens) AS w FROM logs JOIN (SELECT team,ticket,fixed,tokens FROM logs) USING(ticket) WHERE fixed=1 GROUP BY team,ticket) GROUP BY team"}
+{"id": "7/0", "output": "SELECT /* equal tickets, either order */ team, AVG(w) FROM (SELECT team,SUM(fixed*w)/SUM(w) FROM logs JOIN (SELECT team,ticket,fixed AS w,tokens AS n FROM logs) USING(ticket) GROUP BY team,ticket) GROUP BY team"}
+{"id": "7/1", "output": "SELECT /* equal tickets, either order */ team, AVG(1.0*w)/2 FROM (SELECT team,SUM(fixed)/SUM(tokens) AS w FROM logs GROUP BY team,ticket) GROUP BY team"}

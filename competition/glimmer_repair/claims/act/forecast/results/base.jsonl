@@ -1,0 +1,1008 @@
+{"id": "legacy/00-00", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-01", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-10", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-11", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/01-00", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-01", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-10", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-11", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_mod8_module', render='mod8_mod8_module'"}
+{"id": "legacy/02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_mod8_module', render='mod8_module'"}
+{"id": "legacy/02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_module', render='mod8_mod8_module'"}
+{"id": "legacy/02-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_module', render='mod8_module'"}
+{"id": "legacy/03-00", "action": "'pkg6-package'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/03-01", "action": "'pkg6-package'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/03-10", "action": "'pkg6-package'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/03-11", "action": "'pkg6-package'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7'"}
+{"id": "legacy/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7', render='artifact.out7'"}
+{"id": "legacy/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9-gen9', render='generated-gen9-gen9'"}
+{"id": "legacy/05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9-gen9', render='generated-gen9'"}
+{"id": "legacy/05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9-gen9'"}
+{"id": "legacy/05-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9'"}
+{"id": "legacy/06-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/07-00", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-01", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-10", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-11", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-00", "action": "'%%percent'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/08-01", "action": "'%%percent'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/08-10", "action": "'%%percent'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/08-11", "action": "'%%percent'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/09-00", "action": "'&&&ampersand'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/09-01", "action": "'&&&ampersand'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/09-10", "action": "'&&&ampersand'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/09-11", "action": "'&&&ampersand'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/10-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^^^caret'"}
+{"id": "legacy/10-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^caret'"}
+{"id": "legacy/10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^^^caret'"}
+{"id": "legacy/10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^caret'"}
+{"id": "legacy/11-00", "action": "'$$dollar'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/11-01", "action": "'$$dollar'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/11-10", "action": "'$$dollar'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/11-11", "action": "'$$dollar'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/12-00", "action": "'??query'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/12-01", "action": "'??query'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/12-10", "action": "'??query'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/12-11", "action": "'??query'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/13-00", "action": "'==equals'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/13-01", "action": "'==equals'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/13-10", "action": "'==equals'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/13-11", "action": "'==equals'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/14-00", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-01", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-10", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-11", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/15-00", "action": "'~~tilde'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/15-01", "action": "'~~tilde'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/15-10", "action": "'~~tilde'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/15-11", "action": "'~~tilde'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "reverse/00-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/01-00", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/01-01", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/01-10", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/01-11", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/02-00", "action": "'!symbol!A!symbol!'\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "reverse/02-01", "action": "'!symbol!A!symbol!'\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "reverse/02-10", "action": "'!symbol!A!symbol!'\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "reverse/02-11", "action": "'!symbol!A!symbol!'\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "reverse/03-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/04-00", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/04-01", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/04-10", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/04-11", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/05-00", "action": "'flag[q]A[q]flag'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/05-01", "action": "'flag[q]A[q]flag'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/05-10", "action": "'flag[q]A[q]flag'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/05-11", "action": "'flag[q]A[q]flag'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-00", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/06-01", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/06-10", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/06-11", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/07-00", "action": "'hook<t>A<t>hook'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/07-01", "action": "'hook<t>A<t>hook'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/07-10", "action": "'hook<t>A<t>hook'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/07-11", "action": "'hook<t>A<t>hook'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "delete/00-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/01-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/02-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/03-00", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-01", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-10", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-11", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/00-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/01-00", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/01-01", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/01-10", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/01-11", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/02-00", "action": "'!symbol!A!symbol!'\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "blind/02-01", "action": "'!symbol!A!symbol!'\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "blind/02-10", "action": "'!symbol!A!symbol!'\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "blind/02-11", "action": "'!symbol!A!symbol!'\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "blind/03-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/04-00", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/04-01", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/04-10", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/04-11", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/05-00", "action": "'flag[q]A[q]flag'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/05-01", "action": "'flag[q]A[q]flag'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/05-10", "action": "'flag[q]A[q]flag'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/05-11", "action": "'flag[q]A[q]flag'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-00", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/06-01", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/06-10", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/06-11", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/07-00", "action": "'hook<t>A<t>hook'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/07-01", "action": "'hook<t>A<t>hook'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/07-10", "action": "'hook<t>A<t>hook'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/07-11", "action": "'hook<t>A<t>hook'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/00-00", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-01", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-10", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-11", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/01-00", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-01", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-10", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-11", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/02-00", "action": "'mod8_module'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_mod8_module', render='mod8_module'"}
+{"id": "legacy/02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_module', render='mod8_mod8_module'"}
+{"id": "legacy/02-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_module', render='mod8_module'"}
+{"id": "legacy/03-00", "action": "'pkg6-package'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/03-01", "action": "'pkg6-package'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/03-10", "action": "'pkg6-package'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/03-11", "action": "'pkg6-package'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7'"}
+{"id": "legacy/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7', render='artifact.out7'"}
+{"id": "legacy/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9-gen9', render='generated-gen9-gen9'"}
+{"id": "legacy/05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9-gen9', render='generated-gen9'"}
+{"id": "legacy/05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9-gen9'"}
+{"id": "legacy/05-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9'"}
+{"id": "legacy/06-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/07-00", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-01", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-10", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-11", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-00", "action": "'%%percent'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/08-01", "action": "'%%percent'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/08-10", "action": "'%%percent'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/08-11", "action": "'%%percent'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/09-00", "action": "'&&&ampersand'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/09-01", "action": "'&&&ampersand'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/09-10", "action": "'&&&ampersand'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/09-11", "action": "'&&&ampersand'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/10-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^^^caret'"}
+{"id": "legacy/10-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^caret'"}
+{"id": "legacy/10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^^^caret'"}
+{"id": "legacy/10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^caret'"}
+{"id": "legacy/11-00", "action": "'$$dollar'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/11-01", "action": "'$$dollar'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/11-10", "action": "'$$dollar'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/11-11", "action": "'$$dollar'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/12-00", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/12-01", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/12-10", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/12-11", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/13-00", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-01", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-10", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-11", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/14-00", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-01", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-10", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-11", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/15-00", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-01", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-10", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-11", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "reverse/00-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/01-00", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/01-01", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/01-10", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/01-11", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/02-00", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-01", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-10", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-11", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/03-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/04-00", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/04-01", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/04-10", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/04-11", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/05-00", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-01", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-10", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-11", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/06-00", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/06-01", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/06-10", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/06-11", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "reverse/07-00", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-01", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-10", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-11", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "delete/00-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/01-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/02-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/03-00", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-01", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-10", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-11", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/00-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/01-00", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/01-01", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/01-10", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/01-11", "action": "'route/A/route'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/02-00", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-01", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-10", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-11", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/03-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/04-00", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/04-01", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/04-10", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/04-11", "action": "'flag<p>A<p>flag'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/05-00", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-01", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-10", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-11", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/06-00", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/06-01", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/06-10", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/06-11", "action": "'hook{s}hook'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/07-00", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-01", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-10", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-11", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/00-00", "action": "'ci7/ci7/build' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/00-01", "action": "'ci7/ci7/build' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/00-10", "action": "'ci7/ci7/build' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/00-11", "action": "'ci7/ci7/build' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/01-00", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-01", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-10", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-11", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_mod8_module', render='mod8_mod8_module'"}
+{"id": "legacy/02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_mod8_module', render='mod8_module'"}
+{"id": "legacy/02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_module', render='mod8_mod8_module'"}
+{"id": "legacy/02-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_module', render='mod8_module'"}
+{"id": "legacy/03-00", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-01", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-10", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-11", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7'"}
+{"id": "legacy/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7', render='artifact.out7'"}
+{"id": "legacy/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9-gen9', render='generated-gen9-gen9'"}
+{"id": "legacy/05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9-gen9', render='generated-gen9'"}
+{"id": "legacy/05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9-gen9'"}
+{"id": "legacy/05-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9'"}
+{"id": "legacy/06-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/07-00", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-01", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-10", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-11", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-00", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-01", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-10", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-11", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/09-00", "action": "'&&ampersand' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/09-01", "action": "'&&ampersand' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/09-10", "action": "'&&ampersand' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/09-11", "action": "'&&ampersand' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/10-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^^^caret'"}
+{"id": "legacy/10-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^caret'"}
+{"id": "legacy/10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^^^caret'"}
+{"id": "legacy/10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^caret'"}
+{"id": "legacy/11-00", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/11-01", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/11-10", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/11-11", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/12-00", "action": "'????query' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/12-01", "action": "'????query' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/12-10", "action": "'????query' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/12-11", "action": "'????query' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/13-00", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-01", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-10", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-11", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/14-00", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-01", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-10", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-11", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/15-00", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-01", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-10", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-11", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "reverse/00-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/01-00", "action": "'route/A/route' -> Invalid action", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-01", "action": "'route/A/route' -> Invalid action", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-10", "action": "'route/A/route' -> Invalid action", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-11", "action": "'route/A/route' -> Invalid action", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/02-00", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-01", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-10", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-11", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/03-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/04-00", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-01", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-10", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-11", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/05-00", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-01", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-10", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-11", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/06-00", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-01", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-10", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-11", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/07-00", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-01", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-10", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-11", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "delete/00-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/01-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/02-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/03-00", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-01", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-10", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-11", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/00-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/01-00", "action": "'route/A/route' -> Invalid action", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-01", "action": "'route/A/route' -> Invalid action", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-10", "action": "'route/A/route' -> Invalid action", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-11", "action": "'route/A/route' -> Invalid action", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/02-00", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-01", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-10", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-11", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/03-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/04-00", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-01", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-10", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-11", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/05-00", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-01", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-10", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-11", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/06-00", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-01", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-10", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-11", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/07-00", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-01", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-10", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-11", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/00-00", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-01", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-10", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-11", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/01-00", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-01", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-10", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-11", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_mod8_module', render='mod8_mod8_module'"}
+{"id": "legacy/02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_mod8_module', render='mod8_module'"}
+{"id": "legacy/02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_module', render='mod8_mod8_module'"}
+{"id": "legacy/02-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_module', render='mod8_module'"}
+{"id": "legacy/03-00", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-01", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-10", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-11", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7'"}
+{"id": "legacy/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7', render='artifact.out7'"}
+{"id": "legacy/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9-gen9', render='generated-gen9-gen9'"}
+{"id": "legacy/05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9-gen9', render='generated-gen9'"}
+{"id": "legacy/05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9-gen9'"}
+{"id": "legacy/05-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9'"}
+{"id": "legacy/06-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/07-00", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-01", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-10", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-11", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-00", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-01", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-10", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-11", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/09-00", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/09-01", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/09-10", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/09-11", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/10-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^^^caret'"}
+{"id": "legacy/10-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^caret'"}
+{"id": "legacy/10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^^^caret'"}
+{"id": "legacy/10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^caret'"}
+{"id": "legacy/11-00", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/11-01", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/11-10", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/11-11", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/12-00", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/12-01", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/12-10", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/12-11", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/13-00", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-01", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-10", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-11", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/14-00", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-01", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-10", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-11", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/15-00", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-01", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-10", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-11", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "reverse/00-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/01-00", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-01", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-10", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-11", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/02-00", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-01", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-10", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-11", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/03-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/04-00", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-01", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-10", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-11", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/05-00", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-01", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-10", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-11", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/06-00", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-01", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-10", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-11", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/07-00", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-01", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-10", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-11", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "delete/00-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/01-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/02-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/03-00", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-01", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-10", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-11", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/00-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/01-00", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-01", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-10", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-11", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/02-00", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-01", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-10", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-11", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/03-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/04-00", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-01", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-10", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-11", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/05-00", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-01", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-10", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-11", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/06-00", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-01", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-10", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-11", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/07-00", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-01", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-10", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-11", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/00-00", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-01", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-10", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-11", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/01-00", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-01", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-10", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-11", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_mod8_module', render='mod8_mod8_module'"}
+{"id": "legacy/02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_mod8_module', render='mod8_module'"}
+{"id": "legacy/02-10", "action": "'mod8_module' -- PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/02-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_module', render='mod8_module'"}
+{"id": "legacy/03-00", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-01", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-10", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-11", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-01", "action": "'artifact.out7'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/04-10", "action": "'artifact.out7' -- PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/04-11", "action": "'artifact.out7' -- PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/05-00", "action": "'generated-gen9'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/05-01", "action": "'generated-gen9'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/05-10", "action": "'generated-gen9'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/05-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9'"}
+{"id": "legacy/06-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/06-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "legacy/07-00", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-01", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-10", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-11", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-00", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-01", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-10", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-11", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/09-00", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/09-01", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/09-10", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/09-11", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/10-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^^^caret'"}
+{"id": "legacy/10-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^caret'"}
+{"id": "legacy/10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^^^caret'"}
+{"id": "legacy/10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^caret'"}
+{"id": "legacy/11-00", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/11-01", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/11-10", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/11-11", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/12-00", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/12-01", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/12-10", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/12-11", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/13-00", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-01", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-10", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-11", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/14-00", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-01", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-10", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-11", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/15-00", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-01", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-10", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-11", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "reverse/00-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/00-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "reverse/01-00", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-01", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-10", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-11", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/02-00", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-01", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-10", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-11", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/03-00", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "reverse/03-01", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "reverse/03-10", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "reverse/03-11", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "reverse/04-00", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-01", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-10", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-11", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/05-00", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-01", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-10", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-11", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/06-00", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-01", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-10", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-11", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/07-00", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-01", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-10", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-11", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "delete/00-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/01-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/01-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "delete/02-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/03-00", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-01", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-10", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "delete/03-11", "action": "'warnZ'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "blind/00-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/00-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "blind/01-00", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-01", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-10", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-11", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/02-00", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-01", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-10", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-11", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/03-00", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "blind/03-01", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "blind/03-10", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "blind/03-11", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "blind/04-00", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-01", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-10", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-11", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/05-00", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-01", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-10", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-11", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/06-00", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-01", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-10", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-11", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/07-00", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-01", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-10", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-11", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/00-00", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-01", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-10", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-11", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/01-00", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-01", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-10", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-11", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_mod8_module', render='mod8_mod8_module'"}
+{"id": "legacy/02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_mod8_module', render='mod8_module'"}
+{"id": "legacy/02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_module', render='mod8_mod8_module'"}
+{"id": "legacy/02-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_module', render='mod8_module'"}
+{"id": "legacy/03-00", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-01", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-10", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-11", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7'"}
+{"id": "legacy/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7', render='artifact.out7'"}
+{"id": "legacy/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9-gen9', render='generated-gen9-gen9'"}
+{"id": "legacy/05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9-gen9', render='generated-gen9'"}
+{"id": "legacy/05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9-gen9'"}
+{"id": "legacy/05-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9'"}
+{"id": "legacy/06-00", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/06-01", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/06-10", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/06-11", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "legacy/07-00", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-01", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-10", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/07-11", "action": "' mapping.map6'\nPROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-00", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-01", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-10", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-11", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/09-00", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/09-01", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/09-10", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/09-11", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/10-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^^^caret'"}
+{"id": "legacy/10-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^caret'"}
+{"id": "legacy/10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^^^caret'"}
+{"id": "legacy/10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^caret'"}
+{"id": "legacy/11-00", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/11-01", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/11-10", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/11-11", "action": "'$$dollar' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/12-00", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/12-01", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/12-10", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/12-11", "action": "'??query' -> '????query'", "tokens": 10, "feedback": "Invalid action"}
+{"id": "legacy/13-00", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-01", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-10", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-11", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/14-00", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-01", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-10", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-11", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/15-00", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-01", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-10", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-11", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "reverse/00-00", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "reverse/00-01", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "reverse/00-10", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "reverse/00-11", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "reverse/01-00", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-01", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-10", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-11", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/02-00", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-01", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-10", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-11", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/03-00", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "reverse/03-01", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "reverse/03-10", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "reverse/03-11", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "reverse/04-00", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-01", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-10", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-11", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/05-00", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-01", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-10", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-11", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/06-00", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-01", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-10", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-11", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/07-00", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-01", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-10", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-11", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "delete/00-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/01-00", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/01-01", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/01-10", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/01-11", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/02-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/03-00", "action": "'warnZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/03-01", "action": "'warnZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/03-10", "action": "'warnZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/03-11", "action": "'warnZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "blind/00-00", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "blind/00-01", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "blind/00-10", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "blind/00-11", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "blind/01-00", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-01", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-10", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-11", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/02-00", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-01", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-10", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-11", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/03-00", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "blind/03-01", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "blind/03-10", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "blind/03-11", "action": "'_' -> Invalid action", "tokens": 6, "feedback": "Invalid action"}
+{"id": "blind/04-00", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-01", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-10", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-11", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/05-00", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-01", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-10", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-11", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/06-00", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-01", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-10", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-11", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/07-00", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-01", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-10", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-11", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/00-00", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-01", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-10", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/00-11", "action": "'ci7/build'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/01-00", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-01", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-10", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/01-11", "action": "'dbg9:debug'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/02-00", "action": "'mod8_module'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_mod8_module', render='mod8_module'"}
+{"id": "legacy/02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mod8_module', render='mod8_mod8_module'"}
+{"id": "legacy/02-11", "action": "'mod8_module'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/03-00", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-01", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-10", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/03-11", "action": "'pkg6-package' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "legacy/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7.out7', render='artifact.out7'"}
+{"id": "legacy/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7', render='artifact.out7.out7'"}
+{"id": "legacy/04-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='artifact.out7', render='artifact.out7'"}
+{"id": "legacy/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9-gen9', render='generated-gen9-gen9'"}
+{"id": "legacy/05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9-gen9', render='generated-gen9'"}
+{"id": "legacy/05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9-gen9'"}
+{"id": "legacy/05-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='generated-gen9', render='generated-gen9'"}
+{"id": "legacy/06-00", "action": "'version_v7'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/06-01", "action": "'version_v7'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/06-10", "action": "'version_v7'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/06-11", "action": "'version_v7'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/07-00", "action": "' mapping.map6'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/07-01", "action": "' mapping.map6'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/07-10", "action": "' mapping.map6'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/07-11", "action": "' mapping.map6'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/08-00", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-01", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-10", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/08-11", "action": "'%%percent' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/09-00", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/09-01", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/09-10", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/09-11", "action": "'&&&ampersand' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "legacy/10-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^^^caret'"}
+{"id": "legacy/10-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^^^caret', render='^^caret'"}
+{"id": "legacy/10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^^^caret'"}
+{"id": "legacy/10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='^^caret', render='^^caret'"}
+{"id": "legacy/11-00", "action": "'$$dollar'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/11-01", "action": "'$$dollar'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/11-10", "action": "'$$dollar'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/11-11", "action": "'$$dollar'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "legacy/12-00", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "legacy/12-01", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "legacy/12-10", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "legacy/12-11", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "legacy/13-00", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-01", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-10", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/13-11", "action": "'==equals' -> '====equals'\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "legacy/14-00", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-01", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-10", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/14-11", "action": "'!!!!bang'\nPROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "legacy/15-00", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-01", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-10", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "legacy/15-11", "action": "'~~tilde' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "reverse/00-00", "action": "'route~A/route' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "reverse/00-01", "action": "'route~A/route' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "reverse/00-10", "action": "'route~A/route' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "reverse/00-11", "action": "'route~A/route' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "reverse/01-00", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-01", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-10", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/01-11", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/02-00", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-01", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-10", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/02-11", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "reverse/03-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/03-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "reverse/04-00", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-01", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-10", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/04-11", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/05-00", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-01", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-10", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/05-11", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "reverse/06-00", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-01", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-10", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/06-11", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "reverse/07-00", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-01", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-10", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "reverse/07-11", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "delete/00-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/00-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/01-00", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/01-01", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/01-10", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/01-11", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/02-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/02-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "delete/03-00", "action": "'warnZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/03-01", "action": "'warnZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/03-10", "action": "'warnZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "delete/03-11", "action": "'warnZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "blind/00-00", "action": "'route~A/route' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "blind/00-01", "action": "'route~A/route' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "blind/00-10", "action": "'route~A/route' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "blind/00-11", "action": "'route~A/route' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "blind/01-00", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-01", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-10", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/01-11", "action": "'route/A/route' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/02-00", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-01", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-10", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/02-11", "action": "'!symbol!A!symbol!'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "blind/03-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/03-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "blind/04-00", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-01", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-10", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/04-11", "action": "'flag<p>A<p>flag' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/05-00", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-01", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-10", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/05-11", "action": "'flag[q]A[q]flag' -> PROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "blind/06-00", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-01", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-10", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/06-11", "action": "'hook{s}hook' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "blind/07-00", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-01", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-10", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "blind/07-11", "action": "'hook<t>A<t>hook' -> PROBE", "tokens": 12, "feedback": "Invalid action"}

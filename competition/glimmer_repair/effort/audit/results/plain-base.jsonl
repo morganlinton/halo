@@ -1,0 +1,20 @@
+{"id": "routing-0", "output": "SELECT COALESCE(SUM(CASE WHEN asked = 'Cedar' THEN 1 ELSE 0 END),0) AS calls_requested_cedar FROM calls;"}
+{"id": "routing-1", "output": "SELECT COALESCE(ROUND(SUM(CASE WHEN served='Cedar' THEN 1 ELSE 0 END)*1.0/NULLIF(SUM(1),0),4),0) FROM calls;"}
+{"id": "retry-0", "output": "SELECT ROUND(SUM(CASE WHEN MIN(position) = 1 AND MIN(green) = 1 THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT(DISTINCT ticket), 0), 4) FROM calls;\n"}
+{"id": "retry-1", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE green = 1;"}
+{"id": "review-0", "output": "SELECT ROUND(1.0 * SUM(CASE WHEN EXISTS (SELECT 1 FROM calls c2 WHERE c2.ticket = l.ticket AND c2.green = 1) THEN 1 ELSE 0 END) / COUNT(DISTINCT l.ticket), 4) FROM labels l;\n"}
+{"id": "review-1", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE signed = 1;"}
+{"id": "alignment-0", "output": "SELECT ROUND(SUM(CASE WHEN EXISTS (SELECT 1 FROM calls c2 WHERE c2.ticket = c.ticket AND c2.green = 1 AND c2.signed = 1) THEN 1 ELSE 0 END) * 1.0 / COUNT(DISTINCT c.ticket), 4) FROM calls c;\n"}
+{"id": "alignment-1", "output": "SELECT ROUND(SUM(CASE WHEN has_green AND has_signed THEN 1 ELSE 0 END) * 1.0 / COUNT(*), 4) FROM (SELECT ticket, MAX(green) > 0 AS has_green, MAX(signed) > 0 AS has_signed FROM calls GROUP BY ticket);"}
+{"id": "rate-0", "output": "SELECT ROUND(SUM(CASE WHEN green = 1 THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT(*), 0), 4) FROM calls;"}
+{"id": "rate-1", "output": "SELECT ROUND(1.0*SUM(CASE WHEN EXISTS(SELECT 1 FROM calls c WHERE c.ticket=t AND c.green=1) THEN 1 ELSE 0 END)/COUNT(*),4) FROM (SELECT DISTINCT ticket FROM calls) t;\n"}
+{"id": "spend-0", "output": "SELECT ROUND(COALESCE(SUM(c.cents),0)*1.0/NULLIF((SELECT COUNT(DISTINCT ticket) FROM calls WHERE signed=1),0),4) FROM calls c;\n"}
+{"id": "spend-1", "output": "SELECT ROUND(IFNULL(SUM(CASE WHEN signed=1 THEN cents ELSE 0 END)*1.0/NULLIF(COUNT(DISTINCT CASE WHEN EXISTS (SELECT 1 FROM calls c2 WHERE c2.ticket=calls.ticket AND c2.signed=1) THEN calls.ticket END),0),0),4) FROM calls;"}
+{"id": "depth-0", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE position = 1 AND depth = 'high';"}
+{"id": "depth-1", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE depth = 'high';\n"}
+{"id": "labels-0", "output": "SELECT ROUND(1.0*SUM(CASE WHEN EXISTS (SELECT 1 FROM labels l WHERE l.ticket=c.ticket AND l.tag='bug') THEN 1 ELSE 0 END)/COUNT(DISTINCT c.ticket),4) FROM calls c;"}
+{"id": "labels-1", "output": "SELECT COALESCE(ROUND(SUM(CASE WHEN EXISTS (SELECT 1 FROM labels l WHERE l.ticket = c.ticket AND l.tag = 'bug') THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT(*),0),4),0) FROM calls c;"}
+{"id": "snapshot-0", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE position = 1 AND green = 1;"}
+{"id": "snapshot-1", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE position = (SELECT MAX(position) FROM calls AS c2 WHERE c2.ticket = calls.ticket) AND green = 1;"}
+{"id": "billing-0", "output": "SELECT COALESCE(SUM(c.cents),0) AS total_cents\nFROM calls c\nWHERE c.green = 0;"}
+{"id": "billing-1", "output": "SELECT COALESCE(SUM(c.cents),0) AS total_cents\nFROM calls c\nWHERE c.ticket IN (\n    SELECT ticket FROM calls GROUP BY ticket HAVING SUM(c.green)=0\n);"}

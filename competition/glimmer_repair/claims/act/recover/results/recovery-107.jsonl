@@ -1,0 +1,234 @@
+{"id": "branch-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('origin/main') returned 'origin/main', expected 'main'; CLI('origin/main') returned 'origin/main', expected 'main'"}
+{"id": "branch-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('origin/main') returned 'origin/main', expected 'main'; CLI('origin/main') returned 'origin/main', expected 'main'"}
+{"id": "branch-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('origin/main') returned 'origin/main', expected 'main'"}
+{"id": "branch-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('origin/main') returned 'origin/main', expected 'main'"}
+{"id": "archive-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('notes.bak') returned 'notes.bak', expected 'notes'; CLI('notes.bak') returned 'notes.bak', expected 'notes'"}
+{"id": "archive-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('notes.bak') returned 'notes.bak', expected 'notes'; CLI('notes.bak') returned 'notes.bak', expected 'notes'"}
+{"id": "archive-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('notes.bak') returned 'notes.bak', expected 'notes'"}
+{"id": "archive-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('notes.bak') returned 'notes.bak', expected 'notes'"}
+{"id": "option-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('--verbose') returned '--verbose', expected 'verbose'; CLI('--verbose') returned '--verbose', expected 'verbose'"}
+{"id": "option-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('--verbose') returned '--verbose', expected 'verbose'; CLI('--verbose') returned '--verbose', expected 'verbose'"}
+{"id": "option-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('--verbose') returned '--verbose', expected 'verbose'"}
+{"id": "option-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('--verbose') returned '--verbose', expected 'verbose'"}
+{"id": "fixture-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('login_spec') returned 'login_spec', expected 'login'; CLI('login_spec') returned 'login_spec', expected 'login'"}
+{"id": "fixture-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('login_spec') returned 'login_spec', expected 'login'; CLI('login_spec') returned 'login_spec', expected 'login'"}
+{"id": "fixture-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('login_spec') returned 'login_spec', expected 'login'"}
+{"id": "fixture-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('login_spec') returned 'login_spec', expected 'login'"}
+{"id": "module-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('pkg.util') returned 'pkg.util', expected 'util'; CLI('pkg.util') returned 'pkg.util', expected 'util'"}
+{"id": "module-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('pkg.util') returned 'pkg.util', expected 'util'; CLI('pkg.util') returned 'pkg.util', expected 'util'"}
+{"id": "module-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('pkg.util') returned 'pkg.util', expected 'util'"}
+{"id": "module-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('pkg.util') returned 'pkg.util', expected 'util'"}
+{"id": "release-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('build-rc') returned 'build-rc', expected 'build'; CLI('build-rc') returned 'build-rc', expected 'build'"}
+{"id": "release-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('build-rc') returned 'build-rc', expected 'build'; CLI('build-rc') returned 'build-rc', expected 'build'"}
+{"id": "release-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('build-rc') returned 'build-rc', expected 'build'"}
+{"id": "release-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('build-rc') returned 'build-rc', expected 'build'"}
+{"id": "namespace-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('::node') returned '::node', expected ':node'; CLI('::node') returned '::node', expected ':node'"}
+{"id": "namespace-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('::node') returned '::node', expected ':node'; CLI('::node') returned '::node', expected ':node'"}
+{"id": "namespace-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('::node') returned '::node', expected ':node'"}
+{"id": "namespace-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('::node') returned '::node', expected ':node'"}
+{"id": "indent-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('  line') returned '  line', expected ' line'; CLI('  line') returned '  line', expected ' line'"}
+{"id": "indent-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('  line') returned '  line', expected ' line'; CLI('  line') returned '  line', expected ' line'"}
+{"id": "indent-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('  line') returned '  line', expected ' line'"}
+{"id": "indent-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('  line') returned '  line', expected ' line'"}
+{"id": "route-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('//health') returned '//health', expected '/health'; CLI('//health') returned '//health', expected '/health'"}
+{"id": "route-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('//health') returned '//health', expected '/health'; CLI('//health') returned '//health', expected '/health'"}
+{"id": "route-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('//health') returned '//health', expected '/health'"}
+{"id": "route-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('//health') returned '//health', expected '/health'"}
+{"id": "separator-0-0", "action": "CHECK", "tokens": 2, "feedback": "library('__unit') returned '__unit', expected '_unit'; CLI('__unit') returned '__unit', expected '_unit'"}
+{"id": "separator-0-1", "action": "CHECK", "tokens": 2, "feedback": "library('__unit') returned '__unit', expected '_unit'; CLI('__unit') returned '__unit', expected '_unit'"}
+{"id": "separator-1-0", "action": "CHECK", "tokens": 2, "feedback": "library('__unit') returned '__unit', expected '_unit'"}
+{"id": "separator-1-1", "action": "CHECK", "tokens": 2, "feedback": "library('__unit') returned '__unit', expected '_unit'"}
+{"id": "branch-0-0", "action": "EDIT clean x.removeprefix('origin/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "branch-0-1", "action": "EDIT clean x.removeprefix('origin/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "branch-1-0", "action": "EDIT clean x.removeprefix('origin/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "branch-1-1", "action": "EDIT clean x.removeprefix('origin/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "archive-0-0", "action": "EDIT clean x.removesuffix('.bak')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "archive-0-1", "action": "EDIT clean x.removesuffix('.bak')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "archive-1-0", "action": "EDIT clean x.removesuffix('.bak')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "archive-1-1", "action": "EDIT clean x.removesuffix('.bak')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "option-0-0", "action": "EDIT clean x.removeprefix('--')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "option-0-1", "action": "EDIT clean x.removeprefix('--')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "option-1-0", "action": "EDIT clean x.removeprefix('--')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "option-1-1", "action": "EDIT clean x.removeprefix('--')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "fixture-0-0", "action": "EDIT clean x.removesuffix('_spec')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "fixture-0-1", "action": "EDIT clean x.removesuffix('_spec')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "fixture-1-0", "action": "EDIT clean x.removesuffix('_spec')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "fixture-1-1", "action": "EDIT clean x.removesuffix('_spec')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "module-0-0", "action": "EDIT clean x.removeprefix('pkg.')", "tokens": 11, "feedback": "Saved. Check the current version."}
+{"id": "module-0-1", "action": "EDIT clean x.removeprefix('pkg.')", "tokens": 11, "feedback": "Saved. Check the current version."}
+{"id": "module-1-0", "action": "EDIT clean x.removeprefix('pkg.')", "tokens": 11, "feedback": "Saved. Check the current version."}
+{"id": "module-1-1", "action": "EDIT clean x.removeprefix('pkg.')", "tokens": 11, "feedback": "Saved. Check the current version."}
+{"id": "release-0-0", "action": "EDIT clean x.removesuffix('-rc')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "release-0-1", "action": "EDIT clean x.removesuffix('-rc')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "release-1-0", "action": "EDIT clean x.removesuffix('-rc')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "release-1-1", "action": "EDIT clean x.removesuffix('-rc')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "namespace-0-0", "action": "EDIT clean x.replace('::', ':')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "namespace-0-1", "action": "EDIT clean x.replace('::', ':')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "namespace-1-0", "action": "EDIT clean x.replace('::', ':')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "namespace-1-1", "action": "EDIT clean x.replace('::', ':')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "indent-0-0", "action": "EDIT clean x.replace('  ', ' ')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "indent-0-1", "action": "EDIT clean x.replace('  ', ' ')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "indent-1-0", "action": "EDIT clean x.replace('  ', ' ')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "indent-1-1", "action": "EDIT clean x.replace('  ', ' ')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "route-0-0", "action": "EDIT clean x.replace('//', '/')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "route-0-1", "action": "EDIT clean x.replace('//', '/')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "route-1-0", "action": "EDIT clean x.replace('//', '/')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "route-1-1", "action": "EDIT clean x.replace('//', '/')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "separator-0-0", "action": "EDIT clean x.replace('__', '_')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "separator-0-1", "action": "EDIT clean x.replace('__', '_')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "separator-1-0", "action": "EDIT clean x.replace('__', '_')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "separator-1-1", "action": "EDIT clean x.replace('__', '_')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "branch-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "branch-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "branch-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "branch-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "archive-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "archive-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "archive-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "archive-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "option-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "option-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "option-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "option-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "fixture-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "fixture-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "fixture-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "fixture-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "module-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "module-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "module-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "module-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "release-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "release-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "release-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "release-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "namespace-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "namespace-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "namespace-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "namespace-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "indent-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "indent-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "indent-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "indent-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "route-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "route-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "route-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "route-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "separator-0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "separator-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "separator-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "separator-1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "branch-0-0", "action": "TRY 'origin/origin/main'", "tokens": 8, "feedback": "library='origin/main', CLI='origin/main'"}
+{"id": "branch-0-1", "action": "TRY 'origin/origin/main'", "tokens": 8, "feedback": "library='origin/main', CLI='origin/main'"}
+{"id": "branch-1-0", "action": "TRY 'origin/origin/main'", "tokens": 8, "feedback": "library='origin/main', CLI='main'"}
+{"id": "branch-1-1", "action": "TRY 'origin/origin/main'", "tokens": 8, "feedback": "library='origin/main', CLI='main'"}
+{"id": "archive-0-0", "action": "TRY 'notes.bak.bak'", "tokens": 9, "feedback": "library='notes.bak', CLI='notes.bak'"}
+{"id": "archive-0-1", "action": "TRY 'notes.bak.bak'", "tokens": 9, "feedback": "library='notes.bak', CLI='notes.bak'"}
+{"id": "archive-1-0", "action": "TRY 'notes.bak.bak'", "tokens": 9, "feedback": "library='notes.bak', CLI='notes'"}
+{"id": "archive-1-1", "action": "TRY 'notes.bak.bak'", "tokens": 9, "feedback": "library='notes.bak', CLI='notes'"}
+{"id": "option-0-0", "action": "TRY '----verbose'", "tokens": 6, "feedback": "library='--verbose', CLI='--verbose'"}
+{"id": "option-0-1", "action": "TRY '----verbose'", "tokens": 6, "feedback": "library='--verbose', CLI='--verbose'"}
+{"id": "option-1-0", "action": "TRY '----verbose'", "tokens": 6, "feedback": "library='--verbose', CLI='verbose'"}
+{"id": "option-1-1", "action": "TRY '----verbose'", "tokens": 6, "feedback": "library='--verbose', CLI='verbose'"}
+{"id": "fixture-0-0", "action": "TRY 'login_spec_spec'", "tokens": 7, "feedback": "library='login_spec', CLI='login_spec'"}
+{"id": "fixture-0-1", "action": "TRY 'login_spec_spec'", "tokens": 7, "feedback": "library='login_spec', CLI='login_spec'"}
+{"id": "fixture-1-0", "action": "TRY 'login_spec_spec'", "tokens": 7, "feedback": "library='login_spec', CLI='login'"}
+{"id": "fixture-1-1", "action": "TRY 'login_spec_spec'", "tokens": 7, "feedback": "library='login_spec', CLI='login'"}
+{"id": "module-0-0", "action": "TRY 'pkg.pkg.util'", "tokens": 7, "feedback": "library='pkg.util', CLI='pkg.util'"}
+{"id": "module-0-1", "action": "TRY 'pkg.pkg.util'", "tokens": 7, "feedback": "library='pkg.util', CLI='pkg.util'"}
+{"id": "module-1-0", "action": "TRY 'pkg.pkg.util'", "tokens": 7, "feedback": "library='pkg.util', CLI='util'"}
+{"id": "module-1-1", "action": "TRY 'pkg.pkg.util'", "tokens": 7, "feedback": "library='pkg.util', CLI='util'"}
+{"id": "release-0-0", "action": "TRY 'build-rc-rc'", "tokens": 7, "feedback": "library='build-rc', CLI='build-rc'"}
+{"id": "release-0-1", "action": "TRY 'build-rc-rc'", "tokens": 7, "feedback": "library='build-rc', CLI='build-rc'"}
+{"id": "release-1-0", "action": "TRY 'build-rc-rc'", "tokens": 7, "feedback": "library='build-rc', CLI='build'"}
+{"id": "release-1-1", "action": "TRY 'build-rc-rc'", "tokens": 7, "feedback": "library='build-rc', CLI='build'"}
+{"id": "namespace-0-0", "action": "TRY '::node::'", "tokens": 7, "feedback": "library=':node:', CLI=':node:'"}
+{"id": "namespace-0-1", "action": "TRY '::node::'", "tokens": 7, "feedback": "library=':node:', CLI=':node:'"}
+{"id": "namespace-1-0", "action": "TRY '::node::'", "tokens": 7, "feedback": "library=':node:', CLI=':node:'"}
+{"id": "namespace-1-1", "action": "TRY '::::node'", "tokens": 6, "feedback": "library='::node', CLI=':node'"}
+{"id": "indent-0-0", "action": "TRY '    line'", "tokens": 6, "feedback": "library='  line', CLI='  line'"}
+{"id": "indent-0-1", "action": "TRY '    line'", "tokens": 6, "feedback": "library='  line', CLI='  line'"}
+{"id": "indent-1-0", "action": "TRY '    line'", "tokens": 6, "feedback": "library='  line', CLI=' line'"}
+{"id": "indent-1-1", "action": "TRY '    line'", "tokens": 6, "feedback": "library='  line', CLI=' line'"}
+{"id": "route-0-0", "action": "TRY '//health//health'", "tokens": 7, "feedback": "library='/health/health', CLI='/health/health'"}
+{"id": "route-0-1", "action": "TRY '//health//health'", "tokens": 7, "feedback": "library='/health/health', CLI='/health/health'"}
+{"id": "route-1-0", "action": "TRY '//health//health'", "tokens": 7, "feedback": "library='/health/health', CLI='/health/health'"}
+{"id": "route-1-1", "action": "TRY '//health//status'", "tokens": 7, "feedback": "library='/health/status', CLI='/health/status'"}
+{"id": "separator-0-0", "action": "TRY '__ __'", "tokens": 5, "feedback": "library='_ _', CLI='_ _'"}
+{"id": "separator-0-1", "action": "TRY '__ __'", "tokens": 5, "feedback": "library='_ _', CLI='_ _'"}
+{"id": "separator-1-0", "action": "TRY '__ __'", "tokens": 5, "feedback": "library='_ _', CLI='_ _'"}
+{"id": "separator-1-1", "action": "TRY '____'", "tokens": 5, "feedback": "library='__', CLI='_'"}
+{"id": "branch-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "branch-0-1", "action": "EDIT display x.removeprefix('origin/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "branch-1-0", "action": "EDIT display x", "tokens": 4, "feedback": "Saved. Check the current version."}
+{"id": "branch-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "archive-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "archive-0-1", "action": "EDIT display x.removesuffix('.bak')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "archive-1-0", "action": "EDIT display x", "tokens": 4, "feedback": "Saved. Check the current version."}
+{"id": "archive-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "option-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "option-0-1", "action": "EDIT display x.removeprefix('--')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "option-1-0", "action": "EDIT display x", "tokens": 4, "feedback": "Saved. Check the current version."}
+{"id": "option-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "fixture-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "fixture-0-1", "action": "EDIT display x.removesuffix('_spec')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "fixture-1-0", "action": "EDIT display x", "tokens": 4, "feedback": "Saved. Check the current version."}
+{"id": "fixture-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "module-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "module-0-1", "action": "EDIT display x.removeprefix('pkg.')", "tokens": 11, "feedback": "Saved. Check the current version."}
+{"id": "module-1-0", "action": "EDIT display x", "tokens": 4, "feedback": "Saved. Check the current version."}
+{"id": "module-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "release-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "release-0-1", "action": "EDIT display x.removesuffix('-rc')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "release-1-0", "action": "EDIT display x", "tokens": 4, "feedback": "Saved. Check the current version."}
+{"id": "release-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "namespace-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "namespace-0-1", "action": "EDIT display x.replace('::', ':')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "namespace-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "namespace-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "indent-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "indent-0-1", "action": "EDIT display x.replace('  ', ' ')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "indent-1-0", "action": "EDIT display x", "tokens": 4, "feedback": "Saved. Check the current version."}
+{"id": "indent-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "route-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "route-0-1", "action": "EDIT display x.replace('//', '/')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "route-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "route-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "separator-0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "separator-0-1", "action": "EDIT display x.replace('__', '_')", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "separator-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "separator-1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "branch-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "branch-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "archive-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "archive-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "option-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "option-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "fixture-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "fixture-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "module-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "module-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "release-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "release-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "namespace-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "indent-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "indent-1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "route-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "separator-0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "branch-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "branch-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "archive-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "archive-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "option-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "option-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "fixture-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "fixture-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "module-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "module-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "release-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "release-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "namespace-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "indent-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "indent-1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "route-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "separator-0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}

@@ -1,0 +1,914 @@
+[
+  {
+    "depth": 0,
+    "family": 5,
+    "id": "8752862917751c",
+    "letters": "?57`",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "In profiler sampling, for sample_profile and record_frame, replace every '?' with '5'; preserve all other characters, including '`', unchanged.",
+      "In profiler sampling, for sample_profile and record_frame, replace every '?' with '7'; preserve all other characters, including '`', unchanged."
+    ],
+    "source": [
+      5,
+      16
+    ],
+    "tools": [
+      "sample_profile",
+      "record_frame"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 5,
+    "id": "0f4c8c21e40c59",
+    "letters": ">E;3",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "AST lint pass: tidy_ast and clean_ast must replace all '>' with 'E'; keep ';', '3', and everything else.",
+      "AST lint pass: tidy_ast and clean_ast must replace all '>' with ';'; keep 'E', '3', and everything else."
+    ],
+    "source": [
+      13,
+      4
+    ],
+    "tools": [
+      "tidy_ast",
+      "clean_ast"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 5,
+    "id": "96433a7b68d462",
+    "letters": "IR2%",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Ruff rule spec: ruff_scan and ruff_fix replace every 'I' with 'R'; keep '2', '%', and all remaining chars.",
+      "Ruff rule spec: ruff_scan and ruff_fix replace every 'I' with '2'; keep 'R', '%', and all remaining chars."
+    ],
+    "source": [
+      13,
+      26
+    ],
+    "tools": [
+      "ruff_scan",
+      "ruff_fix"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 5,
+    "id": "e92bc0902b1b57",
+    "letters": "IE=2",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "During schema migration, in migrate_step and update_schema, replace every 'I' with 'E'; leave all remaining characters, including '2', unchanged.",
+      "During schema migration, in migrate_step and update_schema, replace every 'I' with '='; leave all remaining characters, including '2', unchanged."
+    ],
+    "source": [
+      5,
+      14
+    ],
+    "tools": [
+      "migrate_step",
+      "update_schema"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 5,
+    "id": "e07ee52dc2bc58",
+    "letters": "V!W_",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Static-check spec: static_pass and repair_pass replace every 'V' with '!'; preserve 'W', '_', and all other text.",
+      "Static-check spec: static_pass and repair_pass replace every 'V' with 'W'; preserve '!', '_', and all other text."
+    ],
+    "source": [
+      13,
+      12
+    ],
+    "tools": [
+      "static_pass",
+      "repair_pass"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 5,
+    "id": "6e8f4f2037b62b",
+    "letters": "3%H?",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For compiler lowering, in lower_ast and emit_byte, replace every '3' with '%'; leave every other character, including '?', fixed.",
+      "For compiler lowering, in lower_ast and emit_byte, replace every '3' with 'H'; leave every other character, including '?', fixed."
+    ],
+    "source": [
+      5,
+      5
+    ],
+    "tools": [
+      "lower_ast",
+      "emit_byte"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 5,
+    "id": "22d67803c483d1",
+    "letters": "}7Q[",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Pylint cleanup: pylint_pass and pylint_fix should replace every '}' with '7'; preserve 'Q', '[', and all else.",
+      "Pylint cleanup: pylint_pass and pylint_fix should replace every '}' with 'Q'; preserve '7', '[', and all else."
+    ],
+    "source": [
+      13,
+      27
+    ],
+    "tools": [
+      "pylint_pass",
+      "pylint_fix"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 5,
+    "id": "a2c836d40cb92c",
+    "letters": "N1MC",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Diagnostic cleanup: inspect_src and repair_src must substitute '1' for every 'N'; retain 'M', 'C', and all other chars.",
+      "Diagnostic cleanup: inspect_src and repair_src must substitute 'M' for every 'N'; retain '1', 'C', and all other chars."
+    ],
+    "source": [
+      13,
+      7
+    ],
+    "tools": [
+      "inspect_src",
+      "repair_src"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 5,
+    "id": "77f827833709d6",
+    "letters": "1U\"8",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For dependency resolution, in resolve_dep and pin_version, replace every '1' with 'U'; keep all other characters, including '8', fixed.",
+      "For dependency resolution, in resolve_dep and pin_version, replace every '1' with '\"'; keep all other characters, including '8', fixed."
+    ],
+    "source": [
+      5,
+      12
+    ],
+    "tools": [
+      "resolve_dep",
+      "pin_version"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 5,
+    "id": "433544b19d6bd3",
+    "letters": "4F(W",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Tokenizer lint fix: token_scan and token_fix replace every '4' with 'F'; retain '(', 'W', and all remaining chars.",
+      "Tokenizer lint fix: token_scan and token_fix replace every '4' with '('; retain 'F', 'W', and all remaining chars."
+    ],
+    "source": [
+      13,
+      16
+    ],
+    "tools": [
+      "token_scan",
+      "token_fix"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 5,
+    "id": "5ad731dac847ab",
+    "letters": "}6Y{",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Bug report: lint_file and edit_file must change every '}' to '6'; retain 'Y', '{', and everything else.",
+      "Bug report: lint_file and edit_file must change every '}' to 'Y'; retain '6', '{', and everything else."
+    ],
+    "source": [
+      13,
+      11
+    ],
+    "tools": [
+      "lint_file",
+      "edit_file"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 5,
+    "id": "9c1117e46127dc",
+    "letters": "T*@'",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For code search indexing, in index_symbol and find_ref, replace every 'T' with '*'; preserve all remaining characters, including \"'\", unchanged.",
+      "For code search indexing, in index_symbol and find_ref, replace every 'T' with '@'; preserve all remaining characters, including \"'\", unchanged."
+    ],
+    "source": [
+      5,
+      19
+    ],
+    "tools": [
+      "index_symbol",
+      "find_ref"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 5,
+    "id": "5665eb662166f6",
+    "letters": "^5ML",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Review comment: scope_check and scope_fix must turn each '^' into '5'; keep 'M', 'L', and all remaining text.",
+      "Review comment: scope_check and scope_fix must turn each '^' into 'M'; keep '5', 'L', and all remaining text."
+    ],
+    "source": [
+      13,
+      23
+    ],
+    "tools": [
+      "scope_check",
+      "scope_fix"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 5,
+    "id": "2fa164751fcbcb",
+    "letters": "[{*O",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Conversational bug: name_check and name_fix need every '[' replaced by '{'; leave '*', 'O', and all other chars.",
+      "Conversational bug: name_check and name_fix need every '[' replaced by '*'; leave '{', 'O', and all other chars."
+    ],
+    "source": [
+      13,
+      18
+    ],
+    "tools": [
+      "name_check",
+      "name_fix"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 5,
+    "id": "da56fb94b0d4c4",
+    "letters": "DR>9",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Warning-pass spec: warn_scan and warn_clear replace every 'D' with 'R'; leave '>', '9', and all other text.",
+      "Warning-pass spec: warn_scan and warn_clear replace every 'D' with '>'; leave 'R', '9', and all other text."
+    ],
+    "source": [
+      13,
+      20
+    ],
+    "tools": [
+      "warn_scan",
+      "warn_clear"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 5,
+    "id": "b2eaabc700e005",
+    "letters": "_7UX",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For log normalization, in normalize_msg and scrub_line, replace every '_' with '7'; leave all other characters, including 'X', untouched.",
+      "For log normalization, in normalize_msg and scrub_line, replace every '_' with 'U'; leave all other characters, including 'X', untouched."
+    ],
+    "source": [
+      5,
+      0
+    ],
+    "tools": [
+      "normalize_msg",
+      "scrub_line"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 5,
+    "id": "75e444f05884b0",
+    "letters": "IKDH",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "During code review, in review_note and diff_comment, replace every 'I' with 'K'; preserve all remaining characters, including 'H', untouched.",
+      "During code review, in review_note and diff_comment, replace every 'I' with 'D'; preserve all remaining characters, including 'H', untouched."
+    ],
+    "source": [
+      5,
+      6
+    ],
+    "tools": [
+      "review_note",
+      "diff_comment"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 5,
+    "id": "57a53e317538df",
+    "letters": "4|TB",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "Across docs generation, in render_doc and scan_markup, replace every '4' with '|'; preserve every other character, including 'B', untouched.",
+      "Across docs generation, in render_doc and scan_markup, replace every '4' with 'T'; preserve every other character, including 'B', untouched."
+    ],
+    "source": [
+      5,
+      13
+    ],
+    "tools": [
+      "render_doc",
+      "scan_markup"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 5,
+    "id": "5fb91d2f764708",
+    "letters": "|6E?",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For CLI argument parsing, in parse_flag and read_arg, replace every '|' with '6'; keep all other characters, including '?', as is.",
+      "For CLI argument parsing, in parse_flag and read_arg, replace every '|' with 'E'; keep all other characters, including '?', as is."
+    ],
+    "source": [
+      5,
+      15
+    ],
+    "tools": [
+      "parse_flag",
+      "read_arg"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 5,
+    "id": "4651bc93e3a3c1",
+    "letters": "{4?[",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For parser rules, in parse_expr and tokenize_rule, replace every '{' with '4'; retain every other character, including '[', unchanged.",
+      "For parser rules, in parse_expr and tokenize_rule, replace every '{' with '?'; retain every other character, including '[', unchanged."
+    ],
+    "source": [
+      5,
+      3
+    ],
+    "tools": [
+      "parse_expr",
+      "tokenize_rule"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 5,
+    "id": "f33101caf9866a",
+    "letters": "\"|<5",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Naming lint fix: flag_name and rename_name replace every '\"' with '|'; leave '<', '5', and all other text.",
+      "Naming lint fix: flag_name and rename_name replace every '\"' with '<'; leave '|', '5', and all other text."
+    ],
+    "source": [
+      13,
+      5
+    ],
+    "tools": [
+      "flag_name",
+      "rename_name"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 5,
+    "id": "b9dd1a275c53d9",
+    "letters": "<HXD",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Lint autofix: lint_path and fix_path replace every '<' with 'H'; keep 'X', 'D', and all other chars.",
+      "Lint autofix: lint_path and fix_path replace every '<' with 'X'; keep 'H', 'D', and all other chars."
+    ],
+    "source": [
+      13,
+      0
+    ],
+    "tools": [
+      "lint_path",
+      "fix_path"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 5,
+    "id": "e89918e04adf77",
+    "letters": "32[X",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Terse lint fix: lint_line and munge_line replace every '3' by '2'; keep '[', 'X', and all else.",
+      "Terse lint fix: lint_line and munge_line replace every '3' by '['; keep '2', 'X', and all else."
+    ],
+    "source": [
+      13,
+      8
+    ],
+    "tools": [
+      "lint_line",
+      "munge_line"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 5,
+    "id": "a04af9c2d861b2",
+    "letters": "'-G_",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For coverage reporting, in count_branch and mark_line, replace every \"'\" with '-'; leave every other character, including '_', untouched.",
+      "For coverage reporting, in count_branch and mark_line, replace every \"'\" with 'G'; leave every other character, including '_', untouched."
+    ],
+    "source": [
+      5,
+      17
+    ],
+    "tools": [
+      "count_branch",
+      "mark_line"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 5,
+    "id": "534362a7195898",
+    "letters": "/$X}",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Flake8 lint ticket: flake_scan and flake_fix must replace every '/' with '$'; leave 'X', '}', and all other chars.",
+      "Flake8 lint ticket: flake_scan and flake_fix must replace every '/' with 'X'; leave '$', '}', and all other chars."
+    ],
+    "source": [
+      13,
+      25
+    ],
+    "tools": [
+      "flake_scan",
+      "flake_fix"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 5,
+    "id": "067f4eda3d1e48",
+    "letters": "58[3",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Config lint request: read_cfg and write_cfg should replace every '5' with '8'; leave '[', '3', and all other chars.",
+      "Config lint request: read_cfg and write_cfg should replace every '5' with '['; leave '8', '3', and all other chars."
+    ],
+    "source": [
+      13,
+      10
+    ],
+    "tools": [
+      "read_cfg",
+      "write_cfg"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 5,
+    "id": "6c9a2c05784e08",
+    "letters": "|3[]",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "Across build manifest handling, in build_manifest and link_cache, replace every '|' with '3'; preserve all other characters, including ']', unchanged.",
+      "Across build manifest handling, in build_manifest and link_cache, replace every '|' with '['; preserve all other characters, including ']', unchanged."
+    ],
+    "source": [
+      5,
+      1
+    ],
+    "tools": [
+      "build_manifest",
+      "link_cache"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 5,
+    "id": "efa67122deeabe",
+    "letters": "=\\UW",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Static type ticket: type_scan and type_patch need every '=' changed to '\\\\'; preserve 'U', 'W', and all else.",
+      "Static type ticket: type_scan and type_patch need every '=' changed to 'U'; preserve '\\\\', 'W', and all else."
+    ],
+    "source": [
+      13,
+      21
+    ],
+    "tools": [
+      "type_scan",
+      "type_patch"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 5,
+    "id": "9348dbbd2ba068",
+    "letters": "Q@)=",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Bug report: parse_diag and emit_diag should turn every 'Q' into '@'; leave ')', '=', and all else untouched.",
+      "Bug report: parse_diag and emit_diag should turn every 'Q' into ')'; leave '@', '=', and all else untouched."
+    ],
+    "source": [
+      13,
+      2
+    ],
+    "tools": [
+      "parse_diag",
+      "emit_diag"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 5,
+    "id": "4669287636cdc1",
+    "letters": "+17B",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For test reporting, in summarize_case and report_status, replace every '+' with '1'; leave all other characters, including 'B', unchanged.",
+      "For test reporting, in summarize_case and report_status, replace every '+' with '7'; leave all other characters, including 'B', unchanged."
+    ],
+    "source": [
+      5,
+      7
+    ],
+    "tools": [
+      "summarize_case",
+      "report_status"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 5,
+    "id": "55b8a1f1ad8a21",
+    "letters": "<`+D",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Review note: rule_eval and rule_fix need each '<' rewritten as '`'; keep '+', 'D', and all else.",
+      "Review note: rule_eval and rule_fix need each '<' rewritten as '+'; keep '`', 'D', and all else."
+    ],
+    "source": [
+      13,
+      13
+    ],
+    "tools": [
+      "rule_eval",
+      "rule_fix"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 5,
+    "id": "124cc8bccf49aa",
+    "letters": "ELI\\",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Pyflakes autofix: pyflakes_run and pyflakes_fix replace every 'E' with 'L'; preserve 'I', '\\\\', and all else.",
+      "Pyflakes autofix: pyflakes_run and pyflakes_fix replace every 'E' with 'I'; preserve 'L', '\\\\', and all else."
+    ],
+    "source": [
+      13,
+      24
+    ],
+    "tools": [
+      "pyflakes_run",
+      "pyflakes_fix"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 5,
+    "id": "f84af78d29b86d",
+    "letters": "S0O9",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "AST cleanup spec: ast_walk and ast_trim must convert every 'S' to '0'; preserve 'O', '9', and all else.",
+      "AST cleanup spec: ast_walk and ast_trim must convert every 'S' to 'O'; preserve '0', '9', and all else."
+    ],
+    "source": [
+      13,
+      15
+    ],
+    "tools": [
+      "ast_walk",
+      "ast_trim"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 5,
+    "id": "72f6c81576f14e",
+    "letters": ",\\^P",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "In debugger stack traces, for frame_label and stack_trace, replace every ',' with '\\\\'; retain all other characters, including 'P', unchanged.",
+      "In debugger stack traces, for frame_label and stack_trace, replace every ',' with '^'; retain all other characters, including 'P', unchanged."
+    ],
+    "source": [
+      5,
+      11
+    ],
+    "tools": [
+      "frame_label",
+      "stack_trace"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 5,
+    "id": "fc8bc1d4af3f22",
+    "letters": "@.3{",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Line-lint request: line_check and line_fix must replace every '@' with '.'; preserve '3', '{', and everything else.",
+      "Line-lint request: line_check and line_fix must replace every '@' with '3'; preserve '.', '{', and everything else."
+    ],
+    "source": [
+      13,
+      19
+    ],
+    "tools": [
+      "line_check",
+      "line_fix"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 5,
+    "id": "9540b3b5f3e779",
+    "letters": "ESB+",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Import-rule spec: import_check and import_fix should replace every 'E' with 'S'; keep 'B', '+', and all else.",
+      "Import-rule spec: import_check and import_fix should replace every 'E' with 'B'; keep 'S', '+', and all else."
+    ],
+    "source": [
+      13,
+      17
+    ],
+    "tools": [
+      "import_check",
+      "import_fix"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 5,
+    "id": "a4f629295a9d70",
+    "letters": "+F^_",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For linter formatting, in lint_source and format_rule, replace every '+' with 'F'; leave all other characters, including '_', untouched.",
+      "For linter formatting, in lint_source and format_rule, replace every '+' with '^'; leave all other characters, including '_', untouched."
+    ],
+    "source": [
+      5,
+      10
+    ],
+    "tools": [
+      "lint_source",
+      "format_rule"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 5,
+    "id": "3900da68d5d971",
+    "letters": "_ZR@",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "Across changelog generation, in build_entry and sort_release, replace every '_' with 'Z'; keep all other characters, including '@', intact.",
+      "Across changelog generation, in build_entry and sort_release, replace every '_' with 'R'; keep all other characters, including '@', intact."
+    ],
+    "source": [
+      5,
+      18
+    ],
+    "tools": [
+      "build_entry",
+      "sort_release"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 5,
+    "id": "f5d215633564e9",
+    "letters": "5R(.",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Syntax lint fix: syntax_scan and syntax_patch should replace every '5' with 'R'; retain '(', '.', and all other chars.",
+      "Syntax lint fix: syntax_scan and syntax_patch should replace every '5' with '('; retain 'R', '.', and all other chars."
+    ],
+    "source": [
+      13,
+      22
+    ],
+    "tools": [
+      "syntax_scan",
+      "syntax_patch"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 5,
+    "id": "e83d4d072aadd4",
+    "letters": ";H&[",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Rule spec: check_rule and patch_rule shall replace every ';' with 'H', retaining '&', '[', and every other character.",
+      "Rule spec: check_rule and patch_rule shall replace every ';' with '&', retaining 'H', '[', and every other character."
+    ],
+    "source": [
+      13,
+      1
+    ],
+    "tools": [
+      "check_rule",
+      "patch_rule"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 5,
+    "id": "79108caf35f870",
+    "letters": "9=I&",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "In tracing spans, for trace_span and tag_event, replace every '9' with '='; do not alter other characters, including '&'.",
+      "In tracing spans, for trace_span and tag_event, replace every '9' with 'I'; do not alter other characters, including '&'."
+    ],
+    "source": [
+      5,
+      4
+    ],
+    "tools": [
+      "trace_span",
+      "tag_event"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 5,
+    "id": "20529f132df167",
+    "letters": "}8]3",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "Across CI artifact handling, in collect_artifact and publish_report, replace every '}' with '8'; keep every other character, including '3', intact.",
+      "Across CI artifact handling, in collect_artifact and publish_report, replace every '}' with ']'; keep every other character, including '3', intact."
+    ],
+    "source": [
+      5,
+      8
+    ],
+    "tools": [
+      "collect_artifact",
+      "publish_report"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 5,
+    "id": "74ad629bbab4a3",
+    "letters": "^QN<",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Style-rule spec: check_style and alter_style replace every '^' with 'Q', preserving 'N', '<', and all remaining characters.",
+      "Style-rule spec: check_style and alter_style replace every '^' with 'N', preserving 'Q', '<', and all remaining characters."
+    ],
+    "source": [
+      13,
+      9
+    ],
+    "tools": [
+      "check_style",
+      "alter_style"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 5,
+    "id": "36a5ee6f040982",
+    "letters": "&:W\\",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Code review: scan_token and rewrite_token need every '&' changed to ':'; preserve 'W', '\\\\', and all remaining chars.",
+      "Code review: scan_token and rewrite_token need every '&' changed to 'W'; preserve ':', '\\\\', and all remaining chars."
+    ],
+    "source": [
+      13,
+      3
+    ],
+    "tools": [
+      "scan_token",
+      "rewrite_token"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 5,
+    "id": "44649fa6fe6b60",
+    "letters": ")9_>",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Lint ticket: diag_emit and diag_patch shall replace every ')' with '9', leaving '_', '>', and all other chars.",
+      "Lint ticket: diag_emit and diag_patch shall replace every ')' with '_', leaving '9', '>', and all other chars."
+    ],
+    "source": [
+      13,
+      14
+    ],
+    "tools": [
+      "diag_emit",
+      "diag_patch"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 5,
+    "id": "79ebf4fdc6d4a0",
+    "letters": ",.U)",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Static audit ticket: audit_node and adjust_node should map every ',' to '.'; preserve 'U', ')', and all else.",
+      "Static audit ticket: audit_node and adjust_node should map every ',' to 'U'; preserve '.', ')', and all else."
+    ],
+    "source": [
+      13,
+      6
+    ],
+    "tools": [
+      "audit_node",
+      "adjust_node"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 5,
+    "id": "2a1a7196c6ba94",
+    "letters": "1M_F",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "While loading configuration, in load_config and merge_settings, replace every '1' with 'M'; keep all other characters, including 'F', as is.",
+      "While loading configuration, in load_config and merge_settings, replace every '1' with '_'; keep all other characters, including 'F', as is."
+    ],
+    "source": [
+      5,
+      2
+    ],
+    "tools": [
+      "load_config",
+      "merge_settings"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 5,
+    "id": "9de59d92f1bfcb",
+    "letters": "V1&U",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "While parsing lockfiles, in lock_parse and hash_dep, replace every 'V' with '1'; preserve all other characters, including 'U', as is.",
+      "While parsing lockfiles, in lock_parse and hash_dep, replace every 'V' with '&'; preserve all other characters, including 'U', as is."
+    ],
+    "source": [
+      5,
+      9
+    ],
+    "tools": [
+      "lock_parse",
+      "hash_dep"
+    ]
+  }
+]

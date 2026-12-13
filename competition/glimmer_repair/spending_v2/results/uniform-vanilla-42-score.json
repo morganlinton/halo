@@ -1,0 +1,591 @@
+{
+  "summary": {
+    "answerable_pair_accuracy": {
+      "correct": 12,
+      "total": 24,
+      "rate": 0.5
+    },
+    "answerable_single_accuracy": {
+      "correct": 24,
+      "total": 48,
+      "rate": 0.5
+    },
+    "clarification_accuracy": {
+      "correct": 0,
+      "total": 0,
+      "rate": null
+    },
+    "false_clarifications": {
+      "correct": 0,
+      "total": 48,
+      "rate": 0.0
+    },
+    "valid_sql_per_answerable": {
+      "correct": 24,
+      "total": 48,
+      "rate": 0.5
+    },
+    "valid_sql_per_attempt": {
+      "correct": 24,
+      "total": 48,
+      "rate": 0.5
+    },
+    "failures": {
+      "invalid_sql": 24
+    }
+  },
+  "details": [
+    {
+      "id": "v2-test-000-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-000-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-001-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-001-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-002-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-002-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-003-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-003-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-004-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-004-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-005-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-005-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-006-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-006-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-007-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-007-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-008-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-008-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-009-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-009-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-010-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-010-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-011-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-011-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-012-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-012-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-013-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-013-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-014-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-014-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-015-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-015-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-016-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-016-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-017-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-017-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-018-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-018-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-019-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-019-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-020-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-020-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-021-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-021-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-022-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-022-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "v2-test-023-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "v2-test-023-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    }
+  ]
+}

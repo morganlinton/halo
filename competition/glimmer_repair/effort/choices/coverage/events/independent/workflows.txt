@@ -1,0 +1,48 @@
+fallback|primary provider timed out|backup provider answered|primary timeout indicator|secondary response received indicator|failover trace with separate timeout and backup response bits|configured fallback chain
+effort billing|exceeded reasoning token budget|exceeded output token budget|reasoning overage verdict|visible answer overage verdict|two independent budget breach indicators for reasoning and output|total invoice amount
+stream|first token arrived within two seconds|last token arrived within ten seconds|time to first token under or at two seconds|ten second final token deadline verdict|both first and last token deadline verdicts using the stated cutoffs|average tokens per second
+retrieval costs|used paid search|used paid embeddings|billable search activity indicator|billable vector encoding indicator|itemized yes or no for both paid operations|estimated monthly search bill
+model assignment|was assigned to the control group|received the control prompt|experiment allocation was control|served prompt was control version|allocation and delivered prompt control flags|planned traffic split
+context reuse|reused a cached prefix|reused a prior tool result|prefix cache hit indicator|tool output cache hit indicator|independent hit flags for prefix and tool caches|maximum cache age
+agent delegation|created a helper agent|used a helper result in the answer|child creation observed|final response incorporated child output|child creation and output incorporation recorded separately|allowed number of helpers
+planning costs|spent over a minute planning|spent over a minute editing|planning duration above sixty seconds|edit duration above sixty seconds|both phase duration threshold verdicts|total elapsed time
+unit test repair|failed before the patch|passed after the patch|red on the original revision|green on the patched revision|before failure and after success indicators|test name similarity
+flaky tests|failed under serial execution|failed under parallel execution|single worker failure indicator|multiworker failure indicator|failure flags for both scheduling modes|historical flake probability
+test isolation|needed network access|needed a live database|network dependency verdict|live datastore dependency verdict|individual network and database requirement flags|runner region
+coverage change|increased line coverage|increased branch coverage|positive line coverage delta indicator|positive branch coverage delta indicator|direction of both line and branch deltas|new test count
+test selection|included a regression test|included a performance test|regression case present|benchmark case present|suite inventory flags for each test category|suite runtime estimate
+mocking|replaced the clock|replaced the file system|fake time provider installed|virtual filesystem installed|clock and filesystem substitution flags|mocking library available
+benchmark hygiene|excluded warmup trials|excluded timed out trials|warmups omitted indicator|timeouts omitted indicator|separate exclusion decisions for both trial types|median latency
+golden files|regenerated snapshots|compared against committed snapshots|snapshot refresh occurred|comparison to checked in baseline occurred|refresh and baseline comparison flags|snapshot directory size
+diff scope|modified public signatures|modified private helpers|exported signature change verdict|internal helper edit verdict|both public signature and private helper change flags|diff size
+formatting churn|changed whitespace|changed executable behavior|whitespace changed indicator|semantic behavior change verdict|independent spacing and behavior verdicts|formatter version
+file operations|renamed a file|deleted a file without replacement|rename detected|unpaired deletion detected|rename and unmatched removal indicators|file count after edit
+dependency lock|changed the dependency manifest|changed the lockfile|manifest diff present|lockfile diff present|file change flags for manifest and lock|resolver version
+schema evolution|added a column|removed a column|new column present in migration|column drop present in migration|addition and removal indicators|migration author
+generated assets|modified source templates|modified generated output|template edit detected|generated file edit detected|two change bits for templates and generated files|generator executable path
+compatibility|preserved source compatibility|preserved binary compatibility|source compatibility verdict|ABI compatibility verdict|source and binary compatibility decisions|release version number
+performance review|reduced peak memory|reduced CPU time|lower memory high water mark verdict|lower processor time verdict|memory and CPU improvement flags|requested optimization
+review ownership|requested a code owner review|received a code owner review|owner invitation sent flag|owner review delivered flag|invitation and review receipt flags|number of eligible owners
+review turnaround|received feedback within a day|addressed feedback within a day|one day feedback arrival verdict|one day feedback resolution verdict|arrival and resolution deadline flags|number of comments
+issue linkage|mentioned a ticket|automatically closed a ticket|ticket reference present|automatic closure observed|mention and automatic closure indicators|ticket priority
+merge queue|entered the merge queue|was removed by a maintainer|queue admission recorded|manual maintainer removal recorded|admission and manual removal flags|queue capacity
+change attribution|was authored by an agent|was committed by a person|agent authorship verdict|human committer verdict|independent authorship and committer type flags|repository owner
+conflict handling|encountered a conflict|asked a person for resolution|merge conflict observed|human resolution request sent|conflict and human request flags|estimated merge difficulty
+draft lifecycle|started as a draft|ended as a draft|draft state at creation|draft state at observation end|initial and final draft bits|current reviewer count
+feedback quality|identified the faulty line|suggested a working correction|fault localization verdict|suggested fix correctness verdict|separate localization and fix quality judgments|review length
+build reproducibility|matched the reference checksum|matched the reference file list|digest equality verdict|file inventory equality verdict|independent digest and inventory comparisons|archive filename
+artifact retention|was available after one day|was available after one week|day one availability check|day seven availability check|both availability checks recorded separately|configured retention period
+release notes|documented breaking changes|documented migration steps|breaking change section present|migration instructions present|presence flags for both documentation requirements|release date
+deployment regions|reached the European region|reached the Asian region|Europe rollout reached flag|Asia rollout reached flag|region specific reach flags for Europe and Asia|desired region list
+feature rollout|enabled the flag for staff|enabled the flag for customers|employee exposure confirmed or denied|customer exposure confirmed or denied|staff and customer enablement flags|configured experiment name
+service health|met the error rate objective|met the latency objective|error budget compliance verdict|response time compliance verdict|separate compliance results for errors and latency|request volume
+rollback readiness|created a recovery point|verified the recovery point|restore point creation verdict|restore point verification verdict|creation and verification outcomes|planned recovery window
+dependency update|resolved the version conflict|preserved existing behavior|version conflict cleared verdict|behavior preservation verdict|conflict resolution and behavior verdicts|number of packages updated
+notebook execution|ran from a clean kernel|produced expected figures|fresh interpreter used indicator|figure comparison verdict|kernel freshness and figure match flags|notebook title
+editor assistance|offered an inline completion|opened a chat panel|inline offer displayed|chat pane opening observed|both UI event occurrence flags|preferred editor mode
+navigation|opened the definition|opened a usage example|definition navigation observed|example navigation observed|definition and example navigation bits|search hit count
+human intervention|paused for user input|accepted a user correction|wait for input observed|user correction adopted indicator|pause and correction adoption flags|user experience level
+session recovery|restored conversation history|restored working files|dialogue restoration verdict|workspace restoration verdict|individual history and file restoration verdicts|checkpoint age
+documentation search|consulted local documentation|consulted external documentation|local manual access observed|external manual access observed|two access flags for local and external manuals|documentation index size
+terminal output|captured standard output|captured standard error|stdout capture indicator|stderr capture indicator|independent stream capture flags|process exit code
+cost allocation|attributed usage to a repository|attributed usage to a team|repository charge attribution present|team charge attribution present|both attribution dimensions recorded separately|total billed tokens

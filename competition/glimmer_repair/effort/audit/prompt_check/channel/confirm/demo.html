@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When should Glimmer spend more tokens?</title>
+<style>
+*{box-sizing:border-box}body{max-width:1060px;margin:auto;padding:clamp(16px,4vw,44px);background:#faf8f0;color:#14342f;font:17px/1.52 system-ui,sans-serif}
+h1,h2{font:clamp(36px,5vw,58px)/1.07 Georgia;margin:17px 0;letter-spacing:-.02em}h2{font-size:30px}p{max-width:76ch}
+small,label,th{font-size:14px;font-weight:650}select{display:block;max-width:100%;width:100%;border:1px solid #60837a;background:white;color:inherit;padding:10px;border-radius:6px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px;margin:20px 0}
+section{padding:20px;border:1px solid #c4d0c8;border-radius:13px;background:white;min-width:0}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}
+td,th{text-align:right;padding:10px;border-bottom:1px solid #d9dfd9}td:first-child,th:first-child{text-align:left}
+#scores tr:last-child{background:#d6ebdc;font-weight:650}
+summary{cursor:pointer;color:#07594f;margin:10px 0}pre{font:14px/1.5 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+#decision{background:#153b37;color:white;padding:15px;border-radius:8px}footer{margin-top:25px;font-size:15px}
+</style>
+<main><small>MORGAN LINTON &nbsp; / &nbsp; MUSE GLIMMER 30B</small>
+<h1>When should Glimmer spend more tokens?</h1>
+<p>Try a short SQL answer first. Check it on ten known attempts. If it fails, ask original Glimmer to solve the question independently with more room to think.</p>
+<div class="grid"><label>Comparison<select id="panel"><option value="fresh">Fresh repeat</option><option value="first">Earlier exploration</option></select></label>
+<label>First answer<select id="model"><option value="selected">Halo-trained Glimmer</option><option value="base">Original Glimmer</option></select></label>
+<label>When to retry<select id="rule"><option value="exact">Wrong result or execution error</option><option value="error">Execution error on this log only</option><option value="never">Never</option></select></label></div>
+<section aria-live="polite"><small id="scope"></small><div class="scroll" tabindex="0" aria-label="Results across 32 requests"><table><thead><tr><th>Approach</th><th>Correct /32</th><th>Wrong</th><th>Unusable</th><th>Pairs /8</th><th>Long calls</th><th>Generated tokens</th></tr></thead><tbody id="scores"></tbody></table></div><p id="delta"></p></section>
+<p>Exact checking needs a trusted answer on the tiny log. Execution alone needs no answer key. Scoring uses 128 separate histories. A pair requires two meanings in two phrasings to work everywhere.</p>
+<h2>Inspect one decision</h2>
+<label>Request<select id="pick"></select></label><p id="question"></p><details><summary>Full prompt and schema</summary><pre id="prompt"></pre></details>
+<details><summary>See the ten attempts used to decide</summary><div class="scroll" tabindex="0" aria-label="Ten attempts"><table><thead><tr><th>Repository</th><th>Agent</th><th>Effort</th><th>Issue</th><th>Try</th><th>Pass</th><th>Merged</th><th>¢</th></tr></thead><tbody id="log"></tbody></table></div></details>
+<div class="grid"><section><small>Trusted result on ten attempts</small><pre id="gold"></pre></section><section><small>Short answer on ten attempts</small><pre id="actual"></pre></section></div>
+<p id="decision"></p><div class="grid"><section><small>Short answer</small><p id="shortgrade"></p><pre id="shortsql"></pre></section><section><small>Long answer if requested</small><p id="longgrade"></p><pre id="longsql"></pre></section></div>
+<footer>All answers are saved. The first comparison helped choose the rule. The fresh repeat kept the same meanings and ten-row example, with new wording, layouts and scoring histories. The short cap is 1,024 tokens and the long cap is 8,192. The replay charges both calls on a retry. The experiment generated every alternative for comparison. Token totals exclude inputs, loading and SQL checks. They do not measure money or response time.</footer></main>
+<script>
+const d=/*DATA*/null
+const el=k=>document.getElementById(k),put=(k,t)=>el(k).textContent=t
+function add(p,k,t){const v=document.createElement(k);v.textContent=t;p.append(v);return v}
+function row(p,values){const tr=add(el(p),'tr','');for(const v of values)add(tr,'td',v??'NULL')}
+for(const r of d.log)row('log',r)
+const fmt=n=>n.toLocaleString('en-US')
+function retry(s){return el('rule').value==='exact'?s.reason!=='match':el('rule').value==='error'&&s.reason==='error'}
+function tally(rows,m,kind){
+ const a={correct:0,wrong:0,invalid:0,tokens:0,calls:0},groups={}
+ for(const [k,r] of Object.entries(rows)){
+  const s=r[m],use=kind==='long'||(kind==='route'&&retry(s)),v=use?r.long:s
+  a.tokens+=v.tokens+(kind==='route'&&use?s.tokens:0);a.calls+=Number(use);a[v.grade]++
+  const [layout,n]=k.split('/'),g=layout+Math.floor(Number(n)/2)
+  groups[g]=(groups[g]??0)+Number(v.grade==='correct')
+ }
+ a.pairs=Object.values(groups).filter(x=>x===4).length
+ return a
+}
+const display=v=>v.error?'Execution failed · '+v.error:v.rows.length?v.rows.map(r=>r.map(x=>x??'NULL').join('  ·  ')).join('\n'):'No rows'
+function draw(){
+ const which=el('panel').value,rows=d[which].rows,m=el('model').value
+ put('scope',which==='fresh'?'Rule fixed before these predictions':'Exploratory comparison used to choose the rule')
+ el('scores').replaceChildren()
+ for(const [kind,label] of [['short','Always short'],['long','Always long'],['route','Your rule']]){
+  const a=tally(rows,m,kind);row('scores',[label,a.correct,a.wrong,a.invalid,a.pairs,a.calls,fmt(a.tokens)])
+ }
+ const a=tally(rows,m,'route'),b=tally(rows,m,'long'),gap=a.correct-b.correct,cost=a.tokens-b.tokens
+ put('delta','Compared with always going long, your rule gives '+(gap===0?'the same number of correct answers':Math.abs(gap)+(gap>0?' more correct':' fewer correct'))+' and uses '+fmt(Math.abs(cost))+(cost>0?' more':' fewer')+' generated tokens.')
+ const r=rows[el('pick').value],s=r[m],use=retry(s)
+ put('prompt',r.prompt);put('question',r.prompt.split('\n\n').at(-2));put('gold',display(r.expected));put('actual',display(s.actual))
+ put('decision',(use?'Retry with original Glimmer. ':'Keep the short answer. ')+'Final result across scoring histories · '+(use?r.long:s).grade+' · '+fmt(s.tokens+(use?r.long.tokens:0))+' generated tokens')
+ for(const [id,v] of [['short',s],['long',r.long]]){put(id+'grade',v.grade+' · '+fmt(v.tokens)+' tokens');put(id+'sql',v.sql||'No user-facing SQL returned.')}
+}
+function reset(){const p=el('pick');p.replaceChildren();for(const k of Object.keys(d[el('panel').value].rows))add(p,'option',k).value=k;p.value=Object.keys(d[el('panel').value].rows)[0];draw()}
+el('panel').onchange=reset;el('model').onchange=el('rule').onchange=el('pick').onchange=draw;reset()
+</script></html>

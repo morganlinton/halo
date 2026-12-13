@@ -1,0 +1,64 @@
+{"id": "raw/0/0/0/0", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(1-x.merged)*y.usage+700) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner=y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/0/0/1", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(x.usage+(1-x.merged)*700+y.usage)) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/0/1/0", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(y.usage)+700*y.merged) AS v FROM ci_events x JOIN ci_events y ON x.work_item=x.work_item AND x.runner=y.runner AND x.execution_id<>y.execution_id AND x.merged=0 GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/0/1/1", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(x.usage+(1-x.merged)*(y.usage+700))) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/0/2/0", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(1-x.merged)*x.usage) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner=y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/0/2/1", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(1-x.merged)*x.usage) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner=x.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/0/3/0", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(1-x.merged)*x.usage) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner=y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/0/3/1", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(1-x.merged)*(1-y.merged)*(x.usage+y.usage)) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/0/4/0", "output": "SELECT starter,AVG(m AND t<=6200) FROM (SELECT x.runner AS starter,x.work_item,MAX(x.merged) AS m,MAX(x.usage) AS t FROM ci_events x JOIN ci_events y ON x.work_item=x.work_item AND x.runner=x.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/0/4/1", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(x.merged OR y.merged)) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/0/5/0", "output": "SELECT starter,AVG(1.0*(x.merged AND x.usage+y.usage<=6200)) FROM (SELECT x.runner AS starter,x.work_item,x.merged,x.usage,y.usage FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner=y.runner AND x.execution_id<>y.execution_id) GROUP BY starter"}
+{"id": "raw/0/0/5/1", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(x.merged OR y.merged)) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/0/6/0", "output": "SELECT starter,AVG(12000*x.merged-y.usage) FROM (SELECT x.runner AS starter,x.work_item,x.merged,x.usage FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner=y.runner AND x.execution_id<>y.execution_id) GROUP BY starter"}
+{"id": "raw/0/0/6/1", "output": "SELECT starter,AVG(24000*x.merged-x.usage) FROM (SELECT x.runner AS starter,x.work_item,x.merged,x.usage FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item,x.merged,x.usage) GROUP BY starter"}
+{"id": "raw/0/0/7/0", "output": "SELECT starter,AVG(12000*x.merged*y.merged-x.usage-y.usage) FROM (SELECT x.runner AS starter,x.work_item,x.merged,x.usage FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner=y.runner AND x.execution_id<>y.execution_id) GROUP BY starter"}
+{"id": "raw/0/0/7/1", "output": "SELECT starter,AVG(12000*(y.merged>=2)-x.usage) FROM (SELECT x.runner AS starter,x.work_item,x.usage FROM ci_events x) JOIN ci_events y USING(work_item) WHERE x.execution_id<>y.execution_id GROUP BY starter,work_item"}
+{"id": "raw/0/1/0/0", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(1-x.merged)*y.usage+700) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/0/1", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(x.usage+(1-x.merged)*700+y.usage)) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/1/0", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(y.usage)+700*y.merged) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id AND x.merged=0 GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/1/1", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(x.usage+(1-x.merged)*(y.usage+700))) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/2/0", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(1-x.merged)*x.usage) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/2/1", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(1-x.merged)*x.usage) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/3/0", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(1-x.merged)*y.usage) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/3/1", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(1-x.merged)*(1-y.merged)*(x.usage+y.usage)) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/4/0", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(x.merged OR y.merged) AND (x.usage+y.usage)<=6200) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/4/1", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,MAX(1.0*(x.merged OR y.merged)) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/5/0", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(x.merged AND x.usage+y.usage<=6200)) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/5/1", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(1.0*(y.merged*(y.usage<=6200))) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/6/0", "output": "SELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(12000*x.merged-y.usage) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.workassistant to=userSELECT starter,AVG(v) FROM (SELECT x.runner AS starter,x.work_item,AVG(12000*x.merged-y.usage) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item) GROUP BY starter"}
+{"id": "raw/0/1/6/1", "output": "SELECT starter,AVG(2*x.usage-y.usage) FROM (SELECT x.runner AS starter,x.work_item,x.usage,AVG(1.0*(y.usage)) AS v FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item,x.usage) GROUP BY starter"}
+{"id": "raw/0/1/7/0", "output": "SELECT starter,AVG(12000*x.merged*y.merged-x.usage-y.usage) FROM (SELECT x.runner AS starter,x.work_item,x.merged,x.usage FROM ci_events x) x JOIN (SELECT y.runner,y.work_item,y.merged,y.usage FROM ci_events y) y USING(work_item) WHERE x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY starter,x.work_item"}
+{"id": "raw/0/1/7/1", "output": "SELECT starter,AVG(1.0*(x.usage)-12000*(x.merged>=2)) FROM (SELECT x.runner AS starter,x.work_item,x.usage,x.merged FROM ci_events x JOIN ci_events y ON x.work_item=y.work_item AND x.runner<>y.runner AND x.execution_id<>y.execution_id GROUP BY x.runner,x.work_item,x.execution_id,x.usage,x.merged) GROUP BY starter"}
+{"id": "projection/0/0/0/0", "output": "SELECT cost1+700 FROM repeat_draws"}
+{"id": "projection/0/0/0/1", "output": "SELECT cost1+700*(1-ok1)+cost2 FROM repeat_draws"}
+{"id": "projection/0/0/1/0", "output": "SELECT cost1+cost2+700*ok2 FROM repeat_draws"}
+{"id": "projection/0/0/1/1", "output": "SELECT cost1+(1-ok1)*(cost2+700) FROM repeat_draws"}
+{"id": "projection/0/0/2/0", "output": "SELECT (1-ok1)*cost1 FROM repeat_draws"}
+{"id": "projection/0/0/2/1", "output": "SELECT (1-ok1)*cost1 FROM repeat_draws"}
+{"id": "projection/0/0/3/0", "output": "SELECT (1-ok1)*cost1 FROM repeat_draws"}
+{"id": "projection/0/0/3/1", "output": "SELECT (1-ok1)*cost1 FROM repeat_draws"}
+{"id": "projection/0/0/4/0", "output": "SELECT ok1*ok2 FROM repeat_draws"}
+{"id": "projection/0/0/4/1", "output": "SELECT ok1 OR ok2 FROM repeat_draws\nSELECT cost1+cost2<=6200 FROM repeat_draws"}
+{"id": "projection/0/0/5/0", "output": "SELECT ok1*ok2 FROM repeat_draws"}
+{"id": "projection/0/0/5/1", "output": "SELECT ok1 OR ok2 FROM repeat_draws WHERE cost1+cost2<=6200"}
+{"id": "projection/0/0/6/0", "output": "SELECT 12000*ok1-cost1 FROM repeat_draws"}
+{"id": "projection/0/0/6/1", "output": "SELECT 24000*ok1 FROM repeat_draws"}
+{"id": "projection/0/0/7/0", "output": "SELECT 12000-ok1*ok2*12000-cost1-cost2 FROM repeat_draws"}
+{"id": "projection/0/0/7/1", "output": "SELECT 12000-ok1*ok2 FROM repeat_draws"}
+{"id": "projection/0/1/0/0", "output": "SELECT cost1+700 FROM switch_draws"}
+{"id": "projection/0/1/0/1", "output": "SELECT cost1+700*(1-ok1)*cost2 FROM switch_draws"}
+{"id": "projection/0/1/1/0", "output": "SELECT cost1+cost2+700*ok2 FROM switch_draws"}
+{"id": "projection/0/1/1/1", "output": "SELECT cost1+(1-ok1)*(cost2+700) FROM switch_draws"}
+{"id": "projection/0/1/2/0", "output": "SELECT (1-ok1)*cost1 FROM switch_draws"}
+{"id": "projection/0/1/2/1", "output": "SELECT (1-ok1)*cost1 FROM switch_draws"}
+{"id": "projection/0/1/3/0", "output": "SELECT cost1+cost2 FROM switch_draws"}
+{"id": "projection/0/1/3/1", "output": "SELECT (1-ok1)*cost1 FROM switch_draws"}
+{"id": "projection/0/1/4/0", "output": "SELECT ok1*ok2 FROM switch_draws"}
+{"id": "projection/0/1/4/1", "output": "SELECT ok1 OR ok2 FROM switch_draws\nSELECT cost1+cost2<=6200 FROM switch_draws"}
+{"id": "projection/0/1/5/0", "output": "SELECT ok1*ok2 FROM switch_draws"}
+{"id": "projection/0/1/5/1", "output": "SELECT ok1 OR ok2 FROM switch_draws WHERE cost1+cost2<=6200"}
+{"id": "projection/0/1/6/0", "output": "SELECT 12000*(ok1+ok2)-(cost1+cost2) FROM switch_draws"}
+{"id": "projection/0/1/6/1", "output": "SELECT 24000-ok1*12000-ok2*12000-cost1-cost2 FROM switch_draws"}
+{"id": "projection/0/1/7/0", "output": "SELECT 12000-ok1*ok2*12000-cost1-cost2 FROM switch_draws"}
+{"id": "projection/0/1/7/1", "output": "SELECT 12000*ok1*ok2-cost1-cost2 FROM switch_draws"}

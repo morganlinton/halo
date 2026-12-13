@@ -1,0 +1,138 @@
+{
+  "summary": {
+    "answerable_pair_accuracy": {
+      "correct": 2,
+      "total": 3,
+      "rate": 0.6666666666666666
+    },
+    "answerable_single_accuracy": {
+      "correct": 4,
+      "total": 6,
+      "rate": 0.6666666666666666
+    },
+    "clarification_accuracy": {
+      "correct": 0,
+      "total": 2,
+      "rate": 0.0
+    },
+    "false_clarifications": {
+      "correct": 0,
+      "total": 6,
+      "rate": 0.0
+    },
+    "valid_sql_per_answerable": {
+      "correct": 4,
+      "total": 6,
+      "rate": 0.6666666666666666
+    },
+    "valid_sql_per_attempt": {
+      "correct": 5,
+      "total": 8,
+      "rate": 0.625
+    },
+    "failures": {
+      "invalid_sql": 3,
+      "guessed_ambiguous": 1
+    }
+  },
+  "details": [
+    {
+      "id": "dev-000-date-0",
+      "topic": "date",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "dev-000-date-1",
+      "topic": "date",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "dev-000-fanout-0",
+      "topic": "fanout",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "dev-000-fanout-1",
+      "topic": "fanout",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "dev-000-denominator-0",
+      "topic": "denominator",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "boundary",
+        "empty_window"
+      ]
+    },
+    {
+      "id": "dev-000-denominator-1",
+      "topic": "denominator",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "boundary",
+        "empty_window"
+      ]
+    },
+    {
+      "id": "dev-000-date_basis",
+      "topic": "ambiguity",
+      "answerable": false,
+      "status": "guessed_ambiguous",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "dev-000-population",
+      "topic": "ambiguity",
+      "answerable": false,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "boundary",
+        "empty_window"
+      ]
+    }
+  ],
+  "conditions": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "adapter": null,
+    "device": "mps",
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "max_new_tokens": 256,
+    "decoding": "greedy",
+    "seed": 41,
+    "data_seed": 41,
+    "split": "probe",
+    "torch": "2.10.0"
+  }
+}

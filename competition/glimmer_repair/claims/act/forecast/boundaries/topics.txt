@@ -1,0 +1,183 @@
+datetime.time.fromisoformat
+datetime.datetime.fromisoformat
+datetime.date.strptime
+datetime.time.strptime
+datetime.date.isocalendar
+datetime.datetime.strptime
+datetime.datetime.utcfromtimestamp
+datetime.date.strftime
+calendar.monthrange
+calendar.isleap
+email.utils.parseaddr
+email.utils.getaddresses
+email.utils.parsedate_to_datetime
+email.header.decode_header
+email.message.get_content_type
+urllib.parse.urlsplit
+urllib.parse.urlparse
+urllib.parse.urljoin
+urllib.parse.unquote
+urllib.parse.quote
+urllib.parse.urlencode
+urllib.parse.urldefrag
+urllib.parse.parse_qs
+urllib.request.pathname2url
+urllib.request.url2pathname
+pathlib.PurePath.with_suffix
+pathlib.PurePath.with_stem
+pathlib.PurePath.stem
+pathlib.PurePath.suffixes
+pathlib.PurePath.relative_to
+pathlib.PurePath.is_relative_to
+pathlib.PurePath.match
+pathlib.PurePath.full_match
+pathlib.PurePath.parents
+pathlib.PurePath.as_uri
+pathlib.PureWindowsPath.is_reserved
+pathlib.PureWindowsPath.is_absolute
+os.path.splitroot
+os.path.commonpath
+os.path.splitext
+ntpath.isabs
+ntpath.isreserved
+ntpath.normpath
+posixpath.normpath
+glob.translate
+fnmatch.translate
+fnmatch.filterfalse
+shlex.join
+shlex.split
+shlex.quote
+re.split
+re.sub
+re.findall
+re.fullmatch
+re.compile
+re.Pattern.groupindex
+re.Match.expand
+re.RegexFlag
+string.Template.is_valid
+string.Template.get_identifiers
+string.Formatter.parse
+string.capwords
+textwrap.dedent
+textwrap.shorten
+textwrap.indent
+str.removeprefix
+str.removesuffix
+str.splitlines
+str.strip
+str.zfill
+str.translate
+str.isidentifier
+str.casefold
+str.format
+str.encode
+bytes.hex
+bytes.decode
+bytearray.resize
+memoryview.count
+memoryview.index
+memoryview.toreadonly
+int.to_bytes
+int.from_bytes
+int.bit_count
+float.fromhex
+float.is_integer
+int.is_integer
+complex.from_number
+float.from_number
+complex constructor string
+round negative zero
+format negative zero z
+pow modular inverse
+sum floating point accuracy
+sum complex accuracy
+map strict
+zip strict
+slice hashable
+range equality
+dict union operator
+dict proxy mapping
+dict.fromkeys
+reversed dictionary views
+set symmetric_difference
+frozenset union
+list.sort key
+collections.Counter.total
+collections.Counter equality
+collections.Counter rich comparison
+collections.deque.insert
+collections.namedtuple defaults
+collections.OrderedDict reversed
+collections.defaultdict merge
+collections.ChainMap union
+itertools.batched strict
+itertools.pairwise
+itertools.accumulate initial
+itertools.repeat
+itertools.groupby
+itertools.zip_longest
+functools.reduce initial
+functools.partial Placeholder
+functools.cached_property
+functools.singledispatch union
+operator.call
+operator.index
+operator.is_none
+operator.is_not_none
+operator.length_hint
+bisect.bisect_left key
+bisect.insort key
+heapq.heapify_max
+heapq.heappushpop_max
+heapq.heapreplace_max
+heapq.merge
+math.fma
+math.sumprod
+math.nextafter steps
+math.ulp
+math.cbrt
+math.exp2
+math.hypot accuracy
+math.prod
+math.gcd variadic
+math.lcm
+math.comb
+math.perm
+math.isqrt
+math.log2
+math.pow special cases
+math.remainder
+math.trunc
+math.fsum
+statistics.fmean weights
+statistics.quantiles single
+statistics.linear_regression proportional
+statistics.correlation ranked
+statistics.covariance
+statistics.geometric_mean
+statistics.harmonic_mean weights
+statistics.multimode
+statistics.median_grouped
+statistics.NormalDist.cdf
+statistics.kde
+fractions.Fraction string whitespace
+fractions.Fraction underscores
+fractions.Fraction formatting
+fractions.Fraction.is_integer
+fractions.Fraction.from_number
+fractions.Fraction.as_integer_ratio
+decimal.Decimal.from_number
+decimal.Decimal.as_integer_ratio
+decimal.Decimal.fma
+decimal.Decimal formatting
+decimal.Decimal.ln
+random.sample counts
+random.sample set
+random.randrange noninteger
+random.shuffle random argument
+random.getrandbits zero
+random.choices zero weights
+random.binomialvariate
+random.seed supported types

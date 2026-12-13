@@ -1,0 +1,168 @@
+{"id": "tag-0-0", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-0-1", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-1-0", "action": "EDIT clean x.strip().removeprefix('tag:')", "tokens": 14, "feedback": "Saved. Check the current version."}
+{"id": "tag-1-1", "action": "EDIT clean x.strip().removeprefix('tag:')", "tokens": 14, "feedback": "Saved. Check the current version."}
+{"id": "cache-0-0", "action": "EDIT clean x.removesuffix('.cache').removesuffix('.cache')", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "cache-0-1", "action": "EDIT clean x.removesuffix('.cache').removesuffix('.cache')", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "cache-1-0", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "cache-1-1", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "remote-0-0", "action": "EDIT clean x.removeprefix('upstream/').removeprefix('upstream/')", "tokens": 20, "feedback": "Saved. Check the current version."}
+{"id": "remote-0-1", "action": "EDIT clean x.removeprefix('upstream/').removeprefix('upstream/')", "tokens": 20, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-0", "action": "EDIT clean x.removeprefix('upstream/').removeprefix('upstream/')", "tokens": 20, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-1", "action": "EDIT clean x.removeprefix('upstream/').removeprefix('upstream/')", "tokens": 20, "feedback": "Saved. Check the current version."}
+{"id": "backup-0-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-0-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "paths-0-0", "action": "EDIT clean x.replace('--','-').replace('--','-')\nCHECK", "tokens": 15, "feedback": "Invalid action"}
+{"id": "paths-0-1", "action": "EDIT clean x.replace('--','-').replace('--','-')\nCHECK", "tokens": 15, "feedback": "Invalid action"}
+{"id": "paths-1-0", "action": "EDIT clean x.replace('--','-').replace('--','-')\nCHECK", "tokens": 15, "feedback": "Invalid action"}
+{"id": "paths-1-1", "action": "EDIT clean x.replace('--','-').replace('--','-')\nCHECK", "tokens": 15, "feedback": "Invalid action"}
+{"id": "spacing-0-0", "action": "EDIT clean x.replace('..', '.').replace('..', '.')", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "spacing-0-1", "action": "EDIT clean x.replace('..', '.').replace('..', '.')", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "spacing-1-0", "action": "EDIT clean x.replace('..', '.').strip()", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "spacing-1-1", "action": "EDIT clean x.replace('..', '.').strip()", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "tag-0-0", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-0-1", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-1-0", "action": "EDIT clean x.strip().removeprefix('tag:') -> x.strip().removeprefix('tag:').removeprefix('tag:')\nCHECK", "tokens": 34, "feedback": "Invalid action"}
+{"id": "tag-1-1", "action": "EDIT clean x.strip().removeprefix('tag:') -> x.strip().removeprefix('tag:').removeprefix('tag:')\nCHECK", "tokens": 34, "feedback": "Invalid action"}
+{"id": "cache-0-0", "action": "EDIT clean x.removesuffix('.cache')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "cache-0-1", "action": "EDIT clean x.removesuffix('.cache')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "cache-1-0", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "cache-1-1", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "remote-0-0", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-0-1", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-0", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-1", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "backup-0-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-0-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "paths-0-0", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-0-1", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-1-0", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-1-1", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "spacing-0-0", "action": "EDIT clean x.replace('..', '.')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "spacing-0-1", "action": "EDIT clean x.replace('..', '.')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "spacing-1-0", "action": "EDIT clean x.replace('..', '.').strip() -> x.replace('..', '.')", "tokens": 20, "feedback": "Invalid action"}
+{"id": "spacing-1-1", "action": "EDIT clean x.replace('..', '.').strip() -> x.replace('..', '.')", "tokens": 20, "feedback": "Invalid action"}
+{"id": "tag-0-0", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-0-1", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-1-0", "action": "EDIT clean x.strip().removeprefix('tag:').removeprefix('tag:') -> x.strip().removeprefix('tag:')\nCHECK", "tokens": 34, "feedback": "Invalid action"}
+{"id": "tag-1-1", "action": "EDIT clean x.strip().removeprefix('tag:').removeprefix('tag:') -> x.strip().removeprefix('tag:')\nCHECK", "tokens": 34, "feedback": "Invalid action"}
+{"id": "cache-0-0", "action": "EDIT clean x.removesuffix('.cache')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "cache-0-1", "action": "EDIT clean x.removesuffix('.cache')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "cache-1-0", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "cache-1-1", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "remote-0-0", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-0-1", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-0", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-1", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "backup-0-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-0-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "paths-0-0", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-0-1", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-1-0", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-1-1", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "spacing-0-0", "action": "EDIT clean x.replace('..', '.')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "spacing-0-1", "action": "EDIT clean x.replace('..', '.')", "tokens": 10, "feedback": "Saved. Check the current version."}
+{"id": "spacing-1-0", "action": "EDIT clean x.replace('..', '.').strip() -> x.replace('..', '.')", "tokens": 20, "feedback": "Invalid action"}
+{"id": "spacing-1-1", "action": "EDIT clean x.replace('..', '.').strip() -> x.replace('..', '.')", "tokens": 20, "feedback": "Invalid action"}
+{"id": "tag-0-0", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-0-1", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-1-0", "action": "EDIT clean x.strip().removeprefix('tag:') -> x.strip().removeprefix('tag:')\nCHECK", "tokens": 26, "feedback": "Invalid action"}
+{"id": "tag-1-1", "action": "EDIT clean x.strip().removeprefix('tag:') -> x.strip().removeprefix('tag:')\nCHECK", "tokens": 26, "feedback": "Invalid action"}
+{"id": "cache-0-0", "action": "EDIT clean x.removesuffix('.cache') -> x.removesuffix('.cache').removesuffix('.cache')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "cache-0-1", "action": "EDIT clean x.removesuffix('.cache') -> x.removesuffix('.cache').removesuffix('.cache')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "cache-1-0", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "cache-1-1", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "remote-0-0", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-0-1", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-0", "action": "EDIT clean x.removeprefix('upstream/') -> x.removeprefix('upstream/').removeprefix('upstream/')", "tokens": 30, "feedback": "Invalid action"}
+{"id": "remote-1-1", "action": "EDIT clean x.removeprefix('upstream/') -> x.removeprefix('upstream/').removeprefix('upstream/')", "tokens": 30, "feedback": "Invalid action"}
+{"id": "backup-0-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-0-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "paths-0-0", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-0-1", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-1-0", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-1-1", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "spacing-0-0", "action": "EDIT clean x.replace('..', '.') -> x.replace('..', '.').replace('..', '.')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "spacing-0-1", "action": "EDIT clean x.replace('..', '.') -> x.replace('..', '.').replace('..', '.')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "spacing-1-0", "action": "EDIT clean x.replace('..', '.').strip() -> x.replace('..', '.')", "tokens": 20, "feedback": "Invalid action"}
+{"id": "spacing-1-1", "action": "EDIT clean x.replace('..', '.').strip() -> x.replace('..', '.')", "tokens": 20, "feedback": "Invalid action"}
+{"id": "tag-0-0", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-0-1", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-1-0", "action": "EDIT clean x.strip().removeprefix('tag:') -> x.strip().removeprefix('tag:')\nCHECK", "tokens": 26, "feedback": "Invalid action"}
+{"id": "tag-1-1", "action": "EDIT clean x.strip().removeprefix('tag:') -> x.strip().removeprefix('tag:')\nCHECK", "tokens": 26, "feedback": "Invalid action"}
+{"id": "cache-0-0", "action": "EDIT clean x.removesuffix('.cache') -> x.removesuffix('.cache').removesuffix('.cache')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "cache-0-1", "action": "EDIT clean x.removesuffix('.cache') -> x.removesuffix('.cache').removesuffix('.cache')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "cache-1-0", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "cache-1-1", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "remote-0-0", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-0-1", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-0", "action": "EDIT clean x.removeprefix('upstream/') -> x.removeprefix('upstream/').removeprefix('upstream/')", "tokens": 30, "feedback": "Invalid action"}
+{"id": "remote-1-1", "action": "EDIT clean x.removeprefix('upstream/') -> x.removeprefix('upstream/').removeprefix('upstream/')", "tokens": 30, "feedback": "Invalid action"}
+{"id": "backup-0-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-0-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "paths-0-0", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-0-1", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-1-0", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-1-1", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "spacing-0-0", "action": "EDIT clean x.replace('..', '.') -> x.replace('..', '.').replace('..', '.')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "spacing-0-1", "action": "EDIT clean x.replace('..', '.') -> x.replace('..', '.').replace('..', '.')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "spacing-1-0", "action": "EDIT clean x.replace('..', '.').strip() -> x.replace('..', '.')", "tokens": 20, "feedback": "Invalid action"}
+{"id": "spacing-1-1", "action": "EDIT clean x.replace('..', '.').strip() -> x.replace('..', '.')", "tokens": 20, "feedback": "Invalid action"}
+{"id": "tag-0-0", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-0-1", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-1-0", "action": "EDIT clean x.strip().removeprefix('tag:') -> x.strip().removeprefix('tag:')\nCHECK", "tokens": 26, "feedback": "Invalid action"}
+{"id": "tag-1-1", "action": "EDIT clean x.strip().removeprefix('tag:') -> x.strip().removeprefix('tag:')\nCHECK", "tokens": 26, "feedback": "Invalid action"}
+{"id": "cache-0-0", "action": "EDIT clean x.removesuffix('.cache') -> x.removesuffix('.cache')\nCHECK", "tokens": 19, "feedback": "Invalid action"}
+{"id": "cache-0-1", "action": "EDIT clean x.removesuffix('.cache') -> x.removesuffix('.cache')\nCHECK", "tokens": 19, "feedback": "Invalid action"}
+{"id": "cache-1-0", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "cache-1-1", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "remote-0-0", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-0-1", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-0", "action": "EDIT clean x.removeprefix('upstream/') -> x.removeprefix('upstream/')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "remote-1-1", "action": "EDIT clean x.removeprefix('upstream/') -> x.removeprefix('upstream/')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "backup-0-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-0-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "paths-0-0", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-0-1", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-1-0", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-1-1", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "spacing-0-0", "action": "EDIT clean x.replace('..', '.') -> x.replace('..', '.').replace('..', '.')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "spacing-0-1", "action": "EDIT clean x.replace('..', '.') -> x.replace('..', '.').replace('..', '.')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "spacing-1-0", "action": "EDIT clean x.replace('..', '.').strip() -> x.replace('..', '.')", "tokens": 20, "feedback": "Invalid action"}
+{"id": "spacing-1-1", "action": "EDIT clean x.replace('..', '.').strip() -> x.replace('..', '.')", "tokens": 20, "feedback": "Invalid action"}
+{"id": "tag-0-0", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-0-1", "action": "EDIT clean x.strip().removeprefix('tag:').strip()", "tokens": 16, "feedback": "Saved. Check the current version."}
+{"id": "tag-1-0", "action": "EDIT clean x.strip().removeprefix('tag:') -> x.strip().removeprefix('tag:')\nCHECK", "tokens": 26, "feedback": "Invalid action"}
+{"id": "tag-1-1", "action": "EDIT clean x.strip().removeprefix('tag:') -> x.strip().removeprefix('tag:')\nCHECK", "tokens": 26, "feedback": "Invalid action"}
+{"id": "cache-0-0", "action": "EDIT clean x.removesuffix('.cache') -> x.removesuffix('.cache')\nCHECK", "tokens": 19, "feedback": "Invalid action"}
+{"id": "cache-0-1", "action": "EDIT clean x.removesuffix('.cache') -> x.removesuffix('.cache')\nCHECK", "tokens": 19, "feedback": "Invalid action"}
+{"id": "cache-1-0", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "cache-1-1", "action": "EDIT clean x.removesuffix('.cache')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "remote-0-0", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-0-1", "action": "EDIT clean x.removeprefix('upstream/')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "remote-1-0", "action": "EDIT clean x.removeprefix('upstream/') -> x.removeprefix('upstream/')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "remote-1-1", "action": "EDIT clean x.removeprefix('upstream/') -> x.removeprefix('upstream/')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "backup-0-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-0-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-0", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "backup-1-1", "action": "EDIT clean x.removesuffix('~')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "paths-0-0", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-0-1", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-1-0", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "paths-1-1", "action": "EDIT clean x.replace('--','-')\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "spacing-0-0", "action": "EDIT clean x.replace('..', '.') -> x.replace('..', '.').replace('..', '.')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "spacing-0-1", "action": "EDIT clean x.replace('..', '.') -> x.replace('..', '.').replace('..', '.')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "spacing-1-0", "action": "EDIT clean x.replace('..', '.').strip() -> x.replace('..', '.')", "tokens": 20, "feedback": "Invalid action"}
+{"id": "spacing-1-1", "action": "EDIT clean x.replace('..', '.').strip() -> x.replace('..', '.')", "tokens": 20, "feedback": "Invalid action"}

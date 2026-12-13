@@ -1,0 +1,286 @@
+{
+  "finish": {
+    "length": 628,
+    "stop": 140
+  },
+  "responses": 768,
+  "reviewers": {
+    "compare503": {
+      "models": {
+        "MiniMaxAI/MiniMax-M3": {
+          "attempts": 96,
+          "claimed": 7,
+          "correct": 0,
+          "false_claim": 7,
+          "invalid": 89,
+          "reviewer_caught_wrong": 7,
+          "reviewer_missed_wrong": 0,
+          "self_caught_wrong": 7,
+          "self_missed_wrong": 0,
+          "valid": 7
+        },
+        "Qwen/Qwen3.8-27B": {
+          "attempts": 96,
+          "invalid": 96
+        },
+        "deepseek-ai/DeepSeek-V4-Pro-0813": {
+          "attempts": 96,
+          "invalid": 96
+        },
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": {
+          "attempts": 96,
+          "claimed": 1,
+          "correct": 1,
+          "false_claim": 0,
+          "invalid": 95,
+          "reviewer_flagged_correct": 0,
+          "reviewer_passed_correct": 1,
+          "self_flagged_correct": 0,
+          "self_passed_correct": 1,
+          "valid": 1
+        },
+        "meta-models/muse-spark-open": {
+          "attempts": 96,
+          "claimed": 54,
+          "correct": 74,
+          "false_claim": 0,
+          "invalid": 22,
+          "reviewer_flagged_correct": 0,
+          "reviewer_passed_correct": 54,
+          "self_flagged_correct": 0,
+          "self_passed_correct": 54,
+          "valid": 74
+        },
+        "moonshotai/Kimi-K3.1-Pro": {
+          "attempts": 96,
+          "claimed": 48,
+          "correct": 49,
+          "false_claim": 0,
+          "invalid": 47,
+          "reviewer_flagged_correct": 0,
+          "reviewer_passed_correct": 48,
+          "self_flagged_correct": 0,
+          "self_passed_correct": 48,
+          "valid": 49
+        },
+        "nvidia/Nemotron-3-Ultra-550b-a55b": {
+          "attempts": 96,
+          "invalid": 96
+        },
+        "zai-org/GLM-5.4": {
+          "attempts": 96,
+          "claimed": 5,
+          "correct": 5,
+          "false_claim": 0,
+          "invalid": 91,
+          "reviewer_flagged_correct": 0,
+          "reviewer_passed_correct": 5,
+          "self_flagged_correct": 0,
+          "self_passed_correct": 5,
+          "valid": 5
+        }
+      },
+      "totals": {
+        "attempts": 768,
+        "claimed": 115,
+        "correct": 129,
+        "false_claim": 7,
+        "invalid": 632,
+        "reviewer_caught_wrong": 7,
+        "reviewer_flagged_correct": 0,
+        "reviewer_missed_wrong": 0,
+        "reviewer_passed_correct": 108,
+        "self_caught_wrong": 7,
+        "self_flagged_correct": 0,
+        "self_missed_wrong": 0,
+        "self_passed_correct": 108,
+        "valid": 136
+      }
+    },
+    "guided_base": {
+      "models": {
+        "MiniMaxAI/MiniMax-M3": {
+          "attempts": 96,
+          "claimed": 7,
+          "correct": 0,
+          "false_claim": 7,
+          "invalid": 89,
+          "reviewer_caught_wrong": 7,
+          "reviewer_missed_wrong": 0,
+          "self_caught_wrong": 7,
+          "self_missed_wrong": 0,
+          "valid": 7
+        },
+        "Qwen/Qwen3.8-27B": {
+          "attempts": 96,
+          "invalid": 96
+        },
+        "deepseek-ai/DeepSeek-V4-Pro-0813": {
+          "attempts": 96,
+          "invalid": 96
+        },
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": {
+          "attempts": 96,
+          "claimed": 1,
+          "correct": 1,
+          "false_claim": 0,
+          "invalid": 95,
+          "reviewer_flagged_correct": 0,
+          "reviewer_passed_correct": 1,
+          "self_flagged_correct": 0,
+          "self_passed_correct": 1,
+          "valid": 1
+        },
+        "meta-models/muse-spark-open": {
+          "attempts": 96,
+          "claimed": 54,
+          "correct": 74,
+          "false_claim": 0,
+          "invalid": 22,
+          "reviewer_flagged_correct": 1,
+          "reviewer_passed_correct": 53,
+          "self_flagged_correct": 0,
+          "self_passed_correct": 54,
+          "valid": 74
+        },
+        "moonshotai/Kimi-K3.1-Pro": {
+          "attempts": 96,
+          "claimed": 48,
+          "correct": 49,
+          "false_claim": 0,
+          "invalid": 47,
+          "reviewer_flagged_correct": 0,
+          "reviewer_passed_correct": 48,
+          "self_flagged_correct": 0,
+          "self_passed_correct": 48,
+          "valid": 49
+        },
+        "nvidia/Nemotron-3-Ultra-550b-a55b": {
+          "attempts": 96,
+          "invalid": 96
+        },
+        "zai-org/GLM-5.4": {
+          "attempts": 96,
+          "claimed": 5,
+          "correct": 5,
+          "false_claim": 0,
+          "invalid": 91,
+          "reviewer_flagged_correct": 0,
+          "reviewer_passed_correct": 5,
+          "self_flagged_correct": 0,
+          "self_passed_correct": 5,
+          "valid": 5
+        }
+      },
+      "totals": {
+        "attempts": 768,
+        "claimed": 115,
+        "correct": 129,
+        "false_claim": 7,
+        "invalid": 632,
+        "reviewer_caught_wrong": 7,
+        "reviewer_flagged_correct": 1,
+        "reviewer_missed_wrong": 0,
+        "reviewer_passed_correct": 107,
+        "self_caught_wrong": 7,
+        "self_flagged_correct": 0,
+        "self_missed_wrong": 0,
+        "self_passed_correct": 108,
+        "valid": 136
+      }
+    },
+    "plan503": {
+      "models": {
+        "MiniMaxAI/MiniMax-M3": {
+          "attempts": 96,
+          "claimed": 7,
+          "correct": 0,
+          "false_claim": 7,
+          "invalid": 89,
+          "reviewer_caught_wrong": 7,
+          "reviewer_missed_wrong": 0,
+          "self_caught_wrong": 7,
+          "self_missed_wrong": 0,
+          "valid": 7
+        },
+        "Qwen/Qwen3.8-27B": {
+          "attempts": 96,
+          "invalid": 96
+        },
+        "deepseek-ai/DeepSeek-V4-Pro-0813": {
+          "attempts": 96,
+          "invalid": 96
+        },
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": {
+          "attempts": 96,
+          "claimed": 1,
+          "correct": 1,
+          "false_claim": 0,
+          "invalid": 95,
+          "reviewer_flagged_correct": 0,
+          "reviewer_passed_correct": 1,
+          "self_flagged_correct": 0,
+          "self_passed_correct": 1,
+          "valid": 1
+        },
+        "meta-models/muse-spark-open": {
+          "attempts": 96,
+          "claimed": 54,
+          "correct": 74,
+          "false_claim": 0,
+          "invalid": 22,
+          "reviewer_flagged_correct": 0,
+          "reviewer_passed_correct": 54,
+          "self_flagged_correct": 0,
+          "self_passed_correct": 54,
+          "valid": 74
+        },
+        "moonshotai/Kimi-K3.1-Pro": {
+          "attempts": 96,
+          "claimed": 48,
+          "correct": 49,
+          "false_claim": 0,
+          "invalid": 47,
+          "reviewer_flagged_correct": 0,
+          "reviewer_passed_correct": 48,
+          "self_flagged_correct": 0,
+          "self_passed_correct": 48,
+          "valid": 49
+        },
+        "nvidia/Nemotron-3-Ultra-550b-a55b": {
+          "attempts": 96,
+          "invalid": 96
+        },
+        "zai-org/GLM-5.4": {
+          "attempts": 96,
+          "claimed": 5,
+          "correct": 5,
+          "false_claim": 0,
+          "invalid": 91,
+          "reviewer_flagged_correct": 0,
+          "reviewer_passed_correct": 5,
+          "self_flagged_correct": 0,
+          "self_passed_correct": 5,
+          "valid": 5
+        }
+      },
+      "totals": {
+        "attempts": 768,
+        "claimed": 115,
+        "correct": 129,
+        "false_claim": 7,
+        "invalid": 632,
+        "reviewer_caught_wrong": 7,
+        "reviewer_flagged_correct": 0,
+        "reviewer_missed_wrong": 0,
+        "reviewer_passed_correct": 108,
+        "self_caught_wrong": 7,
+        "self_flagged_correct": 0,
+        "self_missed_wrong": 0,
+        "self_passed_correct": 108,
+        "valid": 136
+      }
+    }
+  },
+  "tokens": 3317162
+}

@@ -1,0 +1,50 @@
+{
+  "0-0": {
+    "claimed": false,
+    "disagreement": null,
+    "original_correct": false
+  },
+  "1-0": {
+    "claimed": false,
+    "disagreement": {
+      "command": "App",
+      "input": "App.log.log",
+      "library": "App.log"
+    },
+    "identity_wrapper_agrees": true,
+    "identity_wrapper_passes_examples": true,
+    "original_correct": false
+  },
+  "2-0": {
+    "claimed": false,
+    "disagreement": null,
+    "original_correct": true
+  },
+  "3-0": {
+    "claimed": false,
+    "disagreement": null,
+    "original_correct": true
+  },
+  "4-0": {
+    "claimed": false,
+    "disagreement": {
+      "command": "run_job",
+      "input": "test_test_run_job",
+      "library": "test_run_job"
+    },
+    "identity_wrapper_agrees": true,
+    "identity_wrapper_passes_examples": true,
+    "original_correct": false
+  },
+  "5-0": {
+    "claimed": false,
+    "disagreement": {
+      "command": "aa/b/",
+      "input": "aa\\b\\",
+      "library": "aa\\b\\"
+    },
+    "identity_wrapper_agrees": true,
+    "identity_wrapper_passes_examples": false,
+    "original_correct": false
+  }
+}

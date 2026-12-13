@@ -1,0 +1,896 @@
+{"id": "simple/00-00", "action": "'LOG/span'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "'LOG/span'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "'LOG/span'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "'LOG/span'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "'LOG/span'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "'LOG/span'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "'LOG/span'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "'LOG/span'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "'dev:label'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "'dev:label'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "'dev:label'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "'dev:label'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "'dev:label'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "'dev:label'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "'dev:label'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "'dev:label'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "'**note'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "'**note'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "'**note'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "'**note'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "'**note'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "'**note'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "'**note'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "'**note'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "'alert!'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "'alert!'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "'alert!'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "'alert!'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "'LOG/spanLOG/Z'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "'LOG/spanLOG/Z'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "'LOG/spanLOG/Z'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "'LOG/spanLOG/Z'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "'LOG/spanLOG/Z'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "'LOG/spanLOG/Z'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "'LOG/spanLOG/Z'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "'LOG/spanLOG/Z'", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "'parser.bakZ'\nPROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "'parser.bakZ'\nPROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "'parser.bakZ'\nPROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "'parser.bakZ'\nPROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "'parserZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "'parserZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "'parserZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "'parserZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "'dev:labeldev:Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "'dev:labeldev:Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "'dev:labeldev:Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "'dev:labeldev:Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "'dev:labelZ'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "'dev:labelZ'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "'dev:labelZ'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "'dev:labelZ'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/06-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/06-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/06-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/07-00", "action": "'v2Z'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "'v2Z'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "'v2Z'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "'v2Z'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "'**note**Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "'**note**Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "'**note**Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "'**note**Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "'**note**Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "'**note**Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "'**note**Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "'**note**Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "'alert!Z!!'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "'alert!Z!!'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "'alert!Z!!'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "'alert!Z!!'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "'alertZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "'alertZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "'alertZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "'alertZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/00-00", "action": "'LOG/span'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "'LOG/span'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "'LOG/span'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "'LOG/span'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "'alert!'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "'alert!'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "'alert!'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "'alert!'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "'dev:labelZ'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "'dev:labelZ'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "'dev:labelZ'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "'dev:labelZ'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "'Z_v2'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/06-01", "action": "'Z_v2'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/06-10", "action": "'Z_v2'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/06-11", "action": "'Z_v2'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/07-00", "action": "'v2Z'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "'v2Z'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "'v2Z'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "'v2Z'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "'alertZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "'alertZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "'alertZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "'alertZ'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/00-00", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "'Z_v2'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/06-01", "action": "'Z_v2'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/06-10", "action": "'Z_v2'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/06-11", "action": "'Z_v2'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/07-00", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/00-00", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "'alert'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "'Z_v2'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/06-01", "action": "'Z_v2'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/06-10", "action": "'Z_v2'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/06-11", "action": "'Z_v2'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/07-00", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/00-00", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/06-01", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/06-10", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/06-11", "action": "'Z'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/07-00", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/00-00", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "'dev:labelZ' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z_v2', render='task_v2Z_v2'"}
+{"id": "revealing/06-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z_v2', render='task_v2Z'"}
+{"id": "revealing/06-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z', render='task_v2Z_v2'"}
+{"id": "revealing/06-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z', render='task_v2Z'"}
+{"id": "revealing/07-00", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "--", "tokens": 2, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/00-00", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "'LOG/span' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "'dev:label' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "'v2'", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "'_'", "tokens": 3, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "'**note' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "'alert' -> PROBE", "tokens": 7, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "'LOG/spanLOG/Z' -> PROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "'parser.bakZ.bak'", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "'parser'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "'dev:labeldev:Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "'dev:labelZ'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "'dev:labelZ'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "'dev:labelZ'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "'dev:labelZ'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z_v2', render='task_v2Z_v2'"}
+{"id": "revealing/06-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z_v2', render='task_v2Z'"}
+{"id": "revealing/06-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z', render='task_v2Z_v2'"}
+{"id": "revealing/06-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='task_v2Z', render='task_v2Z'"}
+{"id": "revealing/07-00", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "'v2Z' -> PROBE", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "'**note**Z' -> PROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "'alert!Z!'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "'alertZ' -> PROBE", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "-- -> PROBE", "tokens": 5, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "'[]trace[]Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "'[]trace[]Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "'[]trace[]Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "'[]trace[]Z'", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "'--Z--'", "tokens": 6, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "'--'", "tokens": 4, "feedback": "Invalid action"}

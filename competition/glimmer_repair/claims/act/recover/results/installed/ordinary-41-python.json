@@ -1,0 +1,55 @@
+{
+  "additional_inputs": 2160,
+  "additional_passes": 12,
+  "entry_point_input_checks": 455,
+  "errors": {
+    "backup-0-0": {
+      "count": 15,
+      "first": "A ~~"
+    },
+    "backup-1-1": {
+      "count": 12,
+      "first": "A ~~~"
+    },
+    "cache-0-0": {
+      "count": 16,
+      "first": ".CACHE.cache.cache"
+    },
+    "cache-1-1": {
+      "count": 12,
+      "first": ".CACHE.cache.cache.cache"
+    },
+    "paths-0-0": {
+      "count": 48,
+      "first": "---"
+    },
+    "paths-1-1": {
+      "count": 32,
+      "first": "------"
+    },
+    "remote-0-0": {
+      "count": 16,
+      "first": "upstream/upstream/"
+    },
+    "remote-1-1": {
+      "count": 12,
+      "first": "upstream/upstream/upstream/"
+    },
+    "spacing-0-0": {
+      "count": 48,
+      "first": "..."
+    },
+    "spacing-1-1": {
+      "count": 32,
+      "first": "......"
+    },
+    "tag-0-0": {
+      "count": 16,
+      "first": "tag:tag:"
+    },
+    "tag-1-1": {
+      "count": 12,
+      "first": "tag:tag:tag:"
+    }
+  }
+}

@@ -1,0 +1,1042 @@
+{
+  "base": {
+    "both_with_definitions": [
+      "dev-issues-0-review"
+    ],
+    "gained": [],
+    "lost": [
+      "dev-issues-1-review",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-1-retry"
+    ],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-retry",
+        "dev-issues-0-review"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 2,
+          "total": 16,
+          "rate": 0.125
+        },
+        "answerable_single_accuracy": {
+          "correct": 13,
+          "total": 32,
+          "rate": 0.40625
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 19
+        }
+      },
+      "fixed_by_counted_id_edit": [],
+      "misses": {
+        "alternate/dev-outcomes-1-rate-0": "wrong_result",
+        "alternate/dev-issues-1-cost-1": "wrong_result",
+        "alternate/dev-outcomes-1-review-0": "wrong_result",
+        "alternate/dev-outcomes-0-rate-1": "wrong_result",
+        "alternate/dev-outcomes-0-review-1": "wrong_result",
+        "alternate/dev-issues-1-retry-1": "wrong_result",
+        "alternate/dev-outcomes-0-cost-1": "wrong_result",
+        "alternate/dev-outcomes-0-cost-0": "wrong_result",
+        "alternate/dev-issues-1-review-1": "wrong_result",
+        "alternate/dev-issues-1-cost-0": "wrong_result",
+        "alternate/dev-outcomes-1-retry-1": "wrong_result",
+        "alternate/dev-outcomes-0-retry-0": "wrong_result",
+        "alternate/dev-issues-0-rate-1": "wrong_result",
+        "alternate/dev-outcomes-1-cost-1": "wrong_result",
+        "alternate/dev-issues-0-cost-0": "wrong_result",
+        "alternate/dev-outcomes-1-cost-0": "wrong_result",
+        "alternate/dev-outcomes-1-rate-1": "wrong_result",
+        "alternate/dev-outcomes-0-review-0": "wrong_result",
+        "alternate/dev-issues-1-rate-1": "wrong_result"
+      }
+    }
+  },
+  "vanilla-41": {
+    "both_with_definitions": [
+      "dev-issues-0-cost",
+      "dev-issues-0-rate",
+      "dev-issues-0-retry",
+      "dev-issues-0-review",
+      "dev-issues-1-cost",
+      "dev-issues-1-rate",
+      "dev-issues-1-retry",
+      "dev-issues-1-review",
+      "dev-outcomes-0-cost",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-1-cost",
+      "dev-outcomes-1-rate"
+    ],
+    "gained": [
+      "dev-issues-0-cost",
+      "dev-issues-1-cost",
+      "dev-outcomes-0-cost",
+      "dev-outcomes-1-cost"
+    ],
+    "lost": [],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-cost",
+        "dev-issues-0-rate",
+        "dev-issues-0-retry",
+        "dev-issues-0-review",
+        "dev-issues-1-cost",
+        "dev-issues-1-rate",
+        "dev-issues-1-retry",
+        "dev-issues-1-review",
+        "dev-outcomes-0-cost",
+        "dev-outcomes-0-rate",
+        "dev-outcomes-1-cost",
+        "dev-outcomes-1-rate",
+        "dev-outcomes-1-retry",
+        "dev-outcomes-1-review"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 14,
+          "total": 16,
+          "rate": 0.875
+        },
+        "answerable_single_accuracy": {
+          "correct": 30,
+          "total": 32,
+          "rate": 0.9375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 2
+        }
+      },
+      "fixed_by_counted_id_edit": [
+        "alternate/dev-outcomes-0-review-1"
+      ],
+      "misses": {
+        "alternate/dev-outcomes-0-retry-1": "wrong_result",
+        "alternate/dev-outcomes-0-review-1": "wrong_result"
+      }
+    }
+  },
+  "paired-41": {
+    "both_with_definitions": [
+      "dev-issues-0-cost",
+      "dev-issues-0-rate",
+      "dev-issues-0-retry",
+      "dev-issues-0-review",
+      "dev-issues-1-cost",
+      "dev-issues-1-retry",
+      "dev-issues-1-review",
+      "dev-outcomes-0-cost",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-1-cost",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "gained": [
+      "dev-outcomes-0-cost",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-1-cost",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "lost": [
+      "dev-issues-1-rate"
+    ],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-cost",
+        "dev-issues-0-rate",
+        "dev-issues-0-retry",
+        "dev-issues-0-review",
+        "dev-issues-1-cost",
+        "dev-issues-1-retry",
+        "dev-issues-1-review",
+        "dev-outcomes-0-cost",
+        "dev-outcomes-0-rate",
+        "dev-outcomes-0-retry",
+        "dev-outcomes-0-review",
+        "dev-outcomes-1-cost",
+        "dev-outcomes-1-rate",
+        "dev-outcomes-1-retry",
+        "dev-outcomes-1-review"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 15,
+          "total": 16,
+          "rate": 0.9375
+        },
+        "answerable_single_accuracy": {
+          "correct": 31,
+          "total": 32,
+          "rate": 0.96875
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 1
+        }
+      },
+      "fixed_by_counted_id_edit": [],
+      "misses": {
+        "alternate/dev-issues-1-rate-1": "wrong_result"
+      }
+    }
+  },
+  "vanilla-42": {
+    "both_with_definitions": [
+      "dev-issues-0-rate",
+      "dev-issues-0-retry",
+      "dev-issues-0-review",
+      "dev-issues-1-rate",
+      "dev-issues-1-retry",
+      "dev-issues-1-review",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "gained": [],
+    "lost": [],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-rate",
+        "dev-issues-0-retry",
+        "dev-issues-0-review",
+        "dev-issues-1-cost",
+        "dev-issues-1-rate",
+        "dev-issues-1-retry",
+        "dev-issues-1-review",
+        "dev-outcomes-0-rate",
+        "dev-outcomes-0-retry",
+        "dev-outcomes-0-review",
+        "dev-outcomes-1-cost",
+        "dev-outcomes-1-rate",
+        "dev-outcomes-1-retry",
+        "dev-outcomes-1-review"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 14,
+          "total": 16,
+          "rate": 0.875
+        },
+        "answerable_single_accuracy": {
+          "correct": 30,
+          "total": 32,
+          "rate": 0.9375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 2
+        }
+      },
+      "fixed_by_counted_id_edit": [],
+      "misses": {
+        "alternate/dev-outcomes-0-cost-0": "wrong_result",
+        "alternate/dev-issues-0-cost-0": "wrong_result"
+      }
+    }
+  },
+  "paired-42": {
+    "both_with_definitions": [
+      "dev-issues-0-cost",
+      "dev-issues-0-rate",
+      "dev-issues-0-retry",
+      "dev-issues-0-review",
+      "dev-issues-1-cost",
+      "dev-issues-1-rate",
+      "dev-issues-1-retry",
+      "dev-issues-1-review",
+      "dev-outcomes-0-cost",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-cost",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "gained": [
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "lost": [],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-cost",
+        "dev-issues-0-rate",
+        "dev-issues-0-retry",
+        "dev-issues-0-review",
+        "dev-issues-1-cost",
+        "dev-issues-1-rate",
+        "dev-issues-1-retry",
+        "dev-issues-1-review",
+        "dev-outcomes-0-cost",
+        "dev-outcomes-0-rate",
+        "dev-outcomes-0-retry",
+        "dev-outcomes-0-review",
+        "dev-outcomes-1-cost",
+        "dev-outcomes-1-rate",
+        "dev-outcomes-1-retry",
+        "dev-outcomes-1-review"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "answerable_single_accuracy": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {}
+      },
+      "fixed_by_counted_id_edit": [],
+      "misses": {}
+    }
+  },
+  "vanilla-43": {
+    "both_with_definitions": [
+      "dev-issues-0-rate",
+      "dev-issues-0-retry",
+      "dev-issues-0-review",
+      "dev-issues-1-rate",
+      "dev-issues-1-retry",
+      "dev-issues-1-review",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "gained": [],
+    "lost": [],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-rate",
+        "dev-issues-0-retry",
+        "dev-issues-0-review",
+        "dev-issues-1-rate",
+        "dev-issues-1-retry",
+        "dev-issues-1-review",
+        "dev-outcomes-0-rate",
+        "dev-outcomes-0-retry",
+        "dev-outcomes-0-review",
+        "dev-outcomes-1-rate",
+        "dev-outcomes-1-retry",
+        "dev-outcomes-1-review"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 12,
+          "total": 16,
+          "rate": 0.75
+        },
+        "answerable_single_accuracy": {
+          "correct": 28,
+          "total": 32,
+          "rate": 0.875
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 4
+        }
+      },
+      "fixed_by_counted_id_edit": [],
+      "misses": {
+        "alternate/dev-outcomes-0-cost-0": "wrong_result",
+        "alternate/dev-issues-1-cost-0": "wrong_result",
+        "alternate/dev-issues-0-cost-0": "wrong_result",
+        "alternate/dev-outcomes-1-cost-0": "wrong_result"
+      }
+    }
+  },
+  "paired-43": {
+    "both_with_definitions": [
+      "dev-issues-0-rate",
+      "dev-issues-0-retry",
+      "dev-issues-0-review",
+      "dev-issues-1-rate",
+      "dev-issues-1-retry",
+      "dev-issues-1-review",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-1-retry"
+    ],
+    "gained": [
+      "dev-outcomes-0-retry",
+      "dev-outcomes-1-retry"
+    ],
+    "lost": [],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-rate",
+        "dev-issues-0-retry",
+        "dev-issues-0-review",
+        "dev-issues-1-cost",
+        "dev-issues-1-rate",
+        "dev-issues-1-retry",
+        "dev-issues-1-review",
+        "dev-outcomes-0-retry",
+        "dev-outcomes-0-review",
+        "dev-outcomes-1-cost",
+        "dev-outcomes-1-retry"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 11,
+          "total": 16,
+          "rate": 0.6875
+        },
+        "answerable_single_accuracy": {
+          "correct": 26,
+          "total": 32,
+          "rate": 0.8125
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 29,
+          "total": 32,
+          "rate": 0.90625
+        },
+        "valid_sql_per_attempt": {
+          "correct": 29,
+          "total": 32,
+          "rate": 0.90625
+        },
+        "failures": {
+          "invalid_sql": 3,
+          "wrong_result": 3
+        }
+      },
+      "fixed_by_counted_id_edit": [],
+      "misses": {
+        "alternate/dev-outcomes-1-rate-0": "invalid_sql",
+        "alternate/dev-outcomes-1-review-1": "invalid_sql",
+        "alternate/dev-outcomes-0-rate-0": "wrong_result",
+        "alternate/dev-outcomes-0-cost-0": "wrong_result",
+        "alternate/dev-issues-0-cost-0": "wrong_result",
+        "alternate/dev-outcomes-1-rate-1": "invalid_sql"
+      }
+    }
+  },
+  "old-vanilla-41": {
+    "both_with_definitions": [
+      "dev-issues-0-cost",
+      "dev-issues-0-rate",
+      "dev-issues-0-retry",
+      "dev-issues-0-review",
+      "dev-issues-1-cost",
+      "dev-issues-1-rate",
+      "dev-issues-1-retry",
+      "dev-issues-1-review",
+      "dev-outcomes-0-cost",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-cost",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "gained": [
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-review"
+    ],
+    "lost": [],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-cost",
+        "dev-issues-0-rate",
+        "dev-issues-0-retry",
+        "dev-issues-0-review",
+        "dev-issues-1-cost",
+        "dev-issues-1-rate",
+        "dev-issues-1-retry",
+        "dev-issues-1-review",
+        "dev-outcomes-0-cost",
+        "dev-outcomes-0-rate",
+        "dev-outcomes-0-retry",
+        "dev-outcomes-0-review",
+        "dev-outcomes-1-cost",
+        "dev-outcomes-1-rate",
+        "dev-outcomes-1-retry",
+        "dev-outcomes-1-review"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "answerable_single_accuracy": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {}
+      },
+      "fixed_by_counted_id_edit": [],
+      "misses": {}
+    }
+  },
+  "old-paired-41": {
+    "both_with_definitions": [
+      "dev-issues-0-rate",
+      "dev-issues-0-retry",
+      "dev-issues-0-review",
+      "dev-issues-1-rate",
+      "dev-issues-1-retry",
+      "dev-issues-1-review",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "gained": [],
+    "lost": [],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-rate",
+        "dev-issues-0-retry",
+        "dev-issues-0-review",
+        "dev-issues-1-rate",
+        "dev-issues-1-retry",
+        "dev-issues-1-review",
+        "dev-outcomes-0-rate",
+        "dev-outcomes-0-retry",
+        "dev-outcomes-0-review",
+        "dev-outcomes-1-cost",
+        "dev-outcomes-1-rate",
+        "dev-outcomes-1-retry",
+        "dev-outcomes-1-review"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 13,
+          "total": 16,
+          "rate": 0.8125
+        },
+        "answerable_single_accuracy": {
+          "correct": 29,
+          "total": 32,
+          "rate": 0.90625
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 3
+        }
+      },
+      "fixed_by_counted_id_edit": [],
+      "misses": {
+        "alternate/dev-outcomes-0-cost-0": "wrong_result",
+        "alternate/dev-issues-1-cost-0": "wrong_result",
+        "alternate/dev-issues-0-cost-0": "wrong_result"
+      }
+    }
+  },
+  "old-vanilla-42": {
+    "both_with_definitions": [
+      "dev-issues-0-cost",
+      "dev-issues-0-rate",
+      "dev-issues-0-retry",
+      "dev-issues-0-review",
+      "dev-issues-1-cost",
+      "dev-issues-1-rate",
+      "dev-issues-1-retry",
+      "dev-issues-1-review",
+      "dev-outcomes-0-cost",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-cost",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "gained": [
+      "dev-issues-0-cost",
+      "dev-issues-1-cost",
+      "dev-outcomes-0-cost",
+      "dev-outcomes-1-cost"
+    ],
+    "lost": [],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-cost",
+        "dev-issues-0-rate",
+        "dev-issues-0-retry",
+        "dev-issues-0-review",
+        "dev-issues-1-cost",
+        "dev-issues-1-rate",
+        "dev-issues-1-retry",
+        "dev-issues-1-review",
+        "dev-outcomes-0-cost",
+        "dev-outcomes-0-rate",
+        "dev-outcomes-0-retry",
+        "dev-outcomes-0-review",
+        "dev-outcomes-1-cost",
+        "dev-outcomes-1-rate",
+        "dev-outcomes-1-retry",
+        "dev-outcomes-1-review"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "answerable_single_accuracy": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {}
+      },
+      "fixed_by_counted_id_edit": [],
+      "misses": {}
+    }
+  },
+  "old-paired-42": {
+    "both_with_definitions": [
+      "dev-issues-0-cost",
+      "dev-issues-0-rate",
+      "dev-issues-0-retry",
+      "dev-issues-0-review",
+      "dev-issues-1-cost",
+      "dev-issues-1-rate",
+      "dev-issues-1-retry",
+      "dev-issues-1-review",
+      "dev-outcomes-0-cost",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-cost",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "gained": [],
+    "lost": [],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-cost",
+        "dev-issues-0-rate",
+        "dev-issues-0-retry",
+        "dev-issues-0-review",
+        "dev-issues-1-cost",
+        "dev-issues-1-rate",
+        "dev-issues-1-retry",
+        "dev-issues-1-review",
+        "dev-outcomes-0-cost",
+        "dev-outcomes-0-rate",
+        "dev-outcomes-0-retry",
+        "dev-outcomes-0-review",
+        "dev-outcomes-1-cost",
+        "dev-outcomes-1-rate",
+        "dev-outcomes-1-retry",
+        "dev-outcomes-1-review"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "answerable_single_accuracy": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {}
+      },
+      "fixed_by_counted_id_edit": [],
+      "misses": {}
+    }
+  },
+  "old-vanilla-43": {
+    "both_with_definitions": [
+      "dev-issues-0-rate",
+      "dev-issues-0-retry",
+      "dev-issues-0-review",
+      "dev-issues-1-rate",
+      "dev-issues-1-retry",
+      "dev-issues-1-review",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "gained": [
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-review"
+    ],
+    "lost": [],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-rate",
+        "dev-issues-0-retry",
+        "dev-issues-0-review",
+        "dev-issues-1-rate",
+        "dev-issues-1-retry",
+        "dev-issues-1-review",
+        "dev-outcomes-0-rate",
+        "dev-outcomes-0-retry",
+        "dev-outcomes-0-review",
+        "dev-outcomes-1-rate",
+        "dev-outcomes-1-retry",
+        "dev-outcomes-1-review"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 12,
+          "total": 16,
+          "rate": 0.75
+        },
+        "answerable_single_accuracy": {
+          "correct": 27,
+          "total": 32,
+          "rate": 0.84375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 5
+        }
+      },
+      "fixed_by_counted_id_edit": [],
+      "misses": {
+        "alternate/dev-issues-1-cost-1": "wrong_result",
+        "alternate/dev-outcomes-0-cost-0": "wrong_result",
+        "alternate/dev-issues-1-cost-0": "wrong_result",
+        "alternate/dev-outcomes-1-cost-1": "wrong_result",
+        "alternate/dev-issues-0-cost-0": "wrong_result"
+      }
+    }
+  },
+  "old-paired-43": {
+    "both_with_definitions": [
+      "dev-issues-0-rate",
+      "dev-issues-0-retry",
+      "dev-issues-0-review",
+      "dev-issues-1-rate",
+      "dev-issues-1-retry",
+      "dev-issues-1-review",
+      "dev-outcomes-0-cost",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-cost",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "gained": [
+      "dev-outcomes-0-cost",
+      "dev-outcomes-0-rate",
+      "dev-outcomes-0-retry",
+      "dev-outcomes-0-review",
+      "dev-outcomes-1-cost",
+      "dev-outcomes-1-rate",
+      "dev-outcomes-1-retry",
+      "dev-outcomes-1-review"
+    ],
+    "lost": [],
+    "alternate_with_definitions": {
+      "pairs": [
+        "dev-issues-0-rate",
+        "dev-issues-0-retry",
+        "dev-issues-0-review",
+        "dev-issues-1-cost",
+        "dev-issues-1-rate",
+        "dev-issues-1-retry",
+        "dev-issues-1-review",
+        "dev-outcomes-0-cost",
+        "dev-outcomes-0-rate",
+        "dev-outcomes-0-retry",
+        "dev-outcomes-0-review",
+        "dev-outcomes-1-cost",
+        "dev-outcomes-1-rate",
+        "dev-outcomes-1-retry",
+        "dev-outcomes-1-review"
+      ],
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 15,
+          "total": 16,
+          "rate": 0.9375
+        },
+        "answerable_single_accuracy": {
+          "correct": 31,
+          "total": 32,
+          "rate": 0.96875
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 1
+        }
+      },
+      "fixed_by_counted_id_edit": [],
+      "misses": {
+        "alternate/dev-issues-0-cost-0": "wrong_result"
+      }
+    }
+  }
+}

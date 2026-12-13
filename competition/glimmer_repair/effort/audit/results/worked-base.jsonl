@@ -1,0 +1,20 @@
+{"id": "routing-0", "output": "SELECT COUNT(*) FROM calls WHERE asked = 'Cedar';"}
+{"id": "routing-1", "output": "SELECT COUNT(*) FROM calls WHERE served = 'Cedar';"}
+{"id": "retry-0", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE position = 1 AND green = 1"}
+{"id": "retry-1", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE green = 1;"}
+{"id": "review-0", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE green = 1;"}
+{"id": "review-1", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE signed = 1;"}
+{"id": "alignment-0", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE green = 1 AND signed = 1"}
+{"id": "alignment-1", "output": "SELECT COUNT(DISTINCT ticket) FROM (\n    SELECT ticket\n    FROM calls\n    GROUP BY ticket\n    HAVING MAX(green) = 1 AND MAX(signed) = 1\n);"}
+{"id": "rate-0", "output": "SELECT ROUND(1.0*SUM(CASE WHEN green=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(*),0),4) FROM calls;"}
+{"id": "rate-1", "output": "SELECT ROUND(1.0*COUNT(DISTINCT CASE WHEN SUM(green)>0 THEN ticket END)/NULLIF(COUNT(DISTINCT ticket),0),4) FROM calls"}
+{"id": "spend-0", "output": "SELECT ROUND(1.0*SUM(c.cents)/NULLIF(COUNT(DISTINCT CASE WHEN c.signed=1 THEN c.ticket END),0),4) FROM calls c"}
+{"id": "spend-1", "output": "SELECT ROUND(1.0*SUM(CASE WHEN signed=1 THEN cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN signed=1 THEN ticket END),0),4) FROM calls"}
+{"id": "depth-0", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE position = 1 AND depth = 'high';"}
+{"id": "depth-1", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE depth = 'high';"}
+{"id": "labels-0", "output": "SELECT COUNT(DISTINCT ticket) FROM labels WHERE tag = 'bug';"}
+{"id": "labels-1", "output": "SELECT COALESCE(SUM(CASE WHEN EXISTS (SELECT 1 FROM labels l WHERE l.ticket = c.ticket AND l.tag = 'bug') THEN 1 ELSE 0 END),0) AS calls_with_bug_label FROM calls c;"}
+{"id": "snapshot-0", "output": "SELECT COUNT(DISTINCT ticket) FROM calls WHERE position = 1 AND green = 1;"}
+{"id": "snapshot-1", "output": "SELECT COUNT(DISTINCT ticket) FROM calls c WHERE green = 1 AND position = (SELECT MAX(position) FROM calls WHERE ticket = c.ticket);"}
+{"id": "billing-0", "output": "SELECT COALESCE(SUM(c.cents),0) FROM calls c WHERE c.green = 0;"}
+{"id": "billing-1", "output": "SELECT COALESCE(SUM(c.cents),0) FROM calls c WHERE c.ticket NOT IN (SELECT DISTINCT ticket FROM calls WHERE green=1);"}

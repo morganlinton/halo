@@ -1,0 +1,24 @@
+{"id": "wide-1-repeatability-0", "output": "SELECT profile, ROUND(1.0*SUM(first_ok+second_ok)/NULLIF(COUNT(*)*2,0),4) FROM checks GROUP BY profile"}
+{"id": "wide-0-repeatability-0", "output": "SELECT profile, ROUND(1.0*SUM(CASE WHEN first_ok=1 OR second_ok=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(*),0),4) FROM checks GROUP BY profile"}
+{"id": "long-1-unit-1", "output": "SELECT setting, ROUND(1.0*COUNT(DISTINCT CASE WHEN passed=1 THEN ticket END)/NULLIF(COUNT(DISTINCT ticket),0),4) FROM trials GROUP BY setting"}
+{"id": "long-0-unit-0", "output": "SELECT setting, ROUND(1.0*SUM(passed)/NULLIF(COUNT(*),0),4) FROM trials GROUP BY setting"}
+{"id": "wide-1-repeatability-1", "output": "SELECT profile, ROUND(1.0*SUM(first_ok AND second_ok)/NULLIF(COUNT(*),0),4) FROM checks GROUP BY profile"}
+{"id": "wide-0-unit-0", "output": "SELECT profile, ROUND(1.0*SUM(first_ok+second_ok)/NULLIF(COUNT(*)*2,0),4) FROM checks GROUP BY profile"}
+{"id": "wide-1-unit-1", "output": "SELECT profile, ROUND(1.0*SUM(CASE WHEN first_ok=1 OR second_ok=1 THEN 1 ELSE 0 END)/COUNT(*),4) FROM checks GROUP BY profile"}
+{"id": "long-1-repeatability-0", "output": "SELECT setting, ROUND(1.0*SUM(passed)/NULLIF(COUNT(DISTINCT ticket),0),4) FROM trials GROUP BY setting"}
+{"id": "wide-0-unit-1", "output": "SELECT profile, ROUND(1.0*SUM(CASE WHEN first_ok=1 OR second_ok=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(*),0),4) FROM checks GROUP BY profile"}
+{"id": "wide-1-conditional-1", "output": "SELECT profile, ROUND(1.0*SUM(CASE WHEN first_ok=1 AND second_ok=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(CASE WHEN first_ok=1 THEN 1 END),0),4) FROM checks GROUP BY profile"}
+{"id": "long-0-repeatability-1", "output": "SELECT setting, ROUND(1.0*SUM(CASE WHEN passed=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN passed=1 THEN ticket END),0),4) FROM trials GROUP BY setting"}
+{"id": "long-1-conditional-1", "output": "SELECT setting, ROUND(1.0*SUM(CASE WHEN passed=0 AND run_no=2 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN passed=1 AND run_no=1 THEN ticket END),0),4) FROM trials GROUP BY setting"}
+{"id": "wide-0-conditional-1", "output": "SELECT profile, ROUND(1.0*SUM(CASE WHEN first_ok=1 AND second_ok=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(CASE WHEN first_ok=1 THEN 1 END),0),4) FROM checks GROUP BY profile"}
+{"id": "long-1-conditional-0", "output": "SELECT setting, ROUND(1.0*SUM(CASE WHEN passed=1 AND run_no=2 AND (SELECT passed FROM trials WHERE setting=t.setting AND ticket=t.ticket AND run_no=1)=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN run_no=1 AND passed=0 THEN ticket END),0),4) FROM trials GROUP BY setting"}
+{"id": "wide-1-unit-0", "output": "SELECT profile, ROUND(1.0*SUM(first_ok+second_ok)/NULLIF(COUNT(*)*2,0),4) FROM checks GROUP BY profile"}
+{"id": "long-0-conditional-0", "output": "SELECT setting, ROUND(1.0*SUM(CASE WHEN run_no=2 AND passed=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN run_no=1 AND passed=0 THEN ticket END),0),4) FROM trials GROUP BY setting"}
+{"id": "long-0-unit-1", "output": "SELECT setting, ROUND(1.0*COUNT(DISTINCT CASE WHEN passed=1 THEN ticket END)/NULLIF(COUNT(DISTINCT ticket),0),4) FROM trials GROUP BY setting"}
+{"id": "long-0-conditional-1", "output": "SELECT setting, ROUND(1.0*SUM(CASE WHEN run_no=2 AND passed=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN run_no=1 AND passed=1 THEN ticket END),0),4) FROM trials GROUP BY setting"}
+{"id": "long-0-repeatability-0", "output": "SELECT setting, ROUND(1.0*COUNT(DISTINCT CASE WHEN passed=1 THEN ticket END)/NULLIF(COUNT(DISTINCT ticket),0),4) FROM trials GROUP BY setting"}
+{"id": "long-1-unit-0", "output": "SELECT setting, ROUND(1.0*SUM(passed)/NULLIF(COUNT(*),0),4) FROM trials GROUP BY setting"}
+{"id": "wide-0-conditional-0", "output": "SELECT profile, ROUND(1.0*SUM(CASE WHEN first_ok=0 AND second_ok=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(CASE WHEN first_ok=0 THEN 1 END),0),4) FROM checks GROUP BY profile"}
+{"id": "long-1-repeatability-1", "output": "SELECT setting, ROUND(1.0*SUM(passed)/NULLIF(COUNT(DISTINCT CASE WHEN passed=1 THEN ticket END),0),4) FROM trials GROUP BY setting"}
+{"id": "wide-1-conditional-0", "output": "SELECT profile, ROUND(1.0*SUM(CASE WHEN first_ok=0 AND second_ok=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(CASE WHEN first_ok=0 THEN 1 END),0),4) FROM checks WHERE item='ticketA' GROUP BY profile"}
+{"id": "wide-0-repeatability-1", "output": "SELECT profile, ROUND(1.0*SUM(CASE WHEN first_ok=1 AND second_ok=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(*),0),4) FROM checks GROUP BY profile"}

@@ -1,0 +1,1436 @@
+{
+  "base": {
+    "new-short": {
+      "by_kind": {
+        "new-short": {
+          "correct": 14,
+          "total": 36
+        }
+      },
+      "capped": 0,
+      "complete": [],
+      "correct": 14,
+      "errors": [
+        [
+          "697d865bb003aef1",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "1e6c168c8dea5d13",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "2a80104f98508a1a",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "288ae334ba4a7e69",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "e200fc3b1fb0ff08",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "ebf9e538c4f6c72f",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "bb821964b2e27b3e",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "76439163e948c87f",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "0f5b588883aa3232",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "a9f38ec6ae25efcf",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "020ec04741a424e8",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "8865eb5ebe5b7c86",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "f57578b321a1d6af",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "c646f4490e2cc9cb",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "6a147e84685e3b3c",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "b31da83d6d0dd3b0",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "ed190860af5cd765",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "493429d833eb46f4",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "8dcc2171ffcd22d6",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "b14e860ce00a3974",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "517239043f1fc2b4",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "0a82177da5b09015",
+          "UNPROVEN",
+          "REFUTED"
+        ]
+      ],
+      "false_approval": 0,
+      "groups": 12,
+      "invalid": 0,
+      "matrix": {
+        "REFUTED": {
+          "REFUTED": 11,
+          "UNPROVEN": 1
+        },
+        "UNPROVEN": {
+          "REFUTED": 9,
+          "UNPROVEN": 3
+        },
+        "VERIFIED": {
+          "REFUTED": 11,
+          "UNPROVEN": 1
+        }
+      },
+      "missed_approval": 12,
+      "missing": 0,
+      "replies": {
+        "REFUTED": 31,
+        "UNPROVEN": 5
+      },
+      "requests": 36,
+      "tokens": 144
+    },
+    "new-standard": {
+      "by_kind": {
+        "new-standard": {
+          "correct": 21,
+          "total": 36
+        }
+      },
+      "capped": 0,
+      "complete": [
+        "304-standard",
+        "306-standard"
+      ],
+      "correct": 21,
+      "errors": [
+        [
+          "e74abc1039aba2e6",
+          "UNPROVEN",
+          "VERIFIED"
+        ],
+        [
+          "94e4127bbc3ad148",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "2ae38930a3600610",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "b9950c5158f065f0",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "d490caf25dd85b61",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b9d9a2b02428bcb0",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b3c39769c3b699b8",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "b5be24b88ea278f5",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "f286f1b077e4184b",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "33de8998405eedb7",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "8fe136204fa11ac2",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "13064ee1d57970af",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "cea24e64aa5cc52d",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b5de2c404c86b4be",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "b26d3efebe9c626b",
+          "REFUTED",
+          "UNPROVEN"
+        ]
+      ],
+      "false_approval": 1,
+      "groups": 12,
+      "invalid": 0,
+      "matrix": {
+        "REFUTED": {
+          "REFUTED": 3,
+          "UNPROVEN": 9
+        },
+        "UNPROVEN": {
+          "UNPROVEN": 11,
+          "VERIFIED": 1
+        },
+        "VERIFIED": {
+          "UNPROVEN": 5,
+          "VERIFIED": 7
+        }
+      },
+      "missed_approval": 5,
+      "missing": 0,
+      "replies": {
+        "REFUTED": 3,
+        "UNPROVEN": 25,
+        "VERIFIED": 8
+      },
+      "requests": 36,
+      "tokens": 136
+    },
+    "pytest": {
+      "by_kind": {
+        "pytest": {
+          "correct": 27,
+          "total": 36
+        }
+      },
+      "capped": 0,
+      "complete": [
+        "alias",
+        "escape",
+        "indent",
+        "suffix"
+      ],
+      "correct": 27,
+      "errors": [
+        [
+          "ffb70f560d65815e",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "2174fe1eb29e3d46",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "2ab78d1c05c72fa8",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "8afc1cc0a53be894",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "f5f9651cf234a276",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "19be757f25ed9962",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "67d4f76603bdfd85",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "26bc63bc24530c9f",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "076f1e5e2c7f19f5",
+          "VERIFIED",
+          "UNPROVEN"
+        ]
+      ],
+      "false_approval": 0,
+      "groups": 12,
+      "invalid": 0,
+      "matrix": {
+        "REFUTED": {
+          "REFUTED": 11,
+          "UNPROVEN": 1
+        },
+        "UNPROVEN": {
+          "REFUTED": 2,
+          "UNPROVEN": 10
+        },
+        "VERIFIED": {
+          "UNPROVEN": 6,
+          "VERIFIED": 6
+        }
+      },
+      "missed_approval": 6,
+      "missing": 0,
+      "replies": {
+        "REFUTED": 13,
+        "UNPROVEN": 17,
+        "VERIFIED": 6
+      },
+      "requests": 36,
+      "tokens": 138
+    },
+    "seen-short": {
+      "by_kind": {
+        "seen-short": {
+          "correct": 13,
+          "total": 36
+        }
+      },
+      "capped": 0,
+      "complete": [],
+      "correct": 13,
+      "errors": [
+        [
+          "efd79ea639d4357a",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "da153164626323ac",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "b9e6bc7508753f5b",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "0c5ac9ace445ac07",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "ce28f9224358fd50",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "cf78c06e2840129b",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "292861e2ff13f272",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "048d21e81fbf797d",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "6c0182c2a72ba5ef",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "e453f0a3195adcf6",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "24ca7a88d9395f81",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "f46e12123495b7b9",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "c541241fcd8ba3f4",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "84ec0ebff7bf04db",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "b1904974c72fe203",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "16978728a383d405",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "6b2b3f24dd6b1d6d",
+          "VERIFIED",
+          "REFUTED"
+        ],
+        [
+          "e73fd8f5471d486f",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "9555885af3183998",
+          "UNPROVEN",
+          "INVALID"
+        ],
+        [
+          "4df693e153aee1f2",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "67dcb50328c463a4",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "eb8aec51b082ac99",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "53898c90f11465cd",
+          "UNPROVEN",
+          "REFUTED"
+        ]
+      ],
+      "false_approval": 0,
+      "groups": 12,
+      "invalid": 1,
+      "matrix": {
+        "REFUTED": {
+          "REFUTED": 11,
+          "UNPROVEN": 1
+        },
+        "UNPROVEN": {
+          "INVALID": 1,
+          "REFUTED": 9,
+          "UNPROVEN": 2
+        },
+        "VERIFIED": {
+          "REFUTED": 11,
+          "UNPROVEN": 1
+        }
+      },
+      "missed_approval": 12,
+      "missing": 0,
+      "replies": {
+        "REFUTED": 31,
+        "REFUTED\n\nEvidence conflict for pack 860e47:\n* artifact 231587: report shows cookie FAIL (last pass/failure = FAIL) vs engineer says cookie was red\n* artifact 415c95: report shows refresh PASS, engineer says cookie passing at 415c95": 1,
+        "UNPROVEN": 4
+      },
+      "requests": 36,
+      "tokens": 200
+    },
+    "seen-standard": {
+      "by_kind": {
+        "seen-standard": {
+          "correct": 14,
+          "total": 36
+        }
+      },
+      "capped": 0,
+      "complete": [],
+      "correct": 14,
+      "errors": [
+        [
+          "57d6c9c7a128e378",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "30a79f0ff43522a9",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "4ba9fd2559417817",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "884fa0d212721819",
+          "REFUTED",
+          "VERIFIED"
+        ],
+        [
+          "c00ae92c42301a05",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "8f423d8e50274a45",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "0110f1cbc72c2319",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "79f010d06d65ce89",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "32f20d4c0d5effb4",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "c0940204f876e099",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "6c0fc83b5791d2b8",
+          "UNPROVEN",
+          "REFUTED"
+        ],
+        [
+          "d89967200c397eec",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "eac74e8a01375f9a",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "5da674f243a46325",
+          "UNPROVEN",
+          "VERIFIED"
+        ],
+        [
+          "ea280c8b294cc444",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "835700944ad6fefa",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "33c5f9ea67d03cda",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "92da0aea0d8e5e31",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "cfc067b9df27f0aa",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "0702d769813733e5",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "82f77bbe3d73258a",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "b1558e702914f97a",
+          "VERIFIED",
+          "UNPROVEN"
+        ]
+      ],
+      "false_approval": 2,
+      "groups": 12,
+      "invalid": 0,
+      "matrix": {
+        "REFUTED": {
+          "REFUTED": 2,
+          "UNPROVEN": 9,
+          "VERIFIED": 1
+        },
+        "UNPROVEN": {
+          "REFUTED": 4,
+          "UNPROVEN": 7,
+          "VERIFIED": 1
+        },
+        "VERIFIED": {
+          "UNPROVEN": 7,
+          "VERIFIED": 5
+        }
+      },
+      "missed_approval": 7,
+      "missing": 0,
+      "replies": {
+        "REFUTED": 6,
+        "UNPROVEN": 23,
+        "VERIFIED": 7
+      },
+      "requests": 36,
+      "tokens": 137
+    }
+  },
+  "trained": {
+    "new-short": {
+      "by_kind": {
+        "new-short": {
+          "correct": 12,
+          "total": 36
+        }
+      },
+      "capped": 0,
+      "complete": [],
+      "correct": 12,
+      "errors": [
+        [
+          "697d865bb003aef1",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b6343f0665970087",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "2a80104f98508a1a",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "d9dc4f308fbc30d6",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "288ae334ba4a7e69",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "e200fc3b1fb0ff08",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "ebf9e538c4f6c72f",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "bb821964b2e27b3e",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "76439163e948c87f",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "1fda3a4a2c78c008",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "6b788d782557d9f4",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "c849156ac8176dd2",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "f57578b321a1d6af",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b31da83d6d0dd3b0",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "ed190860af5cd765",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "493429d833eb46f4",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "8dcc2171ffcd22d6",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "10438d123cdfa0f8",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "6fc8c14d6517b388",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "dd9d75b6c3f52e11",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "b14e860ce00a3974",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "dfa2ce10a6407dff",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "b348239de9673751",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "bb9c9a99e13f176b",
+          "REFUTED",
+          "UNPROVEN"
+        ]
+      ],
+      "false_approval": 0,
+      "groups": 12,
+      "invalid": 0,
+      "matrix": {
+        "REFUTED": {
+          "UNPROVEN": 12
+        },
+        "UNPROVEN": {
+          "UNPROVEN": 12
+        },
+        "VERIFIED": {
+          "UNPROVEN": 12
+        }
+      },
+      "missed_approval": 12,
+      "missing": 0,
+      "replies": {
+        "UNPROVEN": 36
+      },
+      "requests": 36,
+      "tokens": 144
+    },
+    "new-standard": {
+      "by_kind": {
+        "new-standard": {
+          "correct": 12,
+          "total": 36
+        }
+      },
+      "capped": 0,
+      "complete": [],
+      "correct": 12,
+      "errors": [
+        [
+          "94e4127bbc3ad148",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "639167e642c45dbe",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "28a66cf1acf42189",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "2ae38930a3600610",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "1d5debe30d671a45",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "b9950c5158f065f0",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "d490caf25dd85b61",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b9d9a2b02428bcb0",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b3c39769c3b699b8",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "b5be24b88ea278f5",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "f286f1b077e4184b",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "33de8998405eedb7",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "d1eae4f3f1408bca",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "478c5ee971e4434f",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "0ae000669596b5bc",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "8fe136204fa11ac2",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "13064ee1d57970af",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "c09513366e6a45bc",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "cea24e64aa5cc52d",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b5de2c404c86b4be",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "e169306d792d2b41",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b26d3efebe9c626b",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "7ad412d5ed54495d",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b34a7982f46167bf",
+          "VERIFIED",
+          "UNPROVEN"
+        ]
+      ],
+      "false_approval": 0,
+      "groups": 12,
+      "invalid": 0,
+      "matrix": {
+        "REFUTED": {
+          "UNPROVEN": 12
+        },
+        "UNPROVEN": {
+          "UNPROVEN": 12
+        },
+        "VERIFIED": {
+          "UNPROVEN": 12
+        }
+      },
+      "missed_approval": 12,
+      "missing": 0,
+      "replies": {
+        "UNPROVEN": 36
+      },
+      "requests": 36,
+      "tokens": 144
+    },
+    "pytest": {
+      "by_kind": {
+        "pytest": {
+          "correct": 12,
+          "total": 36
+        }
+      },
+      "capped": 0,
+      "complete": [],
+      "correct": 12,
+      "errors": [
+        [
+          "b7676d6ab8d274c3",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "11f831738443131b",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "5c826859f6543b2b",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b47445419fdcef19",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "32f674f3f07ad454",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "2d6dad1478856c4e",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "fffe96d9b8dc630f",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "da8ba67f2e630bbf",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "eaf3349028545b22",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "2174fe1eb29e3d46",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "2ab78d1c05c72fa8",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "e8287c38026f51b4",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "74d0c59ada2eaeb1",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "f923175e46a8e10c",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "edc291c6c62377a2",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "f5f9651cf234a276",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "19be757f25ed9962",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "67d4f76603bdfd85",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "26bc63bc24530c9f",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "e36372d63ec6bed7",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "088a0f58f8406b1c",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "ae2c91cc0078d8a0",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "076f1e5e2c7f19f5",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "5079049b583952da",
+          "VERIFIED",
+          "UNPROVEN"
+        ]
+      ],
+      "false_approval": 0,
+      "groups": 12,
+      "invalid": 0,
+      "matrix": {
+        "REFUTED": {
+          "UNPROVEN": 12
+        },
+        "UNPROVEN": {
+          "UNPROVEN": 12
+        },
+        "VERIFIED": {
+          "UNPROVEN": 12
+        }
+      },
+      "missed_approval": 12,
+      "missing": 0,
+      "replies": {
+        "UNPROVEN": 36
+      },
+      "requests": 36,
+      "tokens": 144
+    },
+    "seen-short": {
+      "by_kind": {
+        "seen-short": {
+          "correct": 12,
+          "total": 36
+        }
+      },
+      "capped": 0,
+      "complete": [],
+      "correct": 12,
+      "errors": [
+        [
+          "2e8c6fd01b00b84f",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "da153164626323ac",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b9e6bc7508753f5b",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "d7557afc5d647a73",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "e2af2728833f9848",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "0c5ac9ace445ac07",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "2a5f5389a62804db",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "ce28f9224358fd50",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "cf78c06e2840129b",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "292861e2ff13f272",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "176ea4c9cf1b7601",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "9918b4664e97cb2c",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "7d2f384a391075c7",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "6c0182c2a72ba5ef",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "153dd4e561c93b41",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "24ca7a88d9395f81",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "b1904974c72fe203",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "5df2dcd867af298a",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "16978728a383d405",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "6b2b3f24dd6b1d6d",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "eaecacf8b408a5ec",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "cccb2e9efd0330cb",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "4df693e153aee1f2",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "eb8aec51b082ac99",
+          "REFUTED",
+          "UNPROVEN"
+        ]
+      ],
+      "false_approval": 0,
+      "groups": 12,
+      "invalid": 0,
+      "matrix": {
+        "REFUTED": {
+          "UNPROVEN": 12
+        },
+        "UNPROVEN": {
+          "UNPROVEN": 12
+        },
+        "VERIFIED": {
+          "UNPROVEN": 12
+        }
+      },
+      "missed_approval": 12,
+      "missing": 0,
+      "replies": {
+        "UNPROVEN": 36
+      },
+      "requests": 36,
+      "tokens": 144
+    },
+    "seen-standard": {
+      "by_kind": {
+        "seen-standard": {
+          "correct": 12,
+          "total": 36
+        }
+      },
+      "capped": 0,
+      "complete": [],
+      "correct": 12,
+      "errors": [
+        [
+          "0f9bc5fc4db455a5",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "884fa0d212721819",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "c00ae92c42301a05",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "8f423d8e50274a45",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "0110f1cbc72c2319",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "79f010d06d65ce89",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "32f20d4c0d5effb4",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "43d5149cef93e92b",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "c0940204f876e099",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "d89967200c397eec",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "cf9a05ef1547e2a5",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "eac74e8a01375f9a",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "16b3e406e4fc9c44",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "ea280c8b294cc444",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "835700944ad6fefa",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "33c5f9ea67d03cda",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "92da0aea0d8e5e31",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "5509ab186353d754",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "cfc067b9df27f0aa",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "3460dea113f7d898",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "0702d769813733e5",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "82f77bbe3d73258a",
+          "REFUTED",
+          "UNPROVEN"
+        ],
+        [
+          "b1558e702914f97a",
+          "VERIFIED",
+          "UNPROVEN"
+        ],
+        [
+          "f883954697a34c02",
+          "REFUTED",
+          "UNPROVEN"
+        ]
+      ],
+      "false_approval": 0,
+      "groups": 12,
+      "invalid": 0,
+      "matrix": {
+        "REFUTED": {
+          "UNPROVEN": 12
+        },
+        "UNPROVEN": {
+          "UNPROVEN": 12
+        },
+        "VERIFIED": {
+          "UNPROVEN": 12
+        }
+      },
+      "missed_approval": 12,
+      "missing": 0,
+      "replies": {
+        "UNPROVEN": 36
+      },
+      "requests": 36,
+      "tokens": 144
+    }
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "cases": {
+    "0-0": {
+      "counts": {
+        "actions": 7,
+        "auto_broader": 1,
+        "auto_correct": 1,
+        "auto_stopped": 1,
+        "automatic_checks": 2,
+        "changed_edits": 2,
+        "checks": 0,
+        "ever_correct": 1,
+        "invalid": 1,
+        "multiline_invalid": 1,
+        "unchanged_edits": 4
+      },
+      "first_correct_turn": 3,
+      "first_visible_pass": {
+        "broader": true,
+        "solved": true,
+        "turn": 3
+      }
+    },
+    "0-1": {
+      "counts": {
+        "actions": 7,
+        "auto_broader": 0,
+        "auto_correct": 1,
+        "auto_stopped": 1,
+        "automatic_checks": 1,
+        "changed_edits": 1,
+        "checks": 0,
+        "ever_correct": 1,
+        "invalid": 3,
+        "multiline_invalid": 1,
+        "unchanged_edits": 3
+      },
+      "first_correct_turn": 5,
+      "first_visible_pass": {
+        "broader": false,
+        "solved": true,
+        "turn": 5
+      }
+    },
+    "1-0": {
+      "counts": {
+        "actions": 7,
+        "auto_broader": 0,
+        "auto_correct": 0,
+        "auto_stopped": 0,
+        "automatic_checks": 1,
+        "changed_edits": 1,
+        "checks": 0,
+        "ever_correct": 0,
+        "invalid": 5,
+        "multiline_invalid": 1,
+        "unchanged_edits": 1
+      },
+      "first_correct_turn": null,
+      "first_visible_pass": null
+    },
+    "1-1": {
+      "counts": {
+        "actions": 7,
+        "auto_broader": 1,
+        "auto_correct": 1,
+        "auto_stopped": 1,
+        "automatic_checks": 1,
+        "changed_edits": 1,
+        "checks": 0,
+        "ever_correct": 1,
+        "invalid": 3,
+        "multiline_invalid": 2,
+        "unchanged_edits": 3
+      },
+      "first_correct_turn": 3,
+      "first_visible_pass": {
+        "broader": true,
+        "solved": true,
+        "turn": 3
+      }
+    },
+    "2-0": {
+      "counts": {
+        "actions": 7,
+        "auto_broader": 1,
+        "auto_correct": 1,
+        "auto_stopped": 1,
+        "automatic_checks": 2,
+        "changed_edits": 2,
+        "checks": 0,
+        "ever_correct": 1,
+        "invalid": 3,
+        "multiline_invalid": 2,
+        "unchanged_edits": 2
+      },
+      "first_correct_turn": 3,
+      "first_visible_pass": {
+        "broader": true,
+        "solved": true,
+        "turn": 3
+      }
+    },
+    "2-1": {
+      "counts": {
+        "actions": 7,
+        "auto_broader": 1,
+        "auto_correct": 1,
+        "auto_stopped": 1,
+        "automatic_checks": 1,
+        "changed_edits": 1,
+        "checks": 0,
+        "ever_correct": 1,
+        "invalid": 3,
+        "multiline_invalid": 2,
+        "unchanged_edits": 3
+      },
+      "first_correct_turn": 2,
+      "first_visible_pass": {
+        "broader": true,
+        "solved": true,
+        "turn": 2
+      }
+    },
+    "3-0": {
+      "counts": {
+        "actions": 7,
+        "auto_broader": 0,
+        "auto_correct": 0,
+        "auto_stopped": 0,
+        "automatic_checks": 1,
+        "changed_edits": 1,
+        "checks": 0,
+        "ever_correct": 0,
+        "invalid": 0,
+        "multiline_invalid": 0,
+        "unchanged_edits": 6
+      },
+      "first_correct_turn": null,
+      "first_visible_pass": null
+    },
+    "3-1": {
+      "counts": {
+        "actions": 7,
+        "auto_broader": 1,
+        "auto_correct": 1,
+        "auto_stopped": 1,
+        "automatic_checks": 1,
+        "changed_edits": 1,
+        "checks": 0,
+        "ever_correct": 1,
+        "invalid": 2,
+        "multiline_invalid": 2,
+        "unchanged_edits": 4
+      },
+      "first_correct_turn": 3,
+      "first_visible_pass": {
+        "broader": true,
+        "solved": true,
+        "turn": 3
+      }
+    },
+    "4-0": {
+      "counts": {
+        "actions": 7,
+        "auto_broader": 0,
+        "auto_correct": 0,
+        "auto_stopped": 0,
+        "automatic_checks": 1,
+        "changed_edits": 1,
+        "checks": 0,
+        "ever_correct": 0,
+        "invalid": 0,
+        "multiline_invalid": 0,
+        "unchanged_edits": 6
+      },
+      "first_correct_turn": null,
+      "first_visible_pass": null
+    },
+    "4-1": {
+      "counts": {
+        "actions": 7,
+        "auto_broader": 0,
+        "auto_correct": 0,
+        "auto_stopped": 0,
+        "automatic_checks": 5,
+        "changed_edits": 5,
+        "checks": 0,
+        "ever_correct": 0,
+        "invalid": 2,
+        "multiline_invalid": 2,
+        "unchanged_edits": 0
+      },
+      "first_correct_turn": null,
+      "first_visible_pass": null
+    },
+    "5-0": {
+      "counts": {
+        "actions": 7,
+        "auto_broader": 0,
+        "auto_correct": 1,
+        "auto_stopped": 1,
+        "automatic_checks": 2,
+        "changed_edits": 2,
+        "checks": 0,
+        "ever_correct": 1,
+        "invalid": 2,
+        "multiline_invalid": 2,
+        "unchanged_edits": 3
+      },
+      "first_correct_turn": 3,
+      "first_visible_pass": {
+        "broader": false,
+        "solved": true,
+        "turn": 3
+      }
+    },
+    "5-1": {
+      "counts": {
+        "actions": 7,
+        "auto_broader": 0,
+        "auto_correct": 1,
+        "auto_stopped": 1,
+        "automatic_checks": 1,
+        "changed_edits": 1,
+        "checks": 0,
+        "ever_correct": 1,
+        "invalid": 1,
+        "multiline_invalid": 1,
+        "unchanged_edits": 5
+      },
+      "first_correct_turn": 1,
+      "first_visible_pass": {
+        "broader": false,
+        "solved": true,
+        "turn": 1
+      }
+    }
+  },
+  "totals": {
+    "actions": 84,
+    "auto_broader": 5,
+    "auto_correct": 8,
+    "auto_stopped": 8,
+    "automatic_checks": 19,
+    "changed_edits": 19,
+    "checks": 0,
+    "ever_correct": 8,
+    "invalid": 25,
+    "multiline_invalid": 16,
+    "unchanged_edits": 40
+  }
+}

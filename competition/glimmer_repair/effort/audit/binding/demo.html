@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The stale column test</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ea;color:#153b34;font:17px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1060px;margin:auto;padding:30px clamp(16px,5vw,56px)}header{border-bottom:1px solid;padding-bottom:14px}header,small{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em}h1,h2{font:normal clamp(40px,7vw,74px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:34px 0 12px}h2{font-size:32px}p{max-width:74ch}select,button{font:inherit;padding:10px;border-radius:7px;max-width:100%}select{width:100%;background:white;color:inherit;border:1px solid #72877e}button{background:#183d35;border:0;color:white;cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid #2c77cd;outline-offset:3px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;background:white}td,th{border-bottom:1px solid #c4cdc7;text-align:right;white-space:nowrap;padding:9px 13px}td:first-child,th:first-child{text-align:left}.stale{background:#fff0c5}.changed{background:#ffd484;font-weight:bold}#verdict{font-size:21px;font-weight:650}.wrong{color:#9c3915}summary{cursor:pointer;font-weight:600}details{margin:18px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;padding:14px;font:14px/1.6 ui-monospace,monospace}#question{font:normal 26px/1.35 Georgia,serif}#state{margin-left:10px}footer{margin-top:36px;font-size:14px}
+</style>
+<main><header>Morgan Linton / Halo competition</header>
+<h1>Yesterday’s numbers changed.<br>Should today’s answer?</h1>
+<p>Imagine a team refreshing an old snapshot in its dashboard. Nothing about the current runs changes. If an AI analyst uses the wrong columns, its answer can move anyway. The query can run on both snapshots without a database error.</p>
+<section id="examples">
+<label for="pick"><strong>Inspect a recorded mistake</strong></label><select id="pick"></select>
+<p id="question"></p><p id="meaning"></p>
+<button id="flip" aria-pressed="false">Change yesterday’s data</button><span id="state" aria-live="polite"></span>
+<p>Only the shaded columns belong to the old snapshot. All rows below are synthetic.</p>
+<div class="scroll"><table id="rows"></table></div>
+<p id="verdict" aria-live="polite"></p>
+<div class="scroll"><table id="answers"></table></div>
+<details><summary>Read the exact question and both queries</summary><strong>Prompt</strong><pre id="prompt"></pre><strong>Glimmer’s saved answer</strong><pre id="sql"></pre><strong>Reference query</strong><pre id="reference"></pre></details>
+<p>Each option shows the first failing snapshot pair for one affected model and question. The same saved query runs on both snapshots. Numbers here use up to eight significant digits.</p></section>
+<h2>How often did this happen?</h2>
+<p>Each analyst answered 128 questions. Sixty-four used a table with stale columns. Each of those queries ran on 20 pairs of snapshots. A switch means the query was correct before the update and returned a usable wrong number after it. Read switches alongside initial successes and unusable outputs.</p>
+<div class="scroll"><table id="scores"></table></div>
+<p>Robust counts pairs solved under all four layouts. Each layout column counts pairs solved there out of 16. Clear uses descriptive names. Coded uses opaque names. Stale adds two obsolete fields. Swapped exchanges the roles of current and old columns. Affected counts questions with at least one switch. Initial counts correct answers on the agreeing snapshots out of 1,280. Unusable covers all 3,840 executions per analyst.</p>
+<p>Direct learned a fixed shorthand in SQL. Varied learned changing temporary names. Bound learned to map source columns explicitly before calculating a result. The suffix identifies the training seed. Selected is the earlier contest adapter. None saw these prompts in training. The underlying arithmetic often overlaps practice.</p>
+<footer>Recorded predictions · Synthetic histories · No live model calls</footer></main>
+<script>
+const data=/*DATA*/null,el=id=>document.getElementById(id);
+let changed=false;
+function grid(id,rows,stale=[]){
+ const t=el(id);t.replaceChildren();
+ rows.forEach((row,i)=>{const tr=document.createElement('tr');row.forEach((v,j)=>{const c=document.createElement(i?'td':'th');c.textContent=v;if(stale.includes(rows[0][j]))c.className=changed?'changed':'stale';tr.append(c)});t.append(tr)})
+}
+function draw(){
+ const c=data.cases[Number(el('pick').value)],s=c.states[Number(changed)],q=c.prompt.split('\n');
+ el('question').textContent=q.at(-1);el('meaning').textContent=q.at(-2);
+ for(const k of ['prompt','sql','reference'])el(k).textContent=c[k];
+ el('flip').setAttribute('aria-pressed',String(changed));el('flip').textContent=changed?'Restore yesterday’s data':'Change yesterday’s data';
+ el('state').textContent=changed?'Old snapshot differs':'Both snapshots agree';
+ grid('rows',s.table,c.stale);
+ grid('answers',[['Agent','Analyst','Reference'],...['A','B'].map(a=>[a,+s.actual[a].toPrecision(8),+s.expected[a].toPrecision(8)])]);
+ el('verdict').textContent=changed?'The query still runs. Its answer is now wrong.':'Both answers match on this snapshot.';
+ el('verdict').className=changed?'wrong':'';
+}
+grid('scores',[['Analyst','Robust','Clear','Coded','Stale','Swapped','Affected','Switches','Initial','Unusable'],...data.scores]);
+data.cases.forEach((c,i)=>{const o=document.createElement('option');o.value=i;o.textContent=c.name+' · '+c.id+' · '+c.prompt.split('\n').at(-1);el('pick').append(o)});
+el('pick').onchange=()=>{changed=false;draw()};el('flip').onclick=()=>{changed=!changed;draw()};
+if(data.cases.length)draw();else el('examples').textContent='No silent switches were observed.';
+</script></html>

@@ -1,0 +1,28 @@
+{
+  "pairs": [
+    {
+      "item_only": "How much did {item} bring in during {month}?",
+      "whole_purchase": "How much did the full sales that included {item} bring in during {month}?"
+    },
+    {
+      "item_only": "What was spent on {item} alone in {month}?",
+      "whole_purchase": "What was spent on whole purchases that included {item} in {month}?"
+    },
+    {
+      "item_only": "In {month}, what did {item} add up to?",
+      "whole_purchase": "In {month}, what did entire receipts containing {item} add up to?"
+    },
+    {
+      "item_only": "What did customers pay for {item} over the course of {month}?",
+      "whole_purchase": "What did customers pay in total for sales that included {item} over the course of {month}?"
+    },
+    {
+      "item_only": "What is the total for {item} sold in {month}?",
+      "whole_purchase": "What is the total for complete purchases that featured {item} in {month}?"
+    },
+    {
+      "item_only": "Adding up just the {item}, what did they sell for in {month}?",
+      "whole_purchase": "Adding up the whole bills that listed {item}, what did those sales come to in {month}?"
+    }
+  ]
+}

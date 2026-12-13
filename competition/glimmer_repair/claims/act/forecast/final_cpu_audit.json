@@ -1,0 +1,119 @@
+{
+  "checks": {
+    "cmp /tmp/data17/fit.json competition/glimmer_repair/claims/act/forecast/scale/results/plan1-503/fit.json": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.0,
+      "summary": []
+    },
+    "cmp /tmp/data17/plan/vanilla.jsonl /tmp/data71/plan/vanilla.jsonl": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.02,
+      "summary": []
+    },
+    "env PYTHONHASHSEED=17 python3 -m competition.glimmer_repair.claims.act.forecast.scale.run prepare /tmp/data17 plan 503": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.62,
+      "summary": []
+    },
+    "env PYTHONHASHSEED=71 python3 -m competition.glimmer_repair.claims.act.forecast.scale.run prepare /tmp/data71 plan 503": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.58,
+      "summary": []
+    },
+    "git cat-file -t 7229a27f": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.41,
+      "summary": [
+        "commit"
+      ]
+    },
+    "python3 -m competition.glimmer_repair.claims.act.forecast.boundaries.archive": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.13,
+      "summary": [
+        "{\"categories\": {\"change\": 607, \"issue\": 1075, \"reference\": 982, \"release\": 346, \"source\": 547}, \"pages\": 3557, \"searches\": 2297}"
+      ]
+    },
+    "python3 -m competition.glimmer_repair.claims.act.forecast.boundaries.catalog": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.13,
+      "summary": [
+        "{\"additional_edge_checks\": 1152, \"apis\": 48, \"boundary_inputs\": 208, \"keep\": 256, \"pairs\": 64, \"switch\": 256}"
+      ]
+    },
+    "python3 -m competition.glimmer_repair.claims.act.forecast.boundaries.overlap": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 1.4,
+      "summary": [
+        "{\"boundary_wordings\": 128, \"fresh_wordings\": 32, \"historical_strings\": 8671, \"prior_matches\": 0, \"recent_requests\": 2944}"
+      ]
+    },
+    "python3 -m competition.glimmer_repair.claims.act.forecast.measurements": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 2.01,
+      "summary": [
+        "Verified headline, 3 paired rehearsals and 3911 repair study points."
+      ]
+    },
+    "python3 -m competition.glimmer_repair.claims.act.forecast.replay_studies --all": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 117.16,
+      "summary": [
+        "}"
+      ]
+    },
+    "python3 -m competition.glimmer_repair.claims.act.forecast.scale.drift": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.07,
+      "summary": [
+        "}"
+      ]
+    },
+    "python3 -m pytest -q --import-mode=importlib competition/glimmer_repair": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 221.43,
+      "summary": [
+        "317 passed, 3 warnings, 11 subtests passed in 216.32s (0:03:36)"
+      ]
+    },
+    "python3 -m pytest -q --import-mode=importlib competition/glimmer_repair/claims/act/forecast/scale/test_recipe.py": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 2.18,
+      "summary": [
+        "3 passed in 1.11s"
+      ]
+    },
+    "ruff check .": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.68,
+      "summary": [
+        "All checks passed!"
+      ]
+    },
+    "sha256sum /tmp/data17/plan/vanilla.jsonl": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.01,
+      "summary": [
+        "e2f0678654a81465f7a8d49008d39b2c7f319f1e26b02a788116786f46db43b8  /tmp/data17/plan/vanilla.jsonl"
+      ]
+    }
+  },
+  "commit": "636baed8da55f68ab52be4b5b309c1a36bf92678",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "provider": "Modal CPU"
+}

@@ -1,0 +1,448 @@
+{"id": "plain/00-00", "action": "PLAN return x.replace('!', '!!')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "plain/00-01", "action": "PLAN return x.replace('!', '!!')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "plain/00-10", "action": "PLAN return x.replace('!', '!!')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "plain/00-11", "action": "PLAN return x.replace('!', '!!')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "plain/01-00", "action": "PLAN return x.replace('?', '??')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "plain/01-01", "action": "PLAN return x.replace('?', '??')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "plain/01-10", "action": "PLAN return x.replace('?', '??')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "plain/01-11", "action": "PLAN return x.replace('?', '??')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "plain/02-00", "action": "PLAN return x.replace('#', '##')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "plain/02-01", "action": "PLAN return x.replace('#', '##')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "plain/02-10", "action": "PLAN return x.replace('#', '##')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "plain/02-11", "action": "PLAN return x.replace('#', '##')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "plain/03-00", "action": "PLAN return x.replace('%','%%')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/03-01", "action": "PLAN return x.replace('%','%%')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/03-10", "action": "PLAN return x.replace('%','%%')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/03-11", "action": "PLAN return x.replace('%','%%')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/04-00", "action": "PLAN replace(x, '/', '_')\nPROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/04-01", "action": "PLAN replace(x, '/', '_')\nPROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/04-10", "action": "PLAN replace(x, '/', '_')\nPROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/04-11", "action": "PLAN replace(x, '/', '_')\nPROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/00-00", "action": "PLAN return x.replace('!', '!!')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "tripled/00-01", "action": "PLAN return x.replace('!', '!!')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "tripled/00-10", "action": "PLAN return x.replace('!', '!!')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "tripled/00-11", "action": "PLAN return x.replace('!', '!!')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "tripled/01-00", "action": "PLAN return x.replace('?', '??')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "tripled/01-01", "action": "PLAN return x.replace('?', '??')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "tripled/01-10", "action": "PLAN return x.replace('?', '??')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "tripled/01-11", "action": "PLAN return x.replace('?', '??')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "tripled/02-00", "action": "PLAN return x.replace('#', '##')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "tripled/02-01", "action": "PLAN return x.replace('#', '##')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "tripled/02-10", "action": "PLAN return x.replace('#', '##')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "tripled/02-11", "action": "PLAN return x.replace('#', '##')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "tripled/03-00", "action": "PLAN return x.replace('%','%%')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/03-01", "action": "PLAN return x.replace('%','%%')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/03-10", "action": "PLAN return x.replace('%','%%')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/03-11", "action": "PLAN return x.replace('%','%%')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/04-00", "action": "PLAN replace(x, '/', '_')\nPROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/04-01", "action": "PLAN replace(x, '/', '_')\nPROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/04-10", "action": "PLAN replace(x, '/', '_')\nPROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/04-11", "action": "PLAN replace(x, '/', '_')\nPROBE", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/00-00", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-01", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-10", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-11", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-00", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-01", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-10", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-11", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-00", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-01", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-10", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-11", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/03-00", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-01", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-10", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-11", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/04-00", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-01", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-10", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-11", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/00-00", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-01", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-10", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-11", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-00", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-01", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-10", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-11", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-00", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-01", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-10", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-11", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/03-00", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-01", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-10", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-11", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/04-00", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-01", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-10", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-11", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/00-00", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-01", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-10", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-11", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-00", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-01", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-10", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-11", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-00", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-01", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-10", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-11", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/03-00", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-01", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-10", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-11", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/04-00", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-01", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-10", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-11", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/00-00", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-01", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-10", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-11", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-00", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-01", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-10", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-11", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-00", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-01", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-10", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-11", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/03-00", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-01", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-10", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-11", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/04-00", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-01", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-10", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-11", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/00-00", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-01", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-10", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-11", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-00", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-01", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-10", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-11", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-00", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-01", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-10", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-11", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/03-00", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-01", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-10", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-11", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/04-00", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-01", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-10", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-11", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/00-00", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-01", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-10", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-11", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-00", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-01", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-10", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-11", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-00", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-01", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-10", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-11", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/03-00", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-01", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-10", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-11", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/04-00", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-01", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-10", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-11", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/00-00", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-01", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-10", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-11", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-00", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-01", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-10", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-11", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-00", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-01", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-10", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-11", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/03-00", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-01", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-10", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-11", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/04-00", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-01", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-10", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-11", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/00-00", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-01", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-10", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-11", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-00", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-01", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-10", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-11", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-00", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-01", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-10", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-11", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/03-00", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-01", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-10", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-11", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/04-00", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-01", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-10", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-11", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/00-00", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-01", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-10", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-11", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-00", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-01", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-10", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-11", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-00", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-01", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-10", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-11", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/03-00", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-01", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-10", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-11", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/04-00", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-01", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-10", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-11", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/00-00", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-01", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-10", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-11", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-00", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-01", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-10", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-11", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-00", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-01", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-10", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-11", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/03-00", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-01", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-10", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-11", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/04-00", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-01", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-10", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-11", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/00-00", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-01", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-10", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/00-11", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-00", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-01", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-10", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/01-11", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-00", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-01", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-10", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/02-11", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "plain/03-00", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-01", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-10", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/03-11", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/04-00", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-01", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-10", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/04-11", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "plain/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "plain/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "plain/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/00-00", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-01", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-10", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/00-11", "action": "PLAN return x.replace('!', '!!')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-00", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-01", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-10", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/01-11", "action": "PLAN return x.replace('?', '??')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-00", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-01", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-10", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/02-11", "action": "PLAN return x.replace('#', '##')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "tripled/03-00", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-01", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-10", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/03-11", "action": "PLAN return x.replace('%','%%')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/04-00", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-01", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-10", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/04-11", "action": "PLAN replace(x, '/', '_')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "tripled/05-00", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-01", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-10", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/05-11", "action": "PLAN return x.replace(':', '-')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "tripled/06-00", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-01", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-10", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/06-11", "action": "PLAN return x.replace('@','~')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-00", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-01", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-10", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "tripled/07-11", "action": "PLAN return x.replace('=', '+')", "tokens": 9, "feedback": "Invalid action"}

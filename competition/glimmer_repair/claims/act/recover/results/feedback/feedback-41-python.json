@@ -1,0 +1,75 @@
+{
+  "additional_inputs": 2928,
+  "additional_passes": 15,
+  "entry_point_input_checks": 592,
+  "errors": {
+    "draft-0-0": {
+      "count": 16,
+      "first": "A _draft_draft"
+    },
+    "draft-1-0": {
+      "count": 16,
+      "first": "A _draft_draft"
+    },
+    "equals-0-0": {
+      "count": 48,
+      "first": "==="
+    },
+    "equals-1-0": {
+      "count": 48,
+      "first": "==="
+    },
+    "label-0-0": {
+      "count": 28,
+      "first": "##"
+    },
+    "label-1-1": {
+      "count": 24,
+      "first": "###"
+    },
+    "log-0-0": {
+      "count": 16,
+      "first": ".LOG.log.log"
+    },
+    "log-1-0": {
+      "count": 16,
+      "first": ".LOG.log.log"
+    },
+    "pipes-0-0": {
+      "count": 54,
+      "first": "A ||"
+    },
+    "pipes-0-1": {
+      "count": 36,
+      "first": "A ||"
+    },
+    "pipes-1-1": {
+      "count": 32,
+      "first": "A ||||||"
+    },
+    "ref-0-0": {
+      "count": 16,
+      "first": "refs/refs/"
+    },
+    "ref-1-1": {
+      "count": 12,
+      "first": "refs/refs/refs/"
+    },
+    "snapshot-0-0": {
+      "count": 16,
+      "first": ".SNAP.snap.snap"
+    },
+    "snapshot-1-0": {
+      "count": 16,
+      "first": ".SNAP.snap.snap"
+    },
+    "ticket-0-0": {
+      "count": 16,
+      "first": "bug/bug/"
+    },
+    "ticket-1-1": {
+      "count": 12,
+      "first": "bug/bug/bug/"
+    }
+  }
+}

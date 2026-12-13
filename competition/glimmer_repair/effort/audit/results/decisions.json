@@ -1,0 +1,62 @@
+{
+  "base": {
+    "exact": 117,
+    "unusable": 36,
+    "tie changed": 22,
+    "disjoint": 10,
+    "availability changed": 7
+  },
+  "paired-41": {
+    "exact": 183,
+    "disjoint": 8,
+    "tie changed": 1
+  },
+  "paired-42": {
+    "exact": 180,
+    "disjoint": 6,
+    "tie changed": 4,
+    "availability changed": 2
+  },
+  "paired-43": {
+    "exact": 186,
+    "disjoint": 6
+  },
+  "vanilla-41": {
+    "exact": 177,
+    "tie changed": 7,
+    "disjoint": 8
+  },
+  "vanilla-42": {
+    "exact": 183,
+    "disjoint": 6,
+    "tie changed": 3
+  },
+  "vanilla-43": {
+    "exact": 181,
+    "disjoint": 6,
+    "tie changed": 3,
+    "availability changed": 2
+  },
+  "original-worked-base": {
+    "exact": 139,
+    "unusable": 40,
+    "tie changed": 3,
+    "disjoint": 6,
+    "availability changed": 4
+  },
+  "original-worked-paired-41": {
+    "exact": 190,
+    "disjoint": 2
+  },
+  "original-worked-vanilla-41": {
+    "unusable": 44,
+    "exact": 137,
+    "tie changed": 7,
+    "availability changed": 4
+  },
+  "repeat-fresh-answers": {
+    "exact": 179,
+    "tie changed": 7,
+    "disjoint": 6
+  }
+}

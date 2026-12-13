@@ -1,0 +1,175 @@
+{
+  "supervised_tokens": 36640,
+  "counts": {
+    "41": {
+      "base": {
+        "pairs": 7,
+        "consistent": 0,
+        "item": 25,
+        "whole": 7,
+        "valid": 64
+      },
+      "fixed-paired": {
+        "pairs": 0,
+        "consistent": 0,
+        "item": 0,
+        "whole": 0,
+        "valid": 32
+      },
+      "fixed-vanilla": {
+        "pairs": 2,
+        "consistent": 0,
+        "item": 21,
+        "whole": 6,
+        "valid": 39
+      },
+      "rotate-paired": {
+        "pairs": 14,
+        "consistent": 3,
+        "item": 20,
+        "whole": 15,
+        "valid": 48
+      },
+      "rotate-vanilla": {
+        "pairs": 14,
+        "consistent": 2,
+        "item": 25,
+        "whole": 14,
+        "valid": 52
+      }
+    },
+    "42": {
+      "base": {
+        "pairs": 7,
+        "consistent": 0,
+        "item": 25,
+        "whole": 7,
+        "valid": 64
+      },
+      "fixed-paired": {
+        "pairs": 7,
+        "consistent": 0,
+        "item": 16,
+        "whole": 7,
+        "valid": 36
+      },
+      "fixed-vanilla": {
+        "pairs": 9,
+        "consistent": 0,
+        "item": 16,
+        "whole": 10,
+        "valid": 31
+      },
+      "rotate-paired": {
+        "pairs": 0,
+        "consistent": 0,
+        "item": 12,
+        "whole": 0,
+        "valid": 43
+      },
+      "rotate-vanilla": {
+        "pairs": 8,
+        "consistent": 0,
+        "item": 16,
+        "whole": 8,
+        "valid": 32
+      }
+    },
+    "43": {
+      "base": {
+        "pairs": 7,
+        "consistent": 0,
+        "item": 25,
+        "whole": 7,
+        "valid": 64
+      },
+      "fixed-paired": {
+        "pairs": 9,
+        "consistent": 0,
+        "item": 30,
+        "whole": 9,
+        "valid": 62
+      },
+      "fixed-vanilla": {
+        "pairs": 8,
+        "consistent": 0,
+        "item": 22,
+        "whole": 8,
+        "valid": 64
+      },
+      "rotate-paired": {
+        "pairs": 16,
+        "consistent": 3,
+        "item": 30,
+        "whole": 16,
+        "valid": 63
+      },
+      "rotate-vanilla": {
+        "pairs": 11,
+        "consistent": 0,
+        "item": 32,
+        "whole": 11,
+        "valid": 64
+      }
+    }
+  },
+  "mean_counts": {
+    "base": {
+      "pairs": 7,
+      "consistent": 0,
+      "item": 25,
+      "whole": 7,
+      "valid": 64
+    },
+    "fixed-paired": {
+      "pairs": 5.333333333333333,
+      "consistent": 0,
+      "item": 15.333333333333334,
+      "whole": 5.333333333333333,
+      "valid": 43.333333333333336
+    },
+    "fixed-vanilla": {
+      "pairs": 6.333333333333333,
+      "consistent": 0,
+      "item": 19.666666666666668,
+      "whole": 8,
+      "valid": 44.666666666666664
+    },
+    "rotate-paired": {
+      "pairs": 10,
+      "consistent": 2,
+      "item": 20.666666666666668,
+      "whole": 10.333333333333334,
+      "valid": 51.333333333333336
+    },
+    "rotate-vanilla": {
+      "pairs": 11,
+      "consistent": 0.6666666666666666,
+      "item": 24.333333333333332,
+      "whole": 11,
+      "valid": 49.333333333333336
+    }
+  },
+  "pair_differences": {
+    "fixed-paired minus fixed-vanilla": [
+      -2,
+      -2,
+      1
+    ],
+    "rotate-paired minus rotate-vanilla": [
+      0,
+      -8,
+      5
+    ],
+    "rotate-vanilla minus fixed-vanilla": [
+      12,
+      -1,
+      3
+    ],
+    "rotate-paired minus fixed-paired": [
+      14,
+      -7,
+      7
+    ]
+  }
+}

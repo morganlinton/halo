@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which agent would you choose?</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f3eb;color:#162f33;font:17px/1.5 system-ui;margin:auto;padding:28px 5%;max-width:1100px}
+header,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header,small{font-size:13px;letter-spacing:.05em}
+header{border-bottom:1px solid #abbcb5;padding-bottom:14px}h1{font:clamp(32px,5vw,56px)/1.06 Georgia;margin:28px 0 12px}
+h2{font-size:20px;line-height:1.3}button,select{background:white;border:1px solid #6b827d;border-radius:9px;color:inherit;padding:10px;font:inherit;cursor:pointer;max-width:100%}
+button:hover,button[aria-pressed=true],button.primary{background:#184e49;color:white}
+article,section{padding:20px;border-radius:14px;background:white;margin:14px 0;overflow-wrap:anywhere}
+article{background:#153b41;color:white}article p{margin:7px 0}code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.result{padding:12px 0;border-top:1px solid #ddd}.ok{color:#006553}.bad{color:#a73718}
+.explain{background:#e4ede3;padding:12px;border-radius:8px}footer{font-size:14px}
+@media(max-width:700px){.grid{display:block}body{padding:17px}section{padding:16px}}
+</style>
+<header><b>MUSE GLIMMER 30B</b><span>Muse Glimmer 30B · Halo · Development pilot</span></header>
+<h1>Which agent would you choose?</h1>
+<p>One set of records. Two questions. Pick a winner for each, then compare your choices with Glimmer’s saved answers.</p>
+<nav><select id="topic" aria-label="Decision type"></select><span><button id="prev" aria-label="Previous case">←</button> <b id="count"></b> <button id="next" aria-label="Next case">→</button></span></nav>
+<article id="facts"></article><div id="hint"></div>
+<label>Experiment <select id="examples"><option value="0">Direct answers</option><option value="1">Direct answers with examples</option><option value="2">Choose a calculator operation</option><option value="3">Calculator with different wording</option></select></label><div class="grid" id="cards"></div>
+<div id="route"></div><button class="primary" id="reveal">Show the calculations and model answers</button>
+<footer><p>All records are synthetic. A and B are candidate settings or routing plans. A tie means equal estimated scores. LINK asks for matching item IDs. DESIGN asks for evidence that can identify the effect of assigning a setting. Numerical answers list A first, then B. A budget score of −1 means the plan is unaffordable.</p>
+<p>Plain and guided use original Glimmer. Both direct-answer adapters get the guided prompt. Ordinary saw random histories. Contrast saw more cases where changing the goal reversed the winner. Each used one training seed. The example-answer comparison was added after seeing the original model overuse ties. In calculator mode, two separately trained adapters and original Glimmer choose from 11 named actions. Python computes the numbers. Credit requires the intended action. These cases were used for development.</p></footer>
+<script>
+const data=/*DATA*/[], $=id=>document.getElementById(id);
+const names={retry:'Retries',mix:'Workload mix',budget:'Spending limits',missing:'Missing ticket IDs',cause:'Causal evidence'};
+const help={retry:'Each two-digit code represents one item. A 10 passed once. An 11 passed twice.',mix:'Pooling gives larger groups more weight. A 50/50 workload gives each group equal weight.',budget:'Multiply each queue size by its price and its success probability separately. Add across queues.',missing:'Totals tell you how many runs passed. To measure repeatability, check whether you can match runs to items.',cause:'A historical rate describes what happened. A randomized comparison can also estimate what assigning each setting would do.'};
+let i=0,shown=false,picks=['',''];const models=['Plain','Guided','Ordinary','Contrast','Guided + examples','Ordinary + examples','Contrast + examples',...Array(2).fill(['Original + calculator','Ordinary + calculator','Contrast + calculator']).flat()];
+function add(parent,tag,text,cls=''){let e=document.createElement(tag);e.textContent=text;e.className=cls;parent.append(e);return e}
+for(const [k,v] of Object.entries(names))$('topic').add(new Option(v,k));
+function go(n){i=(n+data.length)%data.length;shown=false;picks=['',''];draw()}
+$('prev').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);$('topic').onchange=()=>go(data.findIndex(c=>c.family===$('topic').value));$('reveal').onclick=()=>{shown=!shown;draw()};
+function math(c,j){
+ const nums=s=>(s.match(/\d+/g)||[]).map(Number),n=nums(c.facts[0]);
+ return c.facts.slice(1).map(s=>{
+ const v=nums(s),[a,b,d,e]=v,label=s[0]+' · ';
+ if(c.family==='budget')return label+'Cost $'+(n[0]*a+n[1]*d)+' against $'+n[2]+'. Expected fixes '+(n[0]*b+n[1]*e)/100+'.';
+ if(c.family==='mix')return label+(j?'Average '+a+'/'+b+' and '+d+'/'+e:'Pool '+(a+d)+' successes over '+(b+e)+' items');
+ if(c.family==='cause')return label+(j&&c.facts[0].includes('unrecorded')?'Selection by difficulty prevents a causal estimate.':a+' accepted out of '+b);
+ if(s.includes('unavailable'))return label+(j?'Between '+Math.max(0,a+b-n[0])+' and '+Math.min(a,b)+' items could have passed twice.':(a+b)+' passes in '+2*n[0]+' runs');
+ let bits=s.match(/[01]{2}/g);
+ if(!j&&c.family==='missing')return label+(bits.join('').split('1').length-1)+' passes in '+2*bits.length+' runs';
+ return label+bits.filter(x=>j?x==='11':x!=='00').length+' qualifying items out of '+bits.length;
+ }).join(' · ')
+}
+$('examples').onchange=()=>{picks=['',''];draw()};
+function draw(){
+ const c=data[i];$('topic').value=c.family;$('count').textContent=(i+1)+' / '+data.length;
+ $('facts').replaceChildren();for(const s of c.facts)add($('facts'),'p',s);
+ $('hint').textContent=shown?help[c.family]:'';
+ $('cards').replaceChildren();
+ const mode=Number($('examples').value);c.questions.forEach(([q,g,answers,alt,operation],j)=>{
+ const card=add($('cards'),'section','');add(card,'small','QUESTION '+(j+1));add(card,'h2',mode===3?alt:q);
+ const bar=add(card,'div','','bar');
+ for(const [key,label] of Object.entries({A:'A',B:'B',T:'Tie',LINK:'Need IDs',DESIGN:'Need study design'})){
+ let b=add(bar,'button',label);b.setAttribute('aria-pressed',picks[j]===key);b.onclick=()=>{picks[j]=key;draw()}}
+ if(!shown)return;
+ add(card,'p','Reference · '+(mode>=2?operation+' → ':'')+g,'explain');add(card,'p',math(c,j));
+ if(picks[j])add(card,'b',picks[j]===g.split(' ')[0]?'Your decision matches.':'Your decision differs.');
+ answers.forEach(([raw,status],k)=>{if((k<4?0:k<7?1:k<10?2:3)!==mode)return;let box=add(card,'div','','result');let top=add(box,'div','','bar');add(top,'b',models[k]);add(top,'small',status,status==='Exact'?'ok':'bad');add(box,'code',raw||'(empty)')})
+ });
+ $('route').replaceChildren();
+ if(shown&&c.route){
+ const r=c.route,box=add($('route'),'section','');
+ add(box,'small','EXTRA · EXACT CALCULATOR · OUTSIDE THE MODEL SCORE');
+ add(box,'h2','What if you could mix the plans?');
+ add(box,'p','Assign '+r.A[0]+' easy and '+r.A[1]+' hard items to A. Assign '+r.B[0]+' easy and '+r.B[1]+' hard items to B.');
+ add(box,'p','Expected fixes '+r.expected+' · Total cost $'+r.cost,'explain');
+ add(box,'p','The calculator checks every whole-item split under the cap. It assumes the listed prices and success probabilities stay fixed. The quiz only allows choosing one plan for the whole workload.');
+ }
+ $('reveal').textContent=shown?'Hide answers':'Show the calculations and model answers';
+}
+if(data.length)draw();else $('hint').textContent='Build this viewer with the demo module to load recorded predictions.';
+</script></html>

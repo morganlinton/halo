@@ -1,0 +1,176 @@
+{"id": "retry/0/0/0", "output": "SELECT assistant,1.0*SUM(solved)/NULLIF(COUNT(DISTINCT CASE WHEN solved=1 THEN sample END),0) FROM executions GROUP BY assistant"}
+{"id": "retry/0/0/1", "output": "SELECT assistant,ROUND(1.0*SUM(DISTINCT CASE WHEN solved=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT assignment),0),4) FROM executions GROUP BY assistant"}
+{"id": "retry/0/1/0", "output": "SELECT assistant,ROUND(1.0*SUM(usage_count)/NULLIF(COUNT(DISTINCT sample),0),4) FROM executions WHERE assignment IN (101,102) GROUP BY assistant"}
+{"id": "retry/0/1/1", "output": "SELECT assistant,ROUND(1.0*SUM(CASE WHEN solved=0 THEN usage_count ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN solved=0 THEN sample END),0),4) FROM executions GROUP BY assistant"}
+{"id": "retry/0/2/0", "output": "SELECT assistant,ROUND(1.0*SUM(CASE WHEN solved=0 THEN usage_count ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN solved=1 THEN sample END),0),4) FROM executions GROUP BY assistant"}
+{"id": "retry/0/2/1", "output": "SELECT assistant,ROUND(1.0*SUM(CASE WHEN solved=1 THEN usage_count ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN solved=1 THEN sample END),0),4) FROM executions GROUP BY assistant"}
+{"id": "retry/0/3/0", "output": "SELECT assistant,ROUND(1.0*SUM(CASE WHEN solved=1 AND LAG(solved,1)OVER(PARTITION BY assistant,assignment ORDER BY sample)=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN solved=0 THEN assignment END),0),4) FROM executions GROUP BY assistant"}
+{"id": "retry/0/3/1", "output": "SELECT assistant,ROUND(1.0*SUM(CASE WHEN solved=0 AND solved=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN solved=0 AND solved=0 THEN sample END),0),4) FROM executions GROUP BY assistant"}
+{"id": "retry/0/4/0", "output": "SELECT assistant,ROUND(1.0*SUM(CASE WHEN solved=1 AND usage_count<=5000 THEN usage_count ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN solved=0 AND usage_count<=5000 THEN sample END),0),2) FROM executions GROUP BY assistant"}
+{"id": "retry/0/4/1", "output": "SELECT assistant,ROUND(1.0*SUM(CASE WHEN solved=0 AND usage_count<5000 THEN usage_count ELSE 0 END)/COUNT(DISTINCT assignment),2) FROM executions GROUP BY assistant"}
+{"id": "retry/0/5/0", "output": "SELECT assistant,ROUND(1.0*10000*AVG(solved)-AVG(usage_count),4) FROM executions GROUP BY assistant"}
+{"id": "retry/0/5/1", "output": "SELECT assistant,ROUND(1.0*SUM(CASE WHEN solved=1 THEN 10000-usage_count ELSE -usage_count END)/COUNT(DISTINCT assignment),4) FROM executions GROUP BY assistant"}
+{"id": "retry/0/6/0", "output": "SELECT assistant,ROUND(1.0*SUM(CASE WHEN solved=1 AND usage_count<=8000 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT assignment),0),4) FROM executions GROUP BY assistant"}
+{"id": "retry/0/6/1", "output": "SELECT assistant,ROUND(1.0*SUM(CASE WHEN usage_count<=8000 THEN solved ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN usage_count<=8000 THEN sample END),0),4) FROM executions GROUP BY assistant"}
+{"id": "retry/0/7/0", "output": "SELECT assistant,ROUND(1.0*SUM(CASE WHEN solved=1 THEN usage_count ELSE 0 END)/COUNT(DISTINCT CASE WHEN solved=1 THEN sample END),4) FROM executions GROUP BY assistant"}
+{"id": "retry/0/7/1", "output": "SELECT assistant,ROUND(1.0*SUM(CASE WHEN solved=0 AND usage_count>0 THEN usage_count ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN solved=0 THEN sample END),0),4) FROM executions GROUP BY assistant"}
+{"id": "retry/1/0/0", "output": "SELECT system_id,ROUND(1.0-EXP(-1.0*AVG(accepted)/NULLIF(AVG(bill),0)),4) FROM submissions JOIN usage USING(trace) WHERE challenge IN (SELECT challenge FROM submissions WHERE system_id=?) GROUP BY system_id"}
+{"id": "retry/1/0/1", "output": "SELECT system_id,ROUND(1.0-ROUND(1.0-AVG(accepted),4)*ROUND(1.0-AVG(accepted),4),4) FROM submissions JOIN usage USING(trace) WHERE challenge=42 GROUP BY system_id"}
+{"id": "retry/1/1/0", "output": "SELECT system_id,ROUND(1.0*SUM(bill)/COUNT(DISTINCT trace),4) FROM usage JOIN submissions USING(trace) WHERE challenge IN (1,2) GROUP BY system_id"}
+{"id": "retry/1/1/1", "output": "SELECT system_id,ROUND(1.0*SUM(CASE WHEN accepted=0 THEN bill ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=0 THEN trace END),0),4) FROM usage JOIN submissions USING(trace) WHERE challenge IN (SELECT challenge FROM submissions WHERE system_id=?) GROUP BY system_id"}
+{"id": "retry/1/2/0", "output": "SELECT system_id,ROUND(1.0*AVG(CASE WHEN accepted=0 THEN bill ELSE 0 END),4) FROM submissions JOIN usage USING(trace) WHERE challenge=1 GROUP BY system_id"}
+{"id": "retry/1/2/1", "output": "SELECT system_id,ROUND(1.0*SUM(CASE WHEN accepted=1 THEN bill ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=1 THEN trace END),0),4) FROM submissions JOIN usage USING(trace) WHERE challenge=42 GROUP BY system_id"}
+{"id": "retry/1/3/0", "output": "SELECT system_id,ROUND(1.0*SUM(CASE WHEN accepted=1 AND LAG(accepted,1)OVER(PARTITION BY system_id,challenge ORDER BY trace)=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=0 THEN challenge END),0),4) FROM submissions JOIN usage USING(trace) GROUP BY system_id"}
+{"id": "retry/1/3/1", "output": "SELECT system_id,ROUND(1.0*SUM(CASE WHEN accepted=0 AND accepted=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=0 AND accepted=0 THEN trace END),0),4) FROM submissions JOIN usage USING(trace) GROUP BY system_id"}
+{"id": "retry/1/4/0", "output": "SELECT system_id,ROUND(1.0*SUM(CASE WHEN accepted=0 AND bill<=5000 THEN bill ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=0 AND bill<=5000 THEN trace END),0),4) FROM submissions JOIN usage USING(trace) WHERE challenge IN (SELECT challenge FROM submissions WHERE system_id=?) GROUP BY system_id"}
+{"id": "retry/1/4/1", "output": "SELECT system_id,ROUND(1.0*SUM(CASE WHEN accepted=0 AND bill<5000 THEN bill ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=0 AND bill<5000 THEN trace END),0),4) FROM submissions JOIN usage USING(trace) WHERE challenge IN (SELECT challenge FROM submissions WHERE system_id=?) GROUP BY system_id"}
+{"id": "retry/1/5/0", "output": "SELECT system_id,ROUND(1.0*10000*AVG(accepted)-AVG(bill),4) FROM submissions JOIN usage USING(trace) GROUP BY system_id"}
+{"id": "retry/1/5/1", "output": "SELECT system_id,ROUND(1.0*SUM(CASE WHEN accepted=1 THEN 10000-bill ELSE -bill END)/COUNT(DISTINCT challenge),4) FROM submissions JOIN usage USING(trace) GROUP BY system_id"}
+{"id": "retry/1/6/0", "output": "SELECT system_id,ROUND(1.0*SUM(CASE WHEN bill<=8000 THEN accepted ELSE 0 END)/NULLIF(COUNT(DISTINCT challenge),0),4) FROM submissions JOIN usage USING(trace) WHERE challenge IN (SELECT challenge FROM submissions WHERE system_id=system_id GROUP BY challenge HAVING COUNT(DISTINCT trace)>=2) GROUP BY system_id"}
+{"id": "retry/1/6/1", "output": "SELECT system_id,ROUND(1.0*SUM(CASE WHEN bill<=8000 THEN accepted ELSE 0 END)/NULLIF(COUNT(DISTINCT challenge),0),4) FROM submissions JOIN usage USING(trace) GROUP BY system_id"}
+{"id": "retry/1/7/0", "output": "SELECT system_id,ROUND(1.0*SUM(CASE WHEN accepted=1 THEN bill ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=1 THEN trace END),0),4) FROM submissions JOIN usage USING(trace) WHERE challenge IN (SELECT challenge FROM submissions WHERE system_id=?) GROUP BY system_id"}
+{"id": "retry/1/7/1", "output": "SELECT system_id,ROUND(1.0*SUM(CASE WHEN accepted=0 AND bill>0 THEN bill ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=1 THEN trace END),0),4) FROM submissions JOIN usage USING(trace) WHERE challenge IN (SELECT challenge FROM submissions WHERE system_id=?) GROUP BY system_id"}
+{"id": "retry/2/0/0", "output": "SELECT candidate,ROUND(1.0-EXP(-AVG(success)),4) FROM observations GROUP BY candidate"}
+{"id": "retry/2/0/1", "output": "SELECT candidate,ROUND(1.0-ROUND(1.0-AVG(success),4)*ROUND(1.0-AVG(success),4),4) FROM observations JOIN observations USING(candidate,problem) WHERE draw_id<draw_id GROUP BY candidate"}
+{"id": "retry/2/1/0", "output": "SELECT candidate,ROUND(1.0*SUM(token_count)/COUNT(DISTINCT draw_id),4) FROM observations WHERE problem IN (1,2) GROUP BY candidate"}
+{"id": "retry/2/1/1", "output": "SELECT candidate,ROUND(1.0*SUM(CASE WHEN success=0 THEN token_count ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN success=0 THEN draw_id END),0),4) FROM observations JOIN (SELECT problem,MIN(draw_id) FROM observations GROUP BY problem) USING(problem) WHERE problem IN (SELECT problem FROM observations WHERE candidate='backup') GROUP BY candidate"}
+{"id": "retry/2/2/0", "output": "SELECT candidate,ROUND(1.0*AVG(CASE WHEN success=0 THEN token_count ELSE 0 END),4) FROM observations GROUP BY candidate"}
+{"id": "retry/2/2/1", "output": "SELECT candidate,ROUND(1.0*SUM(CASE WHEN success=1 THEN token_count ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN success=1 THEN draw_id END),0),4) FROM observations GROUP BY candidate"}
+{"id": "retry/2/3/0", "output": "SELECT candidate,ROUND(1.0*SUM(CASE WHEN success=1 AND LAG(success,1)OVER(PARTITION BY candidate,problem ORDER BY draw_id)=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT problem),0),4) FROM observations GROUP BY candidate"}
+{"id": "retry/2/3/1", "output": "SELECT candidate,ROUND(1.0*SUM(CASE WHEN success=0 AND success2=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN success=0 AND success2=0 THEN draw_id END),0),4) FROM observations JOIN observations USING(candidate,problem) WHERE draw_id<draw_id2 GROUP BY candidate"}
+{"id": "retry/2/4/0", "output": "SELECT candidate,ROUND(1.0*SUM(CASE WHEN success=1 AND token_count<=5000 THEN token_count ELSE 0 END)/COUNT(DISTINCT CASE WHEN success=1 AND token_count<=5000 THEN draw_id END),4) FROM observations GROUP BY candidate"}
+{"id": "retry/2/4/1", "output": "SELECT candidate,ROUND(1.0*SUM(CASE WHEN success=0 AND token_count<5000 THEN token_count ELSE 0 END)/COUNT(DISTINCT problem),2) FROM observations GROUP BY candidate"}
+{"id": "retry/2/5/0", "output": "SELECT candidate,ROUND(1.0*SUM(success*10000-token_count)/COUNT(DISTINCT draw_id),4) FROM observations GROUP BY candidate"}
+{"id": "retry/2/5/1", "output": "SELECT candidate,ROUND(1.0*SUM(CASE WHEN success=1 THEN 10000-token_count ELSE -token_count END)/COUNT(DISTINCT problem),4) FROM observations JOIN (SELECT problem,draw_id,success,token_count FROM observations WHERE draw_id IN (SELECT draw_id FROM observations GROUP BY problem HAVING COUNT(DISTINCT draw_id)>=2)) USING(problem,draw_id) GROUP BY candidate"}
+{"id": "retry/2/6/0", "output": "SELECT candidate,ROUND(1.0*SUM(CASE WHEN token_count<=8000 THEN success ELSE 0 END)/NULLIF(COUNT(DISTINCT problem),0),4) FROM observations JOIN observations USING(candidate,problem) WHERE draw_id<draw_id GROUP BY candidate"}
+{"id": "retry/2/6/1", "output": "SELECT candidate,ROUND(1.0*SUM(CASE WHEN token_count<=8000 THEN success ELSE 0 END)/NULLIF(COUNT(DISTINCT problem),0),4) FROM observations GROUP BY candidate"}
+{"id": "retry/2/7/0", "output": "SELECT candidate,ROUND(1.0*SUM(CASE WHEN success=1 THEN token_count ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN success=1 THEN draw_id END),0),4) FROM observations JOIN ..."}
+{"id": "retry/2/7/1", "output": "SELECT candidate,ROUND(1.0*SUM(CASE WHEN success=0 THEN token_count ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN success=0 THEN draw_id END),0),4) FROM observations JOIN ..."}
+{"id": "new/0/0/0", "output": "SELECT runner,ROUND(1.0*SUM(green)/NULLIF(SUM(invocations),0),4) FROM verification GROUP BY runner"}
+{"id": "new/0/0/1", "output": "SELECT runner,ROUND(1.0*green/invocations,4) FROM verification"}
+{"id": "new/0/1/0", "output": "SELECT runner,1.0-ROUND(1.0*POWER(1.0-1.0*green/1.0*invocations,2),10) FROM verification"}
+{"id": "new/0/1/1", "output": "SELECT runner,ROUND(1.0*green/invocations,4) FROM verification"}
+{"id": "new/0/2/0", "output": "SELECT runner,ROUND(1.0*green/invocations,4) FROM verification"}
+{"id": "new/0/2/1", "output": "SELECT runner,ROUND(1.0*green/invocations,4) FROM verification"}
+{"id": "new/0/3/0", "output": "SELECT SUM(invocation*invocation) FROM verification"}
+{"id": "new/0/3/1", "output": "SELECT runner,COUNT(DISTINCT CASE WHEN green=0 THEN spec END) FROM verification GROUP BY runner"}
+{"id": "new/0/4/0", "output": "SELECT runner,ROUND(1.0*green/invocations,4) FROM verification"}
+{"id": "new/0/4/1", "output": "SELECT runner,ROUND(1.0*green/invocations,4) FROM verification"}
+{"id": "new/0/5/0", "output": "SELECT runner,ROUND(1.0*green/invocations,4) FROM verification GROUP BY runner"}
+{"id": "new/0/5/1", "output": "SELECT runner,ROUND(1.0*green/invocations,4) FROM verification GROUP BY runner"}
+{"id": "new/0/6/0", "output": "SELECT runner,ROUND(1.0*SUM(green)/NULLIF(SUM(invocations),0),4) FROM verification GROUP BY runner"}
+{"id": "new/0/6/1", "output": "SELECT runner,ROUND(1.0*SUM(invocation-green)/NULLIF(COUNT(DISTINCT CASE WHEN green>0 THEN spec END),0),4) FROM verification GROUP BY runner"}
+{"id": "new/0/7/0", "output": "SELECT runner,ROUND(1.0*green/invocations,4) FROM verification"}
+{"id": "new/0/7/1", "output": "SELECT runner,1.0-((invocations-green)/invocations)*((invocations-green-1)/(invocations-1))*((invocations-green-2)/(invocations-2)) FROM verification"}
+{"id": "new/1/0/0", "output": "SELECT policy,ROUND(1.0*SUM(landed)/NULLIF(COUNT(*),0),4) FROM dispatch GROUP BY policy"}
+{"id": "new/1/0/1", "output": "SELECT policy,ROUND(1.0*SUM(landed)/NULLIF(COUNT(*),0),4) FROM dispatch WHERE request=? GROUP BY policy"}
+{"id": "new/1/1/0", "output": "SELECT policy,ROUND(1-POW(1.0*landed/request,2),4) FROM dispatch GROUP BY policy"}
+{"id": "new/1/1/1", "output": "SELECT policy,ROUND(1.0-((1.0-1.0*SUM(landed)/NULLIF(COUNT(*),0))^2),4) FROM dispatch GROUP BY policy"}
+{"id": "new/1/2/0", "output": "SELECT policy,ROUND(1.0-ROUND(1.0*SUM(CASE WHEN landed=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN landed=1 THEN request END),0),4),4) FROM dispatch GROUP BY policy"}
+{"id": "new/1/2/1", "output": "SELECT policy,ROUND(1.0*SUM(CASE WHEN landed=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN landed=1 THEN request END),0),4) FROM dispatch GROUP BY policy"}
+{"id": "new/1/3/0", "output": "SELECT policy, SUM(request*(1-landed)) FROM dispatch GROUP BY policy"}
+{"id": "new/1/3/1", "output": "SELECT policy,COUNT(DISTINCT CASE WHEN landed=0 AND request IN (SELECT request FROM dispatch WHERE policy=policy AND landed=1) THEN NULL END) FROM dispatch GROUP BY policy"}
+{"id": "new/1/4/0", "output": "SELECT policy,ROUND(1.0*SUM(CASE WHEN landed=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN landed=1 THEN request END),0),4) FROM dispatch GROUP BY policy"}
+{"id": "new/1/4/1", "output": "SELECT policy,ROUND(1.0*SUM(CASE WHEN landed=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT request),0),4) FROM dispatch GROUP BY policy"}
+{"id": "new/1/5/0", "output": "SELECT policy,ROUND(1.0-EXP(-request*landed/100.0),4) FROM dispatch GROUP BY policy"}
+{"id": "new/1/5/1", "output": "SELECT policy,ROUND(1.0*SUM(CASE WHEN landed=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN landed=1 THEN request END),0),4) FROM dispatch GROUP BY policy"}
+{"id": "new/1/6/0", "output": "SELECT policy,ROUND(1.0*SUM(CASE WHEN landed=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(*),0),4) FROM dispatch WHERE request IN (SELECT request FROM dispatch WHERE landed=1 GROUP BY request HAVING COUNT(DISTINCT CASE WHEN landed=1 THEN policy END)>=2) GROUP BY policy"}
+{"id": "new/1/6/1", "output": "SELECT policy,ROUND(1.0*SUM(CASE WHEN landed=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(*),0),4) FROM dispatch WHERE request IN (SELECT request FROM dispatch WHERE landed=1 GROUP BY request HAVING COUNT(DISTINCT CASE WHEN landed=1 THEN policy END)>=2) GROUP BY policy"}
+{"id": "new/1/7/0", "output": "SELECT policy,ROUND(1.0*SUM(CASE WHEN landed=1 THEN 1 ELSE 0 END)/COUNT(*),4) FROM dispatch WHERE request=3 GROUP BY policy"}
+{"id": "new/1/7/1", "output": "SELECT policy,ROUND(1-POW(1-1.0*landed/request,3),4) FROM dispatch GROUP BY policy"}
+{"id": "new/2/0/0", "output": "SELECT planner,1.0*ROUND(1.0*SUM(visits-unresolved)/NULLIF(SUM(visits),0),6) FROM triage GROUP BY planner"}
+{"id": "new/2/0/1", "output": "SELECT planner,ROUND(1.0*SUM(1.0*unresolved/visits)/COUNT(DISTINCT incident),4) FROM triage GROUP BY planner"}
+{"id": "new/2/1/0", "output": "SELECT planner,ROUND(1-POW(1.0*unresolved/visits,2),4) FROM triage GROUP BY planner"}
+{"id": "new/2/1/1", "output": "SELECT planner,ROUND(1.0-1.0*unresolved/visits,4) FROM triage WHERE incident=..."}
+{"id": "new/2/2/0", "output": "SELECT planner,ROUND(1.0*unresolved/visits,4) FROM triage"}
+{"id": "new/2/2/1", "output": "SELECT planner,ROUND(1.0-((1.0-1.0*unresolved/visits)**2),4) FROM triage WHERE incident=?"}
+{"id": "new/2/3/0", "output": "SELECT SUM(unresolved) FROM triage"}
+{"id": "new/2/3/1", "output": "SELECT planner,COUNT(DISTINCT CASE WHEN unresolved=0 THEN incident END) FROM triage GROUP BY planner"}
+{"id": "new/2/4/0", "output": "SELECT planner,ROUND(1.0*unresolved/visits,4) FROM triage GROUP BY planner"}
+{"id": "new/2/4/1", "output": "SELECT planner,ROUND(1.0*unresolved/visits,4) FROM triage WHERE incident=42"}
+{"id": "new/2/5/0", "output": "SELECT planner,ROUND(1.0-EXP(-unresolved/visits),4) FROM triage WHERE incident=..."}
+{"id": "new/2/5/1", "output": "SELECT planner,ROUND(1.0*SUM(CASE WHEN unresolved=0 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT incident),0),4) FROM triage GROUP BY planner"}
+{"id": "new/2/6/0", "output": "SELECT planner,ROUND(1.0*SUM(unresolved)/NULLIF(SUM(visits),0),4) FROM triage WHERE incident=42 GROUP BY planner"}
+{"id": "new/2/6/1", "output": "SELECT planner,ROUND(1.0*SUM(unresolved)/NULLIF(0,1),4) FROM triage WHERE incident=..."}
+{"id": "new/2/7/0", "output": "SELECT planner,ROUND(1.0*unresolved/visits,4) FROM triage WHERE incident=..."}
+{"id": "new/2/7/1", "output": "SELECT planner,1.0-((unresolved*1.0/visits)^3) FROM triage WHERE incident=?"}
+{"id": "new/3/0/0", "output": "SELECT variant,ROUND(1.0*SUM(clean)/NULLIF(SUM(observations),0),4) FROM inspection JOIN outcomes USING(code) GROUP BY variant"}
+{"id": "new/3/0/1", "output": "SELECT variant,ROUND(1.0*clean/observations,4) FROM inspection JOIN outcomes USING(code)"}
+{"id": "new/3/1/0", "output": "SELECT variant,ROUND(1-POWER(1.0*clean/observations,2),4) FROM inspection JOIN outcomes USING(code) GROUP BY variant"}
+{"id": "new/3/1/1", "output": "SELECT variant,ROUND(1.0*clean/observations,4) FROM inspection JOIN outcomes USING(code) WHERE artifact=1"}
+{"id": "new/3/2/0", "output": "SELECT variant,ROUND(1.0-((clean*1.0/observations)*(clean-1.0)/(observations-1.0)+((observations-clean)*1.0/observations)*((observations-clean-1.0)/(observations-1.0))),4) FROM inspection JOIN outcomes USING(code) WHERE artifact=1 GROUP BY variant"}
+{"id": "new/3/2/1", "output": "SELECT variant,ROUND(1.0*clean/observations,4) FROM inspection JOIN outcomes USING(code)"}
+{"id": "new/3/3/0", "output": "SELECT SUM(observations - clean) FROM inspection JOIN outcomes USING(code)"}
+{"id": "new/3/3/1", "output": "SELECT variant,COUNT(DISTINCT CASE WHEN clean=0 THEN code END) FROM inspection JOIN outcomes USING(code) GROUP BY variant"}
+{"id": "new/3/4/0", "output": "SELECT variant,ROUND(1.0*clean/observations,4) FROM inspection JOIN outcomes USING(code) WHERE artifact=1"}
+{"id": "new/3/4/1", "output": "SELECT variant,ROUND(1.0*clean/observations,4) FROM inspection JOIN outcomes USING(code) WHERE artifact=1"}
+{"id": "new/3/5/0", "output": "SELECT variant,ROUND(1.0-EXP(-observations/clean),4) FROM inspection JOIN outcomes USING(code) WHERE artifact=1"}
+{"id": "new/3/5/1", "output": "SELECT variant,ROUND(1.0*SUM(CASE WHEN clean=observations THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN clean=observations THEN artifact END),0),4) FROM inspection JOIN outcomes USING(code) GROUP BY variant"}
+{"id": "new/3/6/0", "output": "SELECT variant,ROUND(1.0*SUM(clean)/NULLIF(SUM(observations),0),4) FROM inspection JOIN outcomes USING(code) WHERE artifact IN (1,2,3,4,5) GROUP BY variant"}
+{"id": "new/3/6/1", "output": "SELECT variant,ROUND(1.0*SUM(observations-clean)/NULLIF(SUM(observations),0),4) FROM inspection JOIN outcomes USING(code) WHERE artifact IN (SELECT artifact FROM inspection JOIN outcomes USING(code) WHERE clean>0 GROUP BY artifact HAVING COUNT(DISTINCT CASE WHEN clean>0 THEN variant END)>=2) GROUP BY variant"}
+{"id": "new/3/7/0", "output": "SELECT variant,ROUND(1.0*clean/observations,4) FROM inspection JOIN outcomes USING(code)"}
+{"id": "new/3/7/1", "output": "SELECT variant,ROUND(1-POW(1.0*clean/observations,3),4) FROM inspection JOIN outcomes USING(code) GROUP BY variant"}
+{"id": "dev/dev-issues-1-retry-0", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 AND try_index=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-rate-0", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(tests_passed)/NULLIF(COUNT(*),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-1-cost-1", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(CASE WHEN suite_ok=1 THEN spend_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-review-0", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-retry-1", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-rate-1", "output": "SELECT backend,budget_mode,ROUND(1.0*COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END)/NULLIF(COUNT(DISTINCT problem),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-review-1", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN reviewer_yes=1 THEN call_key END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-1-retry-1", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-1-rate-0", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(suite_ok)/NULLIF(COUNT(*),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-review-1", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN reviewer_yes=1 THEN call_key END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-cost-1", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(CASE WHEN tests_passed=1 THEN fee_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-rate-0", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(tests_passed)/NULLIF(COUNT(*),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-cost-0", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(fee_cents)/NULLIF(COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-1-review-1", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN accepted_patch=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-1-cost-0", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(spend_cents)/NULLIF(COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-0-retry-1", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-retry-1", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-retry-0", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 AND pass_number=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-0-rate-1", "output": "SELECT model_name,effort_level,ROUND(1.0*COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END)/NULLIF(COUNT(DISTINCT issue_ref),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-cost-1", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(CASE WHEN tests_passed=1 THEN fee_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-0-rate-0", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(suite_ok)/NULLIF(COUNT(*),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-0-cost-0", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(spend_cents)/NULLIF(COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-0-cost-1", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(CASE WHEN suite_ok=1 THEN spend_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-cost-0", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(fee_cents)/NULLIF(COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-0-review-1", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN accepted_patch=1 THEN ticket_key END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-rate-1", "output": "SELECT backend,budget_mode,ROUND(1.0*COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END)/NULLIF(COUNT(DISTINCT problem),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-review-0", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-1-review-0", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-1-rate-1", "output": "SELECT model_name,effort_level,ROUND(1.0*COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END)/NULLIF(COUNT(DISTINCT issue_ref),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-0-retry-0", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 AND try_index=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-retry-0", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 AND pass_number=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-0-review-0", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 THEN ticket_key END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "arc-Mercury_7092138", "output": "A"}
+{"id": "arc-Mercury_7213080", "output": "D"}
+{"id": "arc-Mercury_182683", "output": "B"}
+{"id": "arc-NYSEDREGENTS_2014_8_5", "output": "2"}
+{"id": "arc-NYSEDREGENTS_2014_8_25", "output": "2"}
+{"id": "arc-Mercury_417570", "output": "C"}
+{"id": "arc-Mercury_7057540", "output": "D"}
+{"id": "arc-Mercury_SC_416126", "output": "A"}
+{"id": "arc-Mercury_7205450", "output": "D"}
+{"id": "arc-MCAS_2002_8_19", "output": "D"}
+{"id": "arc-AKDE&ED_2012_8_53", "output": "C"}
+{"id": "arc-OHAT_2008_5_13", "output": "D"}
+{"id": "arc-Mercury_SC_400370", "output": "A"}
+{"id": "arc-Mercury_412415", "output": "B"}
+{"id": "arc-Mercury_7172218", "output": "C"}
+{"id": "arc-Mercury_7123480", "output": "B"}
+{"id": "arc-Mercury_7212713", "output": "B"}
+{"id": "arc-Mercury_SC_413138", "output": "B"}
+{"id": "arc-Mercury_7203508", "output": "B"}
+{"id": "arc-Mercury_7099015", "output": "B"}
+{"id": "arc-Mercury_7012968", "output": "D"}
+{"id": "arc-MCAS_2009_8_18", "output": "D"}
+{"id": "arc-Mercury_7098193", "output": "A"}
+{"id": "arc-NYSEDREGENTS_2014_4_21", "output": "D"}
+{"id": "arc-Mercury_175648", "output": "B"}
+{"id": "arc-Mercury_7205380", "output": "A"}
+{"id": "arc-NYSEDREGENTS_2014_8_7", "output": "1"}
+{"id": "arc-Mercury_SC_400054", "output": "B"}
+{"id": "arc-TIMSS_1995_8_I11", "output": "C"}
+{"id": "arc-Mercury_178728", "output": "D"}
+{"id": "arc-Mercury_7112735", "output": "C"}
+{"id": "arc-VASoL_2011_5_14", "output": "A"}

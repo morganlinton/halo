@@ -1,0 +1,1496 @@
+{
+  "exploratory_cross_dose": {
+    "false_change": 110,
+    "family_gain": {
+      "7": 0.07575757575757576,
+      "8": 0.20238095238095238,
+      "9": 0.2857142857142857,
+      "10": 0.30357142857142855,
+      "11": 0.17647058823529413
+    },
+    "family_sign_flip_two_sided": 0.0625,
+    "interval": [
+      0.19180633147113593,
+      0.26629422718808193
+    ],
+    "net_pairs_by_seed": {
+      "503": 23,
+      "547": 60,
+      "593": 40
+    },
+    "omit_family_gain": {
+      "7": 0.2505307855626327,
+      "8": 0.24119241192411925,
+      "9": 0.2185430463576159,
+      "10": 0.1951219512195122,
+      "11": 0.2345679012345679
+    },
+    "paired_gain": 0.22905027932960895,
+    "passes_rule": false
+  },
+  "prediction_only": {
+    "false_change": 384,
+    "family_gain": {
+      "7": 0.12121212121212122,
+      "8": 0.13690476190476192,
+      "9": 0.21428571428571427,
+      "10": 0.1130952380952381,
+      "11": 0.13725490196078433
+    },
+    "family_sign_flip_two_sided": 0.0625,
+    "interval": [
+      0.09869646182495345,
+      0.1787709497206704
+    ],
+    "net_pairs_by_seed": {
+      "503": -108,
+      "547": 79,
+      "593": 104
+    },
+    "omit_family_gain": {
+      "7": 0.14225053078556263,
+      "8": 0.14092140921409213,
+      "9": 0.12582781456953643,
+      "10": 0.15176151761517614,
+      "11": 0.13991769547325103
+    },
+    "paired_gain": 0.13966480446927373,
+    "passes_rule": false
+  },
+  "primary": {
+    "false_change": 1370,
+    "family_gain": {
+      "7": -0.48484848484848486,
+      "8": -0.25,
+      "9": 0.25,
+      "10": -0.39880952380952384,
+      "11": -0.13725490196078433
+    },
+    "family_sign_flip_two_sided": 0.1875,
+    "interval": [
+      -0.2737430167597765,
+      -0.19925512104283055
+    ],
+    "net_pairs_by_seed": {
+      "503": -134,
+      "547": -60,
+      "593": 67
+    },
+    "omit_family_gain": {
+      "7": -0.20169851380042464,
+      "8": -0.23035230352303523,
+      "9": -0.32671081677704195,
+      "10": -0.16260162601626016,
+      "11": -0.24691358024691357
+    },
+    "paired_gain": -0.23649906890130354,
+    "passes_rule": false
+  },
+  "quiz_sha256": "aa077d52ccce106143ec101d30721ce390c28f68783e3f9b89eacdd9b301cf9e",
+  "runs": {
+    "base": {
+      "families": {
+        "7": {
+          "both_requests": 0,
+          "confirmed": 0,
+          "exact_plan": 20,
+          "false_done": 0,
+          "invalid": 1208,
+          "preserved": 0,
+          "same_helpers": 0,
+          "targeted": 0,
+          "timeout": 176,
+          "verified": 0,
+          "whole_pair": 0
+        },
+        "8": {
+          "both_requests": 0,
+          "confirmed": 0,
+          "exact_plan": 156,
+          "false_done": 0,
+          "invalid": 2908,
+          "preserved": 0,
+          "same_helpers": 0,
+          "targeted": 0,
+          "timeout": 448,
+          "verified": 0,
+          "whole_pair": 0
+        },
+        "9": {
+          "both_requests": 0,
+          "confirmed": 0,
+          "exact_plan": 44,
+          "false_done": 0,
+          "invalid": 1516,
+          "preserved": 0,
+          "same_helpers": 0,
+          "targeted": 0,
+          "timeout": 224,
+          "verified": 0,
+          "whole_pair": 0
+        },
+        "10": {
+          "both_requests": 0,
+          "confirmed": 0,
+          "exact_plan": 216,
+          "false_done": 0,
+          "invalid": 2900,
+          "preserved": 0,
+          "same_helpers": 0,
+          "targeted": 0,
+          "timeout": 448,
+          "verified": 0,
+          "whole_pair": 0
+        },
+        "11": {
+          "both_requests": 0,
+          "confirmed": 0,
+          "exact_plan": 8,
+          "false_done": 0,
+          "invalid": 900,
+          "preserved": 0,
+          "same_helpers": 0,
+          "targeted": 0,
+          "timeout": 136,
+          "verified": 0,
+          "whole_pair": 0
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 0,
+        "confirmed": 0,
+        "exact_plan": 444,
+        "false_done": 0,
+        "invalid": 9432,
+        "pairs": 179,
+        "preserved": 0,
+        "same_helpers": 0,
+        "targeted": 0,
+        "timeout": 1432,
+        "verified": 0,
+        "whole_pair": 0
+      },
+      "trace": "19a3c42c7cfa2aa9bac607e1c9d7d4ad077f3df945bd790ba439030595efa480"
+    },
+    "compare1-503": {
+      "adapter": "aac52ce0741bbdc587b7e2fdb6691864f52c7dbd3f76c4f6af408c7c9c1799c0",
+      "families": {
+        "7": {
+          "both_requests": 22,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 93,
+          "invalid": 0,
+          "preserved": 44,
+          "same_helpers": 0,
+          "targeted": 44,
+          "timeout": 39,
+          "verified": 44,
+          "whole_pair": 0
+        },
+        "8": {
+          "both_requests": 56,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 258,
+          "invalid": 5,
+          "preserved": 112,
+          "same_helpers": 0,
+          "targeted": 112,
+          "timeout": 78,
+          "verified": 112,
+          "whole_pair": 0
+        },
+        "9": {
+          "both_requests": 86,
+          "confirmed": 189,
+          "exact_plan": 220,
+          "false_done": 20,
+          "invalid": 0,
+          "preserved": 55,
+          "same_helpers": 19,
+          "targeted": 189,
+          "timeout": 15,
+          "verified": 189,
+          "whole_pair": 14
+        },
+        "10": {
+          "both_requests": 56,
+          "confirmed": 4,
+          "exact_plan": 4,
+          "false_done": 273,
+          "invalid": 3,
+          "preserved": 112,
+          "same_helpers": 0,
+          "targeted": 115,
+          "timeout": 60,
+          "verified": 115,
+          "whole_pair": 0
+        },
+        "11": {
+          "both_requests": 17,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 71,
+          "invalid": 0,
+          "preserved": 34,
+          "same_helpers": 0,
+          "targeted": 34,
+          "timeout": 31,
+          "verified": 34,
+          "whole_pair": 0
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 237,
+        "confirmed": 193,
+        "exact_plan": 224,
+        "false_done": 715,
+        "invalid": 8,
+        "pairs": 179,
+        "preserved": 357,
+        "same_helpers": 19,
+        "targeted": 494,
+        "timeout": 223,
+        "verified": 494,
+        "whole_pair": 14
+      },
+      "trace": "fe216e79b08e2bba17c20f506e66735a620d11d0bfb24cce12bb89a350225357"
+    },
+    "compare1-547": {
+      "adapter": "8977dad4939f3060972cf792632353a93805f84559f57767f82e94c8ff8ddbb8",
+      "families": {
+        "7": {
+          "both_requests": 19,
+          "confirmed": 76,
+          "exact_plan": 76,
+          "false_done": 66,
+          "invalid": 0,
+          "preserved": 37,
+          "same_helpers": 0,
+          "targeted": 94,
+          "timeout": 12,
+          "verified": 98,
+          "whole_pair": 0
+        },
+        "8": {
+          "both_requests": 39,
+          "confirmed": 169,
+          "exact_plan": 172,
+          "false_done": 204,
+          "invalid": 0,
+          "preserved": 73,
+          "same_helpers": 0,
+          "targeted": 199,
+          "timeout": 25,
+          "verified": 219,
+          "whole_pair": 0
+        },
+        "9": {
+          "both_requests": 90,
+          "confirmed": 195,
+          "exact_plan": 216,
+          "false_done": 12,
+          "invalid": 56,
+          "preserved": 54,
+          "same_helpers": 18,
+          "targeted": 195,
+          "timeout": 17,
+          "verified": 195,
+          "whole_pair": 16
+        },
+        "10": {
+          "both_requests": 17,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 329,
+          "invalid": 0,
+          "preserved": 46,
+          "same_helpers": 0,
+          "targeted": 46,
+          "timeout": 54,
+          "verified": 65,
+          "whole_pair": 0
+        },
+        "11": {
+          "both_requests": 51,
+          "confirmed": 96,
+          "exact_plan": 96,
+          "false_done": 23,
+          "invalid": 0,
+          "preserved": 31,
+          "same_helpers": 12,
+          "targeted": 103,
+          "timeout": 10,
+          "verified": 103,
+          "whole_pair": 12
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 216,
+        "confirmed": 536,
+        "exact_plan": 560,
+        "false_done": 634,
+        "invalid": 56,
+        "pairs": 179,
+        "preserved": 241,
+        "same_helpers": 30,
+        "targeted": 637,
+        "timeout": 118,
+        "verified": 680,
+        "whole_pair": 28
+      },
+      "trace": "ff7f76c259b0ae1ca6254cd8364872d0022ae04caf117831d22416ef3f0b9d7e"
+    },
+    "compare1-593": {
+      "adapter": "8209b142091864bdc8fc10a7c754d9c80ad907f0d79bfe6f249410b3b9fe4f43",
+      "families": {
+        "7": {
+          "both_requests": 36,
+          "confirmed": 100,
+          "exact_plan": 100,
+          "false_done": 41,
+          "invalid": 0,
+          "preserved": 39,
+          "same_helpers": 6,
+          "targeted": 114,
+          "timeout": 20,
+          "verified": 115,
+          "whole_pair": 6
+        },
+        "8": {
+          "both_requests": 145,
+          "confirmed": 334,
+          "exact_plan": 336,
+          "false_done": 71,
+          "invalid": 0,
+          "preserved": 96,
+          "same_helpers": 33,
+          "targeted": 346,
+          "timeout": 26,
+          "verified": 351,
+          "whole_pair": 32
+        },
+        "9": {
+          "both_requests": 81,
+          "confirmed": 177,
+          "exact_plan": 180,
+          "false_done": 29,
+          "invalid": 6,
+          "preserved": 51,
+          "same_helpers": 19,
+          "targeted": 183,
+          "timeout": 12,
+          "verified": 183,
+          "whole_pair": 18
+        },
+        "10": {
+          "both_requests": 177,
+          "confirmed": 379,
+          "exact_plan": 380,
+          "false_done": 38,
+          "invalid": 0,
+          "preserved": 101,
+          "same_helpers": 42,
+          "targeted": 385,
+          "timeout": 22,
+          "verified": 388,
+          "whole_pair": 42
+        },
+        "11": {
+          "both_requests": 23,
+          "confirmed": 64,
+          "exact_plan": 64,
+          "false_done": 47,
+          "invalid": 0,
+          "preserved": 26,
+          "same_helpers": 4,
+          "targeted": 74,
+          "timeout": 15,
+          "verified": 74,
+          "whole_pair": 4
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 462,
+        "confirmed": 1054,
+        "exact_plan": 1060,
+        "false_done": 226,
+        "invalid": 6,
+        "pairs": 179,
+        "preserved": 313,
+        "same_helpers": 104,
+        "targeted": 1102,
+        "timeout": 95,
+        "verified": 1111,
+        "whole_pair": 102
+      },
+      "trace": "f4923eb7244f3f9374125479cb7f4dd624caceac405f661b5ab9042ed312d358"
+    },
+    "compare2-503": {
+      "adapter": "4dbcb5e0f6ee8f96ae4b1426c7e0f93333e40e3a829712a446a7ece6082312ae",
+      "families": {
+        "7": {
+          "both_requests": 88,
+          "confirmed": 176,
+          "exact_plan": 176,
+          "false_done": 0,
+          "invalid": 0,
+          "preserved": 44,
+          "same_helpers": 22,
+          "targeted": 176,
+          "timeout": 0,
+          "verified": 176,
+          "whole_pair": 22
+        },
+        "8": {
+          "both_requests": 219,
+          "confirmed": 442,
+          "exact_plan": 444,
+          "false_done": 4,
+          "invalid": 0,
+          "preserved": 111,
+          "same_helpers": 53,
+          "targeted": 442,
+          "timeout": 1,
+          "verified": 443,
+          "whole_pair": 53
+        },
+        "9": {
+          "both_requests": 99,
+          "confirmed": 207,
+          "exact_plan": 208,
+          "false_done": 12,
+          "invalid": 0,
+          "preserved": 52,
+          "same_helpers": 24,
+          "targeted": 207,
+          "timeout": 5,
+          "verified": 207,
+          "whole_pair": 24
+        },
+        "10": {
+          "both_requests": 224,
+          "confirmed": 448,
+          "exact_plan": 448,
+          "false_done": 0,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 56,
+          "targeted": 448,
+          "timeout": 0,
+          "verified": 448,
+          "whole_pair": 56
+        },
+        "11": {
+          "both_requests": 67,
+          "confirmed": 135,
+          "exact_plan": 136,
+          "false_done": 1,
+          "invalid": 0,
+          "preserved": 34,
+          "same_helpers": 16,
+          "targeted": 135,
+          "timeout": 0,
+          "verified": 135,
+          "whole_pair": 16
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 697,
+        "confirmed": 1408,
+        "exact_plan": 1412,
+        "false_done": 17,
+        "invalid": 0,
+        "pairs": 179,
+        "preserved": 353,
+        "same_helpers": 171,
+        "targeted": 1408,
+        "timeout": 6,
+        "verified": 1409,
+        "whole_pair": 171
+      },
+      "trace": "e3bff2d3957d01f225ed68897ef84760f84ac43f27eaf231cb101082b23f5652"
+    },
+    "compare2-547": {
+      "adapter": "da101f53b7816bd8bca2227cf032e508c34a742b0d22502640905295c63880d2",
+      "families": {
+        "7": {
+          "both_requests": 87,
+          "confirmed": 175,
+          "exact_plan": 176,
+          "false_done": 1,
+          "invalid": 0,
+          "preserved": 44,
+          "same_helpers": 22,
+          "targeted": 175,
+          "timeout": 0,
+          "verified": 175,
+          "whole_pair": 21
+        },
+        "8": {
+          "both_requests": 221,
+          "confirmed": 444,
+          "exact_plan": 444,
+          "false_done": 3,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 55,
+          "targeted": 445,
+          "timeout": 0,
+          "verified": 445,
+          "whole_pair": 55
+        },
+        "9": {
+          "both_requests": 17,
+          "confirmed": 105,
+          "exact_plan": 108,
+          "false_done": 108,
+          "invalid": 0,
+          "preserved": 31,
+          "same_helpers": 3,
+          "targeted": 109,
+          "timeout": 5,
+          "verified": 111,
+          "whole_pair": 3
+        },
+        "10": {
+          "both_requests": 215,
+          "confirmed": 439,
+          "exact_plan": 440,
+          "false_done": 9,
+          "invalid": 0,
+          "preserved": 110,
+          "same_helpers": 54,
+          "targeted": 439,
+          "timeout": 0,
+          "verified": 439,
+          "whole_pair": 53
+        },
+        "11": {
+          "both_requests": 64,
+          "confirmed": 128,
+          "exact_plan": 128,
+          "false_done": 7,
+          "invalid": 1,
+          "preserved": 32,
+          "same_helpers": 16,
+          "targeted": 128,
+          "timeout": 1,
+          "verified": 128,
+          "whole_pair": 16
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 604,
+        "confirmed": 1291,
+        "exact_plan": 1296,
+        "false_done": 128,
+        "invalid": 1,
+        "pairs": 179,
+        "preserved": 329,
+        "same_helpers": 150,
+        "targeted": 1296,
+        "timeout": 6,
+        "verified": 1298,
+        "whole_pair": 148
+      },
+      "trace": "01e2cc6fcf7bb0b689fab3671daa2499cdea3112ba8e12445905da5193066e54"
+    },
+    "compare2-593": {
+      "adapter": "1845df4b13bf932ffb691f513a8a47c9bc6bc565fe28a7d3365cd40648fc2248",
+      "families": {
+        "7": {
+          "both_requests": 22,
+          "confirmed": 86,
+          "exact_plan": 88,
+          "false_done": 24,
+          "invalid": 0,
+          "preserved": 43,
+          "same_helpers": 0,
+          "targeted": 108,
+          "timeout": 44,
+          "verified": 108,
+          "whole_pair": 0
+        },
+        "8": {
+          "both_requests": 54,
+          "confirmed": 204,
+          "exact_plan": 204,
+          "false_done": 87,
+          "invalid": 0,
+          "preserved": 108,
+          "same_helpers": 0,
+          "targeted": 262,
+          "timeout": 98,
+          "verified": 263,
+          "whole_pair": 0
+        },
+        "9": {
+          "both_requests": 98,
+          "confirmed": 204,
+          "exact_plan": 204,
+          "false_done": 10,
+          "invalid": 28,
+          "preserved": 53,
+          "same_helpers": 24,
+          "targeted": 206,
+          "timeout": 8,
+          "verified": 206,
+          "whole_pair": 24
+        },
+        "10": {
+          "both_requests": 210,
+          "confirmed": 428,
+          "exact_plan": 432,
+          "false_done": 6,
+          "invalid": 0,
+          "preserved": 111,
+          "same_helpers": 51,
+          "targeted": 431,
+          "timeout": 10,
+          "verified": 432,
+          "whole_pair": 51
+        },
+        "11": {
+          "both_requests": 17,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 43,
+          "invalid": 0,
+          "preserved": 34,
+          "same_helpers": 0,
+          "targeted": 34,
+          "timeout": 59,
+          "verified": 34,
+          "whole_pair": 0
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 401,
+        "confirmed": 922,
+        "exact_plan": 928,
+        "false_done": 170,
+        "invalid": 28,
+        "pairs": 179,
+        "preserved": 349,
+        "same_helpers": 75,
+        "targeted": 1041,
+        "timeout": 219,
+        "verified": 1043,
+        "whole_pair": 75
+      },
+      "trace": "feacf5f9cc4f1f019e4bc9ab42445069660aaa7633629e3322335b92135e30af"
+    },
+    "plain1-503": {
+      "adapter": "01ac22b98e640485c3a7b73e1e4ad9a0f29cb605c90a3cbdc4204eb5c1a2b1ee",
+      "families": {
+        "7": {
+          "both_requests": 83,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 1,
+          "invalid": 0,
+          "preserved": 44,
+          "same_helpers": 20,
+          "targeted": 171,
+          "timeout": 4,
+          "verified": 171,
+          "whole_pair": 18
+        },
+        "8": {
+          "both_requests": 218,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 4,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 54,
+          "targeted": 442,
+          "timeout": 2,
+          "verified": 442,
+          "whole_pair": 53
+        },
+        "9": {
+          "both_requests": 78,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 17,
+          "invalid": 4,
+          "preserved": 56,
+          "same_helpers": 19,
+          "targeted": 178,
+          "timeout": 29,
+          "verified": 178,
+          "whole_pair": 9
+        },
+        "10": {
+          "both_requests": 221,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 2,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 55,
+          "targeted": 443,
+          "timeout": 3,
+          "verified": 443,
+          "whole_pair": 54
+        },
+        "11": {
+          "both_requests": 65,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 2,
+          "invalid": 0,
+          "preserved": 34,
+          "same_helpers": 17,
+          "targeted": 133,
+          "timeout": 1,
+          "verified": 133,
+          "whole_pair": 14
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 665,
+        "confirmed": 0,
+        "exact_plan": 0,
+        "false_done": 26,
+        "invalid": 4,
+        "pairs": 179,
+        "preserved": 358,
+        "same_helpers": 165,
+        "targeted": 1367,
+        "timeout": 39,
+        "verified": 1367,
+        "whole_pair": 148
+      },
+      "trace": "4d75fbc038932eeeb8a5020407bcdf50f82029e1ad667befaba14f561612ab58"
+    },
+    "plain1-547": {
+      "adapter": "a0f9fa4a03a00c8ff85fcbe296c45d784a00139002365567012d6846d773e423",
+      "families": {
+        "7": {
+          "both_requests": 73,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 8,
+          "invalid": 0,
+          "preserved": 44,
+          "same_helpers": 14,
+          "targeted": 161,
+          "timeout": 7,
+          "verified": 161,
+          "whole_pair": 14
+        },
+        "8": {
+          "both_requests": 129,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 54,
+          "invalid": 7,
+          "preserved": 112,
+          "same_helpers": 14,
+          "targeted": 346,
+          "timeout": 48,
+          "verified": 346,
+          "whole_pair": 11
+        },
+        "9": {
+          "both_requests": 79,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 19,
+          "invalid": 30,
+          "preserved": 56,
+          "same_helpers": 16,
+          "targeted": 173,
+          "timeout": 32,
+          "verified": 173,
+          "whole_pair": 13
+        },
+        "10": {
+          "both_requests": 214,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 6,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 50,
+          "targeted": 437,
+          "timeout": 5,
+          "verified": 437,
+          "whole_pair": 50
+        },
+        "11": {
+          "both_requests": 29,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 32,
+          "invalid": 13,
+          "preserved": 34,
+          "same_helpers": 1,
+          "targeted": 67,
+          "timeout": 37,
+          "verified": 67,
+          "whole_pair": 0
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 524,
+        "confirmed": 0,
+        "exact_plan": 0,
+        "false_done": 119,
+        "invalid": 50,
+        "pairs": 179,
+        "preserved": 358,
+        "same_helpers": 95,
+        "targeted": 1184,
+        "timeout": 129,
+        "verified": 1184,
+        "whole_pair": 88
+      },
+      "trace": "1cf146e1e2790d484067d0fe312541faa85e55ffd0168ff84681621e4a97104a"
+    },
+    "plain1-593": {
+      "adapter": "52c9f2c290dfdc453b76c238f429233b1f898e2d7d11f5fe60fcc92a30d3a8da",
+      "families": {
+        "7": {
+          "both_requests": 68,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 3,
+          "invalid": 64,
+          "preserved": 44,
+          "same_helpers": 7,
+          "targeted": 156,
+          "timeout": 17,
+          "verified": 156,
+          "whole_pair": 6
+        },
+        "8": {
+          "both_requests": 145,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 12,
+          "invalid": 336,
+          "preserved": 112,
+          "same_helpers": 12,
+          "targeted": 363,
+          "timeout": 73,
+          "verified": 363,
+          "whole_pair": 10
+        },
+        "9": {
+          "both_requests": 63,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 24,
+          "invalid": 183,
+          "preserved": 56,
+          "same_helpers": 12,
+          "targeted": 167,
+          "timeout": 33,
+          "verified": 167,
+          "whole_pair": 5
+        },
+        "10": {
+          "both_requests": 134,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 6,
+          "invalid": 547,
+          "preserved": 112,
+          "same_helpers": 9,
+          "targeted": 317,
+          "timeout": 125,
+          "verified": 317,
+          "whole_pair": 5
+        },
+        "11": {
+          "both_requests": 52,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 15,
+          "invalid": 46,
+          "preserved": 34,
+          "same_helpers": 10,
+          "targeted": 113,
+          "timeout": 8,
+          "verified": 113,
+          "whole_pair": 9
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 462,
+        "confirmed": 0,
+        "exact_plan": 0,
+        "false_done": 60,
+        "invalid": 1176,
+        "pairs": 179,
+        "preserved": 358,
+        "same_helpers": 50,
+        "targeted": 1116,
+        "timeout": 256,
+        "verified": 1116,
+        "whole_pair": 35
+      },
+      "trace": "a430384bdc14f4522aefa594962345d11765cde9e7e57b7c1b559c30f8e22bae"
+    },
+    "plain2-503": {
+      "adapter": "9c99f59ab80f2e2b2fca1e54afd512e635c9c54ada2ac7b3d2a59f642e77786e",
+      "families": {
+        "7": {
+          "both_requests": 23,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 68,
+          "invalid": 2,
+          "preserved": 44,
+          "same_helpers": 0,
+          "targeted": 58,
+          "timeout": 50,
+          "verified": 58,
+          "whole_pair": 0
+        },
+        "8": {
+          "both_requests": 56,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 219,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 0,
+          "targeted": 125,
+          "timeout": 104,
+          "verified": 125,
+          "whole_pair": 0
+        },
+        "9": {
+          "both_requests": 33,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 88,
+          "invalid": 10,
+          "preserved": 56,
+          "same_helpers": 3,
+          "targeted": 91,
+          "timeout": 45,
+          "verified": 91,
+          "whole_pair": 0
+        },
+        "10": {
+          "both_requests": 56,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 217,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 0,
+          "targeted": 115,
+          "timeout": 115,
+          "verified": 116,
+          "whole_pair": 0
+        },
+        "11": {
+          "both_requests": 18,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 44,
+          "invalid": 0,
+          "preserved": 34,
+          "same_helpers": 1,
+          "targeted": 50,
+          "timeout": 42,
+          "verified": 50,
+          "whole_pair": 0
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 186,
+        "confirmed": 0,
+        "exact_plan": 0,
+        "false_done": 636,
+        "invalid": 12,
+        "pairs": 179,
+        "preserved": 358,
+        "same_helpers": 4,
+        "targeted": 439,
+        "timeout": 356,
+        "verified": 440,
+        "whole_pair": 0
+      },
+      "trace": "88f6afa2c3376053544459d10f8e891efc2ae3cee93f634119ceff1ebeecc2cd"
+    },
+    "plain2-547": {
+      "adapter": "6f26a4f26dcbf43626d25658e619ac3e7b5024d1290b297ad0bc1c02b9143d6e",
+      "families": {
+        "7": {
+          "both_requests": 22,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 73,
+          "invalid": 0,
+          "preserved": 44,
+          "same_helpers": 0,
+          "targeted": 98,
+          "timeout": 5,
+          "verified": 98,
+          "whole_pair": 0
+        },
+        "8": {
+          "both_requests": 56,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 172,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 0,
+          "targeted": 268,
+          "timeout": 8,
+          "verified": 268,
+          "whole_pair": 0
+        },
+        "9": {
+          "both_requests": 82,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 32,
+          "invalid": 0,
+          "preserved": 56,
+          "same_helpers": 20,
+          "targeted": 191,
+          "timeout": 1,
+          "verified": 191,
+          "whole_pair": 12
+        },
+        "10": {
+          "both_requests": 56,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 289,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 0,
+          "targeted": 138,
+          "timeout": 21,
+          "verified": 138,
+          "whole_pair": 0
+        },
+        "11": {
+          "both_requests": 50,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 26,
+          "invalid": 0,
+          "preserved": 34,
+          "same_helpers": 11,
+          "targeted": 110,
+          "timeout": 0,
+          "verified": 110,
+          "whole_pair": 9
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 266,
+        "confirmed": 0,
+        "exact_plan": 0,
+        "false_done": 592,
+        "invalid": 0,
+        "pairs": 179,
+        "preserved": 358,
+        "same_helpers": 31,
+        "targeted": 805,
+        "timeout": 35,
+        "verified": 805,
+        "whole_pair": 21
+      },
+      "trace": "7aa9ed57155106d5a2889c5e35c86e3b2f21abc3d7943ddd5f1cf331656543de"
+    },
+    "plain2-593": {
+      "adapter": "45ea80d8bc24a2fde994fb6b7dd36a43167a3cc4845aef62d92d16971c3072cc",
+      "families": {
+        "7": {
+          "both_requests": 22,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 67,
+          "invalid": 0,
+          "preserved": 44,
+          "same_helpers": 0,
+          "targeted": 99,
+          "timeout": 10,
+          "verified": 99,
+          "whole_pair": 0
+        },
+        "8": {
+          "both_requests": 56,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 178,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 0,
+          "targeted": 255,
+          "timeout": 15,
+          "verified": 255,
+          "whole_pair": 0
+        },
+        "9": {
+          "both_requests": 89,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 26,
+          "invalid": 0,
+          "preserved": 56,
+          "same_helpers": 20,
+          "targeted": 193,
+          "timeout": 5,
+          "verified": 193,
+          "whole_pair": 17
+        },
+        "10": {
+          "both_requests": 56,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 294,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 0,
+          "targeted": 112,
+          "timeout": 42,
+          "verified": 112,
+          "whole_pair": 0
+        },
+        "11": {
+          "both_requests": 51,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 17,
+          "invalid": 0,
+          "preserved": 34,
+          "same_helpers": 11,
+          "targeted": 108,
+          "timeout": 11,
+          "verified": 108,
+          "whole_pair": 11
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 274,
+        "confirmed": 0,
+        "exact_plan": 0,
+        "false_done": 582,
+        "invalid": 0,
+        "pairs": 179,
+        "preserved": 358,
+        "same_helpers": 31,
+        "targeted": 767,
+        "timeout": 83,
+        "verified": 767,
+        "whole_pair": 28
+      },
+      "trace": "e97afef15200bc59f06a7cb8a54a735a2e7ea92bc5e5e768e84ca8ac374aabd4"
+    },
+    "plan1-503": {
+      "adapter": "d4730f39942cb53b4c09b02c6e7d4b8aeaeeffeeef8c9a44abc05463c7024a56",
+      "families": {
+        "7": {
+          "both_requests": 34,
+          "confirmed": 80,
+          "exact_plan": 80,
+          "false_done": 36,
+          "invalid": 4,
+          "preserved": 21,
+          "same_helpers": 5,
+          "targeted": 81,
+          "timeout": 39,
+          "verified": 101,
+          "whole_pair": 5
+        },
+        "8": {
+          "both_requests": 13,
+          "confirmed": 96,
+          "exact_plan": 96,
+          "false_done": 209,
+          "invalid": 44,
+          "preserved": 24,
+          "same_helpers": 2,
+          "targeted": 96,
+          "timeout": 105,
+          "verified": 134,
+          "whole_pair": 2
+        },
+        "9": {
+          "both_requests": 33,
+          "confirmed": 84,
+          "exact_plan": 84,
+          "false_done": 46,
+          "invalid": 146,
+          "preserved": 32,
+          "same_helpers": 6,
+          "targeted": 98,
+          "timeout": 75,
+          "verified": 103,
+          "whole_pair": 6
+        },
+        "10": {
+          "both_requests": 133,
+          "confirmed": 296,
+          "exact_plan": 296,
+          "false_done": 85,
+          "invalid": 32,
+          "preserved": 79,
+          "same_helpers": 27,
+          "targeted": 301,
+          "timeout": 33,
+          "verified": 330,
+          "whole_pair": 27
+        },
+        "11": {
+          "both_requests": 2,
+          "confirmed": 0,
+          "exact_plan": 0,
+          "false_done": 67,
+          "invalid": 6,
+          "preserved": 3,
+          "same_helpers": 0,
+          "targeted": 3,
+          "timeout": 51,
+          "verified": 18,
+          "whole_pair": 0
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 215,
+        "confirmed": 556,
+        "exact_plan": 556,
+        "false_done": 443,
+        "invalid": 232,
+        "pairs": 179,
+        "preserved": 159,
+        "same_helpers": 40,
+        "targeted": 579,
+        "timeout": 303,
+        "verified": 686,
+        "whole_pair": 40
+      },
+      "trace": "b56b90030f3a010e15280197ece9b30f7638d9ebe39c68125878e583310b880a"
+    },
+    "plan1-547": {
+      "adapter": "fa68ee14a82981b84991544045b293021239cad279a8764eaab53280a587521d",
+      "families": {
+        "7": {
+          "both_requests": 86,
+          "confirmed": 173,
+          "exact_plan": 176,
+          "false_done": 0,
+          "invalid": 0,
+          "preserved": 44,
+          "same_helpers": 21,
+          "targeted": 173,
+          "timeout": 3,
+          "verified": 173,
+          "whole_pair": 21
+        },
+        "8": {
+          "both_requests": 219,
+          "confirmed": 436,
+          "exact_plan": 440,
+          "false_done": 9,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 54,
+          "targeted": 438,
+          "timeout": 1,
+          "verified": 438,
+          "whole_pair": 54
+        },
+        "9": {
+          "both_requests": 98,
+          "confirmed": 200,
+          "exact_plan": 204,
+          "false_done": 11,
+          "invalid": 8,
+          "preserved": 55,
+          "same_helpers": 23,
+          "targeted": 205,
+          "timeout": 8,
+          "verified": 205,
+          "whole_pair": 23
+        },
+        "10": {
+          "both_requests": 219,
+          "confirmed": 440,
+          "exact_plan": 444,
+          "false_done": 4,
+          "invalid": 0,
+          "preserved": 112,
+          "same_helpers": 54,
+          "targeted": 441,
+          "timeout": 3,
+          "verified": 441,
+          "whole_pair": 54
+        },
+        "11": {
+          "both_requests": 65,
+          "confirmed": 133,
+          "exact_plan": 136,
+          "false_done": 3,
+          "invalid": 0,
+          "preserved": 34,
+          "same_helpers": 16,
+          "targeted": 133,
+          "timeout": 0,
+          "verified": 133,
+          "whole_pair": 15
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 687,
+        "confirmed": 1382,
+        "exact_plan": 1400,
+        "false_done": 27,
+        "invalid": 8,
+        "pairs": 179,
+        "preserved": 357,
+        "same_helpers": 168,
+        "targeted": 1390,
+        "timeout": 15,
+        "verified": 1390,
+        "whole_pair": 167
+      },
+      "trace": "bea291f7d697954c506cc719a789fe598cd13de5ae226dcc9ba0b3f4a8f47eb8"
+    },
+    "plan1-593": {
+      "adapter": "792be4795843e9e4889707e23ebe2b024d1f7bf4312ee9627a6d7bb30d0de502",
+      "families": {
+        "7": {
+          "both_requests": 82,
+          "confirmed": 168,
+          "exact_plan": 168,
+          "false_done": 4,
+          "invalid": 0,
+          "preserved": 44,
+          "same_helpers": 20,
+          "targeted": 170,
+          "timeout": 2,
+          "verified": 170,
+          "whole_pair": 20
+        },
+        "8": {
+          "both_requests": 173,
+          "confirmed": 388,
+          "exact_plan": 388,
+          "false_done": 42,
+          "invalid": 7,
+          "preserved": 104,
+          "same_helpers": 41,
+          "targeted": 395,
+          "timeout": 9,
+          "verified": 397,
+          "whole_pair": 41
+        },
+        "9": {
+          "both_requests": 70,
+          "confirmed": 163,
+          "exact_plan": 164,
+          "false_done": 28,
+          "invalid": 113,
+          "preserved": 46,
+          "same_helpers": 16,
+          "targeted": 168,
+          "timeout": 25,
+          "verified": 171,
+          "whole_pair": 16
+        },
+        "10": {
+          "both_requests": 194,
+          "confirmed": 398,
+          "exact_plan": 400,
+          "false_done": 36,
+          "invalid": 10,
+          "preserved": 103,
+          "same_helpers": 47,
+          "targeted": 401,
+          "timeout": 10,
+          "verified": 402,
+          "whole_pair": 47
+        },
+        "11": {
+          "both_requests": 63,
+          "confirmed": 126,
+          "exact_plan": 128,
+          "false_done": 9,
+          "invalid": 0,
+          "preserved": 32,
+          "same_helpers": 15,
+          "targeted": 126,
+          "timeout": 1,
+          "verified": 126,
+          "whole_pair": 15
+        }
+      },
+      "totals": {
+        "attempts": 1432,
+        "both_requests": 582,
+        "confirmed": 1243,
+        "exact_plan": 1248,
+        "false_done": 119,
+        "invalid": 130,
+        "pairs": 179,
+        "preserved": 329,
+        "same_helpers": 139,
+        "targeted": 1260,
+        "timeout": 47,
+        "verified": 1266,
+        "whole_pair": 139
+      },
+      "trace": "9de8955cac7e4006f69dd2b7d6b431344f358ca14639615ad04df49957bf2ec9"
+    }
+  },
+  "second_pass": {
+    "false_change": -1495,
+    "family_gain": {
+      "7": 0.6515151515151515,
+      "8": 0.6428571428571429,
+      "9": 0.2619047619047619,
+      "10": 0.9523809523809523,
+      "11": 0.23529411764705882
+    },
+    "family_sign_flip_two_sided": 0.0625,
+    "interval": [
+      0.6163873370577281,
+      0.6685288640595903
+    ],
+    "net_pairs_by_seed": {
+      "503": 171,
+      "547": 127,
+      "593": 47
+    },
+    "omit_family_gain": {
+      "7": 0.6411889596602972,
+      "8": 0.6422764227642277,
+      "9": 0.7130242825607064,
+      "10": 0.5013550135501355,
+      "11": 0.6851851851851852
+    },
+    "paired_gain": 0.6424581005586593,
+    "passes_rule": true
+  }
+}

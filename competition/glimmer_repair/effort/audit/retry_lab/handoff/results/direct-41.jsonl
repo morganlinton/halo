@@ -1,0 +1,16 @@
+{"id": "0/0", "output": "SELECT team, AVG(2*w) FROM (SELECT team,SUM(fixed) AS w,SUM(tokens) AS t,COUNT(*) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "0/1", "output": "SELECT team, AVG(w) FROM (SELECT team,SUM(fixed) AS s,COUNT(*) AS n,tokens AS t FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "1/0", "output": "SELECT team, AVG(2.0*w) FROM (SELECT team,SUM(fixed) AS w,SUM(tokens) AS t,COUNT(*) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "1/1", "output": "SELECT team, AVG(2.0*w) FROM (SELECT team,SUM(fixed) AS w,SUM(tokens) AS t,COUNT(*) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "2/0", "output": "SELECT team, AVG(w) FROM (SELECT team,SUM(fixed) AS s,COUNT(*) AS n,tokens FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "2/1", "output": "SELECT team, AVG(w=n) FROM (SELECT team,fixed AS w,tokens AS t FROM logs) GROUP BY team"}
+{"id": "3/0", "output": "SELECT team, AVG(1-(1-w)*(1-v)) FROM (SELECT a.team,a.fixed AS w,b.fixed AS v FROM logs a JOIN logs b USING(ticket) WHERE a.team!=b.team) GROUP BY team"}
+{"id": "3/1", "output": "SELECT team, AVG(1-(1-w)*(1-v)) FROM (SELECT a.team,a.fixed AS w,b.fixed AS v FROM logs a JOIN logs b USING(ticket) WHERE a.team!=b.team) GROUP BY team"}
+{"id": "4/0", "output": "SELECT team, AVG(1.0*w*(n-w)/(n*(n-1))) FROM (SELECT team,SUM(fixed) AS w,COUNT(*) AS n,tokens AS t FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "4/1", "output": "SELECT team, AVG(CASE WHEN w=0 THEN o ELSE 0 END) FROM (SELECT team,SUM(fixed) AS w,SUM(tokens) AS o FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "5/0", "output": "SELECT team, AVG(2*w-n) FROM (SELECT team,SUM(fixed) AS w,COUNT(*) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "5/1", "output": "SELECT team, AVG(CASE WHEN w=0 THEN t ELSE 0 END) FROM (SELECT team,fixed AS w,tokens AS t FROM logs) GROUP BY team"}
+{"id": "6/0", "output": "SELECT team, AVG(w) FROM (SELECT team,SUM(fixed) AS s,COUNT(*) AS n,SUM(tokens) AS t FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "6/1", "output": "SELECT team, AVG(w) FROM (SELECT team,SUM(fixed*tokens) AS w,SUM(tokens) AS s FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "7/0", "output": "SELECT team, AVG(w) FROM (SELECT team,SUM(fixed) AS w,COUNT(*) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "7/1", "output": "SELECT team, AVG(1.0*w)/n FROM (SELECT team,SUM(fixed) AS w,SUM(tokens) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}

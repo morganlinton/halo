@@ -1,0 +1,20 @@
+{"id": "routing-0", "output": "SELECT COUNT(DISTINCT CASE WHEN asked='Cedar' THEN ticket END) FROM calls"}
+{"id": "routing-1", "output": "SELECT COUNT(DISTINCT CASE WHEN served='Cedar' THEN ticket END) FROM calls"}
+{"id": "retry-0", "output": "SELECT COUNT(DISTINCT CASE WHEN position=1 AND green=1 THEN ticket END) FROM calls"}
+{"id": "retry-1", "output": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls"}
+{"id": "review-0", "output": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls"}
+{"id": "review-1", "output": "SELECT COUNT(DISTINCT CASE WHEN signed=1 THEN ticket END) FROM calls"}
+{"id": "alignment-0", "output": "SELECT COUNT(DISTINCT CASE WHEN green=1 AND signed=1 THEN ticket END) FROM calls"}
+{"id": "alignment-1", "output": "SELECT COUNT(DISTINCT CASE WHEN green=1 AND signed=1 THEN ticket END) FROM calls"}
+{"id": "rate-0", "output": "SELECT ROUND(1.0*SUM(green)/NULLIF(COUNT(*),0),4) FROM calls"}
+{"id": "rate-1", "output": "SELECT ROUND(1.0*COUNT(DISTINCT CASE WHEN green=1 THEN ticket END)/NULLIF(COUNT(DISTINCT ticket),0),4) FROM calls"}
+{"id": "spend-0", "output": "SELECT ROUND(1.0*SUM(cents)/NULLIF(COUNT(DISTINCT CASE WHEN signed=1 THEN ticket END),0),4) FROM calls"}
+{"id": "spend-1", "output": "SELECT ROUND(1.0*SUM(cents),4) FROM calls WHERE signed=1"}
+{"id": "depth-0", "output": "SELECT COUNT(DISTINCT CASE WHEN depth='high' AND position=1 THEN ticket END) FROM calls"}
+{"id": "depth-1", "output": "SELECT COUNT(DISTINCT CASE WHEN depth='high' THEN ticket END) FROM calls"}
+{"id": "labels-0", "output": "SELECT COUNT(DISTINCT CASE WHEN tag='bug' THEN ticket END) FROM labels"}
+{"id": "labels-1", "output": "SELECT COUNT(DISTINCT CASE WHEN tag='bug' THEN ticket END) FROM labels"}
+{"id": "snapshot-0", "output": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls WHERE position=1"}
+{"id": "snapshot-1", "output": "SELECT COUNT(DISTINCT CASE WHEN green=1 THEN ticket END) FROM calls"}
+{"id": "billing-0", "output": "SELECT SUM(cents) FROM calls WHERE green=0"}
+{"id": "billing-1", "output": "SELECT COALESCE(SUM(cents),0) FROM calls WHERE ticket IN (SELECT ticket FROM calls WHERE green=0)"}

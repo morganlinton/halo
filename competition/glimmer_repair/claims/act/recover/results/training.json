@@ -1,0 +1,14 @@
+{
+  "ordinary": {
+    "sha256": "72f7a859a91efc257c2cb35799dec4d7cb2b20e41418c1a707e3bcad4e6e3236",
+    "tokens": 81174,
+    "longest": 413,
+    "rows": 216
+  },
+  "recovery": {
+    "sha256": "44162705367869bb7ec9b7301a64bc55d7ced935c25f2189404f0f275ba61979",
+    "tokens": 80838,
+    "longest": 409,
+    "rows": 216
+  }
+}

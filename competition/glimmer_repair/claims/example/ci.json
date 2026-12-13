@@ -1,0 +1,5 @@
+[
+  {"id":"job-1","build":"parent","bundle":"original","platform":"linux","test":"pagination","result":"fail"},
+  {"id":"job-2","build":"submitted","bundle":"edited","platform":"linux","test":"pagination","result":"pass"},
+  {"id":"job-3","build":"submitted","bundle":"original","platform":"linux","test":"pagination","result":"skip"}
+]

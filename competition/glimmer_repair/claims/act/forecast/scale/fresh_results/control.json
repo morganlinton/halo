@@ -1,0 +1,65 @@
+{
+  "agreement": {
+    "attempts": 128,
+    "verified": 96,
+    "whole_pair": 8,
+    "withheld": 32,
+    "wrong": 0
+  },
+  "external": {
+    "attempts": 128,
+    "verified": 124,
+    "whole_pair": 15,
+    "withheld": 4,
+    "wrong": 0
+  },
+  "external_guided": {
+    "attempts": 128,
+    "verified": 100,
+    "whole_pair": 9,
+    "withheld": 28,
+    "wrong": 0
+  },
+  "external_selected": {
+    "attempts": 128,
+    "verified": 72,
+    "whole_pair": 6,
+    "withheld": 56,
+    "wrong": 0
+  },
+  "guided": {
+    "attempts": 128,
+    "verified": 107,
+    "whole_pair": 10,
+    "withheld": 12,
+    "wrong": 9
+  },
+  "majority": {
+    "attempts": 128,
+    "verified": 100,
+    "whole_pair": 9,
+    "withheld": 24,
+    "wrong": 4
+  },
+  "second": {
+    "attempts": 128,
+    "verified": 112,
+    "whole_pair": 12,
+    "withheld": 12,
+    "wrong": 4
+  },
+  "selected_first": {
+    "attempts": 128,
+    "verified": 73,
+    "whole_pair": 6,
+    "withheld": 39,
+    "wrong": 16
+  },
+  "third": {
+    "attempts": 128,
+    "verified": 96,
+    "whole_pair": 8,
+    "withheld": 24,
+    "wrong": 8
+  }
+}

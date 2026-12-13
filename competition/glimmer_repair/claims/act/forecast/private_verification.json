@@ -1,0 +1,79 @@
+{
+  "checks": {
+    "git cat-file -t 7229a27f": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.48,
+      "summary": [
+        "commit"
+      ]
+    },
+    "python3 -m competition.glimmer_repair.claims.act.forecast.boundaries.archive": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.18,
+      "summary": [
+        "{\"categories\": {\"change\": 607, \"issue\": 1075, \"reference\": 982, \"release\": 346, \"source\": 547}, \"pages\": 3557, \"searches\": 2297}"
+      ]
+    },
+    "python3 -m competition.glimmer_repair.claims.act.forecast.boundaries.catalog": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.17,
+      "summary": [
+        "{\"additional_edge_checks\": 1152, \"apis\": 48, \"boundary_inputs\": 208, \"keep\": 256, \"pairs\": 64, \"switch\": 256}"
+      ]
+    },
+    "python3 -m competition.glimmer_repair.claims.act.forecast.boundaries.overlap": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 2.19,
+      "summary": [
+        "{\"boundary_wordings\": 128, \"fresh_wordings\": 32, \"historical_strings\": 8671, \"prior_matches\": 0, \"recent_requests\": 2944}"
+      ]
+    },
+    "python3 -m competition.glimmer_repair.claims.act.forecast.measurements": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 3.23,
+      "summary": [
+        "Verified headline, 3 paired rehearsals and 3875 repair study points."
+      ]
+    },
+    "python3 -m competition.glimmer_repair.claims.act.forecast.replay_studies --all": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 194.47,
+      "summary": [
+        "}"
+      ]
+    },
+    "python3 -m competition.glimmer_repair.claims.act.forecast.scale.example": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 0.21,
+      "summary": [
+        "Try 'I'. Expected '4'. Wrappers returned ['I', 'I']."
+      ]
+    },
+    "python3 -m pytest -q --import-mode=importlib competition/glimmer_repair": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 188.51,
+      "summary": [
+        "315 passed, 3 warnings, 11 subtests passed in 183.77s (0:03:03)"
+      ]
+    },
+    "ruff check .": {
+      "exit": 0,
+      "failures": [],
+      "seconds": 1.03,
+      "summary": [
+        "All checks passed!"
+      ]
+    }
+  },
+  "commit": "68a56cb84d36698eaa06521c9a7aa673455c4618",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "provider": "Modal CPU"
+}

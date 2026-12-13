@@ -1,0 +1,111 @@
+{
+  "base": {
+    "matched_questions": {
+      "both": 3,
+      "wide_only": 7,
+      "long_only": 0,
+      "neither": 2
+    },
+    "wrong_but_matches_other_twin_on_every_log": []
+  },
+  "vanilla-41": {
+    "matched_questions": {
+      "both": 7,
+      "wide_only": 4,
+      "long_only": 1,
+      "neither": 0
+    },
+    "wrong_but_matches_other_twin_on_every_log": [
+      "long-0-repeatability-1"
+    ]
+  },
+  "paired-41": {
+    "matched_questions": {
+      "both": 5,
+      "wide_only": 5,
+      "long_only": 1,
+      "neither": 1
+    },
+    "wrong_but_matches_other_twin_on_every_log": [
+      "long-0-repeatability-1",
+      "long-1-repeatability-1"
+    ]
+  },
+  "shuffled-41": {
+    "matched_questions": {
+      "both": 4,
+      "wide_only": 5,
+      "long_only": 1,
+      "neither": 2
+    },
+    "wrong_but_matches_other_twin_on_every_log": [
+      "long-0-repeatability-1"
+    ]
+  },
+  "vanilla-42": {
+    "matched_questions": {
+      "both": 2,
+      "wide_only": 0,
+      "long_only": 2,
+      "neither": 8
+    },
+    "wrong_but_matches_other_twin_on_every_log": []
+  },
+  "paired-42": {
+    "matched_questions": {
+      "both": 5,
+      "wide_only": 4,
+      "long_only": 1,
+      "neither": 2
+    },
+    "wrong_but_matches_other_twin_on_every_log": [
+      "long-0-repeatability-1",
+      "long-1-repeatability-1"
+    ]
+  },
+  "shuffled-42": {
+    "matched_questions": {
+      "both": 5,
+      "wide_only": 5,
+      "long_only": 0,
+      "neither": 2
+    },
+    "wrong_but_matches_other_twin_on_every_log": []
+  },
+  "vanilla-43": {
+    "matched_questions": {
+      "both": 5,
+      "wide_only": 6,
+      "long_only": 1,
+      "neither": 0
+    },
+    "wrong_but_matches_other_twin_on_every_log": [
+      "long-0-repeatability-1",
+      "long-1-repeatability-1"
+    ]
+  },
+  "paired-43": {
+    "matched_questions": {
+      "both": 6,
+      "wide_only": 4,
+      "long_only": 0,
+      "neither": 2
+    },
+    "wrong_but_matches_other_twin_on_every_log": [
+      "long-0-repeatability-1",
+      "long-1-repeatability-1"
+    ]
+  },
+  "shuffled-43": {
+    "matched_questions": {
+      "both": 6,
+      "wide_only": 5,
+      "long_only": 1,
+      "neither": 0
+    },
+    "wrong_but_matches_other_twin_on_every_log": [
+      "long-0-repeatability-1",
+      "long-1-repeatability-1"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "pairs": 48,
+    "requests": 96,
+    "sha256": "03fd991182506a34f5cc9d5a15def24b7c4d2d4f84d884fc35cc9e681d10da7a",
+    "verified_installations": 384,
+    "working_controls": 96
+  },
+  "final": {
+    "pairs": 179,
+    "requests": 358,
+    "sha256": "aa077d52ccce106143ec101d30721ce390c28f68783e3f9b89eacdd9b301cf9e",
+    "verified_installations": 1432,
+    "working_controls": 358
+  },
+  "train": {
+    "pairs": 419,
+    "requests": 838,
+    "sha256": "db526dd0075099dfd34c53cf80d20d1e6db2c64d40aeff7be1b4499a5fe6bc0b",
+    "verified_installations": 3352,
+    "working_controls": 838
+  }
+}

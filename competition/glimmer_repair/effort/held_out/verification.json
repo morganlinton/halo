@@ -1,0 +1,37 @@
+{
+  "job": {
+    "stage": "COMPLETED",
+    "running_seconds": 773,
+    "url": "https://huggingface.co/jobs/morganlinton/6b11c1a89a452457e186159a",
+    "start": "2026-12-03 19:23:26.822000+00:00",
+    "end": "2026-12-03 19:36:20.729000+00:00"
+  },
+  "source_commit": "1c2415d1",
+  "source_archive_sha256": "4371d60cd21be1ec2d97aa14a1faf027f928c87cdf4999050f486bc1ee4cca89",
+  "runs": {
+    "base": {
+      "predictions_sha256": "5523691b3cc25b839bacd5848f7ff25c10cc356112646680f09d0cb5767ad0c3",
+      "pairs": 4
+    },
+    "vanilla-41": {
+      "predictions_sha256": "86bcffbe7d904f4fd4050a7c36c89589846826536c25190a3de2887336f28c37",
+      "pairs": 14
+    },
+    "base-repeat-42": {
+      "predictions_sha256": "5523691b3cc25b839bacd5848f7ff25c10cc356112646680f09d0cb5767ad0c3",
+      "pairs": 4
+    },
+    "vanilla-41-repeat-42": {
+      "predictions_sha256": "86bcffbe7d904f4fd4050a7c36c89589846826536c25190a3de2887336f28c37",
+      "pairs": 14
+    },
+    "base-repeat-43": {
+      "predictions_sha256": "5523691b3cc25b839bacd5848f7ff25c10cc356112646680f09d0cb5767ad0c3",
+      "pairs": 4
+    },
+    "vanilla-41-repeat-43": {
+      "predictions_sha256": "86bcffbe7d904f4fd4050a7c36c89589846826536c25190a3de2887336f28c37",
+      "pairs": 14
+    }
+  }
+}

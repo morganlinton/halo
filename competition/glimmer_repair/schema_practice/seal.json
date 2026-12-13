@@ -1,0 +1,12 @@
+{
+  "training": {
+    "fixed/paired.jsonl": "16df589d7384f14b16f9f376023a70cd3ea129994154810395a1c557d61f39c9",
+    "fixed/vanilla.jsonl": "75ddcc2eab9ae76cc774766565969c90cc4c0badf194284fe78d244d1dd655d9",
+    "rotate/paired.jsonl": "57a0cbe4dbc310f13cd355defc29b34d94dbf41a712109a8b7fd13d348b9af58",
+    "rotate/vanilla.jsonl": "96558df0157a58848138d92cb261b88cfc648a8605c58841b5352c10497727fb"
+  },
+  "dev": {
+    "quiz": "9dd7d82b99bbab3a368225ee98b01147e167f393183eea3d92d5193d585f5e1b",
+    "prompts": "842a730507ccded577e11b7eefff2a34379ae9bc162e953d0be1f93a31b3c56e"
+  }
+}

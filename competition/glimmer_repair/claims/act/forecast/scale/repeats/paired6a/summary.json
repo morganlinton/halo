@@ -1,0 +1,40 @@
+{
+  "base": {
+    "totals": {
+      "attempts": 1432,
+      "both_requests": 0,
+      "confirmed": 0,
+      "exact_plan": 444,
+      "false_done": 0,
+      "invalid": 9432,
+      "pairs": 179,
+      "preserved": 0,
+      "same_helpers": 0,
+      "targeted": 0,
+      "timeout": 1432,
+      "verified": 0,
+      "whole_pair": 0
+    },
+    "trace": "19a3c42c7cfa2aa9bac607e1c9d7d4ad077f3df945bd790ba439030595efa480"
+  },
+  "job": "6b15826cdccc34da9459bbc9",
+  "seconds": 2057,
+  "trained": {
+    "totals": {
+      "attempts": 1432,
+      "both_requests": 215,
+      "confirmed": 556,
+      "exact_plan": 556,
+      "false_done": 443,
+      "invalid": 232,
+      "pairs": 179,
+      "preserved": 159,
+      "same_helpers": 40,
+      "targeted": 579,
+      "timeout": 303,
+      "verified": 686,
+      "whole_pair": 40
+    },
+    "trace": "b56b90030f3a010e15280197ece9b30f7638d9ebe39c68125878e583310b880a"
+  }
+}

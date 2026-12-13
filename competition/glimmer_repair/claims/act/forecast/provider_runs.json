@@ -1,0 +1,433 @@
+{
+  "as_of_utc": "2026-12-06T16:44:42.138427+00:00",
+  "hf_assumed_usd_hour": 5,
+  "hf_seconds": 65772,
+  "jobs": {
+    "docbase607doceval": {
+      "id": "6b157b79dccc34da9459a141",
+      "provider": "Hugging Face",
+      "seconds": 1689,
+      "status": "COMPLETED"
+    },
+    "docplain607doceval": {
+      "id": "6b157f465f905d9800614284",
+      "provider": "Hugging Face",
+      "seconds": 1517,
+      "status": "COMPLETED"
+    },
+    "docplain607docfit": {
+      "id": "6b1575a7dccc34da945985d0",
+      "provider": "Hugging Face",
+      "seconds": 2339,
+      "status": "COMPLETED"
+    },
+    "docplain613doceval": {
+      "id": "6b157f46dccc34da9459af04",
+      "provider": "Hugging Face",
+      "seconds": 1460,
+      "status": "COMPLETED"
+    },
+    "docplain613docfit": {
+      "id": "6b1575a75f905d9800611aa1",
+      "provider": "Hugging Face",
+      "seconds": 2274,
+      "status": "COMPLETED"
+    },
+    "docplain619doceval": {
+      "id": "6b157f465f905d9800614285",
+      "provider": "Hugging Face",
+      "seconds": 1505,
+      "status": "COMPLETED"
+    },
+    "docplain619docfit": {
+      "id": "6b1575a75f905d9800611aa0",
+      "provider": "Hugging Face",
+      "seconds": 2293,
+      "status": "COMPLETED"
+    },
+    "docpredict607doceval": {
+      "id": "ap-b9OIglnO21YKJ02UIiPKqp",
+      "posted_usd": "2.50546907",
+      "provider": "Modal"
+    },
+    "docpredict607docfit": {
+      "id": "ap-6OYFxDpwCY1O6SwVOc6Fa3",
+      "posted_usd": "3.71633788",
+      "provider": "Modal"
+    },
+    "docpredict613doceval": {
+      "id": "ap-kJQVFBHySK0QSFo0Gy1lK3",
+      "posted_usd": "1.74622079",
+      "provider": "Modal"
+    },
+    "docpredict613docfit": {
+      "id": "ap-ISxidtcbIzng8oPJaCCyX7",
+      "posted_usd": "4.07768830",
+      "provider": "Modal"
+    },
+    "docpredict619doceval": {
+      "id": "ap-T99nvuAloUQ6ttMDfbgFii",
+      "posted_usd": "2.37998662",
+      "provider": "Modal"
+    },
+    "docpredict619docfit": {
+      "id": "ap-F4PQ8mu7JKTpXLL3N19yrN",
+      "posted_usd": "3.96680529",
+      "provider": "Modal"
+    },
+    "general6": {
+      "id": "ap-i3d5EH6C9PxePZwSCGUki0",
+      "posted_usd": "0.32198529",
+      "provider": "Modal"
+    },
+    "paired6a": {
+      "id": "6b15826cdccc34da9459bbc9",
+      "provider": "Hugging Face",
+      "seconds": 2165,
+      "status": "COMPLETED"
+    },
+    "paired6b": {
+      "id": "6b1585745f905d9800615a11",
+      "provider": "Hugging Face",
+      "seconds": 2057,
+      "status": "COMPLETED"
+    },
+    "paired6c": {
+      "id": "ap-KPkmFDGUi3lVXtZuaThqV8",
+      "posted_usd": "0",
+      "provider": "Modal"
+    },
+    "recbase701receval": {
+      "id": "6b157b79dccc34da9459a13f",
+      "provider": "Hugging Face",
+      "seconds": 495,
+      "status": "COMPLETED"
+    },
+    "recordinary701receval": {
+      "id": "ap-oLIWn09rqGj9MlghDz2sv7",
+      "posted_usd": "1.47348290",
+      "provider": "Modal"
+    },
+    "recordinary701recfit": {
+      "id": "ap-U3t59JLfipBfuzOoj8kmkJ",
+      "posted_usd": "1.80672044",
+      "provider": "Modal"
+    },
+    "recordinary709receval": {
+      "id": "6b157df4dccc34da9459aa69",
+      "provider": "Hugging Face",
+      "seconds": 691,
+      "status": "COMPLETED"
+    },
+    "recordinary709recfit": {
+      "id": "6b157a445f905d9800613174",
+      "provider": "Hugging Face",
+      "seconds": 858,
+      "status": "COMPLETED"
+    },
+    "recordinary719receval": {
+      "id": "6b157df45f905d9800613e17",
+      "provider": "Hugging Face",
+      "seconds": 637,
+      "status": "COMPLETED"
+    },
+    "recordinary719recfit": {
+      "id": "6b157a445f905d9800613179",
+      "provider": "Hugging Face",
+      "seconds": 864,
+      "status": "COMPLETED"
+    },
+    "recretry701receval": {
+      "id": "ap-0LXLAenqscCQDSaMylFi3C",
+      "posted_usd": "1.20134564",
+      "provider": "Modal"
+    },
+    "recretry701recfit": {
+      "id": "ap-OcfQ564hOh5xV3ZvnVoGQg",
+      "posted_usd": "1.54105505",
+      "provider": "Modal"
+    },
+    "recretry709receval": {
+      "id": "6b157d9adccc34da9459a957",
+      "provider": "Hugging Face",
+      "seconds": 740,
+      "status": "COMPLETED"
+    },
+    "recretry709recfit": {
+      "id": "6b157a445f905d9800613173",
+      "provider": "Hugging Face",
+      "seconds": 770,
+      "status": "COMPLETED"
+    },
+    "recretry719receval": {
+      "id": "6b157df4dccc34da9459aa68",
+      "provider": "Hugging Face",
+      "seconds": 546,
+      "status": "COMPLETED"
+    },
+    "recretry719recfit": {
+      "id": "6b157a44dccc34da94599d0c",
+      "provider": "Hugging Face",
+      "seconds": 876,
+      "status": "COMPLETED"
+    },
+    "scbase1503activedev": {
+      "id": "ap-I9LWfocDKSCqLp0i3GHheM",
+      "posted_usd": "0.60876964",
+      "provider": "Modal"
+    },
+    "scbase1503dev": {
+      "id": "ap-eQ8tLlOQz1QnKxt88BoX73",
+      "posted_usd": "0.53850472",
+      "provider": "Modal"
+    },
+    "scbase1503final": {
+      "id": "ap-GGJ2qsVhsfVKVm7eMA39BA",
+      "posted_usd": "1.49506977",
+      "provider": "Modal"
+    },
+    "scbase1503guideddev": {
+      "id": "ap-OG8NHPE0kB2vaX0R1ZQ76U",
+      "posted_usd": "0.82572627",
+      "provider": "Modal"
+    },
+    "scbase1503guidedfinal": {
+      "id": "ap-P2MWC6jqcm6Na3ruDtWFp2",
+      "posted_usd": "1.85047136",
+      "provider": "Modal"
+    },
+    "scbase1503hidden": {
+      "id": "ap-GE9N8lVwiNPo4WrcuKMegV",
+      "posted_usd": "0.91263675",
+      "provider": "Modal"
+    },
+    "sccompare1503activedev": {
+      "id": "6b157823dccc34da9459952d",
+      "provider": "Hugging Face",
+      "seconds": 299,
+      "status": "COMPLETED"
+    },
+    "sccompare1503final": {
+      "id": "6b157b81dccc34da9459a16b",
+      "provider": "Hugging Face",
+      "seconds": 937,
+      "status": "COMPLETED"
+    },
+    "sccompare1503fit": {
+      "id": "6b156e4edccc34da94594bb3",
+      "provider": "Hugging Face",
+      "seconds": 2686,
+      "status": "COMPLETED"
+    },
+    "sccompare1503guideddev": {
+      "id": "6b157823dccc34da9459952f",
+      "provider": "Hugging Face",
+      "seconds": 372,
+      "status": "COMPLETED"
+    },
+    "sccompare1503hidden": {
+      "id": "6b157823dccc34da9459952e",
+      "provider": "Hugging Face",
+      "seconds": 268,
+      "status": "COMPLETED"
+    },
+    "sccompare1547final": {
+      "id": "6b157b815f905d98006135b7",
+      "provider": "Hugging Face",
+      "seconds": 982,
+      "status": "COMPLETED"
+    },
+    "sccompare1547fit": {
+      "id": "6b156e4edccc34da94594baf",
+      "provider": "Hugging Face",
+      "seconds": 2904,
+      "status": "COMPLETED"
+    },
+    "sccompare1593final": {
+      "id": "6b157b81dccc34da9459a169",
+      "provider": "Hugging Face",
+      "seconds": 923,
+      "status": "COMPLETED"
+    },
+    "sccompare1593fit": {
+      "id": "6b156e4e5f905d980060e16a",
+      "provider": "Hugging Face",
+      "seconds": 2681,
+      "status": "COMPLETED"
+    },
+    "sccompare2503final": {
+      "id": "ap-jUncAH5qnG13XNpjzq0DOS",
+      "posted_usd": "0.81183879",
+      "provider": "Modal"
+    },
+    "sccompare2503fit": {
+      "id": "ap-WchXNwPg0fq02iXryXyLAr",
+      "posted_usd": "8.32027369",
+      "provider": "Modal"
+    },
+    "sccompare2547final": {
+      "id": "ap-UqDXI4C8FuhDrQRvifeVrz",
+      "posted_usd": "1.38176830",
+      "provider": "Modal"
+    },
+    "sccompare2547fit": {
+      "id": "ap-RjqRPJAqlIpco1Tc6fhFUl",
+      "posted_usd": "7.66149153",
+      "provider": "Modal"
+    },
+    "sccompare2593final": {
+      "id": "6b15840a5f905d9800615452",
+      "provider": "Hugging Face",
+      "seconds": 989,
+      "status": "COMPLETED"
+    },
+    "sccompare2593fit": {
+      "id": "ap-9xYNMwGQTDfJVZrNdtwUe7",
+      "posted_usd": "8.61176815",
+      "provider": "Modal"
+    },
+    "scplain1503activedev": {
+      "id": "6b1577785f905d980061275b",
+      "provider": "Hugging Face",
+      "seconds": 295,
+      "status": "COMPLETED"
+    },
+    "scplain1503final": {
+      "id": "6b157b79dccc34da9459a140",
+      "provider": "Hugging Face",
+      "seconds": 830,
+      "status": "COMPLETED"
+    },
+    "scplain1503fit": {
+      "id": "6b156e4edccc34da94594bb0",
+      "provider": "Hugging Face",
+      "seconds": 2514,
+      "status": "COMPLETED"
+    },
+    "scplain1503guideddev": {
+      "id": "6b1577785f905d9800612759",
+      "provider": "Hugging Face",
+      "seconds": 303,
+      "status": "COMPLETED"
+    },
+    "scplain1503hidden": {
+      "id": "6b1577785f905d980061275a",
+      "provider": "Hugging Face",
+      "seconds": 249,
+      "status": "COMPLETED"
+    },
+    "scplain1547final": {
+      "id": "6b157b815f905d98006135b5",
+      "provider": "Hugging Face",
+      "seconds": 811,
+      "status": "COMPLETED"
+    },
+    "scplain1547fit": {
+      "id": "6b156e4e5f905d980060e16c",
+      "provider": "Hugging Face",
+      "seconds": 2402,
+      "status": "COMPLETED"
+    },
+    "scplain1593final": {
+      "id": "6b157b81dccc34da9459a16c",
+      "provider": "Hugging Face",
+      "seconds": 1068,
+      "status": "COMPLETED"
+    },
+    "scplain1593fit": {
+      "id": "6b156e4e5f905d980060e16b",
+      "provider": "Hugging Face",
+      "seconds": 2534,
+      "status": "COMPLETED"
+    },
+    "scplain2503final": {
+      "id": "6b1582f7dccc34da9459bd6f",
+      "provider": "Hugging Face",
+      "seconds": 938,
+      "status": "COMPLETED"
+    },
+    "scplain2503fit": {
+      "id": "6b156e815f905d980060e2f6",
+      "provider": "Hugging Face",
+      "seconds": 5214,
+      "status": "COMPLETED"
+    },
+    "scplain2547dev": {
+      "id": "6b1581d7dccc34da9459b94a",
+      "provider": "Hugging Face",
+      "seconds": 246,
+      "status": "COMPLETED"
+    },
+    "scplain2547final": {
+      "id": "6b1581d7dccc34da9459b948",
+      "provider": "Hugging Face",
+      "seconds": 816,
+      "status": "COMPLETED"
+    },
+    "scplain2547fit": {
+      "id": "6b156e81dccc34da94594d3b",
+      "provider": "Hugging Face",
+      "seconds": 4763,
+      "status": "COMPLETED"
+    },
+    "scplain2593final": {
+      "id": "6b1582ca5f905d9800614f71",
+      "provider": "Hugging Face",
+      "seconds": 819,
+      "status": "COMPLETED"
+    },
+    "scplain2593fit": {
+      "id": "6b156e815f905d980060e2f5",
+      "provider": "Hugging Face",
+      "seconds": 5153,
+      "status": "COMPLETED"
+    },
+    "scplan1503activedev": {
+      "id": "ap-C7vtE39jzk6ahceaHIyIKW",
+      "posted_usd": "0.87937019",
+      "provider": "Modal"
+    },
+    "scplan1503final": {
+      "id": "ap-oGf3XfNYLwLpR9jKP9YvYz",
+      "posted_usd": "1.94066491",
+      "provider": "Modal"
+    },
+    "scplan1503fit": {
+      "id": "ap-7kr4qlWpuacPl8bbiDa8cR",
+      "posted_usd": "4.65022083",
+      "provider": "Modal"
+    },
+    "scplan1503guideddev": {
+      "id": "ap-Z3woJUi9UHeNLLpndflR25",
+      "posted_usd": "0.85089602",
+      "provider": "Modal"
+    },
+    "scplan1503hidden": {
+      "id": "ap-yBE7UBCN6zBRquGStg4vag",
+      "posted_usd": "0.83970490",
+      "provider": "Modal"
+    },
+    "scplan1547final": {
+      "id": "ap-sbguUG05ymAUTBZmbewa6l",
+      "posted_usd": "1.63370607",
+      "provider": "Modal"
+    },
+    "scplan1547fit": {
+      "id": "ap-o7UCPsOiTIPwLjbQFHOVhD",
+      "posted_usd": "4.21304620",
+      "provider": "Modal"
+    },
+    "scplan1593final": {
+      "id": "ap-lzfBg6rT8vs8dwnEWYjQTH",
+      "posted_usd": "1.90774093",
+      "provider": "Modal"
+    },
+    "scplan1593fit": {
+      "id": "ap-lU1BUXZOHRwOXVudjgGgym",
+      "posted_usd": "4.45834907",
+      "provider": "Modal"
+    }
+  },
+  "modal_last_hour_start_utc": "2026-12-06T15:00:00",
+  "modal_posted_usd": "79.12911536"
+}

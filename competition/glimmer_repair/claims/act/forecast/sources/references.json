@@ -1,0 +1,284 @@
+{
+  "provider": "Linkup",
+  "date": "2026-12-06",
+  "playground_deep": [
+    {
+      "query": "Python pathlib PurePath.suffix and suffixes single dot changed 3.14 official docs and changelog GitHub issue",
+      "official_links": [
+        "https://docs.python.org/3/library/pathlib.html",
+        "https://github.com/python/cpython/blob/main/Doc/library/pathlib.rst",
+        "https://github.com/python/cpython/issues/121347",
+        "https://github.com/python/cpython/issues/140490",
+        "https://github.com/python/cpython/issues/82805",
+        "https://github.com/python/cpython/pull/118952"
+      ]
+    },
+    {
+      "query": "Python urllib.parse.parse_qsl separator semicolon change 3.10 official docs changelog security backport",
+      "official_links": [
+        "https://docs.python.org/3.10/library/urllib.parse.html",
+        "https://docs.python.org/3.8/library/urllib.parse.html?highlight=urlparse",
+        "https://docs.python.org/3/library/urllib.parse.html"
+      ]
+    },
+    {
+      "query": "Python re.escape changed 3.7 punctuation underscore official docs and GitHub issue",
+      "official_links": [
+        "https://docs.python.org/release/3.7.14/whatsnew/changelog.html",
+        "https://github.com/python/cpython/commit/5908300e4b0891fc5ab8bd24fba8fac72012eaa7",
+        "https://github.com/python/cpython/issues/74181",
+        "https://github.com/python/cpython/issues/82475"
+      ]
+    },
+    {
+      "query": "Python str.removeprefix removesuffix vs lstrip rstrip official docs PEP 616 empty suffix",
+      "official_links": [
+        "https://docs.python.org/3/builtins/stdtypes.html",
+        "https://peps.python.org/pep-0616/"
+      ]
+    },
+    {
+      "query": "packaging.utils.canonicalize_version strip_trailing_zero signature version added changelog GitHub packaging",
+      "official_links": [
+        "https://github.com/pypa/packaging/blob/78c2a5e4f5c04fd782a5729d93892c3a3eafe365/src/packaging/utils.py",
+        "https://packaging.pypa.io/en/stable/changelog.html",
+        "https://packaging.pypa.io/en/stable/utils.html"
+      ]
+    },
+    {
+      "query": "Python shlex.split None changed 3.12 and shlex.join docs changelog",
+      "official_links": [
+        "https://docs.python.org/2/whatsnew/2.5.html",
+        "https://docs.python.org/3.12/library/shlex.html",
+        "https://docs.python.org/3.12/whatsnew/3.12.html?highlight=distutils",
+        "https://docs.python.org/3.15/library/shlex.html",
+        "https://docs.python.org/3/library/shlex.html",
+        "https://docs.python.org/ko/3.11/library/shlex.html"
+      ]
+    },
+    {
+      "query": "Python pathlib PurePath.match full_match recursive wildcard case_sensitive 3.13 official docs GitHub issue",
+      "official_links": [
+        "https://docs.python.org/3.12/library/pathlib.html",
+        "https://docs.python.org/3.13/library/pathlib.html",
+        "https://docs.python.org/bn-in/3.13/library/pathlib.html",
+        "https://docs.python.org/zh-cn/3/library/pathlib.html",
+        "https://github.com/python/cpython/issues/139282",
+        "https://github.com/python/cpython/issues/139580",
+        "https://github.com/python/cpython/issues/73435"
+      ]
+    },
+    {
+      "query": "Python ipaddress IPv4Address leading zeros version 3.9.5 docs changelog GitHub",
+      "official_links": [
+        "https://docs.python.org/3.9/library/ipaddress.html",
+        "https://docs.python.org/3/library/ipaddress.html",
+        "https://docs.python.org/release/3.9.5/whatsnew/changelog.html",
+        "https://github.com/python/cpython/blob/3.9/Doc/whatsnew/3.9.rst",
+        "https://github.com/python/cpython/commit/5374fbc31446364bf5f12e5ab88c5493c35eaf04"
+      ]
+    }
+  ],
+  "direct_standard": [
+    "site:docs.python.org 3.14 pathlib single dot suffix"
+  ],
+  "references": [
+    {
+      "id": 0,
+      "url": "https://docs.python.org/3.14/library/pathlib.html",
+      "sha256": "5c1ba920174e680a51719eb60f268cca0af7a6523f54049064e08c1ad258c8a6",
+      "length": 86294
+    },
+    {
+      "id": 1,
+      "url": "https://github.com/python/cpython/issues/82805",
+      "sha256": "caa6d45c502e60879c702c80ec93a66090bbc3a72dde61f26ad669229fd66e90",
+      "length": 16499
+    },
+    {
+      "id": 2,
+      "url": "https://github.com/python/cpython/pull/118952",
+      "sha256": "4288a494769ad8dc32bdc7e386779f72db2a7be2d12c93eb5050e0fb2c2b5e6f",
+      "length": 11701
+    },
+    {
+      "id": 3,
+      "url": "https://docs.python.org/3.10/library/urllib.parse.html",
+      "sha256": "1b2fbeb7dc1788b4ef63672b511bdf516932a023144dd263a422059c80034aa7",
+      "length": 38550
+    },
+    {
+      "id": 4,
+      "url": "https://docs.python.org/release/3.9.2/whatsnew/changelog.html",
+      "sha256": "fc605295cf02c94f80c132fb037ed1371a648f3751208c91cb505f3d6e4842e3",
+      "length": 1486026
+    },
+    {
+      "id": 5,
+      "url": "https://docs.python.org/3/library/re.html",
+      "sha256": "191cad259eeed13fde673ccfe6d91c559416609ff983240f646584b57dc8af14",
+      "length": 85792
+    },
+    {
+      "id": 6,
+      "url": "https://github.com/python/cpython/issues/74181",
+      "sha256": "d54a21892d4b49469e38fca9547f211115627290b43e79038bc1a23738881291",
+      "length": 13659
+    },
+    {
+      "id": 7,
+      "url": "https://docs.python.org/3/library/ipaddress.html",
+      "sha256": "686b213057177bc51b0a1b16535c427026883b9e995726935cc3d811ee09c3fe",
+      "length": 51696
+    },
+    {
+      "id": 8,
+      "url": "https://docs.python.org/release/3.9.5/whatsnew/changelog.html",
+      "sha256": "20ddcd1b9313849b84ca2c8c0e4782b9228504d89b33a602bf3ff1f51d108b73",
+      "length": 1507751
+    },
+    {
+      "id": 9,
+      "url": "https://github.com/python/cpython/commit/5374fbc31446364bf5f12e5ab88c5493c35eaf04",
+      "sha256": "0f6a36c7afe9c47c112fafbcdf385ff3d3a4ef283099a8242cd13c715adff0d0",
+      "length": 11159
+    },
+    {
+      "id": 10,
+      "url": "https://docs.python.org/3.13/library/pathlib.html",
+      "sha256": "ea49e1105bf1bea2962ecb30a4b2bf9bf72387fb617be82f292653574234989b",
+      "length": 77080
+    },
+    {
+      "id": 11,
+      "url": "https://peps.python.org/pep-0616/",
+      "sha256": "48056a1f3ab77ffde04abd4f2cf3d5d1bb2e6506186a922c0ec472907679d0ea",
+      "length": 16189
+    },
+    {
+      "id": 12,
+      "url": "https://packaging.pypa.io/en/stable/changelog.html",
+      "sha256": "b643106146d57f0a1d42041a424160097a5bfbfb0d99612c22786da31bd58a61",
+      "length": 72299
+    },
+    {
+      "id": 13,
+      "url": "https://docs.python.org/3.12/library/shlex.html",
+      "sha256": "9bf3047fe8091c3d729394404c8993ed07b3327b5ed4753d87cd1bad1c7e9f46",
+      "length": 23225
+    },
+    {
+      "id": 14,
+      "query": "CPython date.fromisoformat basic compact date accepted 3.11 official documentation changelog and GitHub issue",
+      "refs": [
+        {
+          "url": "https://docs.python.org/3.14/library/datetime.html",
+          "sha256": "cb16a5098a23926e40fc480d0017da9ec2bad44bc22873d3292511dc47b6f418"
+        },
+        {
+          "url": "https://github.com/python/cpython/issues/80010",
+          "sha256": "7ab3f26615d6c9fae53b3b09a2d525a9acacd65bc3c7174e574e64979c126a6d"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "query": "CPython bytes.fromhex accepts ASCII bytes 3.14 official documentation changelog and GitHub issue",
+      "refs": [
+        {
+          "url": "https://docs.python.org/3.14/library/stdtypes.html",
+          "sha256": "f62a347c809202fe1498773e5a0fb4a13e3bc9d6cd87842bbf29fcf7710e7799"
+        },
+        {
+          "url": "https://github.com/python/cpython/issues/129349",
+          "sha256": "2c6cd8c8ee15d866f05d51ca912c3078a6acb9fdc1f53f33301c826f8034d0b6"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "query": "CPython mode ties first encountered 3.8 StatisticsError official documentation changelog and GitHub issue",
+      "refs": [
+        {
+          "url": "https://docs.python.org/3.14/library/statistics.html",
+          "sha256": "b385e51b01e5be6137721677e05aedc49ffefda3131fea97dc77ab7ed8edd9db"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "query": "CPython factorial integral floats rejected 3.10 official documentation changelog and GitHub issue",
+      "refs": [
+        {
+          "url": "https://docs.python.org/3.14/library/math.html",
+          "sha256": "0b61059a88415f4883e7e683257a00977b324d85ce6ad3e1a322b809fcff675e"
+        },
+        {
+          "url": "https://github.com/python/cpython/issues/81496",
+          "sha256": "6942724567c73c76007a5ae56a18de2f003a6da3da51bf4503260af101fcb698"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "query": "CPython int string underscore grouping 3.6 official documentation changelog and GitHub issue",
+      "refs": [
+        {
+          "url": "https://docs.python.org/3.14/library/functions.html",
+          "sha256": "47ed89d8cbb498bb103935fd2c3cafa59ccecbbf6942d22b7cd3b01b4cbdb1d7"
+        },
+        {
+          "url": "https://github.com/python/cpython/issues/70519",
+          "sha256": "516338913b519c3d63c2659240246c5452c74dda06d95fac032c5a52ee08d849"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "query": "CPython str.replace count keyword 3.13 official documentation changelog and GitHub issue",
+      "refs": [
+        {
+          "url": "https://docs.python.org/3.14/library/stdtypes.html",
+          "sha256": "f62a347c809202fe1498773e5a0fb4a13e3bc9d6cd87842bbf29fcf7710e7799"
+        },
+        {
+          "url": "https://github.com/python/cpython/issues/106487",
+          "sha256": "26e1aa96d984402dc57b9da5fdda5396606d2985e2697aeebfa1ae99379560f5"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "query": "CPython loads accepts bytes 3.6 official documentation changelog and GitHub issue",
+      "refs": [
+        {
+          "url": "https://docs.python.org/3.14/library/json.html",
+          "sha256": "82f5158ac1882f0e97fc4ecd35250559cc9ac2f646ffc3805d401fc966299bd6"
+        },
+        {
+          "url": "https://github.com/python/cpython/issues/55185",
+          "sha256": "8e8f8edec9036aaa3719908ed2d1da93b0f9d44ec4189e970a5f5186c33daf5b"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "query": "CPython reversed dict keys 3.8 official documentation changelog and GitHub issue",
+      "refs": [
+        {
+          "url": "https://docs.python.org/3.14/library/stdtypes.html",
+          "sha256": "f62a347c809202fe1498773e5a0fb4a13e3bc9d6cd87842bbf29fcf7710e7799"
+        },
+        {
+          "url": "https://github.com/python/cpython/issues/77643",
+          "sha256": "74edc413243fda4f2c966feb66e1c5734ac4e6ead0ff96b530f76770aa493e0f"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "url": "https://docs.python.org/3.9/library/urllib.parse.html",
+      "sha256": "e9016d6c06dce5af6b7e4a44346b333f66b8293d2990a276cfcee6f8e69e82b7"
+    }
+  ]
+}

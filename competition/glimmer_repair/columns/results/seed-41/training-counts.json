@@ -1,0 +1,28 @@
+{
+  "columns-vanilla-41": {
+    "steps": 22,
+    "epoch": 1.0,
+    "training": {
+      "train_runtime": "212.8",
+      "train_samples_per_second": "1.805",
+      "train_steps_per_second": "0.103",
+      "train_loss": "0.1219",
+      "parallelism/dp_size": 1,
+      "num_unmasked_output_tokens_seen": 35632,
+      "epoch": "1"
+    }
+  },
+  "columns-paired-41": {
+    "steps": 22,
+    "epoch": 1.0,
+    "training": {
+      "train_runtime": "103.1",
+      "train_samples_per_second": "1.862",
+      "train_steps_per_second": "0.213",
+      "train_loss": "0.07128",
+      "parallelism/dp_size": 1,
+      "num_unmasked_output_tokens_seen": 35632,
+      "epoch": "1"
+    }
+  }
+}

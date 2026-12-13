@@ -1,0 +1,14 @@
+{
+  "ordinary": {
+    "rows": 180,
+    "tokens": 71332,
+    "longest": 457,
+    "sha256": "86d07b6a9597a12bb5ef51b189083396be5c49308c7597dea53989b702337896"
+  },
+  "varied": {
+    "rows": 180,
+    "tokens": 71540,
+    "longest": 457,
+    "sha256": "e07020723cf5f7bced23a637f6f448698c40b577937daf1fa6b60d7cdec62463"
+  }
+}

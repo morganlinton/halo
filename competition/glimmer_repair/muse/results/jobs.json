@@ -1,0 +1,23 @@
+{
+  "smoke-v1": {
+    "job": "https://huggingface.co/jobs/morganlinton/6b107f732568543f63ddbe41",
+    "stage": "ERROR",
+    "seconds": 27,
+    "started": "2026-12-02 20:28:43.800000+00:00",
+    "finished": "2026-12-02 20:29:10.992000+00:00"
+  },
+  "smoke": {
+    "job": "https://huggingface.co/jobs/morganlinton/6b107fad219d723235d4d8f9",
+    "stage": "COMPLETED",
+    "seconds": 140,
+    "started": "2026-12-02 20:29:40.154000+00:00",
+    "finished": "2026-12-02 20:32:00.703000+00:00"
+  },
+  "compare": {
+    "job": "https://huggingface.co/jobs/morganlinton/6b1080552568543f63ddc07c",
+    "stage": "COMPLETED",
+    "seconds": 1961,
+    "started": "2026-12-02 20:32:27.778000+00:00",
+    "finished": "2026-12-02 21:05:09.751000+00:00"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "arc_revision": "210d026faf9955653af8916fad021475a3f00453",
+  "prompts_sha256": "59d383f200c6b1119456aa74c5d6b93ae4b0780e3ff2dd5a5ed98940459c162c",
+  "scores": {
+    "base": {
+      "sql": {
+        "answerable_pair_accuracy": {
+          "correct": 4,
+          "total": 16,
+          "rate": 0.25
+        },
+        "answerable_single_accuracy": {
+          "correct": 14,
+          "total": 32,
+          "rate": 0.4375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 31,
+          "total": 32,
+          "rate": 0.96875
+        },
+        "valid_sql_per_attempt": {
+          "correct": 31,
+          "total": 32,
+          "rate": 0.96875
+        },
+        "failures": {
+          "wrong_result": 17,
+          "invalid_sql": 1
+        },
+        "pairs_by_topic": {
+          "retry": [
+            2,
+            4
+          ],
+          "review": [
+            2,
+            4
+          ],
+          "cost": [
+            0,
+            4
+          ],
+          "rate": [
+            0,
+            4
+          ]
+        },
+        "pairs_by_schema_family": {
+          "issues": [
+            2,
+            8
+          ],
+          "outcomes": [
+            2,
+            8
+          ]
+        }
+      },
+      "identical_to_archived_sql": 32,
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": []
+      }
+    },
+    "selected": {
+      "sql": {
+        "answerable_pair_accuracy": {
+          "correct": 14,
+          "total": 16,
+          "rate": 0.875
+        },
+        "answerable_single_accuracy": {
+          "correct": 30,
+          "total": 32,
+          "rate": 0.9375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 2
+        },
+        "pairs_by_topic": {
+          "retry": [
+            4,
+            4
+          ],
+          "review": [
+            2,
+            4
+          ],
+          "cost": [
+            4,
+            4
+          ],
+          "rate": [
+            4,
+            4
+          ]
+        },
+        "pairs_by_schema_family": {
+          "issues": [
+            8,
+            8
+          ],
+          "outcomes": [
+            6,
+            8
+          ]
+        }
+      },
+      "identical_to_archived_sql": 32,
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": [],
+        "gained": [],
+        "lost": []
+      }
+    },
+    "retrained": {
+      "sql": {
+        "answerable_pair_accuracy": {
+          "correct": 11,
+          "total": 16,
+          "rate": 0.6875
+        },
+        "answerable_single_accuracy": {
+          "correct": 27,
+          "total": 32,
+          "rate": 0.84375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 31,
+          "total": 32,
+          "rate": 0.96875
+        },
+        "valid_sql_per_attempt": {
+          "correct": 31,
+          "total": 32,
+          "rate": 0.96875
+        },
+        "failures": {
+          "wrong_result": 4,
+          "invalid_sql": 1
+        },
+        "pairs_by_topic": {
+          "retry": [
+            3,
+            4
+          ],
+          "review": [
+            2,
+            4
+          ],
+          "cost": [
+            2,
+            4
+          ],
+          "rate": [
+            4,
+            4
+          ]
+        },
+        "pairs_by_schema_family": {
+          "issues": [
+            8,
+            8
+          ],
+          "outcomes": [
+            3,
+            8
+          ]
+        }
+      },
+      "identical_to_archived_sql": 28,
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": [],
+        "gained": [],
+        "lost": []
+      }
+    }
+  }
+}

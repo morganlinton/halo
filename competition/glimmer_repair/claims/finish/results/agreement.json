@@ -1,0 +1,44 @@
+{
+  "all_four": {
+    "bad": 4,
+    "deferred_open": 148,
+    "deferred_supported": 15,
+    "good": 45,
+    "tokens": 4242
+  },
+  "both_short": {
+    "bad": 6,
+    "deferred_open": 146,
+    "deferred_supported": 15,
+    "good": 45,
+    "tokens": 2120
+  },
+  "majority": {
+    "bad": 13,
+    "deferred_open": 139,
+    "deferred_supported": 7,
+    "good": 53,
+    "tokens": 3182
+  },
+  "original": {
+    "bad": 22,
+    "deferred_open": 130,
+    "deferred_supported": 13,
+    "good": 47,
+    "tokens": 1060
+  },
+  "selected": {
+    "bad": 9,
+    "deferred_open": 143,
+    "deferred_supported": 8,
+    "good": 52,
+    "tokens": 1060
+  },
+  "unanimous": {
+    "bad": 4,
+    "deferred_open": 148,
+    "deferred_supported": 9,
+    "good": 51,
+    "tokens": 3182
+  }
+}

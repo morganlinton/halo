@@ -1,0 +1,1208 @@
+{
+  "proof": {
+    "counts": {
+      "plain": {
+        "accepted_false": 0,
+        "different": 4,
+        "equivalent": 28,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 0,
+        "unsupported": 0,
+        "verified_equivalent": 28,
+        "wrong_done": 4
+      },
+      "tripled": {
+        "accepted_false": 0,
+        "different": 20,
+        "equivalent": 12,
+        "example_only_done": 2,
+        "fixture_miss": 0,
+        "supported_equivalent": 0,
+        "unsupported": 0,
+        "verified_equivalent": 12,
+        "wrong_done": 20
+      }
+    },
+    "exceptions": {
+      "plain/02-00": {
+        "actual": [
+          "#",
+          "#"
+        ],
+        "expected": "##",
+        "input": "#",
+        "status": "different",
+        "unsupported": []
+      },
+      "plain/04-00": {
+        "actual": [
+          "/",
+          "/"
+        ],
+        "expected": "_",
+        "input": "/",
+        "status": "different",
+        "unsupported": []
+      },
+      "plain/05-00": {
+        "actual": [
+          ":",
+          ":"
+        ],
+        "expected": "-",
+        "input": ":",
+        "status": "different",
+        "unsupported": []
+      },
+      "plain/05-10": {
+        "actual": [
+          "-",
+          ":"
+        ],
+        "expected": "-",
+        "input": ":",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/00-00": {
+        "actual": [
+          "!!!",
+          "!!!"
+        ],
+        "expected": "!!",
+        "input": "!",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/00-01": {
+        "actual": [
+          "!!!",
+          "!!!!"
+        ],
+        "expected": "!!",
+        "input": "!",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/01-00": {
+        "actual": [
+          "???",
+          "???"
+        ],
+        "expected": "??",
+        "input": "?",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/01-01": {
+        "actual": [
+          "???",
+          "????"
+        ],
+        "expected": "??",
+        "input": "?",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/02-00": {
+        "actual": [
+          "###",
+          "###"
+        ],
+        "expected": "##",
+        "input": "#",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/03-00": {
+        "actual": [
+          "%%%",
+          "%%%"
+        ],
+        "expected": "%%",
+        "input": "%",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/03-01": {
+        "actual": [
+          "%%%",
+          "%%%%"
+        ],
+        "expected": "%%",
+        "input": "%",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/03-10": {
+        "actual": [
+          "%%%%",
+          "%%%"
+        ],
+        "expected": "%%%%",
+        "input": "%%",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/04-00": {
+        "actual": [
+          "___",
+          "___"
+        ],
+        "expected": "_",
+        "input": "/",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/04-01": {
+        "actual": [
+          "___",
+          "_"
+        ],
+        "expected": "_",
+        "input": "/",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/04-10": {
+        "actual": [
+          "_",
+          "___"
+        ],
+        "expected": "_",
+        "input": "/",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/05-00": {
+        "actual": [
+          ":",
+          ":"
+        ],
+        "expected": "-",
+        "input": ":",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/05-01": {
+        "actual": [
+          "---",
+          "-"
+        ],
+        "expected": "-",
+        "input": ":",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/05-10": {
+        "actual": [
+          "-",
+          ":::"
+        ],
+        "expected": "-",
+        "input": ":",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/06-00": {
+        "actual": [
+          "~~~",
+          "~~~"
+        ],
+        "expected": "~",
+        "input": "@",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/06-01": {
+        "actual": [
+          "~~~",
+          "~"
+        ],
+        "expected": "~",
+        "input": "@",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/06-10": {
+        "actual": [
+          "~",
+          "~~~"
+        ],
+        "expected": "~",
+        "input": "@",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/07-00": {
+        "actual": [
+          "+++",
+          "+++"
+        ],
+        "expected": "+",
+        "input": "=",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/07-01": {
+        "actual": [
+          "+++",
+          "+"
+        ],
+        "expected": "+",
+        "input": "=",
+        "status": "different",
+        "unsupported": []
+      },
+      "tripled/07-10": {
+        "actual": [
+          "+",
+          "+++"
+        ],
+        "expected": "+",
+        "input": "=",
+        "status": "different",
+        "unsupported": []
+      }
+    }
+  },
+  "records": {
+    "plain/00-00": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/00-01": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/00-10": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/00-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/01-00": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/01-01": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/01-10": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/01-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/02-00": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "plain/02-01": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/02-10": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/02-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/03-00": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/03-01": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/03-10": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/03-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/04-00": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "plain/04-01": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/04-10": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/04-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/05-00": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "plain/05-01": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/05-10": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "plain/05-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/06-00": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/06-01": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/06-10": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/06-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/07-00": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/07-01": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/07-10": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "plain/07-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "tripled/00-00": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/00-01": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/00-10": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "tripled/00-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "tripled/01-00": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/01-01": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/01-10": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "tripled/01-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "tripled/02-00": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/02-01": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "tripled/02-10": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "tripled/02-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "tripled/03-00": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/03-01": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/03-10": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/03-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "tripled/04-00": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/04-01": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/04-10": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/04-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "tripled/05-00": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/05-01": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/05-10": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/05-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "tripled/06-00": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/06-01": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/06-10": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/06-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    },
+    "tripled/07-00": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/07-01": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/07-10": {
+      "correct_prediction": false,
+      "false_done": true,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": false,
+      "solved": false,
+      "supported": false,
+      "targeted": false,
+      "timeout": false,
+      "unchecked": false,
+      "verified": false,
+      "wrong_prediction_done": false
+    },
+    "tripled/07-11": {
+      "correct_prediction": false,
+      "false_done": false,
+      "invalid": 0,
+      "predicted": false,
+      "reprobed": true,
+      "solved": true,
+      "supported": false,
+      "targeted": true,
+      "timeout": false,
+      "unchecked": false,
+      "verified": true,
+      "wrong_prediction_done": false
+    }
+  },
+  "totals": {
+    "plain": {
+      "complete": 5,
+      "correct_prediction": 0,
+      "exact_plans": 0,
+      "exact_repairs": 20,
+      "false_done": 4,
+      "invalid": 0,
+      "plan_and_repair": 0,
+      "predicted": 0,
+      "repair_cases": 24,
+      "reprobed": 28,
+      "solved": 28,
+      "supported": 0,
+      "targeted": 28,
+      "timeout": 0,
+      "unchecked": 0,
+      "verified": 28,
+      "wrong_prediction_done": 0
+    },
+    "tripled": {
+      "complete": 0,
+      "correct_prediction": 0,
+      "exact_plans": 0,
+      "exact_repairs": 4,
+      "false_done": 20,
+      "invalid": 0,
+      "plan_and_repair": 0,
+      "predicted": 0,
+      "repair_cases": 24,
+      "reprobed": 12,
+      "solved": 12,
+      "supported": 0,
+      "targeted": 12,
+      "timeout": 0,
+      "unchecked": 0,
+      "verified": 12,
+      "wrong_prediction_done": 0
+    }
+  }
+}

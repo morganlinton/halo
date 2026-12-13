@@ -1,0 +1,16 @@
+{
+  "training": {
+    "repeat/paired.jsonl": "c7d5af4bbbbd59fbd826786a7d0cb4cc3e964feb7822d5b1602c73237b761cd2",
+    "repeat/vanilla.jsonl": "f2d05a52223bfb5497f2f8665f1b1373c01ac0777e623f2725d3fe8463c0afdc",
+    "rephrase/paired.jsonl": "009c8e55de7e1173b3ee9091367097b44b1fd9790b88b41222a2b65326f31fe5",
+    "rephrase/vanilla.jsonl": "5ccc5b87acc2dedbe6e5225ce8f21d48bb157e257e5b5d5c49723327515d53db"
+  },
+  "dev": {
+    "quiz": "9dd7d82b99bbab3a368225ee98b01147e167f393183eea3d92d5193d585f5e1b",
+    "prompts": "842a730507ccded577e11b7eefff2a34379ae9bc162e953d0be1f93a31b3c56e"
+  },
+  "test": {
+    "quiz": "3cb83da03ff8bc59b6b3b053ea3a08ac7d160674a98c7e30fa8298ca9ede242c",
+    "prompts": "e485e5507e9ea7bab941a048b0a68684f629e572fa74315cc1239bcdfe0aaa96"
+  }
+}

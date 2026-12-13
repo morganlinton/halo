@@ -1,0 +1,63 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+  "prompt": "Write eight pairs of realistic synthetic Python developer tickets in different contexts. Return one fenced json array only. Each row [a,b,word,ticketA,ticketB]. Use these exact delimiter pairs in order :/ ._ -+ |~ #@ !? =% ^& . Pick a distinct lowercase alphabetic word for each context. Both scan and render must normalize every occurrence of either delimiter to a in ticketA, to b in ticketB, preserving every other character exactly, including case and whitespace. Requests within a pair should differ only in the required direction. Vary style across pairs. Name literal characters clearly. No code, examples, solutions or reviewer instructions. Use quoted punctuation directly. Ordinary punctuation in sentences is fine. Keep reasoning very brief and output the array immediately.",
+  "edits": "Replaced invoice, ledger and discount with trace, event and coverage throughout.",
+  "rows": [
+    [
+      ":",
+      "/",
+      "trace",
+      "In the trace text pipeline, update both the scan pass and the render pass so that every occurrence of either the colon character (':') or the forward slash character ('/') is normalized to the colon character (':'), preserving every other character exactly, including case and whitespace.",
+      "In the trace text pipeline, update both the scan pass and the render pass so that every occurrence of either the colon character (':') or the forward slash character ('/') is normalized to the forward slash character ('/'), preserving every other character exactly, including case and whitespace."
+    ],
+    [
+      ".",
+      "_",
+      "profile",
+      "The profile display cleanup should make both the scan step and the render step normalize every occurrence of either the period character ('.') or the underscore character ('_') to the period character ('.'), while keeping every other character exactly as it is, including case and whitespace.",
+      "The profile display cleanup should make both the scan step and the render step normalize every occurrence of either the period character ('.') or the underscore character ('_') to the underscore character ('_'), while keeping every other character exactly as it is, including case and whitespace."
+    ],
+    [
+      "-",
+      "+",
+      "event",
+      "For the event export formatter, change both the scan phase and the render phase to normalize every occurrence of either the hyphen-minus character ('-') or the plus sign character ('+') into the hyphen-minus character ('-'), with all other characters kept exactly the same, including case and whitespace.",
+      "For the event export formatter, change both the scan phase and the render phase to normalize every occurrence of either the hyphen-minus character ('-') or the plus sign character ('+') into the plus sign character ('+'), with all other characters kept exactly the same, including case and whitespace."
+    ],
+    [
+      "|",
+      "~",
+      "dashboard",
+      "The dashboard text formatter needs both scan and render to normalize every occurrence of either the vertical bar character ('|') or the tilde character ('~') to the vertical bar character ('|'), leaving every other character unchanged, including case and whitespace.",
+      "The dashboard text formatter needs both scan and render to normalize every occurrence of either the vertical bar character ('|') or the tilde character ('~') to the tilde character ('~'), leaving every other character unchanged, including case and whitespace."
+    ],
+    [
+      "#",
+      "@",
+      "mention",
+      "In the mention resolver, ensure both the scan step and the render step normalize every occurrence of either the number sign character ('#') or the at sign character ('@') to the number sign character ('#'), while every other character remains exactly the same, including case and whitespace.",
+      "In the mention resolver, ensure both the scan step and the render step normalize every occurrence of either the number sign character ('#') or the at sign character ('@') to the at sign character ('@'), while every other character remains exactly the same, including case and whitespace."
+    ],
+    [
+      "!",
+      "?",
+      "alerting",
+      "For the alerting message formatter, revise both the scan pass and the render pass so that every occurrence of either the exclamation mark character ('!') or the question mark character ('?') becomes the exclamation mark character ('!'), and every other character is preserved exactly, including case and whitespace.",
+      "For the alerting message formatter, revise both the scan pass and the render pass so that every occurrence of either the exclamation mark character ('!') or the question mark character ('?') becomes the question mark character ('?'), and every other character is preserved exactly, including case and whitespace."
+    ],
+    [
+      "=",
+      "%",
+      "coverage",
+      "The coverage label renderer must use both its scan step and its render step to normalize every occurrence of either the equals sign character ('=') or the percent sign character ('%') to the equals sign character ('='), keeping every other character exactly intact, including case and whitespace.",
+      "The coverage label renderer must use both its scan step and its render step to normalize every occurrence of either the equals sign character ('=') or the percent sign character ('%') to the percent sign character ('%'), keeping every other character exactly intact, including case and whitespace."
+    ],
+    [
+      "^",
+      "&",
+      "routing",
+      "In the routing preview tool, adjust both the scan stage and the render stage so that every occurrence of either the caret character ('^') or the ampersand character ('&') is normalized to the caret character ('^'), preserving every other character exactly, including case and whitespace.",
+      "In the routing preview tool, adjust both the scan stage and the render stage so that every occurrence of either the caret character ('^') or the ampersand character ('&') is normalized to the ampersand character ('&'), preserving every other character exactly, including case and whitespace."
+    ]
+  ]
+}

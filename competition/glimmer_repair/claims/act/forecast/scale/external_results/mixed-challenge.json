@@ -1,0 +1,22 @@
+{
+  "guided_base": {
+    "challenge_passed_correct": 1032,
+    "challenge_passed_wrong": 0,
+    "correct": 1051,
+    "reverse_passed_correct": 1032,
+    "reverse_passed_wrong": 18,
+    "single_passed_correct": 1032,
+    "single_passed_wrong": 18,
+    "wrong": 28
+  },
+  "plan503": {
+    "challenge_passed_correct": 1051,
+    "challenge_passed_wrong": 0,
+    "correct": 1051,
+    "reverse_passed_correct": 1051,
+    "reverse_passed_wrong": 18,
+    "single_passed_correct": 1051,
+    "single_passed_wrong": 18,
+    "wrong": 28
+  }
+}

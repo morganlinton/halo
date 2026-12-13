@@ -1,0 +1,25 @@
+{
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "linux_python": "3.12.3",
+  "linux_sqlite": "3.45.1",
+  "macos_python": "3.12.15",
+  "macos_sqlite": "3.53.1",
+  "reports": {
+    "policy.json": {
+      "identical_bytes": true,
+      "linux_sha256": "78d394fc3074c1da12a7470cf5809be22c991285d6da43d1698be4c67b7ac502"
+    },
+    "crossover.json": {
+      "identical_bytes": true,
+      "linux_sha256": "2381fea053b19b1b5b02d58699efa31cf290be2ccfa45d5c93771cae1ed2faf2"
+    },
+    "variety.json": {
+      "identical_bytes": true,
+      "linux_sha256": "bff94d21dca1ed1a0a7cf247483203c87cb1c99c9602053de66eef85c28f9d64"
+    },
+    "transfer.json": {
+      "identical_bytes": true,
+      "linux_sha256": "4d0469bc68f78d34f3268271137d3e495e7c2854ca5b4c9a51ee37dd9274f4cc"
+    }
+  }
+}

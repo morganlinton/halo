@@ -1,0 +1,17 @@
+{
+  "single": {
+    "tokens": 121334,
+    "longest": 217,
+    "sha256": "851ac367c5f0db21c844617025479f4d78f73aae06ced337fc4050697604b2a5"
+  },
+  "twin": {
+    "tokens": 121046,
+    "longest": 431,
+    "sha256": "d51f2730edb3659051096186bac7153f8371ccd61bd4e4f636691bd91dfb0f9f"
+  },
+  "shuffled": {
+    "tokens": 121046,
+    "longest": 427,
+    "sha256": "13e3ae0ea70d933ebc84c6f13749759a168891e74838276254727e866fd8e197"
+  }
+}

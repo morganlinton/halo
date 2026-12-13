@@ -1,0 +1,987 @@
+{
+  "runs": {
+    "base": {
+      "original": {
+        "answerable_pair_accuracy": {
+          "correct": 4,
+          "total": 16,
+          "rate": 0.25
+        },
+        "answerable_single_accuracy": {
+          "correct": 14,
+          "total": 32,
+          "rate": 0.4375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 31,
+          "total": 32,
+          "rate": 0.96875
+        },
+        "valid_sql_per_attempt": {
+          "correct": 31,
+          "total": 32,
+          "rate": 0.96875
+        },
+        "failures": {
+          "wrong_result": 17,
+          "invalid_sql": 1
+        },
+        "pairs_by_topic": {
+          "retry": [
+            2,
+            4
+          ],
+          "review": [
+            2,
+            4
+          ],
+          "cost": [
+            0,
+            4
+          ],
+          "rate": [
+            0,
+            4
+          ]
+        },
+        "pairs_by_schema_family": {
+          "issues": [
+            2,
+            8
+          ],
+          "outcomes": [
+            2,
+            8
+          ]
+        }
+      },
+      "alternate": {
+        "answerable_pair_accuracy": {
+          "correct": 4,
+          "total": 16,
+          "rate": 0.25
+        },
+        "answerable_single_accuracy": {
+          "correct": 14,
+          "total": 32,
+          "rate": 0.4375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 31,
+          "total": 32,
+          "rate": 0.96875
+        },
+        "valid_sql_per_attempt": {
+          "correct": 31,
+          "total": 32,
+          "rate": 0.96875
+        },
+        "failures": {
+          "wrong_result": 17,
+          "invalid_sql": 1
+        }
+      },
+      "both_phrasings": 4,
+      "explicit_cents": {
+        "answerable_pair_accuracy": {
+          "correct": 0,
+          "total": 4,
+          "rate": 0.0
+        },
+        "answerable_single_accuracy": {
+          "correct": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "valid_sql_per_attempt": {
+          "correct": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "failures": {
+          "wrong_result": 7,
+          "invalid_sql": 1
+        }
+      }
+    },
+    "vanilla-41": {
+      "original": {
+        "answerable_pair_accuracy": {
+          "correct": 14,
+          "total": 16,
+          "rate": 0.875
+        },
+        "answerable_single_accuracy": {
+          "correct": 30,
+          "total": 32,
+          "rate": 0.9375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 2
+        },
+        "pairs_by_topic": {
+          "retry": [
+            4,
+            4
+          ],
+          "review": [
+            2,
+            4
+          ],
+          "cost": [
+            4,
+            4
+          ],
+          "rate": [
+            4,
+            4
+          ]
+        },
+        "pairs_by_schema_family": {
+          "issues": [
+            8,
+            8
+          ],
+          "outcomes": [
+            6,
+            8
+          ]
+        }
+      },
+      "alternate": {
+        "answerable_pair_accuracy": {
+          "correct": 14,
+          "total": 16,
+          "rate": 0.875
+        },
+        "answerable_single_accuracy": {
+          "correct": 30,
+          "total": 32,
+          "rate": 0.9375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 2
+        }
+      },
+      "both_phrasings": 14,
+      "explicit_cents": {
+        "answerable_pair_accuracy": {
+          "correct": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "answerable_single_accuracy": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "failures": {}
+      }
+    },
+    "paired-41": {
+      "original": {
+        "answerable_pair_accuracy": {
+          "correct": 14,
+          "total": 16,
+          "rate": 0.875
+        },
+        "answerable_single_accuracy": {
+          "correct": 30,
+          "total": 32,
+          "rate": 0.9375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 2
+        },
+        "pairs_by_topic": {
+          "retry": [
+            4,
+            4
+          ],
+          "review": [
+            4,
+            4
+          ],
+          "cost": [
+            2,
+            4
+          ],
+          "rate": [
+            4,
+            4
+          ]
+        },
+        "pairs_by_schema_family": {
+          "issues": [
+            7,
+            8
+          ],
+          "outcomes": [
+            7,
+            8
+          ]
+        }
+      },
+      "alternate": {
+        "answerable_pair_accuracy": {
+          "correct": 14,
+          "total": 16,
+          "rate": 0.875
+        },
+        "answerable_single_accuracy": {
+          "correct": 30,
+          "total": 32,
+          "rate": 0.9375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 2
+        }
+      },
+      "both_phrasings": 12,
+      "explicit_cents": {
+        "answerable_pair_accuracy": {
+          "correct": 2,
+          "total": 4,
+          "rate": 0.5
+        },
+        "answerable_single_accuracy": {
+          "correct": 6,
+          "total": 8,
+          "rate": 0.75
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 2
+        }
+      }
+    },
+    "vanilla-42": {
+      "original": {
+        "answerable_pair_accuracy": {
+          "correct": 14,
+          "total": 16,
+          "rate": 0.875
+        },
+        "answerable_single_accuracy": {
+          "correct": 30,
+          "total": 32,
+          "rate": 0.9375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 2
+        },
+        "pairs_by_topic": {
+          "retry": [
+            4,
+            4
+          ],
+          "review": [
+            4,
+            4
+          ],
+          "cost": [
+            2,
+            4
+          ],
+          "rate": [
+            4,
+            4
+          ]
+        },
+        "pairs_by_schema_family": {
+          "issues": [
+            7,
+            8
+          ],
+          "outcomes": [
+            7,
+            8
+          ]
+        }
+      },
+      "alternate": {
+        "answerable_pair_accuracy": {
+          "correct": 14,
+          "total": 16,
+          "rate": 0.875
+        },
+        "answerable_single_accuracy": {
+          "correct": 30,
+          "total": 32,
+          "rate": 0.9375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 2
+        }
+      },
+      "both_phrasings": 12,
+      "explicit_cents": {
+        "answerable_pair_accuracy": {
+          "correct": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "answerable_single_accuracy": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "failures": {}
+      }
+    },
+    "paired-42": {
+      "original": {
+        "answerable_pair_accuracy": {
+          "correct": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "answerable_single_accuracy": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {},
+        "pairs_by_topic": {
+          "retry": [
+            4,
+            4
+          ],
+          "review": [
+            4,
+            4
+          ],
+          "cost": [
+            4,
+            4
+          ],
+          "rate": [
+            4,
+            4
+          ]
+        },
+        "pairs_by_schema_family": {
+          "issues": [
+            8,
+            8
+          ],
+          "outcomes": [
+            8,
+            8
+          ]
+        }
+      },
+      "alternate": {
+        "answerable_pair_accuracy": {
+          "correct": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "answerable_single_accuracy": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {}
+      },
+      "both_phrasings": 16,
+      "explicit_cents": {
+        "answerable_pair_accuracy": {
+          "correct": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "answerable_single_accuracy": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "failures": {}
+      }
+    },
+    "vanilla-43": {
+      "original": {
+        "answerable_pair_accuracy": {
+          "correct": 12,
+          "total": 16,
+          "rate": 0.75
+        },
+        "answerable_single_accuracy": {
+          "correct": 27,
+          "total": 32,
+          "rate": 0.84375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 5
+        },
+        "pairs_by_topic": {
+          "retry": [
+            4,
+            4
+          ],
+          "review": [
+            3,
+            4
+          ],
+          "cost": [
+            1,
+            4
+          ],
+          "rate": [
+            4,
+            4
+          ]
+        },
+        "pairs_by_schema_family": {
+          "issues": [
+            6,
+            8
+          ],
+          "outcomes": [
+            6,
+            8
+          ]
+        }
+      },
+      "alternate": {
+        "answerable_pair_accuracy": {
+          "correct": 12,
+          "total": 16,
+          "rate": 0.75
+        },
+        "answerable_single_accuracy": {
+          "correct": 27,
+          "total": 32,
+          "rate": 0.84375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 5
+        }
+      },
+      "both_phrasings": 10,
+      "explicit_cents": {
+        "answerable_pair_accuracy": {
+          "correct": 1,
+          "total": 4,
+          "rate": 0.25
+        },
+        "answerable_single_accuracy": {
+          "correct": 5,
+          "total": 8,
+          "rate": 0.625
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 3
+        }
+      }
+    },
+    "paired-43": {
+      "original": {
+        "answerable_pair_accuracy": {
+          "correct": 8,
+          "total": 16,
+          "rate": 0.5
+        },
+        "answerable_single_accuracy": {
+          "correct": 19,
+          "total": 32,
+          "rate": 0.59375
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 13
+        },
+        "pairs_by_topic": {
+          "retry": [
+            2,
+            4
+          ],
+          "review": [
+            2,
+            4
+          ],
+          "cost": [
+            1,
+            4
+          ],
+          "rate": [
+            3,
+            4
+          ]
+        },
+        "pairs_by_schema_family": {
+          "issues": [
+            7,
+            8
+          ],
+          "outcomes": [
+            1,
+            8
+          ]
+        }
+      },
+      "alternate": {
+        "answerable_pair_accuracy": {
+          "correct": 8,
+          "total": 16,
+          "rate": 0.5
+        },
+        "answerable_single_accuracy": {
+          "correct": 20,
+          "total": 32,
+          "rate": 0.625
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 32,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 32,
+          "total": 32,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 12
+        }
+      },
+      "both_phrasings": 6,
+      "explicit_cents": {
+        "answerable_pair_accuracy": {
+          "correct": 1,
+          "total": 4,
+          "rate": 0.25
+        },
+        "answerable_single_accuracy": {
+          "correct": 4,
+          "total": 8,
+          "rate": 0.5
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 4
+        }
+      }
+    }
+  },
+  "diagnostic_only_paired_43": {
+    "edited_queries": 12,
+    "after_manual_edit": {
+      "answerable_pair_accuracy": {
+        "correct": 15,
+        "total": 16,
+        "rate": 0.9375
+      },
+      "answerable_single_accuracy": {
+        "correct": 31,
+        "total": 32,
+        "rate": 0.96875
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 32,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 32,
+        "total": 32,
+        "rate": 1.0
+      },
+      "valid_sql_per_attempt": {
+        "correct": 32,
+        "total": 32,
+        "rate": 1.0
+      },
+      "failures": {
+        "wrong_result": 1
+      }
+    }
+  }
+}

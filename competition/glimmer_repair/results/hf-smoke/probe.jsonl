@@ -1,0 +1,8 @@
+{"id": "dev-000-date-0", "output": "SELECT COUNT(*) \nFROM receipts r\nJOIN refunds rf ON r.id = rf.receipt\nWHERE r.sold_on LIKE '2023-04-%';"}
+{"id": "dev-000-date-1", "output": "SELECT COUNT(*) \nFROM refunds \nWHERE refund_on LIKE '2023-04-%';"}
+{"id": "dev-000-fanout-0", "output": "SELECT COUNT(DISTINCT b.sale) \nFROM basket b \nJOIN receipts r ON b.sale = r.id \nWHERE b.product = 'boots' \n  AND r.sold_on LIKE '2023-04-%';"}
+{"id": "dev-000-fanout-1", "output": "SELECT COUNT(*) \nFROM basket \nWHERE product = 'boots' \n  AND sale IN (SELECT id FROM receipts WHERE sold_on LIKE '2023-04%');"}
+{"id": "dev-000-denominator-0", "output": "SELECT \n  CAST(SUM(CASE WHEN r.refund_on IS NOT NULL THEN 1 ELSE 0 END) AS FLOAT) / COUNT(*) AS share_returned\nFROM receipts r\nWHERE r.sold_on LIKE '2023-04%'"}
+{"id": "dev-000-denominator-1", "output": "SELECT \n  CAST(SUM(CASE WHEN r.refund_on IS NOT NULL THEN 1 ELSE 0 END) AS FLOAT) * 100.0 / COUNT(*) AS share_returned\nFROM receipts r\nJOIN refunds f ON r.id = f.receipt\nWHERE r.sold_on LIKE '2023-04%' AND r.dispatched > 0;"}
+{"id": "dev-000-date_basis", "output": "SELECT COUNT(*) AS unit_count\nFROM refunds\nJOIN receipts ON refunds.receipt = receipts.id\nWHERE receipts.dispatched = 1\n  AND refunds.refund_on LIKE '2023-04-%';"}
+{"id": "dev-000-population", "output": "SELECT \n    COUNT(r.refund_on) * 1.0 / COUNT(r.id) AS return_ratio\nFROM \n    receipts r\nLEFT JOIN \n    refunds ref ON r.id = ref.receipt\nWHERE \n    r.sold_on LIKE '2023-04%'"}

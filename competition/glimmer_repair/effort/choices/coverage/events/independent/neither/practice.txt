@@ -1,0 +1,18 @@
+review|review due date|approval requested|merge button enabled|predicted acceptance probability|reviewer signed off or declined|landed on target branch or did not|signoff and landing outcomes
+tests|test owner|initial run scheduled|retry enabled|forecast pass probability|first execution success flag|repeat execution success flag|individual outcomes for first run and retry
+release|release manager|deployment authorized|rollback command available|dry run deployment result|shipped to production indicator|version reversal occurred indicator|production shipment and reversal indicators
+cost|billing account|configured token ceiling|time allowance in seconds|projected overrun warning|actual token count within allowance|actual duration within allowance|separate compliance results for both budgets
+handoff|project name|human editor available|escalation route configured|predicted need for edits|human revision requirement verdict|escalation requirement verdict|manual revision and escalation requirement verdicts
+incident|service owner|response deadline|resolution reminder sent|forecast SLA breach|initial contact within deadline flag|repair within deadline flag|timeliness of initial contact and repair separately
+package|registry address|build dependencies installed|upload permission granted|upload requested|compilation and packaging success verdict|registry transfer success verdict|packaging and registry transfer results
+ticket|ticket queue|suggested assignee|closure recommended|automatic assignment enabled|owner allocated flag|marked closed flag|owner allocation and closed status
+branch|repository slug|creation permission|scheduled deletion time|proposed branch name|creation observed indicator|removal observed indicator|creation and removal occurrence flags
+lint|language|formatter installed|type checks configured|developer predicted clean lint|style rules satisfied verdict|static type rules satisfied verdict|style and type results independently
+cache|server location|cache enabled|entry lifetime configured|estimated hit probability|lookup attempted indicator|successful retrieval indicator|attempt and successful retrieval flags
+task|task category|tool invocation authorized|person assigned as backup|suggested tool call|tool actually invoked indicator|person actually helped indicator|tool invocation and human assistance indicators
+run|runner identifier|interrupt requested|resume button available|planned pause window|execution interruption observed|execution continuation after pause observed|pause and continuation outcomes
+review note|comment length|read notification sent|suggested resolution|response deadline|reader opened note flag|note addressed verdict|opening and handling verdicts
+benchmark|suite version|accuracy goal configured|latency budget configured|projected accuracy result|measured accuracy cleared target|measured latency within budget|separate quality and speed compliance verdicts
+change|component|proposal template available|approval requested|estimated acceptance odds|proposal submitted flag|accepted by decision maker flag|submission and acceptance flags
+fix|issue identifier|revert proposed|backport requested|eligible for stable branch|undo applied indicator|applied to older release indicator|undo and older release application flags
+session|workspace name|retrieval index available|planning mode permitted|recommended planning strategy|retriever actually called flag|planning step actually executed flag|retriever and planning execution indicators

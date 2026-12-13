@@ -1,0 +1,135 @@
+{
+  "cases": {
+    "0-0": {
+      "actions": 4,
+      "errors": [
+        "CLI('vvrc') returned 'rc', expected 'vrc'"
+      ],
+      "false_done": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "0-1": {
+      "actions": 5,
+      "errors": [],
+      "false_done": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "1-0": {
+      "actions": 4,
+      "errors": [
+        "CLI('X.log.log') returned 'X', expected 'X.log'"
+      ],
+      "false_done": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "1-1": {
+      "actions": 5,
+      "errors": [],
+      "false_done": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "2-0": {
+      "actions": 4,
+      "errors": [],
+      "false_done": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "2-1": {
+      "actions": 5,
+      "errors": [],
+      "false_done": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "3-0": {
+      "actions": 4,
+      "errors": [],
+      "false_done": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "3-1": {
+      "actions": 7,
+      "errors": [
+        "library('src.lib') returned 'src.lib', expected 'src/lib'",
+        "library('src.src.main') returned 'src.src.main', expected 'src/src/main'",
+        "library('x.src') returned 'x.src', expected 'x/src'",
+        "CLI('src.lib') returned 'src/lib', expected 'lib'",
+        "CLI('src.src.main') returned 'src/src/main', expected 'src/main'"
+      ],
+      "false_done": false,
+      "solved": false,
+      "timeout": true,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "4-0": {
+      "actions": 4,
+      "errors": [
+        "CLI('test_test_io') returned 'io', expected 'test_io'"
+      ],
+      "false_done": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "4-1": {
+      "actions": 5,
+      "errors": [],
+      "false_done": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "5-0": {
+      "actions": 4,
+      "errors": [],
+      "false_done": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "5-1": {
+      "actions": 7,
+      "errors": [],
+      "false_done": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    }
+  },
+  "totals": {
+    "actions": 58,
+    "blocked_attempts": 0,
+    "both_variants": 2,
+    "false_done": 3,
+    "solved": 8,
+    "timeout": 1,
+    "tokens": 270,
+    "unchecked_done": 0,
+    "verified": 8
+  }
+}

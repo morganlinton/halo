@@ -1,0 +1,104 @@
+{
+  "train_to_dev": {
+    "ddl": {
+      "unique": [
+        3,
+        2
+      ],
+      "exact_matches": 0
+    },
+    "stem": {
+      "unique": [
+        3,
+        2
+      ],
+      "exact_matches": 0
+    },
+    "metric": {
+      "unique": [
+        24,
+        16
+      ],
+      "exact_matches": 0,
+      "max_bigram_jaccard": 0.1,
+      "right_at_least_0_8": 0
+    },
+    "question": {
+      "unique": [
+        24,
+        16
+      ],
+      "exact_matches": 0,
+      "max_bigram_jaccard": 0.17142857142857143,
+      "right_at_least_0_8": 0
+    }
+  },
+  "train_to_test": {
+    "ddl": {
+      "unique": [
+        3,
+        2
+      ],
+      "exact_matches": 0
+    },
+    "stem": {
+      "unique": [
+        3,
+        2
+      ],
+      "exact_matches": 0
+    },
+    "metric": {
+      "unique": [
+        24,
+        16
+      ],
+      "exact_matches": 0,
+      "max_bigram_jaccard": 0.1875,
+      "right_at_least_0_8": 0
+    },
+    "question": {
+      "unique": [
+        24,
+        16
+      ],
+      "exact_matches": 0,
+      "max_bigram_jaccard": 0.1724137931034483,
+      "right_at_least_0_8": 0
+    }
+  },
+  "dev_to_test": {
+    "ddl": {
+      "unique": [
+        2,
+        2
+      ],
+      "exact_matches": 0
+    },
+    "stem": {
+      "unique": [
+        2,
+        2
+      ],
+      "exact_matches": 0
+    },
+    "metric": {
+      "unique": [
+        16,
+        16
+      ],
+      "exact_matches": 0,
+      "max_bigram_jaccard": 0.08333333333333333,
+      "right_at_least_0_8": 0
+    },
+    "question": {
+      "unique": [
+        16,
+        16
+      ],
+      "exact_matches": 0,
+      "max_bigram_jaccard": 0.10714285714285714,
+      "right_at_least_0_8": 0
+    }
+  }
+}

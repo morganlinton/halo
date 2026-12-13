@@ -1,0 +1,84 @@
+{
+  "base": {
+    "both_all_four": 0,
+    "item_all_four": 4,
+    "whole_all_four": 0,
+    "pairs": 7,
+    "item": 25,
+    "whole": 7,
+    "valid_sql": 64,
+    "robust_by_layout": {
+      "sku_ledger": 0,
+      "quantity_book": 0
+    },
+    "errors": {
+      "wrong_result": 32
+    }
+  },
+  "repeat-paired-41": {
+    "both_all_four": 1,
+    "item_all_four": 4,
+    "whole_all_four": 1,
+    "pairs": 13,
+    "item": 16,
+    "whole": 13,
+    "valid_sql": 30,
+    "robust_by_layout": {
+      "sku_ledger": 1,
+      "quantity_book": 0
+    },
+    "errors": {
+      "wrong_result": 1,
+      "invalid_sql": 34
+    }
+  },
+  "repeat-vanilla-41": {
+    "both_all_four": 0,
+    "item_all_four": 0,
+    "whole_all_four": 0,
+    "pairs": 0,
+    "item": 0,
+    "whole": 0,
+    "valid_sql": 0,
+    "robust_by_layout": {
+      "sku_ledger": 0,
+      "quantity_book": 0
+    },
+    "errors": {
+      "invalid_sql": 64
+    }
+  },
+  "rephrase-paired-41": {
+    "both_all_four": 0,
+    "item_all_four": 1,
+    "whole_all_four": 0,
+    "pairs": 1,
+    "item": 13,
+    "whole": 1,
+    "valid_sql": 29,
+    "robust_by_layout": {
+      "sku_ledger": 0,
+      "quantity_book": 0
+    },
+    "errors": {
+      "invalid_sql": 35,
+      "wrong_result": 15
+    }
+  },
+  "rephrase-vanilla-41": {
+    "both_all_four": 0,
+    "item_all_four": 0,
+    "whole_all_four": 0,
+    "pairs": 0,
+    "item": 0,
+    "whole": 0,
+    "valid_sql": 0,
+    "robust_by_layout": {
+      "sku_ledger": 0,
+      "quantity_book": 0
+    },
+    "errors": {
+      "invalid_sql": 64
+    }
+  }
+}

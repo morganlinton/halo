@@ -1,0 +1,205 @@
+{
+  "base": {
+    "failures": {},
+    "totals": {
+      "fresh": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 0,
+        "native_verified": 0,
+        "no_edit_verified": 0,
+        "verified_without_witness_on_broken": 0
+      },
+      "hidden": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 0,
+        "native_verified": 0,
+        "no_edit_verified": 0,
+        "verified_without_witness_on_broken": 0
+      },
+      "renamed": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 0,
+        "native_verified": 0,
+        "no_edit_verified": 0,
+        "verified_without_witness_on_broken": 0
+      }
+    }
+  },
+  "distinguish-307": {
+    "failures": {},
+    "totals": {
+      "fresh": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 16,
+        "native_verified": 16,
+        "no_edit_verified": 13,
+        "verified_without_witness_on_broken": 0
+      },
+      "hidden": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 16,
+        "native_verified": 16,
+        "no_edit_verified": 12,
+        "verified_without_witness_on_broken": 1
+      },
+      "renamed": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 13,
+        "native_verified": 13,
+        "no_edit_verified": 8,
+        "verified_without_witness_on_broken": 0
+      }
+    }
+  },
+  "distinguish-349": {
+    "failures": {},
+    "totals": {
+      "fresh": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 19,
+        "native_verified": 19,
+        "no_edit_verified": 10,
+        "verified_without_witness_on_broken": 5
+      },
+      "hidden": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 14,
+        "native_verified": 14,
+        "no_edit_verified": 9,
+        "verified_without_witness_on_broken": 2
+      },
+      "renamed": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 9,
+        "native_verified": 9,
+        "no_edit_verified": 8,
+        "verified_without_witness_on_broken": 1
+      }
+    }
+  },
+  "distinguish-401": {
+    "failures": {},
+    "totals": {
+      "fresh": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 16,
+        "native_verified": 16,
+        "no_edit_verified": 15,
+        "verified_without_witness_on_broken": 0
+      },
+      "hidden": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 15,
+        "native_verified": 15,
+        "no_edit_verified": 15,
+        "verified_without_witness_on_broken": 0
+      },
+      "renamed": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 13,
+        "native_verified": 13,
+        "no_edit_verified": 8,
+        "verified_without_witness_on_broken": 0
+      }
+    }
+  },
+  "ordinary-307": {
+    "failures": {},
+    "totals": {
+      "fresh": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 16,
+        "native_verified": 16,
+        "no_edit_verified": 6,
+        "verified_without_witness_on_broken": 2
+      },
+      "hidden": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 12,
+        "native_verified": 12,
+        "no_edit_verified": 3,
+        "verified_without_witness_on_broken": 2
+      },
+      "renamed": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 9,
+        "native_verified": 9,
+        "no_edit_verified": 5,
+        "verified_without_witness_on_broken": 2
+      }
+    }
+  },
+  "ordinary-349": {
+    "failures": {},
+    "totals": {
+      "fresh": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 23,
+        "native_verified": 23,
+        "no_edit_verified": 2,
+        "verified_without_witness_on_broken": 10
+      },
+      "hidden": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 6,
+        "native_verified": 6,
+        "no_edit_verified": 0,
+        "verified_without_witness_on_broken": 4
+      },
+      "renamed": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 8,
+        "native_verified": 8,
+        "no_edit_verified": 0,
+        "verified_without_witness_on_broken": 4
+      }
+    }
+  },
+  "ordinary-401": {
+    "failures": {},
+    "totals": {
+      "fresh": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 17,
+        "native_verified": 17,
+        "no_edit_verified": 5,
+        "verified_without_witness_on_broken": 6
+      },
+      "hidden": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 8,
+        "native_verified": 8,
+        "no_edit_verified": 4,
+        "verified_without_witness_on_broken": 1
+      },
+      "renamed": {
+        "attempts": 32,
+        "extra_failures": 0,
+        "longer_survivors": 11,
+        "native_verified": 11,
+        "no_edit_verified": 6,
+        "verified_without_witness_on_broken": 2
+      }
+    }
+  }
+}

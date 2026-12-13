@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four attempts settle a disagreement</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f5eb;color:#123735;font:18px/1.55 system-ui,sans-serif}
+main{max-width:950px;margin:auto;padding:clamp(18px,5vw,54px)}header,small{font:600 13px/1.5 ui-monospace,monospace;letter-spacing:.04em}
+h1,h2{font:normal clamp(38px,6vw,68px)/1.07 Georgia;letter-spacing:-.03em;margin:24px 0 14px}h2{font-size:31px}
+p{max-width:70ch}button{font:inherit;border:1px solid #156158;border-radius:8px;padding:10px 15px;background:white;color:#11493f;cursor:pointer;margin:5px 5px 5px 0}
+button[aria-pressed=true]{background:#0b5146;color:white}button:focus-visible{outline:3px solid #c16309;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+article,details{background:white;border:1px solid #d1d7ca;border-radius:13px;padding:18px}
+article strong{display:block;font:normal clamp(37px,6vw,60px)/1.3 Georgia;font-variant-numeric:tabular-nums}
+.win{color:#006754;background:#e2f4eb}.loss{color:#913619;background:#fae7de}
+table{width:100%;border-collapse:collapse}td,th{padding:10px 6px;text-align:left;border-bottom:1px solid #c9d4ca}td:last-child,th:last-child{text-align:right}
+summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px}footer{font-size:15px;margin-top:36px}
+@media(max-width:560px){.grid{gap:8px}article{padding:12px}button{font-size:16px}table{font-size:15px}}
+</style>
+<main><header>MORGAN LINTON &nbsp; / &nbsp; MUSE GLIMMER 30B &nbsp; / &nbsp; A WORKED EXAMPLE</header>
+<h1>Can opposite answers both be right?</h1>
+<p>One query counts a rescue, when a failure becomes a pass. Another counts the reverse. If the same agent tries twice, the two rates always match under random sampling. Switch agents and they can disagree completely.</p>
+<h2>One issue, four attempts</h2>
+<p>Click any result to change it. The opening attempt comes from A. Each recorded attempt has an equal chance. A repeat must use a different record.</p>
+<div class="grid"><article><small>AGENT A</small><div><button id="a0"></button><button id="a1"></button></div></article><article><small>AGENT B</small><div><button id="b0"></button><button id="b1"></button></div></article></div>
+<button id="repeat" aria-pressed="true">Repeat with A</button><button id="switch" aria-pressed="false">Hand off to B</button><button id="reset">Reset</button>
+<section aria-live="polite"><div class="grid"><article><small>FAIL → PASS</small><strong id="rescued"></strong></article><article><small>PASS → FAIL</small><strong id="spoiled"></strong></article></div>
+<p id="why"></p>
+<table><caption>Every possible ordering has the same weight</caption><thead><tr><th>Opening</th><th>Backup</th><th>What counts?</th></tr></thead><tbody id="draws"></tbody></table></section>
+<h2>Why this matters for an AI analyst</h2>
+<p>Suppose you ask for the rescue rate. You might reject the second formula after looking at one ordered example. For a same-agent replay it gives the right average, even though it describes the wrong event. That distinction matters if the team later changes its retry policy.</p>
+<details><summary>How far does the four-row check go?</summary>
+<p>For a repeat, every ordering has an equally likely reverse. For a handoff, the two agents can have different records. The examples start with two failures for A and two passes for B. Switch to B and the rates go from a tie to 100% versus 0%.</p>
+<p>More generally, pick a finite list of possible token bills. For two rules that assign integer values to a pair of attempts, the project checker can compare their averages across all histories using those bills. If they differ, it constructs a four-row example and executes both queries. The proof assumes two agents, uniform draws, equally weighted tasks and exact averaging. It says nothing about prices outside the list or agents learning from feedback.</p>
+<pre>SELECT (1-ok1)*ok2 FROM repeat_draws
+SELECT ok1*(1-ok2) FROM repeat_draws</pre>
+<p>Replace repeat_draws with switch_draws for the handoff. These short rules illustrate the math. They are hand-written.</p></details>
+<footer>White Circle Halo Competition · Meta post-training · Runs locally</footer></main>
+<script>
+const el=id=>document.getElementById(id),ids=['a0','a1','b0','b1']
+let passed=[false,false,true,true],handoff=false
+function draw(){
+ ids.forEach((id,i)=>{const b=el(id);b.textContent=(i%2+1)+' · '+(passed[i]?'Pass':'Fail');b.className=passed[i]?'win':'loss';b.setAttribute('aria-label','Agent '+id[0].toUpperCase()+' attempt '+b.textContent+'. Toggle outcome')})
+ el('repeat').setAttribute('aria-pressed',String(!handoff));el('switch').setAttribute('aria-pressed',String(handoff))
+ const pairs=handoff?[[0,2],[0,3],[1,2],[1,3]]:[[0,1],[1,0]]
+ let gain=0,loss=0;el('draws').replaceChildren()
+ const label=i=>(i<2?'A':'B')+(i%2+1)+' · '+(passed[i]?'Pass':'Fail')
+ for(const [i,j] of pairs){
+  const g=!passed[i]&&passed[j],l=passed[i]&&!passed[j];gain+=Number(g);loss+=Number(l)
+  const tr=document.createElement('tr')
+  for(const v of [label(i),label(j),g?'Rescue':l?'Pass lost':'Neither']){const td=document.createElement('td');td.textContent=v;tr.append(td)}
+  el('draws').append(tr)
+ }
+ el('rescued').textContent=100*gain/pairs.length+'%';el('spoiled').textContent=100*loss/pairs.length+'%'
+ el('why').textContent=!handoff?'With the same agent, reversing the two attempts is just as likely. The rates match for every setting. Try changing one A result.':gain===loss?'These agents happen to have the same pass rate. Change one result to break the tie.':'The opener and backup come from different agents. Reversing their roles changes the experiment. The two rates differ.'
+}
+ids.forEach((id,i)=>el(id).onclick=()=>{passed[i]=!passed[i];draw()})
+el('repeat').onclick=()=>{handoff=false;draw()};el('switch').onclick=()=>{handoff=true;draw()}
+el('reset').onclick=()=>{handoff=false;passed=[false,false,true,true];draw()};draw()
+</script></html>

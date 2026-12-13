@@ -1,0 +1,46 @@
+{
+  "changed_sql": {
+    "wrong": 25,
+    "caught": 25,
+    "controls": {
+      "random": {
+        "triples": 4960,
+        "mean": 24.061290322580646,
+        "min": 14,
+        "max": 25,
+        "below_fixed": 2973,
+        "tied": 1987
+      },
+      "search": {
+        "triples": 4960,
+        "mean": 24.472782258064516,
+        "min": 20,
+        "max": 25,
+        "below_fixed": 1877,
+        "tied": 3083
+      }
+    }
+  },
+  "only_caught_by": {
+    "deepseek": [
+      3
+    ],
+    "repair": [
+      0,
+      55
+    ],
+    "empty-groups": [
+      7
+    ]
+  },
+  "per_log": {
+    "deepseek": 29,
+    "repair": 27,
+    "empty-groups": 27
+  },
+  "with_repeats": {
+    "wrong": 44,
+    "caught": 44
+  },
+  "missed_questions": []
+}

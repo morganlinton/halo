@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Give Glimmer one example · Morgan Linton</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ee;color:#153835;font:18px/1.55 system-ui,sans-serif}
+main{max-width:800px;margin:auto;padding:clamp(18px,5vw,52px)}header,small{font:600 13px/1.5 ui-monospace,monospace;letter-spacing:.04em}
+h1,h2{font:normal clamp(36px,6vw,60px)/1.09 Georgia;letter-spacing:-.025em;margin:24px 0 14px}h2{font-size:29px}
+button,input,select,a{font:inherit;border:1px solid #146455;border-radius:7px;padding:10px 14px;background:white;color:#114f45;max-width:100%;margin:6px 5px 6px 0}
+button,a{cursor:pointer}button.primary,a{background:#09493e;color:white}button:disabled{opacity:.45;cursor:default}a{display:inline-block;text-decoration:none}
+article,details{background:white;padding:18px;border-radius:12px;margin:16px 0}summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:10px 4px;text-align:right;border-bottom:1px solid #c8d2cc}th:first-child,td:first-child{text-align:left}
+progress{width:100%;accent-color:#006654}label{display:block}#error{color:#a23417}footer{margin-top:32px;font-size:15px}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #be6400;outline-offset:3px}
+@media(max-width:540px){table{font-size:15px}}
+</style>
+<main><header>MORGAN LINTON &nbsp; / &nbsp; MUSE GLIMMER 30B</header>
+<section id="intro"><h1>Can one example help Glimmer?</h1>
+<p>A coding agent tries to fix an issue. Sometimes the team pays for a second attempt. Glimmer wrote three possible dashboard calculations. Your answer about one specific case can help pick a calculation or rule them all out.</p>
+<article><strong>Try twelve short cases.</strong> Green means the tests passed. Red means they failed. You’ll see the opening run and two possible backups. Follow the question to decide which backup counts and whether it runs at all.</article>
+<p>For a share or probability, enter 1 if this issue qualifies and 0 otherwise. For a bill, enter the token amount for this issue. No averaging is needed. You can skip any case.</p>
+<p>Results appear at the end. Please avoid looking up the answers. Nothing leaves this page. Reloading clears your replies. You can save a file with your answers, prior exposure and time per case.</p>
+<label for="exposure">Have you already seen these questions or their answers?</label>
+<select id="exposure"><option value="">Choose one</option><option value="new">No</option><option value="seen">Yes</option><option value="unsure">Unsure</option></select>
+<button class="primary" id="start" disabled>Start</button></section>
+<section id="live" hidden><small id="step"></small><progress id="bar" max="12" value="0"></progress><h2 tabindex="-1" id="heading">What should this issue contribute?</h2>
+<p id="question"></p><article id="attempts"></article>
+<label id="label" for="value">Enter a whole number. Use 1 or 0 for a share.</label>
+<input id="value" type="text" inputmode="numeric" autocomplete="off" maxlength="14"><p id="error" role="alert"></p>
+<button class="primary" id="next">Record answer</button><button id="skip">Skip this case</button></section>
+<section id="done" hidden><h1 tabindex="-1" id="finish">What changed?</h1><p id="exact"></p><div id="summary"></div>
+<p>Each row covers all twelve requests. A query is correct only if it worked on all 24 scoring histories. Skips and cases with no matching query count as declined. A correct example can still leave a bad query in play. Two different calculations can also give the same average.</p>
+<a id="save" download="replies.json">Save my replies</a><p>You decide whether to share this file. It contains no name.</p><div id="review"></div></section>
+<footer>White Circle Halo Competition · Private pilot · Recorded Glimmer answers · No live model calls</footer></main>
+<script>
+const data=/*DATA*/null,el=id=>document.getElementById(id),receipt={version:data.version,exposure:'',replies:[]};let since=0
+function node(tag,text){const n=document.createElement(tag);n.textContent=text;return n}
+function table(rows){const t=node('table','');rows.forEach((r,i)=>{const tr=node('tr','');r.forEach(x=>tr.append(node(i?'td':'th',x)));t.append(tr)});return t}
+function attempts(r){return r.attempts?table([['Run','Tests','Tokens'],...r.attempts.map(([ok,c],i)=>[['Opening','Same agent backup','Other agent backup'][i],ok?'Green':'Red',c])]):node('p','No usable query was available. Continue to record a decline.')}
+el('exposure').onchange=()=>el('start').disabled=!el('exposure').value
+el('start').onclick=()=>{receipt.exposure=el('exposure').value;el('intro').hidden=true;el('live').hidden=false;draw()}
+function draw(){
+ const i=receipt.replies.length,r=data.rows[i];if(!r){finish();return}
+ el('step').textContent='CASE '+(i+1)+' OF '+data.rows.length;el('bar').value=i;el('question').textContent=r.question
+ el('attempts').replaceChildren(attempts(r));el('error').textContent='';el('value').value=''
+ for(const k of ['value','label','next'])el(k).hidden=!r.attempts
+ el('skip').textContent=r.attempts?'Skip this case':'Continue';el('heading').focus();since=Date.now()
+}
+function answer(skip){
+ const r=data.rows[receipt.replies.length],s=el('value').value.trim()
+ if(!r)return
+ if(!skip&&(!/^-?\d+$/.test(s)||Math.abs(Number(s))>1e12)){el('error').textContent='Enter a whole number or skip.';return}
+ receipt.replies.push({id:r.id,value:skip?null:Number(s),seconds:Math.max(0,Math.round((Date.now()-since)/1000))});draw()
+}
+el('next').onclick=()=>answer(false);el('skip').onclick=()=>answer(true)
+el('value').onkeydown=e=>{if(e.key==='Enter'&&!e.repeat)answer(false)}
+function finish(){
+ el('live').hidden=true;el('done').hidden=false
+ const names=['Vote alone','With your reply','With exact reply'],labels=['correct','wrong','declined'],scores=names.map(()=>[0,0,0])
+ let exact=0,asked=0
+ data.rows.forEach((r,i)=>{
+  const value=receipt.replies[i].value,choice=r.options.find(o=>o.value===value),status=choice?choice.status:'declined'
+  if(r.attempts){asked++;if(value===r.expected)exact++}
+  ;[r.vote,status,r.ideal].forEach((s,j)=>scores[j][labels.indexOf(s)]++)
+  const d=node('details','');d.append(node('summary','Case '+(i+1)+' · '+status),node('p',r.question),attempts(r))
+  if(r.attempts)d.append(node('p','Your reply '+(value??'skipped')+' · Expected '+r.expected))
+  if(choice)d.append(node('pre',choice.sql))
+  el('review').append(d)
+ })
+ el('exact').textContent='Your number matched the reference on '+exact+' of '+asked+' available examples.'
+ el('summary').append(table([['Method','Correct','Wrong','Declined'],...names.map((n,i)=>[n,...scores[i]])]))
+ el('save').href=URL.createObjectURL(new Blob([JSON.stringify(receipt,null,2)],{type:'application/json'}));el('finish').focus()
+}
+</script></html>

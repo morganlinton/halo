@@ -1,0 +1,658 @@
+{
+  "plain": {
+    "base": {
+      "pairs": 2,
+      "singles": 10,
+      "runnable": 17,
+      "wrong": 7,
+      "failures": {
+        "wrong_result": 7,
+        "invalid_sql": 3
+      },
+      "solved": [
+        "depth",
+        "snapshot"
+      ]
+    },
+    "paired-41": {
+      "pairs": 6,
+      "singles": 14,
+      "runnable": 20,
+      "wrong": 6,
+      "failures": {
+        "wrong_result": 6
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "spend",
+        "depth",
+        "snapshot"
+      ]
+    },
+    "paired-42": {
+      "pairs": 4,
+      "singles": 12,
+      "runnable": 20,
+      "wrong": 8,
+      "failures": {
+        "wrong_result": 8
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "depth"
+      ]
+    },
+    "paired-43": {
+      "pairs": 3,
+      "singles": 11,
+      "runnable": 18,
+      "wrong": 7,
+      "failures": {
+        "wrong_result": 7,
+        "invalid_sql": 2
+      },
+      "solved": [
+        "review",
+        "rate",
+        "spend"
+      ]
+    },
+    "vanilla-41": {
+      "pairs": 5,
+      "singles": 13,
+      "runnable": 19,
+      "wrong": 6,
+      "failures": {
+        "wrong_result": 6,
+        "invalid_sql": 1
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "depth",
+        "snapshot"
+      ]
+    },
+    "vanilla-42": {
+      "pairs": 4,
+      "singles": 11,
+      "runnable": 18,
+      "wrong": 7,
+      "failures": {
+        "wrong_result": 7,
+        "invalid_sql": 2
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "depth"
+      ]
+    },
+    "vanilla-43": {
+      "pairs": 5,
+      "singles": 13,
+      "runnable": 20,
+      "wrong": 7,
+      "failures": {
+        "wrong_result": 7
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "spend",
+        "depth"
+      ]
+    }
+  },
+  "plain_stability": {
+    "vanilla": {
+      "all": [
+        "depth",
+        "rate",
+        "retry",
+        "review"
+      ],
+      "variable": [
+        "snapshot",
+        "spend"
+      ]
+    },
+    "paired": {
+      "all": [
+        "rate",
+        "review"
+      ],
+      "variable": [
+        "depth",
+        "retry",
+        "snapshot",
+        "spend"
+      ]
+    }
+  },
+  "worked": {
+    "base": {
+      "pairs": 9,
+      "singles": 19,
+      "runnable": 19,
+      "wrong": 0,
+      "failures": {
+        "invalid_sql": 1
+      },
+      "solved": [
+        "routing",
+        "retry",
+        "review",
+        "alignment",
+        "spend",
+        "depth",
+        "labels",
+        "snapshot",
+        "billing"
+      ]
+    },
+    "paired-41": {
+      "pairs": 7,
+      "singles": 17,
+      "runnable": 20,
+      "wrong": 3,
+      "failures": {
+        "wrong_result": 3
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "spend",
+        "depth",
+        "snapshot",
+        "billing"
+      ]
+    },
+    "paired-42": {
+      "pairs": 6,
+      "singles": 15,
+      "runnable": 20,
+      "wrong": 5,
+      "failures": {
+        "wrong_result": 5
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "spend",
+        "depth",
+        "snapshot"
+      ]
+    },
+    "paired-43": {
+      "pairs": 6,
+      "singles": 15,
+      "runnable": 20,
+      "wrong": 5,
+      "failures": {
+        "wrong_result": 5
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "spend",
+        "depth",
+        "snapshot"
+      ]
+    },
+    "vanilla-41": {
+      "pairs": 5,
+      "singles": 14,
+      "runnable": 19,
+      "wrong": 5,
+      "failures": {
+        "wrong_result": 5,
+        "invalid_sql": 1
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "spend",
+        "depth"
+      ]
+    },
+    "vanilla-42": {
+      "pairs": 5,
+      "singles": 12,
+      "runnable": 20,
+      "wrong": 8,
+      "failures": {
+        "wrong_result": 8
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "spend",
+        "depth"
+      ]
+    },
+    "vanilla-43": {
+      "pairs": 5,
+      "singles": 14,
+      "runnable": 20,
+      "wrong": 6,
+      "failures": {
+        "wrong_result": 6
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "spend",
+        "depth"
+      ]
+    }
+  },
+  "worked_stability": {
+    "vanilla": {
+      "all": [
+        "depth",
+        "rate",
+        "retry",
+        "review",
+        "spend"
+      ],
+      "variable": []
+    },
+    "paired": {
+      "all": [
+        "depth",
+        "rate",
+        "retry",
+        "review",
+        "snapshot",
+        "spend"
+      ],
+      "variable": [
+        "billing"
+      ]
+    }
+  },
+  "original": {
+    "base": {
+      "pairs": 4,
+      "singles": 19,
+      "runnable": 43,
+      "wrong": 24,
+      "failures": {
+        "wrong_result": 24,
+        "invalid_sql": 5
+      },
+      "solved": [
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-2-retry"
+      ]
+    },
+    "paired-41": {
+      "pairs": 18,
+      "singles": 42,
+      "runnable": 48,
+      "wrong": 6,
+      "failures": {
+        "wrong_result": 6
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-0-rate",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-campaign-2-rate",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-0-rate",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review",
+        "test-attempt_meta-2-rate"
+      ]
+    },
+    "paired-42": {
+      "pairs": 18,
+      "singles": 42,
+      "runnable": 48,
+      "wrong": 6,
+      "failures": {
+        "wrong_result": 6
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-1-retry",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-0-rate",
+        "test-attempt_meta-1-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review",
+        "test-attempt_meta-2-rate"
+      ]
+    },
+    "paired-43": {
+      "pairs": 20,
+      "singles": 44,
+      "runnable": 48,
+      "wrong": 4,
+      "failures": {
+        "wrong_result": 4
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-0-rate",
+        "test-campaign-1-retry",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-campaign-2-rate",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-0-rate",
+        "test-attempt_meta-1-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review",
+        "test-attempt_meta-2-rate"
+      ]
+    },
+    "vanilla-41": {
+      "pairs": 14,
+      "singles": 36,
+      "runnable": 48,
+      "wrong": 12,
+      "failures": {
+        "wrong_result": 12
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review"
+      ]
+    },
+    "vanilla-42": {
+      "pairs": 18,
+      "singles": 42,
+      "runnable": 48,
+      "wrong": 6,
+      "failures": {
+        "wrong_result": 6
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-1-retry",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-0-rate",
+        "test-attempt_meta-1-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review",
+        "test-attempt_meta-2-rate"
+      ]
+    },
+    "vanilla-43": {
+      "pairs": 18,
+      "singles": 42,
+      "runnable": 48,
+      "wrong": 6,
+      "failures": {
+        "wrong_result": 6
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-1-retry",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-0-rate",
+        "test-attempt_meta-1-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review",
+        "test-attempt_meta-2-rate"
+      ]
+    },
+    "original-worked-base": {
+      "pairs": 9,
+      "singles": 24,
+      "runnable": 48,
+      "wrong": 24,
+      "failures": {
+        "wrong_result": 24
+      },
+      "solved": [
+        "test-campaign-0-review",
+        "test-campaign-0-rate",
+        "test-campaign-1-rate",
+        "test-campaign-2-review",
+        "test-campaign-2-rate",
+        "test-attempt_meta-0-rate",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-rate"
+      ]
+    },
+    "original-worked-vanilla-41": {
+      "pairs": 12,
+      "singles": 32,
+      "runnable": 47,
+      "wrong": 15,
+      "failures": {
+        "wrong_result": 15,
+        "invalid_sql": 1
+      },
+      "solved": [
+        "test-campaign-0-review",
+        "test-campaign-0-cost",
+        "test-campaign-2-cost",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-0-cost",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review",
+        "test-attempt_meta-2-cost"
+      ]
+    },
+    "original-worked-paired-41": {
+      "pairs": 23,
+      "singles": 47,
+      "runnable": 48,
+      "wrong": 1,
+      "failures": {
+        "wrong_result": 1
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-0-cost",
+        "test-campaign-0-rate",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-campaign-2-cost",
+        "test-campaign-2-rate",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-0-cost",
+        "test-attempt_meta-0-rate",
+        "test-attempt_meta-1-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review",
+        "test-attempt_meta-2-cost",
+        "test-attempt_meta-2-rate"
+      ]
+    },
+    "repeat-base": {
+      "pairs": 4,
+      "singles": 19,
+      "runnable": 43,
+      "wrong": 24,
+      "failures": {
+        "wrong_result": 24,
+        "invalid_sql": 5
+      },
+      "solved": [
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-2-retry"
+      ]
+    },
+    "repeat-fresh": {
+      "pairs": 14,
+      "singles": 37,
+      "runnable": 48,
+      "wrong": 11,
+      "failures": {
+        "wrong_result": 11
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review"
+      ]
+    }
+  },
+  "original_stability": {
+    "vanilla": {
+      "all": [
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review",
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-1-review",
+        "test-campaign-2-retry",
+        "test-campaign-2-review"
+      ],
+      "variable": [
+        "test-attempt_meta-0-rate",
+        "test-attempt_meta-1-retry",
+        "test-attempt_meta-2-rate",
+        "test-campaign-1-retry"
+      ]
+    },
+    "paired": {
+      "all": [
+        "test-attempt_meta-0-rate",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-2-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review",
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-1-review",
+        "test-campaign-2-retry",
+        "test-campaign-2-review"
+      ],
+      "variable": [
+        "test-attempt_meta-1-retry",
+        "test-campaign-0-rate",
+        "test-campaign-1-retry",
+        "test-campaign-2-rate"
+      ]
+    }
+  },
+  "base_identical": true,
+  "changed_sql_ids": [
+    "test-attempt_meta-1-retry-0",
+    "test-attempt_meta-2-retry-1",
+    "test-attempt_meta-1-cost-0",
+    "test-attempt_meta-0-review-1",
+    "test-attempt_meta-2-cost-1",
+    "test-attempt_meta-0-retry-1"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "counts": {
+    "program-137/delete": {
+      "agreement_verified": 16,
+      "agreement_wrong": 0,
+      "cases": 16,
+      "extra_verified": 16,
+      "extra_wrong": 0,
+      "inputs": 164,
+      "original_verified": 16,
+      "original_wrong": 0
+    },
+    "program-137/legacy": {
+      "agreement_verified": 64,
+      "agreement_wrong": 0,
+      "cases": 64,
+      "extra_verified": 64,
+      "extra_wrong": 0,
+      "inputs": 668,
+      "original_verified": 64,
+      "original_wrong": 0
+    },
+    "program-137/plain": {
+      "agreement_verified": 28,
+      "agreement_wrong": 1,
+      "cases": 32,
+      "combined_verified": 28,
+      "combined_wrong": 0,
+      "extra_verified": 28,
+      "extra_wrong": 1,
+      "inputs": 297,
+      "original_verified": 29,
+      "original_wrong": 3
+    },
+    "program-137/reverse": {
+      "agreement_verified": 32,
+      "agreement_wrong": 0,
+      "cases": 32,
+      "extra_verified": 32,
+      "extra_wrong": 0,
+      "inputs": 400,
+      "original_verified": 32,
+      "original_wrong": 0
+    },
+    "program-137/tripled": {
+      "agreement_verified": 7,
+      "agreement_wrong": 1,
+      "cases": 32,
+      "combined_verified": 7,
+      "combined_wrong": 0,
+      "extra_verified": 7,
+      "extra_wrong": 0,
+      "inputs": 83,
+      "original_verified": 8,
+      "original_wrong": 17
+    },
+    "program-181/delete": {
+      "agreement_verified": 16,
+      "agreement_wrong": 0,
+      "cases": 16,
+      "extra_verified": 16,
+      "extra_wrong": 0,
+      "inputs": 164,
+      "original_verified": 16,
+      "original_wrong": 0
+    },
+    "program-181/legacy": {
+      "agreement_verified": 64,
+      "agreement_wrong": 0,
+      "cases": 64,
+      "extra_verified": 64,
+      "extra_wrong": 0,
+      "inputs": 668,
+      "original_verified": 64,
+      "original_wrong": 0
+    },
+    "program-181/reverse": {
+      "agreement_verified": 32,
+      "agreement_wrong": 0,
+      "cases": 32,
+      "extra_verified": 32,
+      "extra_wrong": 0,
+      "inputs": 400,
+      "original_verified": 32,
+      "original_wrong": 0
+    },
+    "program-223/delete": {
+      "agreement_verified": 16,
+      "agreement_wrong": 0,
+      "cases": 16,
+      "extra_verified": 16,
+      "extra_wrong": 0,
+      "inputs": 164,
+      "original_verified": 16,
+      "original_wrong": 0
+    },
+    "program-223/legacy": {
+      "agreement_verified": 64,
+      "agreement_wrong": 0,
+      "cases": 64,
+      "extra_verified": 64,
+      "extra_wrong": 0,
+      "inputs": 668,
+      "original_verified": 64,
+      "original_wrong": 0
+    },
+    "program-223/reverse": {
+      "agreement_verified": 32,
+      "agreement_wrong": 0,
+      "cases": 32,
+      "extra_verified": 32,
+      "extra_wrong": 0,
+      "inputs": 400,
+      "original_verified": 32,
+      "original_wrong": 0
+    },
+    "scope-program-137/revealing": {
+      "agreement_verified": 64,
+      "agreement_wrong": 0,
+      "cases": 64,
+      "extra_verified": 64,
+      "extra_wrong": 0,
+      "inputs": 688,
+      "original_verified": 64,
+      "original_wrong": 0
+    },
+    "scope-program-137/simple": {
+      "agreement_verified": 64,
+      "agreement_wrong": 0,
+      "cases": 64,
+      "extra_verified": 64,
+      "extra_wrong": 0,
+      "inputs": 624,
+      "original_verified": 64,
+      "original_wrong": 0
+    },
+    "scope-program-181/revealing": {
+      "agreement_verified": 64,
+      "agreement_wrong": 0,
+      "cases": 64,
+      "extra_verified": 64,
+      "extra_wrong": 0,
+      "inputs": 688,
+      "original_verified": 64,
+      "original_wrong": 0
+    },
+    "scope-program-181/simple": {
+      "agreement_verified": 64,
+      "agreement_wrong": 0,
+      "cases": 64,
+      "extra_verified": 64,
+      "extra_wrong": 0,
+      "inputs": 624,
+      "original_verified": 64,
+      "original_wrong": 0
+    },
+    "scope-program-223/revealing": {
+      "agreement_verified": 64,
+      "agreement_wrong": 0,
+      "cases": 64,
+      "extra_verified": 64,
+      "extra_wrong": 0,
+      "inputs": 688,
+      "original_verified": 64,
+      "original_wrong": 0
+    },
+    "scope-program-223/simple": {
+      "agreement_verified": 64,
+      "agreement_wrong": 0,
+      "cases": 64,
+      "extra_verified": 64,
+      "extra_wrong": 0,
+      "inputs": 624,
+      "original_verified": 64,
+      "original_wrong": 0
+    }
+  },
+  "examples": {
+    "program-137/tripled/02-01": {
+      "actual": [
+        "aanncchhoorr###ZZ###",
+        "aanncchhoorr####ZZ####"
+      ],
+      "input": "aanncchhoorr##ZZ##",
+      "predicted": "aanncchhoorr####ZZ####"
+    }
+  }
+}

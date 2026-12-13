@@ -1,0 +1,10 @@
+{
+  "accepted": 96,
+  "eligible_requests": 29,
+  "subsets_by_wrong": {
+    "0": 325,
+    "3": 7800,
+    "6": 44850,
+    "9": 65780
+  }
+}

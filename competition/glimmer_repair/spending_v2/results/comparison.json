@@ -1,0 +1,660 @@
+{
+  "scores": {
+    "base": {
+      "answerable_pair_accuracy": {
+        "correct": 2,
+        "total": 24,
+        "rate": 0.08333333333333333
+      },
+      "answerable_single_accuracy": {
+        "correct": 23,
+        "total": 48,
+        "rate": 0.4791666666666667
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 38,
+        "total": 48,
+        "rate": 0.7916666666666666
+      },
+      "valid_sql_per_attempt": {
+        "correct": 38,
+        "total": 48,
+        "rate": 0.7916666666666666
+      },
+      "failures": {
+        "invalid_sql": 10,
+        "wrong_result": 15
+      }
+    },
+    "uniform-vanilla-41": {
+      "answerable_pair_accuracy": {
+        "correct": 12,
+        "total": 24,
+        "rate": 0.5
+      },
+      "answerable_single_accuracy": {
+        "correct": 24,
+        "total": 48,
+        "rate": 0.5
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 24,
+        "total": 48,
+        "rate": 0.5
+      },
+      "valid_sql_per_attempt": {
+        "correct": 24,
+        "total": 48,
+        "rate": 0.5
+      },
+      "failures": {
+        "invalid_sql": 24
+      }
+    },
+    "uniform-paired-41": {
+      "answerable_pair_accuracy": {
+        "correct": 0,
+        "total": 24,
+        "rate": 0.0
+      },
+      "answerable_single_accuracy": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_attempt": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "failures": {
+        "invalid_sql": 48
+      }
+    },
+    "varied-vanilla-41": {
+      "answerable_pair_accuracy": {
+        "correct": 5,
+        "total": 24,
+        "rate": 0.20833333333333334
+      },
+      "answerable_single_accuracy": {
+        "correct": 24,
+        "total": 48,
+        "rate": 0.5
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 35,
+        "total": 48,
+        "rate": 0.7291666666666666
+      },
+      "valid_sql_per_attempt": {
+        "correct": 35,
+        "total": 48,
+        "rate": 0.7291666666666666
+      },
+      "failures": {
+        "invalid_sql": 13,
+        "wrong_result": 11
+      }
+    },
+    "varied-paired-41": {
+      "answerable_pair_accuracy": {
+        "correct": 10,
+        "total": 24,
+        "rate": 0.4166666666666667
+      },
+      "answerable_single_accuracy": {
+        "correct": 34,
+        "total": 48,
+        "rate": 0.7083333333333334
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 46,
+        "total": 48,
+        "rate": 0.9583333333333334
+      },
+      "valid_sql_per_attempt": {
+        "correct": 46,
+        "total": 48,
+        "rate": 0.9583333333333334
+      },
+      "failures": {
+        "wrong_result": 12,
+        "invalid_sql": 2
+      }
+    },
+    "uniform-vanilla-42": {
+      "answerable_pair_accuracy": {
+        "correct": 12,
+        "total": 24,
+        "rate": 0.5
+      },
+      "answerable_single_accuracy": {
+        "correct": 24,
+        "total": 48,
+        "rate": 0.5
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 24,
+        "total": 48,
+        "rate": 0.5
+      },
+      "valid_sql_per_attempt": {
+        "correct": 24,
+        "total": 48,
+        "rate": 0.5
+      },
+      "failures": {
+        "invalid_sql": 24
+      }
+    },
+    "uniform-paired-42": {
+      "answerable_pair_accuracy": {
+        "correct": 0,
+        "total": 24,
+        "rate": 0.0
+      },
+      "answerable_single_accuracy": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_attempt": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "failures": {
+        "invalid_sql": 48
+      }
+    },
+    "varied-vanilla-42": {
+      "answerable_pair_accuracy": {
+        "correct": 0,
+        "total": 24,
+        "rate": 0.0
+      },
+      "answerable_single_accuracy": {
+        "correct": 14,
+        "total": 48,
+        "rate": 0.2916666666666667
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 16,
+        "total": 48,
+        "rate": 0.3333333333333333
+      },
+      "valid_sql_per_attempt": {
+        "correct": 16,
+        "total": 48,
+        "rate": 0.3333333333333333
+      },
+      "failures": {
+        "invalid_sql": 32,
+        "wrong_result": 2
+      }
+    },
+    "varied-paired-42": {
+      "answerable_pair_accuracy": {
+        "correct": 8,
+        "total": 24,
+        "rate": 0.3333333333333333
+      },
+      "answerable_single_accuracy": {
+        "correct": 28,
+        "total": 48,
+        "rate": 0.5833333333333334
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 36,
+        "total": 48,
+        "rate": 0.75
+      },
+      "valid_sql_per_attempt": {
+        "correct": 36,
+        "total": 48,
+        "rate": 0.75
+      },
+      "failures": {
+        "invalid_sql": 12,
+        "wrong_result": 8
+      }
+    },
+    "uniform-vanilla-43": {
+      "answerable_pair_accuracy": {
+        "correct": 8,
+        "total": 24,
+        "rate": 0.3333333333333333
+      },
+      "answerable_single_accuracy": {
+        "correct": 16,
+        "total": 48,
+        "rate": 0.3333333333333333
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 16,
+        "total": 48,
+        "rate": 0.3333333333333333
+      },
+      "valid_sql_per_attempt": {
+        "correct": 16,
+        "total": 48,
+        "rate": 0.3333333333333333
+      },
+      "failures": {
+        "invalid_sql": 32
+      }
+    },
+    "uniform-paired-43": {
+      "answerable_pair_accuracy": {
+        "correct": 1,
+        "total": 24,
+        "rate": 0.041666666666666664
+      },
+      "answerable_single_accuracy": {
+        "correct": 13,
+        "total": 48,
+        "rate": 0.2708333333333333
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 16,
+        "total": 48,
+        "rate": 0.3333333333333333
+      },
+      "valid_sql_per_attempt": {
+        "correct": 16,
+        "total": 48,
+        "rate": 0.3333333333333333
+      },
+      "failures": {
+        "invalid_sql": 32,
+        "wrong_result": 3
+      }
+    },
+    "varied-vanilla-43": {
+      "answerable_pair_accuracy": {
+        "correct": 6,
+        "total": 24,
+        "rate": 0.25
+      },
+      "answerable_single_accuracy": {
+        "correct": 20,
+        "total": 48,
+        "rate": 0.4166666666666667
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 42,
+        "total": 48,
+        "rate": 0.875
+      },
+      "valid_sql_per_attempt": {
+        "correct": 42,
+        "total": 48,
+        "rate": 0.875
+      },
+      "failures": {
+        "wrong_result": 22,
+        "invalid_sql": 6
+      }
+    },
+    "varied-paired-43": {
+      "answerable_pair_accuracy": {
+        "correct": 0,
+        "total": 24,
+        "rate": 0.0
+      },
+      "answerable_single_accuracy": {
+        "correct": 24,
+        "total": 48,
+        "rate": 0.5
+      },
+      "clarification_accuracy": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "false_clarifications": {
+        "correct": 0,
+        "total": 48,
+        "rate": 0.0
+      },
+      "valid_sql_per_answerable": {
+        "correct": 29,
+        "total": 48,
+        "rate": 0.6041666666666666
+      },
+      "valid_sql_per_attempt": {
+        "correct": 29,
+        "total": 48,
+        "rate": 0.6041666666666666
+      },
+      "failures": {
+        "invalid_sql": 19,
+        "wrong_result": 5
+      }
+    }
+  },
+  "contrasts": {
+    "41": {
+      "pairing_with_uniform_sql": {
+        "gained": [],
+        "lost": [
+          "v2-test-000",
+          "v2-test-002",
+          "v2-test-004",
+          "v2-test-006",
+          "v2-test-008",
+          "v2-test-010",
+          "v2-test-012",
+          "v2-test-014",
+          "v2-test-016",
+          "v2-test-018",
+          "v2-test-020",
+          "v2-test-022"
+        ],
+        "net": -12
+      },
+      "pairing_with_varied_sql": {
+        "gained": [
+          "v2-test-001",
+          "v2-test-003",
+          "v2-test-007",
+          "v2-test-009",
+          "v2-test-013",
+          "v2-test-015",
+          "v2-test-019",
+          "v2-test-021"
+        ],
+        "lost": [
+          "v2-test-006",
+          "v2-test-010",
+          "v2-test-018"
+        ],
+        "net": 5
+      },
+      "variety_with_vanilla_training": {
+        "gained": [],
+        "lost": [
+          "v2-test-002",
+          "v2-test-004",
+          "v2-test-008",
+          "v2-test-014",
+          "v2-test-016",
+          "v2-test-020",
+          "v2-test-022"
+        ],
+        "net": -7
+      },
+      "variety_with_paired_training": {
+        "gained": [
+          "v2-test-000",
+          "v2-test-001",
+          "v2-test-003",
+          "v2-test-007",
+          "v2-test-009",
+          "v2-test-012",
+          "v2-test-013",
+          "v2-test-015",
+          "v2-test-019",
+          "v2-test-021"
+        ],
+        "lost": [],
+        "net": 10
+      }
+    },
+    "42": {
+      "pairing_with_uniform_sql": {
+        "gained": [],
+        "lost": [
+          "v2-test-000",
+          "v2-test-002",
+          "v2-test-004",
+          "v2-test-006",
+          "v2-test-008",
+          "v2-test-010",
+          "v2-test-012",
+          "v2-test-014",
+          "v2-test-016",
+          "v2-test-018",
+          "v2-test-020",
+          "v2-test-022"
+        ],
+        "net": -12
+      },
+      "pairing_with_varied_sql": {
+        "gained": [
+          "v2-test-001",
+          "v2-test-007",
+          "v2-test-009",
+          "v2-test-011",
+          "v2-test-013",
+          "v2-test-019",
+          "v2-test-021",
+          "v2-test-023"
+        ],
+        "lost": [],
+        "net": 8
+      },
+      "variety_with_vanilla_training": {
+        "gained": [],
+        "lost": [
+          "v2-test-000",
+          "v2-test-002",
+          "v2-test-004",
+          "v2-test-006",
+          "v2-test-008",
+          "v2-test-010",
+          "v2-test-012",
+          "v2-test-014",
+          "v2-test-016",
+          "v2-test-018",
+          "v2-test-020",
+          "v2-test-022"
+        ],
+        "net": -12
+      },
+      "variety_with_paired_training": {
+        "gained": [
+          "v2-test-001",
+          "v2-test-007",
+          "v2-test-009",
+          "v2-test-011",
+          "v2-test-013",
+          "v2-test-019",
+          "v2-test-021",
+          "v2-test-023"
+        ],
+        "lost": [],
+        "net": 8
+      }
+    },
+    "43": {
+      "pairing_with_uniform_sql": {
+        "gained": [
+          "v2-test-014"
+        ],
+        "lost": [
+          "v2-test-000",
+          "v2-test-004",
+          "v2-test-006",
+          "v2-test-010",
+          "v2-test-012",
+          "v2-test-016",
+          "v2-test-018",
+          "v2-test-022"
+        ],
+        "net": -7
+      },
+      "pairing_with_varied_sql": {
+        "gained": [],
+        "lost": [
+          "v2-test-001",
+          "v2-test-007",
+          "v2-test-009",
+          "v2-test-011",
+          "v2-test-013",
+          "v2-test-019"
+        ],
+        "net": -6
+      },
+      "variety_with_vanilla_training": {
+        "gained": [
+          "v2-test-001",
+          "v2-test-007",
+          "v2-test-009",
+          "v2-test-011",
+          "v2-test-013",
+          "v2-test-019"
+        ],
+        "lost": [
+          "v2-test-000",
+          "v2-test-004",
+          "v2-test-006",
+          "v2-test-010",
+          "v2-test-012",
+          "v2-test-016",
+          "v2-test-018",
+          "v2-test-022"
+        ],
+        "net": -2
+      },
+      "variety_with_paired_training": {
+        "gained": [],
+        "lost": [
+          "v2-test-014"
+        ],
+        "net": -1
+      }
+    }
+  }
+}

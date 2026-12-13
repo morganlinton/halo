@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Would you roll it out?</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5f1;color:#102e35;font:17px/1.48 system-ui;margin:0 auto;padding:3% 4%;max-width:1120px}
+header,nav,.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #aebcba;padding-bottom:12px}
+small,header{font-size:13px;letter-spacing:.04em}h1{font:clamp(36px,6vw,64px)/1 Georgia;margin:26px 0 12px}h2{font-size:21px}p{max-width:79ch}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}article,section{background:white;border-radius:15px;padding:21px}
+select,button{padding:10px 13px;font:inherit;color:inherit;background:white;border:1px solid #839995;border-radius:8px;cursor:pointer;max-width:100%}
+button:hover,button[aria-pressed=true],.primary{background:#164943;color:white}
+.choices{display:grid;gap:7px}.choices button{text-align:left}.good{color:#01654b}.bad{color:#a73613}.note{background:#e0eee6;padding:15px;border-radius:9px}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;border-bottom:1px solid #e0e4e1;padding:9px 6px}tr:last-child td{border:0}.scroll{overflow:auto}
+footer{font-size:14px;margin:20px 0}section{margin:16px 0}mark{background:#fff0b5;color:inherit}
+@media(max-width:700px){.grid{grid-template-columns:1fr}article,section{padding:15px}body{padding:16px}}
+</style>
+<header><b>MUSE GLIMMER 30B</b><span>Halo · Muse Glimmer 30B · Private research</span></header>
+<h1>Would you roll it out?</h1>
+<p>Two engineering reports differ in one important respect. Decide what each report can support. Then see how Glimmer answered before and after training.</p>
+<nav><select id="study" aria-label="Study"><option>Original cases</option><option>Harder record checks</option></select><select id="scenario" aria-label="Scenario"></select><select id="wording" aria-label="Question wording"><option>First wording</option><option>Second wording</option></select><button id="next">Next case →</button></nav>
+<div class="grid" id="cases"></div>
+<button class="primary" id="reveal">Reveal answers and model results</button>
+<section id="results" hidden></section>
+<footer>All cases are fictional. Assume the same target population, no interference between items, and no other issues beyond those stated. An estimate can still be uncertain. A request for assignment evidence means the groups may differ for reasons that also predict success. A request for outcomes means missing verdicts may distort the result.</footer>
+<script>
+const studies=/*PAYLOAD*/null;
+const $=id=>document.getElementById(id),labels={D:'Describe recorded outcomes',E:'Estimate rollout rates',S:'Need assignment evidence',M:'Need missing outcomes','?':'Invalid response'};
+const names={base:'Original Glimmer',ordinary:'Ordinary',paired:'Matched twins',shuffled:'Shuffled pairs'};
+function el(parent,tag,text,cls=''){let e=document.createElement(tag);e.textContent=text;e.className=cls;parent.append(e);return e}
+let shown=false,picks=['',''],format=0;
+let rows,models,notes,extra;
+function changeStudy(){
+ extra=$('study').selectedIndex;[rows,models,notes]=studies[extra];format=0;
+ $('scenario').replaceChildren();$('wording').hidden=Boolean(extra);$('wording').selectedIndex=0;
+ Object.keys(notes).forEach((key,i)=>$('scenario').add(new Option((i+1)+' · '+key,key)));
+ reset();
+}
+$('study').onchange=changeStudy;
+function reset(){shown=false;picks=['',''];draw()}
+$('scenario').onchange=reset;$('wording').onchange=reset;$('next').onclick=()=>{$('scenario').selectedIndex=($('scenario').selectedIndex+1)%Object.keys(notes).length;reset()};
+$('reveal').onclick=()=>{shown=!shown;draw()};
+function draw(){
+ const size=extra?2:4,total=rows.length/size,start=$('scenario').selectedIndex*size,indices=extra?[start,start+1]:[start+$('wording').selectedIndex,start+2+$('wording').selectedIndex];
+ $('cases').replaceChildren();
+ indices.forEach((idx,j)=>{
+  let row=rows[idx],card=el($('cases'),'article','');el(card,'small','REPORT '+(j+1));el(card,'p',row.text);
+  let choices=el(card,'div','','choices');
+  for(let key of 'DESM'){let b=el(choices,'button',labels[key]);b.setAttribute('aria-pressed',picks[j]===key);b.onclick=()=>{picks[j]=key;draw()}}
+  if(shown){el(card,'p','Reference · '+labels[row.answer],'note');if(picks[j])el(card,'b',picks[j]===row.answer?'Your answer matches.':'Your answer differs.')}
+ });
+ $('reveal').textContent=shown?'Hide results':'Reveal answers and model results';
+ let out=$('results');out.hidden=!shown;out.replaceChildren();if(!shown)return;
+ el(out,'h2','What matters here');el(out,'p',notes[$('scenario').value]);
+ if(!extra){let select=el(out,'select','');select.setAttribute('aria-label','Model answer format');
+ ['Original letters','Reassigned letters','Action words'].forEach(s=>select.add(new Option(s)));select.selectedIndex=format;select.onchange=()=>{format=select.selectedIndex;draw()};
+ el(out,'p','The same decision can have a different name. Switch answer formats to see whether the model followed the instructions. The table translates its response back to the action it chose.');}
+ let table=el(el(out,'div','','scroll'),'table',''),head=el(table,'tr','');
+ ['Model · seed','Report 1','Report 2',extra?'This case':'This case, both wordings','All cases /'+total].forEach(t=>el(head,'th',t));
+ for(let [name,values] of Object.entries(models)){
+  let tr=el(table,'tr',''),[arm,seed]=name.split('-');el(tr,'td',names[arm]+(seed?' · '+seed:''));
+  for(let i of indices){let v=values[i][format];el(tr,'td',labels[v],v===rows[i].answer?'good':'bad')}
+  let pass=i=>[0,1,2,3].slice(0,size).every(j=>values[i+j][format]===rows[i+j].answer);
+  el(tr,'td',pass(start)?'Passed':'Missed');el(tr,'td',Array.from({length:total},(_,i)=>pass(size*i)).filter(Boolean).length);
+ }
+ el(out,'p',(extra?'A point requires both reports. These extra cases were designed after the first ordinary run. ':'One case point requires all four answers. ')+'Ordinary training shows one question at a time. Shuffled training groups unrelated projects. Matched training puts the two related questions together. Each seed repeats training with different randomness.');
+}
+changeStudy();
+</script></html>

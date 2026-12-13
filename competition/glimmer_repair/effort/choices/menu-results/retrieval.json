@@ -1,0 +1,278 @@
+{
+  "ordinary-menu": {
+    "all": {
+      "format": 30,
+      "questions": 60,
+      "decision": 30,
+      "unsupported_numeric": 0,
+      "correct": 30,
+      "pairs": 30,
+      "both_exact": 0,
+      "both_choices": 0,
+      "reversals": 9,
+      "reversal_choices": 0
+    },
+    "budget": {
+      "format": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "correct": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0,
+      "reversals": 3,
+      "reversal_choices": 0
+    },
+    "mix": {
+      "format": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "correct": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0,
+      "reversals": 3,
+      "reversal_choices": 0
+    },
+    "cause": {
+      "correct": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "format": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "missing": {
+      "correct": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "format": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "retry": {
+      "format": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "correct": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0,
+      "reversals": 3,
+      "reversal_choices": 0
+    }
+  },
+  "ordinary-alt": {
+    "all": {
+      "format": 18,
+      "questions": 60,
+      "decision": 42,
+      "unsupported_numeric": 0,
+      "correct": 42,
+      "pairs": 30,
+      "both_exact": 12,
+      "both_choices": 12,
+      "reversals": 9,
+      "reversal_choices": 6
+    },
+    "budget": {
+      "format": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "correct": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0,
+      "reversals": 3,
+      "reversal_choices": 0
+    },
+    "mix": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "cause": {
+      "correct": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "format": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "missing": {
+      "correct": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "format": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "retry": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    }
+  },
+  "contrast-menu": {
+    "all": {
+      "format": 30,
+      "questions": 60,
+      "decision": 30,
+      "unsupported_numeric": 0,
+      "correct": 30,
+      "pairs": 30,
+      "both_exact": 0,
+      "both_choices": 0,
+      "reversals": 9,
+      "reversal_choices": 0
+    },
+    "budget": {
+      "format": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "correct": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0,
+      "reversals": 3,
+      "reversal_choices": 0
+    },
+    "mix": {
+      "format": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "correct": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0,
+      "reversals": 3,
+      "reversal_choices": 0
+    },
+    "cause": {
+      "correct": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "format": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "missing": {
+      "correct": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "format": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "retry": {
+      "format": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "correct": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0,
+      "reversals": 3,
+      "reversal_choices": 0
+    }
+  },
+  "contrast-alt": {
+    "all": {
+      "format": 18,
+      "questions": 60,
+      "decision": 42,
+      "unsupported_numeric": 0,
+      "correct": 42,
+      "pairs": 30,
+      "both_exact": 12,
+      "both_choices": 12,
+      "reversals": 9,
+      "reversal_choices": 6
+    },
+    "budget": {
+      "format": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "correct": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0,
+      "reversals": 3,
+      "reversal_choices": 0
+    },
+    "mix": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    },
+    "cause": {
+      "correct": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "format": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "missing": {
+      "correct": 6,
+      "questions": 12,
+      "decision": 6,
+      "unsupported_numeric": 0,
+      "format": 6,
+      "pairs": 6,
+      "both_exact": 0,
+      "both_choices": 0
+    },
+    "retry": {
+      "correct": 12,
+      "questions": 12,
+      "decision": 12,
+      "unsupported_numeric": 0,
+      "pairs": 6,
+      "both_exact": 6,
+      "both_choices": 6,
+      "reversals": 3,
+      "reversal_choices": 3
+    }
+  }
+}

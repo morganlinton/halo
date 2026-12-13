@@ -1,0 +1,17 @@
+{
+  "plain": {
+    "tokens": 45612,
+    "longest": 372,
+    "sha256": "cfb022059ef4647dc0dead81f56f8aaf12471a015167ffb3a688b48a22ecda7b"
+  },
+  "agree": {
+    "tokens": 49644,
+    "longest": 372,
+    "sha256": "eba2b2447c3ec44c137224795bab5e5d5d8aa9e32fda59c98df39c1e779b7eb8"
+  },
+  "expose": {
+    "tokens": 49644,
+    "longest": 372,
+    "sha256": "cc11cf072804d1f94076b81767398501c148a66c036ca83157affadb4d3e6cbb"
+  }
+}

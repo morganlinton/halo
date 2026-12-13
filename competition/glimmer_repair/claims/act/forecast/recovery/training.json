@@ -1,0 +1,20 @@
+{
+  "ordinary": {
+    "completion_tokens": 8160,
+    "longest": 496,
+    "longest_completion": 28,
+    "rows": 1368,
+    "sha256": "9f5cfe04966a975d558371933e7e29ebc1172d0612153c69dc33047dd935af0f",
+    "tokens": 534841,
+    "unique_positions": 1368
+  },
+  "retry": {
+    "completion_tokens": 7432,
+    "longest": 490,
+    "longest_completion": 28,
+    "rows": 1404,
+    "sha256": "a32870e052c6dfafcbe10b40d9afa139c119f2f99d056cdf6dfb8aaf7147c5a6",
+    "tokens": 535590,
+    "unique_positions": 1314
+  }
+}

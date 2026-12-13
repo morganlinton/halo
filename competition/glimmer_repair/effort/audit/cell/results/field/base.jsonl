@@ -1,0 +1,12 @@
+{"id": "consistency-0", "output": "SELECT agent, SUM(CASE WHEN wins > 0 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction FROM history GROUP BY agent;"}
+{"id": "consistency-1", "output": "SELECT agent, SUM(CASE WHEN wins = trials THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction FROM history GROUP BY agent;"}
+{"id": "weight-0", "output": "SELECT agent, SUM(wins)*1.0/SUM(trials) AS fraction FROM history GROUP BY agent;"}
+{"id": "weight-1", "output": "SELECT agent, AVG(CAST(wins AS REAL)/trials) AS success_rate FROM history GROUP BY agent;"}
+{"id": "threshold-0", "output": "SELECT agent, SUM(CASE WHEN CAST(wins AS REAL)/trials > 0.5 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction FROM history GROUP BY agent;"}
+{"id": "threshold-1", "output": "SELECT agent, SUM(CASE WHEN CAST(wins AS REAL)/trials >= 0.5 THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS fraction FROM history GROUP BY agent;"}
+{"id": "repeat-0", "output": "SELECT agent, AVG(1 - (1 - wins*1.0/trials) * (1 - (wins - 1)*1.0/(trials - 1))) AS avg_probability FROM history GROUP BY agent"}
+{"id": "repeat-1", "output": "SELECT agent, AVG(1.0 * wins * (wins - 1) / (trials * (trials - 1))) AS avg_probability FROM history GROUP BY agent"}
+{"id": "mixed-0", "output": "SELECT agent, AVG(2.0 * wins * (trials - wins) / (trials * (trials - 1))) AS avg_probability FROM history GROUP BY agent"}
+{"id": "mixed-1", "output": "SELECT agent, AVG(1 - 1.0*wins* (wins-1) / (trials*(trials-1)) - 1.0*(trials-wins)*(trials-wins-1) / (trials*(trials-1))) AS avg_prob_same FROM history GROUP BY agent"}
+{"id": "failures-0", "output": "SELECT agent, SUM(trials - wins) AS failed_trials FROM history GROUP BY agent;\n"}
+{"id": "failures-1", "output": "SELECT agent, SUM(trials - wins) FROM history WHERE problem NOT IN (SELECT problem FROM history WHERE wins > 0) GROUP BY agent"}

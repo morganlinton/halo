@@ -1,0 +1,466 @@
+{
+  "base": {
+    "guided_base": {
+      "challenge_whole_pair": 0,
+      "reverse_whole_pair": 0,
+      "single_whole_pair": 0,
+      "timeout": 1432
+    },
+    "plan503": {
+      "challenge_whole_pair": 0,
+      "reverse_whole_pair": 0,
+      "single_whole_pair": 0,
+      "timeout": 1432
+    }
+  },
+  "compare1-503": {
+    "guided_base": {
+      "challenge_passed_verified": 442,
+      "challenge_passed_wrong": 0,
+      "challenge_whole_pair": 14,
+      "reverse_passed_verified": 444,
+      "reverse_passed_wrong": 3,
+      "reverse_whole_pair": 14,
+      "single_passed_verified": 446,
+      "single_passed_wrong": 3,
+      "single_whole_pair": 14,
+      "timeout": 223,
+      "verified": 494,
+      "wrong": 715
+    },
+    "plan503": {
+      "challenge_passed_verified": 196,
+      "challenge_passed_wrong": 96,
+      "challenge_whole_pair": 4,
+      "reverse_passed_verified": 196,
+      "reverse_passed_wrong": 98,
+      "reverse_whole_pair": 4,
+      "single_passed_verified": 196,
+      "single_passed_wrong": 98,
+      "single_whole_pair": 4,
+      "timeout": 223,
+      "verified": 494,
+      "wrong": 715
+    }
+  },
+  "compare1-547": {
+    "guided_base": {
+      "challenge_passed_verified": 526,
+      "challenge_passed_wrong": 0,
+      "challenge_whole_pair": 21,
+      "reverse_passed_verified": 528,
+      "reverse_passed_wrong": 0,
+      "reverse_whole_pair": 21,
+      "single_passed_verified": 533,
+      "single_passed_wrong": 7,
+      "single_whole_pair": 21,
+      "timeout": 118,
+      "verified": 680,
+      "wrong": 634
+    },
+    "plan503": {
+      "challenge_passed_verified": 188,
+      "challenge_passed_wrong": 25,
+      "challenge_whole_pair": 5,
+      "reverse_passed_verified": 188,
+      "reverse_passed_wrong": 25,
+      "reverse_whole_pair": 5,
+      "single_passed_verified": 188,
+      "single_passed_wrong": 25,
+      "single_whole_pair": 5,
+      "timeout": 118,
+      "verified": 680,
+      "wrong": 634
+    }
+  },
+  "compare1-593": {
+    "guided_base": {
+      "challenge_passed_verified": 992,
+      "challenge_passed_wrong": 1,
+      "challenge_whole_pair": 84,
+      "reverse_passed_verified": 995,
+      "reverse_passed_wrong": 3,
+      "reverse_whole_pair": 85,
+      "single_passed_verified": 997,
+      "single_passed_wrong": 18,
+      "single_whole_pair": 85,
+      "timeout": 95,
+      "verified": 1111,
+      "wrong": 226
+    },
+    "plan503": {
+      "challenge_passed_verified": 464,
+      "challenge_passed_wrong": 47,
+      "challenge_whole_pair": 29,
+      "reverse_passed_verified": 464,
+      "reverse_passed_wrong": 47,
+      "reverse_whole_pair": 29,
+      "single_passed_verified": 464,
+      "single_passed_wrong": 47,
+      "single_whole_pair": 29,
+      "timeout": 95,
+      "verified": 1111,
+      "wrong": 226
+    }
+  },
+  "compare2-503": {
+    "guided_base": {
+      "challenge_passed_verified": 1235,
+      "challenge_passed_wrong": 1,
+      "challenge_whole_pair": 131,
+      "reverse_passed_verified": 1238,
+      "reverse_passed_wrong": 1,
+      "reverse_whole_pair": 132,
+      "single_passed_verified": 1246,
+      "single_passed_wrong": 1,
+      "single_whole_pair": 134,
+      "timeout": 6,
+      "verified": 1409,
+      "wrong": 17
+    },
+    "plan503": {
+      "challenge_passed_verified": 555,
+      "challenge_passed_wrong": 1,
+      "challenge_whole_pair": 40,
+      "reverse_passed_verified": 555,
+      "reverse_passed_wrong": 1,
+      "reverse_whole_pair": 40,
+      "single_passed_verified": 555,
+      "single_passed_wrong": 1,
+      "single_whole_pair": 40,
+      "timeout": 6,
+      "verified": 1409,
+      "wrong": 17
+    }
+  },
+  "compare2-547": {
+    "guided_base": {
+      "challenge_passed_verified": 1125,
+      "challenge_passed_wrong": 0,
+      "challenge_whole_pair": 109,
+      "reverse_passed_verified": 1125,
+      "reverse_passed_wrong": 2,
+      "reverse_whole_pair": 109,
+      "single_passed_verified": 1133,
+      "single_passed_wrong": 2,
+      "single_whole_pair": 111,
+      "timeout": 6,
+      "verified": 1298,
+      "wrong": 128
+    },
+    "plan503": {
+      "challenge_passed_verified": 509,
+      "challenge_passed_wrong": 6,
+      "challenge_whole_pair": 35,
+      "reverse_passed_verified": 509,
+      "reverse_passed_wrong": 7,
+      "reverse_whole_pair": 35,
+      "single_passed_verified": 509,
+      "single_passed_wrong": 7,
+      "single_whole_pair": 35,
+      "timeout": 6,
+      "verified": 1298,
+      "wrong": 128
+    }
+  },
+  "compare2-593": {
+    "guided_base": {
+      "challenge_passed_verified": 988,
+      "challenge_passed_wrong": 0,
+      "challenge_whole_pair": 72,
+      "reverse_passed_verified": 991,
+      "reverse_passed_wrong": 0,
+      "reverse_whole_pair": 72,
+      "single_passed_verified": 993,
+      "single_passed_wrong": 7,
+      "single_whole_pair": 72,
+      "timeout": 219,
+      "verified": 1043,
+      "wrong": 170
+    },
+    "plan503": {
+      "challenge_passed_verified": 519,
+      "challenge_passed_wrong": 99,
+      "challenge_whole_pair": 31,
+      "reverse_passed_verified": 519,
+      "reverse_passed_wrong": 102,
+      "reverse_whole_pair": 31,
+      "single_passed_verified": 519,
+      "single_passed_wrong": 102,
+      "single_whole_pair": 31,
+      "timeout": 219,
+      "verified": 1043,
+      "wrong": 170
+    }
+  },
+  "plain1-503": {
+    "guided_base": {
+      "challenge_passed_verified": 1197,
+      "challenge_passed_wrong": 4,
+      "challenge_whole_pair": 113,
+      "reverse_passed_verified": 1198,
+      "reverse_passed_wrong": 4,
+      "reverse_whole_pair": 113,
+      "single_passed_verified": 1204,
+      "single_passed_wrong": 4,
+      "single_whole_pair": 113,
+      "timeout": 39,
+      "verified": 1367,
+      "wrong": 26
+    },
+    "plan503": {
+      "challenge_passed_verified": 543,
+      "challenge_passed_wrong": 1,
+      "challenge_whole_pair": 37,
+      "reverse_passed_verified": 543,
+      "reverse_passed_wrong": 1,
+      "reverse_whole_pair": 37,
+      "single_passed_verified": 543,
+      "single_passed_wrong": 1,
+      "single_whole_pair": 37,
+      "timeout": 39,
+      "verified": 1367,
+      "wrong": 26
+    }
+  },
+  "plain1-547": {
+    "guided_base": {
+      "challenge_passed_verified": 1063,
+      "challenge_passed_wrong": 0,
+      "challenge_whole_pair": 75,
+      "reverse_passed_verified": 1065,
+      "reverse_passed_wrong": 2,
+      "reverse_whole_pair": 75,
+      "single_passed_verified": 1069,
+      "single_passed_wrong": 2,
+      "single_whole_pair": 75,
+      "timeout": 129,
+      "verified": 1184,
+      "wrong": 119
+    },
+    "plan503": {
+      "challenge_passed_verified": 528,
+      "challenge_passed_wrong": 73,
+      "challenge_whole_pair": 35,
+      "reverse_passed_verified": 528,
+      "reverse_passed_wrong": 73,
+      "reverse_whole_pair": 35,
+      "single_passed_verified": 528,
+      "single_passed_wrong": 73,
+      "single_whole_pair": 35,
+      "timeout": 129,
+      "verified": 1184,
+      "wrong": 119
+    }
+  },
+  "plain1-593": {
+    "guided_base": {
+      "challenge_passed_verified": 948,
+      "challenge_passed_wrong": 1,
+      "challenge_whole_pair": 21,
+      "reverse_passed_verified": 949,
+      "reverse_passed_wrong": 2,
+      "reverse_whole_pair": 21,
+      "single_passed_verified": 957,
+      "single_passed_wrong": 2,
+      "single_whole_pair": 22,
+      "timeout": 256,
+      "verified": 1116,
+      "wrong": 60
+    },
+    "plan503": {
+      "challenge_passed_verified": 406,
+      "challenge_passed_wrong": 2,
+      "challenge_whole_pair": 6,
+      "reverse_passed_verified": 406,
+      "reverse_passed_wrong": 2,
+      "reverse_whole_pair": 6,
+      "single_passed_verified": 406,
+      "single_passed_wrong": 2,
+      "single_whole_pair": 6,
+      "timeout": 256,
+      "verified": 1116,
+      "wrong": 60
+    }
+  },
+  "plain2-503": {
+    "guided_base": {
+      "challenge_passed_verified": 371,
+      "challenge_passed_wrong": 0,
+      "challenge_whole_pair": 0,
+      "reverse_passed_verified": 371,
+      "reverse_passed_wrong": 1,
+      "reverse_whole_pair": 0,
+      "single_passed_verified": 374,
+      "single_passed_wrong": 1,
+      "single_whole_pair": 0,
+      "timeout": 356,
+      "verified": 440,
+      "wrong": 636
+    },
+    "plan503": {
+      "challenge_passed_verified": 177,
+      "challenge_passed_wrong": 106,
+      "challenge_whole_pair": 0,
+      "reverse_passed_verified": 177,
+      "reverse_passed_wrong": 106,
+      "reverse_whole_pair": 0,
+      "single_passed_verified": 177,
+      "single_passed_wrong": 106,
+      "single_whole_pair": 0,
+      "timeout": 356,
+      "verified": 440,
+      "wrong": 636
+    }
+  },
+  "plain2-547": {
+    "guided_base": {
+      "challenge_passed_verified": 642,
+      "challenge_passed_wrong": 0,
+      "challenge_whole_pair": 15,
+      "reverse_passed_verified": 643,
+      "reverse_passed_wrong": 1,
+      "reverse_whole_pair": 15,
+      "single_passed_verified": 648,
+      "single_passed_wrong": 1,
+      "single_whole_pair": 15,
+      "timeout": 35,
+      "verified": 805,
+      "wrong": 592
+    },
+    "plan503": {
+      "challenge_passed_verified": 243,
+      "challenge_passed_wrong": 18,
+      "challenge_whole_pair": 4,
+      "reverse_passed_verified": 243,
+      "reverse_passed_wrong": 18,
+      "reverse_whole_pair": 4,
+      "single_passed_verified": 243,
+      "single_passed_wrong": 18,
+      "single_whole_pair": 4,
+      "timeout": 35,
+      "verified": 805,
+      "wrong": 592
+    }
+  },
+  "plain2-593": {
+    "guided_base": {
+      "challenge_passed_verified": 602,
+      "challenge_passed_wrong": 0,
+      "challenge_whole_pair": 19,
+      "reverse_passed_verified": 605,
+      "reverse_passed_wrong": 0,
+      "reverse_whole_pair": 20,
+      "single_passed_verified": 610,
+      "single_passed_wrong": 0,
+      "single_whole_pair": 20,
+      "timeout": 83,
+      "verified": 767,
+      "wrong": 582
+    },
+    "plan503": {
+      "challenge_passed_verified": 226,
+      "challenge_passed_wrong": 19,
+      "challenge_whole_pair": 5,
+      "reverse_passed_verified": 226,
+      "reverse_passed_wrong": 19,
+      "reverse_whole_pair": 5,
+      "single_passed_verified": 226,
+      "single_passed_wrong": 19,
+      "single_whole_pair": 5,
+      "timeout": 83,
+      "verified": 767,
+      "wrong": 582
+    }
+  },
+  "plan1-503": {
+    "guided_base": {
+      "challenge_passed_verified": 651,
+      "challenge_passed_wrong": 0,
+      "challenge_whole_pair": 36,
+      "reverse_passed_verified": 651,
+      "reverse_passed_wrong": 1,
+      "reverse_whole_pair": 36,
+      "single_passed_verified": 653,
+      "single_passed_wrong": 41,
+      "single_whole_pair": 36,
+      "timeout": 303,
+      "verified": 686,
+      "wrong": 443
+    },
+    "plan503": {
+      "challenge_passed_verified": 556,
+      "challenge_passed_wrong": 205,
+      "challenge_whole_pair": 40,
+      "reverse_passed_verified": 556,
+      "reverse_passed_wrong": 206,
+      "reverse_whole_pair": 40,
+      "single_passed_verified": 556,
+      "single_passed_wrong": 206,
+      "single_whole_pair": 40,
+      "timeout": 303,
+      "verified": 686,
+      "wrong": 443
+    }
+  },
+  "plan1-547": {
+    "guided_base": {
+      "challenge_passed_verified": 1214,
+      "challenge_passed_wrong": 1,
+      "challenge_whole_pair": 127,
+      "reverse_passed_verified": 1217,
+      "reverse_passed_wrong": 1,
+      "reverse_whole_pair": 128,
+      "single_passed_verified": 1225,
+      "single_passed_wrong": 3,
+      "single_whole_pair": 130,
+      "timeout": 15,
+      "verified": 1390,
+      "wrong": 27
+    },
+    "plan503": {
+      "challenge_passed_verified": 544,
+      "challenge_passed_wrong": 2,
+      "challenge_whole_pair": 39,
+      "reverse_passed_verified": 544,
+      "reverse_passed_wrong": 2,
+      "reverse_whole_pair": 39,
+      "single_passed_verified": 544,
+      "single_passed_wrong": 2,
+      "single_whole_pair": 39,
+      "timeout": 15,
+      "verified": 1390,
+      "wrong": 27
+    }
+  },
+  "plan1-593": {
+    "guided_base": {
+      "challenge_passed_verified": 1090,
+      "challenge_passed_wrong": 0,
+      "challenge_whole_pair": 108,
+      "reverse_passed_verified": 1090,
+      "reverse_passed_wrong": 1,
+      "reverse_whole_pair": 108,
+      "single_passed_verified": 1098,
+      "single_passed_wrong": 1,
+      "single_whole_pair": 110,
+      "timeout": 47,
+      "verified": 1266,
+      "wrong": 119
+    },
+    "plan503": {
+      "challenge_passed_verified": 490,
+      "challenge_passed_wrong": 3,
+      "challenge_whole_pair": 34,
+      "reverse_passed_verified": 490,
+      "reverse_passed_wrong": 4,
+      "reverse_whole_pair": 34,
+      "single_passed_verified": 490,
+      "single_passed_wrong": 4,
+      "single_whole_pair": 34,
+      "timeout": 47,
+      "verified": 1266,
+      "wrong": 119
+    }
+  }
+}
