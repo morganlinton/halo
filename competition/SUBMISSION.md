@@ -1,10 +1,10 @@
-# Metric Twins · Did the coding agent pass, or did someone approve its work?
+# What Counts as Done? · Post-training Muse Glimmer to measure coding agent success
 
 Team lead: @morganlinton · Meta post-training (`ft-meta`) · `meta-models/Muse-Glimmer-30B` · Public branch `work`
 
-This independent study asks whether short SQL answers distinguish similar metrics. A coding agent can pass its tests without a reviewer accepting its work. A query that counts the wrong event may still produce the right number on an easy log.
+A fix can pass its tests and still be rejected in review. I used Halo LoRA to train Glimmer to write SQL that measures these outcomes separately in coding agent logs. Glimmer receives the database schema and one question at a time.
 
-I used Halo LoRA to teach Glimmer to write SQL from a schema and one question at a time. I selected ordinary training on development consistency and fixed the first training seed before opening the held-out quiz. Each pair requires both answers to work on four versions of the log. I changed layouts and wording, keeping the underlying metric concepts.
+I picked the model before testing, using the first seed of the training method that gave more consistent answers on development questions. The test used new wording and database layouts for familiar concepts. A pair counted only if both queries returned the right rows on all four logs.
 
 | Held-out, direct answers | Base | Selected |
 |---|---:|---:|

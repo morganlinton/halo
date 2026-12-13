@@ -13,7 +13,7 @@ configs:
         path: paired.jsonl
 ---
 
-# Metric Twins · Coding workflow practice
+# What Counts as Done? · Coding workflow practice
 
 Prepared for the White Circle Halo Competition, Meta post-training track.
 

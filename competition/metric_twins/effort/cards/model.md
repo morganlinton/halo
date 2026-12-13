@@ -6,7 +6,7 @@ language: [en]
 tags: [sql, lora]
 ---
 
-# Metric Twins · Coding workflow analyst
+# What Counts as Done? · Coding workflow analyst
 
 Prepared for the White Circle Halo Competition, Meta post-training track.
 

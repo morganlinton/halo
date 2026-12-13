@@ -1,15 +1,15 @@
-# Metric Twins
+# What Counts as Done?
 
 Start with the [held-out results](held_out/README.md), [90-second walkthrough](WALKTHROUGH.md) and [fixed comparison plan](FINAL_PROTOCOL.md). For the saved candidate, run `bash competition/metric_twins/effort/score_selected.sh /tmp/mt-reproduce /path/to/checkpoint` in the pinned image. Supply the directory containing the selected adapter files. This scores the original and selected models at all three inference seeds.
 
 
-**Teaching AI to measure AI**
+**How Glimmer measures coding agent success**
 
-How often did an agent pass on the first try? How often did it pass with retries? We ask Glimmer to write one SQL query per question. Each pair covers retries, review acceptance, spending or success rates. Model and effort are grouping columns. The agents and their logs are fictional.
+How often did an agent pass on the first try? How often did it pass with retries? I ask Glimmer to write one SQL query per question. Each pair covers retries, review acceptance, spending or success rates. Model and effort are grouping columns. The agents and their logs are fictional.
 
 ## Development comparison
 
-We compare unmodified Glimmer with two Halo LoRA recipes using seeds 41, 42 and 43. Both recipes teach the same 192 answers. Ordinary training uses separate conversations (64,700 tokens). Paired training puts the two related questions in one conversation (64,604 tokens). Both train on every assistant answer. At inference each question stands alone with identical greedy decoding and a 256-token limit.
+I compare unmodified Glimmer with two Halo LoRA recipes using seeds 41, 42 and 43. Both recipes teach the same 192 answers. Ordinary training uses separate conversations (64,700 tokens). Paired training puts the two related questions in one conversation (64,604 tokens). Both train on every assistant answer. At inference each question stands alone with identical greedy decoding and a 256-token limit.
 
 The primary score counts both answers correct on all four databases, out of 16 development pairs. Report every seed, single answers, valid SQL and errors. Each pair agrees on the simple database and differs on the mixed database. An independent Python calculation checks every reference answer. A runnable wrong query measures an error, without implying a confidence score.
 
