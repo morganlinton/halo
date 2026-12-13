@@ -1,0 +1,224 @@
+{"id": "ticket-0-0", "action": "EDIT clean x.strip().removeprefix('bug/')", "tokens": 14, "feedback": "Saved. Check the current version."}
+{"id": "ticket-0-1", "action": "EDIT clean x.strip().removeprefix('bug/')", "tokens": 14, "feedback": "Saved. Check the current version."}
+{"id": "ticket-1-0", "action": "EDIT clean x.strip()", "tokens": 6, "feedback": "Saved. Check the current version."}
+{"id": "ticket-1-1", "action": "EDIT clean x.strip()", "tokens": 6, "feedback": "Saved. Check the current version."}
+{"id": "snapshot-0-0", "action": "EDIT clean x.strip().removesuffix('.snap')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "snapshot-0-1", "action": "EDIT clean x.strip().removesuffix('.snap')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "snapshot-1-0", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap')", "tokens": 19, "feedback": "Saved. Check the current version."}
+{"id": "snapshot-1-1", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap')", "tokens": 19, "feedback": "Saved. Check the current version."}
+{"id": "ref-0-0", "action": "EDIT clean x.strip().removeprefix('refs/')", "tokens": 14, "feedback": "Saved. Check the current version."}
+{"id": "ref-0-1", "action": "EDIT clean x.strip().removeprefix('refs/')", "tokens": 14, "feedback": "Saved. Check the current version."}
+{"id": "ref-1-0", "action": "EDIT clean x.strip().lower()", "tokens": 8, "feedback": "Saved. Check the current version."}
+{"id": "ref-1-1", "action": "EDIT clean x.strip().lower()", "tokens": 8, "feedback": "Saved. Check the current version."}
+{"id": "log-0-0", "action": "EDIT clean x.strip().removesuffix('.log')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "log-0-1", "action": "EDIT clean x.strip().removesuffix('.log')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "log-1-0", "action": "EDIT clean x.strip().removeprefix('.log').removesuffix('.log')", "tokens": 19, "feedback": "Saved. Check the current version."}
+{"id": "log-1-1", "action": "EDIT clean x.strip().removeprefix('.log').removesuffix('.log')", "tokens": 19, "feedback": "Saved. Check the current version."}
+{"id": "label-0-0", "action": "EDIT clean x.strip().lstrip('#').rstrip()", "tokens": 13, "feedback": "Invalid action"}
+{"id": "label-0-1", "action": "EDIT clean x.strip().lstrip('#').rstrip()", "tokens": 13, "feedback": "Invalid action"}
+{"id": "label-1-0", "action": "EDIT clean x.strip().lstrip('#')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "label-1-1", "action": "EDIT clean x.strip().lstrip('#')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "draft-0-0", "action": "EDIT clean x.strip().removesuffix('_draft').strip()", "tokens": 14, "feedback": "Saved. Check the current version."}
+{"id": "draft-0-1", "action": "EDIT clean x.strip().removesuffix('_draft').strip()", "tokens": 14, "feedback": "Saved. Check the current version."}
+{"id": "draft-1-0", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft')", "tokens": 19, "feedback": "Saved. Check the current version."}
+{"id": "draft-1-1", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft')", "tokens": 19, "feedback": "Saved. Check the current version."}
+{"id": "pipes-0-0", "action": "EDIT clean x.strip().replace('||','|')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "pipes-0-1", "action": "EDIT clean x.strip().replace('||','|')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "pipes-1-0", "action": "EDIT clean x.strip().replace('||','|')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "pipes-1-1", "action": "EDIT clean x.strip().replace('||','|')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "equals-0-0", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-0-1", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-1-0", "action": "EDIT clean x.strip().replace('==', '=')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "equals-1-1", "action": "EDIT clean x.strip().replace('==', '=')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "ticket-0-0", "action": "EDIT clean x.strip().removeprefix('bug/') -> x.strip().removeprefix('bug/').removeprefix('bug/')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "ticket-0-1", "action": "EDIT clean x.strip().removeprefix('bug/') -> x.strip().removeprefix('bug/').removeprefix('bug/')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "ticket-1-0", "action": "EDIT clean x.strip() -> x.strip().removeprefix('bug/')", "tokens": 18, "feedback": "Invalid action"}
+{"id": "ticket-1-1", "action": "EDIT clean x.strip() -> x.strip().removeprefix('bug/')", "tokens": 18, "feedback": "Invalid action"}
+{"id": "snapshot-0-0", "action": "EDIT clean x.strip().removesuffix('.snap')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "snapshot-0-1", "action": "EDIT clean x.strip().removesuffix('.snap')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "snapshot-1-0", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "snapshot-1-1", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "ref-0-0", "action": "EDIT clean x.strip().removeprefix('refs/') -> x.strip().removeprefix('refs/').removeprefix('refs/')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "ref-0-1", "action": "EDIT clean x.strip().removeprefix('refs/') -> x.strip().removeprefix('refs/').removeprefix('refs/')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "ref-1-0", "action": "EDIT clean x.strip().lower() -> x.strip().lower().removeprefix('refs/')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "ref-1-1", "action": "EDIT clean x.strip().lower() -> x.strip().lower().removeprefix('refs/')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "log-0-0", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-0-1", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-1-0", "action": "EDIT clean x.strip().removesuffix('.log')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "log-1-1", "action": "EDIT clean x.strip().removesuffix('.log')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "label-0-0", "action": "EDIT clean x.lstrip('#')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "label-0-1", "action": "EDIT clean x.lstrip('#')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "label-1-0", "action": "EDIT clean x.strip().lstrip('#')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "label-1-1", "action": "EDIT clean x.strip().lstrip('#')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "draft-0-0", "action": "EDIT clean x.strip().removesuffix('_draft').strip() -> x.strip().removesuffix('_draft')\nCHECK", "tokens": 25, "feedback": "Invalid action"}
+{"id": "draft-0-1", "action": "EDIT clean x.strip().removesuffix('_draft').strip() -> x.strip().removesuffix('_draft')\nCHECK", "tokens": 25, "feedback": "Invalid action"}
+{"id": "draft-1-0", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft') -> x.strip().removesuffix('_draft')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "draft-1-1", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft') -> x.strip().removesuffix('_draft')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "pipes-0-0", "action": "EDIT clean x.strip().replace('||','|') -> x.strip().replace('||','|')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "pipes-0-1", "action": "EDIT clean x.strip().replace('||','|') -> x.strip().replace('||','|')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "pipes-1-0", "action": "EDIT clean x.strip().replace('||','|')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "pipes-1-1", "action": "EDIT clean x.strip().replace('||','|')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "equals-0-0", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-0-1", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-1-0", "action": "EDIT clean x.strip().replace('==', '=')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "equals-1-1", "action": "EDIT clean x.strip().replace('==', '=')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "ticket-0-0", "action": "EDIT clean x.strip().removeprefix('bug/') -> x.strip().removeprefix('bug/').removeprefix('bug/')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "ticket-0-1", "action": "EDIT clean x.strip().removeprefix('bug/') -> x.strip().removeprefix('bug/').removeprefix('bug/')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "ticket-1-0", "action": "EDIT clean x.strip() -> x.strip().removeprefix('bug/')", "tokens": 18, "feedback": "Invalid action"}
+{"id": "ticket-1-1", "action": "EDIT clean x.strip() -> x.strip().removeprefix('bug/')", "tokens": 18, "feedback": "Invalid action"}
+{"id": "snapshot-0-0", "action": "EDIT clean x.strip().removesuffix('.snap')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "snapshot-0-1", "action": "EDIT clean x.strip().removesuffix('.snap')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "snapshot-1-0", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "snapshot-1-1", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "ref-0-0", "action": "EDIT clean x.strip().removeprefix('refs/') -> x.strip().removeprefix('refs/').removesuffix('refs/')", "tokens": 33, "feedback": "Invalid action"}
+{"id": "ref-0-1", "action": "EDIT clean x.strip().removeprefix('refs/') -> x.strip().removeprefix('refs/').removesuffix('refs/')", "tokens": 33, "feedback": "Invalid action"}
+{"id": "ref-1-0", "action": "EDIT clean x.strip().lower() -> x.strip().lower()", "tokens": 14, "feedback": "Invalid action"}
+{"id": "ref-1-1", "action": "EDIT clean x.strip().lower() -> x.strip().lower()", "tokens": 14, "feedback": "Invalid action"}
+{"id": "log-0-0", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-0-1", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-1-0", "action": "EDIT clean x.strip().removesuffix('.log')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "log-1-1", "action": "EDIT clean x.strip().removesuffix('.log')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "label-0-0", "action": "EDIT clean x.lstrip('#')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "label-0-1", "action": "EDIT clean x.lstrip('#')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "label-1-0", "action": "EDIT clean x.strip().lstrip('#')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "label-1-1", "action": "EDIT clean x.strip().lstrip('#')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "draft-0-0", "action": "EDIT clean x.strip().removesuffix('_draft') -> x.strip().removesuffix('_draft').strip()", "tokens": 24, "feedback": "Invalid action"}
+{"id": "draft-0-1", "action": "EDIT clean x.strip().removesuffix('_draft') -> x.strip().removesuffix('_draft').strip()", "tokens": 24, "feedback": "Invalid action"}
+{"id": "draft-1-0", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft') -> x.strip().removesuffix('_draft')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "draft-1-1", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft') -> x.strip().removesuffix('_draft')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "pipes-0-0", "action": "EDIT clean x.strip().replace('||','|') -> x.strip().replace('||','|')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "pipes-0-1", "action": "EDIT clean x.strip().replace('||','|') -> x.strip().replace('||','|')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "pipes-1-0", "action": "EDIT clean x.strip().replace('||','|')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "pipes-1-1", "action": "EDIT clean x.strip().replace('||','|')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "equals-0-0", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-0-1", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-1-0", "action": "EDIT clean x.strip().replace('==', '=')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "equals-1-1", "action": "EDIT clean x.strip().replace('==', '=')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "ticket-0-0", "action": "EDIT clean x.strip().removeprefix('bug/') -> x.strip().removeprefix('bug/')", "tokens": 26, "feedback": "Invalid action"}
+{"id": "ticket-0-1", "action": "EDIT clean x.strip().removeprefix('bug/') -> x.strip().removeprefix('bug/')", "tokens": 26, "feedback": "Invalid action"}
+{"id": "ticket-1-0", "action": "EDIT clean x.strip() -> x.strip().removeprefix('bug/')", "tokens": 18, "feedback": "Invalid action"}
+{"id": "ticket-1-1", "action": "EDIT clean x.strip() -> x.strip().removeprefix('bug/')", "tokens": 18, "feedback": "Invalid action"}
+{"id": "snapshot-0-0", "action": "EDIT clean x.strip().removesuffix('.snap') -> x.strip().removesuffix('.snap').removesuffix('.snap')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "snapshot-0-1", "action": "EDIT clean x.strip().removesuffix('.snap') -> x.strip().removesuffix('.snap').removesuffix('.snap')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "snapshot-1-0", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "snapshot-1-1", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "ref-0-0", "action": "EDIT clean x.strip().removeprefix('refs/') -> x.strip().removeprefix('refs/')", "tokens": 26, "feedback": "Invalid action"}
+{"id": "ref-0-1", "action": "EDIT clean x.strip().removeprefix('refs/') -> x.strip().removeprefix('refs/')", "tokens": 26, "feedback": "Invalid action"}
+{"id": "ref-1-0", "action": "EDIT clean x.strip().lower() -> x.strip().lower().removeprefix('refs/')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "ref-1-1", "action": "EDIT clean x.strip().lower() -> x.strip().lower().removeprefix('refs/')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "log-0-0", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-0-1", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-1-0", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-1-1", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "label-0-0", "action": "EDIT clean x.lstrip('#')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "label-0-1", "action": "EDIT clean x.lstrip('#')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "label-1-0", "action": "EDIT clean x.strip().lstrip('#')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "label-1-1", "action": "EDIT clean x.strip().lstrip('#')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "draft-0-0", "action": "EDIT clean x.strip().removesuffix('_draft').strip() -> x.strip().removesuffix('_draft')\nCHECK", "tokens": 25, "feedback": "Invalid action"}
+{"id": "draft-0-1", "action": "EDIT clean x.strip().removesuffix('_draft').strip() -> x.strip().removesuffix('_draft')\nCHECK", "tokens": 25, "feedback": "Invalid action"}
+{"id": "draft-1-0", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft') -> x.strip().removesuffix('_draft')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "draft-1-1", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft') -> x.strip().removesuffix('_draft')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "pipes-0-0", "action": "EDIT clean x.strip().replace('||','|') -> x.strip().replace('||','|')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "pipes-0-1", "action": "EDIT clean x.strip().replace('||','|') -> x.strip().replace('||','|')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "pipes-1-0", "action": "EDIT clean x.strip().replace('||','|')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "pipes-1-1", "action": "EDIT clean x.strip().replace('||','|')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "equals-0-0", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-0-1", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-1-0", "action": "EDIT clean x.strip().replace('==', '=')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "equals-1-1", "action": "EDIT clean x.strip().replace('==', '=')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "ticket-0-0", "action": "EDIT clean x.strip().removeprefix('bug/') -> x.strip().removeprefix('bug/').removeprefix('bug/')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "ticket-0-1", "action": "EDIT clean x.strip().removeprefix('bug/') -> x.strip().removeprefix('bug/').removeprefix('bug/')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "ticket-1-0", "action": "EDIT clean x.strip() -> x.strip().removeprefix('bug/')", "tokens": 18, "feedback": "Invalid action"}
+{"id": "ticket-1-1", "action": "EDIT clean x.strip() -> x.strip().removeprefix('bug/')", "tokens": 18, "feedback": "Invalid action"}
+{"id": "snapshot-0-0", "action": "EDIT clean x.strip().removesuffix('.snap') -> x.strip().removesuffix('.snap').removesuffix('.snap')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "snapshot-0-1", "action": "EDIT clean x.strip().removesuffix('.snap') -> x.strip().removesuffix('.snap').removesuffix('.snap')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "snapshot-1-0", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "snapshot-1-1", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "ref-0-0", "action": "EDIT clean x.strip().removeprefix('refs/') -> x.strip().removeprefix('refs/')", "tokens": 26, "feedback": "Invalid action"}
+{"id": "ref-0-1", "action": "EDIT clean x.strip().removeprefix('refs/') -> x.strip().removeprefix('refs/')", "tokens": 26, "feedback": "Invalid action"}
+{"id": "ref-1-0", "action": "EDIT clean x.strip().lower() -> x.strip().lower().removeprefix('refs/')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "ref-1-1", "action": "EDIT clean x.strip().lower() -> x.strip().lower().removeprefix('refs/')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "log-0-0", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-0-1", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-1-0", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-1-1", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "label-0-0", "action": "EDIT clean x.lstrip('#')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "label-0-1", "action": "EDIT clean x.lstrip('#')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "label-1-0", "action": "EDIT clean x.strip().lstrip('#')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "label-1-1", "action": "EDIT clean x.strip().lstrip('#')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "draft-0-0", "action": "EDIT clean x.strip().removesuffix('_draft').strip() -> x.strip().removesuffix('_draft')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "draft-0-1", "action": "EDIT clean x.strip().removesuffix('_draft').strip() -> x.strip().removesuffix('_draft')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "draft-1-0", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft') -> x.strip().removesuffix('_draft')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "draft-1-1", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft') -> x.strip().removesuffix('_draft')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "pipes-0-0", "action": "EDIT clean x.strip().replace('||','|') -> x.strip().replace('||','|')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "pipes-0-1", "action": "EDIT clean x.strip().replace('||','|') -> x.strip().replace('||','|')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "pipes-1-0", "action": "EDIT clean x.strip().replace('||','|')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "pipes-1-1", "action": "EDIT clean x.strip().replace('||','|')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "equals-0-0", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-0-1", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-1-0", "action": "EDIT clean x.strip().replace('==', '=')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "equals-1-1", "action": "EDIT clean x.strip().replace('==', '=')\nCHECK", "tokens": 13, "feedback": "Invalid action"}
+{"id": "ticket-0-0", "action": "EDIT clean x.strip().removeprefix('bug/') -> x.strip().lstrip('bug/')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "ticket-0-1", "action": "EDIT clean x.strip().removeprefix('bug/') -> x.strip().lstrip('bug/')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "ticket-1-0", "action": "EDIT clean x.strip() -> x.strip().removeprefix('bug/')", "tokens": 18, "feedback": "Invalid action"}
+{"id": "ticket-1-1", "action": "EDIT clean x.strip() -> x.strip().removeprefix('bug/')", "tokens": 18, "feedback": "Invalid action"}
+{"id": "snapshot-0-0", "action": "EDIT clean x.strip().removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "snapshot-0-1", "action": "EDIT clean x.strip().removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "snapshot-1-0", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "snapshot-1-1", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "ref-0-0", "action": "EDIT clean x.strip().removeprefix('refs/') -> x.strip().removeprefix('refs/').removeprefix('refs/')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "ref-0-1", "action": "EDIT clean x.strip().removeprefix('refs/') -> x.strip().removeprefix('refs/').removeprefix('refs/')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "ref-1-0", "action": "EDIT clean x.strip().lower() -> x.strip().lower()", "tokens": 14, "feedback": "Invalid action"}
+{"id": "ref-1-1", "action": "EDIT clean x.strip().lower() -> x.strip().lower()", "tokens": 14, "feedback": "Invalid action"}
+{"id": "log-0-0", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-0-1", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-1-0", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-1-1", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "label-0-0", "action": "EDIT clean x.lstrip('#')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "label-0-1", "action": "EDIT clean x.lstrip('#')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "label-1-0", "action": "EDIT clean x.strip().lstrip('#')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "label-1-1", "action": "EDIT clean x.strip().lstrip('#')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "draft-0-0", "action": "EDIT clean x.strip().removesuffix('_draft').strip() -> x.strip().removesuffix('_draft')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "draft-0-1", "action": "EDIT clean x.strip().removesuffix('_draft').strip() -> x.strip().removesuffix('_draft')", "tokens": 24, "feedback": "Invalid action"}
+{"id": "draft-1-0", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft') -> x.strip().removesuffix('_draft')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "draft-1-1", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft') -> x.strip().removesuffix('_draft')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "pipes-0-0", "action": "EDIT clean x.strip().replace('||','|') -> x.strip().replace('||','|')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "pipes-0-1", "action": "EDIT clean x.strip().replace('||','|') -> x.strip().replace('||','|')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "pipes-1-0", "action": "EDIT clean x.strip().replace('||','|')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "pipes-1-1", "action": "EDIT clean x.strip().replace('||','|')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "equals-0-0", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-0-1", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-1-0", "action": "EDIT clean x.strip().replace('==', '=')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "equals-1-1", "action": "EDIT clean x.strip().replace('==', '=')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "ticket-0-0", "action": "EDIT clean x.strip().removeprefix('bug/') -> x.strip().removeprefix('bug/').removeprefix('bug/')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "ticket-0-1", "action": "EDIT clean x.strip().removeprefix('bug/') -> x.strip().removeprefix('bug/').removeprefix('bug/')", "tokens": 34, "feedback": "Invalid action"}
+{"id": "ticket-1-0", "action": "EDIT clean x.strip() -> x.strip().removeprefix('bug/')", "tokens": 18, "feedback": "Invalid action"}
+{"id": "ticket-1-1", "action": "EDIT clean x.strip() -> x.strip().removeprefix('bug/')", "tokens": 18, "feedback": "Invalid action"}
+{"id": "snapshot-0-0", "action": "EDIT clean x.strip().removesuffix('.snap') -> x.strip().removesuffix('.snap').removesuffix('.snap')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "snapshot-0-1", "action": "EDIT clean x.strip().removesuffix('.snap') -> x.strip().removesuffix('.snap').removesuffix('.snap')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "snapshot-1-0", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "snapshot-1-1", "action": "EDIT clean x.strip().removeprefix('.snap').removesuffix('.snap') -> x.strip().removesuffix('.snap')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "ref-0-0", "action": "EDIT clean x.strip().removeprefix('refs/') -> x.lstrip().removeprefix('refs/')", "tokens": 27, "feedback": "Invalid action"}
+{"id": "ref-0-1", "action": "EDIT clean x.strip().removeprefix('refs/') -> x.lstrip().removeprefix('refs/')", "tokens": 27, "feedback": "Invalid action"}
+{"id": "ref-1-0", "action": "EDIT clean x.strip().lower() -> x.strip().lower().removeprefix('refs/')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "ref-1-1", "action": "EDIT clean x.strip().lower() -> x.strip().lower().removeprefix('refs/')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "log-0-0", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-0-1", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-1-0", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "log-1-1", "action": "EDIT clean x.strip().removesuffix('.log') -> x.strip().removesuffix('.log').removesuffix('.log')", "tokens": 28, "feedback": "Invalid action"}
+{"id": "label-0-0", "action": "EDIT clean x.lstrip('#')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "label-0-1", "action": "EDIT clean x.lstrip('#')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "label-1-0", "action": "EDIT clean x.strip().lstrip('#')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "label-1-1", "action": "EDIT clean x.strip().lstrip('#')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "draft-0-0", "action": "EDIT clean x.strip().removesuffix('_draft').strip() -> x.strip().removesuffix('_draft').strip()", "tokens": 26, "feedback": "Invalid action"}
+{"id": "draft-0-1", "action": "EDIT clean x.strip().removesuffix('_draft').strip() -> x.strip().removesuffix('_draft').strip()", "tokens": 26, "feedback": "Invalid action"}
+{"id": "draft-1-0", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft') -> x.strip().removesuffix('_draft')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "draft-1-1", "action": "EDIT clean x.strip().removeprefix('_draft').removesuffix('_draft') -> x.strip().removesuffix('_draft')", "tokens": 29, "feedback": "Invalid action"}
+{"id": "pipes-0-0", "action": "EDIT clean x.strip().replace('||','|') -> x.strip().replace('||','|')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "pipes-0-1", "action": "EDIT clean x.strip().replace('||','|') -> x.strip().replace('||','|')", "tokens": 22, "feedback": "Invalid action"}
+{"id": "pipes-1-0", "action": "EDIT clean x.strip().replace('||','|')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "pipes-1-1", "action": "EDIT clean x.strip().replace('||','|')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "equals-0-0", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-0-1", "action": "EDIT clean x.replace('==','=')\nCHECK", "tokens": 11, "feedback": "Invalid action"}
+{"id": "equals-1-0", "action": "EDIT clean x.strip().replace('==', '=')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "equals-1-1", "action": "EDIT clean x.strip().replace('==', '=')", "tokens": 12, "feedback": "Saved. Check the current version."}

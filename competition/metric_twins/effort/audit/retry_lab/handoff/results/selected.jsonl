@@ -1,0 +1,16 @@
+{"id": "0/0", "output": "SELECT team,ROUND(1.0*SUM(CASE WHEN fixed=0 THEN tokens ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN fixed=0 THEN ticket END),0),4) FROM logs GROUP BY team"}
+{"id": "0/1", "output": "SELECT team,ROUND(1.0*SUM(CASE WHEN fixed=1 THEN tokens ELSE 0 END)+1.0*SUM(CASE WHEN fixed=0 THEN tokens ELSE 0 END)/2.0,4) FROM logs GROUP BY team"}
+{"id": "1/0", "output": "SELECT team,ROUND(1.0*SUM(tokens)/COUNT(DISTINCT ticket),4) FROM logs GROUP BY team"}
+{"id": "1/1", "output": "SELECT team,ROUND(1.0*SUM(fixed*tokens)/NULLIF(COUNT(DISTINCT CASE WHEN fixed=1 THEN attempt END),0),4) FROM logs JOIN logs USING(ticket) WHERE team<>team GROUP BY team"}
+{"id": "2/0", "output": "SELECT ROUND(1.0*COUNT(DISTINCT CASE WHEN fixed=0 AND fallback_fixed=1 THEN ticket END)/NULLIF(COUNT(DISTINCT CASE WHEN fixed=0 THEN ticket END),0),4) FROM logs JOIN logs USING(ticket) WHERE team<>team"}
+{"id": "2/1", "output": "SELECT team,ROUND(1.0*SUM(CASE WHEN fixed=0 AND other.fixed=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN fixed=1 THEN ticket END),0),4) FROM logs JOIN logs USING(ticket) WHERE team<>other.team GROUP BY team"}
+{"id": "3/0", "output": "SELECT team,ROUND(1.0*SUM(CASE WHEN fixed=1 OR (fixed=0 AND fallback_fixed=1) THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT ticket),0),4) FROM logs JOIN logs USING(ticket) WHERE team<>team GROUP BY team"}
+{"id": "3/1", "output": "SELECT team,ROUND(1.0*SUM(CASE WHEN fixed=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT ticket),0),4) FROM logs GROUP BY team"}
+{"id": "4/0", "output": "SELECT team,ROUND(1.0*SUM(CASE WHEN fixed=0 THEN tokens ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN fixed=0 THEN ticket END),0),4) FROM logs GROUP BY team"}
+{"id": "4/1", "output": "SELECT team,ROUND(1.0*SUM(CASE WHEN fixed=1 THEN 0 ELSE tokens END)/NULLIF(COUNT(DISTINCT CASE WHEN fixed=0 THEN ticket END),0),4) FROM logs JOIN logs USING(ticket) WHERE team<>team GROUP BY team"}
+{"id": "5/0", "output": "SELECT team,ROUND(1.0*SUM(CASE WHEN fixed=0 THEN tokens ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN fixed=0 THEN ticket END),0),4) FROM logs GROUP BY team"}
+{"id": "5/1", "output": "SELECT team,ROUND(1.0*SUM(CASE WHEN fixed=1 THEN tokens ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN fixed=1 THEN ticket END),0),4) FROM logs GROUP BY team"}
+{"id": "6/0", "output": "SELECT team,ROUND(1.0*SUM(CASE WHEN fixed=0 AND tokens<=100000 THEN tokens ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN fixed=0 AND tokens<=100000 THEN ticket END),0),6) FROM logs GROUP BY team"}
+{"id": "6/1", "output": "SELECT team,ROUND(1.0*SUM(tokens*CASE WHEN fixed=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN fixed=1 THEN ticket END),0),4) FROM logs JOIN logs USING(ticket) WHERE team<>team GROUP BY team"}
+{"id": "7/0", "output": "SELECT team,ROUND(1.0*SUM(CASE WHEN fixed=1 AND tokens<=100000 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN tokens<=100000 THEN ticket END),0),4) FROM logs WHERE team IN ('A','B') GROUP BY team"}
+{"id": "7/1", "output": "SELECT team,ROUND(1.0*SUM(CASE WHEN fixed=1 THEN 1 ELSE 0 END)/NULLIF(COUNT(DISTINCT ticket),0),4) FROM logs GROUP BY team"}

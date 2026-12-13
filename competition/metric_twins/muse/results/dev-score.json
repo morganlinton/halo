@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "answerable_pair_accuracy": {
+      "correct": 1,
+      "total": 1,
+      "rate": 1.0
+    },
+    "answerable_single_accuracy": {
+      "correct": 2,
+      "total": 2,
+      "rate": 1.0
+    },
+    "clarification_accuracy": {
+      "correct": 0,
+      "total": 0,
+      "rate": null
+    },
+    "false_clarifications": {
+      "correct": 0,
+      "total": 2,
+      "rate": 0.0
+    },
+    "valid_sql_per_answerable": {
+      "correct": 2,
+      "total": 2,
+      "rate": 1.0
+    },
+    "valid_sql_per_attempt": {
+      "correct": 2,
+      "total": 2,
+      "rate": 1.0
+    },
+    "failures": {}
+  },
+  "details": [
+    {
+      "id": "dev-000-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "dev-000-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    }
+  ]
+}

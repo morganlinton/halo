@@ -1,0 +1,107 @@
+{
+  "503": {
+    "0": {
+      "attempts": 1432,
+      "retained_verified": 651,
+      "unchecked": 0,
+      "verified": 1008,
+      "verified_to_wrong": 3,
+      "whole_pair": 47,
+      "withheld_or_timeout": 385,
+      "wrong": 39,
+      "wrong_to_verified": 357
+    },
+    "1": {
+      "attempts": 1432,
+      "retained_verified": 649,
+      "unchecked": 0,
+      "verified": 1004,
+      "verified_to_wrong": 0,
+      "whole_pair": 47,
+      "withheld_or_timeout": 427,
+      "wrong": 1,
+      "wrong_to_verified": 355
+    },
+    "2": {
+      "attempts": 1432,
+      "retained_verified": 550,
+      "unchecked": 0,
+      "verified": 865,
+      "verified_to_wrong": 0,
+      "whole_pair": 38,
+      "withheld_or_timeout": 567,
+      "wrong": 0,
+      "wrong_to_verified": 315
+    }
+  },
+  "547": {
+    "0": {
+      "attempts": 1432,
+      "retained_verified": 1214,
+      "unchecked": 0,
+      "verified": 1234,
+      "verified_to_wrong": 39,
+      "whole_pair": 131,
+      "withheld_or_timeout": 156,
+      "wrong": 42,
+      "wrong_to_verified": 20
+    },
+    "1": {
+      "attempts": 1432,
+      "retained_verified": 1118,
+      "unchecked": 0,
+      "verified": 1133,
+      "verified_to_wrong": 0,
+      "whole_pair": 115,
+      "withheld_or_timeout": 299,
+      "wrong": 0,
+      "wrong_to_verified": 15
+    },
+    "2": {
+      "attempts": 1432,
+      "retained_verified": 454,
+      "unchecked": 0,
+      "verified": 457,
+      "verified_to_wrong": 0,
+      "whole_pair": 30,
+      "withheld_or_timeout": 975,
+      "wrong": 0,
+      "wrong_to_verified": 3
+    }
+  },
+  "593": {
+    "0": {
+      "attempts": 1432,
+      "retained_verified": 1090,
+      "unchecked": 0,
+      "verified": 1200,
+      "verified_to_wrong": 38,
+      "whole_pair": 115,
+      "withheld_or_timeout": 189,
+      "wrong": 43,
+      "wrong_to_verified": 110
+    },
+    "1": {
+      "attempts": 1432,
+      "retained_verified": 1081,
+      "unchecked": 0,
+      "verified": 1187,
+      "verified_to_wrong": 1,
+      "whole_pair": 114,
+      "withheld_or_timeout": 244,
+      "wrong": 1,
+      "wrong_to_verified": 106
+    },
+    "2": {
+      "attempts": 1432,
+      "retained_verified": 463,
+      "unchecked": 0,
+      "verified": 507,
+      "verified_to_wrong": 0,
+      "whole_pair": 33,
+      "withheld_or_timeout": 925,
+      "wrong": 0,
+      "wrong_to_verified": 44
+    }
+  }
+}

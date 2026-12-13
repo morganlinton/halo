@@ -8,7 +8,7 @@ configs:
         path: prompts.jsonl
 ---
 
-# What Counts as Done? · Held-out coding workflow questions
+# Metric Twins · Held-out coding workflow questions
 
 Evaluation package for the White Circle Halo Competition. Keep this split out of training and model selection.
 

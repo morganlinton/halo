@@ -1,0 +1,66 @@
+{"id": "0-0", "action": "CHECK", "tokens": 2, "feedback": "normalize_key(' Ab ') returned ' Ab ', expected 'ab'; render_label('refs/main') returned 'refs/main', expected 'MAIN'"}
+{"id": "0-1", "action": "CHECK", "tokens": 2, "feedback": "render_label('refs/main') returned 'refs/main', expected 'MAIN'"}
+{"id": "0-2", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "1-0", "action": "CHECK", "tokens": 2, "feedback": "normalize_key(' Ab ') returned ' Ab ', expected 'ab'; render_label('lib/a.py') returned 'lib/a.py', expected 'lib.a'"}
+{"id": "1-1", "action": "CHECK", "tokens": 2, "feedback": "normalize_key(' Ab ') returned ' Ab ', expected 'ab'"}
+{"id": "1-2", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "2-0", "action": "CHECK", "tokens": 2, "feedback": "normalize_key(' Ab ') returned ' Ab ', expected 'ab'; render_label(' a-b ') returned ' a-b ', expected 'a_b'"}
+{"id": "2-1", "action": "CHECK", "tokens": 2, "feedback": "render_label(' a-b ') returned ' a-b ', expected 'a_b'"}
+{"id": "2-2", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "3-0", "action": "CHECK", "tokens": 2, "feedback": "normalize_key('refs/main') returned 'refs/main', expected 'MAIN'; render_label('lib/a.py') returned 'lib/a.py', expected 'lib.a'"}
+{"id": "3-1", "action": "CHECK", "tokens": 2, "feedback": "normalize_key('refs/main') returned 'refs/main', expected 'MAIN'"}
+{"id": "3-2", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "4-0", "action": "CHECK", "tokens": 2, "feedback": "normalize_key('refs/main') returned 'refs/main', expected 'MAIN'; render_label(' a-b ') returned ' a-b ', expected 'a_b'"}
+{"id": "4-1", "action": "CHECK", "tokens": 2, "feedback": "render_label(' a-b ') returned ' a-b ', expected 'a_b'"}
+{"id": "4-2", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "5-0", "action": "CHECK", "tokens": 2, "feedback": "normalize_key('lib/a.py') returned 'lib/a.py', expected 'lib.a'; render_label(' a-b ') returned ' a-b ', expected 'a_b'"}
+{"id": "5-1", "action": "CHECK", "tokens": 2, "feedback": "normalize_key('lib/a.py') returned 'lib/a.py', expected 'lib.a'"}
+{"id": "5-2", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "0-0", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "EDIT render_label x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "0-2", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "1-0", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "1-1", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "1-2", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "2-0", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "2-1", "action": "EDIT render_label x.strip().replace('-', '_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "2-2", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "3-0", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "3-2", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "4-0", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT render_label x.strip().replace('-', '_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "4-2", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "5-0", "action": "EDIT normalize_key x.removesuffix('.py').replace('/', '.')", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "5-1", "action": "EDIT normalize_key x.removesuffix('.py').replace('/', '.')", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "5-2", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "0-0", "action": "EDIT render_label x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "1-0", "action": "EDIT render_label x.removesuffix('.py').replace('/', '.')", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "1-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "2-0", "action": "EDIT render_label x.strip().replace('-', '_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "2-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "3-0", "action": "EDIT render_label x.removesuffix('.py').replace('/', '.')", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "4-0", "action": "EDIT render_label x.strip().replace('-', '_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "5-0", "action": "EDIT render_label x.strip().replace('-', '_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "5-1", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "0-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "0-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "1-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "1-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "2-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "2-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "3-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "3-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "4-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "4-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "5-0", "action": "CHECK", "tokens": 2, "feedback": "Both examples and empty inputs passed"}
+{"id": "5-1", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "0-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "1-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "2-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "3-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "4-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}
+{"id": "5-0", "action": "DONE", "tokens": 2, "feedback": "Stopped"}

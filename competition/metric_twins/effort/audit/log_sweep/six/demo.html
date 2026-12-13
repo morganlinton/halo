@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six attempts · Metric Twins</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:970px;padding:clamp(16px,4vw,48px);background:#f8f6ee;color:#163130;font:17px/1.48 system-ui,sans-serif}
+small,label,th{font-size:14px;font-weight:650}h1{font:clamp(35px,6vw,60px)/1.05 Georgia;margin:20px 0}h2{font-size:21px}p{max-width:68ch}
+select,a,summary{font:inherit;color:#005950;cursor:pointer}select{padding:9px;border:1px solid;border-radius:6px;background:white;margin:6px 12px 6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+article{background:white;border:1px solid #d6d9cb;border-radius:10px;padding:16px;min-width:0}strong{font-size:26px;display:block}b[data-pass=false]{color:#982f10}b[data-pass=true]{color:#006145}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #ced5cc;text-align:left;padding:6px 10px}td:last-child{text-align:right}caption{text-align:left;margin:16px 0}section{overflow:auto}footer{margin-top:24px;border-top:1px solid #bbb;padding-top:18px}
+</style>
+<main><small>MORGAN LINTON &nbsp; / &nbsp; WHITE CIRCLE HALO COMPETITION</small>
+<h1>Can you spot the missing agent setting?</h1>
+<p>Start with the easy log. Every patch passes and gets accepted. Switch to Ten. Glimmer was asked to show every effort setting, even when zero issues passed. Look for Finch on high effort. Which answer would leave that setting off your dashboard?</p>
+<label>Question <select id="pick"></select></label>
+<label>Example log <select id="size"><option>Easy</option><option>Four</option><option>Six</option><option>Ten</option></select></label>
+<h2 id="question"></h2>
+<div class="grid" aria-live="polite" id="answers"></div>
+<section tabindex="0" aria-label="Attempt log"><table><caption>Each row is one billed attempt. The ten-row log adds another effort setting and a different repository.</caption>
+<thead><tr><th>Repository</th><th>Agent</th><th>Effort</th><th>Issue</th><th>Try</th><th>Passed</th><th>Accepted</th><th>¢</th></tr></thead><tbody id="rows"></tbody></table></section>
+<p><a id="download">Download this SQLite database</a></p>
+<details><summary>Table definitions</summary><pre id="schema"></pre></details>
+<footer>These are saved answers from original Muse Glimmer 30B and the ordinary seed 41 adapter trained with Halo. Both saw the schema and one request at a time. The same SQL runs on every log. The example uses all eight questions from one original layout and wording combination. The four demonstration logs are new. “Original quiz” requires that answer to pass all four original logs. Try cost 2 to inspect a remaining mistake. All data here is synthetic.</footer></main>
+<script>
+const data=/*DATA*/null
+const el=id=>document.getElementById(id)
+function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+data.questions.forEach((q,i)=>{add(el('pick'),'option',q.title).value=i})
+el('pick').value='2'
+el('schema').textContent=data.schema
+function show(){
+ const name=el('size').value,i=Object.keys(data.logs).indexOf(name),log=data.logs[name],q=data.questions[Number(el('pick').value)]
+ el('question').textContent=q.question
+ el('rows').replaceChildren()
+ for(const row of log.rows){const tr=add(el('rows'),'tr','');for(const v of row)add(tr,'td',v)}
+ el('download').href='data:application/vnd.sqlite3;base64,'+log.file
+ el('download').download='attempts-'+name+'.sqlite'
+ el('answers').replaceChildren()
+ for(const [j,title] of ['Original Glimmer','After Halo training','Reference'].entries()){
+  const a=q.answers[j],check=a?.checks[i],v=check?.result??q.gold[i],box=add(el('answers'),'article','')
+  add(box,'small',title)
+  if(v.error)add(box,'strong','SQL error')
+  else if(!v.rows.length)add(box,'strong','No rows')
+  else for(const row of v.rows){add(box,'strong',row.at(-1)??'Undefined');add(box,'div',row.slice(0,-1).join(' · '))}
+  if(a){const b=add(box,'b',check.pass?'Matches this log':'Fails this log');b.dataset.pass=String(check.pass);add(box,'p','Original quiz · '+a.original.replaceAll('_',' '))}
+  const d=add(box,'details','');add(d,'summary','Inspect SQL');add(d,'pre',a?.sql??q.sql)
+ }
+}
+el('pick').onchange=el('size').onchange=show
+show()
+</script></html>

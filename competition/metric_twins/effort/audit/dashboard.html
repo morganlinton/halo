@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can you trust your AI dashboard? · Morgan Linton</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#172d31;font:17px/1.48 system-ui,sans-serif}main{max-width:1050px;margin:auto;padding:26px clamp(15px,4vw,46px) 64px}
+header{display:flex;justify-content:space-between;border-bottom:1px solid #a6b2ac;padding-bottom:13px}
+small,header,label{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+h1{font:normal clamp(39px,6vw,69px)/1.02 Georgia;letter-spacing:-.04em;margin:36px 0 12px}
+h2{font:normal 28px/1.2 Georgia;margin:10px 0 18px}p{max-width:75ch}nav,.controls,.cards{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+button,select{font:inherit;border:1px solid #738580;background:white;color:#173336;border-radius:7px;padding:10px;max-width:100%;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:#d9ebde}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #a24800}
+label{flex:1 1 180px;min-width:0}select{display:block;width:100%;font:16px system-ui;letter-spacing:normal;text-transform:none;margin-top:4px}
+section,article{background:#fff;border:1px solid #ced6ce;padding:clamp(14px,3vw,24px);border-radius:13px}
+article{flex:1 1 265px;min-width:0}article:last-child{border-top:5px solid #11705e}article:first-child{border-top:5px solid #c65b2d}
+strong{color:#075645}#reveal{background:#153c39;color:white;padding:13px 22px}summary{cursor:pointer;font-weight:600;padding:12px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:7px 5px;border-bottom:1px solid #e2e7df}td:last-child{text-align:right}
+.scroll{overflow:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf1ed;padding:14px;font-size:14px}
+.best{background:#e3f2e9;font-weight:650}.muted{color:#47605f;font-size:15px}#truth{border-left:5px solid #11705e;margin:16px 0}footer{margin-top:30px;border-top:1px solid #adbcb4;padding-top:15px}
+@media(max-width:560px){header{font-size:10px}.controls{gap:7px}nav button{font-size:14px}label{flex-basis:135px}}
+</style><main>
+<header><span>Morgan Linton / Halo Competition</span><span>Meta · Post-training</span></header>
+<h1>Can you trust your AI dashboard?</h1>
+<p>Two analysts read the same coding log. Both can give you a number. Which one would you use to pick your next coding agent?</p>
+<p class="muted">Replay recorded Glimmer answers on fictional teams. Everything runs offline. Choose a case or explore all 24 pairs below.</p>
+<nav aria-label="Guided cases"><button id="switcher">1 · A different winner</button><button id="seven">2 · Seven looks right</button><button id="failure">3 · Training still fails</button></nav>
+<div class="controls"><label>Question pair<select id="pair"></select></label><label>Log<select id="log"></select></label><label>Compare with original<select id="model"></select></label></div>
+<section><small id="unit"></small><h2 id="question"></h2><button id="swap">Ask the twin question →</button><p id="note"></p></section>
+<div class="cards" id="cards"></div>
+<button id="reveal" aria-expanded="false" aria-controls="truth">Reveal the verified answer</button>
+<section hidden id="truth" aria-live="polite"></section>
+<details><summary>Inspect the underlying attempts</summary><p>Each row costs money, even if the tests fail. A 1 means yes. Only the requested project appears here.</p><div id="events" class="scroll"></div></details>
+<details><summary>Read the database schema</summary><pre id="schema"></pre></details>
+<h2>How often would we pick the same winner?</h2>
+<p>For each of 48 questions on four logs, pick every setting tied for the best reported value. Lower cost wins. Higher counts and rates win. Ignore undefined values. A star marks a reported leader. A correct ranking can still hide a wrong number.</p>
+<div class="scroll" id="summary"></div>
+<p class="muted">These 192 comparisons reuse the same questions and fictional logs. This exploratory check counts exact agreement on the full winning set, including an empty set. “Different” means no winner in common. “Tie” means partial overlap. “Empty” means only one side had any winner. “Unusable” includes errors, missing settings, duplicates and malformed results.</p>
+<footer><b>The original test was stricter.</b> Both SQL answers had to return every correct value across all four logs. Original Glimmer solved 4 of 24 pairs. The ordinary Halo adapter chosen before evaluation solved 14. These selected examples illustrate outcomes. The controls include every pair and training seed.</footer></main>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id), pairs=data.pairs;
+const names={'base':'Original Glimmer','repeat-fresh-answers':'Fresh ordinary 41'};
+function name(k){return names[k]||k.replace('original-worked-','Worked prompt · ').replace('vanilla-','Ordinary ').replace('paired-','Twins ').replace('base','original')}
+function node(tag,text){let e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e}
+function options(id,items){for(let [k,v] of items)$(id).add(new Option(v,k))}
+function table(head,rows,wins=[]){let t=node('table'),h=t.createTHead().insertRow();head.forEach(x=>h.append(node('th',x)));let b=t.createTBody();rows.forEach((r,i)=>{let tr=b.insertRow();if(wins.includes(i))tr.className='best';r.forEach((v,j)=>tr.insertCell().textContent=(j===0&&wins.includes(i)?'★ ':'')+(v===null?'undefined':String(v)))});return t}
+function sql(title,text){let d=node('details');d.append(node('summary',title),node('pre',text));return d}
+const topics={rate:'Pass rate',retry:'Retries',review:'Tests and approval',cost:'Cost per pass'};
+options('pair',Object.keys(pairs).map(k=>[k,topics[k.split('-').pop()]+' · '+k.split('-')[1]+' '+(+k.split('-')[2]+1)]));
+options('log',[['simple','Easy'],['mixed','Mixed outcomes'],['retries','Many retries'],['none','No passes']]);
+options('model',['vanilla-41',...Object.keys(data.totals).filter(k=>!['base','vanilla-41','original-worked-base'].includes(k))].map(k=>[k,name(k)]));
+let twin=0,shown=false;
+function draw(){
+ const key=$('pair').value,log=$('log').value,q=Object.values(pairs[key])[twin],ref=q.logs[log],low=key.endsWith('cost');
+ const challenger=$('model').value,base=challenger.startsWith('original-worked-')?'original-worked-base':'base';
+ $('unit').textContent=(twin?'Question B':'Question A')+' / '+(low?'Lowest cost wins':'Highest value wins');
+ $('question').textContent=q.question;$('schema').textContent=q.schema;
+ $('note').textContent=key==='test-attempt_meta-0-review'?'Watch Finch high. Switch from Easy to Mixed outcomes, then ask the twin question.':key==='test-campaign-1-rate'&&twin===0?'A manager wants the highest pass rate. Would you send the next job to the same setting on both dashboards?':'Inspect the SQL and compare it with the attempt records below.';
+ if(base!=='base')$('note').textContent+=' Both analysts received the same two worked examples.';function grid(rows,usable){const vals=rows.map(r=>r[2]).filter(x=>typeof x==='number'),best=low?Math.min(...vals):Math.max(...vals);return table(['Model','Effort','Value'],rows,usable?rows.flatMap((r,i)=>r[2]===best?[i]:[]):[])}
+ $('cards').replaceChildren();$('truth').replaceChildren(node('small','Reference · '+$('log').selectedOptions[0].text),node('h2','What the log supports'),grid(ref.gold,true));
+ for(const k of [base,challenger]){let m=q.models[k],r=m.results[log],card=node('article');card.append(node('small','Recorded SQL'),node('h2',name(k)));
+ if(r.decision==='unusable'){card.append(node('p','Cannot rank the complete set.'),node('pre',JSON.stringify(r.actual)))}else card.append(grid(r.actual.rows,true));
+ card.append(sql('Inspect generated SQL',m.sql));$('cards').append(card);
+ $('truth').append(node('p',name(k)+' · '+(r.correct?'All values match.':'Values or output differ.')+' Winner comparison: '+r.decision+'.'))}
+ if(key.endsWith('-rate')&&q.question.includes('share of invocations')){
+ const counts=ref.gold.map(([model,effort])=>{const rows=ref.events.filter(r=>r[0]===model&&r[1]===effort);return [model,effort,rows.reduce((n,r)=>n+r[4],0),rows.length]});
+ $('truth').append(node('h2','Check the arithmetic'),node('p','Divide passing calls by all calls for each setting. A ticket with three attempts contributes three calls.'),table(['Model','Effort','Passing calls','All calls'],counts))}
+ $('truth').append(sql('Inspect reference SQL',q.sql));$('truth').hidden=!shown;$('reveal').ariaExpanded=String(shown);$('reveal').textContent=shown?'Hide the verified answer':'Reveal the verified answer';
+ $('events').replaceChildren(table(['Model','Effort','Ticket','Try','Tests','Approved','Cents',q.key],ref.events));
+}
+function set(k,l){$('pair').value=k;$('log').value=l;$('model').value='vanilla-41';twin=0;shown=false;draw()}
+$('switcher').onclick=()=>set('test-campaign-1-rate','retries');
+$('seven').onclick=()=>set('test-attempt_meta-0-review','simple');
+$('failure').onclick=()=>set('test-attempt_meta-0-cost','mixed');
+for(let id of ['pair','log','model'])$(id).onchange=()=>{if(id==='pair')twin=0;shown=false;draw()};
+$('swap').onclick=()=>{twin=1-twin;shown=false;draw()};$('reveal').onclick=()=>{shown=!shown;draw()};
+$('summary').append(table(['Analyst','Exact','Different','Tie','Empty','Unusable'],Object.entries(data.totals).map(([k,v])=>[name(k),...['exact','disjoint','tie changed','availability changed','unusable'].map(x=>v[x]||0)])));
+$('switcher').click();
+</script></html>

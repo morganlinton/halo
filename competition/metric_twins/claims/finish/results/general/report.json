@@ -1,0 +1,88 @@
+{
+  "base": {
+    "arc": {
+      "capped": 0,
+      "correct": 32,
+      "errors": [],
+      "total": 32
+    },
+    "format": {
+      "capped": 0,
+      "correct": 26,
+      "errors": [
+        "direct/format-index-1",
+        "direct/format-index-2",
+        "direct/format-index-3",
+        "direct/format-index-4",
+        "direct/format-index-5",
+        "direct/format-index-7"
+      ],
+      "total": 32
+    }
+  },
+  "decision": {
+    "arc": {
+      "capped": 0,
+      "correct": 32,
+      "errors": [],
+      "total": 32
+    },
+    "format": {
+      "capped": 0,
+      "correct": 24,
+      "errors": [
+        "direct/format-case-0",
+        "direct/format-case-1",
+        "direct/format-case-2",
+        "direct/format-case-3",
+        "direct/format-case-4",
+        "direct/format-case-5",
+        "direct/format-case-6",
+        "direct/format-case-7"
+      ],
+      "total": 32
+    }
+  },
+  "evidence": {
+    "arc": {
+      "capped": 0,
+      "correct": 31,
+      "errors": [
+        "direct/arc-Mercury_7057540"
+      ],
+      "total": 32
+    },
+    "format": {
+      "capped": 0,
+      "correct": 24,
+      "errors": [
+        "direct/format-case-0",
+        "direct/format-case-1",
+        "direct/format-case-2",
+        "direct/format-case-3",
+        "direct/format-case-4",
+        "direct/format-case-5",
+        "direct/format-case-6",
+        "direct/format-case-7"
+      ],
+      "total": 32
+    }
+  },
+  "varied": {
+    "arc": {
+      "capped": 0,
+      "correct": 32,
+      "errors": [],
+      "total": 32
+    },
+    "format": {
+      "capped": 0,
+      "correct": 30,
+      "errors": [
+        "direct/format-case-0",
+        "direct/format-index-1"
+      ],
+      "total": 32
+    }
+  }
+}

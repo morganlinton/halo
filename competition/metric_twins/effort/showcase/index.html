@@ -2,14 +2,14 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What Counts as Done? · Post-training Muse Glimmer to measure coding agent success</title>
+<title>Metric Twins · Teaching AI to measure AI</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#132e37;background:#f7f6ef;font:17px/1.55 system-ui}
 main{max-width:1050px;margin:auto;padding:32px clamp(18px,5vw,64px) 56px}
 header,footer{display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;font-size:.86rem}
 header{padding-bottom:18px;border-bottom:1px solid #acbcb8}header b,small{letter-spacing:.12em}
 h1,h2{font-family:Georgia,serif;line-height:1.07;font-weight:normal;text-wrap:balance}
-h1{font-size:clamp(38px,5.4vw,58px);max-width:935px;margin:36px 0 20px}
+h1{font-size:clamp(42px,7vw,79px);max-width:850px;margin:48px 0 16px}
 h2{font-size:clamp(30px,4vw,45px);margin:15px 0}
 p{max-width:72ch}a{color:#075c56;text-underline-offset:4px}
 section{margin:36px 0;padding:30px 0;border-top:1px solid #acbcb8}
@@ -29,84 +29,35 @@ footer{padding-top:20px;border-top:1px solid #acbcb8}small{font-size:.75rem;font
  main{padding-inline:14px}table{font-size:14px;table-layout:fixed}td,th{padding:10px 2px;overflow-wrap:anywhere}
  button{min-height:44px}.cta{overflow-wrap:anywhere}h1{font-size:36px}
 }
-code{font-family:ui-monospace,monospace;overflow-wrap:anywhere;font-size:.92em}pre{padding:1rem;white-space:pre-wrap;background:#e4ece6;border-left:4px solid #075c56}summary{cursor:pointer;font-weight:650}p{overflow-wrap:anywhere}.finding{font:normal clamp(25px,3.3vw,38px)/1.2 Georgia,serif;color:#075c56}.loss{padding:1rem 1.2rem;background:#f4e5d4;border-left:4px solid #904415}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ad6b21;outline-offset:4px}
-
-.lead{font-size:clamp(18px,2vw,21px);max-width:68ch}.example{background:#e3f0e9;padding:clamp(16px,3vw,30px);border-radius:14px;border:none;margin:24px 0}.example p{max-width:69ch}.example strong{color:#005d4c}
-.example h2{font-size:clamp(25px,3.8vw,37px);margin:8px 0 16px}.example table{max-width:750px}.example td,.example th{border-color:#b5cec3}.example td{font-variant-numeric:tabular-nums}.example th:first-child{width:45%}
-.scoreline{display:flex;flex-wrap:wrap;gap:16px 32px;margin:26px 0 16px}.scoreline div{flex:1;min-width:140px;padding-top:10px;border-top:3px solid #096952;font-size:15px;line-height:1.35}.scoreline b{display:block;font:clamp(34px,4.8vw,48px) Georgia,serif;color:#075c56;margin-bottom:4px}
-details{margin:16px 0}summary{color:#075c56;font-weight:650}section{margin:22px 0;padding:24px 0 0}p{max-width:76ch}th[scope=row]{font-weight:500}.lab{padding:clamp(18px,4vw,34px)}
-@media(max-width:560px){.scoreline{gap:8px}.scoreline div{min-width:0;font-size:13px}.scoreline b{font-size:clamp(20px,6.1vw,32px);white-space:nowrap}.example th:first-child{width:39%}.example td,.example th{padding:10px 3px}.lead{font-size:18px}h1{margin-top:22px;font-size:clamp(32px,8vw,43px)}}
-.subtitle{font:normal clamp(23px,3.3vw,34px)/1.18 Georgia,serif;color:#075c56;text-wrap:balance;margin:0 0 18px}h1{margin-bottom:10px}header b{letter-spacing:.08em}header{font-size:13px}
 </style>
 <main>
-<header><b>WHITE CIRCLE HALO COMPETITION</b><span>Meta · Best Muse post-training</span></header>
-<h1>What Counts as Done?</h1>
-<p class="subtitle">Post-training Muse Glimmer to measure coding agent success</p>
-<p class="lead">A fix can pass every test and still get rejected in review. So how many tasks did the coding agent actually finish? I used Halo to train Muse Glimmer 30B to write SQL that counts each outcome correctly. I tested it on 24 pairs of questions it hadn’t seen during training. Glimmer solved <strong>4 pairs before training and 14 after</strong>.</p>
-<section class="example">
-<small>ONE EXAMPLE FROM THE TEST</small>
-<h2>Five fixes passed tests. Reviewers approved two.</h2>
-<p>Muse Glimmer wrote the queries. Finch is the name I gave a fictional coding agent in the test data. In this example, Finch tried seven tickets. I asked Glimmer two questions about that log, one at a time.</p>
-<table aria-label="Finch at high effort on the mixed log"><thead><tr><th scope="col">Question</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Correct</th></tr></thead>
-<tbody><tr><th scope="row">How many fixes passed tests?</th><td>7</td><td><strong>5</strong></td><td>5</td></tr>
-<tr><th scope="row">How many did a reviewer approve?</th><td>7</td><td><strong>2</strong></td><td>2</td></tr></tbody></table>
-<p>The original queries ran without errors, but they counted every ticket Finch tried. After training, Glimmer checked the test result for one question and the reviewer’s decision for the other.</p>
-<a href="explorer.html">See the queries in the explorer</a> · Choose “Change the log” and look at Finch on high effort. Then choose “Try trained Glimmer.”
-</section>
-<section>
-<small>RESULTS</small><h2>What counted as a correct answer?</h2>
-<p>The questions covered retries, approvals, costs and pass rates. I gave the model a database schema and one question at a time. A pair earned a point only if both queries returned the right answers on four different versions of the log.</p>
-<div class="scoreline" aria-label="Original versus trained Glimmer">
-<div><b>4 → 14</b>Pairs correct out of 24</div>
-<div><b>19 → 36</b>Questions correct out of 48</div>
-<div><b>24 → 12</b>Queries that ran but gave wrong answers, out of 48</div>
-</div>
-<p>The trained model solved ten more pairs and kept all four the original solved. All 48 of its queries ran. Five of the original model’s queries failed to run.</p>
-<p><strong>Why use four logs?</strong> On the easiest one, every ticket passed on the first try. Counting attempts happened to give the same answer as counting successful tickets. Original Glimmer appeared to solve 14 pairs on that log alone. Once I changed the data, only four still passed.</p>
-<p>I checked the expected answers with separate Python calculations. The test used two new database layouts and new wording for familiar concepts. All the logs are synthetic. The scores measure how well Glimmer writes SQL. Finch and Heron are fictional agents.</p>
-<a class="cta" href="explorer.html">Explore all 24 pairs and the SQL behind them →</a>
-</section>
-<section>
-<small>HOW I TRAINED GLIMMER</small><h2>Should the model see both questions together?</h2>
-<p>I used the same 192 answers in two versions of training. In one, Glimmer saw each question separately. In the other, I put two related questions in the same conversation. I wanted to see whether showing the questions side by side helped Glimmer notice the difference.</p>
-<p>I trained each version three times, changing the random seed. On a separate development set, training one question at a time gave more consistent answers when I rephrased a question. <strong>Before I ran the test, I picked that method and its first run, seed 41.</strong> That’s the model behind the 14 out of 24 result.</p>
-<table aria-label="Complete pairs out of 24 by training method"><thead><tr><th scope="col">Seed</th><th scope="col">One at a time</th><th scope="col">In pairs</th><th scope="col">Gain</th></tr></thead><tbody id="scores"></tbody></table>
-<p>On the test set, training in pairs did better twice and tied once. Every extra win came from pass rate questions. One run reached 20 out of 24. Choosing it after seeing the test results would have given a misleading score. All six runs missed the same four cost pairs.</p>
-</section>
+<header><b>METRIC TWINS</b><span>White Circle Halo Competition · Meta post-training</span></header>
+<h1>Did the coding agent succeed 27% or 57% of the time?</h1>
+<p>Both numbers are right. It depends on what you count. We trained Muse Glimmer 30B with Halo to answer questions about coding agents, then checked its SQL against synthetic logs.</p>
 <section class="lab">
-<small>TRY A QUESTION THE SELECTED MODEL MISSED</small>
-<h2>How often did Finch succeed?</h2>
-<p>In a different log, Finch needed 15 attempts to work through seven tickets. Switch between counting attempts and counting tickets. The number of successes stays the same.</p>
-<button id="attempt" aria-pressed="true">Count attempts</button>
-<button id="issue" aria-pressed="false">Count tickets</button>
-<div id="answer" aria-live="polite"></div><div id="tickets"></div><p id="explain"></p>
-<p>✓ passed tests &nbsp; × failed tests. Finch stopped after the first pass or after three attempts per ticket.</p>
-<p>The model I chose got the attempt rate right. For the ticket rate, its SQL added up the distinct values of a pass flag. Those values were zero and one, so it counted just one success. With the same training seed, the model that learned from pairs counted the four tickets correctly.</p>
+<small>TRY THE HELD-OUT EXAMPLE · FINCH · HIGH EFFORT</small>
+<h2>What counts as one opportunity?</h2>
+<button id="attempt" aria-pressed="true">One attempt</button>
+<button id="issue" aria-pressed="false">One ticket</button>
+<div id="answer" aria-live="polite"></div>
+<div id="tickets"></div>
+<p id="explain"></p>
+<p>✓ passed tests &nbsp; × failed tests. Each ticket stops after success or three attempts.</p>
 </section>
-<section>
-<small>LIMITS</small><h2>When the original model did better</h2>
-<p class="loss">The gain was specific to short, direct SQL answers. On a separate quiz with worked examples, original Glimmer solved 9 of 10 pairs and the trained model solved 5. In another test I changed the requests, raised the limit to 8,192 tokens and let Glimmer choose how to respond. The original got 29 of 32 right. The trained model got 13.</p>
-<p>Repeating training with the same seed also gave a different result. The new run solved 11 development pairs, down from 14. The original model and both training runs answered all 32 ARC-Easy questions correctly. That small check was too easy to rule out broader regressions.</p>
-<p><strong>In a separate experiment, I trained a model to write code repairs. It failed my safety criterion.</strong> That experiment and its later reviewer analysis are separate from this SQL result. This evaluation doesn’t test whether a coding agent knows when to stop.</p>
-<details><summary>Two more tests where performance fell</summary><p>On a harder aggregation quiz, the trained model solved none of 32 pairs. The original solved three. In a ranking exercise using METR records, the original returned both correct numbers on 1,710 of 2,280 executions and the trained model did so on 190. The same queries and data appear in multiple executions. The <a href="https://github.com/morganlinton/halo/blob/work/competition/metric_twins/effort/transfer-counts.json">archived results</a> cover separate experiments outside the command below.</p></details>
+<p>With training seed 41, both models got the attempt rate right. On the ticket question, ordinary training produced SQL that summed distinct zeroes and ones. It counted just one success. Twin training counted distinct successful ticket IDs and got four.</p>
+<a class="cta" href="explorer.html">Inspect the SQL and all 24 pairs →</a>
+<section><small>THE HELD-OUT COMPARISON</small><h2>Pairing helped on pass rates.</h2>
+<p>We used the same 192 answers in both training methods. Ordinary training showed one question at a time. Twin training grouped related questions in one conversation. At evaluation, every model saw one question at a time.</p>
+<table><thead><tr><th>Training seed</th><th>Ordinary</th><th>Twins</th><th>Change</th></tr></thead><tbody id="scores"></tbody></table>
+<p>Each score is out of 24 pairs. Both answers must work on four versions of the log. Original Glimmer solved four pairs. We selected ordinary seed 41 before opening this quiz because ordinary training led on development consistency. That adapter solved fourteen.</p>
+<p>Twins averaged two more pairs than ordinary training on the held-out quiz. Every extra win involved pass rates. Four cost pairs defeated every adapter. These runs share questions and just two database layouts, so the result needs an independent replication.</p>
 </section>
-<section><small>REPRODUCTION</small><h2>How to check the result</h2>
-<p>To inspect the answers without a GPU, open the <a href="explorer.html">explorer</a> or <a href="https://github.com/morganlinton/halo/blob/work/competition/metric_twins/effort/held_out/README.md">replay the saved predictions on CPU</a>. The explorer uses the recorded SQL and makes no model calls.</p>
-<p>For a fresh run, check out the <a href="https://github.com/morganlinton/halo/tree/work">work branch</a> and run this command from its root in the Halo Hopper 1.3.0 image on one H200.</p>
-<pre><code>(cd &quot;${METRIC_TWINS_ROOT:-$PWD}&quot; &amp;&amp; python -B -m competition.metric_twins.effort.score --paired)</code></pre>
-<p>The command downloads and verifies the trained adapter. It runs original and trained Glimmer on the same questions at inference seeds 41, 42 and 43. I used greedy decoding with a 256-token limit and ran the SQL in isolation. The three repeats gave identical predictions on the same 48 questions.</p>
-<p>The H200 comparison took 773 seconds with the weights already available. I tested the new download step separately on CPU. I haven’t timed a full GPU run starting with an empty cache.</p>
-<p><a href="https://huggingface.co/morganlinton/metric-twins-sql-glimmer-30b">Adapter</a> · <a href="https://huggingface.co/datasets/morganlinton/metric-twins-sql-training">Training data</a> · <a href="https://huggingface.co/datasets/morganlinton/metric-twins-sql-evaluation">Evaluation fixtures</a> · <a href="https://github.com/morganlinton/halo/blob/work/competition/submission.yaml">Manifest</a></p>
-
-<details><summary>Training configuration and local paths</summary><p>I used Halo for one epoch of supervised fine-tuning with a rank-64 LoRA adapter. The training examples used 64,700 tokens when shown separately and 64,604 when paired. See the <a href="https://github.com/morganlinton/halo/blob/work/competition/metric_twins/effort/results/training/vanilla-41/vanilla-41.yaml">training configuration</a> and <a href="https://github.com/morganlinton/halo/blob/work/competition/metric_twins/effort/FINAL_PROTOCOL.md">selection plan</a>.</p>
-<p>To use local weights, set <code>MT_ADAPTER</code> to the adapter directory. For a run from unmodified Halo, set <code>METRIC_TWINS_ROOT</code> to the absolute path of the submission checkout. Leave <code>MT_OUTPUT</code> unset or use a new directory outside the checkout.</p></details>
-<h2>Models, data and tools</h2>
-<p>I used <a href="https://github.com/whitecircle/halo/tree/db5cca3f2f529557a50dc9c76d116469dfbbdb32">Halo and its Glimmer recipe</a>, <a href="https://huggingface.co/meta-models/Muse-Glimmer-30B/tree/1297fd7dfeac4598948a5d15886968435c81c2b7">Meta Muse Glimmer 30B</a>, <a href="https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453">ARC-Easy validation</a> (Allen Institute for AI, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, selected IDs and answer labels) and, in the separate ranking check, <a href="https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2">METR Time Horizon 1.1</a>. Codex (GPT-6) helped develop the synthetic generator and analysis.</p>
-
-</section><section><h2>Platforms used</h2>
-<p><strong>Hugging Face Jobs.</strong> I trained the six adapters and ran the main comparison here, with one H200 per job. Training and the initial comparison took 1,281 seconds. The held-out evaluation took 1,435 seconds, the scoring replay took 773 seconds and the reload and retraining checks took 494 seconds. These times include setup. Hugging Face also hosts the adapter, both datasets and this Space.</p>
-<p><strong>Modal.</strong> I used two H200 jobs to test how the answers changed when I gave Glimmer more room to respond. That’s where the original model got 29 of 32 right and the trained model got 13. For the ranking test, a separate H200 job generated 132 answers across 11 models. I ran the SQL locally against the METR records.</p></section>
-<footer><span>Team lead: @morganlinton</span><span>December 2026</span></footer>
+<section><small>WHY FOUR LOGS?</small><h2>A query can run and still be wrong.</h2>
+<p>On the easy log alone, original Glimmer appeared to solve 14 pairs. Ten of those fell apart when we changed the data. In the explorer, choose a yellow square to see a mistake the easy log concealed.</p>
+<p>We checked reference SQL against independent Python calculations. We measured whether each answer ran and returned the right rows. We did not measure confidence. Finch and Heron are fictional agents.</p>
+<a href="explorer.html">Explore every recorded answer</a>
+</section>
+<footer><span>Team lead: @morganlinton</span><span>Private evidence preview · December 2026</span></footer>
 </main>
 <script>
 const data=/*EVIDENCE*/;
@@ -123,7 +74,7 @@ function draw(byTicket){
   }
  }
  el('answer').textContent=passed+' / '+total+' = '+(100*passed/total).toFixed(2)+'%';
- el('explain').textContent=byTicket?'Four of the seven tickets passed at least once. Each ticket counts only once.':'Four of the 15 attempts passed. Every retry counts as another attempt.';
+ el('explain').textContent=byTicket?'Each ticket counts once. Any passing attempt makes that ticket a success.':'Each execution counts once. Failed retries stay in the denominator.';
 }
 el('attempt').onclick=()=>draw(false);el('issue').onclick=()=>draw(true);draw(false);
 for(const [seed,ordinary,paired] of data.scores){

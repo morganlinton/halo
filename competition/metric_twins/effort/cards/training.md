@@ -13,9 +13,9 @@ configs:
         path: paired.jsonl
 ---
 
-# What Counts as Done? · Coding workflow practice
+# Metric Twins · Coding workflow practice
 
-Prepared for the White Circle Halo Competition, Meta post-training track.
+For the White Circle Halo Competition, Meta post-training track.
 
 These are the exact synthetic conversations used in the original coding workflow comparison. Each JSON line holds a messages array. User turns contain a SQLite schema and a question. Assistant turns contain reference SQL. The logs describe fictional coding attempts, test outcomes, reviews and costs.
 

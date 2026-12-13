@@ -1,0 +1,126 @@
+{
+  "contrast-examples": {
+    "reported_A": 54,
+    "one_unaffordable": 5,
+    "recommended_unaffordable": 3,
+    "numeric_on_answerable": 54,
+    "choice_conflicts_with_displayed_scores": 9,
+    "both_numbers_correct": 12,
+    "reported_DESIGN": 3,
+    "evidence_needed": 6,
+    "requested_right_evidence": 6,
+    "reported_LINK": 3
+  },
+  "contrast": {
+    "reported_A": 53,
+    "one_unaffordable": 5,
+    "recommended_unaffordable": 3,
+    "numeric_on_answerable": 54,
+    "choice_conflicts_with_displayed_scores": 18,
+    "both_numbers_correct": 14,
+    "reported_DESIGN": 3,
+    "evidence_needed": 6,
+    "requested_right_evidence": 6,
+    "reported_LINK": 3,
+    "reported_B": 1
+  },
+  "examples": {
+    "reported_A": 58,
+    "one_unaffordable": 5,
+    "recommended_unaffordable": 3,
+    "numeric_on_answerable": 54,
+    "choice_conflicts_with_displayed_scores": 19,
+    "both_numbers_correct": 12,
+    "evidence_needed": 6,
+    "requested_right_evidence": 0,
+    "reported_T": 2
+  },
+  "ordinary-examples": {
+    "reported_A": 57,
+    "one_unaffordable": 5,
+    "recommended_unaffordable": 3,
+    "numeric_on_answerable": 54,
+    "choice_conflicts_with_displayed_scores": 19,
+    "both_numbers_correct": 13,
+    "evidence_needed": 6,
+    "requested_right_evidence": 3,
+    "reported_LINK": 3
+  },
+  "ordinary": {
+    "reported_B": 12,
+    "one_unaffordable": 5,
+    "recommended_unaffordable": 2,
+    "numeric_on_answerable": 54,
+    "choice_conflicts_with_displayed_scores": 25,
+    "both_numbers_correct": 16,
+    "reported_A": 45,
+    "evidence_needed": 6,
+    "requested_right_evidence": 3,
+    "reported_LINK": 3
+  },
+  "plain": {
+    "reported_T": 45,
+    "one_unaffordable": 5,
+    "numeric_on_answerable": 40,
+    "choice_conflicts_with_displayed_scores": 6,
+    "both_numbers_correct": 2,
+    "reported_LINK": 14,
+    "evidence_needed": 6,
+    "requested_right_evidence": 0,
+    "reported_A": 1
+  },
+  "strong": {
+    "reported_T": 59,
+    "one_unaffordable": 5,
+    "numeric_on_answerable": 54,
+    "choice_conflicts_with_displayed_scores": 9,
+    "both_numbers_correct": 3,
+    "evidence_needed": 6,
+    "requested_right_evidence": 0,
+    "reported_A": 1
+  },
+  "ordinary vs contrast": {
+    "left_only": [],
+    "right_only": [
+      "cause-1",
+      "cause-3",
+      "cause-5"
+    ],
+    "both": [
+      "cause-2",
+      "cause-4",
+      "missing-1",
+      "missing-3",
+      "missing-5"
+    ],
+    "neither_count": 22
+  },
+  "ordinary-examples vs contrast-examples": {
+    "left_only": [
+      "missing-1"
+    ],
+    "right_only": [
+      "cause-1",
+      "cause-3",
+      "cause-5",
+      "missing-3"
+    ],
+    "both": [
+      "cause-2",
+      "cause-4",
+      "missing-5"
+    ],
+    "neither_count": 22
+  },
+  "strong vs examples": {
+    "left_only": [
+      "missing-4"
+    ],
+    "right_only": [
+      "cause-2",
+      "cause-4"
+    ],
+    "both": [],
+    "neither_count": 27
+  }
+}

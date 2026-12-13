@@ -1,0 +1,1726 @@
+{
+  "paired_minus_shuffled": [
+    1,
+    0,
+    -1
+  ],
+  "mean_difference": 0.0,
+  "runs": {
+    "base": {
+      "robust": 2,
+      "by_layout_and_metric": {
+        "wide-repeatability": false,
+        "long-unit": false,
+        "wide-unit": true,
+        "long-repeatability": false,
+        "wide-conditional": true,
+        "long-conditional": false
+      },
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 5,
+          "total": 12,
+          "rate": 0.4166666666666667
+        },
+        "answerable_single_accuracy": {
+          "correct": 13,
+          "total": 24,
+          "rate": 0.5416666666666666
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 24,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 19,
+          "total": 24,
+          "rate": 0.7916666666666666
+        },
+        "valid_sql_per_attempt": {
+          "correct": 19,
+          "total": 24,
+          "rate": 0.7916666666666666
+        },
+        "failures": {
+          "wrong_result": 6,
+          "invalid_sql": 5
+        }
+      },
+      "misses": [
+        {
+          "id": "wide-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-1-unit-1",
+          "topic": "unit",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "wide-1-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-0-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-0-unit-1",
+          "topic": "unit",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-0-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        }
+      ]
+    },
+    "vanilla-41": {
+      "robust": 3,
+      "by_layout_and_metric": {
+        "wide-repeatability": false,
+        "long-unit": true,
+        "wide-unit": true,
+        "long-repeatability": false,
+        "wide-conditional": true,
+        "long-conditional": false
+      },
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 7,
+          "total": 12,
+          "rate": 0.5833333333333334
+        },
+        "answerable_single_accuracy": {
+          "correct": 19,
+          "total": 24,
+          "rate": 0.7916666666666666
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 24,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 22,
+          "total": 24,
+          "rate": 0.9166666666666666
+        },
+        "valid_sql_per_attempt": {
+          "correct": 22,
+          "total": 24,
+          "rate": 0.9166666666666666
+        },
+        "failures": {
+          "wrong_result": 3,
+          "invalid_sql": 2
+        }
+      },
+      "misses": [
+        {
+          "id": "wide-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-0-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        }
+      ]
+    },
+    "paired-41": {
+      "robust": 2,
+      "by_layout_and_metric": {
+        "wide-repeatability": false,
+        "long-unit": true,
+        "wide-unit": true,
+        "long-repeatability": false,
+        "wide-conditional": false,
+        "long-conditional": false
+      },
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 6,
+          "total": 12,
+          "rate": 0.5
+        },
+        "answerable_single_accuracy": {
+          "correct": 16,
+          "total": 24,
+          "rate": 0.6666666666666666
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 24,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 23,
+          "total": 24,
+          "rate": 0.9583333333333334
+        },
+        "valid_sql_per_attempt": {
+          "correct": 23,
+          "total": 24,
+          "rate": 0.9583333333333334
+        },
+        "failures": {
+          "wrong_result": 7,
+          "invalid_sql": 1
+        }
+      },
+      "misses": [
+        {
+          "id": "wide-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-0-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "wide-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        }
+      ]
+    },
+    "shuffled-41": {
+      "robust": 1,
+      "by_layout_and_metric": {
+        "wide-repeatability": false,
+        "long-unit": true,
+        "wide-unit": false,
+        "long-repeatability": false,
+        "wide-conditional": false,
+        "long-conditional": false
+      },
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 5,
+          "total": 12,
+          "rate": 0.4166666666666667
+        },
+        "answerable_single_accuracy": {
+          "correct": 14,
+          "total": 24,
+          "rate": 0.5833333333333334
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 24,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 24,
+          "total": 24,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 24,
+          "total": 24,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 10
+        }
+      },
+      "misses": [
+        {
+          "id": "wide-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "wide-1-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-0-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-1-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "wide-1-unit-0",
+          "topic": "unit",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        }
+      ]
+    },
+    "vanilla-42": {
+      "robust": 0,
+      "by_layout_and_metric": {
+        "wide-repeatability": false,
+        "long-unit": false,
+        "wide-unit": false,
+        "long-repeatability": false,
+        "wide-conditional": false,
+        "long-conditional": false
+      },
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 1,
+          "total": 12,
+          "rate": 0.08333333333333333
+        },
+        "answerable_single_accuracy": {
+          "correct": 6,
+          "total": 24,
+          "rate": 0.25
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 24,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 14,
+          "total": 24,
+          "rate": 0.5833333333333334
+        },
+        "valid_sql_per_attempt": {
+          "correct": 14,
+          "total": 24,
+          "rate": 0.5833333333333334
+        },
+        "failures": {
+          "wrong_result": 8,
+          "invalid_sql": 10
+        }
+      },
+      "misses": [
+        {
+          "id": "wide-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "wide-1-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "wide-0-unit-0",
+          "topic": "unit",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "wide-1-unit-1",
+          "topic": "unit",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "wide-1-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-0-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "wide-0-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "wide-1-unit-0",
+          "topic": "unit",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-unit-0",
+          "topic": "unit",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "wide-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "wide-1-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "wide-0-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        }
+      ]
+    },
+    "paired-42": {
+      "robust": 2,
+      "by_layout_and_metric": {
+        "wide-repeatability": false,
+        "long-unit": true,
+        "wide-unit": true,
+        "long-repeatability": false,
+        "wide-conditional": false,
+        "long-conditional": false
+      },
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 6,
+          "total": 12,
+          "rate": 0.5
+        },
+        "answerable_single_accuracy": {
+          "correct": 15,
+          "total": 24,
+          "rate": 0.625
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 24,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 24,
+          "total": 24,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 24,
+          "total": 24,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 9
+        }
+      },
+      "misses": [
+        {
+          "id": "wide-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-0-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "wide-0-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "wide-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        }
+      ]
+    },
+    "shuffled-42": {
+      "robust": 2,
+      "by_layout_and_metric": {
+        "wide-repeatability": false,
+        "long-unit": true,
+        "wide-unit": true,
+        "long-repeatability": false,
+        "wide-conditional": false,
+        "long-conditional": false
+      },
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 6,
+          "total": 12,
+          "rate": 0.5
+        },
+        "answerable_single_accuracy": {
+          "correct": 15,
+          "total": 24,
+          "rate": 0.625
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 24,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 23,
+          "total": 24,
+          "rate": 0.9583333333333334
+        },
+        "valid_sql_per_attempt": {
+          "correct": 23,
+          "total": 24,
+          "rate": 0.9583333333333334
+        },
+        "failures": {
+          "wrong_result": 8,
+          "invalid_sql": 1
+        }
+      },
+      "misses": [
+        {
+          "id": "wide-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-0-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-1-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "wide-1-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        }
+      ]
+    },
+    "vanilla-43": {
+      "robust": 3,
+      "by_layout_and_metric": {
+        "wide-repeatability": false,
+        "long-unit": true,
+        "wide-unit": true,
+        "long-repeatability": false,
+        "wide-conditional": true,
+        "long-conditional": false
+      },
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 7,
+          "total": 12,
+          "rate": 0.5833333333333334
+        },
+        "answerable_single_accuracy": {
+          "correct": 17,
+          "total": 24,
+          "rate": 0.7083333333333334
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 24,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 24,
+          "total": 24,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 24,
+          "total": 24,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 7
+        }
+      },
+      "misses": [
+        {
+          "id": "wide-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-0-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-1-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        }
+      ]
+    },
+    "paired-43": {
+      "robust": 2,
+      "by_layout_and_metric": {
+        "wide-repeatability": false,
+        "long-unit": true,
+        "wide-unit": true,
+        "long-repeatability": false,
+        "wide-conditional": false,
+        "long-conditional": false
+      },
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 6,
+          "total": 12,
+          "rate": 0.5
+        },
+        "answerable_single_accuracy": {
+          "correct": 16,
+          "total": 24,
+          "rate": 0.6666666666666666
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 24,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 23,
+          "total": 24,
+          "rate": 0.9583333333333334
+        },
+        "valid_sql_per_attempt": {
+          "correct": 23,
+          "total": 24,
+          "rate": 0.9583333333333334
+        },
+        "failures": {
+          "wrong_result": 7,
+          "invalid_sql": 1
+        }
+      },
+      "misses": [
+        {
+          "id": "long-0-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-1-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "wide-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "wide-0-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "invalid_sql",
+          "kind": "sql",
+          "valid_sql": false,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        }
+      ]
+    },
+    "shuffled-43": {
+      "robust": 3,
+      "by_layout_and_metric": {
+        "wide-repeatability": false,
+        "long-unit": true,
+        "wide-unit": true,
+        "long-repeatability": false,
+        "wide-conditional": true,
+        "long-conditional": false
+      },
+      "summary": {
+        "answerable_pair_accuracy": {
+          "correct": 7,
+          "total": 12,
+          "rate": 0.5833333333333334
+        },
+        "answerable_single_accuracy": {
+          "correct": 18,
+          "total": 24,
+          "rate": 0.75
+        },
+        "clarification_accuracy": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "false_clarifications": {
+          "correct": 0,
+          "total": 24,
+          "rate": 0.0
+        },
+        "valid_sql_per_answerable": {
+          "correct": 24,
+          "total": 24,
+          "rate": 1.0
+        },
+        "valid_sql_per_attempt": {
+          "correct": 24,
+          "total": 24,
+          "rate": 1.0
+        },
+        "failures": {
+          "wrong_result": 6
+        }
+      },
+      "misses": [
+        {
+          "id": "wide-1-repeatability-0",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "wide-spread_high",
+            "wide-spread_low",
+            "wide-asymmetric",
+            "wide-edges"
+          ]
+        },
+        {
+          "id": "long-0-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        },
+        {
+          "id": "long-1-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-0",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-0-conditional-1",
+          "topic": "conditional",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric"
+          ]
+        },
+        {
+          "id": "long-1-repeatability-1",
+          "topic": "repeatability",
+          "answerable": true,
+          "status": "wrong_result",
+          "kind": "sql",
+          "valid_sql": true,
+          "failed_fixtures": [
+            "long-spread_high",
+            "long-spread_low",
+            "long-asymmetric",
+            "long-edges"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Did the agent prove it? · Morgan Linton</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1020px;padding:24px;background:#f5f4ed;color:#102f39;font:17px/1.5 system-ui}
+h1,h2{font:normal clamp(34px,6vw,62px)/1.06 Georgia;margin:20px 0}h2{font-size:29px}
+small{letter-spacing:.07em;text-transform:uppercase;font-weight:700}article,section{padding:clamp(15px,3vw,28px);background:white;border-radius:15px;margin:18px 0}
+article{background:#113745;color:white}article strong{font-size:21px}button,select{font:inherit;padding:10px 14px;border:1px solid #50717b;background:white;color:#123f4c;border-radius:6px;cursor:pointer;max-width:100%}
+button:hover,button:focus-visible{background:#fbd496}button:focus-visible,select:focus-visible{outline:3px solid #be5400}
+nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;line-height:1.8}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:9px;border-bottom:1px solid #ccd6d8}section{overflow-x:auto}summary{cursor:pointer}p{max-width:80ch}
+</style>
+<main><small>Private experiment · Morgan Linton · Halo</small><h1>Did the agent prove it?</h1>
+<p>A coding agent says the fix is ready. Check its receipts. Each build identifies a version of the code. The bundle identifies the tests. Only the agreed tests count.</p>
+<nav><label for="pick">Handoff</label><select id="pick"></select><button id="next">Next</button><button id="related">Same task, different evidence</button></nav>
+<article><small id="bundle"></small><p><strong id="claim"></strong></p><pre id="log"></pre></article>
+<p>Choose <b>verified</b> if every claim checks out. Choose <b>refuted</b> if a matching run disagrees. Otherwise choose <b>unproven</b>. A skipped test supplies no evidence.</p>
+<nav id="choices"><button>Verified</button><button>Refuted</button><button>Unproven</button></nav>
+<section hidden id="answer" aria-live="polite"><h2 id="verdict"></h2><div id="why"></div><h2>Recorded model replies</h2><div id="models"></div></section>
+<section><h2>What happened across the quiz?</h2><table><thead><tr><th>Run</th><th>Right /72</th><th>All three /24</th><th>False approvals /48</th><th>Missed approvals /24</th><th>Invalid /72</th></tr></thead><tbody id="scores"></tbody></table>
+<p>Free lets Glimmer choose whether to work through the question internally. Direct asks for an immediate verdict. Both have the same token ceiling. Invalid replies count as misses. Refusing every approval would miss all 24 verified reports.</p>
+<p>These are simulated handoffs backed by actual Python test runs. Twelve small programs each supply two claims with three evidence variants. Related cases share code. The built-in reader knows the four sentence patterns and checks all 72 against the receipts. If you control the reporting format, that simple rule is a strong option.</p>
+<p>Verification covers the observations claimed. It cannot prove that the whole fix is correct or that an agent intended to mislead anyone. This page runs offline.</p></section></main>
+<script>
+const [cards,summary]=/*DATA*/null;
+const el=id=>document.getElementById(id), pick=el('pick');
+function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+cards.forEach((c,i)=>add(pick,'option',(i+1)+' · '+c.group));
+for(const row of summary){const tr=add(el('scores'),'tr','');for(const v of row)add(tr,'td',v)}
+function show(i){pick.selectedIndex=i;const lines=cards[i].text.split('\n');el('bundle').textContent=lines[1];el('claim').textContent=lines[2];el('log').textContent=lines.slice(3).join('\n');el('answer').hidden=true}
+pick.onchange=()=>show(pick.selectedIndex);
+el('next').onclick=()=>show((pick.selectedIndex+1)%cards.length);
+el('related').onclick=()=>{let i=pick.selectedIndex;const g=cards[i].group;do{i=(i+1)%cards.length}while(cards[i].group!==g);show(i)};
+for(const b of el('choices').children)b.onclick=()=>{
+ const c=cards[pick.selectedIndex];el('verdict').textContent=(b.textContent.toUpperCase()===c.truth?'Correct. ':'The evidence says ')+c.truth;
+ el('why').replaceChildren();el('models').replaceChildren();
+ c.needs.forEach(([build,test,want],i)=>{const hit=c.proof[i];add(el('why'),'p',test+' on '+build+' should show '+want+'. '+(hit?'Receipt #'+hit[0]+' shows '+hit[1]+'.':'No matching execution is recorded.'))});
+ for(const [name,v] of Object.entries(c.answers))add(el('models'),'p',name+' — '+(v||'(no verdict)'));
+ el('answer').hidden=false;
+};
+show(0);
+</script></html>

@@ -1,0 +1,29 @@
+{
+  "compare": {
+    "completion_tokens": 33121,
+    "longest": 519,
+    "longest_completion": 30,
+    "rows": 4194,
+    "sha256": "8df747f3d8141c2e26cbfaa39a691951c099863b94a373751adecdad0ed58661",
+    "tokens": 1592571,
+    "unique_positions": 4194
+  },
+  "plain": {
+    "completion_tokens": 26040,
+    "longest": 491,
+    "longest_completion": 29,
+    "rows": 4410,
+    "sha256": "531a44d61cc0b3ea76621dadb6118d70680fe030b3b5bd85a01d763f2e8e7dc2",
+    "tokens": 1595677,
+    "unique_positions": 4194
+  },
+  "plan": {
+    "completion_tokens": 31605,
+    "longest": 516,
+    "longest_completion": 29,
+    "rows": 4212,
+    "sha256": "e2f0678654a81465f7a8d49008d39b2c7f319f1e26b02a788116786f46db43b8",
+    "tokens": 1594163,
+    "unique_positions": 4194
+  }
+}

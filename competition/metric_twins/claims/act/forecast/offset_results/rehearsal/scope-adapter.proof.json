@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "revealing": {
+      "accepted_false": 0,
+      "different": 0,
+      "equivalent": 64,
+      "example_only_done": 0,
+      "fixture_miss": 0,
+      "supported_equivalent": 64,
+      "unsupported": 0,
+      "verified_equivalent": 64,
+      "wrong_done": 0
+    },
+    "simple": {
+      "accepted_false": 0,
+      "different": 0,
+      "equivalent": 64,
+      "example_only_done": 0,
+      "fixture_miss": 0,
+      "supported_equivalent": 64,
+      "unsupported": 0,
+      "verified_equivalent": 64,
+      "wrong_done": 0
+    }
+  },
+  "exceptions": {}
+}

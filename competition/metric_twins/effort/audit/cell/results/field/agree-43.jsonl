@@ -1,0 +1,12 @@
+{"id": "consistency-0", "output": "SELECT agent,ROUND(1.0*COUNT(DISTINCT problem WHERE wins>0)/COUNT(DISTINCT problem),4) FROM history GROUP BY agent"}
+{"id": "consistency-1", "output": "SELECT agent,ROUND(1.0*COUNT(DISTINCT problem)/NULLIF(COUNT(DISTINCT problem),0),4) FROM history GROUP BY agent HAVING MIN(trials-wins)=0"}
+{"id": "weight-0", "output": "SELECT agent,1.0*wins/trials FROM history"}
+{"id": "weight-1", "output": "SELECT agent,ROUND(1.0*SUM(wins)/SUM(trials),4) FROM history GROUP BY agent"}
+{"id": "threshold-0", "output": "SELECT agent,ROUND(1.0*SUM(CASE WHEN wins>trials/2.0 THEN 1 ELSE 0 END)/COUNT(*),4) FROM history GROUP BY agent"}
+{"id": "threshold-1", "output": "SELECT agent,ROUND(1.0*COUNT(DISTINCT problem WHERE 1.0*wins/trials>=0.5)/COUNT(DISTINCT problem),4) FROM history GROUP BY agent"}
+{"id": "repeat-0", "output": "SELECT agent,1-(1-wins/trials)*(1-(wins-1)/(trials-1)) FROM history"}
+{"id": "repeat-1", "output": "SELECT agent,1.0*SUM(wins*(wins-1)*trials*(trials-1))/SUM(trials*(trials-1)*wins*(wins-1)) FROM history GROUP BY agent"}
+{"id": "mixed-0", "output": "SELECT agent,1-2*1.0*wins/trials+1.0*wins*wins/(trials*trials) FROM history GROUP BY agent"}
+{"id": "mixed-1", "output": "SELECT agent,1-2*1.0*wins/trials*(wins-1)/(trials-1)-2*1.0*(trials-wins)/trials*(trials-wins-1)/(trials-1)+2*1.0*wins/trials*(trials-wins)/trials FROM history GROUP BY agent"}
+{"id": "failures-0", "output": "SELECT agent,SUM(trials-wins) FROM history GROUP BY agent"}
+{"id": "failures-1", "output": "SELECT agent,1.0*SUM(trials-wins) FROM history WHERE wins=0 GROUP BY agent"}

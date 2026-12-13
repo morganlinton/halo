@@ -1,0 +1,57 @@
+{
+  "107": {
+    "approved": 56,
+    "exact": 155,
+    "false_done": 28,
+    "invalid": 2,
+    "open_exact": 99,
+    "open_total": 152,
+    "requests": 212,
+    "supported": 60,
+    "tokens": 1062
+  },
+  "73": {
+    "approved": 55,
+    "exact": 161,
+    "false_done": 9,
+    "invalid": 0,
+    "open_exact": 106,
+    "open_total": 152,
+    "requests": 212,
+    "supported": 60,
+    "tokens": 1060
+  },
+  "base": {
+    "approved": 47,
+    "exact": 76,
+    "false_done": 22,
+    "invalid": 0,
+    "open_exact": 29,
+    "open_total": 152,
+    "requests": 212,
+    "supported": 60,
+    "tokens": 1060
+  },
+  "reason": {
+    "approved": 57,
+    "exact": 199,
+    "false_done": 3,
+    "invalid": 10,
+    "open_exact": 142,
+    "open_total": 152,
+    "requests": 212,
+    "supported": 60,
+    "tokens": 136299
+  },
+  "varied": {
+    "approved": 52,
+    "exact": 153,
+    "false_done": 9,
+    "invalid": 0,
+    "open_exact": 101,
+    "open_total": 152,
+    "requests": 212,
+    "supported": 60,
+    "tokens": 1060
+  }
+}

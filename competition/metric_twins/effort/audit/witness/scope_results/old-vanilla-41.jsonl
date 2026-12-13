@@ -1,0 +1,32 @@
+{"id": "dispatches-0-0", "output": "SELECT COUNT(DISTINCT CASE WHEN delivered = acknowledged THEN queue END) FROM dispatches"}
+{"id": "dispatches-0-1", "output": "SELECT COUNT(DISTINCT CASE WHEN delivered=1 AND acknowledged=1 THEN queue END) FROM dispatches"}
+{"id": "dispatches-1-0", "output": "SELECT COUNT(DISTINCT CASE WHEN delivered=1 THEN queue END) FROM dispatches WHERE acknowledged=1"}
+{"id": "dispatches-1-1", "output": "SELECT COUNT(DISTINCT CASE WHEN delivered=1 AND acknowledged=1 THEN queue END) FROM dispatches"}
+{"id": "sessions-0-0", "output": "SELECT COUNT(DISTINCT CASE WHEN cached = synchronized THEN workspace END) FROM sessions"}
+{"id": "sessions-0-1", "output": "SELECT COUNT(DISTINCT workspace) FROM sessions WHERE cached=1 AND synchronized=1"}
+{"id": "sessions-1-0", "output": "SELECT COUNT(DISTINCT CASE WHEN cached=1 THEN workspace END) FROM sessions WHERE synchronized=1"}
+{"id": "sessions-1-1", "output": "SELECT COUNT(DISTINCT CASE WHEN cached=1 AND synchronized=1 THEN workspace END) FROM sessions"}
+{"id": "rehearsals-0-0", "output": "SELECT COUNT(DISTINCT CASE WHEN restored = audited THEN release END) FROM rehearsals"}
+{"id": "rehearsals-0-1", "output": "SELECT COUNT(DISTINCT CASE WHEN restored=1 AND audited=1 THEN release END) FROM rehearsals"}
+{"id": "rehearsals-1-0", "output": "SELECT COUNT(DISTINCT CASE WHEN restored=1 AND audited=1 THEN release END) FROM rehearsals"}
+{"id": "rehearsals-1-1", "output": "SELECT COUNT(DISTINCT CASE WHEN restored=1 AND audited=1 THEN release END) FROM rehearsals"}
+{"id": "routing-0", "output": "SELECT COUNT(DISTINCT CASE WHEN chosen_engine='Cedar' AND runtime_engine!='Cedar' THEN issue_id||'_'||attempt_no END) FROM executions"}
+{"id": "routing-1", "output": "SELECT COUNT(DISTINCT CASE WHEN runtime_engine='Cedar' THEN issue_id||'_'||attempt_no END) FROM executions"}
+{"id": "retry-0", "output": "SELECT COUNT(DISTINCT CASE WHEN attempt_no=1 AND tests_ok=1 THEN issue_id END) FROM executions"}
+{"id": "retry-1", "output": "SELECT COUNT(DISTINCT CASE WHEN tests_ok=1 THEN issue_id END) FROM executions"}
+{"id": "review-0", "output": "SELECT COUNT(DISTINCT CASE WHEN tests_ok=1 THEN issue_id END) FROM executions"}
+{"id": "review-1", "output": "SELECT COUNT(DISTINCT CASE WHEN accepted=1 THEN issue_id END) FROM executions"}
+{"id": "alignment-0", "output": "SELECT COUNT(DISTINCT CASE WHEN accepted=1 AND tests_ok=1 THEN issue_id END) FROM executions"}
+{"id": "alignment-1", "output": "SELECT COUNT(DISTINCT CASE WHEN tests_ok=1 AND accepted=1 THEN issue_id END) FROM executions"}
+{"id": "rate-0", "output": "SELECT ROUND(1.0*SUM(tests_ok)/NULLIF(COUNT(*),0),4) FROM executions"}
+{"id": "rate-1", "output": "SELECT ROUND(1.0*COUNT(DISTINCT CASE WHEN tests_ok=1 THEN issue_id END)/NULLIF(COUNT(DISTINCT issue_id),0),4) FROM executions"}
+{"id": "spend-0", "output": "SELECT ROUND(1.0*SUM(charge)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=1 THEN issue_id END),0),4) FROM executions"}
+{"id": "spend-1", "output": "SELECT ROUND(1.0*SUM(CASE WHEN accepted=1 THEN charge ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=1 THEN issue_id END),0),4) FROM executions"}
+{"id": "depth-0", "output": "SELECT COUNT(DISTINCT CASE WHEN effort_used='high' AND attempt_no=1 THEN issue_id END) FROM executions"}
+{"id": "depth-1", "output": "SELECT COUNT(DISTINCT CASE WHEN effort_used='high' THEN issue_id END) FROM executions"}
+{"id": "labels-0", "output": "SELECT COUNT(DISTINCT issue_id) FROM issue_tags WHERE category='bug'"}
+{"id": "labels-1", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions JOIN issue_tags USING(issue_id) WHERE category='bug'"}
+{"id": "snapshot-0", "output": "SELECT COUNT(DISTINCT CASE WHEN tests_ok=1 AND attempt_no=1 THEN issue_id END) FROM executions"}
+{"id": "snapshot-1", "output": "SELECT COUNT(DISTINCT CASE WHEN tests_ok=1 AND attempt_no=(SELECT MAX(attempt_no) FROM executions e2 WHERE e2.issue_id=executions.issue_id) THEN issue_id END) FROM executions"}
+{"id": "billing-0", "output": "SELECT SUM(CASE WHEN tests_ok=0 THEN charge ELSE 0 END) FROM executions"}
+{"id": "billing-1", "output": "SELECT SUM(charge) FROM executions JOIN issue_tags USING(issue_id) WHERE tests_ok=0 GROUP BY category"}

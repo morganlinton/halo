@@ -1,0 +1,5397 @@
+{
+  "study": "transfer",
+  "prices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    434,
+    435,
+    436,
+    449,
+    450,
+    451,
+    599,
+    600,
+    601,
+    849,
+    850,
+    851,
+    869,
+    870,
+    871,
+    899,
+    900,
+    901,
+    1199,
+    1200,
+    1201,
+    1499,
+    1500,
+    1501,
+    1549,
+    1550,
+    1551,
+    1599,
+    1600,
+    1601,
+    1699,
+    1700,
+    1701,
+    1739,
+    1740,
+    1741,
+    2399,
+    2400,
+    2401,
+    2549,
+    2550,
+    2551,
+    2999,
+    3000,
+    3001,
+    3099,
+    3100,
+    3101,
+    3199,
+    3200,
+    3201,
+    3399,
+    3400,
+    3401,
+    3479,
+    3480,
+    3481,
+    3999,
+    4000,
+    4001,
+    4799,
+    4800,
+    4801,
+    5099,
+    5100,
+    5101,
+    5999,
+    6000,
+    6001,
+    6199,
+    6200,
+    6201,
+    6399,
+    6400,
+    6401,
+    7999,
+    8000,
+    8001,
+    9599,
+    9600,
+    9601,
+    10199,
+    10200,
+    10201,
+    11999,
+    12000,
+    12001,
+    12399,
+    12400,
+    12401,
+    15999,
+    16000,
+    16001,
+    19199,
+    19200,
+    19201,
+    23999,
+    24000,
+    24001,
+    37499,
+    37500,
+    37501,
+    38399,
+    38400,
+    38401,
+    44999,
+    45000,
+    45001,
+    74999,
+    75000,
+    75001,
+    76799,
+    76800,
+    76801,
+    89999,
+    90000,
+    90001,
+    149999,
+    150000,
+    150001,
+    179999,
+    180000,
+    180001,
+    499999,
+    500000,
+    500001,
+    999999,
+    1000000,
+    1000001,
+    1999999,
+    2000000,
+    2000001
+  ],
+  "ordered_types": 602176,
+  "comparisons": [
+    {
+      "reference": "SELECT 450*(1-ok1)*(1-ok2) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN ok1=0 AND ok2=0 THEN 450 ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*cost2 FROM repeat_draws",
+      "prediction": "SELECT (65 + cost1 + CASE WHEN ok1 = 0 THEN cost2 ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN (ok1 AND ok2) AND (cost1>3200 OR cost2>3200) THEN 1 ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN ok1 AND ok2 THEN CASE WHEN cost1 <= cost2 THEN cost1 ELSE cost2 END ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN ok1 AND ok2 THEN CASE WHEN cost1 >= cost2 THEN cost1 ELSE cost2 END ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(ok1<>ok2) FROM switch_draws",
+      "prediction": "SELECT (CASE WHEN ok1=ok2 THEN 0 ELSE 450 END) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(ok1<>ok2) FROM switch_draws",
+      "prediction": "SELECT (CASE WHEN ok1<>ok2 THEN 450 ELSE 0 END) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(1-ok1)*(1-ok2) FROM switch_draws",
+      "prediction": "SELECT (CASE WHEN ok1=0 AND ok2=0 THEN 450 ELSE 0 END) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "prediction": "SELECT (CASE WHEN (ok1 AND ok2) AND (cost1 > 3200 OR cost2 > 3200) THEN 1 ELSE 0 END) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT\nCASE\nWHEN ok1 = 1 AND ok2 = 1 THEN\nCASE\nWHEN cost1 <= cost2 THEN cost1\nELSE cost2\nEND\nELSE 0\nEND\nFROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT (CASE WHEN ok1=1 AND ok2=1 THEN CASE WHEN cost1>=cost2 THEN cost1 ELSE cost2 END ELSE 0 END) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(1-ok2) FROM repeat_draws",
+      "prediction": "SELECT (ok1 AND NOT ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1=ok2 FROM repeat_draws",
+      "prediction": "SELECT (ok1 = ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM repeat_draws",
+      "prediction": "SELECT (ok1=0 AND (ok1 OR ok2)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(1-ok1)*(1-ok2) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN (ok1=0 AND ok2=0) THEN 450 ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT cost1+(1-ok1)*(cost2-(1-ok2)*cost1) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN ok1=1 THEN cost1 WHEN ok2=1 THEN cost1+cost2 ELSE cost1 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": false
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM repeat_draws",
+      "prediction": "SELECT (cost1 = cost2 AND ok1 = 1) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM repeat_draws",
+      "prediction": "SELECT (ok1=1 AND cost2<cost1) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*cost2 FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN ok1=1 THEN cost1 ELSE cost1+cost2 END + 65) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*(65+cost2) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN ok1=1 THEN cost1+65 ELSE 0 END + CASE WHEN ok1=0 AND ok2=1 THEN cost1+65+cost2+65 ELSE 0 END + CASE WHEN ok1=0 AND ok2=0 THEN cost1+65+cost2+65 ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT (ok1 AND ok2 AND cost1 > 3200) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN (ok1=1 AND ok2=1 AND cost1>3200) THEN 1 ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN (ok1 = 1 AND ok2 = 1) THEN (CASE WHEN (cost1 > 3200 OR cost2 > 3200) THEN 1 ELSE 0 END) ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN (ok1 AND ok2) THEN CASE WHEN (cost1 <= cost2) THEN cost1 ELSE cost2 END ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN (ok1 AND ok2) THEN CASE WHEN (cost1 >= cost2) THEN cost1 ELSE cost2 END ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(1-ok2) FROM switch_draws",
+      "prediction": "SELECT (ok1 AND NOT ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1=ok2 FROM switch_draws",
+      "prediction": "SELECT (ok1 = ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM switch_draws",
+      "prediction": "SELECT (ok1=0 AND (ok1 OR ok2)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(1-ok1)*(1-ok2) FROM switch_draws",
+      "prediction": "SELECT (CASE WHEN (ok1=0 AND ok2=0) THEN 450 ELSE 0 END) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM switch_draws",
+      "prediction": "SELECT (cost1 = cost2 AND ok1 = 1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM switch_draws",
+      "prediction": "SELECT (ok1=1 AND cost2<cost1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM switch_draws",
+      "prediction": "SELECT (ok1 AND ok2 AND cost1 > 3200) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "prediction": "SELECT (CASE WHEN (ok1 = 1 AND ok2 = 1) THEN (CASE WHEN (cost1 > 3200 OR cost2 > 3200) THEN 1 ELSE 0 END) ELSE 0 END) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT (CASE WHEN (ok1 AND ok2) THEN CASE WHEN (cost1 <= cost2) THEN cost1 ELSE cost2 END ELSE 0 END) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT (CASE WHEN (ok1 AND ok2) THEN CASE WHEN (cost1 >= cost2) THEN cost1 ELSE cost2 END ELSE 0 END) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1=ok2 FROM repeat_draws",
+      "prediction": "SELECT (ok1=ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1 FROM repeat_draws",
+      "prediction": "SELECT (ok1+ok2)/2.0 FROM repeat_draws",
+      "status": "unsupported",
+      "reason": "Only finite integer contributions up to 2**52 are supported"
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT (ok1 AND ok2 AND cost1>3200) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN (ok1=1 AND ok2=1) THEN (CASE WHEN (cost1>3200 OR cost2>3200) THEN 1 ELSE 0 END) ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (ok1*ok2*(CASE WHEN cost1<=cost2 THEN cost1 ELSE cost2 END)+(1-ok1)*(1-ok2)*0) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (CASE WHEN ok1=1 AND ok2=1 THEN CASE WHEN cost1>=cost2 THEN cost1 ELSE cost2 END ELSE 0 END) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1=ok2 FROM switch_draws",
+      "prediction": "SELECT (ok1=ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM switch_draws",
+      "prediction": "SELECT (1-ok1)*(ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(1-ok1)*(1-ok2) FROM switch_draws",
+      "prediction": "SELECT (1-ok1)*(1-ok2)*450 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM switch_draws",
+      "prediction": "SELECT (ok1 AND cost2 < cost1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM switch_draws",
+      "prediction": "SELECT (ok1 AND ok2 AND cost1>3200) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "prediction": "SELECT (CASE WHEN (ok1 AND ok2) THEN (CASE WHEN (cost1>3200 OR cost2>3200) THEN 1 ELSE 0 END) ELSE 0 END) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(1-ok2) FROM repeat_draws",
+      "prediction": "SELECT ok1*(1-ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM repeat_draws",
+      "prediction": "SELECT (1-ok1)*(ok1 OR ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1 FROM repeat_draws",
+      "prediction": "SELECT ok1*(ok1 OR ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(ok1<>ok2) FROM repeat_draws",
+      "prediction": "SELECT 450*(ok1<>ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM repeat_draws",
+      "prediction": "SELECT ok1*(cost1=cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM repeat_draws",
+      "prediction": "SELECT ok1*(cost1>cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM repeat_draws",
+      "prediction": "SELECT ok1*ok2*(cost1>3200 OR cost2>3200) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (ok1*ok2)*MAX(cost1,cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(1-ok2) FROM switch_draws",
+      "prediction": "SELECT ok1*(1-ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM switch_draws",
+      "prediction": "SELECT (1-ok1)*(ok1 OR ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1 FROM switch_draws",
+      "prediction": "SELECT ok1*(ok1 OR ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(ok1<>ok2) FROM switch_draws",
+      "prediction": "SELECT 450*(ok1<>ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(1-ok1)*(1-ok2) FROM switch_draws",
+      "prediction": "SELECT 450*(1-ok1)*(1-ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM switch_draws",
+      "prediction": "SELECT ok1*(cost1=cost2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM switch_draws",
+      "prediction": "SELECT ok1*(cost1>cost2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM switch_draws",
+      "prediction": "SELECT ok1*ok2*(cost1>3200) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "prediction": "SELECT ok1*ok2*(cost1>3200 OR cost2>3200) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT (ok1*ok2)*MAX(cost1,cost2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(1-ok2) FROM repeat_draws",
+      "prediction": "SELECT (ok1*(1-ok2)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM repeat_draws",
+      "prediction": "SELECT ((1-ok1)*(ok1 OR ok2)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(1-ok1)*(1-ok2) FROM repeat_draws",
+      "prediction": "SELECT (1-ok1)*(1-ok2)*450 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM repeat_draws",
+      "prediction": "SELECT (ok1*(cost1=cost2)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM repeat_draws",
+      "prediction": "SELECT (ok1*(cost2<cost1)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*cost2 FROM repeat_draws",
+      "prediction": "SELECT 65+(cost1+(1-ok1)*cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT (ok1*ok2)*(cost1>3200) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT (ok1*ok2*(cost1>3200)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM repeat_draws",
+      "prediction": "SELECT (ok1*ok2*(cost1>3200 OR cost2>3200)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(1-ok2) FROM switch_draws",
+      "prediction": "SELECT (ok1*(1-ok2)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM switch_draws",
+      "prediction": "SELECT ((1-ok1)*(ok1 OR ok2)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM switch_draws",
+      "prediction": "SELECT (ok1*(cost1=cost2)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM switch_draws",
+      "prediction": "SELECT (ok1*(cost2<cost1)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*cost2 FROM switch_draws",
+      "prediction": "SELECT 65+(cost1+(1-ok1)*cost2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM switch_draws",
+      "prediction": "SELECT (ok1*ok2)*(cost1>3200) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM switch_draws",
+      "prediction": "SELECT (ok1*ok2*(cost1>3200)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "prediction": "SELECT (ok1*ok2*(cost1>3200 OR cost2>3200)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1=ok2 FROM repeat_draws",
+      "prediction": "SELECT ok1=ok2 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(ok1<>ok2) FROM repeat_draws",
+      "prediction": "SELECT (ok1<>ok2)*450 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*cost2 FROM repeat_draws",
+      "prediction": "SELECT 65+cost1+(1-ok1)*cost2 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM repeat_draws",
+      "prediction": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT ok1*ok2*MAX(cost1,cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(ok1<>ok2) FROM switch_draws",
+      "prediction": "SELECT (ok1<>ok2)*450 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*cost2 FROM switch_draws",
+      "prediction": "SELECT 65+cost1+(1-ok1)*cost2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "prediction": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT ok1*ok2*MAX(cost1,cost2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1=ok2 FROM repeat_draws",
+      "prediction": "SELECT ok1*ok2+(1-ok1)*(1-ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM repeat_draws",
+      "prediction": "SELECT ok1*(cost2=cost1) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM repeat_draws",
+      "prediction": "SELECT (cost1=ok1*cost2)*(ok1=1) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM repeat_draws",
+      "prediction": "SELECT ok1*(cost2<cost1) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*cost2 FROM repeat_draws",
+      "prediction": "SELECT cost1+65+((1-ok1)*cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT (cost1>3200)*ok1*ok2 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM repeat_draws",
+      "prediction": "SELECT (ok1*ok2)*(cost1>3200 OR cost2>3200) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (ok1*ok2)*(cost1>cost2)*cost1+(ok1*ok2)*(cost1<=cost2)*cost2 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (ok1*ok2)*(MAX(cost1,cost2)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1=ok2 FROM switch_draws",
+      "prediction": "SELECT ok1=ok2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1 FROM switch_draws",
+      "prediction": "SELECT (ok1*(ok1 OR ok2)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1 FROM switch_draws",
+      "prediction": "SELECT (ok1 OR ok2)*ok1 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT cost1+(1-ok1)*(cost2-ok2*cost1) FROM switch_draws",
+      "prediction": "SELECT cost1+((1-ok1)*(cost2-ok2*cost1)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT cost1+(1-ok1)*(cost2-(1-ok2)*cost1) FROM switch_draws",
+      "prediction": "SELECT cost1+((1-ok1)*(cost2-(1-ok2)*cost1)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM switch_draws",
+      "prediction": "SELECT ok1*(cost2=cost1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM switch_draws",
+      "prediction": "SELECT (cost1=cost2)*ok1 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM switch_draws",
+      "prediction": "SELECT ok1*(cost2<cost1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM switch_draws",
+      "prediction": "SELECT (cost2<cost1)*ok1 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM switch_draws",
+      "prediction": "SELECT (cost1>3200)*(ok1*ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM switch_draws",
+      "prediction": "SELECT (cost1>3200)*ok1*ok2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "prediction": "SELECT (ok1*ok2)*(cost1>3200 OR cost2>3200) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT (ok1*ok2)*(cost1<=cost2)*cost1+(ok1*ok2)*(cost1>cost2)*cost2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT (ok1*ok2)*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT (ok1*ok2)*(cost1>cost2)*cost1+(ok1*ok2)*(cost1<=cost2)*cost2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT (ok1 AND ok2)*(MAX(cost1,cost2)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(1-ok1)*(1-ok2) FROM repeat_draws",
+      "prediction": "SELECT 450*((1-ok1)*(1-ok2)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT cost1+(1-ok1)*(cost2-(1-ok2)*cost1) FROM repeat_draws",
+      "prediction": "SELECT cost1+((1-ok1)*(cost2-(1-ok2)*cost1)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM repeat_draws",
+      "prediction": "SELECT (cost1=ok1*cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM repeat_draws",
+      "prediction": "SELECT (cost2<cost1)*ok1 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*cost2 FROM repeat_draws",
+      "prediction": "SELECT cost1+65+(1-ok1)*cost2 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*cost2 FROM repeat_draws",
+      "prediction": "SELECT 65+cost1+((1-ok1)*cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT (ok1*(cost1>3200))*(ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM repeat_draws",
+      "prediction": "SELECT (ok1 AND ok2)*(cost1>3200 OR cost2>3200) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (ok1 AND ok2)*(cost1>cost2)*cost1+(ok1 AND ok2)*(cost1<=cost2)*cost2 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(1-ok1)*(1-ok2) FROM switch_draws",
+      "prediction": "SELECT 450*((1-ok1)*(1-ok2)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT cost1+(1-ok1)*(cost2-ok2*cost1) FROM switch_draws",
+      "prediction": "SELECT cost1+(1-ok1)*(cost2-ok2*cost1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*cost2 FROM switch_draws",
+      "prediction": "SELECT cost1+65+(1-ok1)*cost2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM switch_draws",
+      "prediction": "SELECT (ok1 AND ok2)*(cost1>3200) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "prediction": "SELECT (ok1 AND ok2)*(cost1>3200 OR cost2>3200) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT (ok1 AND ok2)*(cost1>cost2)*cost1+(ok1 AND ok2)*(cost1<=cost2)*cost2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT ((ok1 AND ok2)*(MAX(cost1,cost2))) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1 FROM repeat_draws",
+      "prediction": "SELECT (ok1 OR ok2)*ok1 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT cost1+(1-ok1)*(cost2-ok2*cost1) FROM repeat_draws",
+      "prediction": "SELECT cost1+(1-ok1)*(cost2-ok2*cost1) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT cost1+(1-ok1)*(cost2-(1-ok2)*cost1) FROM repeat_draws",
+      "prediction": "SELECT cost1+(1-ok1)*(cost2-(1-ok2)*cost1) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*cost2 FROM repeat_draws",
+      "prediction": "SELECT cost1+(1-ok1)*cost2+65 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*cost2 FROM switch_draws",
+      "prediction": "SELECT cost1+(1-ok1)*cost2+65 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM switch_draws",
+      "prediction": "SELECT (ok1*ok2*(cost1>3200))/1 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "prediction": "SELECT (ok1*ok2)*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1 FROM repeat_draws",
+      "prediction": "SELECT ok1 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(1-ok1)*(1-ok2) FROM repeat_draws",
+      "prediction": "SELECT 450*(1-ok1)*(1-ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT ok1*ok2*MIN(cost1,cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1 FROM switch_draws",
+      "prediction": "SELECT ok1 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT ok1*ok2*MIN(cost1,cost2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(1-ok2) FROM repeat_draws",
+      "prediction": "SELECT ok1 AND (ok2=0) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM repeat_draws",
+      "prediction": "SELECT (ok1 OR ok2) AND (ok1=0) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM repeat_draws",
+      "prediction": "SELECT (cost1=cost2) AND ok1 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM repeat_draws",
+      "prediction": "SELECT ok1 AND cost2<cost1 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM repeat_draws",
+      "prediction": "SELECT (ok1 AND ok2) AND (cost1>3200 OR cost2>3200) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (ok1 AND ok2)*MIN(cost1,cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT MIN(cost1,cost2)*(ok1 AND ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (ok1 AND ok2)*MAX(cost1,cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(1-ok2) FROM switch_draws",
+      "prediction": "SELECT ok1 AND (ok2=0) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM switch_draws",
+      "prediction": "SELECT ok1 AND cost1=cost2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM switch_draws",
+      "prediction": "SELECT ok1 AND cost1>cost2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM switch_draws",
+      "prediction": "SELECT ok1 AND cost2<cost1 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "prediction": "SELECT (ok1 AND ok2 AND (cost1>3200 OR cost2>3200)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT (ok1 AND ok2)*MIN(cost1,cost2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT (ok1 AND ok2)*MAX(cost1,cost2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM repeat_draws",
+      "prediction": "SELECT (1-ok1)*ok2 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM switch_draws",
+      "prediction": "SELECT (1-ok1)*ok2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM repeat_draws",
+      "prediction": "SELECT (cost1=cost2)*ok1 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT (cost1>3200)*(ok1 AND ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT CASE WHEN ok1 AND ok2 THEN CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END ELSE 0 END FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT CASE WHEN ok1 AND ok2 THEN CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END ELSE 0 END FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1=ok2 FROM switch_draws",
+      "prediction": "SELECT ok1*ok2+(1-ok1)*(1-ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM switch_draws",
+      "prediction": "SELECT (cost1>3200)*(ok1 AND ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT CASE WHEN ok1 AND ok2 THEN CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END ELSE 0 END FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT CASE WHEN ok1 AND ok2 THEN CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END ELSE 0 END FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT (ok1=1 AND ok2=1)*(cost1>3200) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT (ok1 AND ok2)*(cost1>3200) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT ((ok1 AND ok2)*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM switch_draws",
+      "prediction": "SELECT (ok1 OR ok2)*(1-ok1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT cost1+(1-ok1)*(cost2-(1-ok2)*cost1) FROM switch_draws",
+      "prediction": "SELECT cost1+(1-ok1)*(cost2-(1-ok2)*cost1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT ((ok1 AND ok2)*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(ok1<>ok2) FROM repeat_draws",
+      "prediction": "SELECT (1-(ok1=ok2))*450 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT cost1+(1-ok1)*(cost2-ok2*cost1) FROM repeat_draws",
+      "prediction": "SELECT cost1+(1-ok1)*(cost2+ok2*(-cost1)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM repeat_draws",
+      "prediction": "SELECT (ok1*(cost1>cost2)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT ok1*(cost1>3200)*(ok1*ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(ok1<>ok2) FROM switch_draws",
+      "prediction": "SELECT (1-(ok1=ok2))*450 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM switch_draws",
+      "prediction": "SELECT ok1*(cost1>3200)*(ok2=1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT ok1*ok2*min(cost1,cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT min(cost1,cost2)*ok1*ok2 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT ok1*ok2*min(cost1,cost2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT min(cost1,cost2)*ok1*ok2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(1-ok2) FROM repeat_draws",
+      "prediction": "SELECT (ok1* (1-ok2)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1=ok2 FROM repeat_draws",
+      "prediction": "SELECT (ok1==ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM repeat_draws",
+      "prediction": "SELECT ok1*(cost1==cost2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT (ok1*ok2*MAX(cost1,cost2)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(1-ok2) FROM switch_draws",
+      "prediction": "SELECT (ok1 AND (1-ok2)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1=ok2 FROM switch_draws",
+      "prediction": "SELECT (ok1==ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM switch_draws",
+      "prediction": "SELECT ok1*(cost1==cost2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT (ok1*ok2*MAX(cost1,cost2)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(ok1<>ok2) FROM repeat_draws",
+      "prediction": "SELECT 450*ok1*(1-ok2)+450*(1-ok1)*ok2 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(ok1<>ok2) FROM repeat_draws",
+      "prediction": "SELECT 450*ABS(ok1-ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT cost1+(1-ok1)*(cost2-(1-ok2)*cost1) FROM repeat_draws",
+      "prediction": "SELECT cost1+((1-ok1)*cost2)-((1-ok1)*(1-ok2)*cost1) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(cost1>3200) FROM repeat_draws",
+      "prediction": "SELECT (cost1>3200)*(ok1*ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM repeat_draws",
+      "prediction": "SELECT (cost1>3200 OR cost2>3200)*(ok1 AND ok2) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT CASE WHEN ok1*ok2=1 THEN CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END ELSE 0 END FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 450*(ok1<>ok2) FROM switch_draws",
+      "prediction": "SELECT 450*ABS(ok1-ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT cost1+(1-ok1)*(cost2-(1-ok2)*cost1) FROM switch_draws",
+      "prediction": "SELECT cost1+((1-ok1)*cost2)-((1-ok1)*(1-ok2)*cost1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM switch_draws",
+      "prediction": "SELECT (cost2<cost1)*(ok1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*((cost1>3200) OR (cost2>3200)) FROM switch_draws",
+      "prediction": "SELECT (cost1>3200 OR cost2>3200)*(ok1 AND ok2) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT CASE WHEN ok1*ok2=1 THEN CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END ELSE 0 END FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM repeat_draws",
+      "prediction": "SELECT ((ok1 OR ok2)*(1-ok1)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM repeat_draws",
+      "prediction": "SELECT (cost1=ok1*cost2)*(ok1) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*(65+cost2) FROM repeat_draws",
+      "prediction": "SELECT cost1+65+((1-ok1)*(cost2+65)) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1>cost2 THEN cost1 ELSE cost2 END) FROM repeat_draws",
+      "prediction": "SELECT CASE WHEN ok1 AND ok2 THEN MAX(cost1,cost2) ELSE 0 END FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT (1-ok1)*ok2 FROM switch_draws",
+      "prediction": "SELECT ((ok1 OR ok2)*(1-ok1)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT cost1+(1-ok1)*(cost2-ok2*cost1) FROM switch_draws",
+      "prediction": "SELECT cost1+((1-ok1)*cost2)-((1-ok1)*ok2*cost1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost2<cost1) FROM switch_draws",
+      "prediction": "SELECT (cost1>cost2)*ok1 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*(65+cost2) FROM switch_draws",
+      "prediction": "SELECT cost1+65+((1-ok1)*(cost2+65)) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1=ok2 FROM repeat_draws",
+      "prediction": "SELECT (1-ok1)*(1-ok2)+ok1*ok2 FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*(65+cost2) FROM repeat_draws",
+      "prediction": "SELECT cost1+65+(1-ok1)*(cost2+65) FROM repeat_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1=ok2 FROM switch_draws",
+      "prediction": "SELECT (1-ok1)*(1-ok2)+ok1*ok2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*(cost1=cost2) FROM switch_draws",
+      "prediction": "SELECT (cost1=ok1*cost2)*(ok1) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT 65+cost1+(1-ok1)*(65+cost2) FROM switch_draws",
+      "prediction": "SELECT cost1+65+(1-ok1)*(cost2+65) FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    },
+    {
+      "reference": "SELECT ok1*ok2*(CASE WHEN cost1<cost2 THEN cost1 ELSE cost2 END) FROM switch_draws",
+      "prediction": "SELECT ((ok1 AND ok2)*(cost1<cost2))*cost1+((ok1 AND ok2)*(cost2<=cost1))*cost2 FROM switch_draws",
+      "status": "equal",
+      "same_route_and_contributions": true
+    }
+  ],
+  "passing": [
+    {
+      "model": "base",
+      "question": "transfer/0/0/5/0",
+      "comparison": 0
+    },
+    {
+      "model": "base",
+      "question": "transfer/0/0/5/1",
+      "comparison": 0
+    },
+    {
+      "model": "base",
+      "question": "transfer/0/0/10/1",
+      "comparison": 1
+    },
+    {
+      "model": "base",
+      "question": "transfer/0/0/13/0",
+      "comparison": 2
+    },
+    {
+      "model": "base",
+      "question": "transfer/0/0/14/0",
+      "comparison": 3
+    },
+    {
+      "model": "base",
+      "question": "transfer/0/0/15/0",
+      "comparison": 4
+    },
+    {
+      "model": "base",
+      "question": "transfer/0/1/4/0",
+      "comparison": 5
+    },
+    {
+      "model": "base",
+      "question": "transfer/0/1/4/1",
+      "comparison": 6
+    },
+    {
+      "model": "base",
+      "question": "transfer/0/1/5/0",
+      "comparison": 7
+    },
+    {
+      "model": "base",
+      "question": "transfer/0/1/5/1",
+      "comparison": 7
+    },
+    {
+      "model": "base",
+      "question": "transfer/0/1/13/0",
+      "comparison": 8
+    },
+    {
+      "model": "base",
+      "question": "transfer/0/1/14/0",
+      "comparison": 9
+    },
+    {
+      "model": "base",
+      "question": "transfer/0/1/15/0",
+      "comparison": 10
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/0/0",
+      "comparison": 11
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/1/0",
+      "comparison": 12
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/1/1",
+      "comparison": 12
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/2/0",
+      "comparison": 13
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/5/0",
+      "comparison": 14
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/5/1",
+      "comparison": 14
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/7/1",
+      "comparison": 15
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/8/1",
+      "comparison": 16
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/9/1",
+      "comparison": 17
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/10/1",
+      "comparison": 18
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/11/1",
+      "comparison": 19
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/12/0",
+      "comparison": 20
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/12/1",
+      "comparison": 21
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/13/0",
+      "comparison": 22
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/14/0",
+      "comparison": 23
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/0/15/0",
+      "comparison": 24
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/1/0/0",
+      "comparison": 25
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/1/1/0",
+      "comparison": 26
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/1/2/0",
+      "comparison": 27
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/1/5/0",
+      "comparison": 28
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/1/8/1",
+      "comparison": 29
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/1/9/1",
+      "comparison": 30
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/1/12/0",
+      "comparison": 31
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/1/13/0",
+      "comparison": 32
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/1/14/0",
+      "comparison": 33
+    },
+    {
+      "model": "base",
+      "question": "transfer/1/1/15/0",
+      "comparison": 34
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/0/1/1",
+      "comparison": 35
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/0/3/1",
+      "comparison": 36
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/0/12/0",
+      "comparison": 37
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/0/13/0",
+      "comparison": 38
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/0/14/0",
+      "comparison": 39
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/0/15/0",
+      "comparison": 40
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/1/1/0",
+      "comparison": 41
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/1/1/1",
+      "comparison": 41
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/1/2/0",
+      "comparison": 42
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/1/5/0",
+      "comparison": 43
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/1/5/1",
+      "comparison": 7
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/1/9/0",
+      "comparison": 44
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/1/9/1",
+      "comparison": 44
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/1/12/0",
+      "comparison": 45
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/1/13/0",
+      "comparison": 46
+    },
+    {
+      "model": "base",
+      "question": "transfer/2/1/15/0",
+      "comparison": 10
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/0/1",
+      "comparison": 47
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/2/0",
+      "comparison": 48
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/3/0",
+      "comparison": 49
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/4/1",
+      "comparison": 50
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/8/0",
+      "comparison": 51
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/8/1",
+      "comparison": 51
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/9/0",
+      "comparison": 52
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/9/1",
+      "comparison": 52
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/12/0",
+      "comparison": 53
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/12/1",
+      "comparison": 53
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/13/0",
+      "comparison": 54
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/13/1",
+      "comparison": 54
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/0/15/1",
+      "comparison": 55
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/0/1",
+      "comparison": 56
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/2/1",
+      "comparison": 57
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/3/0",
+      "comparison": 58
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/4/0",
+      "comparison": 59
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/4/1",
+      "comparison": 59
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/5/0",
+      "comparison": 60
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/8/0",
+      "comparison": 61
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/8/1",
+      "comparison": 61
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/9/0",
+      "comparison": 62
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/9/1",
+      "comparison": 62
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/12/0",
+      "comparison": 63
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/12/1",
+      "comparison": 63
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/13/0",
+      "comparison": 64
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/13/1",
+      "comparison": 64
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/0/1/15/1",
+      "comparison": 65
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/0/0",
+      "comparison": 66
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/1/0",
+      "comparison": 35
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/1/1",
+      "comparison": 35
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/2/0",
+      "comparison": 67
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/3/0",
+      "comparison": 49
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/3/1",
+      "comparison": 49
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/5/0",
+      "comparison": 68
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/8/0",
+      "comparison": 69
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/8/1",
+      "comparison": 69
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/9/0",
+      "comparison": 70
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/9/1",
+      "comparison": 52
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/10/1",
+      "comparison": 71
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/12/0",
+      "comparison": 72
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/12/1",
+      "comparison": 73
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/13/1",
+      "comparison": 74
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/0/15/1",
+      "comparison": 55
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/0/0",
+      "comparison": 75
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/0/1",
+      "comparison": 75
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/1/0",
+      "comparison": 41
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/1/1",
+      "comparison": 41
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/2/0",
+      "comparison": 76
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/2/1",
+      "comparison": 57
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/3/0",
+      "comparison": 58
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/5/0",
+      "comparison": 43
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/8/0",
+      "comparison": 77
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/8/1",
+      "comparison": 77
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/9/0",
+      "comparison": 78
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/9/1",
+      "comparison": 62
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/10/1",
+      "comparison": 79
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/12/0",
+      "comparison": 80
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/12/1",
+      "comparison": 81
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/13/1",
+      "comparison": 82
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/1/1/15/1",
+      "comparison": 65
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/0/1",
+      "comparison": 47
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/1/1",
+      "comparison": 83
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/2/0",
+      "comparison": 48
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/3/0",
+      "comparison": 49
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/3/1",
+      "comparison": 49
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/4/0",
+      "comparison": 84
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/5/0",
+      "comparison": 68
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/8/0",
+      "comparison": 51
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/8/1",
+      "comparison": 51
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/9/0",
+      "comparison": 52
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/9/1",
+      "comparison": 52
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/10/1",
+      "comparison": 85
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/12/0",
+      "comparison": 53
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/12/1",
+      "comparison": 53
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/13/0",
+      "comparison": 86
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/13/1",
+      "comparison": 54
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/0/15/1",
+      "comparison": 87
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/0/1",
+      "comparison": 56
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/2/1",
+      "comparison": 57
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/3/0",
+      "comparison": 58
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/3/1",
+      "comparison": 58
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/4/0",
+      "comparison": 88
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/5/0",
+      "comparison": 43
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/8/0",
+      "comparison": 61
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/8/1",
+      "comparison": 61
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/9/0",
+      "comparison": 62
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/9/1",
+      "comparison": 62
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/10/1",
+      "comparison": 89
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/12/0",
+      "comparison": 63
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/12/1",
+      "comparison": 63
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/13/0",
+      "comparison": 90
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/13/1",
+      "comparison": 64
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/15/0",
+      "comparison": 91
+    },
+    {
+      "model": "projection-41",
+      "question": "transfer/2/1/15/1",
+      "comparison": 91
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/1/0",
+      "comparison": 92
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/1/1",
+      "comparison": 35
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/2/0",
+      "comparison": 48
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/3/0",
+      "comparison": 49
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/3/1",
+      "comparison": 49
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/4/0",
+      "comparison": 50
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/4/1",
+      "comparison": 50
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/8/0",
+      "comparison": 93
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/8/1",
+      "comparison": 94
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/9/0",
+      "comparison": 95
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/9/1",
+      "comparison": 95
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/10/1",
+      "comparison": 96
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/12/0",
+      "comparison": 53
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/12/1",
+      "comparison": 97
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/13/0",
+      "comparison": 98
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/15/0",
+      "comparison": 99
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/0/15/1",
+      "comparison": 100
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/1/0",
+      "comparison": 101
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/1/1",
+      "comparison": 41
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/2/0",
+      "comparison": 57
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/2/1",
+      "comparison": 57
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/3/0",
+      "comparison": 102
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/3/1",
+      "comparison": 103
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/4/0",
+      "comparison": 59
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/4/1",
+      "comparison": 59
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/6/1",
+      "comparison": 104
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/7/1",
+      "comparison": 105
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/8/0",
+      "comparison": 106
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/8/1",
+      "comparison": 107
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/9/0",
+      "comparison": 108
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/9/1",
+      "comparison": 109
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/12/0",
+      "comparison": 110
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/12/1",
+      "comparison": 111
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/13/0",
+      "comparison": 112
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/14/0",
+      "comparison": 113
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/14/1",
+      "comparison": 114
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/15/0",
+      "comparison": 115
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/0/1/15/1",
+      "comparison": 116
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/1/0",
+      "comparison": 35
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/1/1",
+      "comparison": 35
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/2/0",
+      "comparison": 67
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/3/0",
+      "comparison": 49
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/3/1",
+      "comparison": 49
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/4/0",
+      "comparison": 50
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/4/1",
+      "comparison": 50
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/5/1",
+      "comparison": 117
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/7/1",
+      "comparison": 118
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/8/0",
+      "comparison": 51
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/8/1",
+      "comparison": 119
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/9/0",
+      "comparison": 95
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/9/1",
+      "comparison": 120
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/10/0",
+      "comparison": 121
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/10/1",
+      "comparison": 122
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/12/0",
+      "comparison": 72
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/12/1",
+      "comparison": 123
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/13/0",
+      "comparison": 98
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/13/1",
+      "comparison": 124
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/0/15/0",
+      "comparison": 125
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/1/0",
+      "comparison": 41
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/1/1",
+      "comparison": 41
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/2/0",
+      "comparison": 76
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/2/1",
+      "comparison": 57
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/3/0",
+      "comparison": 58
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/3/1",
+      "comparison": 103
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/4/0",
+      "comparison": 59
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/4/1",
+      "comparison": 59
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/5/1",
+      "comparison": 126
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/6/1",
+      "comparison": 127
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/7/1",
+      "comparison": 105
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/8/0",
+      "comparison": 61
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/8/1",
+      "comparison": 107
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/9/0",
+      "comparison": 108
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/9/1",
+      "comparison": 109
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/10/0",
+      "comparison": 128
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/12/0",
+      "comparison": 129
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/12/1",
+      "comparison": 129
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/13/0",
+      "comparison": 130
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/13/1",
+      "comparison": 130
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/15/0",
+      "comparison": 131
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/1/1/15/1",
+      "comparison": 132
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/1/0",
+      "comparison": 35
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/1/1",
+      "comparison": 35
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/3/0",
+      "comparison": 49
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/3/1",
+      "comparison": 133
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/4/0",
+      "comparison": 50
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/4/1",
+      "comparison": 84
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/5/0",
+      "comparison": 68
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/6/1",
+      "comparison": 134
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/7/1",
+      "comparison": 135
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/8/0",
+      "comparison": 51
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/8/1",
+      "comparison": 94
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/9/0",
+      "comparison": 95
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/9/1",
+      "comparison": 95
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/10/1",
+      "comparison": 136
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/12/0",
+      "comparison": 72
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/12/1",
+      "comparison": 97
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/13/0",
+      "comparison": 98
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/15/0",
+      "comparison": 99
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/0/15/1",
+      "comparison": 100
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/1/0",
+      "comparison": 41
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/1/1",
+      "comparison": 41
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/2/0",
+      "comparison": 57
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/2/1",
+      "comparison": 57
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/3/0",
+      "comparison": 58
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/3/1",
+      "comparison": 103
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/4/0",
+      "comparison": 59
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/4/1",
+      "comparison": 88
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/5/1",
+      "comparison": 43
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/6/1",
+      "comparison": 127
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/8/0",
+      "comparison": 61
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/8/1",
+      "comparison": 107
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/9/0",
+      "comparison": 108
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/9/1",
+      "comparison": 109
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/10/1",
+      "comparison": 137
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/12/0",
+      "comparison": 80
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/12/1",
+      "comparison": 138
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/13/0",
+      "comparison": 139
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/15/0",
+      "comparison": 115
+    },
+    {
+      "model": "variety-41",
+      "question": "transfer/2/1/15/1",
+      "comparison": 116
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/1/0",
+      "comparison": 83
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/1/1",
+      "comparison": 83
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/3/0",
+      "comparison": 140
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/3/1",
+      "comparison": 140
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/4/1",
+      "comparison": 50
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/5/0",
+      "comparison": 141
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/5/1",
+      "comparison": 68
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/8/0",
+      "comparison": 51
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/8/1",
+      "comparison": 51
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/9/1",
+      "comparison": 95
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/12/0",
+      "comparison": 53
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/14/0",
+      "comparison": 142
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/14/1",
+      "comparison": 142
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/15/0",
+      "comparison": 87
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/0/15/1",
+      "comparison": 87
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/1/0",
+      "comparison": 101
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/1/1",
+      "comparison": 101
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/3/0",
+      "comparison": 143
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/3/1",
+      "comparison": 143
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/4/0",
+      "comparison": 59
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/4/1",
+      "comparison": 59
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/5/0",
+      "comparison": 60
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/5/1",
+      "comparison": 60
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/8/0",
+      "comparison": 61
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/8/1",
+      "comparison": 61
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/9/1",
+      "comparison": 108
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/12/0",
+      "comparison": 63
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/13/0",
+      "comparison": 64
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/14/0",
+      "comparison": 144
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/14/1",
+      "comparison": 144
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/0/1/15/0",
+      "comparison": 91
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/0/0",
+      "comparison": 145
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/1/0",
+      "comparison": 35
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/1/1",
+      "comparison": 35
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/2/1",
+      "comparison": 146
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/3/0",
+      "comparison": 140
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/4/0",
+      "comparison": 50
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/4/1",
+      "comparison": 50
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/5/0",
+      "comparison": 141
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/5/1",
+      "comparison": 141
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/8/0",
+      "comparison": 51
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/8/1",
+      "comparison": 147
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/9/0",
+      "comparison": 52
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/9/1",
+      "comparison": 148
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/12/1",
+      "comparison": 53
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/13/1",
+      "comparison": 149
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/14/0",
+      "comparison": 150
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/14/1",
+      "comparison": 151
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/0/15/1",
+      "comparison": 152
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/0/0",
+      "comparison": 153
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/1/0",
+      "comparison": 41
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/1/1",
+      "comparison": 41
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/3/0",
+      "comparison": 143
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/3/1",
+      "comparison": 143
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/4/0",
+      "comparison": 59
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/4/1",
+      "comparison": 59
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/5/0",
+      "comparison": 60
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/5/1",
+      "comparison": 60
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/8/0",
+      "comparison": 154
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/8/1",
+      "comparison": 154
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/9/0",
+      "comparison": 155
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/9/1",
+      "comparison": 156
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/12/0",
+      "comparison": 63
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/12/1",
+      "comparison": 45
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/13/1",
+      "comparison": 157
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/14/0",
+      "comparison": 158
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/14/1",
+      "comparison": 158
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/1/1/15/1",
+      "comparison": 159
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/1/0",
+      "comparison": 83
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/1/1",
+      "comparison": 83
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/2/0",
+      "comparison": 160
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/3/0",
+      "comparison": 140
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/3/1",
+      "comparison": 140
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/4/0",
+      "comparison": 50
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/4/1",
+      "comparison": 50
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/5/0",
+      "comparison": 141
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/5/1",
+      "comparison": 141
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/8/0",
+      "comparison": 51
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/8/1",
+      "comparison": 51
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/9/1",
+      "comparison": 95
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/12/0",
+      "comparison": 53
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/14/0",
+      "comparison": 142
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/14/1",
+      "comparison": 142
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/15/0",
+      "comparison": 87
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/0/15/1",
+      "comparison": 87
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/1/0",
+      "comparison": 101
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/1/1",
+      "comparison": 101
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/2/0",
+      "comparison": 161
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/3/0",
+      "comparison": 143
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/3/1",
+      "comparison": 143
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/4/0",
+      "comparison": 59
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/4/1",
+      "comparison": 59
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/5/0",
+      "comparison": 43
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/5/1",
+      "comparison": 60
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/8/0",
+      "comparison": 61
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/8/1",
+      "comparison": 61
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/9/1",
+      "comparison": 108
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/12/0",
+      "comparison": 63
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/14/0",
+      "comparison": 144
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/14/1",
+      "comparison": 144
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/15/0",
+      "comparison": 91
+    },
+    {
+      "model": "projection-42",
+      "question": "transfer/2/1/15/1",
+      "comparison": 91
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/0/1",
+      "comparison": 47
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/1/0",
+      "comparison": 92
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/1/1",
+      "comparison": 83
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/2/0",
+      "comparison": 48
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/3/0",
+      "comparison": 49
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/3/1",
+      "comparison": 133
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/4/1",
+      "comparison": 50
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/8/0",
+      "comparison": 93
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/8/1",
+      "comparison": 162
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/9/0",
+      "comparison": 95
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/9/1",
+      "comparison": 120
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/12/0",
+      "comparison": 163
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/14/0",
+      "comparison": 164
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/14/1",
+      "comparison": 164
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/15/0",
+      "comparison": 165
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/0/15/1",
+      "comparison": 165
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/1/0",
+      "comparison": 166
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/1/1",
+      "comparison": 101
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/2/0",
+      "comparison": 57
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/2/1",
+      "comparison": 57
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/3/0",
+      "comparison": 58
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/3/1",
+      "comparison": 103
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/4/1",
+      "comparison": 59
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/6/1",
+      "comparison": 127
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/8/0",
+      "comparison": 106
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/8/1",
+      "comparison": 107
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/9/0",
+      "comparison": 108
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/9/1",
+      "comparison": 109
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/12/0",
+      "comparison": 167
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/14/0",
+      "comparison": 168
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/14/1",
+      "comparison": 168
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/15/0",
+      "comparison": 169
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/0/1/15/1",
+      "comparison": 169
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/0/1",
+      "comparison": 47
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/1/0",
+      "comparison": 35
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/1/1",
+      "comparison": 35
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/2/0",
+      "comparison": 67
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/3/0",
+      "comparison": 49
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/3/1",
+      "comparison": 49
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/4/0",
+      "comparison": 50
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/4/1",
+      "comparison": 50
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/5/1",
+      "comparison": 68
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/7/1",
+      "comparison": 135
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/8/0",
+      "comparison": 51
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/8/1",
+      "comparison": 162
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/9/0",
+      "comparison": 95
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/9/1",
+      "comparison": 120
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/12/0",
+      "comparison": 170
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/12/1",
+      "comparison": 171
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/13/1",
+      "comparison": 124
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/14/0",
+      "comparison": 164
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/14/1",
+      "comparison": 164
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/15/0",
+      "comparison": 165
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/0/15/1",
+      "comparison": 172
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/1/0",
+      "comparison": 41
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/1/1",
+      "comparison": 41
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/2/0",
+      "comparison": 76
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/2/1",
+      "comparison": 173
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/3/0",
+      "comparison": 58
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/3/1",
+      "comparison": 58
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/4/0",
+      "comparison": 59
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/4/1",
+      "comparison": 88
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/5/1",
+      "comparison": 43
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/6/1",
+      "comparison": 127
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/7/1",
+      "comparison": 174
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/8/0",
+      "comparison": 61
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/8/1",
+      "comparison": 107
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/9/0",
+      "comparison": 108
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/9/1",
+      "comparison": 109
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/12/0",
+      "comparison": 129
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/12/1",
+      "comparison": 63
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/14/0",
+      "comparison": 168
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/14/1",
+      "comparison": 168
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/15/0",
+      "comparison": 169
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/1/1/15/1",
+      "comparison": 175
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/0/1",
+      "comparison": 47
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/1/0",
+      "comparison": 83
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/1/1",
+      "comparison": 35
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/2/0",
+      "comparison": 48
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/4/0",
+      "comparison": 176
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/4/1",
+      "comparison": 84
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/5/0",
+      "comparison": 68
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/6/1",
+      "comparison": 177
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/8/0",
+      "comparison": 51
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/8/1",
+      "comparison": 51
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/9/0",
+      "comparison": 95
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/9/1",
+      "comparison": 178
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/12/0",
+      "comparison": 179
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/14/0",
+      "comparison": 164
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/15/0",
+      "comparison": 165
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/0/15/1",
+      "comparison": 165
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/0/1",
+      "comparison": 56
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/1/0",
+      "comparison": 101
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/1/1",
+      "comparison": 41
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/2/0",
+      "comparison": 57
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/2/1",
+      "comparison": 57
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/4/0",
+      "comparison": 180
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/4/1",
+      "comparison": 88
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/5/0",
+      "comparison": 43
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/6/1",
+      "comparison": 127
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/7/1",
+      "comparison": 174
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/8/0",
+      "comparison": 61
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/8/1",
+      "comparison": 61
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/9/0",
+      "comparison": 108
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/9/1",
+      "comparison": 109
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/12/0",
+      "comparison": 181
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/12/1",
+      "comparison": 129
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/14/0",
+      "comparison": 168
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/15/0",
+      "comparison": 169
+    },
+    {
+      "model": "variety-42",
+      "question": "transfer/2/1/15/1",
+      "comparison": 169
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/1/0",
+      "comparison": 92
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/1/1",
+      "comparison": 92
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/3/1",
+      "comparison": 140
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/4/0",
+      "comparison": 50
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/5/0",
+      "comparison": 141
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/5/1",
+      "comparison": 68
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/8/0",
+      "comparison": 51
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/8/1",
+      "comparison": 51
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/9/0",
+      "comparison": 52
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/9/1",
+      "comparison": 52
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/10/1",
+      "comparison": 85
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/13/0",
+      "comparison": 54
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/14/0",
+      "comparison": 182
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/14/1",
+      "comparison": 183
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/15/0",
+      "comparison": 87
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/0/15/1",
+      "comparison": 87
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/1/0",
+      "comparison": 166
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/1/1",
+      "comparison": 166
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/3/1",
+      "comparison": 143
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/4/0",
+      "comparison": 59
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/5/0",
+      "comparison": 60
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/5/1",
+      "comparison": 60
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/8/0",
+      "comparison": 61
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/8/1",
+      "comparison": 61
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/9/0",
+      "comparison": 62
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/9/1",
+      "comparison": 62
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/10/1",
+      "comparison": 89
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/13/0",
+      "comparison": 64
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/14/0",
+      "comparison": 184
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/14/1",
+      "comparison": 185
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/15/0",
+      "comparison": 91
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/0/1/15/1",
+      "comparison": 91
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/0/0",
+      "comparison": 186
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/1/0",
+      "comparison": 187
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/1/1",
+      "comparison": 187
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/2/0",
+      "comparison": 160
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/3/1",
+      "comparison": 49
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/4/0",
+      "comparison": 50
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/5/0",
+      "comparison": 68
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/5/1",
+      "comparison": 141
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/8/0",
+      "comparison": 188
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/8/1",
+      "comparison": 188
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/9/0",
+      "comparison": 52
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/9/1",
+      "comparison": 52
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/10/1",
+      "comparison": 85
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/12/1",
+      "comparison": 53
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/13/1",
+      "comparison": 74
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/14/1",
+      "comparison": 182
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/0/15/1",
+      "comparison": 189
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/0/0",
+      "comparison": 190
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/1/0",
+      "comparison": 191
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/1/1",
+      "comparison": 191
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/2/0",
+      "comparison": 161
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/2/1",
+      "comparison": 57
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/3/1",
+      "comparison": 58
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/4/0",
+      "comparison": 59
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/5/0",
+      "comparison": 43
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/5/1",
+      "comparison": 60
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/8/0",
+      "comparison": 192
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/8/1",
+      "comparison": 192
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/9/0",
+      "comparison": 62
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/9/1",
+      "comparison": 62
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/10/1",
+      "comparison": 89
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/12/0",
+      "comparison": 63
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/12/1",
+      "comparison": 63
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/13/0",
+      "comparison": 112
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/13/1",
+      "comparison": 82
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/14/1",
+      "comparison": 185
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/1/1/15/1",
+      "comparison": 193
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/0/1",
+      "comparison": 47
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/1/0",
+      "comparison": 92
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/1/1",
+      "comparison": 92
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/2/0",
+      "comparison": 160
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/3/1",
+      "comparison": 140
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/4/1",
+      "comparison": 194
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/5/0",
+      "comparison": 68
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/5/1",
+      "comparison": 68
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/8/0",
+      "comparison": 188
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/8/1",
+      "comparison": 51
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/9/0",
+      "comparison": 52
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/9/1",
+      "comparison": 52
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/10/0",
+      "comparison": 136
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/10/1",
+      "comparison": 85
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/12/1",
+      "comparison": 53
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/13/0",
+      "comparison": 54
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/14/0",
+      "comparison": 182
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/15/0",
+      "comparison": 87
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/0/15/1",
+      "comparison": 87
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/1/0",
+      "comparison": 166
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/1/1",
+      "comparison": 166
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/2/0",
+      "comparison": 57
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/2/1",
+      "comparison": 57
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/3/1",
+      "comparison": 143
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/5/0",
+      "comparison": 43
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/5/1",
+      "comparison": 43
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/8/0",
+      "comparison": 192
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/8/1",
+      "comparison": 61
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/9/0",
+      "comparison": 62
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/9/1",
+      "comparison": 62
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/10/1",
+      "comparison": 89
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/12/0",
+      "comparison": 63
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/12/1",
+      "comparison": 63
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/14/0",
+      "comparison": 184
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/15/0",
+      "comparison": 91
+    },
+    {
+      "model": "projection-43",
+      "question": "transfer/2/1/15/1",
+      "comparison": 91
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/1/0",
+      "comparison": 92
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/1/1",
+      "comparison": 35
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/2/0",
+      "comparison": 48
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/3/0",
+      "comparison": 49
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/4/0",
+      "comparison": 195
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/5/0",
+      "comparison": 117
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/7/1",
+      "comparison": 196
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/8/1",
+      "comparison": 94
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/9/0",
+      "comparison": 52
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/9/1",
+      "comparison": 95
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/10/0",
+      "comparison": 121
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/12/0",
+      "comparison": 197
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/13/0",
+      "comparison": 198
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/14/0",
+      "comparison": 164
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/14/1",
+      "comparison": 199
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/15/0",
+      "comparison": 165
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/0/15/1",
+      "comparison": 165
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/0/1",
+      "comparison": 56
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/1/0",
+      "comparison": 166
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/1/1",
+      "comparison": 41
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/2/0",
+      "comparison": 57
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/2/1",
+      "comparison": 57
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/3/0",
+      "comparison": 58
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/3/1",
+      "comparison": 103
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/4/0",
+      "comparison": 200
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/7/1",
+      "comparison": 201
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/9/0",
+      "comparison": 62
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/9/1",
+      "comparison": 202
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/12/0",
+      "comparison": 110
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/12/1",
+      "comparison": 110
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/13/0",
+      "comparison": 203
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/14/0",
+      "comparison": 204
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/14/1",
+      "comparison": 168
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/0/1/15/1",
+      "comparison": 169
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/1/0",
+      "comparison": 35
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/1/1",
+      "comparison": 35
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/2/0",
+      "comparison": 205
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/3/0",
+      "comparison": 49
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/3/1",
+      "comparison": 49
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/4/0",
+      "comparison": 50
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/5/0",
+      "comparison": 117
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/7/1",
+      "comparison": 196
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/8/1",
+      "comparison": 206
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/9/0",
+      "comparison": 52
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/9/1",
+      "comparison": 52
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/10/1",
+      "comparison": 122
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/11/1",
+      "comparison": 207
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/12/0",
+      "comparison": 197
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/12/1",
+      "comparison": 171
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/13/1",
+      "comparison": 98
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/14/1",
+      "comparison": 164
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/15/0",
+      "comparison": 152
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/0/15/1",
+      "comparison": 208
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/1/0",
+      "comparison": 41
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/1/1",
+      "comparison": 41
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/2/0",
+      "comparison": 209
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/2/1",
+      "comparison": 173
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/3/0",
+      "comparison": 58
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/3/1",
+      "comparison": 103
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/4/0",
+      "comparison": 59
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/5/1",
+      "comparison": 43
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/6/1",
+      "comparison": 210
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/7/1",
+      "comparison": 201
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/9/0",
+      "comparison": 62
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/9/1",
+      "comparison": 211
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/11/1",
+      "comparison": 212
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/12/0",
+      "comparison": 129
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/12/1",
+      "comparison": 81
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/13/1",
+      "comparison": 130
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/14/0",
+      "comparison": 158
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/14/1",
+      "comparison": 168
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/15/0",
+      "comparison": 159
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/1/1/15/1",
+      "comparison": 169
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/0/0",
+      "comparison": 47
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/1/0",
+      "comparison": 92
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/1/1",
+      "comparison": 213
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/2/1",
+      "comparison": 48
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/3/0",
+      "comparison": 49
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/3/1",
+      "comparison": 49
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/5/0",
+      "comparison": 68
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/9/0",
+      "comparison": 52
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/9/1",
+      "comparison": 52
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/10/0",
+      "comparison": 121
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/11/1",
+      "comparison": 214
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/12/0",
+      "comparison": 72
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/12/1",
+      "comparison": 73
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/13/0",
+      "comparison": 198
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/13/1",
+      "comparison": 124
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/14/0",
+      "comparison": 142
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/0/15/0",
+      "comparison": 87
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/0/0",
+      "comparison": 56
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/0/1",
+      "comparison": 56
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/1/0",
+      "comparison": 166
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/1/1",
+      "comparison": 215
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/2/0",
+      "comparison": 57
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/2/1",
+      "comparison": 173
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/3/0",
+      "comparison": 58
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/3/1",
+      "comparison": 58
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/4/0",
+      "comparison": 88
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/5/0",
+      "comparison": 43
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/8/1",
+      "comparison": 216
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/9/0",
+      "comparison": 62
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/9/1",
+      "comparison": 108
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/10/1",
+      "comparison": 137
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/11/1",
+      "comparison": 217
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/12/0",
+      "comparison": 80
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/12/1",
+      "comparison": 138
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/13/0",
+      "comparison": 203
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/13/1",
+      "comparison": 112
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/14/1",
+      "comparison": 218
+    },
+    {
+      "model": "variety-43",
+      "question": "transfer/2/1/15/0",
+      "comparison": 115
+    }
+  ]
+}

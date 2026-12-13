@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metric Twins · Same totals, opposite winners</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#152e37;font:17px/1.55 system-ui}
+main{max-width:1020px;margin:auto;padding:clamp(16px,5vw,54px)}
+header,footer{border-bottom:1px solid #adc0bd;padding-bottom:16px;font-size:14px}
+small,header b{letter-spacing:.12em;color:#086256;font-weight:750}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,72px);margin:32px 0 10px}h2{font-size:30px;margin:8px 0 14px}
+p{max-width:68ch}button{cursor:pointer;font:inherit;font-weight:650;padding:10px 14px;border:1px solid #47625e;border-radius:8px;background:white;color:inherit}
+button[aria-pressed=true]{background:#143740;color:white}button:focus-visible,summary:focus-visible{outline:4px solid #ba570d;outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article{background:white;padding:clamp(13px,3vw,25px);border:1px solid #b6c6c0;border-radius:16px}
+table{width:100%;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums}
+th,td{padding:6px 2px;border-bottom:1px solid #dbe3de}th{font-size:14px}th:first-child{text-align:left}
+.mark{display:inline-block;min-width:47px;padding:4px;border-radius:5px;background:#f8ddcc;color:#77310d}
+.pass{background:#bde9d6;color:#064538}
+output{display:block;background:#133842;color:white;border-radius:14px;padding:22px;font-size:20px;margin:18px 0}
+output b{display:block;color:#adf0d0;font:32px Georgia;margin-bottom:8px}
+summary{cursor:pointer;font-weight:bold}footer{margin-top:36px;color:#415860}
+@media(max-width:650px){section{grid-template-columns:1fr}button{flex-grow:1}}
+select{font:inherit;padding:8px;max-width:100%;display:block}label{display:inline-block;margin:6px 10px 6px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:16px}#observed{border-top:1px solid #adc0bd;padding:20px 0}
+</style>
+<main>
+<header><b>METRIC TWINS</b> &nbsp; / &nbsp; Coding agent evaluation</header>
+<h1>Same totals. Opposite winners.</h1>
+<p>Two effort settings each pass four of eight runs. Which would you ship? Each ticket runs twice, even if the first run succeeds. Choose what matters to your team.</p>
+<nav aria-label="Choose a goal"><button data-goal="0">Pass more runs</button><button data-goal="1">Solve more tickets</button><button data-goal="2">Pass twice reliably</button></nav>
+<small>CHANGE WHICH TICKETS PASS</small>
+<nav aria-label="Choose a log"><button data-log="0">Log A</button><button data-log="1">Log B</button><button data-log="2">Tie example</button></nav>
+<section><article id="low"></article><article id="high"></article></section>
+<output aria-live="polite" id="answer"></output>
+<p>Switch between logs A and B. Even the first-run and second-run totals stay identical. Only the link between a ticket and its two outcomes changes.</p>
+<details><summary>Why this is harder for an AI analyst</summary>
+<p>In the original experiment the agent stopped after its first success. Counting successful runs gave the same number as counting tickets with a success. Here the same ticket can pass twice. A query can now produce a perfectly plausible answer while counting the wrong thing.</p>
+<p>For coverage, count tickets with at least one pass. For repeatability, count tickets with two passes. Both use four tickets as the denominator. The run rate uses eight executions.</p>
+</details>
+<div id="observed" hidden>
+<small>RECORDED GLIMMER ANSWERS</small><h2>Would the analyst pick the right setting?</h2>
+<p>Keep the outcomes fixed. Change how the database stores them. Each model saw a schema and a question. We ran its saved SQL on both logs.</p>
+<label>Analyst<select id="model"></select></label>
+<label>Database layout<select id="layout"><option value="long">One row per run</option><option value="wide">One row per ticket</option></select></label>
+<label>Wording<select id="form"><option value="0">First wording</option><option value="1">Second wording</option></select></label>
+<p id="question"></p><p id="result" aria-live="polite"></p>
+<details><summary>Inspect the schema and actual SQL</summary><pre id="sql"></pre></details>
+</div>
+<footer>Synthetic illustration · Logs A and B come from the follow-up probe. The tie is an extra illustration. The reference calculation uses the displayed ticket outcomes.</footer>
+</main>
+<script>
+const spread=['10','10','01','01'],concentrated=['11','11','00','00'],middle=['11','10','01','00'];
+const logs=[[concentrated,spread],[spread,concentrated],[middle,middle]];
+const goals=['individual runs passed','tickets passed at least once','tickets passed twice'];
+let goal=1,log=0;
+const el=id=>document.getElementById(id);
+function add(parent,tag,text=''){const n=document.createElement(tag);n.textContent=text;parent.append(n);return n}
+function panel(id,rows){
+ const box=el(id);box.replaceChildren();add(box,'small',id.toUpperCase()+' EFFORT');
+ const counts=rows.map(bits=>Number(bits[0])+Number(bits[1]));
+ const n=goal===0?counts.reduce((a,b)=>a+b,0):counts.filter(v=>v>=goal).length;
+ const total=goal===0?8:4;add(box,'h2',n+'/'+total+' · '+100*n/total+'%');
+ const table=add(box,'table'),head=add(table,'tr');
+ for(const label of ['Ticket','Run 1','Run 2','Counts'])add(head,'th',label).scope='col';
+ rows.forEach((bits,i)=>{
+  const tr=add(table,'tr');add(tr,'th',String(i+1)).scope='row';
+  for(const bit of bits){const yes=bit==='1';add(add(tr,'td'),'span',yes?'Pass':'Fail').className='mark'+(yes?' pass':'')}
+  add(tr,'td',String(goal===0?counts[i]:Number(counts[i]>=goal)));
+ });
+ add(box,'p',n+' of '+total+' '+goals[goal]+'.');return n;
+}
+const evidence=null;
+function showModel(a,b){
+ if(!evidence)return;
+ const key=el('layout').value+'-'+el('form').value+'-'+['unit-0','unit-1','repeatability-1'][goal];
+ const record=evidence[el('model').value][key];
+ el('question').textContent=record.question;
+ el('sql').textContent=record.schema+'\n\n'+record.sql;
+ let text='The tie illustration was outside this evaluation. Choose Log A or B for a recorded answer.';
+ if(log<2){
+  const r=record.logs[log],rows=r.rows||[];
+  const values=Object.fromEntries(rows);
+  const valid=r.columns===2&&rows.length===2&&['low','high'].every(k=>Number.isFinite(values[k]));
+  if(valid){
+   const choice=values.low===values.high?'tie':values.low>values.high?'low':'high';
+   const correct=choice===(a===b?'tie':a>b?'low':'high');
+   text='Reported fractions: low '+values.low+', high '+values.high+'. Implied choice: '+choice+' ('+(correct?'correct':'incorrect')+').';
+  }else text='No usable two-setting comparison. '+(r.error||JSON.stringify(rows));
+  text+=' Across all four fixtures this query '+(record.all_four?'returned every expected value.':'missed at least one expected result.');
+ }
+ el('result').textContent=text;
+}
+if(evidence){
+ el('observed').hidden=false;
+ for(const k of Object.keys(evidence))el('model').add(new Option(k.replace('base','Original Glimmer').replace('vanilla-','Ordinary · ').replace('paired-','Twins · ').replace('shuffled-','Shuffled · '),k));
+ for(const n of document.querySelectorAll('select'))n.onchange=draw;
+}
+function draw(){
+ for(const b of document.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.goal!==undefined?Number(b.dataset.goal)===goal:Number(b.dataset.log)===log));
+ const a=panel('low',logs[log][0]),b=panel('high',logs[log][1]),answer=el('answer');
+ showModel(a,b);answer.replaceChildren();add(answer,'b',a===b?'Tie on this metric':a>b?'Low effort wins':'High effort wins');
+ add(answer,'span',['Both settings pass four runs. This rate cannot tell you how many different tickets they solved.','Each ticket counts once if either run passed. A second success on the same ticket adds nothing.','Only tickets that passed both times count. A single success is insufficient.'][goal]);
+}
+for(const b of document.querySelectorAll('button'))b.onclick=()=>{if(b.dataset.goal!==undefined)goal=Number(b.dataset.goal);else log=Number(b.dataset.log);draw()};
+draw();
+</script></html>

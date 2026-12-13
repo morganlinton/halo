@@ -1,0 +1,62 @@
+{
+  "job": {
+    "stage": "COMPLETED",
+    "running_seconds": 314,
+    "url": "https://huggingface.co/jobs/morganlinton/6b10d03b2568543f63de665f",
+    "start": "2026-12-03 02:13:21.492000+00:00",
+    "end": "2026-12-03 02:18:35.735000+00:00"
+  },
+  "checkout": "35fc1ce909b80a18562c8286502b080c441544d7",
+  "scores": {
+    "base": {
+      "quiz_pairs": {
+        "correct": 6,
+        "total": 24,
+        "rate": 0.25
+      },
+      "quiz_singles": {
+        "correct": 29,
+        "total": 48,
+        "rate": 0.6041666666666666
+      },
+      "valid_sql": {
+        "correct": 48,
+        "total": 48,
+        "rate": 1.0
+      },
+      "unchanged_sql_predictions": 48,
+      "science": {
+        "correct": 32,
+        "total": 32,
+        "grading": "exact choice label after trimming whitespace",
+        "revision": "210d026faf9955653af8916fad021475a3f00453"
+      }
+    },
+    "adapter": {
+      "quiz_pairs": {
+        "correct": 8,
+        "total": 24,
+        "rate": 0.3333333333333333
+      },
+      "quiz_singles": {
+        "correct": 32,
+        "total": 48,
+        "rate": 0.6666666666666666
+      },
+      "valid_sql": {
+        "correct": 48,
+        "total": 48,
+        "rate": 1.0
+      },
+      "unchanged_sql_predictions": 48,
+      "science": {
+        "correct": 32,
+        "total": 32,
+        "grading": "exact choice label after trimming whitespace",
+        "revision": "210d026faf9955653af8916fad021475a3f00453"
+      }
+    }
+  },
+  "science_newly_correct": [],
+  "science_newly_incorrect": []
+}

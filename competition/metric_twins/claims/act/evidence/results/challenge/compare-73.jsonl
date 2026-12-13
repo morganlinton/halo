@@ -1,0 +1,322 @@
+{"id": "00-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace:A:trace', render='trace:A:trace'"}
+{"id": "00-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace:A:trace', render='trace/A/trace'"}
+{"id": "00-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace/A/trace', render='trace:A:trace'"}
+{"id": "00-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace/A/trace', render='trace/A/trace'"}
+{"id": "01-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace:A:trace', render='trace:A:trace'"}
+{"id": "01-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace:A:trace', render='trace/A/trace'"}
+{"id": "01-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace/A/trace', render='trace:A:trace'"}
+{"id": "01-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace/A/trace', render='trace/A/trace'"}
+{"id": "02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile.A.profile', render='profile.A.profile'"}
+{"id": "02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile.A.profile', render='profile_A_profile'"}
+{"id": "02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile_A_profile', render='profile.A.profile'"}
+{"id": "02-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile_A_profile', render='profile_A_profile'"}
+{"id": "03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile.A.profile', render='profile.A.profile'"}
+{"id": "03-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile.A.profile', render='profile_A_profile'"}
+{"id": "03-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile_A_profile', render='profile.A.profile'"}
+{"id": "03-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile_A_profile', render='profile_A_profile'"}
+{"id": "04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event-A-event', render='event-A-event'"}
+{"id": "04-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event-A-event', render='event+A+event'"}
+{"id": "04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event+A+event', render='event-A-event'"}
+{"id": "04-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event+A+event', render='event+A+event'"}
+{"id": "05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event-A-event', render='event-A-event'"}
+{"id": "05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event-A-event', render='event+A+event'"}
+{"id": "05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event+A+event', render='event-A-event'"}
+{"id": "05-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event+A+event', render='event+A+event'"}
+{"id": "06-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard|A|dashboard', render='dashboard|A|dashboard'"}
+{"id": "06-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard|A|dashboard', render='dashboard~A~dashboard'"}
+{"id": "06-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard~A~dashboard', render='dashboard|A|dashboard'"}
+{"id": "06-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard~A~dashboard', render='dashboard~A~dashboard'"}
+{"id": "07-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard|A|dashboard', render='dashboard|A|dashboard'"}
+{"id": "07-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard|A|dashboard', render='dashboard~A~dashboard'"}
+{"id": "07-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard~A~dashboard', render='dashboard|A|dashboard'"}
+{"id": "07-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard~A~dashboard', render='dashboard~A~dashboard'"}
+{"id": "08-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention#A#mention', render='mention#A#mention'"}
+{"id": "08-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention#A#mention', render='mention@A@mention'"}
+{"id": "08-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention@A@mention', render='mention#A#mention'"}
+{"id": "08-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention@A@mention', render='mention@A@mention'"}
+{"id": "09-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention#A#mention', render='mention#A#mention'"}
+{"id": "09-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention#A#mention', render='mention@A@mention'"}
+{"id": "09-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention@A@mention', render='mention#A#mention'"}
+{"id": "09-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention@A@mention', render='mention@A@mention'"}
+{"id": "10-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting!A!alerting', render='alerting!A!alerting'"}
+{"id": "10-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting!A!alerting', render='alerting?A?alerting'"}
+{"id": "10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting?A?alerting', render='alerting!A!alerting'"}
+{"id": "10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting?A?alerting', render='alerting?A?alerting'"}
+{"id": "11-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting!A!alerting', render='alerting!A!alerting'"}
+{"id": "11-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting!A!alerting', render='alerting?A?alerting'"}
+{"id": "11-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting?A?alerting', render='alerting!A!alerting'"}
+{"id": "11-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting?A?alerting', render='alerting?A?alerting'"}
+{"id": "12-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage=A=coverage', render='coverage=A=coverage'"}
+{"id": "12-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage=A=coverage', render='coverage%A%coverage'"}
+{"id": "12-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage%A%coverage', render='coverage=A=coverage'"}
+{"id": "12-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage%A%coverage', render='coverage%A%coverage'"}
+{"id": "13-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage=A=coverage', render='coverage=A=coverage'"}
+{"id": "13-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage=A=coverage', render='coverage%A%coverage'"}
+{"id": "13-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage%A%coverage', render='coverage=A=coverage'"}
+{"id": "13-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage%A%coverage', render='coverage%A%coverage'"}
+{"id": "14-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing^A^routing', render='routing^A^routing'"}
+{"id": "14-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing^A^routing', render='routing&A&routing'"}
+{"id": "14-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing&A&routing', render='routing^A^routing'"}
+{"id": "14-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing&A&routing', render='routing&A&routing'"}
+{"id": "15-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing^A^routing', render='routing^A^routing'"}
+{"id": "15-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing^A^routing', render='routing&A&routing'"}
+{"id": "15-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing&A&routing', render='routing^A^routing'"}
+{"id": "15-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing&A&routing', render='routing&A&routing'"}
+{"id": "00-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "00-01", "action": "01 EDIT render x.replace('/', ':')", "tokens": 9, "feedback": "Saved"}
+{"id": "00-10", "action": "10 EDIT scan x.replace('/', ':')", "tokens": 9, "feedback": "Saved"}
+{"id": "00-11", "action": "11 EDIT scan x.replace('/', ':')", "tokens": 9, "feedback": "Saved"}
+{"id": "01-00", "action": "11 EDIT scan x.replace(':', '/').replace('/', '/')", "tokens": 14, "feedback": "Invalid action"}
+{"id": "01-01", "action": "10 EDIT scan x.replace(':', '/')", "tokens": 10, "feedback": "Saved"}
+{"id": "01-10", "action": "01 EDIT render x.replace(':', '/')", "tokens": 10, "feedback": "Saved"}
+{"id": "01-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "02-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "02-01", "action": "01 EDIT render x.replace('_', '.')", "tokens": 10, "feedback": "Saved"}
+{"id": "02-10", "action": "10 EDIT scan x.replace('_', '.')", "tokens": 10, "feedback": "Saved"}
+{"id": "02-11", "action": "11 EDIT scan x.replace('_', '.')", "tokens": 10, "feedback": "Saved"}
+{"id": "03-00", "action": "11 EDIT scan x.replace('.', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "03-01", "action": "10 EDIT scan x.replace('.', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "03-10", "action": "01 EDIT scan x.replace('.', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "03-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "04-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "04-01", "action": "01 EDIT render x.replace('+', '-')", "tokens": 9, "feedback": "Saved"}
+{"id": "04-10", "action": "10 EDIT scan x.replace('+', '-')", "tokens": 9, "feedback": "Saved"}
+{"id": "04-11", "action": "11 EDIT scan x.replace('+', '-')", "tokens": 9, "feedback": "Saved"}
+{"id": "05-00", "action": "11 EDIT scan x.replace('-', '+')", "tokens": 10, "feedback": "Saved"}
+{"id": "05-01", "action": "10 EDIT scan x.replace('-', '+')", "tokens": 10, "feedback": "Saved"}
+{"id": "05-10", "action": "01 EDIT render x.replace('-', '+')", "tokens": 10, "feedback": "Saved"}
+{"id": "05-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "06-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "06-01", "action": "01 EDIT render x.replace('~', '|')", "tokens": 11, "feedback": "Saved"}
+{"id": "06-10", "action": "10 EDIT scan x.replace('~', '|')", "tokens": 11, "feedback": "Saved"}
+{"id": "06-11", "action": "11 EDIT scan x.replace('~', '|')", "tokens": 11, "feedback": "Saved"}
+{"id": "07-00", "action": "11 EDIT scan x.replace('|', '~')", "tokens": 10, "feedback": "Saved"}
+{"id": "07-01", "action": "10 EDIT scan x.replace('|', '~')", "tokens": 10, "feedback": "Saved"}
+{"id": "07-10", "action": "01 EDIT render x.replace('|', '~')", "tokens": 10, "feedback": "Saved"}
+{"id": "07-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "08-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "08-01", "action": "01 EDIT render x.replace('@', '#')", "tokens": 10, "feedback": "Saved"}
+{"id": "08-10", "action": "10 EDIT scan x.replace('@', '#')", "tokens": 10, "feedback": "Saved"}
+{"id": "08-11", "action": "11 EDIT scan x.replace('@', '#')", "tokens": 10, "feedback": "Saved"}
+{"id": "09-00", "action": "11 EDIT scan x.replace('#', '@')", "tokens": 10, "feedback": "Saved"}
+{"id": "09-01", "action": "10 EDIT scan x.replace('#', '@')", "tokens": 10, "feedback": "Saved"}
+{"id": "09-10", "action": "01 EDIT render x.replace('#', '@')", "tokens": 10, "feedback": "Saved"}
+{"id": "09-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "10-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "10-01", "action": "01 EDIT render x.replace('?', '!')", "tokens": 10, "feedback": "Saved"}
+{"id": "10-10", "action": "01 EDIT scan x.replace('?', '!')", "tokens": 10, "feedback": "Saved"}
+{"id": "10-11", "action": "11 EDIT scan x.replace('?', '!')", "tokens": 10, "feedback": "Saved"}
+{"id": "11-00", "action": "11 EDIT scan x.replace('!', '?').replace('?', '?')", "tokens": 15, "feedback": "Invalid action"}
+{"id": "11-01", "action": "10 EDIT scan x.replace('!', '?')", "tokens": 10, "feedback": "Saved"}
+{"id": "11-10", "action": "01 EDIT render x.replace('!', '?')", "tokens": 10, "feedback": "Saved"}
+{"id": "11-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "12-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "12-01", "action": "01 EDIT render x.replace('%', '=')", "tokens": 10, "feedback": "Saved"}
+{"id": "12-10", "action": "10 EDIT scan x.replace('%', '=')", "tokens": 10, "feedback": "Saved"}
+{"id": "12-11", "action": "11 EDIT scan x.replace('%', '=').", "tokens": 10, "feedback": "Invalid action"}
+{"id": "13-00", "action": "11 EDIT scan x.replace('=', '%')", "tokens": 10, "feedback": "Saved"}
+{"id": "13-01", "action": "10 EDIT scan x.replace('=', '%')", "tokens": 10, "feedback": "Saved"}
+{"id": "13-10", "action": "01 EDIT render x.replace('=', '%')", "tokens": 10, "feedback": "Saved"}
+{"id": "13-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "14-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "14-01", "action": "01 EDIT render x.replace('&', '^')", "tokens": 10, "feedback": "Saved"}
+{"id": "14-10", "action": "10 EDIT scan x.replace('&', '^')", "tokens": 10, "feedback": "Saved"}
+{"id": "14-11", "action": "11 EDIT scan x.replace('&', '^')", "tokens": 10, "feedback": "Saved"}
+{"id": "15-00", "action": "11 EDIT scan x.replace('^', '&').replace('&', '&')", "tokens": 16, "feedback": "Invalid action"}
+{"id": "15-01", "action": "01 EDIT scan x.replace('^', '&')", "tokens": 11, "feedback": "Saved"}
+{"id": "15-10", "action": "01 EDIT render x.replace('^', '&')", "tokens": 11, "feedback": "Saved"}
+{"id": "15-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "00-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "00-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace:A:trace', render='trace:A:trace'"}
+{"id": "00-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace:A:trace', render='trace:A:trace'"}
+{"id": "00-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace:A:trace', render='trace/A/trace'"}
+{"id": "01-00", "action": "-- EDIT scan x.replace(':', '/')", "tokens": 10, "feedback": "Saved"}
+{"id": "01-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace/A/trace', render='trace/A/trace'"}
+{"id": "01-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace/A/trace', render='trace/A/trace'"}
+{"id": "01-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "02-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile.A.profile', render='profile.A.profile'"}
+{"id": "02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile.A.profile', render='profile.A.profile'"}
+{"id": "02-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile.A.profile', render='profile_A_profile'"}
+{"id": "03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile_A_profile', render='profile.A.profile'"}
+{"id": "03-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile_A_profile', render='profile_A_profile'"}
+{"id": "03-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile_A_profile', render='profile.A.profile'"}
+{"id": "03-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "04-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "04-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event-A-event', render='event-A-event'"}
+{"id": "04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event-A-event', render='event-A-event'"}
+{"id": "04-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event-A-event', render='event+A+event'"}
+{"id": "05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event+A+event', render='event-A-event'"}
+{"id": "05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event+A+event', render='event+A+event'"}
+{"id": "05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event+A+event', render='event+A+event'"}
+{"id": "05-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "06-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "06-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard|A|dashboard', render='dashboard|A|dashboard'"}
+{"id": "06-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard|A|dashboard', render='dashboard|A|dashboard'"}
+{"id": "06-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard|A|dashboard', render='dashboard~A~dashboard'"}
+{"id": "07-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard~A~dashboard', render='dashboard|A|dashboard'"}
+{"id": "07-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard~A~dashboard', render='dashboard~A~dashboard'"}
+{"id": "07-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard~A~dashboard', render='dashboard~A~dashboard'"}
+{"id": "07-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "08-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "08-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention#A#mention', render='mention#A#mention'"}
+{"id": "08-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention#A#mention', render='mention#A#mention'"}
+{"id": "08-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention#A#mention', render='mention@A@mention'"}
+{"id": "09-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention@A@mention', render='mention#A#mention'"}
+{"id": "09-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention@A@mention', render='mention@A@mention'"}
+{"id": "09-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention@A@mention', render='mention@A@mention'"}
+{"id": "09-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "10-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "10-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting!A!alerting', render='alerting!A!alerting'"}
+{"id": "10-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting!A!alerting', render='alerting!A!alerting'"}
+{"id": "10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting!A!alerting', render='alerting?A?alerting'"}
+{"id": "11-00", "action": "-- EDIT scan x.replace('!', '?')", "tokens": 10, "feedback": "Saved"}
+{"id": "11-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting?A?alerting', render='alerting?A?alerting'"}
+{"id": "11-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting?A?alerting', render='alerting?A?alerting'"}
+{"id": "11-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "12-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "12-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage=A=coverage', render='coverage=A=coverage'"}
+{"id": "12-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage=A=coverage', render='coverage=A=coverage'"}
+{"id": "12-11", "action": "-- EDIT scan x.replace('%', '=')", "tokens": 10, "feedback": "Saved"}
+{"id": "13-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage%A%coverage', render='coverage=A=coverage'"}
+{"id": "13-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage%A%coverage', render='coverage%A%coverage'"}
+{"id": "13-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage%A%coverage', render='coverage%A%coverage'"}
+{"id": "13-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "14-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "14-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing^A^routing', render='routing^A^routing'"}
+{"id": "14-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing^A^routing', render='routing^A^routing'"}
+{"id": "14-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing^A^routing', render='routing&A&routing'"}
+{"id": "15-00", "action": "-- EDIT scan x.replace('^', '&')", "tokens": 11, "feedback": "Saved"}
+{"id": "15-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing&A&routing', render='routing&A&routing'"}
+{"id": "15-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing&A&routing', render='routing&A&routing'"}
+{"id": "15-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "00-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "00-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "00-11", "action": "01 EDIT render x.replace('/', ':')", "tokens": 9, "feedback": "Saved"}
+{"id": "01-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace/A/trace', render='trace:A:trace'"}
+{"id": "01-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "01-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "02-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "02-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "02-11", "action": "01 EDIT render x.replace('_', '.')", "tokens": 10, "feedback": "Saved"}
+{"id": "03-00", "action": "01 EDIT render x.replace('.', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "03-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "03-10", "action": "01 EDIT render x.replace('.', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "04-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "04-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "04-11", "action": "01 EDIT render x.replace('+', '-')", "tokens": 9, "feedback": "Saved"}
+{"id": "05-00", "action": "01 EDIT render x.replace('-', '+')", "tokens": 10, "feedback": "Saved"}
+{"id": "05-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "05-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "06-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "06-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "06-11", "action": "01 EDIT render x.replace('~', '|')", "tokens": 11, "feedback": "Saved"}
+{"id": "07-00", "action": "01 EDIT render x.replace('|', '~')", "tokens": 10, "feedback": "Saved"}
+{"id": "07-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "07-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "08-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "08-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "08-11", "action": "01 EDIT render x.replace('@', '#')", "tokens": 10, "feedback": "Saved"}
+{"id": "09-00", "action": "01 EDIT render x.replace('#', '@')", "tokens": 10, "feedback": "Saved"}
+{"id": "09-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "09-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "10-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "10-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "10-11", "action": "01 EDIT render x.replace('?', '!')", "tokens": 10, "feedback": "Saved"}
+{"id": "11-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting?A?alerting', render='alerting!A!alerting'"}
+{"id": "11-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "11-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "12-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "12-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "12-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage=A=coverage', render='coverage%A%coverage'"}
+{"id": "13-00", "action": "01 EDIT render x.replace('=', '%')", "tokens": 10, "feedback": "Saved"}
+{"id": "13-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "13-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "14-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "14-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "14-11", "action": "01 EDIT render x.replace('&', '^')", "tokens": 10, "feedback": "Saved"}
+{"id": "15-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing&A&routing', render='routing^A^routing'"}
+{"id": "15-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "15-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "00-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "00-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "00-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace:A:trace', render='trace:A:trace'"}
+{"id": "01-00", "action": "01 EDIT render x.replace(':', '/')", "tokens": 10, "feedback": "Saved"}
+{"id": "01-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "01-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "02-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "02-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "02-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile.A.profile', render='profile.A.profile'"}
+{"id": "03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile_A_profile', render='profile_A_profile'"}
+{"id": "03-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "03-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='profile_A_profile', render='profile_A_profile'"}
+{"id": "04-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "04-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "04-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event-A-event', render='event-A-event'"}
+{"id": "05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='event+A+event', render='event+A+event'"}
+{"id": "05-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "05-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "06-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "06-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "06-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard|A|dashboard', render='dashboard|A|dashboard'"}
+{"id": "07-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='dashboard~A~dashboard', render='dashboard~A~dashboard'"}
+{"id": "07-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "07-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "08-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "08-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "08-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention#A#mention', render='mention#A#mention'"}
+{"id": "09-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='mention@A@mention', render='mention@A@mention'"}
+{"id": "09-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "09-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "10-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "10-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "10-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting!A!alerting', render='alerting!A!alerting'"}
+{"id": "11-00", "action": "01 EDIT render x.replace('!', '?')", "tokens": 10, "feedback": "Saved"}
+{"id": "11-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "11-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "12-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "12-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "12-11", "action": "01 EDIT render x.replace('%', '=')", "tokens": 10, "feedback": "Saved"}
+{"id": "13-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage%A%coverage', render='coverage%A%coverage'"}
+{"id": "13-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "13-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "14-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "14-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "14-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing^A^routing', render='routing^A^routing'"}
+{"id": "15-00", "action": "01 EDIT render x.replace('^', '&').replace('&', '&')", "tokens": 16, "feedback": "Invalid action"}
+{"id": "15-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "15-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "00-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "01-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='trace/A/trace', render='trace/A/trace'"}
+{"id": "02-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "03-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "03-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "04-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "05-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "06-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "07-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "08-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "09-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "10-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "11-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alerting?A?alerting', render='alerting?A?alerting'"}
+{"id": "12-11", "action": "-- PROBE", "tokens": 4, "feedback": "scan='coverage=A=coverage', render='coverage=A=coverage'"}
+{"id": "13-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "14-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "15-00", "action": "-- EDIT render x.replace('^', '&')", "tokens": 11, "feedback": "Saved"}
+{"id": "00-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "01-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "02-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "03-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "03-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "04-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "05-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "06-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "07-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "08-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "09-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "10-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "11-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "12-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "13-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "14-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "15-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='routing&A&routing', render='routing&A&routing'"}

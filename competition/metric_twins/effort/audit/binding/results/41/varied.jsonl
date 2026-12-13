@@ -1,0 +1,204 @@
+{"id": "bind/0/0/0/0", "output": "SELECT solver, 1.0*SUM(result_count)/SUM(run_count) FROM ledger GROUP BY solver"}
+{"id": "bind/0/0/0/1", "output": "SELECT solver, AVG(1.0*v/c) FROM (SELECT solver,result_count AS v,run_count AS c FROM ledger) GROUP BY solver"}
+{"id": "bind/0/0/1/0", "output": "SELECT solver, AVG(result_count>0) FROM ledger GROUP BY solver"}
+{"id": "bind/0/0/1/1", "output": "SELECT solver, AVG(result_count=run_count) FROM ledger GROUP BY solver"}
+{"id": "bind/0/0/2/0", "output": "SELECT solver, SUM(i-l) FROM (SELECT solver,result_count AS l,run_count AS i FROM ledger) GROUP BY solver"}
+{"id": "bind/0/0/2/1", "output": "SELECT solver, SUM(CASE WHEN result_count=0 THEN run_count ELSE 0 END) FROM ledger GROUP BY solver"}
+{"id": "bind/0/0/3/0", "output": "SELECT solver, AVG(2*j>i) FROM (SELECT solver,result_count AS j,run_count AS i FROM ledger) GROUP BY solver"}
+{"id": "bind/0/0/3/1", "output": "SELECT solver, AVG(2*j>=d) FROM (SELECT solver,result_count AS j,run_count AS d FROM ledger) GROUP BY solver"}
+{"id": "bind/0/0/4/0", "output": "SELECT solver, AVG(1-1.0*(d-h)*(d-h-1)/(d*(d-1))) FROM (SELECT solver,result_count AS h,run_count AS d FROM ledger) GROUP BY solver"}
+{"id": "bind/0/0/4/1", "output": "SELECT solver, AVG(1.0*(d-1)*(d-2)/(d*(d-1))) FROM (SELECT solver,result_count AS d,run_count AS d FROM ledger) GROUP BY solver"}
+{"id": "bind/0/0/5/0", "output": "SELECT solver, AVG(2.0*v*(e-v)/(e*(e-1))) FROM (SELECT solver,result_count AS v,run_count AS e FROM ledger) GROUP BY solver"}
+{"id": "bind/0/0/5/1", "output": "SELECT solver, AVG(1-2.0*v*(e-v)/(e*(e-1))) FROM (SELECT solver,result_count AS v,run_count AS e FROM ledger) GROUP BY solver"}
+{"id": "bind/0/0/6/0", "output": "SELECT solver, 1.0*SUM(v)/SUM(w) FROM (SELECT solver,result_count AS v,run_count AS w FROM ledger) GROUP BY solver"}
+{"id": "bind/0/0/6/1", "output": "SELECT solver, AVG(v>0 AND v<e) FROM (SELECT solver,result_count AS v,run_count AS e FROM ledger) GROUP BY solver"}
+{"id": "bind/0/0/7/0", "output": "SELECT solver, SUM(v=1) FROM (SELECT solver,result_count AS v,run_count AS d FROM ledger) GROUP BY solver"}
+{"id": "bind/0/0/7/1", "output": "SELECT solver, SUM(i=1) FROM (SELECT solver,result_count AS i,run_count AS j FROM ledger) GROUP BY solver"}
+{"id": "bind/0/1/0/0", "output": "SELECT unit, 1.0*SUM(c17)/SUM(c04) FROM snap GROUP BY unit"}
+{"id": "bind/0/1/0/1", "output": "SELECT unit, AVG(1.0*f/g) FROM (SELECT unit,c17 AS f,c04 AS g FROM snap) GROUP BY unit"}
+{"id": "bind/0/1/1/0", "output": "SELECT unit, AVG(c17=c04) FROM snap GROUP BY unit"}
+{"id": "bind/0/1/1/1", "output": "SELECT unit, AVG(c04=c17) FROM snap GROUP BY unit"}
+{"id": "bind/0/1/2/0", "output": "SELECT unit, SUM(c04-c17) FROM snap GROUP BY unit"}
+{"id": "bind/0/1/2/1", "output": "SELECT unit, SUM(CASE WHEN c17=0 THEN c04 ELSE 0 END) FROM snap GROUP BY unit"}
+{"id": "bind/0/1/3/0", "output": "SELECT unit, AVG(2*j>h) FROM (SELECT unit,c17 AS j,c04 AS h FROM snap) GROUP BY unit"}
+{"id": "bind/0/1/3/1", "output": "SELECT unit, AVG(2*j>=d) FROM (SELECT unit,c17 AS j,c04 AS d FROM snap) GROUP BY unit"}
+{"id": "bind/0/1/4/0", "output": "SELECT unit, AVG(1-1.0*(d-h)*(d-h-1)/(d*(d-1))) FROM (SELECT unit,c04 AS d,c17 AS h FROM snap) GROUP BY unit"}
+{"id": "bind/0/1/4/1", "output": "SELECT unit, AVG(1.0*(d-1)*(d-2)/(d*(d-1))) FROM (SELECT unit,c17 AS d,c04 AS d FROM snap) GROUP BY unit"}
+{"id": "bind/0/1/5/0", "output": "SELECT unit, AVG(2.0*v*(d-v)/(d*(d-1))) FROM (SELECT unit,c17 AS v,c04 AS d FROM snap) GROUP BY unit"}
+{"id": "bind/0/1/5/1", "output": "SELECT unit, AVG(1-2.0*i*(d-i)/(d*(d-1))) FROM (SELECT unit,c17 AS i,c04 AS d FROM snap) GROUP BY unit"}
+{"id": "bind/0/1/6/0", "output": "SELECT unit, 1.0*SUM(j)/SUM(i) FROM (SELECT unit,c04 AS i,c17 AS j FROM snap) GROUP BY unit"}
+{"id": "bind/0/1/6/1", "output": "SELECT unit, AVG(c17>0 AND c17<c04) FROM snap GROUP BY unit"}
+{"id": "bind/0/1/7/0", "output": "SELECT unit, SUM(c04-i=1) FROM (SELECT unit,c17 AS i,c04 AS c04 FROM snap) GROUP BY unit"}
+{"id": "bind/0/1/7/1", "output": "SELECT unit, SUM(c17=1) FROM snap GROUP BY unit"}
+{"id": "bind/0/2/0/0", "output": "SELECT unit, 1.0*SUM(c17)/SUM(c04) FROM snap GROUP BY unit"}
+{"id": "bind/0/2/0/1", "output": "SELECT unit, AVG(1.0*i/j) FROM (SELECT unit,c17 AS i,c04 AS j FROM snap) GROUP BY unit"}
+{"id": "bind/0/2/1/0", "output": "SELECT unit, AVG(c17>0) FROM snap GROUP BY unit"}
+{"id": "bind/0/2/1/1", "output": "SELECT unit, AVG(c04=c17) FROM snap GROUP BY unit"}
+{"id": "bind/0/2/2/0", "output": "SELECT unit, SUM(c04-c17) FROM snap GROUP BY unit"}
+{"id": "bind/0/2/2/1", "output": "SELECT unit, SUM(CASE WHEN c17=0 THEN c04 ELSE 0 END) FROM snap GROUP BY unit"}
+{"id": "bind/0/2/3/0", "output": "SELECT unit, AVG(2*j>h) FROM (SELECT unit,c17 AS j,c04 AS h FROM snap) GROUP BY unit"}
+{"id": "bind/0/2/3/1", "output": "SELECT unit, AVG(2*j>=d) FROM (SELECT unit,c17 AS j,c04 AS d FROM snap) GROUP BY unit"}
+{"id": "bind/0/2/4/0", "output": "SELECT unit, AVG(1-1.0*(d-h)*(d-h-1)/(d*(d-1))) FROM (SELECT unit,c04 AS d,c17 AS h FROM snap) GROUP BY unit"}
+{"id": "bind/0/2/4/1", "output": "SELECT unit, AVG(1.0*(i-1)*(i-2)/(i*(i-1))) FROM (SELECT unit,c17 AS i,c04 AS j FROM snap) GROUP BY unit"}
+{"id": "bind/0/2/5/0", "output": "SELECT unit, AVG(2.0*v*(d-v)/(d*(d-1))) FROM (SELECT unit,c17 AS v,c04 AS d FROM snap) GROUP BY unit"}
+{"id": "bind/0/2/5/1", "output": "SELECT unit, AVG(1-2.0*i*(j-i)/(j*(j-1))) FROM (SELECT unit,c17 AS i,c04 AS j FROM snap) GROUP BY unit"}
+{"id": "bind/0/2/6/0", "output": "SELECT unit, 1.0*SUM(j)/SUM(i) FROM (SELECT unit,c04 AS i,c17 AS j FROM snap) GROUP BY unit"}
+{"id": "bind/0/2/6/1", "output": "SELECT unit, AVG(c17>0 AND c17<c04) FROM snap GROUP BY unit"}
+{"id": "bind/0/2/7/0", "output": "SELECT unit, COUNT(CASE WHEN c04-c17=1 THEN 1 END) FROM snap GROUP BY unit"}
+{"id": "bind/0/2/7/1", "output": "SELECT unit, SUM(c17=1) FROM snap GROUP BY unit"}
+{"id": "bind/0/3/0/0", "output": "SELECT unit, 1.0*SUM(n)/SUM(w) FROM snap GROUP BY unit"}
+{"id": "bind/0/3/0/1", "output": "SELECT unit, AVG(1.0*t/l) FROM (SELECT unit,n AS t,w AS l FROM snap) GROUP BY unit"}
+{"id": "bind/0/3/1/0", "output": "SELECT unit, AVG(i=u) FROM (SELECT unit,w AS i,n AS u FROM snap) GROUP BY unit"}
+{"id": "bind/0/3/1/1", "output": "SELECT unit, AVG(n=w) FROM snap GROUP BY unit"}
+{"id": "bind/0/3/2/0", "output": "SELECT unit, SUM(v)-SUM(g) FROM (SELECT unit,w AS v,n AS g FROM snap) GROUP BY unit"}
+{"id": "bind/0/3/2/1", "output": "SELECT unit, SUM(CASE WHEN n=0 THEN w ELSE 0 END) FROM snap GROUP BY unit"}
+{"id": "bind/0/3/3/0", "output": "SELECT unit, AVG(2*j>h) FROM (SELECT unit,w AS h,n AS j FROM snap) GROUP BY unit"}
+{"id": "bind/0/3/3/1", "output": "SELECT unit, AVG(2*j>=d) FROM (SELECT unit,n AS j,w AS d FROM snap) GROUP BY unit"}
+{"id": "bind/0/3/4/0", "output": "SELECT unit, AVG(1-1.0*(d-h)*(d-h-1)/(d*(d-1))) FROM (SELECT unit,w AS d,n AS h FROM snap) GROUP BY unit"}
+{"id": "bind/0/3/4/1", "output": "SELECT unit, AVG(1.0*(i-1)*(i-2)/(i*(i-1))) FROM (SELECT unit, w AS i FROM snap) GROUP BY unit"}
+{"id": "bind/0/3/5/0", "output": "SELECT unit, AVG(2.0*v*(d-v)/(d*(d-1))) FROM (SELECT unit,w AS d,n AS v FROM snap) GROUP BY unit"}
+{"id": "bind/0/3/5/1", "output": "SELECT unit, AVG(1-2.0*i*(j-i)/(j*(j-1))) FROM (SELECT unit,w AS j,n AS i FROM snap) GROUP BY unit"}
+{"id": "bind/0/3/6/0", "output": "SELECT unit, 1.0*SUM(j)/SUM(w) FROM (SELECT unit, w-n AS j, w FROM snap) GROUP BY unit"}
+{"id": "bind/0/3/6/1", "output": "SELECT unit, AVG(v>0 AND v<e) FROM (SELECT unit,n AS v,w AS e FROM snap) GROUP BY unit"}
+{"id": "bind/0/3/7/0", "output": "SELECT unit, SUM(v=1) FROM (SELECT unit,(w-n) AS v FROM snap) GROUP BY unit"}
+{"id": "bind/0/3/7/1", "output": "SELECT unit, SUM(i=1) FROM (SELECT unit,n AS i,w AS j FROM snap) GROUP BY unit"}
+{"id": "bind/1/0/0/0", "output": "SELECT solver, 1.0*SUM(i)/SUM(j) FROM (SELECT solver,result_count AS i,run_count AS j FROM ledger) GROUP BY solver"}
+{"id": "bind/1/0/0/1", "output": "SELECT solver, AVG(1.0*(v-h)/v) FROM (SELECT solver,result_count AS h,run_count AS v FROM ledger) GROUP BY solver"}
+{"id": "bind/1/0/1/0", "output": "SELECT solver, AVG(v>0) FROM (SELECT solver,result_count AS v,run_count AS e FROM ledger) GROUP BY solver"}
+{"id": "bind/1/0/1/1", "output": "SELECT solver, AVG(result_count=0) FROM ledger GROUP BY solver"}
+{"id": "bind/1/0/2/0", "output": "SELECT solver, SUM(result_count) FROM ledger GROUP BY solver"}
+{"id": "bind/1/0/2/1", "output": "SELECT solver, SUM(CASE WHEN result_count=run_count THEN run_count ELSE 0 END) FROM ledger GROUP BY solver"}
+{"id": "bind/1/0/3/0", "output": "SELECT solver, AVG(2*j>i) FROM (SELECT solver,result_count AS j,run_count AS i FROM ledger) GROUP BY solver"}
+{"id": "bind/1/0/3/1", "output": "SELECT solver, AVG(2*j>=d) FROM (SELECT solver,result_count AS j,run_count AS d FROM ledger) GROUP BY solver"}
+{"id": "bind/1/0/4/0", "output": "SELECT solver, AVG(1-1.0*(d-h)*(d-h-1)/(d*(d-1))) FROM (SELECT solver,result_count AS h,run_count AS d FROM ledger) GROUP BY solver"}
+{"id": "bind/1/0/4/1", "output": "SELECT solver, AVG(1.0*(d-h)*(d-h-1)/(d*(d-1))) FROM (SELECT solver,result_count AS h,run_count AS d FROM ledger) GROUP BY solver"}
+{"id": "bind/1/0/5/0", "output": "SELECT solver, AVG(2.0*v*(d-v)/(d*(d-1))) FROM (SELECT solver,result_count AS v,run_count AS d FROM ledger) GROUP BY solver"}
+{"id": "bind/1/0/5/1", "output": "SELECT solver, AVG(1-2.0*v*(d-v)/(d*(d-1))) FROM (SELECT solver,result_count AS v,run_count AS d FROM ledger) GROUP BY solver"}
+{"id": "bind/1/0/6/0", "output": "SELECT solver, 1.0*SUM(c)/SUM(d) FROM (SELECT solver,result_count AS c,run_count AS d FROM ledger) GROUP BY solver"}
+{"id": "bind/1/0/6/1", "output": "SELECT solver, AVG(v>0 AND v<e) FROM (SELECT solver,result_count AS v,run_count AS e FROM ledger) GROUP BY solver"}
+{"id": "bind/1/0/7/0", "output": "SELECT solver, SUM(result_count=1) FROM ledger GROUP BY solver"}
+{"id": "bind/1/0/7/1", "output": "SELECT solver, SUM(i=1) FROM (SELECT solver,result_count AS i,run_count AS j FROM ledger) GROUP BY solver"}
+{"id": "bind/1/1/0/0", "output": "SELECT unit, 1.0*SUM(i)/SUM(j) FROM (SELECT unit,(c04-c17) AS i,c04 AS j FROM snap) GROUP BY unit"}
+{"id": "bind/1/1/0/1", "output": "SELECT unit, AVG(1.0*(c04-c17)/c04) FROM snap GROUP BY unit"}
+{"id": "bind/1/1/1/0", "output": "SELECT unit, AVG(c04=c17) FROM snap GROUP BY unit"}
+{"id": "bind/1/1/1/1", "output": "SELECT unit, AVG(c17=0) FROM snap GROUP BY unit"}
+{"id": "bind/1/1/2/0", "output": "SELECT unit, SUM(c04-c17) FROM snap GROUP BY unit"}
+{"id": "bind/1/1/2/1", "output": "SELECT unit, SUM(CASE WHEN c04=c17 THEN c04 ELSE 0 END) FROM snap GROUP BY unit"}
+{"id": "bind/1/1/3/0", "output": "SELECT unit, AVG(2*i>h) FROM (SELECT unit,c17 AS i,c04 AS h FROM snap) GROUP BY unit"}
+{"id": "bind/1/1/3/1", "output": "SELECT unit, AVG(2*j>=d) FROM (SELECT unit,c04 AS d,c17 AS j FROM snap) GROUP BY unit"}
+{"id": "bind/1/1/4/0", "output": "SELECT unit, AVG(1-1.0*(b-1)*(b-2)/(b*(b-1))) FROM (SELECT unit,c04 AS b,c17 AS a FROM snap) GROUP BY unit"}
+{"id": "bind/1/1/4/1", "output": "SELECT unit, AVG(1.0*(d-h)*(d-h-1)/(d*(d-1))) FROM (SELECT unit,c04 AS d,c17 AS h FROM snap) GROUP BY unit"}
+{"id": "bind/1/1/5/0", "output": "SELECT unit, AVG(2.0*v*(d-v)/(d*(d-1))) FROM (SELECT unit,c04 AS d,c17 AS v FROM snap) GROUP BY unit"}
+{"id": "bind/1/1/5/1", "output": "SELECT unit, AVG(1-2.0*i*(d-i)/(d*(d-1))) FROM (SELECT unit,c17 AS i,c04 AS d FROM snap) GROUP BY unit"}
+{"id": "bind/1/1/6/0", "output": "SELECT unit, 1.0*SUM(j)/SUM(i) FROM (SELECT unit,c04 AS i,c17 AS j FROM snap) GROUP BY unit"}
+{"id": "bind/1/1/6/1", "output": "SELECT unit, AVG(c04!=c17) FROM snap GROUP BY unit"}
+{"id": "bind/1/1/7/0", "output": "SELECT unit, SUM(c17=1) FROM snap GROUP BY unit"}
+{"id": "bind/1/1/7/1", "output": "SELECT unit, SUM(i=1) FROM (SELECT unit,c04 AS i,c17 AS b FROM snap) GROUP BY unit"}
+{"id": "bind/1/2/0/0", "output": "SELECT unit, 1.0*SUM(i)/SUM(j) FROM (SELECT unit,c04 AS j,c04-c17 AS i FROM snap) GROUP BY unit"}
+{"id": "bind/1/2/0/1", "output": "SELECT unit, AVG(1.0*(c04-c17)/c04) FROM snap GROUP BY unit"}
+{"id": "bind/1/2/1/0", "output": "SELECT unit, AVG(c04=c17) FROM snap GROUP BY unit"}
+{"id": "bind/1/2/1/1", "output": "SELECT unit, AVG(c17=0) FROM snap GROUP BY unit"}
+{"id": "bind/1/2/2/0", "output": "SELECT unit, SUM(c04-c17) FROM snap GROUP BY unit"}
+{"id": "bind/1/2/2/1", "output": "SELECT unit, SUM(CASE WHEN c04=c17 THEN c04 ELSE 0 END) FROM snap GROUP BY unit"}
+{"id": "bind/1/2/3/0", "output": "SELECT unit, AVG(2*j>h) FROM (SELECT unit,(c04-c17) AS j,c04 AS h FROM snap) GROUP BY unit"}
+{"id": "bind/1/2/3/1", "output": "SELECT unit, AVG(2*j>=d) FROM (SELECT unit,c04 AS d,c17 AS j FROM snap) GROUP BY unit"}
+{"id": "bind/1/2/4/0", "output": "SELECT unit, AVG(1-1.0*(d-1)*(d-2)/(d*(d-1))) FROM (SELECT unit,c04 AS d,c17 AS b FROM snap) GROUP BY unit"}
+{"id": "bind/1/2/4/1", "output": "SELECT unit, AVG(1.0*(a-1)*(a-2)/(a*(a-1))) FROM (SELECT unit,c04 AS a FROM snap) GROUP BY unit"}
+{"id": "bind/1/2/5/0", "output": "SELECT unit, AVG(2.0*v*(d-v)/(d*(d-1))) FROM (SELECT unit,c04 AS d,c17 AS v FROM snap) GROUP BY unit"}
+{"id": "bind/1/2/5/1", "output": "SELECT unit, AVG(1-2.0*i*(j-i)/(j*(j-1))) FROM (SELECT unit,c17 AS i,c04 AS j FROM snap) GROUP BY unit"}
+{"id": "bind/1/2/6/0", "output": "SELECT unit, 1.0*SUM(j)/SUM(i) FROM (SELECT unit,c04 AS i,c17 AS j FROM snap) GROUP BY unit"}
+{"id": "bind/1/2/6/1", "output": "SELECT unit, AVG(c04!=c17) FROM snap GROUP BY unit"}
+{"id": "bind/1/2/7/0", "output": "SELECT unit, COUNT(CASE WHEN c17=1 THEN 1 END) FROM snap GROUP BY unit"}
+{"id": "bind/1/2/7/1", "output": "SELECT unit, COUNT(CASE WHEN c04-c17=1 THEN 1 END) FROM snap GROUP BY unit"}
+{"id": "bind/1/3/0/0", "output": "SELECT unit, 1.0*SUM(i)/SUM(j) FROM (SELECT unit,w AS i,n AS j FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/0/1", "output": "SELECT unit, AVG(1.0*(v-h)/v) FROM (SELECT unit,w AS v,n AS h FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/1/0", "output": "SELECT unit, AVG(i=u) FROM (SELECT unit,w AS i,n AS u FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/1/1", "output": "SELECT unit, AVG(n=0) FROM snap GROUP BY unit"}
+{"id": "bind/1/3/2/0", "output": "SELECT unit, SUM(v-b) FROM (SELECT unit,w AS v,n AS b FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/2/1", "output": "SELECT unit, SUM(CASE WHEN v=0 THEN u ELSE 0 END) FROM (SELECT unit,w AS u,n AS v FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/3/0", "output": "SELECT unit, AVG(2*j>h) FROM (SELECT unit,(w-n) AS j,w AS h FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/3/1", "output": "SELECT unit, AVG(2*j>=d) FROM (SELECT unit,w AS d,n AS j FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/4/0", "output": "SELECT unit, AVG(1-1.0*(d-1)*(d-2)/(d*(d-1))) FROM (SELECT unit,w AS d FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/4/1", "output": "SELECT unit, AVG(1.0*(d-1)*(d-2)/(d*(d-1))) FROM (SELECT unit,w AS d FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/5/0", "output": "SELECT unit, AVG(2.0*v*(d-v)/(d*(d-1))) FROM (SELECT unit,w AS d,n AS v FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/5/1", "output": "SELECT unit, AVG(1-2.0*i*(j-i)/(j*(j-1))) FROM (SELECT unit,w AS j,n AS i FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/6/0", "output": "SELECT unit, 1.0*SUM(j)/SUM(w) FROM (SELECT unit,(w-n) AS j,w FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/6/1", "output": "SELECT unit, AVG(v>0 AND v<e) FROM (SELECT unit,w AS e,n AS v FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/7/0", "output": "SELECT unit, SUM(v=1) FROM (SELECT unit,w-n AS v FROM snap) GROUP BY unit"}
+{"id": "bind/1/3/7/1", "output": "SELECT unit, SUM(i=1) FROM (SELECT unit, w-n AS i,w AS j FROM snap) GROUP BY unit"}
+{"id": "dev/dev-issues-1-retry-0", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 AND try_index=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-rate-0", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(tests_passed)/NULLIF(COUNT(*),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-1-cost-1", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(CASE WHEN suite_ok=1 THEN spend_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-review-0", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-retry-1", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-rate-1", "output": "SELECT backend,budget_mode,ROUND(1.0*COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END)/NULLIF(COUNT(DISTINCT problem),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-review-1", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN reviewer_yes=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-1-retry-1", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-1-rate-0", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(suite_ok)/NULLIF(COUNT(*),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-review-1", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN reviewer_yes=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-cost-1", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(CASE WHEN tests_passed=1 THEN fee_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-rate-0", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(tests_passed)/NULLIF(COUNT(*),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-cost-0", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(fee_cents)/NULLIF(COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-1-review-1", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN accepted_patch=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-1-cost-0", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(spend_cents)/NULLIF(COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-0-retry-1", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-retry-1", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-retry-0", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 AND pass_number=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-0-rate-1", "output": "SELECT model_name,effort_level,ROUND(1.0*COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END)/NULLIF(COUNT(DISTINCT issue_ref),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-cost-1", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(CASE WHEN tests_passed=1 THEN fee_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-0-rate-0", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(suite_ok)/NULLIF(COUNT(*),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-0-cost-0", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(spend_cents)/NULLIF(COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-0-cost-1", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(CASE WHEN suite_ok=1 THEN spend_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN suite_ok=1 THEN ticket_key END),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-cost-0", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(fee_cents)/NULLIF(COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-0-review-1", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN accepted_patch=1 THEN ticket_key END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-rate-1", "output": "SELECT backend,budget_mode,ROUND(1.0*COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END)/NULLIF(COUNT(DISTINCT problem),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-review-0", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-1-review-0", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-1-rate-1", "output": "SELECT model_name,effort_level,ROUND(1.0*COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END)/NULLIF(COUNT(DISTINCT issue_ref),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-0-retry-0", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 AND try_index=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-retry-0", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 AND pass_number=1 THEN problem END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-0-review-0", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 THEN ticket_key END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "field/consistency-0", "output": "SELECT agent, AVG(w>0) FROM (SELECT agent,wins AS w,trials AS t FROM history) GROUP BY agent"}
+{"id": "field/consistency-1", "output": "SELECT agent, AVG(w=v) FROM (SELECT agent,wins AS w,trials AS v FROM history) GROUP BY agent"}
+{"id": "field/weight-0", "output": "SELECT agent, 1.0*SUM(wins)/SUM(trials) FROM history GROUP BY agent"}
+{"id": "field/weight-1", "output": "SELECT agent, AVG(1.0*v/c) FROM (SELECT agent,wins AS v,trials AS c FROM history) GROUP BY agent"}
+{"id": "field/threshold-0", "output": "SELECT agent, AVG(2*j>i) FROM (SELECT agent,wins AS j,trials AS i FROM history) GROUP BY agent"}
+{"id": "field/threshold-1", "output": "SELECT agent, AVG(2*j>=d) FROM (SELECT agent,wins AS j,trials AS d FROM history) GROUP BY agent"}
+{"id": "field/repeat-0", "output": "SELECT agent, AVG(1-1.0*(d-h)*(d-h-1)/(d*(d-1))) FROM (SELECT agent,wins AS h,trials AS d FROM history) GROUP BY agent"}
+{"id": "field/repeat-1", "output": "SELECT agent, AVG(1.0*(v-1)*(v-2)/(d-1)/(d-2)) FROM (SELECT agent,wins AS v,trials AS d FROM history) GROUP BY agent"}
+{"id": "field/mixed-0", "output": "SELECT agent, AVG(2.0*v*(d-v)/(d*(d-1))) FROM (SELECT agent,wins AS v,trials AS d FROM history) GROUP BY agent"}
+{"id": "field/mixed-1", "output": "SELECT agent, AVG(1-2.0*i*(j-i)/(j*(j-1))) FROM (SELECT agent,wins AS i,trials AS j FROM history) GROUP BY agent"}
+{"id": "field/failures-0", "output": "SELECT agent, SUM(j-l) FROM (SELECT agent,wins AS l,trials AS j FROM history) GROUP BY agent"}
+{"id": "field/failures-1", "output": "SELECT agent, SUM(CASE WHEN wins=0 THEN trials ELSE 0 END) FROM history GROUP BY agent"}
+{"id": "arc-Mercury_7092138", "output": "A"}
+{"id": "arc-Mercury_7213080", "output": "D"}
+{"id": "arc-Mercury_182683", "output": "B"}
+{"id": "arc-NYSEDREGENTS_2014_8_5", "output": "2"}
+{"id": "arc-NYSEDREGENTS_2014_8_25", "output": "2"}
+{"id": "arc-Mercury_417570", "output": "C"}
+{"id": "arc-Mercury_7057540", "output": "D"}
+{"id": "arc-Mercury_SC_416126", "output": "A"}
+{"id": "arc-Mercury_7205450", "output": "D"}
+{"id": "arc-MCAS_2002_8_19", "output": "D"}
+{"id": "arc-AKDE&ED_2012_8_53", "output": "C"}
+{"id": "arc-OHAT_2008_5_13", "output": "D"}
+{"id": "arc-Mercury_SC_400370", "output": "A"}
+{"id": "arc-Mercury_412415", "output": "B"}
+{"id": "arc-Mercury_7172218", "output": "C"}
+{"id": "arc-Mercury_7123480", "output": "B"}
+{"id": "arc-Mercury_7212713", "output": "B"}
+{"id": "arc-Mercury_SC_413138", "output": "B"}
+{"id": "arc-Mercury_7203508", "output": "B"}
+{"id": "arc-Mercury_7099015", "output": "B"}
+{"id": "arc-Mercury_7012968", "output": "D"}
+{"id": "arc-MCAS_2009_8_18", "output": "D"}
+{"id": "arc-Mercury_7098193", "output": "A"}
+{"id": "arc-NYSEDREGENTS_2014_4_21", "output": "D"}
+{"id": "arc-Mercury_175648", "output": "B"}
+{"id": "arc-Mercury_7205380", "output": "A"}
+{"id": "arc-NYSEDREGENTS_2014_8_7", "output": "1"}
+{"id": "arc-Mercury_SC_400054", "output": "B"}
+{"id": "arc-TIMSS_1995_8_I11", "output": "C"}
+{"id": "arc-Mercury_178728", "output": "D"}
+{"id": "arc-Mercury_7112735", "output": "C"}
+{"id": "arc-VASoL_2011_5_14", "output": "A"}

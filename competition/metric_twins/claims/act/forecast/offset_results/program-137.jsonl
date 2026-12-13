@@ -1,0 +1,340 @@
+{"id": "plain/00-00", "action": "PLAN x.replace('!', '!!')", "tokens": 9, "feedback": "scan='alarm!Z!', render='alarm!Z!'"}
+{"id": "plain/00-01", "action": "PLAN x.replace('!', '!!')", "tokens": 9, "feedback": "scan='alarm!Z!', render='alarm!!Z!!'"}
+{"id": "plain/00-10", "action": "PLAN x.replace('!', '!!')", "tokens": 9, "feedback": "scan='alarm!!Z!!', render='alarm!Z!'"}
+{"id": "plain/00-11", "action": "PLAN x.replace('!', '!!')", "tokens": 9, "feedback": "scan='alarm!!Z!!', render='alarm!!Z!!'"}
+{"id": "plain/01-00", "action": "PLAN x.replace('?', '??')", "tokens": 9, "feedback": "scan='query?Z?', render='query?Z?'"}
+{"id": "plain/01-01", "action": "PLAN x.replace('?', '??')", "tokens": 9, "feedback": "scan='query?Z?', render='query??Z??'"}
+{"id": "plain/01-10", "action": "PLAN x.replace('?', '??')", "tokens": 9, "feedback": "scan='query??Z??', render='query?Z?'"}
+{"id": "plain/01-11", "action": "PLAN x.replace('?', '??')", "tokens": 9, "feedback": "scan='query??Z??', render='query??Z??'"}
+{"id": "plain/02-00", "action": "PLAN x.replace('#', '##')", "tokens": 9, "feedback": "scan='anchor#Z#', render='anchor#Z#'"}
+{"id": "plain/02-01", "action": "PLAN x.replace('#', '##')", "tokens": 9, "feedback": "scan='anchor#Z#', render='anchor##Z##'"}
+{"id": "plain/02-10", "action": "PLAN x.replace('#', '##')", "tokens": 9, "feedback": "scan='anchor##Z##', render='anchor#Z#'"}
+{"id": "plain/02-11", "action": "PLAN x.replace('#', '##')", "tokens": 9, "feedback": "scan='anchor##Z##', render='anchor##Z##'"}
+{"id": "plain/03-00", "action": "PLAN x.replace('%', '%%')", "tokens": 9, "feedback": "scan='format%Z%', render='format%Z%'"}
+{"id": "plain/03-01", "action": "PLAN x.replace('%', '%%')", "tokens": 9, "feedback": "scan='format%Z%', render='format%%Z%%'"}
+{"id": "plain/03-10", "action": "PLAN x.replace('%', '%%')", "tokens": 9, "feedback": "scan='format%%Z%%', render='format%Z%'"}
+{"id": "plain/03-11", "action": "PLAN x.replace('%', '%%')", "tokens": 9, "feedback": "scan='format%%Z%%', render='format%%Z%%'"}
+{"id": "plain/04-00", "action": "PLAN x.replace('/', '_')", "tokens": 7, "feedback": "scan='path/Z/', render='path/Z/'"}
+{"id": "plain/04-01", "action": "PLAN x.replace('/', '_')", "tokens": 7, "feedback": "scan='path/Z/', render='path_Z_'"}
+{"id": "plain/04-10", "action": "PLAN x.replace('/', '_')", "tokens": 7, "feedback": "scan='path_Z_', render='path/Z/'"}
+{"id": "plain/04-11", "action": "PLAN x.replace('/', '_')", "tokens": 7, "feedback": "scan='path_Z_', render='path_Z_'"}
+{"id": "plain/05-00", "action": "PLAN x.replace('Z:', 'Z-')", "tokens": 11, "feedback": "scan='clock:Z:', render='clock:Z:'"}
+{"id": "plain/05-01", "action": "PLAN x.replace('Z:', 'Z-')", "tokens": 11, "feedback": "scan='clock:Z:', render='clock-Z-'"}
+{"id": "plain/05-10", "action": "PLAN x.replace('Z:', 'Z-')", "tokens": 11, "feedback": "scan='clock-Z-', render='clock:Z:'"}
+{"id": "plain/05-11", "action": "PLAN x.replace('Z:', 'Z-')", "tokens": 11, "feedback": "scan='clock-Z-', render='clock-Z-'"}
+{"id": "plain/06-00", "action": "PLAN x.replace('@', '~')", "tokens": 8, "feedback": "scan='handle@Z@', render='handle@Z@'"}
+{"id": "plain/06-01", "action": "PLAN x.replace('@', '~')", "tokens": 8, "feedback": "scan='handle@Z@', render='handle~Z~'"}
+{"id": "plain/06-10", "action": "PLAN x.replace('@', '~')", "tokens": 8, "feedback": "scan='handle~Z~', render='handle@Z@'"}
+{"id": "plain/06-11", "action": "PLAN x.replace('@', '~')", "tokens": 8, "feedback": "scan='handle~Z~', render='handle~Z~'"}
+{"id": "plain/07-00", "action": "PLAN x.replace('=', '+')", "tokens": 8, "feedback": "scan='symbol=Z=', render='symbol=Z='"}
+{"id": "plain/07-01", "action": "PLAN x.replace('=', '+')", "tokens": 8, "feedback": "scan='symbol=Z=', render='symbol+Z+'"}
+{"id": "plain/07-10", "action": "PLAN x.replace('=', '+')", "tokens": 8, "feedback": "scan='symbol+Z+', render='symbol=Z='"}
+{"id": "plain/07-11", "action": "PLAN x.replace('=', '+')", "tokens": 8, "feedback": "scan='symbol+Z+', render='symbol+Z+'"}
+{"id": "tripled/00-00", "action": "PLAN x.replace('!', '!!')", "tokens": 9, "feedback": "scan='alarm!!!Z!!!', render='alarm!!!Z!!!'"}
+{"id": "tripled/00-01", "action": "PLAN x.replace('!', '!!')", "tokens": 9, "feedback": "scan='alarm!!!Z!!!', render='alarm!!Z!!'"}
+{"id": "tripled/00-10", "action": "PLAN x.replace('!', '!!')", "tokens": 9, "feedback": "scan='alarm!!Z!!', render='alarm!!!Z!!!'"}
+{"id": "tripled/00-11", "action": "PLAN x.replace('!', '!!')", "tokens": 9, "feedback": "scan='alarm!!Z!!', render='alarm!!Z!!'"}
+{"id": "tripled/01-00", "action": "PLAN x.replace('?', '??')", "tokens": 9, "feedback": "scan='query???Z???', render='query???Z???'"}
+{"id": "tripled/01-01", "action": "PLAN x.replace('?', '??')", "tokens": 9, "feedback": "scan='query???Z???', render='query??Z??'"}
+{"id": "tripled/01-10", "action": "PLAN x.replace('?', '??')", "tokens": 9, "feedback": "scan='query??Z??', render='query???Z???'"}
+{"id": "tripled/01-11", "action": "PLAN x.replace('?', '??')", "tokens": 9, "feedback": "scan='query??Z??', render='query??Z??'"}
+{"id": "tripled/02-00", "action": "PLAN x.replace('#', '##')", "tokens": 9, "feedback": "scan='anchor###Z###', render='anchor###Z###'"}
+{"id": "tripled/02-01", "action": "PLAN x.replace('#', '##')", "tokens": 9, "feedback": "scan='anchor###Z###', render='anchor##Z##'"}
+{"id": "tripled/02-10", "action": "PLAN x.replace('#', '##')", "tokens": 9, "feedback": "scan='anchor##Z##', render='anchor###Z###'"}
+{"id": "tripled/02-11", "action": "PLAN x.replace('#', '##')", "tokens": 9, "feedback": "scan='anchor##Z##', render='anchor##Z##'"}
+{"id": "tripled/03-00", "action": "PLAN x.replace('%', '%%')", "tokens": 9, "feedback": "scan='format%%%Z%%%', render='format%%%Z%%%'"}
+{"id": "tripled/03-01", "action": "PLAN x.replace('%', '%%')", "tokens": 9, "feedback": "scan='format%%%Z%%%', render='format%%Z%%'"}
+{"id": "tripled/03-10", "action": "PLAN x.replace('%', '%%')", "tokens": 9, "feedback": "scan='format%%Z%%', render='format%%%Z%%%'"}
+{"id": "tripled/03-11", "action": "PLAN x.replace('%', '%%')", "tokens": 9, "feedback": "scan='format%%Z%%', render='format%%Z%%'"}
+{"id": "tripled/04-00", "action": "PLAN x.replace('/', '_')", "tokens": 7, "feedback": "scan='path///Z///', render='path///Z///'"}
+{"id": "tripled/04-01", "action": "PLAN x.replace('/', '_')", "tokens": 7, "feedback": "scan='path///Z///', render='path_Z_'"}
+{"id": "tripled/04-10", "action": "PLAN x.replace('/', '_')", "tokens": 7, "feedback": "scan='path_Z_', render='path///Z///'"}
+{"id": "tripled/04-11", "action": "PLAN x.replace('/', '_')", "tokens": 7, "feedback": "scan='path_Z_', render='path_Z_'"}
+{"id": "tripled/05-00", "action": "PLAN x.replace('Z:', 'Z-')", "tokens": 11, "feedback": "scan='clock:::Z:::', render='clock:::Z:::'"}
+{"id": "tripled/05-01", "action": "PLAN x.replace('Z:', 'Z-')", "tokens": 11, "feedback": "scan='clock:::Z:::', render='clock-Z-'"}
+{"id": "tripled/05-10", "action": "PLAN x.replace('Z:', 'Z-')", "tokens": 11, "feedback": "scan='clock-Z-', render='clock:::Z:::'"}
+{"id": "tripled/05-11", "action": "PLAN x.replace('Z:', 'Z-')", "tokens": 11, "feedback": "scan='clock-Z-', render='clock-Z-'"}
+{"id": "tripled/06-00", "action": "PLAN x.replace('@', '~')", "tokens": 8, "feedback": "scan='handle@@@Z@@@', render='handle@@@Z@@@'"}
+{"id": "tripled/06-01", "action": "PLAN x.replace('@', '~')", "tokens": 8, "feedback": "scan='handle@@@Z@@@', render='handle~Z~'"}
+{"id": "tripled/06-10", "action": "PLAN x.replace('@', '~')", "tokens": 8, "feedback": "scan='handle~Z~', render='handle@@@Z@@@'"}
+{"id": "tripled/06-11", "action": "PLAN x.replace('@', '~')", "tokens": 8, "feedback": "scan='handle~Z~', render='handle~Z~'"}
+{"id": "tripled/07-00", "action": "PLAN x.replace('=', '+')", "tokens": 8, "feedback": "scan='symbol===Z===', render='symbol===Z==='"}
+{"id": "tripled/07-01", "action": "PLAN x.replace('=', '+')", "tokens": 8, "feedback": "scan='symbol===Z===', render='symbol+Z+'"}
+{"id": "tripled/07-10", "action": "PLAN x.replace('=', '+')", "tokens": 8, "feedback": "scan='symbol+Z+', render='symbol===Z==='"}
+{"id": "tripled/07-11", "action": "PLAN x.replace('=', '+')", "tokens": 8, "feedback": "scan='symbol+Z+', render='symbol+Z+'"}
+{"id": "plain/00-00", "action": "11 EDIT scan x.replace('!', '!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/00-01", "action": "01 EDIT scan x.replace('!', '!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/00-10", "action": "01 EDIT render x.replace('!', '!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/00-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/01-00", "action": "11 EDIT scan x.replace('?', '??')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/01-01", "action": "10 EDIT scan x.replace('?', '??')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/01-10", "action": "01 EDIT render x.replace('?', '??')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/01-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/02-00", "action": "11 EDIT scan x.replace('#', '##')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/02-01", "action": "01 EDIT scan x.replace('#', '##')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/02-10", "action": "01 EDIT render x.replace('#', '##')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/02-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/03-00", "action": "11 EDIT scan x.replace('%', '%%')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/03-01", "action": "01 EDIT scan x.replace('%', '%%')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/03-10", "action": "01 EDIT render x.replace('%', '%%')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/03-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/04-00", "action": "11 EDIT scan x.replace('/', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "plain/04-01", "action": "01 EDIT scan x.replace('/', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "plain/04-10", "action": "01 EDIT render x.replace('/', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "plain/04-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/05-00", "action": "11 EDIT scan x.replace('Z:', 'Z-')", "tokens": 13, "feedback": "Saved"}
+{"id": "plain/05-01", "action": "11 EDIT scan x.replace('Z:', 'Z-')", "tokens": 13, "feedback": "Saved"}
+{"id": "plain/05-10", "action": "01 EDIT render x.replace('Z:', 'Z-')", "tokens": 13, "feedback": "Saved"}
+{"id": "plain/05-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/06-00", "action": "11 EDIT scan x.replace('@', '~')", "tokens": 10, "feedback": "Saved"}
+{"id": "plain/06-01", "action": "01 EDIT scan x.replace('@', '~')", "tokens": 10, "feedback": "Saved"}
+{"id": "plain/06-10", "action": "01 EDIT render x.replace('@', '~')", "tokens": 10, "feedback": "Saved"}
+{"id": "plain/06-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/07-00", "action": "11 EDIT scan x.replace('=', '+')", "tokens": 10, "feedback": "Saved"}
+{"id": "plain/07-01", "action": "11 EDIT scan x.replace('=', '+')", "tokens": 10, "feedback": "Saved"}
+{"id": "plain/07-10", "action": "01 EDIT render x.replace('=', '+')", "tokens": 10, "feedback": "Saved"}
+{"id": "plain/07-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/00-00", "action": "11 EDIT scan x.replace('!', '!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/00-01", "action": "11 EDIT scan x.replace('!', '!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/00-10", "action": "01 EDIT render x.replace('!', '!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/00-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/01-00", "action": "11 EDIT scan x.replace('?', '??')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/01-01", "action": "11 EDIT scan x.replace('?', '??')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/01-10", "action": "01 EDIT render x.replace('?', '??')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/01-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/02-00", "action": "11 EDIT scan x.replace('#', '##')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/02-01", "action": "10 EDIT scan x.replace('#', '##')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/02-10", "action": "01 EDIT render x.replace('#', '##')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/02-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/03-00", "action": "11 EDIT scan x.replace('%', '%%')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/03-01", "action": "11 EDIT scan x.replace('%', '%%')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/03-10", "action": "01 EDIT render x.replace('%', '%%')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/03-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/04-00", "action": "11 EDIT scan x.replace('/', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "tripled/04-01", "action": "11 EDIT scan x.replace('/', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "tripled/04-10", "action": "01 EDIT render x.replace('/', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "tripled/04-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/05-00", "action": "11 EDIT scan x.replace('Z:', 'Z-')", "tokens": 13, "feedback": "Saved"}
+{"id": "tripled/05-01", "action": "11 EDIT scan x.replace('::', ':')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/05-10", "action": "01 EDIT render x.replace('::', ':')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/05-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/06-00", "action": "11 EDIT scan x.replace('@', '~')", "tokens": 10, "feedback": "Saved"}
+{"id": "tripled/06-01", "action": "01 EDIT scan x.replace('@', '~')", "tokens": 10, "feedback": "Saved"}
+{"id": "tripled/06-10", "action": "01 EDIT render x.replace('@', '~')", "tokens": 10, "feedback": "Saved"}
+{"id": "tripled/06-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/07-00", "action": "11 EDIT scan x.replace('=', '+')", "tokens": 10, "feedback": "Saved"}
+{"id": "tripled/07-01", "action": "01 EDIT scan x.replace('=', '+')", "tokens": 10, "feedback": "Saved"}
+{"id": "tripled/07-10", "action": "01 EDIT render x.replace('=', '+')", "tokens": 10, "feedback": "Saved"}
+{"id": "tripled/07-11", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/00-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alarm!!Z!!', render='alarm!Z!'"}
+{"id": "plain/00-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alarm!!Z!!', render='alarm!!Z!!'"}
+{"id": "plain/00-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alarm!!Z!!', render='alarm!!Z!!'"}
+{"id": "plain/00-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/01-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='query??Z??', render='query?Z?'"}
+{"id": "plain/01-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='query??Z??', render='query??Z??'"}
+{"id": "plain/01-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='query??Z??', render='query??Z??'"}
+{"id": "plain/01-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='anchor##Z##', render='anchor#Z#'"}
+{"id": "plain/02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='anchor##Z##', render='anchor##Z##'"}
+{"id": "plain/02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='anchor##Z##', render='anchor##Z##'"}
+{"id": "plain/02-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='format%%Z%%', render='format%Z%'"}
+{"id": "plain/03-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='format%%Z%%', render='format%%Z%%'"}
+{"id": "plain/03-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='format%%Z%%', render='format%%Z%%'"}
+{"id": "plain/03-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='path_Z_', render='path/Z/'"}
+{"id": "plain/04-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='path_Z_', render='path_Z_'"}
+{"id": "plain/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='path_Z_', render='path_Z_'"}
+{"id": "plain/04-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='clock:Z-', render='clock:Z:'"}
+{"id": "plain/05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='clock:Z-', render='clock-Z-'"}
+{"id": "plain/05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='clock-Z-', render='clock:Z-'"}
+{"id": "plain/05-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/06-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='handle~Z~', render='handle@Z@'"}
+{"id": "plain/06-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='handle~Z~', render='handle~Z~'"}
+{"id": "plain/06-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='handle~Z~', render='handle~Z~'"}
+{"id": "plain/06-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/07-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='symbol+Z+', render='symbol=Z='"}
+{"id": "plain/07-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='symbol+Z+', render='symbol+Z+'"}
+{"id": "plain/07-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='symbol+Z+', render='symbol+Z+'"}
+{"id": "plain/07-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/00-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alarm!!!!!!Z!!!!!!', render='alarm!!!Z!!!'"}
+{"id": "tripled/00-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alarm!!!!!!Z!!!!!!', render='alarm!!Z!!'"}
+{"id": "tripled/00-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alarm!!Z!!', render='alarm!!!!!!Z!!!!!!'"}
+{"id": "tripled/00-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/01-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='query??????Z??????', render='query???Z???'"}
+{"id": "tripled/01-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='query??????Z??????', render='query??Z??'"}
+{"id": "tripled/01-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='query??Z??', render='query??????Z??????'"}
+{"id": "tripled/01-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='anchor######Z######', render='anchor###Z###'"}
+{"id": "tripled/02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='anchor######Z######', render='anchor##Z##'"}
+{"id": "tripled/02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='anchor##Z##', render='anchor######Z######'"}
+{"id": "tripled/02-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='format%%%%%%Z%%%%%%', render='format%%%Z%%%'"}
+{"id": "tripled/03-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='format%%%%%%Z%%%%%%', render='format%%Z%%'"}
+{"id": "tripled/03-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='format%%Z%%', render='format%%%%%%Z%%%%%%'"}
+{"id": "tripled/03-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='path___Z___', render='path///Z///'"}
+{"id": "tripled/04-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='path___Z___', render='path_Z_'"}
+{"id": "tripled/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='path_Z_', render='path___Z___'"}
+{"id": "tripled/04-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='clock:::Z-::', render='clock:::Z:::'"}
+{"id": "tripled/05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='clock::Z::', render='clock-Z-'"}
+{"id": "tripled/05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='clock-Z-', render='clock::Z::'"}
+{"id": "tripled/05-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/06-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='handle~~~Z~~~', render='handle@@@Z@@@'"}
+{"id": "tripled/06-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='handle~~~Z~~~', render='handle~Z~'"}
+{"id": "tripled/06-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='handle~Z~', render='handle~~~Z~~~'"}
+{"id": "tripled/06-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/07-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='symbol+++Z+++', render='symbol===Z==='"}
+{"id": "tripled/07-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='symbol+++Z+++', render='symbol+Z+'"}
+{"id": "tripled/07-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='symbol+Z+', render='symbol+++Z+++'"}
+{"id": "tripled/07-11", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/00-00", "action": "01 EDIT render x.replace('!', '!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/00-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/00-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/01-00", "action": "01 EDIT render x.replace('?', '??')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/01-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/01-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/02-00", "action": "01 EDIT render x.replace('#', '##')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/02-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/02-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/03-00", "action": "01 EDIT render x.replace('%', '%%')", "tokens": 11, "feedback": "Saved"}
+{"id": "plain/03-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/03-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/04-00", "action": "01 EDIT render x.replace('/', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "plain/04-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/04-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/05-00", "action": "01 EDIT render x.replace('Z:', 'Z-')", "tokens": 13, "feedback": "Saved"}
+{"id": "plain/05-01", "action": "01 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/05-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/06-00", "action": "01 EDIT render x.replace('@', '~')", "tokens": 10, "feedback": "Saved"}
+{"id": "plain/06-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/06-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/07-00", "action": "01 EDIT render x.replace('=', '+')", "tokens": 10, "feedback": "Saved"}
+{"id": "plain/07-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/07-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/00-00", "action": "11 EDIT render x.replace('!', '!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/00-01", "action": "11 EDIT scan x.replace('!', '!')", "tokens": 10, "feedback": "Saved"}
+{"id": "tripled/00-10", "action": "11 EDIT render x.replace('!', '!!')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/01-00", "action": "10 EDIT scan x.replace('?', '?')", "tokens": 10, "feedback": "Saved"}
+{"id": "tripled/01-01", "action": "11 EDIT scan x.replace('?', '??')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/01-10", "action": "11 EDIT render x.replace('?', '??')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/02-00", "action": "01 EDIT render x.replace('#', '##')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/02-01", "action": "11 EDIT scan x.replace('##', '#')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/02-10", "action": "11 EDIT scan x.replace('#', '##')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/03-00", "action": "01 EDIT render x.replace('%', '%%')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/03-01", "action": "11 EDIT scan x.replace('%', '%%')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/03-10", "action": "11 EDIT render x.replace('%', '%%')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/04-00", "action": "01 EDIT render x.replace('/', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "tripled/04-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/04-10", "action": "11 EDIT scan x.replace('/', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "tripled/05-00", "action": "01 EDIT render x.replace('Z:', 'Z-')", "tokens": 13, "feedback": "Saved"}
+{"id": "tripled/05-01", "action": "01 EDIT scan x.replace('::', ':')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/05-10", "action": "01 EDIT render x.replace('::', ':')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/06-00", "action": "01 EDIT render x.replace('@', '~')", "tokens": 10, "feedback": "Saved"}
+{"id": "tripled/06-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/06-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/07-00", "action": "01 EDIT render x.replace('=', '+')", "tokens": 10, "feedback": "Saved"}
+{"id": "tripled/07-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/07-10", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/00-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alarm!!Z!!', render='alarm!!Z!!'"}
+{"id": "plain/00-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/00-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/01-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='query??Z??', render='query??Z??'"}
+{"id": "plain/01-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/01-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='anchor##Z##', render='anchor##Z##'"}
+{"id": "plain/02-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/02-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='format%%Z%%', render='format%%Z%%'"}
+{"id": "plain/03-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/03-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='path_Z_', render='path_Z_'"}
+{"id": "plain/04-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/04-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='clock:Z-', render='clock:Z-'"}
+{"id": "plain/05-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/05-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/06-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='handle~Z~', render='handle~Z~'"}
+{"id": "plain/06-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/06-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/07-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='symbol+Z+', render='symbol+Z+'"}
+{"id": "plain/07-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/07-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/00-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alarm!!!!!!Z!!!!!!', render='alarm!!!!!!Z!!!!!!'"}
+{"id": "tripled/00-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alarm!!!Z!!!', render='alarm!!Z!!'"}
+{"id": "tripled/00-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alarm!!Z!!', render='alarm!!!!!!Z!!!!!!'"}
+{"id": "tripled/01-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='query???Z???', render='query???Z???'"}
+{"id": "tripled/01-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='query??????Z??????', render='query??Z??'"}
+{"id": "tripled/01-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='query??Z??', render='query??????Z??????'"}
+{"id": "tripled/02-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='anchor######Z######', render='anchor######Z######'"}
+{"id": "tripled/02-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='anchor##Z##', render='anchor##Z##'"}
+{"id": "tripled/02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='anchor####Z####', render='anchor######Z######'"}
+{"id": "tripled/03-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='format%%%%%%Z%%%%%%', render='format%%%%%%Z%%%%%%'"}
+{"id": "tripled/03-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='format%%%%%%Z%%%%%%', render='format%%Z%%'"}
+{"id": "tripled/03-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='format%%Z%%', render='format%%%%%%Z%%%%%%'"}
+{"id": "tripled/04-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='path___Z___', render='path___Z___'"}
+{"id": "tripled/04-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='path_Z_', render='path___Z___'"}
+{"id": "tripled/05-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='clock:::Z-::', render='clock:::Z-::'"}
+{"id": "tripled/05-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='clock::Z::', render='clock-Z-'"}
+{"id": "tripled/05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='clock-Z-', render='clock::Z::'"}
+{"id": "tripled/06-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='handle~~~Z~~~', render='handle~~~Z~~~'"}
+{"id": "tripled/06-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/06-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/07-00", "action": "-- PROBE", "tokens": 4, "feedback": "scan='symbol+++Z+++', render='symbol+++Z+++'"}
+{"id": "tripled/07-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/07-10", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/00-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/01-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/02-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/03-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/04-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/05-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/06-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/07-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/00-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/00-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/00-10", "action": "11 EDIT render x", "tokens": 5, "feedback": "Saved"}
+{"id": "tripled/01-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/01-01", "action": "11 EDIT scan x.replace('?', '??')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/01-10", "action": "11 EDIT render x.replace('?', '??')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/02-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/02-01", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/02-10", "action": "11 EDIT render x.replace('#', '##')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/03-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/03-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/03-10", "action": "11 EDIT render x", "tokens": 5, "feedback": "Saved"}
+{"id": "tripled/04-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/04-10", "action": "11 EDIT render x.replace('/', '_')", "tokens": 9, "feedback": "Saved"}
+{"id": "tripled/05-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/05-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/05-10", "action": "01 EDIT render x.replace('::', ':')", "tokens": 11, "feedback": "Saved"}
+{"id": "tripled/06-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "tripled/07-00", "action": "00 CHECK", "tokens": 3, "feedback": "Passed"}
+{"id": "plain/00-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/01-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/02-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/03-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/04-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/05-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/06-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "plain/07-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/00-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/00-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/00-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='alarm!!Z!!', render='alarm!!!Z!!!'"}
+{"id": "tripled/01-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/01-01", "action": "-- PROBE", "tokens": 4, "feedback": "scan='query??????Z??????', render='query??Z??'"}
+{"id": "tripled/01-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='query??Z??', render='query??????Z??????'"}
+{"id": "tripled/02-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/02-01", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/02-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='anchor####Z####', render='anchor######Z######'"}
+{"id": "tripled/03-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/03-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='format%%Z%%', render='format%%%Z%%%'"}
+{"id": "tripled/04-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/04-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='path_Z_', render='path___Z___'"}
+{"id": "tripled/05-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/05-10", "action": "-- PROBE", "tokens": 4, "feedback": "scan='clock-Z-', render='clock::Z::'"}
+{"id": "tripled/06-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}
+{"id": "tripled/07-00", "action": "-- DONE", "tokens": 3, "feedback": "Stopped"}

@@ -1,0 +1,20 @@
+{
+  "compare": {
+    "rows": 180,
+    "tokens": 79202,
+    "longest": 540,
+    "sha256": "136fae8479532cb031fa0aa18d1c16355223e83de10fc28a13274fb24d74396c"
+  },
+  "predict": {
+    "rows": 180,
+    "tokens": 79842,
+    "longest": 544,
+    "sha256": "16abc614751b8808366851bb1b7cc04e23abf5e61eeeb1528dc8a74ab6f8f534"
+  },
+  "direct": {
+    "rows": 180,
+    "tokens": 79202,
+    "longest": 540,
+    "sha256": "447f6165ff7cfea34399db43fc8ea0504af057e04a6e10330a3d00d823c39dea"
+  }
+}

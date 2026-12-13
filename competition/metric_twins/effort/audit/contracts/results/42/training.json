@@ -1,0 +1,17 @@
+{
+  "direct": {
+    "tokens": 104248,
+    "longest": 372,
+    "sha256": "3a4cec19ffcdac83fb6f8880148f2709d3e58e3b03ac9ee5da5f241552450bbf"
+  },
+  "neutral": {
+    "tokens": 106552,
+    "longest": 372,
+    "sha256": "f3ea7cebb8e943b539502a87eadb09f295fb70c71d5270b2ffb1a93ac874418f"
+  },
+  "contract": {
+    "tokens": 106300,
+    "longest": 372,
+    "sha256": "8b22f7076bab373b701bd7308461eb10ba289d0d32393f91969ea7e64c5e9b98"
+  }
+}

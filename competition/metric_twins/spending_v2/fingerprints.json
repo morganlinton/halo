@@ -1,0 +1,13 @@
+{
+  "train": "acbd3fe3e4358be7b1dc17b3d9ae1cea19505740e9670a8b13589e4a18998533",
+  "dev": "ca19ef3b01a2ddc922d4ff2cb0535b522e2251022263180032e390deea3ed4d5",
+  "test": "683d7bb11df9034c809bc4b7f2685225174a9f1f93dcd519af63e0171e3daa1c",
+  "uniform": {
+    "paired": "f13d533077f5a2418b57751c0bdd8825f05c9efbb8d945f4290cdb0529d7a121",
+    "vanilla": "362833b0d29d986dc4c05f2c5ec1e1db85adec9fff4cd23e2916d79ae551687d"
+  },
+  "varied": {
+    "paired": "792c23ba4695f79e6d04649f1ab8aadb2a5fa4d831f6fe94308ced7a186b4f2c",
+    "vanilla": "9a1d31ee8692c57658d2927e70eebd7eda09afdc162ffafea9ef5c875a25e5e1"
+  }
+}

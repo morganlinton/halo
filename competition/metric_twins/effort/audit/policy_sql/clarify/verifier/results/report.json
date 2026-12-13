@@ -1,0 +1,2464 @@
+{
+  "controls": {
+    "base": {
+      "all": {
+        "vote": {
+          "correct": 22,
+          "wrong": 38,
+          "declined": 4,
+          "pairs": 0
+        },
+        "active": {
+          "correct": 30,
+          "wrong": 16,
+          "declined": 18,
+          "pairs": 1
+        },
+        "single-0": {
+          "correct": 13,
+          "wrong": 51,
+          "declined": 0,
+          "pairs": 1
+        },
+        "single-1": {
+          "correct": 26,
+          "wrong": 38,
+          "declined": 0,
+          "pairs": 0
+        },
+        "single-2": {
+          "correct": 16,
+          "wrong": 48,
+          "declined": 0,
+          "pairs": 0
+        },
+        "available": {
+          "correct": 32,
+          "wrong": 0,
+          "declined": 32,
+          "pairs": 1
+        },
+        "random_mean": {
+          "correct": 24.984375,
+          "wrong": 23.953125,
+          "declined": 15.0625,
+          "pairs": 0.671875
+        },
+        "lost_correct": 0
+      },
+      "primary": {
+        "vote": {
+          "correct": 17,
+          "wrong": 27,
+          "declined": 4,
+          "pairs": 0
+        },
+        "active": {
+          "correct": 22,
+          "wrong": 11,
+          "declined": 15,
+          "pairs": 1
+        },
+        "single-0": {
+          "correct": 13,
+          "wrong": 35,
+          "declined": 0,
+          "pairs": 1
+        },
+        "single-1": {
+          "correct": 19,
+          "wrong": 29,
+          "declined": 0,
+          "pairs": 0
+        },
+        "single-2": {
+          "correct": 11,
+          "wrong": 37,
+          "declined": 0,
+          "pairs": 0
+        },
+        "available": {
+          "correct": 23,
+          "wrong": 0,
+          "declined": 25,
+          "pairs": 1
+        },
+        "random_mean": {
+          "correct": 19.046875,
+          "wrong": 17.03125,
+          "declined": 11.921875,
+          "pairs": 0.671875
+        },
+        "lost_correct": 0
+      }
+    },
+    "variety-41": {
+      "all": {
+        "vote": {
+          "correct": 41,
+          "wrong": 23,
+          "declined": 0,
+          "pairs": 4
+        },
+        "active": {
+          "correct": 51,
+          "wrong": 4,
+          "declined": 9,
+          "pairs": 8
+        },
+        "single-0": {
+          "correct": 41,
+          "wrong": 23,
+          "declined": 0,
+          "pairs": 5
+        },
+        "single-1": {
+          "correct": 45,
+          "wrong": 19,
+          "declined": 0,
+          "pairs": 6
+        },
+        "single-2": {
+          "correct": 42,
+          "wrong": 22,
+          "declined": 0,
+          "pairs": 3
+        },
+        "available": {
+          "correct": 51,
+          "wrong": 0,
+          "declined": 13,
+          "pairs": 8
+        },
+        "random_mean": {
+          "correct": 46.515625,
+          "wrong": 10.71875,
+          "declined": 6.765625,
+          "pairs": 5.515625
+        },
+        "lost_correct": 0
+      },
+      "primary": {
+        "vote": {
+          "correct": 27,
+          "wrong": 21,
+          "declined": 0,
+          "pairs": 2
+        },
+        "active": {
+          "correct": 37,
+          "wrong": 2,
+          "declined": 9,
+          "pairs": 6
+        },
+        "single-0": {
+          "correct": 27,
+          "wrong": 21,
+          "declined": 0,
+          "pairs": 3
+        },
+        "single-1": {
+          "correct": 31,
+          "wrong": 17,
+          "declined": 0,
+          "pairs": 4
+        },
+        "single-2": {
+          "correct": 29,
+          "wrong": 19,
+          "declined": 0,
+          "pairs": 2
+        },
+        "available": {
+          "correct": 37,
+          "wrong": 0,
+          "declined": 11,
+          "pairs": 6
+        },
+        "random_mean": {
+          "correct": 32.515625,
+          "wrong": 9.578125,
+          "declined": 5.90625,
+          "pairs": 3.515625
+        },
+        "lost_correct": 0
+      }
+    }
+  },
+  "models": {
+    "base": {
+      "quiz": {
+        "pairs": 0,
+        "solved": [],
+        "correct": 20,
+        "agree": 18,
+        "differ": 2,
+        "invalid": 0
+      },
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": []
+      },
+      "downstream": {
+        "base": {
+          "asked": 60,
+          "exact": 1,
+          "invalid": 0,
+          "all": {
+            "correct": 1,
+            "wrong": 1,
+            "declined": 62,
+            "pairs": 0
+          },
+          "primary": {
+            "correct": 0,
+            "wrong": 0,
+            "declined": 48,
+            "pairs": 0
+          },
+          "selected": {
+            "transfer/0/0/0/0": null,
+            "transfer/0/0/0/1": null,
+            "transfer/0/0/1/0": null,
+            "transfer/0/0/1/1": null,
+            "transfer/0/0/2/0": null,
+            "transfer/0/0/2/1": null,
+            "transfer/0/0/3/0": null,
+            "transfer/0/0/3/1": null,
+            "transfer/0/0/4/0": null,
+            "transfer/0/0/4/1": null,
+            "transfer/0/0/5/0": null,
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": null,
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": null,
+            "transfer/0/0/8/0": null,
+            "transfer/0/0/8/1": null,
+            "transfer/0/0/9/0": null,
+            "transfer/0/0/9/1": null,
+            "transfer/0/0/10/0": null,
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": null,
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": null,
+            "transfer/0/0/12/1": null,
+            "transfer/0/0/13/0": null,
+            "transfer/0/0/13/1": null,
+            "transfer/0/0/14/0": null,
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": null,
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": null,
+            "transfer/0/1/0/1": null,
+            "transfer/0/1/1/0": "2",
+            "transfer/0/1/1/1": null,
+            "transfer/0/1/2/0": null,
+            "transfer/0/1/2/1": null,
+            "transfer/0/1/3/0": "2",
+            "transfer/0/1/3/1": null,
+            "transfer/0/1/4/0": null,
+            "transfer/0/1/4/1": null,
+            "transfer/0/1/5/0": null,
+            "transfer/0/1/5/1": null,
+            "transfer/0/1/6/0": null,
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": null,
+            "transfer/0/1/7/1": null,
+            "transfer/0/1/8/0": null,
+            "transfer/0/1/8/1": null,
+            "transfer/0/1/9/0": null,
+            "transfer/0/1/9/1": null,
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": null,
+            "transfer/0/1/11/0": null,
+            "transfer/0/1/11/1": null,
+            "transfer/0/1/12/0": null,
+            "transfer/0/1/12/1": null,
+            "transfer/0/1/13/0": null,
+            "transfer/0/1/13/1": null,
+            "transfer/0/1/14/0": null,
+            "transfer/0/1/14/1": null,
+            "transfer/0/1/15/0": null,
+            "transfer/0/1/15/1": null
+          }
+        },
+        "variety-41": {
+          "asked": 64,
+          "exact": 1,
+          "invalid": 0,
+          "all": {
+            "correct": 1,
+            "wrong": 0,
+            "declined": 63,
+            "pairs": 0
+          },
+          "primary": {
+            "correct": 0,
+            "wrong": 0,
+            "declined": 48,
+            "pairs": 0
+          },
+          "selected": {
+            "transfer/0/0/0/0": null,
+            "transfer/0/0/0/1": null,
+            "transfer/0/0/1/0": null,
+            "transfer/0/0/1/1": null,
+            "transfer/0/0/2/0": null,
+            "transfer/0/0/2/1": null,
+            "transfer/0/0/3/0": null,
+            "transfer/0/0/3/1": null,
+            "transfer/0/0/4/0": null,
+            "transfer/0/0/4/1": null,
+            "transfer/0/0/5/0": null,
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": null,
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": null,
+            "transfer/0/0/8/0": null,
+            "transfer/0/0/8/1": null,
+            "transfer/0/0/9/0": null,
+            "transfer/0/0/9/1": null,
+            "transfer/0/0/10/0": null,
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": null,
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": null,
+            "transfer/0/0/12/1": null,
+            "transfer/0/0/13/0": null,
+            "transfer/0/0/13/1": null,
+            "transfer/0/0/14/0": null,
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": null,
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": null,
+            "transfer/0/1/0/1": null,
+            "transfer/0/1/1/0": "0",
+            "transfer/0/1/1/1": null,
+            "transfer/0/1/2/0": null,
+            "transfer/0/1/2/1": null,
+            "transfer/0/1/3/0": null,
+            "transfer/0/1/3/1": null,
+            "transfer/0/1/4/0": null,
+            "transfer/0/1/4/1": null,
+            "transfer/0/1/5/0": null,
+            "transfer/0/1/5/1": null,
+            "transfer/0/1/6/0": null,
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": null,
+            "transfer/0/1/7/1": null,
+            "transfer/0/1/8/0": null,
+            "transfer/0/1/8/1": null,
+            "transfer/0/1/9/0": null,
+            "transfer/0/1/9/1": null,
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": null,
+            "transfer/0/1/11/0": null,
+            "transfer/0/1/11/1": null,
+            "transfer/0/1/12/0": null,
+            "transfer/0/1/12/1": null,
+            "transfer/0/1/13/0": null,
+            "transfer/0/1/13/1": null,
+            "transfer/0/1/14/0": null,
+            "transfer/0/1/14/1": null,
+            "transfer/0/1/15/0": null,
+            "transfer/0/1/15/1": null
+          }
+        }
+      }
+    },
+    "single-41": {
+      "quiz": {
+        "pairs": 10,
+        "solved": [
+          [
+            "0",
+            "4",
+            "0"
+          ],
+          [
+            "0",
+            "5",
+            "0"
+          ],
+          [
+            "0",
+            "5",
+            "1"
+          ],
+          [
+            "1",
+            "4",
+            "1"
+          ],
+          [
+            "1",
+            "5",
+            "1"
+          ],
+          [
+            "2",
+            "5",
+            "0"
+          ],
+          [
+            "2",
+            "5",
+            "1"
+          ],
+          [
+            "2",
+            "6",
+            "1"
+          ],
+          [
+            "3",
+            "2",
+            "1"
+          ],
+          [
+            "3",
+            "5",
+            "1"
+          ]
+        ],
+        "correct": 347,
+        "agree": 185,
+        "differ": 162,
+        "invalid": 0
+      },
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": []
+      },
+      "downstream": {
+        "base": {
+          "asked": 60,
+          "exact": 40,
+          "invalid": 0,
+          "all": {
+            "correct": 25,
+            "wrong": 23,
+            "declined": 16,
+            "pairs": 0
+          },
+          "primary": {
+            "correct": 17,
+            "wrong": 17,
+            "declined": 14,
+            "pairs": 0
+          },
+          "selected": {
+            "transfer/0/0/0/0": "1",
+            "transfer/0/0/0/1": null,
+            "transfer/0/0/1/0": "1",
+            "transfer/0/0/1/1": "2",
+            "transfer/0/0/2/0": "1",
+            "transfer/0/0/2/1": "2",
+            "transfer/0/0/3/0": "1",
+            "transfer/0/0/3/1": "1",
+            "transfer/0/0/4/0": "0",
+            "transfer/0/0/4/1": "2",
+            "transfer/0/0/5/0": "0",
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "1",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": "2",
+            "transfer/0/0/8/0": "2",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "1",
+            "transfer/0/0/9/1": "2",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": "0",
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "2",
+            "transfer/0/0/12/1": "1",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": null,
+            "transfer/0/0/14/0": "2",
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": "1",
+            "transfer/0/1/0/1": "2",
+            "transfer/0/1/1/0": "2",
+            "transfer/0/1/1/1": "2",
+            "transfer/0/1/2/0": "2",
+            "transfer/0/1/2/1": null,
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "2",
+            "transfer/0/1/4/0": "0",
+            "transfer/0/1/4/1": "2",
+            "transfer/0/1/5/0": "2",
+            "transfer/0/1/5/1": "0",
+            "transfer/0/1/6/0": null,
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": "2",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "1",
+            "transfer/0/1/9/0": "2",
+            "transfer/0/1/9/1": "1",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": null,
+            "transfer/0/1/11/0": "0",
+            "transfer/0/1/11/1": "2",
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "1",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "1",
+            "transfer/0/1/14/1": null,
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": null
+          }
+        },
+        "variety-41": {
+          "asked": 64,
+          "exact": 43,
+          "invalid": 0,
+          "all": {
+            "correct": 39,
+            "wrong": 12,
+            "declined": 13,
+            "pairs": 6
+          },
+          "primary": {
+            "correct": 26,
+            "wrong": 10,
+            "declined": 12,
+            "pairs": 5
+          },
+          "selected": {
+            "transfer/0/0/0/0": "0",
+            "transfer/0/0/0/1": "0",
+            "transfer/0/0/1/0": "1",
+            "transfer/0/0/1/1": "0",
+            "transfer/0/0/2/0": "0",
+            "transfer/0/0/2/1": null,
+            "transfer/0/0/3/0": "0",
+            "transfer/0/0/3/1": "0",
+            "transfer/0/0/4/0": "0",
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": "2",
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "0",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": "2",
+            "transfer/0/0/7/1": "0",
+            "transfer/0/0/8/0": "1",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "0",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": null,
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "0",
+            "transfer/0/0/12/1": "0",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": "1",
+            "transfer/0/0/14/0": "0",
+            "transfer/0/0/14/1": "0",
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": "1",
+            "transfer/0/1/0/0": "0",
+            "transfer/0/1/0/1": "1",
+            "transfer/0/1/1/0": "0",
+            "transfer/0/1/1/1": "0",
+            "transfer/0/1/2/0": "0",
+            "transfer/0/1/2/1": "0",
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "0",
+            "transfer/0/1/4/0": "0",
+            "transfer/0/1/4/1": "2",
+            "transfer/0/1/5/0": null,
+            "transfer/0/1/5/1": null,
+            "transfer/0/1/6/0": "0",
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": "2",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "0",
+            "transfer/0/1/9/0": "0",
+            "transfer/0/1/9/1": "0",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": null,
+            "transfer/0/1/11/0": null,
+            "transfer/0/1/11/1": null,
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "0",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "0",
+            "transfer/0/1/14/1": "0",
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": "0"
+          }
+        }
+      }
+    },
+    "twin-41": {
+      "quiz": {
+        "pairs": 3,
+        "solved": [
+          [
+            "2",
+            "5",
+            "1"
+          ],
+          [
+            "3",
+            "2",
+            "1"
+          ],
+          [
+            "3",
+            "7",
+            "0"
+          ]
+        ],
+        "correct": 303,
+        "agree": 175,
+        "differ": 128,
+        "invalid": 0
+      },
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": []
+      },
+      "downstream": {
+        "base": {
+          "asked": 60,
+          "exact": 30,
+          "invalid": 0,
+          "all": {
+            "correct": 18,
+            "wrong": 29,
+            "declined": 17,
+            "pairs": 0
+          },
+          "primary": {
+            "correct": 13,
+            "wrong": 20,
+            "declined": 15,
+            "pairs": 0
+          },
+          "selected": {
+            "transfer/0/0/0/0": "2",
+            "transfer/0/0/0/1": null,
+            "transfer/0/0/1/0": "2",
+            "transfer/0/0/1/1": "2",
+            "transfer/0/0/2/0": "1",
+            "transfer/0/0/2/1": "2",
+            "transfer/0/0/3/0": "2",
+            "transfer/0/0/3/1": "1",
+            "transfer/0/0/4/0": "1",
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": null,
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "1",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": "2",
+            "transfer/0/0/8/0": "2",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "1",
+            "transfer/0/0/9/1": "2",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": "0",
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "2",
+            "transfer/0/0/12/1": "1",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": null,
+            "transfer/0/0/14/0": "2",
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": "1",
+            "transfer/0/1/0/1": "2",
+            "transfer/0/1/1/0": null,
+            "transfer/0/1/1/1": "2",
+            "transfer/0/1/2/0": "2",
+            "transfer/0/1/2/1": "2",
+            "transfer/0/1/3/0": "2",
+            "transfer/0/1/3/1": "2",
+            "transfer/0/1/4/0": "1",
+            "transfer/0/1/4/1": "1",
+            "transfer/0/1/5/0": null,
+            "transfer/0/1/5/1": "0",
+            "transfer/0/1/6/0": "1",
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": "2",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "1",
+            "transfer/0/1/9/0": "1",
+            "transfer/0/1/9/1": "1",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": null,
+            "transfer/0/1/11/0": "1",
+            "transfer/0/1/11/1": "2",
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "1",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "1",
+            "transfer/0/1/14/1": null,
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": null
+          }
+        },
+        "variety-41": {
+          "asked": 64,
+          "exact": 36,
+          "invalid": 0,
+          "all": {
+            "correct": 32,
+            "wrong": 11,
+            "declined": 21,
+            "pairs": 4
+          },
+          "primary": {
+            "correct": 22,
+            "wrong": 9,
+            "declined": 17,
+            "pairs": 4
+          },
+          "selected": {
+            "transfer/0/0/0/0": "0",
+            "transfer/0/0/0/1": "0",
+            "transfer/0/0/1/0": null,
+            "transfer/0/0/1/1": "0",
+            "transfer/0/0/2/0": "0",
+            "transfer/0/0/2/1": null,
+            "transfer/0/0/3/0": "0",
+            "transfer/0/0/3/1": "0",
+            "transfer/0/0/4/0": null,
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": null,
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "0",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": "2",
+            "transfer/0/0/7/1": null,
+            "transfer/0/0/8/0": "1",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "0",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": null,
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "0",
+            "transfer/0/0/12/1": "0",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": "1",
+            "transfer/0/0/14/0": "0",
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": "1",
+            "transfer/0/1/0/0": "0",
+            "transfer/0/1/0/1": "0",
+            "transfer/0/1/1/0": null,
+            "transfer/0/1/1/1": "0",
+            "transfer/0/1/2/0": "0",
+            "transfer/0/1/2/1": null,
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "0",
+            "transfer/0/1/4/0": null,
+            "transfer/0/1/4/1": "2",
+            "transfer/0/1/5/0": "2",
+            "transfer/0/1/5/1": null,
+            "transfer/0/1/6/0": null,
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": null,
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "0",
+            "transfer/0/1/9/0": "0",
+            "transfer/0/1/9/1": "0",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": "0",
+            "transfer/0/1/11/0": null,
+            "transfer/0/1/11/1": null,
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "0",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "0",
+            "transfer/0/1/14/1": "2",
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": "0"
+          }
+        }
+      }
+    },
+    "shuffled-41": {
+      "quiz": {
+        "pairs": 17,
+        "solved": [
+          [
+            "0",
+            "2",
+            "1"
+          ],
+          [
+            "0",
+            "4",
+            "0"
+          ],
+          [
+            "0",
+            "4",
+            "1"
+          ],
+          [
+            "0",
+            "5",
+            "1"
+          ],
+          [
+            "0",
+            "7",
+            "0"
+          ],
+          [
+            "0",
+            "7",
+            "1"
+          ],
+          [
+            "1",
+            "4",
+            "0"
+          ],
+          [
+            "1",
+            "7",
+            "0"
+          ],
+          [
+            "1",
+            "7",
+            "1"
+          ],
+          [
+            "2",
+            "4",
+            "0"
+          ],
+          [
+            "2",
+            "5",
+            "0"
+          ],
+          [
+            "2",
+            "5",
+            "1"
+          ],
+          [
+            "2",
+            "7",
+            "0"
+          ],
+          [
+            "2",
+            "7",
+            "1"
+          ],
+          [
+            "3",
+            "4",
+            "0"
+          ],
+          [
+            "3",
+            "7",
+            "0"
+          ],
+          [
+            "3",
+            "7",
+            "1"
+          ]
+        ],
+        "correct": 375,
+        "agree": 198,
+        "differ": 177,
+        "invalid": 0
+      },
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": []
+      },
+      "downstream": {
+        "base": {
+          "asked": 60,
+          "exact": 40,
+          "invalid": 0,
+          "all": {
+            "correct": 23,
+            "wrong": 23,
+            "declined": 18,
+            "pairs": 0
+          },
+          "primary": {
+            "correct": 16,
+            "wrong": 18,
+            "declined": 14,
+            "pairs": 0
+          },
+          "selected": {
+            "transfer/0/0/0/0": "1",
+            "transfer/0/0/0/1": null,
+            "transfer/0/0/1/0": "1",
+            "transfer/0/0/1/1": "2",
+            "transfer/0/0/2/0": "1",
+            "transfer/0/0/2/1": null,
+            "transfer/0/0/3/0": "1",
+            "transfer/0/0/3/1": "1",
+            "transfer/0/0/4/0": "0",
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": "2",
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "1",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": "0",
+            "transfer/0/0/8/0": "2",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "1",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": "0",
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "2",
+            "transfer/0/0/12/1": "1",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": null,
+            "transfer/0/0/14/0": "2",
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": "1",
+            "transfer/0/1/0/1": "2",
+            "transfer/0/1/1/0": null,
+            "transfer/0/1/1/1": "2",
+            "transfer/0/1/2/0": "2",
+            "transfer/0/1/2/1": null,
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "2",
+            "transfer/0/1/4/0": "0",
+            "transfer/0/1/4/1": "1",
+            "transfer/0/1/5/0": null,
+            "transfer/0/1/5/1": "0",
+            "transfer/0/1/6/0": null,
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": "2",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "1",
+            "transfer/0/1/9/0": "2",
+            "transfer/0/1/9/1": "1",
+            "transfer/0/1/10/0": "1",
+            "transfer/0/1/10/1": null,
+            "transfer/0/1/11/0": "0",
+            "transfer/0/1/11/1": "2",
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "1",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "1",
+            "transfer/0/1/14/1": null,
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": null
+          }
+        },
+        "variety-41": {
+          "asked": 64,
+          "exact": 46,
+          "invalid": 0,
+          "all": {
+            "correct": 40,
+            "wrong": 11,
+            "declined": 13,
+            "pairs": 7
+          },
+          "primary": {
+            "correct": 28,
+            "wrong": 9,
+            "declined": 11,
+            "pairs": 5
+          },
+          "selected": {
+            "transfer/0/0/0/0": "0",
+            "transfer/0/0/0/1": "0",
+            "transfer/0/0/1/0": null,
+            "transfer/0/0/1/1": "0",
+            "transfer/0/0/2/0": "0",
+            "transfer/0/0/2/1": "0",
+            "transfer/0/0/3/0": "0",
+            "transfer/0/0/3/1": "0",
+            "transfer/0/0/4/0": "0",
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": null,
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "0",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": "0",
+            "transfer/0/0/8/0": "1",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "0",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": null,
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "0",
+            "transfer/0/0/12/1": "0",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": "1",
+            "transfer/0/0/14/0": "0",
+            "transfer/0/0/14/1": "0",
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": "0",
+            "transfer/0/1/0/0": "0",
+            "transfer/0/1/0/1": "0",
+            "transfer/0/1/1/0": null,
+            "transfer/0/1/1/1": "0",
+            "transfer/0/1/2/0": "0",
+            "transfer/0/1/2/1": "0",
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "0",
+            "transfer/0/1/4/0": "0",
+            "transfer/0/1/4/1": "2",
+            "transfer/0/1/5/0": "2",
+            "transfer/0/1/5/1": null,
+            "transfer/0/1/6/0": "0",
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": null,
+            "transfer/0/1/7/1": "2",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "0",
+            "transfer/0/1/9/0": "0",
+            "transfer/0/1/9/1": "0",
+            "transfer/0/1/10/0": "1",
+            "transfer/0/1/10/1": "2",
+            "transfer/0/1/11/0": "2",
+            "transfer/0/1/11/1": null,
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "0",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "0",
+            "transfer/0/1/14/1": "0",
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": "0"
+          }
+        }
+      }
+    },
+    "single-42": {
+      "quiz": {
+        "pairs": 7,
+        "solved": [
+          [
+            "0",
+            "5",
+            "1"
+          ],
+          [
+            "0",
+            "7",
+            "0"
+          ],
+          [
+            "1",
+            "2",
+            "0"
+          ],
+          [
+            "1",
+            "5",
+            "1"
+          ],
+          [
+            "1",
+            "7",
+            "0"
+          ],
+          [
+            "2",
+            "7",
+            "0"
+          ],
+          [
+            "3",
+            "5",
+            "1"
+          ]
+        ],
+        "correct": 291,
+        "agree": 143,
+        "differ": 148,
+        "invalid": 0
+      },
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": []
+      },
+      "downstream": {
+        "base": {
+          "asked": 60,
+          "exact": 31,
+          "invalid": 0,
+          "all": {
+            "correct": 19,
+            "wrong": 26,
+            "declined": 19,
+            "pairs": 0
+          },
+          "primary": {
+            "correct": 13,
+            "wrong": 19,
+            "declined": 16,
+            "pairs": 0
+          },
+          "selected": {
+            "transfer/0/0/0/0": "2",
+            "transfer/0/0/0/1": null,
+            "transfer/0/0/1/0": "1",
+            "transfer/0/0/1/1": "2",
+            "transfer/0/0/2/0": "1",
+            "transfer/0/0/2/1": null,
+            "transfer/0/0/3/0": "2",
+            "transfer/0/0/3/1": "1",
+            "transfer/0/0/4/0": "1",
+            "transfer/0/0/4/1": "2",
+            "transfer/0/0/5/0": null,
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "0",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": "1",
+            "transfer/0/0/8/0": "2",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "1",
+            "transfer/0/0/9/1": "2",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": "0",
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "2",
+            "transfer/0/0/12/1": "1",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": null,
+            "transfer/0/0/14/0": "2",
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": "1",
+            "transfer/0/1/0/1": "2",
+            "transfer/0/1/1/0": "2",
+            "transfer/0/1/1/1": "1",
+            "transfer/0/1/2/0": "2",
+            "transfer/0/1/2/1": null,
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "2",
+            "transfer/0/1/4/0": "1",
+            "transfer/0/1/4/1": "1",
+            "transfer/0/1/5/0": null,
+            "transfer/0/1/5/1": null,
+            "transfer/0/1/6/0": "2",
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": "2",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "1",
+            "transfer/0/1/9/0": "1",
+            "transfer/0/1/9/1": "1",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": null,
+            "transfer/0/1/11/0": "0",
+            "transfer/0/1/11/1": "2",
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "1",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "1",
+            "transfer/0/1/14/1": null,
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": null
+          }
+        },
+        "variety-41": {
+          "asked": 64,
+          "exact": 42,
+          "invalid": 0,
+          "all": {
+            "correct": 37,
+            "wrong": 8,
+            "declined": 19,
+            "pairs": 6
+          },
+          "primary": {
+            "correct": 24,
+            "wrong": 6,
+            "declined": 18,
+            "pairs": 5
+          },
+          "selected": {
+            "transfer/0/0/0/0": "0",
+            "transfer/0/0/0/1": "0",
+            "transfer/0/0/1/0": "1",
+            "transfer/0/0/1/1": "0",
+            "transfer/0/0/2/0": "0",
+            "transfer/0/0/2/1": "0",
+            "transfer/0/0/3/0": "0",
+            "transfer/0/0/3/1": "0",
+            "transfer/0/0/4/0": null,
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": null,
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": null,
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": null,
+            "transfer/0/0/8/0": "1",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "0",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": null,
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "0",
+            "transfer/0/0/12/1": "0",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": "1",
+            "transfer/0/0/14/0": "0",
+            "transfer/0/0/14/1": "0",
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": "0",
+            "transfer/0/1/0/0": "0",
+            "transfer/0/1/0/1": "0",
+            "transfer/0/1/1/0": "0",
+            "transfer/0/1/1/1": "0",
+            "transfer/0/1/2/0": "0",
+            "transfer/0/1/2/1": null,
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "0",
+            "transfer/0/1/4/0": null,
+            "transfer/0/1/4/1": "2",
+            "transfer/0/1/5/0": "2",
+            "transfer/0/1/5/1": null,
+            "transfer/0/1/6/0": null,
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": null,
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "0",
+            "transfer/0/1/9/0": "0",
+            "transfer/0/1/9/1": "0",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": "0",
+            "transfer/0/1/11/0": null,
+            "transfer/0/1/11/1": null,
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "0",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "0",
+            "transfer/0/1/14/1": "0",
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": "0"
+          }
+        }
+      }
+    },
+    "twin-42": {
+      "quiz": {
+        "pairs": 15,
+        "solved": [
+          [
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "4",
+            "0"
+          ],
+          [
+            "0",
+            "5",
+            "1"
+          ],
+          [
+            "0",
+            "7",
+            "0"
+          ],
+          [
+            "0",
+            "7",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "4",
+            "1"
+          ],
+          [
+            "1",
+            "7",
+            "0"
+          ],
+          [
+            "1",
+            "7",
+            "1"
+          ],
+          [
+            "2",
+            "5",
+            "1"
+          ],
+          [
+            "2",
+            "7",
+            "0"
+          ],
+          [
+            "2",
+            "7",
+            "1"
+          ],
+          [
+            "3",
+            "6",
+            "1"
+          ],
+          [
+            "3",
+            "7",
+            "0"
+          ],
+          [
+            "3",
+            "7",
+            "1"
+          ]
+        ],
+        "correct": 369,
+        "agree": 191,
+        "differ": 178,
+        "invalid": 0
+      },
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": []
+      },
+      "downstream": {
+        "base": {
+          "asked": 60,
+          "exact": 38,
+          "invalid": 0,
+          "all": {
+            "correct": 24,
+            "wrong": 20,
+            "declined": 20,
+            "pairs": 0
+          },
+          "primary": {
+            "correct": 17,
+            "wrong": 15,
+            "declined": 16,
+            "pairs": 0
+          },
+          "selected": {
+            "transfer/0/0/0/0": "1",
+            "transfer/0/0/0/1": null,
+            "transfer/0/0/1/0": "1",
+            "transfer/0/0/1/1": null,
+            "transfer/0/0/2/0": "1",
+            "transfer/0/0/2/1": null,
+            "transfer/0/0/3/0": "1",
+            "transfer/0/0/3/1": "1",
+            "transfer/0/0/4/0": "0",
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": null,
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "1",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": "1",
+            "transfer/0/0/8/0": "2",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "1",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": "0",
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "2",
+            "transfer/0/0/12/1": "1",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": null,
+            "transfer/0/0/14/0": "2",
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": "1",
+            "transfer/0/1/0/1": "2",
+            "transfer/0/1/1/0": "2",
+            "transfer/0/1/1/1": "2",
+            "transfer/0/1/2/0": "2",
+            "transfer/0/1/2/1": null,
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "2",
+            "transfer/0/1/4/0": "0",
+            "transfer/0/1/4/1": "1",
+            "transfer/0/1/5/0": null,
+            "transfer/0/1/5/1": "0",
+            "transfer/0/1/6/0": null,
+            "transfer/0/1/6/1": "1",
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": "2",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "1",
+            "transfer/0/1/9/0": "2",
+            "transfer/0/1/9/1": "1",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": null,
+            "transfer/0/1/11/0": "0",
+            "transfer/0/1/11/1": null,
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "1",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "1",
+            "transfer/0/1/14/1": null,
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": null
+          }
+        },
+        "variety-41": {
+          "asked": 64,
+          "exact": 43,
+          "invalid": 0,
+          "all": {
+            "correct": 39,
+            "wrong": 12,
+            "declined": 13,
+            "pairs": 6
+          },
+          "primary": {
+            "correct": 26,
+            "wrong": 10,
+            "declined": 12,
+            "pairs": 4
+          },
+          "selected": {
+            "transfer/0/0/0/0": "0",
+            "transfer/0/0/0/1": "0",
+            "transfer/0/0/1/0": "1",
+            "transfer/0/0/1/1": null,
+            "transfer/0/0/2/0": "0",
+            "transfer/0/0/2/1": "0",
+            "transfer/0/0/3/0": "0",
+            "transfer/0/0/3/1": "0",
+            "transfer/0/0/4/0": "0",
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": null,
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "0",
+            "transfer/0/0/6/1": "2",
+            "transfer/0/0/7/0": "2",
+            "transfer/0/0/7/1": null,
+            "transfer/0/0/8/0": "1",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "0",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": null,
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "0",
+            "transfer/0/0/12/1": "0",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": "1",
+            "transfer/0/0/14/0": "0",
+            "transfer/0/0/14/1": "0",
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": "0",
+            "transfer/0/1/0/0": "0",
+            "transfer/0/1/0/1": "0",
+            "transfer/0/1/1/0": "0",
+            "transfer/0/1/1/1": "0",
+            "transfer/0/1/2/0": "0",
+            "transfer/0/1/2/1": "0",
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "0",
+            "transfer/0/1/4/0": "0",
+            "transfer/0/1/4/1": "2",
+            "transfer/0/1/5/0": "2",
+            "transfer/0/1/5/1": null,
+            "transfer/0/1/6/0": "0",
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": null,
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "0",
+            "transfer/0/1/9/0": "0",
+            "transfer/0/1/9/1": "0",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": "0",
+            "transfer/0/1/11/0": null,
+            "transfer/0/1/11/1": null,
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "0",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "0",
+            "transfer/0/1/14/1": "2",
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": "0"
+          }
+        }
+      }
+    },
+    "shuffled-42": {
+      "quiz": {
+        "pairs": 7,
+        "solved": [
+          [
+            "0",
+            "5",
+            "1"
+          ],
+          [
+            "0",
+            "7",
+            "1"
+          ],
+          [
+            "1",
+            "7",
+            "1"
+          ],
+          [
+            "2",
+            "5",
+            "1"
+          ],
+          [
+            "2",
+            "7",
+            "0"
+          ],
+          [
+            "2",
+            "7",
+            "1"
+          ],
+          [
+            "3",
+            "7",
+            "1"
+          ]
+        ],
+        "correct": 306,
+        "agree": 158,
+        "differ": 148,
+        "invalid": 0
+      },
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": []
+      },
+      "downstream": {
+        "base": {
+          "asked": 60,
+          "exact": 41,
+          "invalid": 0,
+          "all": {
+            "correct": 25,
+            "wrong": 22,
+            "declined": 17,
+            "pairs": 0
+          },
+          "primary": {
+            "correct": 17,
+            "wrong": 17,
+            "declined": 14,
+            "pairs": 0
+          },
+          "selected": {
+            "transfer/0/0/0/0": "1",
+            "transfer/0/0/0/1": null,
+            "transfer/0/0/1/0": "1",
+            "transfer/0/0/1/1": "2",
+            "transfer/0/0/2/0": "1",
+            "transfer/0/0/2/1": null,
+            "transfer/0/0/3/0": "1",
+            "transfer/0/0/3/1": "1",
+            "transfer/0/0/4/0": "0",
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": "2",
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "1",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": "0",
+            "transfer/0/0/8/0": "2",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "1",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": "0",
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "2",
+            "transfer/0/0/12/1": "1",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": null,
+            "transfer/0/0/14/0": "2",
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": "1",
+            "transfer/0/1/0/1": "2",
+            "transfer/0/1/1/0": "2",
+            "transfer/0/1/1/1": "2",
+            "transfer/0/1/2/0": "2",
+            "transfer/0/1/2/1": null,
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "2",
+            "transfer/0/1/4/0": "0",
+            "transfer/0/1/4/1": "1",
+            "transfer/0/1/5/0": "2",
+            "transfer/0/1/5/1": "0",
+            "transfer/0/1/6/0": null,
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": "2",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "1",
+            "transfer/0/1/9/0": "2",
+            "transfer/0/1/9/1": "1",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": null,
+            "transfer/0/1/11/0": "0",
+            "transfer/0/1/11/1": "2",
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "1",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "1",
+            "transfer/0/1/14/1": null,
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": null
+          }
+        },
+        "variety-41": {
+          "asked": 64,
+          "exact": 47,
+          "invalid": 0,
+          "all": {
+            "correct": 41,
+            "wrong": 11,
+            "declined": 12,
+            "pairs": 7
+          },
+          "primary": {
+            "correct": 27,
+            "wrong": 9,
+            "declined": 12,
+            "pairs": 5
+          },
+          "selected": {
+            "transfer/0/0/0/0": "0",
+            "transfer/0/0/0/1": "0",
+            "transfer/0/0/1/0": "1",
+            "transfer/0/0/1/1": "0",
+            "transfer/0/0/2/0": "0",
+            "transfer/0/0/2/1": "0",
+            "transfer/0/0/3/0": "0",
+            "transfer/0/0/3/1": "0",
+            "transfer/0/0/4/0": "0",
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": "2",
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "0",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": "2",
+            "transfer/0/0/7/1": "0",
+            "transfer/0/0/8/0": "1",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "0",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": null,
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "0",
+            "transfer/0/0/12/1": "0",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": "1",
+            "transfer/0/0/14/0": "0",
+            "transfer/0/0/14/1": "0",
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": "0",
+            "transfer/0/1/0/1": "0",
+            "transfer/0/1/1/0": "0",
+            "transfer/0/1/1/1": "0",
+            "transfer/0/1/2/0": "0",
+            "transfer/0/1/2/1": "0",
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "0",
+            "transfer/0/1/4/0": "0",
+            "transfer/0/1/4/1": "2",
+            "transfer/0/1/5/0": null,
+            "transfer/0/1/5/1": null,
+            "transfer/0/1/6/0": "0",
+            "transfer/0/1/6/1": "1",
+            "transfer/0/1/7/0": null,
+            "transfer/0/1/7/1": "2",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "0",
+            "transfer/0/1/9/0": "0",
+            "transfer/0/1/9/1": "0",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": "0",
+            "transfer/0/1/11/0": null,
+            "transfer/0/1/11/1": null,
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "0",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "0",
+            "transfer/0/1/14/1": "0",
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": "0"
+          }
+        }
+      }
+    },
+    "single-43": {
+      "quiz": {
+        "pairs": 2,
+        "solved": [
+          [
+            "0",
+            "4",
+            "0"
+          ],
+          [
+            "2",
+            "0",
+            "1"
+          ]
+        ],
+        "correct": 314,
+        "agree": 163,
+        "differ": 151,
+        "invalid": 0
+      },
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": []
+      },
+      "downstream": {
+        "base": {
+          "asked": 60,
+          "exact": 31,
+          "invalid": 0,
+          "all": {
+            "correct": 19,
+            "wrong": 27,
+            "declined": 18,
+            "pairs": 0
+          },
+          "primary": {
+            "correct": 14,
+            "wrong": 18,
+            "declined": 16,
+            "pairs": 0
+          },
+          "selected": {
+            "transfer/0/0/0/0": "2",
+            "transfer/0/0/0/1": null,
+            "transfer/0/0/1/0": "2",
+            "transfer/0/0/1/1": "2",
+            "transfer/0/0/2/0": "1",
+            "transfer/0/0/2/1": "2",
+            "transfer/0/0/3/0": "2",
+            "transfer/0/0/3/1": "1",
+            "transfer/0/0/4/0": "2",
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": null,
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "1",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": "0",
+            "transfer/0/0/8/0": "2",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "1",
+            "transfer/0/0/9/1": "2",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": "0",
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "2",
+            "transfer/0/0/12/1": "1",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": null,
+            "transfer/0/0/14/0": "2",
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": "1",
+            "transfer/0/1/0/1": "2",
+            "transfer/0/1/1/0": null,
+            "transfer/0/1/1/1": "2",
+            "transfer/0/1/2/0": "2",
+            "transfer/0/1/2/1": "2",
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "2",
+            "transfer/0/1/4/0": "2",
+            "transfer/0/1/4/1": "1",
+            "transfer/0/1/5/0": "2",
+            "transfer/0/1/5/1": "0",
+            "transfer/0/1/6/0": null,
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": null,
+            "transfer/0/1/7/1": "2",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "1",
+            "transfer/0/1/9/0": "1",
+            "transfer/0/1/9/1": "1",
+            "transfer/0/1/10/0": "1",
+            "transfer/0/1/10/1": null,
+            "transfer/0/1/11/0": null,
+            "transfer/0/1/11/1": "2",
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "1",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "1",
+            "transfer/0/1/14/1": null,
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": null
+          }
+        },
+        "variety-41": {
+          "asked": 64,
+          "exact": 37,
+          "invalid": 0,
+          "all": {
+            "correct": 32,
+            "wrong": 13,
+            "declined": 19,
+            "pairs": 5
+          },
+          "primary": {
+            "correct": 23,
+            "wrong": 11,
+            "declined": 14,
+            "pairs": 5
+          },
+          "selected": {
+            "transfer/0/0/0/0": "0",
+            "transfer/0/0/0/1": "0",
+            "transfer/0/0/1/0": null,
+            "transfer/0/0/1/1": "0",
+            "transfer/0/0/2/0": "0",
+            "transfer/0/0/2/1": null,
+            "transfer/0/0/3/0": "0",
+            "transfer/0/0/3/1": "0",
+            "transfer/0/0/4/0": null,
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": null,
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "0",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": "2",
+            "transfer/0/0/7/1": "0",
+            "transfer/0/0/8/0": "1",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "0",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": null,
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "0",
+            "transfer/0/0/12/1": "0",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": "1",
+            "transfer/0/0/14/0": "0",
+            "transfer/0/0/14/1": "0",
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": "0",
+            "transfer/0/1/0/1": "0",
+            "transfer/0/1/1/0": null,
+            "transfer/0/1/1/1": null,
+            "transfer/0/1/2/0": "0",
+            "transfer/0/1/2/1": null,
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "0",
+            "transfer/0/1/4/0": null,
+            "transfer/0/1/4/1": "2",
+            "transfer/0/1/5/0": null,
+            "transfer/0/1/5/1": null,
+            "transfer/0/1/6/0": "0",
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": "2",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "0",
+            "transfer/0/1/9/0": "0",
+            "transfer/0/1/9/1": "0",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": "0",
+            "transfer/0/1/11/0": "2",
+            "transfer/0/1/11/1": null,
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "0",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "0",
+            "transfer/0/1/14/1": "0",
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": "0"
+          }
+        }
+      }
+    },
+    "twin-43": {
+      "quiz": {
+        "pairs": 2,
+        "solved": [
+          [
+            "0",
+            "5",
+            "1"
+          ],
+          [
+            "2",
+            "5",
+            "1"
+          ]
+        ],
+        "correct": 273,
+        "agree": 149,
+        "differ": 124,
+        "invalid": 0
+      },
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": []
+      },
+      "downstream": {
+        "base": {
+          "asked": 60,
+          "exact": 28,
+          "invalid": 2,
+          "all": {
+            "correct": 18,
+            "wrong": 28,
+            "declined": 18,
+            "pairs": 0
+          },
+          "primary": {
+            "correct": 15,
+            "wrong": 19,
+            "declined": 14,
+            "pairs": 0
+          },
+          "selected": {
+            "transfer/0/0/0/0": "2",
+            "transfer/0/0/0/1": null,
+            "transfer/0/0/1/0": "2",
+            "transfer/0/0/1/1": "2",
+            "transfer/0/0/2/0": "2",
+            "transfer/0/0/2/1": "2",
+            "transfer/0/0/3/0": "1",
+            "transfer/0/0/3/1": "1",
+            "transfer/0/0/4/0": "1",
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": "0",
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "2",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": "0",
+            "transfer/0/0/8/0": "2",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "1",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": "0",
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "2",
+            "transfer/0/0/12/1": "1",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": null,
+            "transfer/0/0/14/0": "2",
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": "1",
+            "transfer/0/1/0/1": null,
+            "transfer/0/1/1/0": null,
+            "transfer/0/1/1/1": "2",
+            "transfer/0/1/2/0": null,
+            "transfer/0/1/2/1": "2",
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "2",
+            "transfer/0/1/4/0": "1",
+            "transfer/0/1/4/1": "1",
+            "transfer/0/1/5/0": null,
+            "transfer/0/1/5/1": "0",
+            "transfer/0/1/6/0": "2",
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": "2",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "1",
+            "transfer/0/1/9/0": "1",
+            "transfer/0/1/9/1": "1",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": null,
+            "transfer/0/1/11/0": "0",
+            "transfer/0/1/11/1": "2",
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "1",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "1",
+            "transfer/0/1/14/1": null,
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": null
+          }
+        },
+        "variety-41": {
+          "asked": 64,
+          "exact": 35,
+          "invalid": 2,
+          "all": {
+            "correct": 31,
+            "wrong": 8,
+            "declined": 25,
+            "pairs": 5
+          },
+          "primary": {
+            "correct": 23,
+            "wrong": 7,
+            "declined": 18,
+            "pairs": 5
+          },
+          "selected": {
+            "transfer/0/0/0/0": "0",
+            "transfer/0/0/0/1": null,
+            "transfer/0/0/1/0": null,
+            "transfer/0/0/1/1": "0",
+            "transfer/0/0/2/0": "2",
+            "transfer/0/0/2/1": null,
+            "transfer/0/0/3/0": "0",
+            "transfer/0/0/3/1": "0",
+            "transfer/0/0/4/0": null,
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": null,
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "2",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": "0",
+            "transfer/0/0/8/0": "1",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "0",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": null,
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "0",
+            "transfer/0/0/12/1": "0",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": "1",
+            "transfer/0/0/14/0": "0",
+            "transfer/0/0/14/1": "0",
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": "0",
+            "transfer/0/1/0/1": null,
+            "transfer/0/1/1/0": null,
+            "transfer/0/1/1/1": "0",
+            "transfer/0/1/2/0": null,
+            "transfer/0/1/2/1": null,
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "0",
+            "transfer/0/1/4/0": null,
+            "transfer/0/1/4/1": "2",
+            "transfer/0/1/5/0": "2",
+            "transfer/0/1/5/1": null,
+            "transfer/0/1/6/0": null,
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": null,
+            "transfer/0/1/7/1": null,
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "0",
+            "transfer/0/1/9/0": "0",
+            "transfer/0/1/9/1": "0",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": "0",
+            "transfer/0/1/11/0": null,
+            "transfer/0/1/11/1": null,
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "0",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "0",
+            "transfer/0/1/14/1": "0",
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": "0"
+          }
+        }
+      }
+    },
+    "shuffled-43": {
+      "quiz": {
+        "pairs": 24,
+        "solved": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "4",
+            "0"
+          ],
+          [
+            "0",
+            "4",
+            "1"
+          ],
+          [
+            "0",
+            "5",
+            "1"
+          ],
+          [
+            "0",
+            "7",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "2",
+            "0"
+          ],
+          [
+            "1",
+            "4",
+            "1"
+          ],
+          [
+            "1",
+            "5",
+            "0"
+          ],
+          [
+            "1",
+            "5",
+            "1"
+          ],
+          [
+            "1",
+            "7",
+            "0"
+          ],
+          [
+            "1",
+            "7",
+            "1"
+          ],
+          [
+            "2",
+            "0",
+            "0"
+          ],
+          [
+            "2",
+            "0",
+            "1"
+          ],
+          [
+            "2",
+            "4",
+            "1"
+          ],
+          [
+            "2",
+            "5",
+            "0"
+          ],
+          [
+            "2",
+            "5",
+            "1"
+          ],
+          [
+            "2",
+            "7",
+            "0"
+          ],
+          [
+            "2",
+            "7",
+            "1"
+          ],
+          [
+            "3",
+            "4",
+            "0"
+          ],
+          [
+            "3",
+            "5",
+            "1"
+          ],
+          [
+            "3",
+            "7",
+            "0"
+          ],
+          [
+            "3",
+            "7",
+            "1"
+          ]
+        ],
+        "correct": 352,
+        "agree": 174,
+        "differ": 178,
+        "invalid": 0
+      },
+      "arc": {
+        "total": 32,
+        "correct": 32,
+        "missed": []
+      },
+      "downstream": {
+        "base": {
+          "asked": 60,
+          "exact": 37,
+          "invalid": 0,
+          "all": {
+            "correct": 21,
+            "wrong": 25,
+            "declined": 18,
+            "pairs": 0
+          },
+          "primary": {
+            "correct": 15,
+            "wrong": 18,
+            "declined": 15,
+            "pairs": 0
+          },
+          "selected": {
+            "transfer/0/0/0/0": "2",
+            "transfer/0/0/0/1": null,
+            "transfer/0/0/1/0": "2",
+            "transfer/0/0/1/1": "2",
+            "transfer/0/0/2/0": "1",
+            "transfer/0/0/2/1": null,
+            "transfer/0/0/3/0": "1",
+            "transfer/0/0/3/1": "1",
+            "transfer/0/0/4/0": "0",
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": "2",
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "1",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": null,
+            "transfer/0/0/7/1": "0",
+            "transfer/0/0/8/0": "2",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "1",
+            "transfer/0/0/9/1": "2",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": "0",
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "2",
+            "transfer/0/0/12/1": "1",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": null,
+            "transfer/0/0/14/0": "2",
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": null,
+            "transfer/0/1/0/0": "1",
+            "transfer/0/1/0/1": "2",
+            "transfer/0/1/1/0": "2",
+            "transfer/0/1/1/1": "2",
+            "transfer/0/1/2/0": "2",
+            "transfer/0/1/2/1": null,
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "2",
+            "transfer/0/1/4/0": "0",
+            "transfer/0/1/4/1": "1",
+            "transfer/0/1/5/0": "2",
+            "transfer/0/1/5/1": "0",
+            "transfer/0/1/6/0": null,
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": null,
+            "transfer/0/1/7/1": "1",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "1",
+            "transfer/0/1/9/0": "1",
+            "transfer/0/1/9/1": "1",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": null,
+            "transfer/0/1/11/0": "0",
+            "transfer/0/1/11/1": "0",
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "1",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "1",
+            "transfer/0/1/14/1": null,
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": null
+          }
+        },
+        "variety-41": {
+          "asked": 64,
+          "exact": 43,
+          "invalid": 0,
+          "all": {
+            "correct": 39,
+            "wrong": 12,
+            "declined": 13,
+            "pairs": 6
+          },
+          "primary": {
+            "correct": 26,
+            "wrong": 10,
+            "declined": 12,
+            "pairs": 4
+          },
+          "selected": {
+            "transfer/0/0/0/0": "0",
+            "transfer/0/0/0/1": "0",
+            "transfer/0/0/1/0": null,
+            "transfer/0/0/1/1": "0",
+            "transfer/0/0/2/0": "0",
+            "transfer/0/0/2/1": "0",
+            "transfer/0/0/3/0": "0",
+            "transfer/0/0/3/1": "0",
+            "transfer/0/0/4/0": "0",
+            "transfer/0/0/4/1": "0",
+            "transfer/0/0/5/0": "2",
+            "transfer/0/0/5/1": null,
+            "transfer/0/0/6/0": "0",
+            "transfer/0/0/6/1": null,
+            "transfer/0/0/7/0": "2",
+            "transfer/0/0/7/1": "0",
+            "transfer/0/0/8/0": "1",
+            "transfer/0/0/8/1": "1",
+            "transfer/0/0/9/0": "0",
+            "transfer/0/0/9/1": "1",
+            "transfer/0/0/10/0": "2",
+            "transfer/0/0/10/1": null,
+            "transfer/0/0/11/0": null,
+            "transfer/0/0/11/1": null,
+            "transfer/0/0/12/0": "0",
+            "transfer/0/0/12/1": "0",
+            "transfer/0/0/13/0": "0",
+            "transfer/0/0/13/1": "1",
+            "transfer/0/0/14/0": "0",
+            "transfer/0/0/14/1": null,
+            "transfer/0/0/15/0": "0",
+            "transfer/0/0/15/1": "1",
+            "transfer/0/1/0/0": "0",
+            "transfer/0/1/0/1": "0",
+            "transfer/0/1/1/0": "0",
+            "transfer/0/1/1/1": "0",
+            "transfer/0/1/2/0": "0",
+            "transfer/0/1/2/1": "0",
+            "transfer/0/1/3/0": "1",
+            "transfer/0/1/3/1": "0",
+            "transfer/0/1/4/0": "0",
+            "transfer/0/1/4/1": "2",
+            "transfer/0/1/5/0": null,
+            "transfer/0/1/5/1": null,
+            "transfer/0/1/6/0": "0",
+            "transfer/0/1/6/1": null,
+            "transfer/0/1/7/0": "0",
+            "transfer/0/1/7/1": "0",
+            "transfer/0/1/8/0": "1",
+            "transfer/0/1/8/1": "0",
+            "transfer/0/1/9/0": "0",
+            "transfer/0/1/9/1": "0",
+            "transfer/0/1/10/0": null,
+            "transfer/0/1/10/1": "0",
+            "transfer/0/1/11/0": null,
+            "transfer/0/1/11/1": null,
+            "transfer/0/1/12/0": "2",
+            "transfer/0/1/12/1": "0",
+            "transfer/0/1/13/0": "0",
+            "transfer/0/1/13/1": "1",
+            "transfer/0/1/14/0": "0",
+            "transfer/0/1/14/1": "2",
+            "transfer/0/1/15/0": "0",
+            "transfer/0/1/15/1": "0"
+          }
+        }
+      }
+    }
+  }
+}

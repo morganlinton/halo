@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Give the analyst one number · Metric Twins</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ed;color:#153b34;font:18px/1.55 system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:clamp(18px,5vw,52px)}header,small{font:600 13px/1.5 ui-monospace,monospace;letter-spacing:.04em}
+h1,h2{font:normal clamp(38px,6vw,70px)/1.07 Georgia;letter-spacing:-.025em;margin:24px 0 14px}h2{font-size:30px}
+p{max-width:72ch}button,input,select{font:inherit;max-width:100%;padding:10px 14px;border:1px solid #146455;border-radius:7px;background:white;color:#114f45;margin:5px 4px 5px 0}
+button,summary{cursor:pointer}button.main{background:#09493e;color:white}input{width:155px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+article,details{background:white;border:1px solid #d2d9ce;border-radius:12px;padding:18px;min-width:0}
+strong.score{display:block;font:normal 46px/1.25 Georgia;margin:9px 0}.ok{color:#00644d}.bad{color:#a43718}
+table{width:100%;border-collapse:collapse}td,th{padding:9px 4px;text-align:right;border-bottom:1px solid #c9d4ca}td:first-child,th:first-child{text-align:left}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 ui-monospace,monospace}footer{font-size:15px;margin-top:40px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}table{font-size:15px}button,input,select{font-size:16px}}
+</style>
+<main><header>MORGAN LINTON &nbsp; / &nbsp; METRIC TWINS &nbsp; / &nbsp; WHITE CIRCLE HALO COMPETITION</header>
+<h1>Give the analyst one number.</h1>
+<p>Seven versions of Glimmer tried to write a dashboard calculation. We found a tiny example where their answers disagree. Tell them what this one issue should contribute, and see which calculation survives.</p>
+<article><small>THE REQUEST</small><p id="question"></p><table><thead><tr><th>Attempt</th><th>Tests</th><th>Tokens</th></tr></thead><tbody id="attempts"></tbody></table>
+<p>Green means success. Use only the backup the request specifies. For a share, enter 1 if this issue qualifies and 0 otherwise.</p>
+<label for="value">Your number</label><br><input id="value" type="text" inputmode="decimal" autocomplete="off">
+<button class="main" id="apply">Check this answer</button><button id="show">Use the reference</button><p id="note" role="status"></p></article>
+<div class="grid" aria-live="polite"><article><small>VOTE ALONE</small><div id="before"></div></article><article><small>WITH YOUR EXAMPLE</small><div id="after"></div></article></div>
+<details><summary>See all seven calculations</summary><div id="all"></div></details>
+<h2>Try another request</h2>
+<label for="pick">Choose any of the 80 recorded questions</label><br><select id="pick"></select>
+<p>The vote groups queries that agree across 256 examples. Ties favor a shorter answer, then a fixed ordering. A reply removes candidates that give a different number. The remaining queries vote again. A matching number can still come from the wrong rule.</p>
+<h2>How often did this help?</h2>
+<p>For this experiment a simulator always supplied the exact number. On the 48 Variety questions, the vote got 21 right. One targeted check got 29 right, 11 wrong and declined eight. With a random example the mean was about 24 right. On the earlier 32 questions the targeted check raised correct answers from 14 to 20.</p>
+<p>I chose the opening example after seeing the scores. The seven candidates include original Glimmer and six Halo-trained versions. The sets differ between quizzes. Each candidate writes a short rule. Software handles pairing attempts and weighting tasks. The scores measure whether both agents’ results match on every synthetic history. No human replies were used to compute them.</p>
+<footer>Recorded predictions · Meta Muse Glimmer 30B · Runs locally without uploads</footer></main>
+<script>
+const data=/*DATA*/null,el=id=>document.getElementById(id),first='variety/fresh/0/1/0/1'
+function node(tag,t){const n=document.createElement(tag);n.textContent=t;return n}
+function card(id,name){
+ const box=el(id),r=data[el('pick').value];box.replaceChildren()
+ if(!name){box.append(node('p','No candidate matches. Ask for a review.'));return}
+ const n=r.correct[name],score=node('strong',n+' / 20');score.className='score '+(n===20?'ok':'bad')
+ box.append(score,node('div','Histories correct · '+name),node('pre',r.sql[name]))
+}
+function draw(){
+ const r=data[el('pick').value];el('question').textContent=r.question;el('attempts').replaceChildren()
+ r.example.attempts.forEach(([ok,c],i)=>{const tr=node('tr','');for(const v of [['Opening','Same agent backup','Other agent backup'][i],ok?'Green':'Red',c])tr.append(node('td',v));el('attempts').append(tr)})
+ card('before',r.vote);el('after').replaceChildren(node('p','Enter one number to select a calculation.'))
+ el('value').value='';el('note').textContent='';el('all').replaceChildren()
+ for(const [name,sql] of Object.entries(r.sql))el('all').append(node('p',name+' · Example answer '+(r.example.suggestions[name]??'unusable')+' · '+r.correct[name]+'/20 histories'),node('pre',sql))
+}
+function apply(){
+ const r=data[el('pick').value],s=el('value').value.trim(),n=Number(s)
+ if(!s||!Number.isFinite(n)){el('note').textContent='Enter a number first.';return}
+ const pick=Object.entries(r.options).find(([v])=>Number(v)===n)
+ card('after',pick?.[1]);el('note').textContent=el('pick').value===first?'The opener costs 2. The other agent fixes it for 3. One successful run adds 90. The total is 95.':'The reference contribution is '+r.example.reply+'.'
+}
+for(const [i,[k,r]] of Object.entries(Object.entries(data))){const opt=node('option',(Number(i)+1)+' · '+k.split('/')[0]+' · '+r.question);opt.value=k;el('pick').append(opt)}
+el('pick').value=first;el('pick').onchange=draw;el('apply').onclick=apply
+el('show').onclick=()=>{el('value').value=String(data[el('pick').value].example.reply);apply()}
+el('value').onkeydown=e=>{if(e.key==='Enter')apply()};draw()
+</script></html>

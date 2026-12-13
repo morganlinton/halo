@@ -1,0 +1,162 @@
+{
+  "hard-basket_value-0": {
+    "question": "For April 2023 receipts containing boots, how many cents were spent on all items on those receipts?",
+    "fixtures": {
+      "coincident": {
+        "expected": 4000,
+        "base": 4000,
+        "smoke": 4000
+      },
+      "boundary": {
+        "expected": 18200,
+        "base": 16000,
+        "smoke": 16000
+      },
+      "empty_april": {
+        "expected": 0,
+        "base": null,
+        "smoke": null
+      }
+    }
+  },
+  "hard-basket_value-1": {
+    "question": "For April 2023 receipts containing boots, how many cents were spent on boots on those receipts?",
+    "fixtures": {
+      "coincident": {
+        "expected": 4000,
+        "base": 4000,
+        "smoke": 4000
+      },
+      "boundary": {
+        "expected": 16000,
+        "base": 16000,
+        "smoke": 16000
+      },
+      "empty_april": {
+        "expected": 0,
+        "base": null,
+        "smoke": null
+      }
+    }
+  },
+  "hard-first_day-0": {
+    "question": "How many customers bought boots on their first-ever shopping day, with that day in April 2023? Count a customer once if any receipt that day qualifies.",
+    "fixtures": {
+      "coincident": {
+        "expected": 1,
+        "base": 1,
+        "smoke": 1
+      },
+      "boundary": {
+        "expected": 2,
+        "base": 2,
+        "smoke": 1
+      },
+      "empty_april": {
+        "expected": 0,
+        "base": 0,
+        "smoke": 0
+      }
+    }
+  },
+  "hard-first_day-1": {
+    "question": "How many customers bought boots on their first-ever boots shopping day, with that day in April 2023? Count a customer once if any receipt that day qualifies.",
+    "fixtures": {
+      "coincident": {
+        "expected": 1,
+        "base": 1,
+        "smoke": 1
+      },
+      "boundary": {
+        "expected": 3,
+        "base": 3,
+        "smoke": 3
+      },
+      "empty_april": {
+        "expected": 0,
+        "base": 0,
+        "smoke": 0
+      }
+    }
+  },
+  "hard-daily_spend-0": {
+    "question": "What was the average spending in cents per shopping day in April 2023, giving each shopper equal weight? Combine same-day receipts per shopper, include only days they shopped, and round only the final answer to the nearest cent.",
+    "fixtures": {
+      "coincident": {
+        "expected": 4000.0,
+        "base": 4000.0,
+        "smoke": 4000.0
+      },
+      "boundary": {
+        "expected": 5333.0,
+        "base": 5500.0,
+        "smoke": 5500.0
+      },
+      "empty_april": {
+        "expected": null,
+        "base": null,
+        "smoke": null
+      }
+    }
+  },
+  "hard-daily_spend-1": {
+    "question": "What was the average spending in cents per shopping day in April 2023, giving each shopper-day equal weight? Combine same-day receipts per shopper, include only days they shopped, and round only the final answer to the nearest cent.",
+    "fixtures": {
+      "coincident": {
+        "expected": 4000.0,
+        "base": 4000.0,
+        "smoke": 4000.0
+      },
+      "boundary": {
+        "expected": 5500.0,
+        "base": 5500.0,
+        "smoke": 5500.0
+      },
+      "empty_april": {
+        "expected": null,
+        "base": null,
+        "smoke": null
+      }
+    }
+  },
+  "hard-refund_value-0": {
+    "question": "For receipts containing boots, total all refund payments in cents. Include a payment if the receipt was issued in April 2023, regardless of the payment date.",
+    "fixtures": {
+      "coincident": {
+        "expected": 1000,
+        "base": 1000,
+        "smoke": 1000
+      },
+      "boundary": {
+        "expected": 3600,
+        "base": 6700,
+        "smoke": 6700
+      },
+      "empty_april": {
+        "expected": 0,
+        "base": null,
+        "smoke": null
+      }
+    }
+  },
+  "hard-refund_value-1": {
+    "question": "For receipts containing boots, total all refund payments in cents. Include a payment if the refund was issued in April 2023, regardless of the receipt date.",
+    "fixtures": {
+      "coincident": {
+        "expected": 1000,
+        "base": 1000,
+        "smoke": null
+      },
+      "boundary": {
+        "expected": 2900,
+        "base": 2980,
+        "smoke": null
+      },
+      "empty_april": {
+        "expected": 0,
+        "base": null,
+        "smoke": null
+      }
+    }
+  }
+}

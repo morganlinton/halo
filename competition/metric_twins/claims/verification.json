@@ -1,0 +1,30 @@
+{
+  "ruff check .": "All checks passed!",
+  "python3 -m pytest -q --import-mode=importlib competition/metric_twins": "190 passed, 3 warnings, 11 subtests passed in 80.93s (0:01:20)",
+  "bash competition/metric_twins/claims/replay.sh /tmp/replay": "All five reports matched. Open receipts.html, green.html and values.html in the output directory.",
+  "pages": {
+    "receipts.html": "839a779c8d7632542aa5f37e70b043f86c3a2f46d738092fa56fb4f55bc23691",
+    "green.html": "e68e39b04f14a1ae569d006f8c89ffcc49b079e771d1dccd0a30ef578406a5ca",
+    "values.html": "e26afbf770b844cda14b8f48b54c0b44c9114c62e310cd85361a7433ec793444",
+    "comparison.html": "f5de76de5baa6d05294c724d402bd7e8c92d934170065d69dc140bb44fcb571b"
+  },
+  "commit": "4be7c99b2e71728c9a1bf6e2a9caab0130cfb4c0",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "local": "Fresh private clone passed lint, 190 project tests and 11 subtests. All five reports and four generated pages matched the pinned image. Modal returned the result before the final log stream timed out.",
+  "scope": "Project suite only. The earlier repository convention failures are recorded in effort/audit/retry_lab/image_checks.json.",
+  "consistency_replay": {
+    "ruff check .": "All checks passed!",
+    "python3 -m pytest -q --import-mode=importlib competition/metric_twins": "194 passed, 3 warnings, 11 subtests passed in 78.44s (0:01:18)",
+    "bash competition/metric_twins/claims/replay.sh /tmp/replay": "All six reports matched. Open lesson.html for the training walkthrough.",
+    "pages": {
+      "receipts.html": "839a779c8d7632542aa5f37e70b043f86c3a2f46d738092fa56fb4f55bc23691",
+      "green.html": "e68e39b04f14a1ae569d006f8c89ffcc49b079e771d1dccd0a30ef578406a5ca",
+      "values.html": "e26afbf770b844cda14b8f48b54c0b44c9114c62e310cd85361a7433ec793444",
+      "comparison.html": "f5de76de5baa6d05294c724d402bd7e8c92d934170065d69dc140bb44fcb571b",
+      "lesson.html": "03da80ba2bb5cfdeaf318d4b69f605bfa6fd2e965c3591167ccc0dc2688fd876"
+    },
+    "commit": "887d02e2826112a3a039d6b057a2bfad38dfe4f1",
+    "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+    "local": "A fresh private clone passed lint, 194 tests and 11 subtests. Six reports matched the archive and all five pages matched the image byte for byte. This replay uses saved model predictions."
+  }
+}

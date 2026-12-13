@@ -1,0 +1,34 @@
+{
+  "all": {
+    "comparisons": 190,
+    "ties_on_either_metric": 0,
+    "strict_reversals": 4,
+    "reversals_both_margins_at_least_one_point": 1,
+    "aliases_with_enough_observations": 20,
+    "median_within_alias_gap": 0.07297479197258933
+  },
+  "same_scaffold": {
+    "comparisons": 153,
+    "ties_on_either_metric": 18,
+    "strict_reversals": 8,
+    "reversals_both_margins_at_least_one_point": 0,
+    "aliases_with_enough_observations": 20,
+    "median_within_alias_gap": 0.07297479197258933
+  },
+  "swaa": {
+    "comparisons": 153,
+    "ties_on_either_metric": 46,
+    "strict_reversals": 12,
+    "reversals_both_margins_at_least_one_point": 0,
+    "aliases_with_enough_observations": 18,
+    "median_within_alias_gap": 0.007828282828282828
+  },
+  "minimum_100": {
+    "comparisons": 154,
+    "ties_on_either_metric": 0,
+    "strict_reversals": 2,
+    "reversals_both_margins_at_least_one_point": 0,
+    "aliases_with_enough_observations": 20,
+    "median_within_alias_gap": 0.07297479197258933
+  }
+}

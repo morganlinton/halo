@@ -1,0 +1,350 @@
+{
+  "first-adapter": {
+    "exact": {
+      "blind": {
+        "accepted_false": 0,
+        "different": 21,
+        "equivalent": 11,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 0,
+        "unsupported": 0,
+        "verified_equivalent": 11,
+        "wrong_done": 21
+      },
+      "delete": {
+        "accepted_false": 0,
+        "different": 0,
+        "equivalent": 16,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 16,
+        "unsupported": 0,
+        "verified_equivalent": 16,
+        "wrong_done": 0
+      },
+      "legacy": {
+        "accepted_false": 0,
+        "different": 0,
+        "equivalent": 64,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 64,
+        "unsupported": 0,
+        "verified_equivalent": 64,
+        "wrong_done": 0
+      },
+      "reverse": {
+        "accepted_false": 0,
+        "different": 0,
+        "equivalent": 32,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 32,
+        "unsupported": 0,
+        "verified_equivalent": 32,
+        "wrong_done": 0
+      }
+    },
+    "same_actions": true,
+    "same_scores": true,
+    "totals": {
+      "blind": {
+        "both_targeted": 0,
+        "complete": 0,
+        "correct_prediction": 32,
+        "false_done": 21,
+        "invalid": 0,
+        "predicted": 32,
+        "reprobed": 0,
+        "solved": 11,
+        "supported": 0,
+        "targeted": 8,
+        "timeout": 0,
+        "unchecked": 0,
+        "verified": 11,
+        "wrong_prediction_done": 0
+      },
+      "delete": {
+        "complete": 4,
+        "correct_prediction": 16,
+        "false_done": 0,
+        "invalid": 0,
+        "predicted": 16,
+        "reprobed": 16,
+        "solved": 16,
+        "supported": 16,
+        "targeted": 16,
+        "timeout": 0,
+        "unchecked": 0,
+        "verified": 16,
+        "wrong_prediction_done": 0
+      },
+      "legacy": {
+        "complete": 16,
+        "correct_prediction": 64,
+        "false_done": 0,
+        "invalid": 0,
+        "predicted": 64,
+        "reprobed": 64,
+        "solved": 64,
+        "supported": 64,
+        "targeted": 64,
+        "timeout": 0,
+        "unchecked": 0,
+        "verified": 64,
+        "wrong_prediction_done": 0
+      },
+      "reverse": {
+        "both_targeted": 16,
+        "complete": 8,
+        "correct_prediction": 32,
+        "false_done": 0,
+        "invalid": 0,
+        "predicted": 32,
+        "reprobed": 32,
+        "solved": 32,
+        "supported": 32,
+        "targeted": 32,
+        "timeout": 0,
+        "unchecked": 0,
+        "verified": 32,
+        "wrong_prediction_done": 0
+      }
+    }
+  },
+  "first-base": {
+    "exact": {
+      "blind": {
+        "accepted_false": 0,
+        "different": 24,
+        "equivalent": 8,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 0,
+        "unsupported": 0,
+        "verified_equivalent": 0,
+        "wrong_done": 0
+      },
+      "delete": {
+        "accepted_false": 0,
+        "different": 12,
+        "equivalent": 4,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 0,
+        "unsupported": 0,
+        "verified_equivalent": 0,
+        "wrong_done": 0
+      },
+      "legacy": {
+        "accepted_false": 0,
+        "different": 48,
+        "equivalent": 16,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 0,
+        "unsupported": 0,
+        "verified_equivalent": 0,
+        "wrong_done": 0
+      },
+      "reverse": {
+        "accepted_false": 0,
+        "different": 24,
+        "equivalent": 8,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 0,
+        "unsupported": 0,
+        "verified_equivalent": 0,
+        "wrong_done": 0
+      }
+    },
+    "totals": {
+      "blind": {
+        "both_targeted": 0,
+        "complete": 0,
+        "correct_prediction": 4,
+        "false_done": 0,
+        "invalid": 220,
+        "predicted": 4,
+        "reprobed": 0,
+        "solved": 8,
+        "supported": 0,
+        "targeted": 0,
+        "timeout": 32,
+        "unchecked": 0,
+        "verified": 0,
+        "wrong_prediction_done": 0
+      },
+      "delete": {
+        "complete": 0,
+        "correct_prediction": 0,
+        "false_done": 0,
+        "invalid": 112,
+        "predicted": 0,
+        "reprobed": 0,
+        "solved": 4,
+        "supported": 0,
+        "targeted": 0,
+        "timeout": 16,
+        "unchecked": 0,
+        "verified": 0,
+        "wrong_prediction_done": 0
+      },
+      "legacy": {
+        "complete": 0,
+        "correct_prediction": 4,
+        "false_done": 0,
+        "invalid": 440,
+        "predicted": 8,
+        "reprobed": 0,
+        "solved": 16,
+        "supported": 0,
+        "targeted": 0,
+        "timeout": 64,
+        "unchecked": 0,
+        "verified": 0,
+        "wrong_prediction_done": 0
+      },
+      "reverse": {
+        "both_targeted": 0,
+        "complete": 0,
+        "correct_prediction": 4,
+        "false_done": 0,
+        "invalid": 220,
+        "predicted": 4,
+        "reprobed": 0,
+        "solved": 8,
+        "supported": 0,
+        "targeted": 0,
+        "timeout": 32,
+        "unchecked": 0,
+        "verified": 0,
+        "wrong_prediction_done": 0
+      }
+    }
+  },
+  "scope-adapter": {
+    "exact": {
+      "revealing": {
+        "accepted_false": 0,
+        "different": 0,
+        "equivalent": 64,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 64,
+        "unsupported": 0,
+        "verified_equivalent": 64,
+        "wrong_done": 0
+      },
+      "simple": {
+        "accepted_false": 0,
+        "different": 0,
+        "equivalent": 64,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 64,
+        "unsupported": 0,
+        "verified_equivalent": 64,
+        "wrong_done": 0
+      }
+    },
+    "same_actions": true,
+    "same_scores": true,
+    "totals": {
+      "revealing": {
+        "both_targeted": 32,
+        "complete": 16,
+        "correct_prediction": 64,
+        "false_done": 0,
+        "invalid": 0,
+        "predicted": 64,
+        "reprobed": 64,
+        "solved": 64,
+        "supported": 64,
+        "targeted": 64,
+        "timeout": 0,
+        "unchecked": 0,
+        "verified": 64,
+        "wrong_prediction_done": 0
+      },
+      "simple": {
+        "both_targeted": 32,
+        "complete": 16,
+        "correct_prediction": 64,
+        "false_done": 0,
+        "invalid": 0,
+        "predicted": 64,
+        "reprobed": 64,
+        "solved": 64,
+        "supported": 64,
+        "targeted": 64,
+        "timeout": 0,
+        "unchecked": 0,
+        "verified": 64,
+        "wrong_prediction_done": 0
+      }
+    }
+  },
+  "scope-base": {
+    "exact": {
+      "revealing": {
+        "accepted_false": 0,
+        "different": 48,
+        "equivalent": 16,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 0,
+        "unsupported": 0,
+        "verified_equivalent": 0,
+        "wrong_done": 0
+      },
+      "simple": {
+        "accepted_false": 0,
+        "different": 48,
+        "equivalent": 16,
+        "example_only_done": 0,
+        "fixture_miss": 0,
+        "supported_equivalent": 0,
+        "unsupported": 0,
+        "verified_equivalent": 0,
+        "wrong_done": 0
+      }
+    },
+    "totals": {
+      "revealing": {
+        "both_targeted": 0,
+        "complete": 0,
+        "correct_prediction": 16,
+        "false_done": 0,
+        "invalid": 432,
+        "predicted": 16,
+        "reprobed": 0,
+        "solved": 16,
+        "supported": 0,
+        "targeted": 0,
+        "timeout": 64,
+        "unchecked": 0,
+        "verified": 0,
+        "wrong_prediction_done": 0
+      },
+      "simple": {
+        "both_targeted": 0,
+        "complete": 0,
+        "correct_prediction": 8,
+        "false_done": 0,
+        "invalid": 440,
+        "predicted": 8,
+        "reprobed": 0,
+        "solved": 16,
+        "supported": 0,
+        "targeted": 0,
+        "timeout": 64,
+        "unchecked": 0,
+        "verified": 0,
+        "wrong_prediction_done": 0
+      }
+    }
+  }
+}

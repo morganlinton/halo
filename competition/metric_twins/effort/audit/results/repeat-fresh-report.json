@@ -1,0 +1,538 @@
+{
+  "summary": {
+    "answerable_pair_accuracy": {
+      "correct": 14,
+      "total": 24,
+      "rate": 0.5833333333333334
+    },
+    "answerable_single_accuracy": {
+      "correct": 37,
+      "total": 48,
+      "rate": 0.7708333333333334
+    },
+    "clarification_accuracy": {
+      "correct": 0,
+      "total": 0,
+      "rate": null
+    },
+    "false_clarifications": {
+      "correct": 0,
+      "total": 48,
+      "rate": 0.0
+    },
+    "valid_sql_per_answerable": {
+      "correct": 48,
+      "total": 48,
+      "rate": 1.0
+    },
+    "valid_sql_per_attempt": {
+      "correct": 48,
+      "total": 48,
+      "rate": 1.0
+    },
+    "failures": {
+      "wrong_result": 11
+    },
+    "pairs_by_topic": {
+      "retry": [
+        4,
+        6
+      ],
+      "review": [
+        6,
+        6
+      ],
+      "cost": [
+        2,
+        6
+      ],
+      "rate": [
+        2,
+        6
+      ]
+    },
+    "pairs_by_schema_family": {
+      "campaign": [
+        7,
+        12
+      ],
+      "attempt_meta": [
+        7,
+        12
+      ]
+    }
+  },
+  "details": [
+    {
+      "id": "test-campaign-0-retry-0",
+      "topic": "retry",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-0-retry-1",
+      "topic": "retry",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-0-review-0",
+      "topic": "review",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-0-review-1",
+      "topic": "review",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-0-cost-0",
+      "topic": "cost",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-0-cost-1",
+      "topic": "cost",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "retries"
+      ]
+    },
+    {
+      "id": "test-campaign-0-rate-0",
+      "topic": "rate",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-0-rate-1",
+      "topic": "rate",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "simple",
+        "mixed",
+        "retries"
+      ]
+    },
+    {
+      "id": "test-campaign-1-retry-0",
+      "topic": "retry",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-1-retry-1",
+      "topic": "retry",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "simple",
+        "mixed",
+        "retries"
+      ]
+    },
+    {
+      "id": "test-campaign-1-review-0",
+      "topic": "review",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-1-review-1",
+      "topic": "review",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-1-cost-0",
+      "topic": "cost",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-1-cost-1",
+      "topic": "cost",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-1-rate-0",
+      "topic": "rate",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-1-rate-1",
+      "topic": "rate",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-2-retry-0",
+      "topic": "retry",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-2-retry-1",
+      "topic": "retry",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-2-review-0",
+      "topic": "review",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-2-review-1",
+      "topic": "review",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-2-cost-0",
+      "topic": "cost",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-2-cost-1",
+      "topic": "cost",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "retries"
+      ]
+    },
+    {
+      "id": "test-campaign-2-rate-0",
+      "topic": "rate",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-campaign-2-rate-1",
+      "topic": "rate",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "simple",
+        "mixed",
+        "retries"
+      ]
+    },
+    {
+      "id": "test-attempt_meta-0-retry-0",
+      "topic": "retry",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-0-retry-1",
+      "topic": "retry",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-0-review-0",
+      "topic": "review",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-0-review-1",
+      "topic": "review",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-0-cost-0",
+      "topic": "cost",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "retries"
+      ]
+    },
+    {
+      "id": "test-attempt_meta-0-cost-1",
+      "topic": "cost",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "retries"
+      ]
+    },
+    {
+      "id": "test-attempt_meta-0-rate-0",
+      "topic": "rate",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-0-rate-1",
+      "topic": "rate",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "simple",
+        "mixed",
+        "retries"
+      ]
+    },
+    {
+      "id": "test-attempt_meta-1-retry-0",
+      "topic": "retry",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-1-retry-1",
+      "topic": "retry",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "simple",
+        "mixed",
+        "retries"
+      ]
+    },
+    {
+      "id": "test-attempt_meta-1-review-0",
+      "topic": "review",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-1-review-1",
+      "topic": "review",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-1-cost-0",
+      "topic": "cost",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-1-cost-1",
+      "topic": "cost",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-1-rate-0",
+      "topic": "rate",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-1-rate-1",
+      "topic": "rate",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-2-retry-0",
+      "topic": "retry",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-2-retry-1",
+      "topic": "retry",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-2-review-0",
+      "topic": "review",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-2-review-1",
+      "topic": "review",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-2-cost-0",
+      "topic": "cost",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "retries"
+      ]
+    },
+    {
+      "id": "test-attempt_meta-2-cost-1",
+      "topic": "cost",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-2-rate-0",
+      "topic": "rate",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "test-attempt_meta-2-rate-1",
+      "topic": "rate",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "simple",
+        "mixed",
+        "retries"
+      ]
+    }
+  ]
+}

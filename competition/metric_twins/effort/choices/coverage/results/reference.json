@@ -1,0 +1,196 @@
+{
+  "primary": {
+    "all_sources": {
+      "questions": {
+        "decision": 84,
+        "exact_gaps": 84,
+        "exact_sources": 0,
+        "invalid": 0,
+        "false_complete": 60,
+        "false_missing": 0,
+        "lucky": 84
+      },
+      "pairs": {
+        "decision": {
+          "count": 6,
+          "by_kind": {
+            "stable_complete": 6
+          },
+          "passed": [
+            "4",
+            "10",
+            "16",
+            "22",
+            "28",
+            "34"
+          ]
+        },
+        "exact_gaps": {
+          "count": 6,
+          "by_kind": {
+            "stable_complete": 6
+          },
+          "passed": [
+            "4",
+            "10",
+            "16",
+            "22",
+            "28",
+            "34"
+          ]
+        },
+        "exact_sources": {
+          "count": 0,
+          "by_kind": {},
+          "passed": []
+        }
+      }
+    },
+    "nearest_description": {
+      "questions": {
+        "decision": 86,
+        "exact_gaps": 42,
+        "exact_sources": 20,
+        "invalid": 0,
+        "false_complete": 12,
+        "false_missing": 46,
+        "lucky": 66
+      },
+      "pairs": {
+        "decision": {
+          "count": 11,
+          "by_kind": {
+            "stable_missing": 5,
+            "identity": 2,
+            "meaning": 2,
+            "stable_complete": 2
+          },
+          "passed": [
+            "5",
+            "11",
+            "12",
+            "13",
+            "16",
+            "23",
+            "26",
+            "27",
+            "28",
+            "29",
+            "35"
+          ]
+        },
+        "exact_gaps": {
+          "count": 7,
+          "by_kind": {
+            "identity": 2,
+            "meaning": 2,
+            "stable_complete": 2,
+            "stable_missing": 1
+          },
+          "passed": [
+            "12",
+            "13",
+            "16",
+            "26",
+            "27",
+            "28",
+            "29"
+          ]
+        },
+        "exact_sources": {
+          "count": 5,
+          "by_kind": {
+            "identity": 2,
+            "meaning": 2,
+            "stable_complete": 1
+          },
+          "passed": [
+            "12",
+            "13",
+            "26",
+            "27",
+            "28"
+          ]
+        }
+      }
+    }
+  },
+  "switch": {
+    "all_sources": {
+      "questions": {
+        "decision": 36,
+        "exact_gaps": 34,
+        "exact_sources": 6,
+        "invalid": 0,
+        "false_complete": 28,
+        "false_missing": 0,
+        "lucky": 30
+      },
+      "pairs": {
+        "decision": {
+          "count": 3,
+          "by_kind": {
+            "stable": 3
+          },
+          "passed": [
+            "12",
+            "14",
+            "15"
+          ]
+        },
+        "exact_gaps": {
+          "count": 2,
+          "by_kind": {
+            "stable": 2
+          },
+          "passed": [
+            "12",
+            "15"
+          ]
+        },
+        "exact_sources": {
+          "count": 1,
+          "by_kind": {
+            "stable": 1
+          },
+          "passed": [
+            "15"
+          ]
+        }
+      }
+    },
+    "nearest_description": {
+      "questions": {
+        "decision": 30,
+        "exact_gaps": 20,
+        "exact_sources": 4,
+        "invalid": 0,
+        "false_complete": 18,
+        "false_missing": 16,
+        "lucky": 26
+      },
+      "pairs": {
+        "decision": {
+          "count": 2,
+          "by_kind": {
+            "stable": 2
+          },
+          "passed": [
+            "13",
+            "14"
+          ]
+        },
+        "exact_gaps": {
+          "count": 0,
+          "by_kind": {},
+          "passed": []
+        },
+        "exact_sources": {
+          "count": 0,
+          "by_kind": {},
+          "passed": []
+        }
+      }
+    }
+  }
+}

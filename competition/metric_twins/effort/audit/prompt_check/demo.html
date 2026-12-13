@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Change the example · Metric Twins</title>
+<style>
+*{box-sizing:border-box}body{max-width:1000px;margin:auto;padding:clamp(16px,4vw,44px);background:#f8f6ef;color:#142f32;font:17px/1.5 system-ui,sans-serif}
+h1{font:clamp(36px,6vw,64px)/1.05 Georgia;max-width:18ch;margin:22px 0}p{max-width:71ch}small,label{font-size:14px;font-weight:650}
+select,button{font:inherit;color:inherit;border:1px solid #597171;padding:9px;background:white;border-radius:6px;max-width:100%;cursor:pointer}
+button{margin:5px 4px 5px 0}button[aria-pressed=true]{background:#16484b;color:white}
+section{background:white;border:1px solid #ccd2cc;padding:clamp(13px,2vw,24px);border-radius:12px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:10px}
+article{padding:16px;background:#e3ece4;border-radius:7px;overflow-wrap:anywhere}article[data-good=false]{background:#f9e1d0}
+strong{display:block;font-size:36px;line-height:1.35}#problem{white-space:pre-wrap;font:18px/1.55 system-ui}#guide{font-size:15px}summary{cursor:pointer}footer{border-top:1px solid #bbb;margin-top:28px;padding:20px 0}
+</style>
+<main><small>MORGAN LINTON &nbsp; / &nbsp; WHITE CIRCLE HALO COMPETITION</small>
+<h1>Change the example. Watch the answer.</h1>
+<p>The coding runs below stay fixed. Change the numbers in an unrelated worked example. A reliable analyst should give the same answer.</p>
+<section><small>1 &nbsp; Choose the example Glimmer sees</small><div>
+<button id="a">10 + 6 = 16</button><button id="b">19 + 8 = 27</button><button id="c">Remove example and reword</button></div>
+<details><summary>Exact instructions above the question</summary><p id="guide"></p></details></section>
+<section><small>2 &nbsp; Read the actual question</small><p id="problem"></p>
+<p id="hint">The opener is cheaper than the same agent’s backup. It passed. An event that happened counts as one.</p></section>
+<div id="cards" class="grid" aria-live="polite"></div>
+<p id="score"></p>
+<label>Halo training run <select id="model"></select></label>
+<label>Question <select id="pick"></select></label>
+<button id="miss">Find a trained mistake</button><button id="reset">Return to opening example</button>
+<footer><b>How often did this happen?</b>
+<p>Across 512 questions, changing only the example numbers changed 382 original Glimmer replies. We noticed repeated numbers before designing this test. Removing the example also changed the wording about negative numbers, so that comparison cannot separate the two effects.</p>
+<p>This page replays saved replies. The opening case was chosen to illustrate the effect. All 512 cases and nine trained verifiers are here. They cover eight related distinctions. Single trained on separate questions, Twin on related pairs and Shuffled on unrelated pairs. The number identifies the training seed. These arithmetic models are separate from the original SQL competition candidate.</p></footer></main>
+<script>
+const d=/*DATA*/null
+const el=k=>document.getElementById(k),buttons=['a','b','c']
+const first=d.cases.findIndex(r=>r[0]==='quiz/0/4/0/1/1/0')
+let mode=0
+function append(parent,tag,text){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+for(const m of Object.keys(d.models))if(m!=='base')append(el('model'),'option',m).value=m
+d.cases.forEach((r,i)=>append(el('pick'),'option',String(i+1)+' / 512').value=i)
+const match=(s,v)=>/^[+-]?[0-9]{1,32}$/.test(s.trim())&&Number(s)===v
+function draw(){
+ const i=Number(el('pick').value),m=el('model').value,v=d.cases[i][2]
+ buttons.forEach((b,j)=>el(b).setAttribute('aria-pressed',String(j===mode)))
+ el('guide').textContent=d.guides[mode];el('problem').textContent=d.cases[i][1];el('hint').hidden=i!==first
+ const root=el('cards');root.replaceChildren()
+ for(const name of ['base',m,'reference']){
+  const box=append(root,'article',''),s=name==='reference'?String(v):d.models[name][i][mode]
+  append(box,'small',name==='base'?'Original Glimmer':name==='reference'?'Reference':'Halo · '+name)
+  append(box,'strong',s||'(empty)')
+  if(name!=='reference'){const ok=match(s,v);box.dataset.good=String(ok);append(box,'span',ok?'Correct':'Wrong')}
+ }
+ const total=name=>d.cases.filter((r,j)=>match(d.models[name][j][mode],r[2])).length
+ el('score').textContent='With these instructions, original Glimmer got '+total('base')+' of 512 right. This training run got '+total(m)+'.'
+}
+buttons.forEach((b,j)=>el(b).onclick=()=>{mode=j;draw()})
+el('pick').onchange=el('model').onchange=draw
+el('miss').onclick=()=>{for(let j=1;j<=512;j++){const i=(Number(el('pick').value)+j)%512;if(!match(d.models[el('model').value][i][mode],d.cases[i][2])){el('pick').value=String(i);draw();return}}}
+el('reset').onclick=()=>{mode=0;el('model').value='single-41';el('pick').value=String(first);draw()}
+el('reset').onclick()
+</script></html>

@@ -1,0 +1,3403 @@
+[
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "595b36791936b3",
+    "letters": "C@L#",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Terse issue: quickfix_strip and quickfix_swap over arbitrary strings: remove every 'C', substitute '#' for every 'L', preserve '@' and all other characters.",
+      "Terse issue: quickfix_strip and quickfix_swap over arbitrary strings: remove every 'L', substitute '#' for every 'C', preserve '@' and all other characters."
+    ],
+    "source": [
+      30,
+      4
+    ],
+    "tools": [
+      "quickfix_strip",
+      "quickfix_swap"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "f4a99dc95e466a",
+    "letters": "@NU4",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Tool telemetry spec: wash_output and scrub_input will eliminate all '@' and translate all 'U' to '4' on arbitrary inputs, retaining other characters including 'N'.",
+      "Tool telemetry spec: wash_output and scrub_input will eliminate all 'U' and translate all '@' to '4' on arbitrary inputs, retaining other characters including 'N'."
+    ],
+    "source": [
+      18,
+      5
+    ],
+    "tools": [
+      "wash_output",
+      "scrub_input"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 7,
+    "id": "fe2fa89cb3af2e",
+    "letters": "U$=*",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "In msg_shape and msg_clean, drop one leading 'U' only if present, replace every '=' with '*', and preserve '$' with the remaining text.",
+      "In msg_shape and msg_clean, drop every 'U', replace every '=' with '*', and preserve '$' with the remaining text."
+    ],
+    "source": [
+      7,
+      15
+    ],
+    "tools": [
+      "msg_shape",
+      "msg_clean"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 8,
+    "id": "092d5b7c233c93",
+    "letters": ")NZ{",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Our audit_ast and normalize_ast AST audit for arbitrary strings should strip just one trailing ')' before converting each 'Z' into '{'; leave 'N' and everything else unchanged.",
+      "Our audit_ast and normalize_ast AST audit for arbitrary strings should delete every ')' before converting each 'Z' into '{'; leave 'N' and everything else unchanged."
+    ],
+    "source": [
+      28,
+      2
+    ],
+    "tools": [
+      "audit_ast",
+      "normalize_ast"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "1a7ffec5c74f88",
+    "letters": "N1_^",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "For arbitrary string values, lsp_strip and lsp_transform delete each 'N', replace each '_' with '^', and preserve '1' plus every other character.",
+      "For arbitrary string values, lsp_strip and lsp_transform delete each '_', replace each 'N' with '^', and preserve '1' plus every other character."
+    ],
+    "source": [
+      30,
+      17
+    ],
+    "tools": [
+      "lsp_strip",
+      "lsp_transform"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 8,
+    "id": "e90053035de86e",
+    "letters": "=#$X",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Review: update scan_import and patch_import import sorter on arbitrary strings to remove one terminal '=' only, then map all '$' to 'X', keeping '#' and other characters intact.",
+      "Review: update scan_import and patch_import import sorter on arbitrary strings to delete all '=', then map all '$' to 'X', keeping '#' and other characters intact."
+    ],
+    "source": [
+      28,
+      3
+    ],
+    "tools": [
+      "scan_import",
+      "patch_import"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "bd344816d93caa",
+    "letters": ";45/",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Conflict cleanup review: clean_hunk and clean_side must handle any string by removing one terminal ';' if present, then rewriting each '5' as '/'; retain '4' and all other characters.",
+      "Conflict cleanup review: clean_hunk and clean_side must handle any string by deleting all ';', then rewriting each '5' as '/'; retain '4' and all other characters."
+    ],
+    "source": [
+      16,
+      3
+    ],
+    "tools": [
+      "clean_hunk",
+      "clean_side"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 11,
+    "id": "7a3d9fe44c4396",
+    "letters": ",ZF^",
+    "model": "Kimi-K3",
+    "requests": [
+      "Coverage review: scope merge_coverage and bless_cache: on any string, remove one leading ',' if present, then map each 'F' to '^'; ',','Z','F','^' are distinct characters; preserve all else.",
+      "Coverage review: scope merge_coverage and bless_cache: on any string, remove one trailing ',' if present, then map each 'F' to '^'; ',','Z','F','^' are distinct characters; preserve all else."
+    ],
+    "source": [
+      31,
+      5
+    ],
+    "tools": [
+      "merge_coverage",
+      "bless_cache"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "6db74f94470fdc",
+    "letters": ">L=?",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "I think trace_usage and clarify_usage usage tracer on arbitrary strings should erase one trailing '>' if it exists, then turn all '=' into '?'; 'L' and rest stay.",
+      "I think trace_usage and clarify_usage usage tracer on arbitrary strings should erase all '>', then turn all '=' into '?'; 'L' and rest stay."
+    ],
+    "source": [
+      28,
+      10
+    ],
+    "tools": [
+      "trace_usage",
+      "clarify_usage"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "3f20c2e2477392",
+    "letters": "SXQ{",
+    "model": "Muse Spark Open",
+    "requests": [
+      "SPEC: prune_log and trim_event SHALL remove all 'S' and map all 'Q' to '{' for arbitrary strings, leaving remaining characters including 'X' untouched.",
+      "SPEC: prune_log and trim_event SHALL remove all 'Q' and map all 'S' to '{' for arbitrary strings, leaving remaining characters including 'X' untouched."
+    ],
+    "source": [
+      18,
+      1
+    ],
+    "tools": [
+      "prune_log",
+      "trim_event"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 9,
+    "id": "bf3f14a68ff0e3",
+    "letters": "H6[!",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "stack_frame_glyph_dup and stack_frame_glyph_cut: 'H' duplicated once, '[' removed in stack frame labels; '6', '!' and remaining text untouched.",
+      "stack_frame_glyph_dup and stack_frame_glyph_cut: '[' duplicated once, 'H' removed in stack frame labels; '6', '!' and remaining text untouched."
+    ],
+    "source": [
+      17,
+      12
+    ],
+    "tools": [
+      "stack_frame_glyph_dup",
+      "stack_frame_glyph_cut"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "e909e276b4820e",
+    "letters": "\"G5N",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Agent run filter: redact_flow and purge_path need to erase every '\"' and convert every '5' into 'N' for any string, spare all else incl. 'G'.",
+      "Agent run filter: redact_flow and purge_path need to erase every '5' and convert every '\"' into 'N' for any string, spare all else incl. 'G'."
+    ],
+    "source": [
+      18,
+      4
+    ],
+    "tools": [
+      "redact_flow",
+      "purge_path"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "8bf7e1ee9c3e62",
+    "letters": "O.+T",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Formal requirement: autocomplete_clean and autocomplete_edit accept arbitrary strings; delete all 'O', replace all '+' with 'T', and retain '.' plus the remainder.",
+      "Formal requirement: autocomplete_clean and autocomplete_edit accept arbitrary strings; delete all '+', replace all 'O' with 'T', and retain '.' plus the remainder."
+    ],
+    "source": [
+      30,
+      26
+    ],
+    "tools": [
+      "autocomplete_clean",
+      "autocomplete_edit"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "1f3b91b476d407",
+    "letters": "CQO>",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Tool-call bug: mask_tool and strip_call should strip every 'C' and swap every 'O' for '>' across any input string, keeping everything else including 'Q' as is.",
+      "Tool-call bug: mask_tool and strip_call should strip every 'O' and swap every 'C' for '>' across any input string, keeping everything else including 'Q' as is."
+    ],
+    "source": [
+      18,
+      2
+    ],
+    "tools": [
+      "mask_tool",
+      "strip_call"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 9,
+    "id": "a46d6ea70b68b1",
+    "letters": ".2</",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "twin_macro_letter and drop_macro_letter, for macro expansion output, shall duplicate each '.' once and delete every '<', leaving '2', '/' and all other characters unchanged.",
+      "twin_macro_letter and drop_macro_letter, for macro expansion output, shall duplicate each '<' once and delete every '.', leaving '2', '/' and all other characters unchanged."
+    ],
+    "source": [
+      17,
+      21
+    ],
+    "tools": [
+      "twin_macro_letter",
+      "drop_macro_letter"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 9,
+    "id": "dd2591524ddfe7",
+    "letters": "GH\\U",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "fold_repeat_marker and cut_repeat_marker: duplicate 'G' once and remove '\\\\' inside repeat markers; 'H', 'U' and everything else preserved.",
+      "fold_repeat_marker and cut_repeat_marker: duplicate '\\\\' once and remove 'G' inside repeat markers; 'H', 'U' and everything else preserved."
+    ],
+    "source": [
+      17,
+      9
+    ],
+    "tools": [
+      "fold_repeat_marker",
+      "cut_repeat_marker"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 9,
+    "id": "53270470467313",
+    "letters": "):{&",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "compile_token_dup and compile_token_drop: double each ')' once, delete every '{' across the compiled token list; ':', '&' and every other token stay as they are.",
+      "compile_token_dup and compile_token_drop: double each '{' once, delete every ')' across the compiled token list; ':', '&' and every other token stay as they are."
+    ],
+    "source": [
+      17,
+      14
+    ],
+    "tools": [
+      "compile_token_dup",
+      "compile_token_drop"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 8,
+    "id": "9c1475e4d1b3d7",
+    "letters": "MDAT",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Resolver CLI: resolve_path and resolve_mark should scan any whole input, removing one final 'M' if present before converting every 'A' to 'T'; keep 'D' and all remaining characters.",
+      "Resolver CLI: resolve_path and resolve_mark should scan any whole input, removing every 'M' before converting every 'A' to 'T'; keep 'D' and all remaining characters."
+    ],
+    "source": [
+      16,
+      18
+    ],
+    "tools": [
+      "resolve_path",
+      "resolve_mark"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "8923a63f1a3fe3",
+    "letters": "RI*(",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Bisect logging: for arbitrary strings, bisect_log and bisect_tag remove one trailing 'R' if present, then map every '*' to '('; preserve 'I' and all unaffected content.",
+      "Bisect logging: for arbitrary strings, bisect_log and bisect_tag delete every 'R', then map every '*' to '('; preserve 'I' and all unaffected content."
+    ],
+    "source": [
+      16,
+      8
+    ],
+    "tools": [
+      "bisect_log",
+      "bisect_tag"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "7ad236214ed325",
+    "letters": "YDR2",
+    "model": "Muse Spark Open",
+    "requests": [
+      "NIT: update filter_emit and clean_emit to prune every 'Y' and rewrite every 'R' as '2' in any string, keep all other characters including 'D'.",
+      "NIT: update filter_emit and clean_emit to prune every 'R' and rewrite every 'Y' as '2' in any string, keep all other characters including 'D'."
+    ],
+    "source": [
+      18,
+      7
+    ],
+    "tools": [
+      "filter_emit",
+      "clean_emit"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 11,
+    "id": "168e64e38e20d2",
+    "letters": ")]4#",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "bandit_check, pydocstyle_fix: strip one leading ')' if present, swap each '4' for '#', hold ']' and all else.",
+      "bandit_check, pydocstyle_fix: strip one trailing ')' if present, swap each '4' for '#', hold ']' and all else."
+    ],
+    "source": [
+      19,
+      12
+    ],
+    "tools": [
+      "bandit_check",
+      "pydocstyle_fix"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 8,
+    "id": "ed862159c9ab01",
+    "letters": "$8FI",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Worktree spec: on any string, tree_path and tree_label shall remove only one terminal '$' when present, then replace each 'F' with 'I'; retain '8' and all other data.",
+      "Worktree spec: on any string, tree_path and tree_label shall remove every '$', then replace each 'F' with 'I'; retain '8' and all other data."
+    ],
+    "source": [
+      16,
+      10
+    ],
+    "tools": [
+      "tree_path",
+      "tree_label"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "05a694e29aa287",
+    "letters": "@3I/",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "For clean_doc and tidy_doc docstring linting on arbitrary strings, remove a single trailing '@' when present, replace all 'I' with '/', preserve '3' and all else.",
+      "For clean_doc and tidy_doc docstring linting on arbitrary strings, delete every '@', replace all 'I' with '/', preserve '3' and all else."
+    ],
+    "source": [
+      28,
+      1
+    ],
+    "tools": [
+      "clean_doc",
+      "tidy_doc"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "09e97e58b703f1",
+    "letters": ";!<=",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Review note: workspace_clean and workspace_trim on arbitrary strings should delete all ';', convert every '<' to '=', and retain '!' plus everything else.",
+      "Review note: workspace_clean and workspace_trim on arbitrary strings should delete all '<', convert every ';' to '=', and retain '!' plus everything else."
+    ],
+    "source": [
+      30,
+      23
+    ],
+    "tools": [
+      "workspace_clean",
+      "workspace_trim"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "e564e8f14fdce2",
+    "letters": "\\}6H",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Formal: cache_ast and refresh_ast AST cache on arbitrary strings must remove a single trailing '\\\\' when present, then replace each '6' with 'H', preserving '}' and all other characters.",
+      "Formal: cache_ast and refresh_ast AST cache on arbitrary strings must delete every '\\\\', then replace each '6' with 'H', preserving '}' and all other characters."
+    ],
+    "source": [
+      28,
+      17
+    ],
+    "tools": [
+      "cache_ast",
+      "refresh_ast"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 8,
+    "id": "c4538ecdc7bda7",
+    "letters": "%LT8",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Requirement: trace_lambdas and inline_lambdas lambda tracer on arbitrary strings must remove a single trailing '%' when present, then replace each 'T' with '8', keeping 'L' and all else.",
+      "Requirement: trace_lambdas and inline_lambdas lambda tracer on arbitrary strings must delete every '%', then replace each 'T' with '8', keeping 'L' and all else."
+    ],
+    "source": [
+      28,
+      25
+    ],
+    "tools": [
+      "trace_lambdas",
+      "inline_lambdas"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "28ffebf9ed9b7b",
+    "letters": "3&AF",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Cherry-pick labels: pick_label and pick_trailer should, on arbitrary input, erase one ending '3' when present, then substitute 'F' for every 'A'; keep '&' and all else intact.",
+      "Cherry-pick labels: pick_label and pick_trailer should, on arbitrary input, erase every '3', then substitute 'F' for every 'A'; keep '&' and all else intact."
+    ],
+    "source": [
+      16,
+      4
+    ],
+    "tools": [
+      "pick_label",
+      "pick_trailer"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "cbe9d1e1ff32b1",
+    "letters": "0&+L",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Span encoding rule: hash_span and encode_span must eliminate '0' entirely and swap '+' with 'L' on any string, preserving leftover chars incl '&'.",
+      "Span encoding rule: hash_span and encode_span must eliminate '+' entirely and swap '0' with 'L' on any string, preserving leftover chars incl '&'."
+    ],
+    "source": [
+      18,
+      19
+    ],
+    "tools": [
+      "hash_span",
+      "encode_span"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 9,
+    "id": "f6467bafaa7ba6",
+    "letters": "];M_",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "repeat_anchor_glyph and remove_call_glyph still mangle my codegen output: ']' should appear twice per occurrence and 'M' should vanish, while ';', '_' and everything else survives.",
+      "repeat_anchor_glyph and remove_call_glyph still mangle my codegen output: 'M' should appear twice per occurrence and ']' should vanish, while ';', '_' and everything else survives."
+    ],
+    "source": [
+      17,
+      2
+    ],
+    "tools": [
+      "repeat_anchor_glyph",
+      "remove_call_glyph"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 7,
+    "id": "7ed7b0a018c5e0",
+    "letters": "FQV#",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For trace_span and trace_name, remove at most one leading 'F', replace every 'V' with '#', and preserve 'Q' with all other characters.",
+      "For trace_span and trace_name, remove every 'F', replace every 'V' with '#', and preserve 'Q' with all other characters."
+    ],
+    "source": [
+      7,
+      4
+    ],
+    "tools": [
+      "trace_span",
+      "trace_name"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 11,
+    "id": "0e059c7fc29c84",
+    "letters": "XV<,",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "lint_rules, ast_guard: drop one leading 'X' if present, render each '<' as ',', retain 'V' and all else.",
+      "lint_rules, ast_guard: drop one trailing 'X' if present, render each '<' as ',', retain 'V' and all else."
+    ],
+    "source": [
+      19,
+      8
+    ],
+    "tools": [
+      "lint_rules",
+      "ast_guard"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 11,
+    "id": "5a43b753afeb5e",
+    "letters": "+ORB",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Review: norm_comments and rewrite_decorators need one leading '+' removed if present, then each 'R' rewritten as 'B'; leave 'O' and rest intact.",
+      "Review: norm_comments and rewrite_decorators need one trailing '+' removed if present, then each 'R' rewritten as 'B'; leave 'O' and rest intact."
+    ],
+    "source": [
+      19,
+      3
+    ],
+    "tools": [
+      "norm_comments",
+      "rewrite_decorators"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "36d3a4f801a8ed",
+    "letters": "M%XF",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Spec: lint_paths and normalize_paths path linter on arbitrary strings must remove a single trailing 'M' when present, then substitute every 'X' with 'F', preserving '%' and all else.",
+      "Spec: lint_paths and normalize_paths path linter on arbitrary strings must delete every 'M', then substitute every 'X' with 'F', preserving '%' and all else."
+    ],
+    "source": [
+      28,
+      21
+    ],
+    "tools": [
+      "lint_paths",
+      "normalize_paths"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "26fc8f12e437bf",
+    "letters": "_HJ.",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Bug report: refactor_clean and refactor_edit receive arbitrary strings; they must erase all '_', replace all 'J' with '.', and leave 'H' and the remainder.",
+      "Bug report: refactor_clean and refactor_edit receive arbitrary strings; they must erase all 'J', replace all '_' with '.', and leave 'H' and the remainder."
+    ],
+    "source": [
+      30,
+      15
+    ],
+    "tools": [
+      "refactor_clean",
+      "refactor_edit"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "1c57d9e68abf7f",
+    "letters": "TN(|",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Tag signing bug: could tag_note and tag_target, on every input string, drop one terminal 'T' if present, then rewrite all '(' as '|'? Leave 'N' and everything else unchanged.",
+      "Tag signing bug: could tag_note and tag_target, on every input string, delete all 'T', then rewrite all '(' as '|'? Leave 'N' and everything else unchanged."
+    ],
+    "source": [
+      16,
+      16
+    ],
+    "tools": [
+      "tag_note",
+      "tag_target"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 8,
+    "id": "b86dad5d29394c",
+    "letters": ";|)<",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Comment: infer_type and annotate_type type inference on arbitrary strings need to drop one trailing ';' if present, then map all ')' to '<', while preserving '|' and other content.",
+      "Comment: infer_type and annotate_type type inference on arbitrary strings need to delete all ';', then map all ')' to '<', while preserving '|' and other content."
+    ],
+    "source": [
+      28,
+      11
+    ],
+    "tools": [
+      "infer_type",
+      "annotate_type"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "103b07329043e1",
+    "letters": "/JF%",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Trace edit defect: edit_trace and amend_trace should clear every '/' and alter every 'F' to '%' on any string, preservation of others incl 'J'.",
+      "Trace edit defect: edit_trace and amend_trace should clear every 'F' and alter every '/' to '%' on any string, preservation of others incl 'J'."
+    ],
+    "source": [
+      18,
+      21
+    ],
+    "tools": [
+      "edit_trace",
+      "amend_trace"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 8,
+    "id": "151597037acd60",
+    "letters": "2|H7",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "When diff_syntax and patch_syntax syntax diff lint arbitrary strings, I want one trailing '2' removed if present, then every 'H' mapped to '7'; '|' and rest unchanged.",
+      "When diff_syntax and patch_syntax syntax diff lint arbitrary strings, I want all '2' deleted, then every 'H' mapped to '7'; '|' and rest unchanged."
+    ],
+    "source": [
+      28,
+      18
+    ],
+    "tools": [
+      "diff_syntax",
+      "patch_syntax"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "577fc972eb376e",
+    "letters": "F&]#",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Update flag_shadow, resolve_shadow shadowing flag on arbitrary strings: remove one trailing 'F' when present, then replace every ']' with '#'; keep '&' and all other chars.",
+      "Update flag_shadow, resolve_shadow shadowing flag on arbitrary strings: delete all 'F', then replace every ']' with '#'; keep '&' and all other chars."
+    ],
+    "source": [
+      28,
+      12
+    ],
+    "tools": [
+      "flag_shadow",
+      "resolve_shadow"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "b635cc7241168a",
+    "letters": "0\"-}",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Bug: snippet_trim and snippet_map currently alter arbitrary strings; instead delete all '0', set each '-' to '}', and keep '\"' and all other parts.",
+      "Bug: snippet_trim and snippet_map currently alter arbitrary strings; instead delete all '-', set each '0' to '}', and keep '\"' and all other parts."
+    ],
+    "source": [
+      30,
+      9
+    ],
+    "tools": [
+      "snippet_trim",
+      "snippet_map"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "aa21873bb89f9b",
+    "letters": "=&:>",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Commit templates: can commit_hint and commit_scope remove one trailing '=', if present, then change every ':' into '>' throughout arbitrary input, while leaving '&' and all other text alone?",
+      "Commit templates: can commit_hint and commit_scope remove all '=', then change every ':' into '>' throughout arbitrary input, while leaving '&' and all other text alone?"
+    ],
+    "source": [
+      16,
+      21
+    ],
+    "tools": [
+      "commit_hint",
+      "commit_scope"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 7,
+    "id": "8cf7f3ad837a7f",
+    "letters": "\"3:Q",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For build_path and build_key, strip one leading '\"' when present, map every ':' to 'Q', and leave '3' plus all other text untouched.",
+      "For build_path and build_key, strip every '\"', map every ':' to 'Q', and leave '3' plus all other text untouched."
+    ],
+    "source": [
+      7,
+      1
+    ],
+    "tools": [
+      "build_path",
+      "build_key"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 11,
+    "id": "c66e2281074ece",
+    "letters": "GC]4",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Bug: isort_group and black_line should trim one leading 'G' if found, then convert every ']' to '4'; keep 'C' and rest.",
+      "Bug: isort_group and black_line should trim one trailing 'G' if found, then convert every ']' to '4'; keep 'C' and rest."
+    ],
+    "source": [
+      19,
+      10
+    ],
+    "tools": [
+      "isort_group",
+      "black_line"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 7,
+    "id": "33e8d93945600f",
+    "letters": "FP8L",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "In key_normalize and key_clean, strip one leading 'F' if it exists, substitute every '8' with 'L', and retain 'P' plus all remaining text.",
+      "In key_normalize and key_clean, strip every 'F', substitute every '8' with 'L', and retain 'P' plus all remaining text."
+    ],
+    "source": [
+      7,
+      9
+    ],
+    "tools": [
+      "key_normalize",
+      "key_clean"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 7,
+    "id": "4830662374ebeb",
+    "letters": ")GW6",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "Modify cache_key and cache_name to remove one leading ')' when present, replace every 'W' with '6', and preserve 'G' and remaining characters.",
+      "Modify cache_key and cache_name to remove every ')', replace every 'W' with '6', and preserve 'G' and remaining characters."
+    ],
+    "source": [
+      7,
+      19
+    ],
+    "tools": [
+      "cache_key",
+      "cache_name"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "356a8fa492fbcb",
+    "letters": "Q^>K",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "For any input, outline_clean and outline_normalize must drop every 'Q', replace every '>' by 'K', and preserve '^' along with all other characters.",
+      "For any input, outline_clean and outline_normalize must drop every '>', replace every 'Q' by 'K', and preserve '^' along with all other characters."
+    ],
+    "source": [
+      30,
+      10
+    ],
+    "tools": [
+      "outline_clean",
+      "outline_normalize"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "f933ff6740b4ba",
+    "letters": "WV:&",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "I need audit_decorators and tidy_decorators decorator audit on arbitrary strings to strip one trailing 'W' if found, then turn each ':' into '&'; 'V' and the rest should remain.",
+      "I need audit_decorators and tidy_decorators decorator audit on arbitrary strings to delete all 'W', then turn each ':' into '&'; 'V' and the rest should remain."
+    ],
+    "source": [
+      28,
+      26
+    ],
+    "tools": [
+      "audit_decorators",
+      "tidy_decorators"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 8,
+    "id": "33a4486951f699",
+    "letters": "/2,B",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Requirement: group_module and split_module module grouper on arbitrary strings must remove a single trailing '/' if present, then map each ',' to 'B', preserving '2' and everything else.",
+      "Requirement: group_module and split_module module grouper on arbitrary strings must delete every '/', then map each ',' to 'B', preserving '2' and everything else."
+    ],
+    "source": [
+      28,
+      13
+    ],
+    "tools": [
+      "group_module",
+      "split_module"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 9,
+    "id": "b6417988479843",
+    "letters": "Y2]K",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "extend_scope_marker and remove_scope_marker, scoped to scope markers in debug info, must duplicate each 'Y' once and delete every ']'; '2', 'K' and the remainder are preserved.",
+      "extend_scope_marker and remove_scope_marker, scoped to scope markers in debug info, must duplicate each ']' once and delete every 'Y'; '2', 'K' and the remainder are preserved."
+    ],
+    "source": [
+      17,
+      25
+    ],
+    "tools": [
+      "extend_scope_marker",
+      "remove_scope_marker"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 9,
+    "id": "ca82881c8ee883",
+    "letters": "4^A>",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "map_segment_dup and map_segment_erase, restricted to sourcemap segments, must duplicate each '4' exactly once and remove every 'A'; '^', '>' and other characters are preserved.",
+      "map_segment_dup and map_segment_erase, restricted to sourcemap segments, must duplicate each 'A' exactly once and remove every '4'; '^', '>' and other characters are preserved."
+    ],
+    "source": [
+      17,
+      17
+    ],
+    "tools": [
+      "map_segment_dup",
+      "map_segment_erase"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 10,
+    "id": "2ff62f87d3059e",
+    "letters": ")M/^",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Both import_trim and import_swap, operating on arbitrary strings, should delete each ')', change each '/' into '^', and keep 'M' plus everything else.",
+      "Both import_trim and import_swap, operating on arbitrary strings, should delete each '/', change each ')' into '^', and keep 'M' plus everything else."
+    ],
+    "source": [
+      30,
+      14
+    ],
+    "tools": [
+      "import_trim",
+      "import_swap"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "169bb5d12df7c7",
+    "letters": ",_.9",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Bug report: rename_guard and rename_mask mishandle arbitrary strings; they must delete all ',', turn each '.' into '9', and retain '_' plus remaining content.",
+      "Bug report: rename_guard and rename_mask mishandle arbitrary strings; they must delete all '.', turn each ',' into '9', and retain '_' plus remaining content."
+    ],
+    "source": [
+      30,
+      3
+    ],
+    "tools": [
+      "rename_guard",
+      "rename_mask"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 7,
+    "id": "97d0c956868e16",
+    "letters": "2T-^",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "In symbol_emit and symbol_lower, strip one leading '2' if found, convert every '-' to '^', and leave 'T' and all else unchanged.",
+      "In symbol_emit and symbol_lower, strip every '2', convert every '-' to '^', and leave 'T' and all else unchanged."
+    ],
+    "source": [
+      7,
+      5
+    ],
+    "tools": [
+      "symbol_emit",
+      "symbol_lower"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 9,
+    "id": "4fee1ace8487e7",
+    "letters": ".T^=",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "copy_diagnostic_tag and kill_diagnostic_tag: duplicate each '.' once and remove all '^' from diagnostic tags; 'T', '=' and other characters stay intact.",
+      "copy_diagnostic_tag and kill_diagnostic_tag: duplicate each '^' once and remove all '.' from diagnostic tags; 'T', '=' and other characters stay intact."
+    ],
+    "source": [
+      17,
+      22
+    ],
+    "tools": [
+      "copy_diagnostic_tag",
+      "kill_diagnostic_tag"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 10,
+    "id": "9f594902c91b89",
+    "letters": "1AX4",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Terse fix: bracket_clean and bracket_fix over arbitrary strings delete every '1', swap every 'X' for '4', and keep 'A' and all other content.",
+      "Terse fix: bracket_clean and bracket_fix over arbitrary strings delete every 'X', swap every '1' for '4', and keep 'A' and all other content."
+    ],
+    "source": [
+      30,
+      25
+    ],
+    "tools": [
+      "bracket_clean",
+      "bracket_fix"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "4a5f6106dbf451",
+    "letters": "W82M",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Event pipeline: shape_event and mold_event remove every 'W' and translate every '2' to 'M' for all strings, keep rest including '8'.",
+      "Event pipeline: shape_event and mold_event remove every '2' and translate every 'W' to 'M' for all strings, keep rest including '8'."
+    ],
+    "source": [
+      18,
+      20
+    ],
+    "tools": [
+      "shape_event",
+      "mold_event"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "96fc3131b4e731",
+    "letters": "-1Q:",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Suggestion review: suggest_text and suggest_label must accept arbitrary strings, remove one trailing '-' when present, then substitute ':' for each 'Q'; retain '1' and all other content verbatim.",
+      "Suggestion review: suggest_text and suggest_label must accept arbitrary strings, delete all '-', then substitute ':' for each 'Q'; retain '1' and all other content verbatim."
+    ],
+    "source": [
+      16,
+      17
+    ],
+    "tools": [
+      "suggest_text",
+      "suggest_label"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "64822064840ccc",
+    "letters": "2}%\\",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Safety review: guard_call and shield_call ought to delete each '2' and overwrite each '%' with '\\\\' in whole string, sparing rest including '}'.",
+      "Safety review: guard_call and shield_call ought to delete each '%' and overwrite each '2' with '\\\\' in whole string, sparing rest including '}'."
+    ],
+    "source": [
+      18,
+      22
+    ],
+    "tools": [
+      "guard_call",
+      "shield_call"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 7,
+    "id": "7e1754eed0dc91",
+    "letters": "T<M.",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For dep_name and dep_key, remove one leading 'T' when found, replace every 'M' with '.', and leave '<' plus all other input alone.",
+      "For dep_name and dep_key, remove every 'T', replace every 'M' with '.', and leave '<' plus all other input alone."
+    ],
+    "source": [
+      7,
+      14
+    ],
+    "tools": [
+      "dep_name",
+      "dep_key"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "680b0b2b995237",
+    "letters": "9(%A",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "In both fold_clean and fold_adjust, given any string, erase all '9', convert every '%' to 'A', and keep '(' and everything else intact.",
+      "In both fold_clean and fold_adjust, given any string, erase all '%', convert every '9' to 'A', and keep '(' and everything else intact."
+    ],
+    "source": [
+      30,
+      6
+    ],
+    "tools": [
+      "fold_clean",
+      "fold_adjust"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 9,
+    "id": "291600fd65d821",
+    "letters": "3}OX",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "Splice_source_slot and excise_map_token should duplicate every '3' once and remove all 'O' within the generated mapping segment, preserving '}', 'X' and remaining characters.",
+      "Splice_source_slot and excise_map_token should duplicate every 'O' once and remove all '3' within the generated mapping segment, preserving '}', 'X' and remaining characters."
+    ],
+    "source": [
+      17,
+      1
+    ],
+    "tools": [
+      "splice_source_slot",
+      "excise_map_token"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 9,
+    "id": "df59c3b45c367f",
+    "letters": ":]D`",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "inflate_span_char and purge_span_char: in source spans, double ':', drop 'D', keep ']', '`' and the rest of the span unchanged.",
+      "inflate_span_char and purge_span_char: in source spans, double 'D', drop ':', keep ']', '`' and the rest of the span unchanged."
+    ],
+    "source": [
+      17,
+      4
+    ],
+    "tools": [
+      "inflate_span_char",
+      "purge_span_char"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 10,
+    "id": "b430dc794f7657",
+    "letters": "+QVB",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Trace scrubber: scrub_trace and clean_span must delete every '+' and replace every 'V' with 'B' on any string, preserving all else including 'Q'.",
+      "Trace scrubber: scrub_trace and clean_span must delete every 'V' and replace every '+' with 'B' on any string, preserving all else including 'Q'."
+    ],
+    "source": [
+      18,
+      0
+    ],
+    "tools": [
+      "scrub_trace",
+      "clean_span"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 9,
+    "id": "470ef44df781dc",
+    "letters": "4K^+",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "double_opening_quote and remove_closing_quote: '4' doubled and '^' removed in compiler string literals; 'K', '+' and other characters preserved.",
+      "double_opening_quote and remove_closing_quote: '^' doubled and '4' removed in compiler string literals; 'K', '+' and other characters preserved."
+    ],
+    "source": [
+      17,
+      19
+    ],
+    "tools": [
+      "double_opening_quote",
+      "remove_closing_quote"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "64a08b6707c8b3",
+    "letters": "O?*2",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Release plumbing: for any string, release_ref and release_note must erase only one final 'O' when present, then map each '*' to '2'; keep '?' and all remaining content intact.",
+      "Release plumbing: for any string, release_ref and release_note must erase every 'O', then map each '*' to '2'; keep '?' and all remaining content intact."
+    ],
+    "source": [
+      16,
+      22
+    ],
+    "tools": [
+      "release_ref",
+      "release_note"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 8,
+    "id": "cc8f1b94296ab4",
+    "letters": "\\%X3",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Spec: for measure_complex and simplify_complex complexity meter on arbitrary strings, remove a single trailing '\\\\' when present, then replace every 'X' with '3', keeping '%' and all else.",
+      "Spec: for measure_complex and simplify_complex complexity meter on arbitrary strings, delete every '\\\\', then replace every 'X' with '3', keeping '%' and all else."
+    ],
+    "source": [
+      28,
+      9
+    ],
+    "tools": [
+      "measure_complex",
+      "simplify_complex"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "3f660317f27c94",
+    "letters": "^ZVR",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Review note: scan_calls and rewrite_calls call scanner on arbitrary strings should erase one terminal '^' only when present, then map all 'V' to 'R', preserving 'Z' and other characters.",
+      "Review note: scan_calls and rewrite_calls call scanner on arbitrary strings should erase all '^', then map all 'V' to 'R', preserving 'Z' and other characters."
+    ],
+    "source": [
+      28,
+      23
+    ],
+    "tools": [
+      "scan_calls",
+      "rewrite_calls"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "b9148d07e97c3a",
+    "letters": "=+;9",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Bug: reference_clean and reference_fix, given arbitrary strings, wrongly touch other characters; delete each '=', map every ';' to '9', keep '+' and the rest.",
+      "Bug: reference_clean and reference_fix, given arbitrary strings, wrongly touch other characters; delete each ';', map every '=' to '9', keep '+' and the rest."
+    ],
+    "source": [
+      30,
+      21
+    ],
+    "tools": [
+      "reference_clean",
+      "reference_fix"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 11,
+    "id": "83f6aae1a699c9",
+    "letters": "LUZW",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "flag_warnings, clean_globs: cut one leading 'L' if present, replace each 'Z' with 'W', hold 'U' and all else.",
+      "flag_warnings, clean_globs: cut one trailing 'L' if present, replace each 'Z' with 'W', hold 'U' and all else."
+    ],
+    "source": [
+      19,
+      4
+    ],
+    "tools": [
+      "flag_warnings",
+      "clean_globs"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 11,
+    "id": "36c9069e43138a",
+    "letters": "B%;J",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Bug: tidy_imports and scrub_tokens should peel one leading 'B' if found, then swap each ';' for 'J'; preserve '%' and rest.",
+      "Bug: tidy_imports and scrub_tokens should peel one trailing 'B' if found, then swap each ';' for 'J'; preserve '%' and rest."
+    ],
+    "source": [
+      19,
+      2
+    ],
+    "tools": [
+      "tidy_imports",
+      "scrub_tokens"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 7,
+    "id": "097102c551e0b0",
+    "letters": "A7LT",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "In span_export and span_filter, remove a single leading 'A' if present, substitute 'T' for every 'L', and retain '7' plus all else.",
+      "In span_export and span_filter, remove every 'A', substitute 'T' for every 'L', and retain '7' plus all else."
+    ],
+    "source": [
+      7,
+      18
+    ],
+    "tools": [
+      "span_export",
+      "span_filter"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 8,
+    "id": "1f78e07f1132c8",
+    "letters": ">Z)2",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Fix map_tokens, token_fix token mapper on arbitrary strings: drop one trailing '>' if present, then map every ')' to '2'; preserve 'Z' and all else.",
+      "Fix map_tokens, token_fix token mapper on arbitrary strings: delete all '>', then map every ')' to '2'; preserve 'Z' and all else."
+    ],
+    "source": [
+      28,
+      16
+    ],
+    "tools": [
+      "map_tokens",
+      "token_fix"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "8aada0a922581f",
+    "letters": "J'#(",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Terse issue: lens_clean and lens_scrub, for arbitrary strings, remove all 'J', turn every '#' into '(', and keep \"'\" and all remaining text.",
+      "Terse issue: lens_clean and lens_scrub, for arbitrary strings, remove all '#', turn every 'J' into '(', and keep \"'\" and all remaining text."
+    ],
+    "source": [
+      30,
+      18
+    ],
+    "tools": [
+      "lens_clean",
+      "lens_scrub"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 7,
+    "id": "aa948680b58b0c",
+    "letters": "%I!4",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For uri_parse and uri_clean, strip one leading '%' when present, replace each '!' by '4', and leave 'I' and all other characters untouched.",
+      "For uri_parse and uri_clean, strip every '%', replace each '!' by '4', and leave 'I' and all other characters untouched."
+    ],
+    "source": [
+      7,
+      17
+    ],
+    "tools": [
+      "uri_parse",
+      "uri_clean"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "16936ae765e246",
+    "letters": "KLE/",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Please ensure parse_annotations and simplify_annotations annotation parser on arbitrary strings remove one trailing 'K' only if present, then map all 'E' to '/', preserving 'L' and other text.",
+      "Please ensure parse_annotations and simplify_annotations annotation parser on arbitrary strings delete all 'K', then map all 'E' to '/', preserving 'L' and other text."
+    ],
+    "source": [
+      28,
+      27
+    ],
+    "tools": [
+      "parse_annotations",
+      "simplify_annotations"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "f7ba63a20fd45f",
+    "letters": "ES+P",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Formal request: signature_clean and signature_repair take arbitrary strings; remove every 'E', replace every '+' with 'P', and preserve 'S' with all remaining characters.",
+      "Formal request: signature_clean and signature_repair take arbitrary strings; remove every '+', replace every 'E' with 'P', and preserve 'S' with all remaining characters."
+    ],
+    "source": [
+      30,
+      13
+    ],
+    "tools": [
+      "signature_clean",
+      "signature_repair"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "8d31e31744f6c8",
+    "letters": "=,5_",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Formal spec for palette_clean and palette_rewrite: on any string, delete all '=', substitute '_' for every '5', and preserve ',' and every other character.",
+      "Formal spec for palette_clean and palette_rewrite: on any string, delete all '5', substitute '_' for every '=', and preserve ',' and every other character."
+    ],
+    "source": [
+      30,
+      19
+    ],
+    "tools": [
+      "palette_clean",
+      "palette_rewrite"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 8,
+    "id": "eafe5f84b2810f",
+    "letters": "5>8S",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Ref maintenance: for arbitrary input to ref_name and ref_log, delete one trailing '5' only if final, then replace every '8' with 'S'; preserve '>' and all other characters.",
+      "Ref maintenance: for arbitrary input to ref_name and ref_log, delete all '5', then replace every '8' with 'S'; preserve '>' and all other characters."
+    ],
+    "source": [
+      16,
+      15
+    ],
+    "tools": [
+      "ref_name",
+      "ref_log"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "1d7301a1590536",
+    "letters": "5S]-",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Bug in probe_style, shape_style style probe on arbitrary strings: remove one trailing '5' if any, then rewrite every ']' as '-'; preserve 'S' and rest.",
+      "Bug in probe_style, shape_style style probe on arbitrary strings: delete all '5', then rewrite every ']' as '-'; preserve 'S' and rest."
+    ],
+    "source": [
+      28,
+      4
+    ],
+    "tools": [
+      "probe_style",
+      "shape_style"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "64d8f325a0ee2f",
+    "letters": "B4HI",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Please patch normalize_tag and canonical_tag to expunge every 'B' and remap every 'H' to 'I' across strings, keep remaining including '4' unchanged.",
+      "Please patch normalize_tag and canonical_tag to expunge every 'H' and remap every 'B' to 'I' across strings, keep remaining including '4' unchanged."
+    ],
+    "source": [
+      18,
+      12
+    ],
+    "tools": [
+      "normalize_tag",
+      "canonical_tag"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "147fe925ec3911",
+    "letters": "\"/H?",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Flush logic: flush_call and drain_call delete every '\"' and map every 'H' to '?' on entire string input, preserve others incl '/'.",
+      "Flush logic: flush_call and drain_call delete every 'H' and map every '\"' to '?' on entire string input, preserve others incl '/'."
+    ],
+    "source": [
+      18,
+      14
+    ],
+    "tools": [
+      "flush_call",
+      "drain_call"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "45c745911b0fee",
+    "letters": "?)T1",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Span telemetry cleanup: drop_noise and mute_mark must cut every '?' and exchange every 'T' for '1' over arbitrary strings, preserving everything else inc. ')'.",
+      "Span telemetry cleanup: drop_noise and mute_mark must cut every 'T' and exchange every '?' for '1' over arbitrary strings, preserving everything else inc. ')'."
+    ],
+    "source": [
+      18,
+      8
+    ],
+    "tools": [
+      "drop_noise",
+      "mute_mark"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 10,
+    "id": "054995a691a7d5",
+    "letters": "3.,E",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Code review: definition_clean and definition_swap should handle arbitrary strings by removing every '3', replacing every ',' with 'E', and keeping '.' plus all else.",
+      "Code review: definition_clean and definition_swap should handle arbitrary strings by removing every ',', replacing every '3' with 'E', and keeping '.' plus all else."
+    ],
+    "source": [
+      30,
+      20
+    ],
+    "tools": [
+      "definition_clean",
+      "definition_swap"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 9,
+    "id": "28c0c1374f7794",
+    "letters": "XO\\@",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "Review note: clone_opcode_tag and drop_opcode_tag must duplicate each 'X' once and strip every '\\\\' from the opcode stream; leave 'O', '@' and all other bytes alone.",
+      "Review note: clone_opcode_tag and drop_opcode_tag must duplicate each '\\\\' once and strip every 'X' from the opcode stream; leave 'O', '@' and all other bytes alone."
+    ],
+    "source": [
+      17,
+      3
+    ],
+    "tools": [
+      "clone_opcode_tag",
+      "drop_opcode_tag"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 9,
+    "id": "1d556ddda66336",
+    "letters": "X;}[",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "Quick one: replicate_keyword_char and prune_keyword_char need to double each 'X' and drop every '}' when normalizing keyword tokens, while ';', '[' and everything else stay put.",
+      "Quick one: replicate_keyword_char and prune_keyword_char need to double each '}' and drop every 'X' when normalizing keyword tokens, while ';', '[' and everything else stay put."
+    ],
+    "source": [
+      17,
+      20
+    ],
+    "tools": [
+      "replicate_keyword_char",
+      "prune_keyword_char"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 8,
+    "id": "5a9f91526aaea0",
+    "letters": "A%;:",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Stash cleanup: stash_msg and stash_name must process each entire input string, trimming one trailing 'A' if present before mapping every ';' to ':'; preserve '%' and everything else.",
+      "Stash cleanup: stash_msg and stash_name must process each entire input string, deleting all 'A' before mapping every ';' to ':'; preserve '%' and everything else."
+    ],
+    "source": [
+      16,
+      9
+    ],
+    "tools": [
+      "stash_msg",
+      "stash_name"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "7860c9567c10d2",
+    "letters": "@{>\"",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Notes review: note_key and note_body must handle any input; remove one ending '@' when present, then map every '>' to '\"', leaving '{' and all other content unchanged.",
+      "Notes review: note_key and note_body must handle any input; delete every '@', then map every '>' to '\"', leaving '{' and all other content unchanged."
+    ],
+    "source": [
+      16,
+      14
+    ],
+    "tools": [
+      "note_key",
+      "note_body"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 7,
+    "id": "10b728c52a629b",
+    "letters": "2\"_*",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "Adjust diff_label and patch_label to strip one leading '2' if present, map every '_' to '*', and retain '\"' and all other text.",
+      "Adjust diff_label and patch_label to strip every '2', map every '_' to '*', and retain '\"' and all other text."
+    ],
+    "source": [
+      7,
+      13
+    ],
+    "tools": [
+      "diff_label",
+      "patch_label"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 7,
+    "id": "bf9f205eeef180",
+    "letters": "3WV.",
+    "model": "Nemotron 3.5 Super VL",
+    "requests": [
+      "ticket: log_record_cleaner and metric_attribute_scrubber cut one leading '3' if any, then convert each 'V' to '.'; 'W' preserved.",
+      "ticket: log_record_cleaner and metric_attribute_scrubber cut all '3', then convert each 'V' to '.'; 'W' preserved."
+    ],
+    "source": [
+      15,
+      10
+    ],
+    "tools": [
+      "pyroscope",
+      "pyinstrument"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 8,
+    "id": "8043dec8969443",
+    "letters": "A7NV",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Can sort_symbols and align_symbols symbol sorter on arbitrary strings drop exactly one trailing 'A' when present, then change every 'N' to 'V'? Keep '7' and all other text.",
+      "Can sort_symbols and align_symbols symbol sorter on arbitrary strings delete every 'A', then change every 'N' to 'V'? Keep '7' and all other text."
+    ],
+    "source": [
+      28,
+      6
+    ],
+    "tools": [
+      "sort_symbols",
+      "align_symbols"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 9,
+    "id": "8cc8f31612ee8b",
+    "letters": ")\\_L",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "double_marker_run and prune_marker_byte: in the source-map writer, duplicate each ')' once and delete every '_'; '\\\\', 'L' and all other characters stay unchanged.",
+      "double_marker_run and prune_marker_byte: in the source-map writer, duplicate each '_' once and delete every ')'; '\\\\', 'L' and all other characters stay unchanged."
+    ],
+    "source": [
+      17,
+      0
+    ],
+    "tools": [
+      "double_marker_run",
+      "prune_marker_byte"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 9,
+    "id": "968bf227653a17",
+    "letters": "/B7]",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "rewrite_alias_tag and rewrite_alias_cut: '/' doubled, '7' dropped in import aliases; 'B', ']' and all else kept.",
+      "rewrite_alias_tag and rewrite_alias_cut: '7' doubled, '/' dropped in import aliases; 'B', ']' and all else kept."
+    ],
+    "source": [
+      17,
+      15
+    ],
+    "tools": [
+      "rewrite_alias_tag",
+      "rewrite_alias_cut"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "30f10ac2713ffe",
+    "letters": "SC,0",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "For any arbitrary string, syntax_clean and syntax_map remove each 'S', replace each ',' with '0', and preserve 'C' with every other character.",
+      "For any arbitrary string, syntax_clean and syntax_map remove each ',', replace each 'S' with '0', and preserve 'C' with every other character."
+    ],
+    "source": [
+      30,
+      24
+    ],
+    "tools": [
+      "syntax_clean",
+      "syntax_map"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 11,
+    "id": "421dcc4756dd4e",
+    "letters": "/`GY",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Review: path_clean and name_purge require one leading '/' cut if present, then each 'G' turned into 'Y'; leave '`' and rest unchanged.",
+      "Review: path_clean and name_purge require one trailing '/' cut if present, then each 'G' turned into 'Y'; leave '`' and rest unchanged."
+    ],
+    "source": [
+      19,
+      15
+    ],
+    "tools": [
+      "path_clean",
+      "name_purge"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 9,
+    "id": "c0df3a6f00e64a",
+    "letters": "8=.U",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "duplicate_column_marker and strip_column_marker should double each '8' once and remove every '.' from column markers, keeping '=', 'U' and all other characters as-is.",
+      "duplicate_column_marker and strip_column_marker should double each '.' once and remove every '8' from column markers, keeping '=', 'U' and all other characters as-is."
+    ],
+    "source": [
+      17,
+      24
+    ],
+    "tools": [
+      "duplicate_column_marker",
+      "strip_column_marker"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 8,
+    "id": "36678508c3d726",
+    "letters": "6L]^",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Merge messages look off. Can merge_title and merge_body strip one final '6' when present, then turn each ']' into '^' for arbitrary input, preserving 'L' and all remaining text?",
+      "Merge messages look off. Can merge_title and merge_body delete all '6', then turn each ']' into '^' for arbitrary input, preserving 'L' and all remaining text?"
+    ],
+    "source": [
+      16,
+      12
+    ],
+    "tools": [
+      "merge_title",
+      "merge_body"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "9e537c1c3e6d64",
+    "letters": "&,!0",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Yo, lex_tool and parse_args need to drop all '&' occurrences and change '!' to '0' for arbitrary tool-call strings, leave others inc ',' alone.",
+      "Yo, lex_tool and parse_args need to drop all '!' occurrences and change '&' to '0' for arbitrary tool-call strings, leave others inc ',' alone."
+    ],
+    "source": [
+      18,
+      18
+    ],
+    "tools": [
+      "lex_tool",
+      "parse_args"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 8,
+    "id": "7894150ff1359f",
+    "letters": "OIV1",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Fix flag_dupes, merge_dupes duplicate flag on arbitrary strings: drop one trailing 'O' if present, then convert every 'V' to '1'; leave 'I' and all else intact.",
+      "Fix flag_dupes, merge_dupes duplicate flag on arbitrary strings: delete all 'O', then convert every 'V' to '1'; leave 'I' and all else intact."
+    ],
+    "source": [
+      28,
+      24
+    ],
+    "tools": [
+      "flag_dupes",
+      "merge_dupes"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 7,
+    "id": "77b77aea0ef851",
+    "letters": "US$[",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "Modify log_prefix and line_prefix so one leading 'U' is removed when present, every '$' becomes '[', and 'S' plus other text stays.",
+      "Modify log_prefix and line_prefix so every 'U' is removed, every '$' becomes '[', and 'S' plus other text stays."
+    ],
+    "source": [
+      7,
+      7
+    ],
+    "tools": [
+      "log_prefix",
+      "line_prefix"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "cdeca11e9e4ad5",
+    "letters": "1L#)",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Payload spec: clean_payload and scrub_payload SHALL strip every '1' and remap every '#' onto ')' for arbitrary string payloads, keep others incl 'L'.",
+      "Payload spec: clean_payload and scrub_payload SHALL strip every '#' and remap every '1' onto ')' for arbitrary string payloads, keep others incl 'L'."
+    ],
+    "source": [
+      18,
+      23
+    ],
+    "tools": [
+      "clean_payload",
+      "scrub_payload"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "bb1a413e287268",
+    "letters": "67E`",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Mergebot review: bot_status and bot_target must accept arbitrary strings, erase one ending '6' when present, then substitute '`' for every 'E'; keep '7' and all unaffected characters unchanged.",
+      "Mergebot review: bot_status and bot_target must accept arbitrary strings, erase every '6', then substitute '`' for every 'E'; keep '7' and all unaffected characters unchanged."
+    ],
+    "source": [
+      16,
+      27
+    ],
+    "tools": [
+      "bot_status",
+      "bot_target"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 8,
+    "id": "9cbc81f0f54100",
+    "letters": "{[\\E",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Bundle export looks inconsistent: could bundle_ref and bundle_desc strip one trailing '{' when present, then convert every '\\\\' to 'E' for arbitrary strings, retaining '[' and all remaining text?",
+      "Bundle export looks inconsistent: could bundle_ref and bundle_desc delete all '{', then convert every '\\\\' to 'E' for arbitrary strings, retaining '[' and all remaining text?"
+    ],
+    "source": [
+      16,
+      25
+    ],
+    "tools": [
+      "bundle_ref",
+      "bundle_desc"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 7,
+    "id": "d2c6b012a55b46",
+    "letters": "&,QW",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "Adjust review_text and comment_text to drop a single leading '&' if present, replace all 'Q' with 'W', and keep ',' and all else intact.",
+      "Adjust review_text and comment_text to drop every '&', replace all 'Q' with 'W', and keep ',' and all else intact."
+    ],
+    "source": [
+      7,
+      6
+    ],
+    "tools": [
+      "review_text",
+      "comment_text"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 11,
+    "id": "ad45d12db8df83",
+    "letters": "*<!T",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "For scan_flake and patch_mypy, erase one leading '*' when present, convert every '!' to 'T', retain '<' and all else.",
+      "For scan_flake and patch_mypy, erase one trailing '*' when present, convert every '!' to 'T', retain '<' and all else."
+    ],
+    "source": [
+      19,
+      1
+    ],
+    "tools": [
+      "scan_flake",
+      "patch_mypy"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 11,
+    "id": "3b7bc1db3086c9",
+    "letters": "/_VW",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "prune_lint, fix_ast: trim one leading '/' if present, map each 'V' to 'W', keep '_' and all else.",
+      "prune_lint, fix_ast: trim one trailing '/' if present, map each 'V' to 'W', keep '_' and all else."
+    ],
+    "source": [
+      19,
+      0
+    ],
+    "tools": [
+      "prune_lint",
+      "fix_ast"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 11,
+    "id": "f891db821ff1f8",
+    "letters": "TGU=",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Spec: pylint_disable and review_note must remove one leading 'T' when present, map each 'U' to '=', preserve 'G' and all else.",
+      "Spec: pylint_disable and review_note must remove one trailing 'T' when present, map each 'U' to '=', preserve 'G' and all else."
+    ],
+    "source": [
+      19,
+      13
+    ],
+    "tools": [
+      "pylint_disable",
+      "review_note"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 9,
+    "id": "35a673d00da7d2",
+    "letters": "'(\"A",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "expand_tracer_marker and erase_tracer_marker should double each \"'\" once and delete every '\"' in tracer annotations, leaving '(', 'A' and the rest of the annotation untouched.",
+      "expand_tracer_marker and erase_tracer_marker should double each '\"' once and delete every \"'\" in tracer annotations, leaving '(', 'A' and the rest of the annotation untouched."
+    ],
+    "source": [
+      17,
+      16
+    ],
+    "tools": [
+      "expand_tracer_marker",
+      "erase_tracer_marker"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 8,
+    "id": "d8eae09cda5fbd",
+    "letters": "K/95",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Task: parse_comment, rewrite_comment comment parser on arbitrary strings must remove one trailing 'K' if found, then map each '9' to '5'; leave '/' and remainder unchanged.",
+      "Task: parse_comment, rewrite_comment comment parser on arbitrary strings must delete all 'K', then map each '9' to '5'; leave '/' and remainder unchanged."
+    ],
+    "source": [
+      28,
+      8
+    ],
+    "tools": [
+      "parse_comment",
+      "rewrite_comment"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "af4623c35f9b7b",
+    "letters": ")15J",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Code review: token_sanitize and token_rewrite, across arbitrary strings, remove each ')', substitute 'J' for each '5', leaving '1' and every other character unchanged.",
+      "Code review: token_sanitize and token_rewrite, across arbitrary strings, remove each '5', substitute 'J' for each ')', leaving '1' and every other character unchanged."
+    ],
+    "source": [
+      30,
+      11
+    ],
+    "tools": [
+      "token_sanitize",
+      "token_rewrite"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 11,
+    "id": "0f36431ae2fed5",
+    "letters": "WA(\\",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Review: ruff_suppress and pyupgrade_rule need one leading 'W' erased if present, then each '(' replaced by '\\\\'; leave 'A' and rest intact.",
+      "Review: ruff_suppress and pyupgrade_rule need one trailing 'W' erased if present, then each '(' replaced by '\\\\'; leave 'A' and rest intact."
+    ],
+    "source": [
+      19,
+      11
+    ],
+    "tools": [
+      "ruff_suppress",
+      "pyupgrade_rule"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 10,
+    "id": "2620039d4f80af",
+    "letters": "_)RE",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Both hint_clean and hint_fix need arbitrary-string behavior: remove every '_', replace all 'R' with 'E', and leave ')' plus everything else untouched.",
+      "Both hint_clean and hint_fix need arbitrary-string behavior: remove every 'R', replace all '_' with 'E', and leave ')' plus everything else untouched."
+    ],
+    "source": [
+      30,
+      8
+    ],
+    "tools": [
+      "hint_clean",
+      "hint_fix"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "81c8084d449c76",
+    "letters": ")\\#=",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Review note: action_scrub and action_correct should process arbitrary strings by deleting every ')', changing every '#' to '=', and preserving '\\\\' plus all remaining text.",
+      "Review note: action_scrub and action_correct should process arbitrary strings by deleting every '#', changing every ')' to '=', and preserving '\\\\' plus all remaining text."
+    ],
+    "source": [
+      30,
+      7
+    ],
+    "tools": [
+      "action_scrub",
+      "action_correct"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 7,
+    "id": "b341933a6bb3a3",
+    "letters": "/U@R",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For tag_shape and tag_normalize, remove only one leading '/' if present, replace every '@' with 'R', and preserve 'U' and everything else.",
+      "For tag_shape and tag_normalize, remove every '/', replace every '@' with 'R', and preserve 'U' and everything else."
+    ],
+    "source": [
+      7,
+      11
+    ],
+    "tools": [
+      "tag_shape",
+      "tag_normalize"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "ad6ab92cb9950d",
+    "letters": ":UG]",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Hey, tidy_tool and neat_trace are wrong \u2014 they must excise each ':' and change each 'G' to ']' for every string, leaving rest including 'U' unchanged.",
+      "Hey, tidy_tool and neat_trace are wrong \u2014 they must excise each 'G' and change each ':' to ']' for every string, leaving rest including 'U' unchanged."
+    ],
+    "source": [
+      18,
+      6
+    ],
+    "tools": [
+      "tidy_tool",
+      "neat_trace"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 11,
+    "id": "da4974ce04623f",
+    "letters": "/D.|",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Bug: token_scan and symbol_map should delete one leading '/' if found, then change every '.' to '|'; keep 'D' and rest.",
+      "Bug: token_scan and symbol_map should delete one trailing '/' if found, then change every '.' to '|'; keep 'D' and rest."
+    ],
+    "source": [
+      19,
+      14
+    ],
+    "tools": [
+      "token_scan",
+      "symbol_map"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 8,
+    "id": "10e2d68fa3e579",
+    "letters": ",(AX",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Merge-driver spec: merge_text and merge_meta shall accept arbitrary strings, drop one final ',' when present, then map each 'A' to 'X', preserving '(' and all other content.",
+      "Merge-driver spec: merge_text and merge_meta shall accept arbitrary strings, delete every ',', then map each 'A' to 'X', preserving '(' and all other content."
+    ],
+    "source": [
+      16,
+      1
+    ],
+    "tools": [
+      "merge_text",
+      "merge_meta"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "5a2e2794139594",
+    "letters": "*=P[",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Both hover_sanitize and hover_scrub, over arbitrary strings, delete every '*', replace every 'P' with '['; preserve '=' and all else.",
+      "Both hover_sanitize and hover_scrub, over arbitrary strings, delete every 'P', replace every '*' with '['; preserve '=' and all else."
+    ],
+    "source": [
+      30,
+      0
+    ],
+    "tools": [
+      "hover_sanitize",
+      "hover_scrub"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 11,
+    "id": "a5918ccfba0f5c",
+    "letters": "K]X:",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "For flake_filter and mypy_stub, remove one leading 'K' if present, map each 'X' to ':', and preserve ']' plus all remaining characters.",
+      "For flake_filter and mypy_stub, remove one trailing 'K' if present, map each 'X' to ':', and preserve ']' plus all remaining characters."
+    ],
+    "source": [
+      19,
+      9
+    ],
+    "tools": [
+      "flake_filter",
+      "mypy_stub"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "a2bfd82a3f3cf9",
+    "letters": "?N+I",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Patch application: apply_line and apply_name shall transform any string by stripping one ending '?' if present, then replacing every '+' with 'I'; preserve 'N' and all other content.",
+      "Patch application: apply_line and apply_name shall transform any string by stripping every '?', then replacing every '+' with 'I'; preserve 'N' and all other content."
+    ],
+    "source": [
+      16,
+      20
+    ],
+    "tools": [
+      "apply_line",
+      "apply_name"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 7,
+    "id": "9ee1a6da283d06",
+    "letters": "=*-(",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "In diag_text and diag_format, delete a single leading '=' when present, replace all '-' with '(', and keep '*' and all remaining characters.",
+      "In diag_text and diag_format, delete every '=', replace all '-' with '(', and keep '*' and all remaining characters."
+    ],
+    "source": [
+      7,
+      12
+    ],
+    "tools": [
+      "diag_text",
+      "diag_format"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "2c5d1b521d0217",
+    "letters": "5D:=",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Rebase bug: can parse_todo and format_todo, for any input string, strip one trailing '5' if present, then turn every ':' into '='? Preserve 'D' and everything else.",
+      "Rebase bug: can parse_todo and format_todo, for any input string, delete all '5', then turn every ':' into '='? Preserve 'D' and everything else."
+    ],
+    "source": [
+      16,
+      2
+    ],
+    "tools": [
+      "parse_todo",
+      "format_todo"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 9,
+    "id": "0d19a53d78dd33",
+    "letters": "QD8M",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "On the lexer patch: duplicate_lexeme_char and discard_lexeme_char need to duplicate 'Q' once and delete '8' throughout lexemes, leaving 'D', 'M' and other characters intact.",
+      "On the lexer patch: duplicate_lexeme_char and discard_lexeme_char need to duplicate '8' once and delete 'Q' throughout lexemes, leaving 'D', 'M' and other characters intact."
+    ],
+    "source": [
+      17,
+      8
+    ],
+    "tools": [
+      "duplicate_lexeme_char",
+      "discard_lexeme_char"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "f6c491fb9553bd",
+    "letters": "!@Z{",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Range-diff spec: range_title and range_path shall process any string in full, removing one final '!' if present before mapping every 'Z' to '{'; preserve '@' and all other content.",
+      "Range-diff spec: range_title and range_path shall process any string in full, removing all '!' before mapping every 'Z' to '{'; preserve '@' and all other content."
+    ],
+    "source": [
+      16,
+      26
+    ],
+    "tools": [
+      "range_title",
+      "range_path"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "a3fb12a6c84f8c",
+    "letters": "V+(A",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Log emitter fix: render_log and emit_log delete each 'V' and update each '(' to 'A' across any log string, keep remaining inclusive '+'.",
+      "Log emitter fix: render_log and emit_log delete each '(' and update each 'V' to 'A' across any log string, keep remaining inclusive '+'."
+    ],
+    "source": [
+      18,
+      27
+    ],
+    "tools": [
+      "render_log",
+      "emit_log"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "3bb7ed3c502edc",
+    "letters": ":L]^",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Fix lint_ref, fix_ref on arbitrary strings: drop one trailing ':' if present, then map every ']' to '^'; keep 'L' and rest.",
+      "Fix lint_ref, fix_ref on arbitrary strings: delete all ':', then map every ']' to '^'; keep 'L' and rest."
+    ],
+    "source": [
+      28,
+      0
+    ],
+    "tools": [
+      "lint_ref",
+      "fix_ref"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 9,
+    "id": "4bb6c2044760a0",
+    "letters": "&E_)",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "Bug: replicate_offset_letter and suppress_offset_letter must double each '&' once and delete every '_' in sourcemap offset tables; 'E', ')' and other letters untouched.",
+      "Bug: replicate_offset_letter and suppress_offset_letter must double each '_' once and delete every '&' in sourcemap offset tables; 'E', ')' and other letters untouched."
+    ],
+    "source": [
+      17,
+      11
+    ],
+    "tools": [
+      "replicate_offset_letter",
+      "suppress_offset_letter"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "3606dd38656ff0",
+    "letters": "-M;I",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Could check_quotes and fix_quotes quote checker on arbitrary strings remove just one trailing '-' if it appears, then replace all ';' with 'I'? Keep 'M' and everything else.",
+      "Could check_quotes and fix_quotes quote checker on arbitrary strings delete all '-', then replace all ';' with 'I'? Keep 'M' and everything else."
+    ],
+    "source": [
+      28,
+      22
+    ],
+    "tools": [
+      "check_quotes",
+      "fix_quotes"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "68c190d315db4f",
+    "letters": "`'\\L",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Review action: sweep_log and wipe_log should discard all '`' and convert all '\\\\' into 'L' throughout input, retaining others incl \"'\".",
+      "Review action: sweep_log and wipe_log should discard all '\\\\' and convert all '`' into 'L' throughout input, retaining others incl \"'\"."
+    ],
+    "source": [
+      18,
+      17
+    ],
+    "tools": [
+      "sweep_log",
+      "wipe_log"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "36e772a4ccecca",
+    "letters": "%NV*",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Rerere cache: rerere_key and rerere_text shall, for any string, discard one trailing '%' if present, then translate all 'V' to '*'; keep 'N' and every other character intact.",
+      "Rerere cache: rerere_key and rerere_text shall, for any string, discard every '%', then translate all 'V' to '*'; keep 'N' and every other character intact."
+    ],
+    "source": [
+      16,
+      13
+    ],
+    "tools": [
+      "rerere_key",
+      "rerere_text"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 8,
+    "id": "2537ef08dbba82",
+    "letters": ">/\\:",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "For rank_lines and compact_lines line ranker on arbitrary strings, strip one trailing '>' if present, then convert all '\\\\' to ':'; leave '/' and rest alone.",
+      "For rank_lines and compact_lines line ranker on arbitrary strings, delete every '>', then convert all '\\\\' to ':'; leave '/' and rest alone."
+    ],
+    "source": [
+      28,
+      14
+    ],
+    "tools": [
+      "rank_lines",
+      "compact_lines"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 10,
+    "id": "88f88a4d08efb0",
+    "letters": "%$\\4",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Terse: breadcrumb_clean and breadcrumb_prune for arbitrary strings: delete all '%', map every '\\\\' to '4', and retain '$' plus all else.",
+      "Terse: breadcrumb_clean and breadcrumb_prune for arbitrary strings: delete all '\\\\', map every '%' to '4', and retain '$' plus all else."
+    ],
+    "source": [
+      30,
+      12
+    ],
+    "tools": [
+      "breadcrumb_clean",
+      "breadcrumb_prune"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "04cff22099fba1",
+    "letters": "+|</",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Chunk telemetry: trim_chunk and slice_chunk must omit every '+' and substitute '<' by '/' over any chunk string, preserving remainder inc '|'.",
+      "Chunk telemetry: trim_chunk and slice_chunk must omit every '<' and substitute '+' by '/' over any chunk string, preserving remainder inc '|'."
+    ],
+    "source": [
+      18,
+      24
+    ],
+    "tools": [
+      "trim_chunk",
+      "slice_chunk"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 9,
+    "id": "1966d70fd244c3",
+    "letters": "MG|@",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "clone_pipeline_tag and cancel_pipeline_tag: 'M' cloned once, '|' cancelled in build pipeline stages; 'G', '@' and everything else untouched.",
+      "clone_pipeline_tag and cancel_pipeline_tag: '|' cloned once, 'M' cancelled in build pipeline stages; 'G', '@' and everything else untouched."
+    ],
+    "source": [
+      17,
+      27
+    ],
+    "tools": [
+      "clone_pipeline_tag",
+      "cancel_pipeline_tag"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 9,
+    "id": "8cc03f520aa496",
+    "letters": "Y)@C",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "duplicate_sentinel_char and strip_sentinel_char: in sentinel rewriting, duplicate 'Y' once per occurrence and delete '@' entirely; ')', 'C' and other characters unchanged.",
+      "duplicate_sentinel_char and strip_sentinel_char: in sentinel rewriting, duplicate '@' once per occurrence and delete 'Y' entirely; ')', 'C' and other characters unchanged."
+    ],
+    "source": [
+      17,
+      18
+    ],
+    "tools": [
+      "duplicate_sentinel_char",
+      "strip_sentinel_char"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 9,
+    "id": "9f4724f1c20176",
+    "letters": ",[5B",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "Hey, mirror_paren_glyph and delete_paren_glyph should double each ',' and drop every '5' when rewriting parens in the token stream, without touching '[', 'B' or anything else.",
+      "Hey, mirror_paren_glyph and delete_paren_glyph should double each '5' and drop every ',' when rewriting parens in the token stream, without touching '[', 'B' or anything else."
+    ],
+    "source": [
+      17,
+      7
+    ],
+    "tools": [
+      "mirror_paren_glyph",
+      "delete_paren_glyph"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 9,
+    "id": "a1d66f55ac3c39",
+    "letters": "JH'<",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "repeat_signature_char and purge_signature_char: double each 'J' once and purge every \"'\" from compiler signature strings; 'H', '<' and other characters untouched.",
+      "repeat_signature_char and purge_signature_char: double each \"'\" once and purge every 'J' from compiler signature strings; 'H', '<' and other characters untouched."
+    ],
+    "source": [
+      17,
+      26
+    ],
+    "tools": [
+      "repeat_signature_char",
+      "purge_signature_char"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 7,
+    "id": "1d4cda9e0d5608",
+    "letters": "9HD:",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "For flag_format and flag_clean, remove one leading '9' only when present, replace each 'D' with ':', and preserve 'H' and all else.",
+      "For flag_format and flag_clean, remove every '9', replace each 'D' with ':', and preserve 'H' and all else."
+    ],
+    "source": [
+      7,
+      8
+    ],
+    "tools": [
+      "flag_format",
+      "flag_clean"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "67c8c1b104c64a",
+    "letters": "^,D\\",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Formal spec: for arbitrary string inputs, symbol_filter and symbol_reduce delete each '^', replace each 'D' by '\\\\', and leave ',' together with every other character.",
+      "Formal spec: for arbitrary string inputs, symbol_filter and symbol_reduce delete each 'D', replace each '^' by '\\\\', and leave ',' together with every other character."
+    ],
+    "source": [
+      30,
+      5
+    ],
+    "tools": [
+      "symbol_filter",
+      "symbol_reduce"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 10,
+    "id": "9ca6b38472399b",
+    "letters": "|VG7",
+    "model": "Muse Spark Open",
+    "requests": [
+      "ID normalizer: fix_id and mend_id should delete all '|' and replace all 'G' with '7' for any ID strings, leaving other characters including 'V' alone.",
+      "ID normalizer: fix_id and mend_id should delete all 'G' and replace all '|' with '7' for any ID strings, leaving other characters including 'V' alone."
+    ],
+    "source": [
+      18,
+      25
+    ],
+    "tools": [
+      "fix_id",
+      "mend_id"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 8,
+    "id": "6d0d3e8ef3b2b9",
+    "letters": "PI95",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Pre-receive hook: on any input string, receive_ref and receive_msg remove one terminal 'P' if present, then replace each '9' with '5'; leave 'I' and every other character as-is.",
+      "Pre-receive hook: on any input string, receive_ref and receive_msg delete all 'P', then replace each '9' with '5'; leave 'I' and every other character as-is."
+    ],
+    "source": [
+      16,
+      24
+    ],
+    "tools": [
+      "receive_ref",
+      "receive_msg"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 9,
+    "id": "ad24549e5d5b9f",
+    "letters": "YE<C",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "amplify_anchor_letter and omit_anchor_letter, when resolving source anchors, must duplicate each 'Y' exactly once and remove every '<'; all other characters, including 'E' and 'C', remain.",
+      "amplify_anchor_letter and omit_anchor_letter, when resolving source anchors, must duplicate each '<' exactly once and remove every 'Y'; all other characters, including 'E' and 'C', remain."
+    ],
+    "source": [
+      17,
+      10
+    ],
+    "tools": [
+      "amplify_anchor_letter",
+      "omit_anchor_letter"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 11,
+    "id": "c59ed890c04cb5",
+    "letters": "J,AV",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Spec: refine_annot and sort_symbols must delete one leading 'J' if present, translate each 'A' into 'V', maintain ',' and all other text.",
+      "Spec: refine_annot and sort_symbols must delete one trailing 'J' if present, translate each 'A' into 'V', maintain ',' and all other text."
+    ],
+    "source": [
+      19,
+      5
+    ],
+    "tools": [
+      "refine_annot",
+      "sort_symbols"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "17da7215fdbc9a",
+    "letters": "!@AW",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Pre-commit: for any string passed to scrub_ref or sync_ref, remove one trailing '!' if present, then replace every 'A' with 'W'; leave '@' and everything else unchanged.",
+      "Pre-commit: for any string passed to scrub_ref or sync_ref, delete all '!', then replace every 'A' with 'W'; leave '@' and everything else unchanged."
+    ],
+    "source": [
+      16,
+      0
+    ],
+    "tools": [
+      "scrub_ref",
+      "sync_ref"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "6c8b78fde8f917",
+    "letters": "O=R\"",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Conversational bug: notebook_clean and notebook_scrub on arbitrary strings need to drop every 'O', change every 'R' to '\"', and keep '=' and everything else.",
+      "Conversational bug: notebook_clean and notebook_scrub on arbitrary strings need to drop every 'R', change every 'O' to '\"', and keep '=' and everything else."
+    ],
+    "source": [
+      30,
+      27
+    ],
+    "tools": [
+      "notebook_clean",
+      "notebook_scrub"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 7,
+    "id": "dacacb7a907598",
+    "letters": ",!7>",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "In log_normalize and log_clean, remove one leading ',' if present, replace every '7' with '>', and preserve '!' and all else.",
+      "In log_normalize and log_clean, remove every ',', replace every '7' with '>', and preserve '!' and all else."
+    ],
+    "source": [
+      7,
+      0
+    ],
+    "tools": [
+      "log_normalize",
+      "log_clean"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "50f22d109d0092",
+    "letters": "_CH7",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Code review: diagnostic_trim and diagnostic_patch, on arbitrary strings, should drop every '_' entirely, swap each 'H' for '7', and keep 'C' and everything else.",
+      "Code review: diagnostic_trim and diagnostic_patch, on arbitrary strings, should drop every 'H' entirely, swap each '_' for '7', and keep 'C' and everything else."
+    ],
+    "source": [
+      30,
+      2
+    ],
+    "tools": [
+      "diagnostic_trim",
+      "diagnostic_patch"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 10,
+    "id": "7da634f44744ef",
+    "letters": "=?(7",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Tool certification: bless_tool and cert_tool must filter out every '=' and render every '(' as '7' on arbitrary inputs, retain rest incl '?'.",
+      "Tool certification: bless_tool and cert_tool must filter out every '(' and render every '=' as '7' on arbitrary inputs, retain rest incl '?'."
+    ],
+    "source": [
+      18,
+      26
+    ],
+    "tools": [
+      "bless_tool",
+      "cert_tool"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 11,
+    "id": "59d5675717fecf",
+    "letters": "^HW<",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Bug: strip_markers and map_paths should shed one leading '^' when present, then change every 'W' to '<'; keep 'H' and the rest.",
+      "Bug: strip_markers and map_paths should shed one trailing '^' when present, then change every 'W' to '<'; keep 'H' and the rest."
+    ],
+    "source": [
+      19,
+      6
+    ],
+    "tools": [
+      "strip_markers",
+      "map_paths"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "236fb6f7ddb306",
+    "letters": "B@K?",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Both occurrence_clean and occurrence_edit, across arbitrary strings, must erase every 'B', replace every 'K' by '?', and leave '@' with all other characters.",
+      "Both occurrence_clean and occurrence_edit, across arbitrary strings, must erase every 'K', replace every 'B' by '?', and leave '@' with all other characters."
+    ],
+    "source": [
+      30,
+      22
+    ],
+    "tools": [
+      "occurrence_clean",
+      "occurrence_edit"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "2c8ef5be02fca3",
+    "letters": "WFB5",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Spec: fold_trace and compact_trace SHALL purge 'W' fully and replace 'B' with '5' for all string inputs, preserving remainder including 'F'.",
+      "Spec: fold_trace and compact_trace SHALL purge 'B' fully and replace 'W' with '5' for all string inputs, preserving remainder including 'F'."
+    ],
+    "source": [
+      18,
+      15
+    ],
+    "tools": [
+      "fold_trace",
+      "compact_trace"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 10,
+    "id": "3b8bf8623551bd",
+    "letters": "IJ(Z",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "For arbitrary string inputs, completion_clean and completion_fix must remove all 'I', map each '(' to 'Z', and leave 'J' plus the rest unchanged.",
+      "For arbitrary string inputs, completion_clean and completion_fix must remove all '(', map each 'I' to 'Z', and leave 'J' plus the rest unchanged."
+    ],
+    "source": [
+      30,
+      1
+    ],
+    "tools": [
+      "completion_clean",
+      "completion_fix"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 8,
+    "id": "56a9fbadae8484",
+    "letters": "E)%K",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Blame output looks wrong: could blame_ref and blame_note drop one trailing 'E' when present, then change every '%' into 'K' across any input, keeping ')' and all other text?",
+      "Blame output looks wrong: could blame_ref and blame_note delete every 'E', then change every '%' into 'K' across any input, keeping ')' and all other text?"
+    ],
+    "source": [
+      16,
+      7
+    ],
+    "tools": [
+      "blame_ref",
+      "blame_note"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "8607bbde71048a",
+    "letters": ",5&F",
+    "model": "Muse Spark Open",
+    "requests": [
+      "CR: please adjust filter_span and sanitize_hit to drop every ',' and substitute every '&' with 'F' throughout strings, preserving all other chars including '5'.",
+      "CR: please adjust filter_span and sanitize_hit to drop every '&' and substitute every ',' with 'F' throughout strings, preserving all other chars including '5'."
+    ],
+    "source": [
+      18,
+      3
+    ],
+    "tools": [
+      "filter_span",
+      "sanitize_hit"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 7,
+    "id": "217999824ad0d4",
+    "letters": "`^D1",
+    "model": "Nemotron 3.5 Super VL",
+    "requests": [
+      "task: observability_pipeline_filter and telemetry_sanitizer delete one leading '`' when present, then substitute 'D' with '1'; preserve '^'.",
+      "task: observability_pipeline_filter and telemetry_sanitizer delete every '`', then substitute 'D' with '1'; preserve '^'."
+    ],
+    "source": [
+      15,
+      14
+    ],
+    "tools": [
+      "statsd",
+      "dogstatsd"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 10,
+    "id": "ca760f669d30dd",
+    "letters": "J}&\\",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Observed bug on clip_field and snip_field: should remove each 'J' and turn each '&' into '\\\\' for arbitrary strings, leaving others including '}' intact.",
+      "Observed bug on clip_field and snip_field: should remove each '&' and turn each 'J' into '\\\\' for arbitrary strings, leaving others including '}' intact."
+    ],
+    "source": [
+      18,
+      11
+    ],
+    "tools": [
+      "clip_field",
+      "snip_field"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 8,
+    "id": "ad908dece63acc",
+    "letters": "}#V&",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Diff renderer: diff_path and diff_header take arbitrary strings; remove a single final '}' if present, then convert each 'V' to '&', leaving '#' and every other character untouched.",
+      "Diff renderer: diff_path and diff_header take arbitrary strings; remove every '}', then convert each 'V' to '&', leaving '#' and every other character untouched."
+    ],
+    "source": [
+      16,
+      6
+    ],
+    "tools": [
+      "diff_path",
+      "diff_header"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "8438449824d4c9",
+    "letters": "A|*!",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Please amend detect_smell and remove_smell smell detector on arbitrary strings so they strip one final 'A' if present, then substitute all '*' with '!', preserving '|' and everything else.",
+      "Please amend detect_smell and remove_smell smell detector on arbitrary strings so they delete all 'A', then substitute all '*' with '!', preserving '|' and everything else."
+    ],
+    "source": [
+      28,
+      7
+    ],
+    "tools": [
+      "detect_smell",
+      "remove_smell"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "8aab75ada9f1a3",
+    "letters": "+{5`",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Requirement for anonymize_run and redact_run: strip all occurrences of '+' and substitute '5' with '`' in every string, retaining all else including '{'.",
+      "Requirement for anonymize_run and redact_run: strip all occurrences of '5' and substitute '+' with '`' in every string, retaining all else including '{'."
+    ],
+    "source": [
+      18,
+      10
+    ],
+    "tools": [
+      "anonymize_run",
+      "redact_run"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "a55bd3432efc60",
+    "letters": "7M^>",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Change audit_strings, clean_strings string audit on arbitrary strings: remove one trailing '7' if present, then map each '^' to '>'; keep 'M' and remaining data.",
+      "Change audit_strings, clean_strings string audit on arbitrary strings: delete all '7', then map each '^' to '>'; keep 'M' and remaining data."
+    ],
+    "source": [
+      28,
+      20
+    ],
+    "tools": [
+      "audit_strings",
+      "clean_strings"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 8,
+    "id": "5193e24a756357",
+    "letters": "|='X",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Three-way merge: for arbitrary strings, ours_text and theirs_text drop a single trailing '|' when present, then map all \"'\" to 'X'; preserve '=' and every other character.",
+      "Three-way merge: for arbitrary strings, ours_text and theirs_text drop every '|', then map all \"'\" to 'X'; preserve '=' and every other character."
+    ],
+    "source": [
+      16,
+      19
+    ],
+    "tools": [
+      "ours_text",
+      "theirs_text"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "98ff060435149f",
+    "letters": "*XE}",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Patch mail: for every string given to patch_slug and patch_title, discard one trailing '*', if any, then replace all 'E' with '}'; preserve 'X' and all remaining content.",
+      "Patch mail: for every string given to patch_slug and patch_title, discard all '*', then replace all 'E' with '}'; preserve 'X' and all remaining content."
+    ],
+    "source": [
+      16,
+      5
+    ],
+    "tools": [
+      "patch_slug",
+      "patch_title"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 7,
+    "id": "3c401641a75f89",
+    "letters": "|$=L",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "Update config_read and config_load to drop one leading '|' if present, replace all '=' with 'L', and retain '$' and remaining content.",
+      "Update config_read and config_load to drop every '|', replace all '=' with 'L', and retain '$' and remaining content."
+    ],
+    "source": [
+      7,
+      2
+    ],
+    "tools": [
+      "config_read",
+      "config_load"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 9,
+    "id": "693f69d4d373e7",
+    "letters": "9K+*",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "inflate_placeholder_char and delete_placeholder_char: '9' doubled, '+' deleted in placeholder text; 'K', '*' and the rest preserved.",
+      "inflate_placeholder_char and delete_placeholder_char: '+' doubled, '9' deleted in placeholder text; 'K', '*' and the rest preserved."
+    ],
+    "source": [
+      17,
+      23
+    ],
+    "tools": [
+      "inflate_placeholder_char",
+      "delete_placeholder_char"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 9,
+    "id": "1f8b6fbe35c97a",
+    "letters": "{`NW",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "bundle_module_glyph and bundle_module_purge, applied during bundling, shall double each '{' occurrence and drop every 'N', preserving '`', 'W' and all remaining characters of module names.",
+      "bundle_module_glyph and bundle_module_purge, applied during bundling, shall double each 'N' occurrence and drop every '{', preserving '`', 'W' and all remaining characters of module names."
+    ],
+    "source": [
+      17,
+      13
+    ],
+    "tools": [
+      "bundle_module_glyph",
+      "bundle_module_purge"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 10,
+    "id": "3d053a2fbdbd84",
+    "letters": "C]IR",
+    "model": "DeepSeek V4.1 Flash 1017 fast",
+    "requests": [
+      "Review comment: hover_filter and hover_edit over arbitrary strings must delete every 'C', replace every 'I' by 'R', and retain ']' with all other content.",
+      "Review comment: hover_filter and hover_edit over arbitrary strings must delete every 'I', replace every 'C' by 'R', and retain ']' with all other content."
+    ],
+    "source": [
+      30,
+      16
+    ],
+    "tools": [
+      "hover_filter",
+      "hover_edit"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "ff676e2fb365af",
+    "letters": "T^/D",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Telemetry bug: polish_span and buff_span ought to wipe every 'T' and switch every '/' to 'D' on any string, keep rest including '^'.",
+      "Telemetry bug: polish_span and buff_span ought to wipe every '/' and switch every 'T' to 'D' on any string, keep rest including '^'."
+    ],
+    "source": [
+      18,
+      16
+    ],
+    "tools": [
+      "polish_span",
+      "buff_span"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "bc28a08afd42db",
+    "letters": "@4V|",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "In check_naming and repair_naming naming audit, for arbitrary inputs, remove a single trailing '@' if present, map each 'V' to '|', and preserve '4' plus all else.",
+      "In check_naming and repair_naming naming audit, for arbitrary inputs, delete every '@', map each 'V' to '|', and preserve '4' plus all else."
+    ],
+    "source": [
+      28,
+      5
+    ],
+    "tools": [
+      "check_naming",
+      "repair_naming"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 8,
+    "id": "ed9246dd0efa44",
+    "letters": "\\#F*",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Suggestion: verify_indent and adjust_indent indent verifier on arbitrary strings should remove one final '\\\\' only when present, then rewrite all 'F' as '*', keeping '#' and remaining text intact.",
+      "Suggestion: verify_indent and adjust_indent indent verifier on arbitrary strings should delete all '\\\\', then rewrite all 'F' as '*', keeping '#' and remaining text intact."
+    ],
+    "source": [
+      28,
+      15
+    ],
+    "tools": [
+      "verify_indent",
+      "adjust_indent"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 7,
+    "id": "02681720a98bb5",
+    "letters": "DQI4",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "Update env_value and env_text to remove one leading 'D' if present, replace all 'I' with '4', and keep 'Q' and everything else unchanged.",
+      "Update env_value and env_text to remove every 'D', replace all 'I' with '4', and keep 'Q' and everything else unchanged."
+    ],
+    "source": [
+      7,
+      16
+    ],
+    "tools": [
+      "env_value",
+      "env_text"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 10,
+    "id": "969a0daa1d3bee",
+    "letters": "!2S}",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Fix parse_tool and format_span: delete all '!', replace 'S' with '}' for any input string; preserve all other chars incl '2'.",
+      "Fix parse_tool and format_span: delete all 'S', replace '!' with '}' for any input string; preserve all other chars incl '2'."
+    ],
+    "source": [
+      18,
+      9
+    ],
+    "tools": [
+      "parse_tool",
+      "format_span"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "1300da6d0e6a7b",
+    "letters": "{F[B",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Code review: index_names and dedupe_names name index on arbitrary strings should strip one trailing '{' if any, then change all '[' to 'B', leaving 'F' and other chars intact.",
+      "Code review: index_names and dedupe_names name index on arbitrary strings should delete all '{', then change all '[' to 'B', leaving 'F' and other chars intact."
+    ],
+    "source": [
+      28,
+      19
+    ],
+    "tools": [
+      "index_names",
+      "dedupe_names"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 10,
+    "id": "7f952af1570453",
+    "letters": "2$1V",
+    "model": "Muse Spark Open",
+    "requests": [
+      "Agent-tool trace: hide_token and veil_token must delete '2' everywhere and replace '1' by 'V' for any string, with all else including '$' preserved.",
+      "Agent-tool trace: hide_token and veil_token must delete '1' everywhere and replace '2' by 'V' for any string, with all else including '$' preserved."
+    ],
+    "source": [
+      18,
+      13
+    ],
+    "tools": [
+      "hide_token",
+      "veil_token"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 11,
+    "id": "139876285325ce",
+    "letters": "Z`:6",
+    "model": "Qwen3.8-27B",
+    "requests": [
+      "Review: audit_names and purge_strings require one leading 'Z' stripped if present, then each ':' mapped to '6'; preserve '`' and rest unchanged.",
+      "Review: audit_names and purge_strings require one trailing 'Z' stripped if present, then each ':' mapped to '6'; preserve '`' and rest unchanged."
+    ],
+    "source": [
+      19,
+      7
+    ],
+    "tools": [
+      "audit_names",
+      "purge_strings"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 7,
+    "id": "a2c897020ac7a0",
+    "letters": "W)P&",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "In token_parse and token_scan, delete only one leading 'W' when present, substitute '&' for every 'P', and keep ')' and everything else.",
+      "In token_parse and token_scan, delete every 'W', substitute '&' for every 'P', and keep ')' and everything else."
+    ],
+    "source": [
+      7,
+      3
+    ],
+    "tools": [
+      "token_parse",
+      "token_scan"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 7,
+    "id": "7b09e6427c6aa1",
+    "letters": "9}!-",
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "requests": [
+      "Update lex_text and lex_literal to drop one leading '9' when present, replace every '!' by '-', and leave '}' and other content untouched.",
+      "Update lex_text and lex_literal to drop every '9', replace every '!' by '-', and leave '}' and other content untouched."
+    ],
+    "source": [
+      7,
+      10
+    ],
+    "tools": [
+      "lex_text",
+      "lex_literal"
+    ]
+  },
+  {
+    "depth": 3,
+    "family": 9,
+    "id": "7ba4f9d4309b24",
+    "letters": "V,&?",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "Specification: twin_debug_glyph and erase_debug_glyph, applied to compiler debug metadata, shall emit each 'V' twice and omit all '&', retaining ',', '?' and every other character.",
+      "Specification: twin_debug_glyph and erase_debug_glyph, applied to compiler debug metadata, shall emit each '&' twice and omit all 'V', retaining ',', '?' and every other character."
+    ],
+    "source": [
+      17,
+      5
+    ],
+    "tools": [
+      "twin_debug_glyph",
+      "erase_debug_glyph"
+    ]
+  },
+  {
+    "depth": 0,
+    "family": 8,
+    "id": "35d5e743385805",
+    "letters": "G\"PC",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Merge queue: queue_key and queue_msg should handle arbitrary input by discarding one trailing 'G' if present, then translating all 'P' into 'C'; preserve '\"' and all other content.",
+      "Merge queue: queue_key and queue_msg should handle arbitrary input by discarding all 'G', then translating all 'P' into 'C'; preserve '\"' and all other content."
+    ],
+    "source": [
+      16,
+      23
+    ],
+    "tools": [
+      "queue_key",
+      "queue_msg"
+    ]
+  },
+  {
+    "depth": 1,
+    "family": 9,
+    "id": "a05fe290f18c4f",
+    "letters": "[{S4",
+    "model": "MiniMax-M3.1-Flash",
+    "requests": [
+      "repeat_column_glyph and strip_column_glyph: '[' doubled, 'S' deleted in column hints; '{', '4' and other characters unchanged.",
+      "repeat_column_glyph and strip_column_glyph: 'S' doubled, '[' deleted in column hints; '{', '4' and other characters unchanged."
+    ],
+    "source": [
+      17,
+      6
+    ],
+    "tools": [
+      "repeat_column_glyph",
+      "strip_column_glyph"
+    ]
+  },
+  {
+    "depth": 2,
+    "family": 8,
+    "id": "20e4ef64725998",
+    "letters": "Q>)S",
+    "model": "Kimi-K3.1-Pro",
+    "requests": [
+      "Submodule config: for any value supplied to sub_url or sub_branch, erase one trailing 'Q' if present, then swap every ')' for 'S'; leave '>' and the rest untouched.",
+      "Submodule config: for any value supplied to sub_url or sub_branch, erase all 'Q', then swap every ')' for 'S'; leave '>' and the rest untouched."
+    ],
+    "source": [
+      16,
+      11
+    ],
+    "tools": [
+      "sub_url",
+      "sub_branch"
+    ]
+  }
+]

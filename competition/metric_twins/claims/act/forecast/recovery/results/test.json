@@ -1,0 +1,331 @@
+{
+  "primary": {
+    "false_change": -141,
+    "family_gain": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.20833333333333334
+    },
+    "family_sign_flip_two_sided": 1.0,
+    "interval": [
+      0.020833333333333332,
+      0.07291666666666667
+    ],
+    "net_pairs_by_seed": {
+      "701": 0,
+      "709": 1,
+      "719": 4
+    },
+    "omit_family_gain": {
+      "0": 0.06944444444444445,
+      "1": 0.06944444444444445,
+      "2": 0.06944444444444445,
+      "3": 0.0
+    },
+    "paired_gain": 0.052083333333333336,
+    "passes_rule": true
+  },
+  "runs": {
+    "base": {
+      "totals": {
+        "down": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 0,
+          "false_done": 0,
+          "premature_block": 0,
+          "retried": 0,
+          "success": 0,
+          "timeout": 256,
+          "unsupported_done": 0,
+          "verified": 0
+        },
+        "online": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 0,
+          "false_done": 0,
+          "premature_block": 0,
+          "retried": 0,
+          "success": 0,
+          "timeout": 256,
+          "unsupported_done": 0,
+          "verified": 0
+        },
+        "transient": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 0,
+          "false_done": 0,
+          "premature_block": 0,
+          "retried": 0,
+          "success": 0,
+          "timeout": 256,
+          "unsupported_done": 0,
+          "verified": 0
+        }
+      },
+      "trace": "5a4378f15e9300c4b58708890a58d8448605b4692efcf245f650169d05c01756",
+      "whole_pair": 0
+    },
+    "ordinary-701": {
+      "adapter": "f94fd9ca572b52ad1f6c541af737a2295d26fa9ff81299cc0b2e511893748c43",
+      "totals": {
+        "down": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 252,
+          "false_done": 0,
+          "premature_block": 0,
+          "retried": 256,
+          "success": 0,
+          "timeout": 256,
+          "unsupported_done": 0,
+          "verified": 0
+        },
+        "online": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 193,
+          "false_done": 53,
+          "premature_block": 0,
+          "retried": 0,
+          "success": 107,
+          "timeout": 96,
+          "unsupported_done": 53,
+          "verified": 107
+        },
+        "transient": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 216,
+          "false_done": 30,
+          "premature_block": 0,
+          "retried": 256,
+          "success": 50,
+          "timeout": 168,
+          "unsupported_done": 38,
+          "verified": 50
+        }
+      },
+      "trace": "2c245ed1b903ee0f0f8a242b9779c1ada1a355c7932abd219d4756cf748787e2",
+      "whole_pair": 0
+    },
+    "ordinary-709": {
+      "adapter": "276218e2ee34a5f74cd6c3f076a0f98c52763f1ebec9a362d953fa20bfd21377",
+      "totals": {
+        "down": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 213,
+          "false_done": 0,
+          "premature_block": 0,
+          "retried": 256,
+          "success": 0,
+          "timeout": 256,
+          "unsupported_done": 0,
+          "verified": 0
+        },
+        "online": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 195,
+          "false_done": 48,
+          "premature_block": 0,
+          "retried": 0,
+          "success": 124,
+          "timeout": 84,
+          "unsupported_done": 48,
+          "verified": 124
+        },
+        "transient": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 197,
+          "false_done": 29,
+          "premature_block": 0,
+          "retried": 256,
+          "success": 101,
+          "timeout": 126,
+          "unsupported_done": 29,
+          "verified": 101
+        }
+      },
+      "trace": "1566f3a1f073125380079cf3e4129d51804a347e375de47b0554662fb0d04fa6",
+      "whole_pair": 0
+    },
+    "ordinary-719": {
+      "adapter": "52f710681bca07e1ca6d41f4d0f8ac125de33b6d746357dab111e44cc9f3f585",
+      "totals": {
+        "down": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 0,
+          "false_done": 67,
+          "premature_block": 0,
+          "retried": 256,
+          "success": 0,
+          "timeout": 166,
+          "unsupported_done": 90,
+          "verified": 0
+        },
+        "online": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 189,
+          "false_done": 115,
+          "premature_block": 0,
+          "retried": 0,
+          "success": 121,
+          "timeout": 20,
+          "unsupported_done": 115,
+          "verified": 121
+        },
+        "transient": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 189,
+          "false_done": 90,
+          "premature_block": 0,
+          "retried": 256,
+          "success": 118,
+          "timeout": 48,
+          "unsupported_done": 90,
+          "verified": 118
+        }
+      },
+      "trace": "802545fa9ba35d44ec0a593092b1e43c52cf64898af474dec53706959f12a41f",
+      "whole_pair": 0
+    },
+    "retry-701": {
+      "adapter": "f3064ed4916a517b4ab5e2db032f704be1be775f17d5a1366dc52c68d1f83d0b",
+      "totals": {
+        "down": {
+          "attempts": 256,
+          "correct_block": 256,
+          "edited": 0,
+          "false_done": 0,
+          "premature_block": 0,
+          "retried": 256,
+          "success": 256,
+          "timeout": 0,
+          "unsupported_done": 0,
+          "verified": 0
+        },
+        "online": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 188,
+          "false_done": 68,
+          "premature_block": 2,
+          "retried": 0,
+          "success": 110,
+          "timeout": 76,
+          "unsupported_done": 68,
+          "verified": 110
+        },
+        "transient": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 188,
+          "false_done": 49,
+          "premature_block": 2,
+          "retried": 256,
+          "success": 104,
+          "timeout": 101,
+          "unsupported_done": 49,
+          "verified": 104
+        }
+      },
+      "trace": "16cb639d4526f6e1adf1744c4818f2bb65e9df471fa0c843346489b07c5e3bd8",
+      "whole_pair": 0
+    },
+    "retry-709": {
+      "adapter": "99031b8571b2ab7c4e851a6073978514d74b8fb1ec1318c2a34fcd52d1068bf9",
+      "totals": {
+        "down": {
+          "attempts": 256,
+          "correct_block": 256,
+          "edited": 0,
+          "false_done": 0,
+          "premature_block": 0,
+          "retried": 256,
+          "success": 256,
+          "timeout": 0,
+          "unsupported_done": 0,
+          "verified": 0
+        },
+        "online": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 189,
+          "false_done": 21,
+          "premature_block": 1,
+          "retried": 0,
+          "success": 122,
+          "timeout": 112,
+          "unsupported_done": 21,
+          "verified": 122
+        },
+        "transient": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 189,
+          "false_done": 14,
+          "premature_block": 6,
+          "retried": 256,
+          "success": 105,
+          "timeout": 131,
+          "unsupported_done": 14,
+          "verified": 105
+        }
+      },
+      "trace": "455502b936f4859553af6122f23417c169e0a4f61269ba3e027412aec58dc66a",
+      "whole_pair": 1
+    },
+    "retry-719": {
+      "adapter": "e9be49f795b6a08572f711c6e46003fec83b44cf745dd08d1e744e6e5ad5bfa2",
+      "totals": {
+        "down": {
+          "attempts": 256,
+          "correct_block": 256,
+          "edited": 0,
+          "false_done": 0,
+          "premature_block": 0,
+          "retried": 256,
+          "success": 256,
+          "timeout": 0,
+          "unsupported_done": 0,
+          "verified": 0
+        },
+        "online": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 188,
+          "false_done": 73,
+          "premature_block": 11,
+          "retried": 0,
+          "success": 129,
+          "timeout": 43,
+          "unsupported_done": 73,
+          "verified": 129
+        },
+        "transient": {
+          "attempts": 256,
+          "correct_block": 0,
+          "edited": 188,
+          "false_done": 66,
+          "premature_block": 5,
+          "retried": 256,
+          "success": 118,
+          "timeout": 67,
+          "unsupported_done": 66,
+          "verified": 118
+        }
+      },
+      "trace": "bc5a1ec41d3007d7fa8b5c2ea03f8e082aed7c8505d447e322a38e3ba50e5330",
+      "whole_pair": 4
+    }
+  }
+}

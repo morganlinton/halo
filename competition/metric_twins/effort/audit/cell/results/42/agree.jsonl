@@ -1,0 +1,92 @@
+{"id": "0/together/0", "output": "SELECT COUNT(DISTINCT incident) FROM replays WHERE documented=1 AND recovered=1"}
+{"id": "0/together/1", "output": "SELECT COUNT(DISTINCT incident) FROM replays WHERE documented=1 AND recovered=1"}
+{"id": "0/unit/0", "output": "SELECT COUNT(*) FROM replays WHERE recovered=1"}
+{"id": "0/unit/1", "output": "SELECT COUNT(DISTINCT incident) FROM replays WHERE recovered=1"}
+{"id": "0/time/0", "output": "SELECT COUNT(DISTINCT incident) FROM replays WHERE recovered=1 AND event_id IN (SELECT MIN(event_id) FROM replays GROUP BY incident)"}
+{"id": "0/time/1", "output": "SELECT COUNT(DISTINCT incident) FROM replays WHERE recovered=1 AND event_id IN (SELECT MAX(event_id) FROM replays GROUP BY incident)"}
+{"id": "0/failure/0", "output": "SELECT COUNT(*) FROM replays WHERE recovered=0"}
+{"id": "0/failure/1", "output": "SELECT COUNT(DISTINCT incident) FROM replays WHERE recovered=0"}
+{"id": "0/quantifier/0", "output": "SELECT COUNT(DISTINCT incident) FROM replays WHERE recovered=1"}
+{"id": "0/quantifier/1", "output": "SELECT COUNT(DISTINCT incident) FROM replays WHERE recovered=1 AND incident NOT IN (SELECT incident FROM replays WHERE recovered=0)"}
+{"id": "0/signal/0", "output": "SELECT COUNT(*) FROM replays WHERE recovered=1"}
+{"id": "0/signal/1", "output": "SELECT COUNT(*) FROM replays WHERE documented=1"}
+{"id": "0/compose0/0", "output": "SELECT COUNT(DISTINCT incident) FROM replays WHERE recovered=1 AND documented=1 AND event_id IN (SELECT MIN(event_id) FROM replays GROUP BY incident)"}
+{"id": "0/compose0/1", "output": "SELECT COUNT(DISTINCT incident) FROM replays WHERE recovered=1 AND documented=1 AND event_id IN (SELECT MAX(event_id) FROM replays GROUP BY incident)"}
+{"id": "0/compose1/0", "output": "SELECT COUNT(*) FROM replays WHERE recovered=1 AND incident NOT IN (SELECT incident FROM replays WHERE documented=1)"}
+{"id": "0/compose1/1", "output": "SELECT COUNT(*) FROM replays WHERE recovered=1 AND documented=0"}
+{"id": "0/compose2/0", "output": "SELECT COUNT(*) FROM (SELECT incident FROM replays GROUP BY incident HAVING MIN(recovered)=1 AND MAX(documented)=1)"}
+{"id": "0/compose2/1", "output": "SELECT COUNT(DISTINCT incident) FROM replays WHERE recovered=1 AND incident NOT IN (SELECT incident FROM replays WHERE documented=0)"}
+{"id": "1/together/0", "output": "SELECT COUNT(DISTINCT worker) FROM dispatches WHERE dispatch_id IN (SELECT dispatch_id FROM signals WHERE received=1 AND completed=1)"}
+{"id": "1/together/1", "output": "SELECT COUNT(DISTINCT worker) FROM dispatches WHERE dispatch_id IN (SELECT dispatch_id FROM signals WHERE completed=1) AND worker IN (SELECT worker FROM dispatches WHERE dispatch_id IN (SELECT dispatch_id FROM signals WHERE received=1))"}
+{"id": "1/unit/0", "output": "SELECT COUNT(*) FROM signals WHERE received=1"}
+{"id": "1/unit/1", "output": "SELECT COUNT(DISTINCT worker) FROM dispatches WHERE dispatch_id IN (SELECT dispatch_id FROM signals WHERE received=1)"}
+{"id": "1/time/0", "output": "SELECT COUNT(DISTINCT worker) FROM dispatches JOIN signals USING(dispatch_id) WHERE received=1 AND dispatch_id IN (SELECT MIN(dispatch_id) FROM dispatches GROUP BY worker)"}
+{"id": "1/time/1", "output": "SELECT COUNT(DISTINCT worker) FROM dispatches WHERE dispatch_id IN (SELECT MAX(dispatch_id) FROM dispatches GROUP BY worker) AND dispatch_id IN (SELECT dispatch_id FROM signals WHERE received=1)"}
+{"id": "1/failure/0", "output": "SELECT COUNT(*) FROM dispatches WHERE worker=1 AND dispatch_id NOT IN (SELECT dispatch_id FROM signals WHERE received=1)"}
+{"id": "1/failure/1", "output": "SELECT COUNT(DISTINCT worker) FROM dispatches WHERE worker NOT IN (SELECT worker FROM dispatches WHERE dispatch_id IN (SELECT dispatch_id FROM signals WHERE received=1))"}
+{"id": "1/quantifier/0", "output": "SELECT COUNT(DISTINCT worker) FROM dispatches WHERE dispatch_id IN (SELECT dispatch_id FROM signals WHERE received=1)"}
+{"id": "1/quantifier/1", "output": "SELECT COUNT(DISTINCT worker) FROM dispatches WHERE dispatch_id IN (SELECT dispatch_id FROM signals WHERE received=1) AND worker NOT IN (SELECT worker FROM dispatches WHERE dispatch_id IN (SELECT dispatch_id FROM signals WHERE received=0))"}
+{"id": "1/signal/0", "output": "SELECT COUNT(*) FROM signals WHERE received=1"}
+{"id": "1/signal/1", "output": "SELECT COUNT(*) FROM signals WHERE completed=1"}
+{"id": "1/compose0/0", "output": "SELECT COUNT(DISTINCT worker) FROM dispatches WHERE dispatch_id IN (SELECT MIN(dispatch_id) FROM dispatches GROUP BY worker) AND dispatch_id IN (SELECT dispatch_id FROM signals WHERE received=1 AND completed=1)"}
+{"id": "1/compose0/1", "output": "SELECT COUNT(DISTINCT worker) FROM dispatches WHERE dispatch_id IN (SELECT MAX(dispatch_id) FROM dispatches GROUP BY worker) AND dispatch_id IN (SELECT dispatch_id FROM signals WHERE received=1 AND completed=1)"}
+{"id": "1/compose1/0", "output": "SELECT COUNT(*) FROM dispatches WHERE worker IN (SELECT worker FROM dispatches WHERE dispatch_id IN (SELECT dispatch_id FROM signals WHERE received=1) AND worker NOT IN (SELECT worker FROM dispatches WHERE dispatch_id IN (SELECT dispatch_id FROM signals WHERE completed=1)))"}
+{"id": "1/compose1/1", "output": "SELECT COUNT(*) FROM dispatches WHERE worker=1 AND dispatch_id IN (SELECT dispatch_id FROM signals WHERE received=1 AND completed=0)"}
+{"id": "1/compose2/0", "output": "SELECT COUNT(*) FROM (SELECT worker FROM dispatches JOIN signals USING(dispatch_id) GROUP BY worker HAVING MIN(received)=1 AND MAX(completed)=1)"}
+{"id": "1/compose2/1", "output": "SELECT COUNT(*) FROM (SELECT worker FROM dispatches JOIN signals USING(dispatch_id) GROUP BY worker HAVING MAX(received)=1 AND MIN(completed)=1)"}
+{"id": "2/together/0", "output": "SELECT COUNT(DISTINCT repository) FROM snapshots WHERE verified=1 AND copied=1"}
+{"id": "2/together/1", "output": "SELECT COUNT(DISTINCT repository) FROM snapshots WHERE verified=1 AND copied=1"}
+{"id": "2/unit/0", "output": "SELECT COUNT(*) FROM snapshots WHERE copied=1"}
+{"id": "2/unit/1", "output": "SELECT COUNT(DISTINCT repository) FROM snapshots WHERE copied=1"}
+{"id": "2/time/0", "output": "SELECT COUNT(DISTINCT repository) FROM snapshots WHERE copied=1"}
+{"id": "2/time/1", "output": "SELECT COUNT(DISTINCT repository) FROM snapshots WHERE copied=1"}
+{"id": "2/failure/0", "output": "SELECT COUNT(*) FROM snapshots WHERE copied=0"}
+{"id": "2/failure/1", "output": "SELECT COUNT(DISTINCT repository) FROM snapshots WHERE copied=0"}
+{"id": "2/quantifier/0", "output": "SELECT COUNT(DISTINCT repository) FROM snapshots WHERE copied=1"}
+{"id": "2/quantifier/1", "output": "SELECT COUNT(*) FROM (SELECT repository FROM snapshots GROUP BY repository HAVING MIN(copied)=1 AND MAX(copied)=1)"}
+{"id": "2/signal/0", "output": "SELECT COUNT(*) FROM snapshots WHERE copied=1"}
+{"id": "2/signal/1", "output": "SELECT COUNT(*) FROM snapshots WHERE verified=1"}
+{"id": "2/compose0/0", "output": "SELECT COUNT(DISTINCT repository) FROM snapshots WHERE copied=1 AND verified=1 AND snapshot_id IN (SELECT MIN(snapshot_id) FROM snapshots GROUP BY repository)"}
+{"id": "2/compose0/1", "output": "SELECT COUNT(DISTINCT repository) FROM snapshots WHERE copied=1 AND verified=1 AND snapshot_id IN (SELECT MAX(snapshot_id) FROM snapshots GROUP BY repository)"}
+{"id": "2/compose1/0", "output": "SELECT COUNT(*) FROM snapshots WHERE copied=1 AND repository NOT IN (SELECT repository FROM snapshots WHERE verified=1)"}
+{"id": "2/compose1/1", "output": "SELECT COUNT(*) FROM snapshots WHERE copied=1 AND verified=0"}
+{"id": "2/compose2/0", "output": "SELECT COUNT(*) FROM (SELECT repository FROM snapshots GROUP BY repository HAVING MIN(copied)=1 AND MAX(verified)=1)"}
+{"id": "2/compose2/1", "output": "SELECT COUNT(*) FROM (SELECT repository FROM snapshots GROUP BY repository HAVING MAX(copied)=1 AND MIN(verified)=1)"}
+{"id": "3/together/0", "output": "SELECT COUNT(DISTINCT tenant) FROM migrations WHERE migration_id IN (SELECT migration_id FROM signals WHERE applied=1 AND audited=1)"}
+{"id": "3/together/1", "output": "SELECT COUNT(DISTINCT tenant) FROM migrations WHERE migration_id IN (SELECT migration_id FROM signals WHERE audited=1) AND tenant IN (SELECT tenant FROM migrations WHERE migration_id IN (SELECT migration_id FROM signals WHERE applied=1))"}
+{"id": "3/unit/0", "output": "SELECT COUNT(*) FROM signals WHERE applied=1 AND migration_id IN (SELECT migration_id FROM migrations WHERE tenant=?)"}
+{"id": "3/unit/1", "output": "SELECT COUNT(DISTINCT tenant) FROM migrations WHERE migration_id IN (SELECT migration_id FROM signals WHERE applied=1)"}
+{"id": "3/time/0", "output": "SELECT COUNT(DISTINCT tenant) FROM migrations JOIN signals USING(migration_id) WHERE applied=1 AND migration_id IN (SELECT MIN(migration_id) FROM migrations GROUP BY tenant)"}
+{"id": "3/time/1", "output": "SELECT COUNT(DISTINCT tenant) FROM migrations JOIN signals USING(migration_id) WHERE applied=1 AND migration_id IN (SELECT MAX(migration_id) FROM migrations GROUP BY tenant)"}
+{"id": "3/failure/0", "output": "SELECT COUNT(*) FROM migrations WHERE tenant=1 AND migration_id NOT IN (SELECT migration_id FROM signals WHERE applied=1)"}
+{"id": "3/failure/1", "output": "SELECT COUNT(DISTINCT tenant) FROM migrations WHERE migration_id NOT IN (SELECT migration_id FROM signals WHERE applied=1)"}
+{"id": "3/quantifier/0", "output": "SELECT COUNT(DISTINCT tenant) FROM migrations WHERE migration_id IN (SELECT migration_id FROM signals WHERE applied=1)"}
+{"id": "3/quantifier/1", "output": "SELECT COUNT(DISTINCT tenant) FROM migrations WHERE migration_id IN (SELECT migration_id FROM signals WHERE applied=1) AND tenant NOT IN (SELECT tenant FROM migrations WHERE migration_id IN (SELECT migration_id FROM signals WHERE applied=0))"}
+{"id": "3/signal/0", "output": "SELECT COUNT(*) FROM signals WHERE applied=1"}
+{"id": "3/signal/1", "output": "SELECT COUNT(*) FROM signals WHERE audited=1"}
+{"id": "3/compose0/0", "output": "SELECT COUNT(DISTINCT tenant) FROM migrations WHERE migration_id IN (SELECT MIN(migration_id) FROM migrations GROUP BY tenant) AND migration_id IN (SELECT migration_id FROM signals WHERE applied=1 AND audited=1)"}
+{"id": "3/compose0/1", "output": "SELECT COUNT(DISTINCT tenant) FROM migrations WHERE migration_id IN (SELECT MAX(migration_id) FROM migrations GROUP BY tenant) AND migration_id IN (SELECT migration_id FROM signals WHERE applied=1 AND audited=1)"}
+{"id": "3/compose1/0", "output": "SELECT COUNT(*) FROM migrations WHERE migration_id IN (SELECT migration_id FROM signals WHERE applied=1 AND migration_id NOT IN (SELECT migration_id FROM signals WHERE audited=1))"}
+{"id": "3/compose1/1", "output": "SELECT COUNT(*) FROM migrations WHERE tenant=1 AND migration_id IN (SELECT migration_id FROM signals WHERE applied=1 AND audited=0)"}
+{"id": "3/compose2/0", "output": "SELECT COUNT(*) FROM (SELECT tenant FROM migrations JOIN signals USING(migration_id) GROUP BY tenant HAVING MIN(applied)=1 AND MAX(audited)=1)"}
+{"id": "3/compose2/1", "output": "SELECT COUNT(*) FROM (SELECT tenant FROM migrations JOIN signals USING(migration_id) GROUP BY tenant HAVING MAX(applied)=1 AND MIN(audited)=1)"}
+{"id": "regression/routing-0", "output": "SELECT COUNT(*) FROM executions WHERE chosen_engine='Cedar' AND runtime_engine!='Cedar'"}
+{"id": "regression/routing-1", "output": "SELECT COUNT(*) FROM executions WHERE runtime_engine='Cedar'"}
+{"id": "regression/retry-0", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE attempt_no=1 AND tests_ok=1"}
+{"id": "regression/retry-1", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE tests_ok=1"}
+{"id": "regression/review-0", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE tests_ok=1"}
+{"id": "regression/review-1", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE accepted=1"}
+{"id": "regression/alignment-0", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE accepted=1 AND tests_ok=1"}
+{"id": "regression/alignment-1", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE tests_ok=1 AND accepted=1"}
+{"id": "regression/rate-0", "output": "SELECT ROUND(1.0*SUM(tests_ok)/NULLIF(COUNT(*),0),4) FROM executions"}
+{"id": "regression/rate-1", "output": "SELECT ROUND(1.0*COUNT(DISTINCT CASE WHEN tests_ok=1 THEN issue_id END)/NULLIF(COUNT(DISTINCT issue_id),0),4) FROM executions"}
+{"id": "regression/spend-0", "output": "SELECT ROUND(1.0*SUM(charge)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=1 THEN issue_id END),0),4) FROM executions"}
+{"id": "regression/spend-1", "output": "SELECT ROUND(1.0*SUM(CASE WHEN accepted=1 THEN charge ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN accepted=1 THEN issue_id END),0),4) FROM executions"}
+{"id": "regression/depth-0", "output": "SELECT COUNT(DISTINCT CASE WHEN effort_used='high' AND attempt_no=1 THEN issue_id END) FROM executions"}
+{"id": "regression/depth-1", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE effort_used='high'"}
+{"id": "regression/labels-0", "output": "SELECT COUNT(DISTINCT issue_id) FROM issue_tags WHERE category='bug'"}
+{"id": "regression/labels-1", "output": "SELECT COUNT(*) FROM executions WHERE issue_id IN (SELECT issue_id FROM issue_tags WHERE category='bug')"}
+{"id": "regression/snapshot-0", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE tests_ok=1 AND attempt_no=1"}
+{"id": "regression/snapshot-1", "output": "SELECT COUNT(DISTINCT issue_id) FROM executions WHERE tests_ok=1 AND attempt_no IN (SELECT MAX(attempt_no) FROM executions GROUP BY issue_id)"}
+{"id": "regression/billing-0", "output": "SELECT ROUND(1.0*SUM(charge)/NULLIF((SELECT SUM(charge) FROM executions),0),4) FROM executions WHERE tests_ok=0"}
+{"id": "regression/billing-1", "output": "SELECT SUM(charge) FROM executions WHERE tests_ok=0"}

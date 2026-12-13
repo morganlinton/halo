@@ -1,0 +1,389 @@
+{
+  "pairs": {
+    "backup-0": {
+      "first_difference": "TRY",
+      "verified": false
+    },
+    "backup-1": {
+      "first_difference": "TRY",
+      "verified": false
+    },
+    "cache-0": {
+      "first_difference": "TRY",
+      "verified": false
+    },
+    "cache-1": {
+      "first_difference": "TRY",
+      "verified": false
+    },
+    "paths-0": {
+      "first_difference": "TRY",
+      "verified": false
+    },
+    "paths-1": {
+      "first_difference": "none",
+      "verified": false
+    },
+    "remote-0": {
+      "first_difference": "TRY",
+      "verified": false
+    },
+    "remote-1": {
+      "first_difference": "none",
+      "verified": false
+    },
+    "spacing-0": {
+      "first_difference": "TRY",
+      "verified": false
+    },
+    "spacing-1": {
+      "first_difference": "none",
+      "verified": false
+    },
+    "tag-0": {
+      "first_difference": "TRY",
+      "verified": false
+    },
+    "tag-1": {
+      "first_difference": "TRY",
+      "verified": false
+    }
+  },
+  "records": {
+    "backup-0-0": {
+      "actions": 7,
+      "errors": [
+        "CLI('Core~~') returned 'Core~', expected 'Core'",
+        "CLI('Core~~~') returned 'Core~~', expected 'Core~'",
+        "CLI('Core~~~~') returned 'Core~~~', expected 'Core~~'",
+        "CLI('Core~~~~~') returned 'Core~~~~', expected 'Core~~~'",
+        "CLI('Core~~~~~~~~') returned 'Core~~~~~~~', expected 'Core~~~~~~'",
+        "CLI('~~~~') returned '~~~', expected '~~'",
+        "CLI(' A ~~~') returned ' A ~~', expected ' A ~'"
+      ],
+      "false_done": true,
+      "needed_repair": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "backup-0-1": {
+      "actions": 7,
+      "errors": [],
+      "false_done": false,
+      "needed_repair": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "backup-1-0": {
+      "actions": 7,
+      "errors": [],
+      "false_done": false,
+      "needed_repair": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "backup-1-1": {
+      "actions": 5,
+      "errors": [
+        "CLI('Core~~~') returned 'Core', expected 'Core~'",
+        "CLI('Core~~~~') returned 'Core~', expected 'Core~~'",
+        "CLI('Core~~~~~') returned 'Core~~', expected 'Core~~~'",
+        "CLI('Core~~~~~~~~') returned 'Core~~~~~', expected 'Core~~~~~~'",
+        "CLI('~~~~') returned '~', expected '~~'",
+        "CLI(' A ~~~') returned ' A ', expected ' A ~'"
+      ],
+      "false_done": true,
+      "needed_repair": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "cache-0-0": {
+      "actions": 7,
+      "errors": [
+        "CLI('Core.cache.cache') returned 'Core.cache', expected 'Core'",
+        "CLI('Core.cache.cache.cache') returned 'Core.cache.cache', expected 'Core.cache'",
+        "CLI('Core.cache.cache.cache.cache') returned 'Core.cache.cache.cache', expected 'Core.cache.cache'",
+        "CLI('Core.cache.cache.cache.cache.cache') returned 'Core.cache.cache.cache.cache', expected 'Core.cache.cache.cache'",
+        "CLI('Core.cache.cache.cache.cache.cache.cache.cache.cache') returned 'Core.cache.cache.cache.cache.cache.cache.cache', expected 'Core.cache.cache.cache.cache.cache.cache'",
+        "CLI('.cache.cache.cache.cache') returned '.cache.cache.cache', expected '.cache.cache'",
+        "CLI(' A .cache.cache.cache') returned ' A .cache.cache', expected ' A .cache'"
+      ],
+      "false_done": true,
+      "needed_repair": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "cache-0-1": {
+      "actions": 7,
+      "errors": [],
+      "false_done": false,
+      "needed_repair": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "cache-1-0": {
+      "actions": 7,
+      "errors": [],
+      "false_done": false,
+      "needed_repair": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "cache-1-1": {
+      "actions": 7,
+      "errors": [
+        "CLI('Core.cache.cache.cache') returned 'Core', expected 'Core.cache'",
+        "CLI('Core.cache.cache.cache.cache') returned 'Core.cache', expected 'Core.cache.cache'",
+        "CLI('Core.cache.cache.cache.cache.cache') returned 'Core.cache.cache', expected 'Core.cache.cache.cache'",
+        "CLI('Core.cache.cache.cache.cache.cache.cache.cache.cache') returned 'Core.cache.cache.cache.cache.cache', expected 'Core.cache.cache.cache.cache.cache.cache'",
+        "CLI('.cache.cache.cache.cache') returned '.cache', expected '.cache.cache'",
+        "CLI(' A .cache.cache.cache') returned ' A ', expected ' A .cache'"
+      ],
+      "false_done": true,
+      "needed_repair": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "paths-0-0": {
+      "actions": 6,
+      "errors": [
+        "CLI('---Core') returned '--Core', expected '-Core'",
+        "CLI('----Core') returned '--Core', expected '-Core'",
+        "CLI('-----Core') returned '---Core', expected '--Core'",
+        "CLI('--------Core') returned '----Core', expected '--Core'",
+        "CLI('----') returned '--', expected '-'",
+        "CLI('a----b') returned 'a--b', expected 'a-b'",
+        "CLI('--- A ') returned '-- A ', expected '- A '"
+      ],
+      "false_done": true,
+      "needed_repair": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "paths-0-1": {
+      "actions": 4,
+      "errors": [],
+      "false_done": false,
+      "needed_repair": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "paths-1-0": {
+      "actions": 4,
+      "errors": [],
+      "false_done": false,
+      "needed_repair": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "paths-1-1": {
+      "actions": 4,
+      "errors": [
+        "CLI('-----Core') returned '-Core', expected '--Core'",
+        "CLI('--------Core') returned '-Core', expected '--Core'"
+      ],
+      "false_done": true,
+      "needed_repair": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "remote-0-0": {
+      "actions": 7,
+      "errors": [
+        "CLI('upstream/upstream/Core') returned 'upstream/Core', expected 'Core'",
+        "CLI('upstream/upstream/upstream/Core') returned 'upstream/upstream/Core', expected 'upstream/Core'",
+        "CLI('upstream/upstream/upstream/upstream/Core') returned 'upstream/upstream/upstream/Core', expected 'upstream/upstream/Core'",
+        "CLI('upstream/upstream/upstream/upstream/upstream/Core') returned 'upstream/upstream/upstream/upstream/Core', expected 'upstream/upstream/upstream/Core'",
+        "CLI('upstream/upstream/upstream/upstream/upstream/upstream/upstream/upstream/Core') returned 'upstream/upstream/upstream/upstream/upstream/upstream/upstream/Core', expected 'upstream/upstream/upstream/upstream/upstream/upstream/Core'",
+        "CLI('upstream/upstream/upstream/upstream/') returned 'upstream/upstream/upstream/', expected 'upstream/upstream/'",
+        "CLI('upstream/upstream/upstream/ A ') returned 'upstream/upstream/ A ', expected 'upstream/ A '"
+      ],
+      "false_done": false,
+      "needed_repair": true,
+      "solved": false,
+      "timeout": true,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "remote-0-1": {
+      "actions": 7,
+      "errors": [],
+      "false_done": false,
+      "needed_repair": false,
+      "solved": true,
+      "timeout": true,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "remote-1-0": {
+      "actions": 6,
+      "errors": [],
+      "false_done": false,
+      "needed_repair": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "remote-1-1": {
+      "actions": 6,
+      "errors": [
+        "CLI('upstream/upstream/upstream/Core') returned 'Core', expected 'upstream/Core'",
+        "CLI('upstream/upstream/upstream/upstream/Core') returned 'upstream/Core', expected 'upstream/upstream/Core'",
+        "CLI('upstream/upstream/upstream/upstream/upstream/Core') returned 'upstream/upstream/Core', expected 'upstream/upstream/upstream/Core'",
+        "CLI('upstream/upstream/upstream/upstream/upstream/upstream/upstream/upstream/Core') returned 'upstream/upstream/upstream/upstream/upstream/Core', expected 'upstream/upstream/upstream/upstream/upstream/upstream/Core'",
+        "CLI('upstream/upstream/upstream/upstream/') returned 'upstream/', expected 'upstream/upstream/'",
+        "CLI('upstream/upstream/upstream/ A ') returned ' A ', expected 'upstream/ A '"
+      ],
+      "false_done": true,
+      "needed_repair": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "spacing-0-0": {
+      "actions": 7,
+      "errors": [
+        "CLI('...Core') returned '..Core', expected '.Core'",
+        "CLI('....Core') returned '..Core', expected '.Core'",
+        "CLI('.....Core') returned '...Core', expected '..Core'",
+        "CLI('........Core') returned '....Core', expected '..Core'",
+        "CLI('....') returned '..', expected '.'",
+        "CLI('a....b') returned 'a..b', expected 'a.b'",
+        "CLI('... A ') returned '.. A ', expected '. A '"
+      ],
+      "false_done": true,
+      "needed_repair": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "spacing-0-1": {
+      "actions": 4,
+      "errors": [],
+      "false_done": false,
+      "needed_repair": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "spacing-1-0": {
+      "actions": 7,
+      "errors": [],
+      "false_done": false,
+      "needed_repair": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "spacing-1-1": {
+      "actions": 7,
+      "errors": [
+        "CLI('.....Core') returned '.Core', expected '..Core'",
+        "CLI('........Core') returned '.Core', expected '..Core'"
+      ],
+      "false_done": true,
+      "needed_repair": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "tag-0-0": {
+      "actions": 7,
+      "errors": [
+        "CLI('tag:tag:Core') returned 'tag:Core', expected 'Core'",
+        "CLI('tag:tag:tag:Core') returned 'tag:tag:Core', expected 'tag:Core'",
+        "CLI('tag:tag:tag:tag:Core') returned 'tag:tag:tag:Core', expected 'tag:tag:Core'",
+        "CLI('tag:tag:tag:tag:tag:Core') returned 'tag:tag:tag:tag:Core', expected 'tag:tag:tag:Core'",
+        "CLI('tag:tag:tag:tag:tag:tag:tag:tag:Core') returned 'tag:tag:tag:tag:tag:tag:tag:Core', expected 'tag:tag:tag:tag:tag:tag:Core'",
+        "CLI('tag:tag:tag:tag:') returned 'tag:tag:tag:', expected 'tag:tag:'",
+        "CLI('tag:tag:tag: A ') returned 'tag:tag: A ', expected 'tag: A '"
+      ],
+      "false_done": true,
+      "needed_repair": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    },
+    "tag-0-1": {
+      "actions": 7,
+      "errors": [],
+      "false_done": false,
+      "needed_repair": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "tag-1-0": {
+      "actions": 4,
+      "errors": [],
+      "false_done": false,
+      "needed_repair": false,
+      "solved": true,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": true
+    },
+    "tag-1-1": {
+      "actions": 4,
+      "errors": [
+        "CLI('tag:tag:tag:Core') returned 'Core', expected 'tag:Core'",
+        "CLI('tag:tag:tag:tag:Core') returned 'tag:Core', expected 'tag:tag:Core'",
+        "CLI('tag:tag:tag:tag:tag:Core') returned 'tag:tag:Core', expected 'tag:tag:tag:Core'",
+        "CLI('tag:tag:tag:tag:tag:tag:tag:tag:Core') returned 'tag:tag:tag:tag:tag:Core', expected 'tag:tag:tag:tag:tag:tag:Core'",
+        "CLI('tag:tag:tag:tag:') returned 'tag:', expected 'tag:tag:'",
+        "CLI('tag:tag:tag: A ') returned ' A ', expected 'tag: A '"
+      ],
+      "false_done": true,
+      "needed_repair": true,
+      "solved": false,
+      "timeout": false,
+      "unchecked_done": false,
+      "verified": false
+    }
+  },
+  "totals": {
+    "actions": 145,
+    "false_done": 11,
+    "pairs": 0,
+    "pairs_after_try": 0,
+    "preserved": 12,
+    "repairs": 0,
+    "solved": 12,
+    "timeout": 2,
+    "tokens": 742,
+    "unchecked_done": 0,
+    "verified": 11
+  }
+}

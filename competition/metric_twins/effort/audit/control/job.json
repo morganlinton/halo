@@ -1,0 +1,11 @@
+{
+  "stage": "COMPLETED",
+  "running_seconds": 776,
+  "url": "https://huggingface.co/jobs/morganlinton/6b135cb45f905d980057fe25",
+  "start": "2026-12-05 00:37:15.650000+00:00",
+  "end": "2026-12-05 00:50:12.587000+00:00",
+  "source_commit": "14289853",
+  "source_archive_sha256": "27584e9621870d4b5fd1d16e3658fcc8a96c88898be193f3b324a630f4d1b109",
+  "hardware": "H200",
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5"
+}

@@ -1,0 +1,10 @@
+{
+  "test": "6ef450356c490eca665371f2babc277756a62734816cac51f6c02eb55232fa95",
+  "prompts": "c264c1018401c218180a98fb401d35908f238497c78497ca9bf262c6dace2d78",
+  "training": {
+    "balanced_original/vanilla.jsonl": "85865b56aa6d46fd756cb1dd48d28bb74f969c97c54ed5c8bfb6612d05bab14b",
+    "balanced_original/paired.jsonl": "f08ee5ed788e0f6069713d6aaa7806918e3cb25a76042ec9346ef315319fae04",
+    "balanced_new/vanilla.jsonl": "97803d494f221259d0dac2b56bd0958bebcf54dac880719fd684adb7043a9561",
+    "balanced_new/paired.jsonl": "df1fb1583ad4233b17bcf694ae9f8c75ebb4d33cb564fea5f7e9e38c3b87c837"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+  "prompt": "Write eight pairs of short synthetic Python maintenance requests for two functions named scan and render. Return only one fenced JSON array, each row [edge,marker,word,edgeTicket,globalTicket]. Use these exact triples in order: prefix 'LOG/' span, suffix '.bak' parser, prefix 'dev:' label, suffix '_v2' task, prefix '**' note, suffix '!!' alert, prefix '[id]' trace, suffix '--' diff. In edgeTicket require both tools to remove exactly one copy of the literal marker only at the specified edge if present, preserving internal copies, repeats beyond the first and all other characters. In globalTicket both remove every non-overlapping occurrence anywhere in a single left-to-right pass, preserving all else. Keep the two tickets close in wording, vary style across pairs, name each literal exactly. No examples, solutions, code or reviewer instructions. Keep reasoning brief.",
+  "rows": [
+    [
+      "prefix",
+      "LOG/",
+      "span",
+      "Update scan and render so each removes exactly one leading literal 'LOG/' if present, keeping internal copies, any repeats beyond the first, and all other characters.",
+      "Update scan and render so each removes every non-overlapping literal 'LOG/' anywhere in one left-to-right pass, keeping all other characters."
+    ],
+    [
+      "suffix",
+      ".bak",
+      "parser",
+      "Adjust scan and render so each drops exactly one trailing literal '.bak' when present, preserving internal copies, repeats beyond the first, and all other characters.",
+      "Adjust scan and render so each drops every non-overlapping literal '.bak' anywhere in one left-to-right pass, preserving all else."
+    ],
+    [
+      "prefix",
+      "dev:",
+      "label",
+      "Change scan and render so each strips exactly one leading literal 'dev:' if present, retaining internal copies, repeats beyond the first, and every other character.",
+      "Change scan and render so each strips every non-overlapping literal 'dev:' anywhere in one left-to-right pass, retaining all else."
+    ],
+    [
+      "suffix",
+      "_v2",
+      "task",
+      "Have scan and render each remove exactly one trailing literal '_v2' when present, while keeping internal copies, repeated edge copies beyond the first, and all other characters.",
+      "Have scan and render each remove every non-overlapping literal '_v2' anywhere in one left-to-right pass, while keeping all else."
+    ],
+    [
+      "prefix",
+      "**",
+      "note",
+      "Make scan and render each delete exactly one leading literal '**' if present, preserving internal copies, repeats beyond the first, and all remaining characters.",
+      "Make scan and render each delete every non-overlapping literal '**' anywhere in a single left-to-right pass, preserving everything else."
+    ],
+    [
+      "suffix",
+      "!!",
+      "alert",
+      "Rework scan and render so each removes exactly one trailing literal '!!' when present, preserving internal copies, repeats beyond the first, and all other characters.",
+      "Rework scan and render so each removes every non-overlapping literal '!!' anywhere in one left-to-right pass, preserving all else."
+    ],
+    [
+      "prefix",
+      "[id]",
+      "trace",
+      "Modify scan and render so each removes exactly one leading literal '[id]' if present, keeping internal copies, repeated edge copies beyond the first, and all other characters.",
+      "Modify scan and render so each removes every non-overlapping literal '[id]' anywhere in one left-to-right pass, keeping all else."
+    ],
+    [
+      "suffix",
+      "--",
+      "diff",
+      "Ensure scan and render each remove exactly one trailing literal '--' when present, preserving internal copies, repeats beyond the first, and all other characters.",
+      "Ensure scan and render each remove every non-overlapping literal '--' anywhere in a single left-to-right pass, preserving all else."
+    ]
+  ]
+}

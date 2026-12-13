@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which tool needs a fix? · Morgan Linton</title>
+<style>
+*{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:4vw;background:#fff;color:#132334;font:18px/1.5 system-ui;overflow-wrap:anywhere}h1{font:normal clamp(2.4rem,6vw,4.5rem)/1.05 Georgia;letter-spacing:-.035em}small{color:#36577a}p{max-width:82ch}.grid{display:grid;gap:1em;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr))}article,aside{padding:1em;border:1px solid #bbc9d6;border-radius:8px;margin:1em 0}aside{background:#eff5fa}select,button{font:inherit;color:inherit;background:white;border:1px solid #8496aa;border-radius:5px;padding:.45em;max-width:100%}select{display:block;width:100%}button{cursor:pointer;margin:.25em 0}code{white-space:pre-wrap;color:#174d87}li{margin:.7em 0}li span{display:block;font-size:.92rem}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:.55em;border-bottom:1px solid #c4ccd4;text-align:right;white-space:nowrap}th:first-child{text-align:left}.ok{color:#12613b}.bad{color:#972e40}
+</style>
+<small>MORGAN LINTON　/　PRIVATE HALO EXPERIMENT</small>
+<h1>Which tool needs a fix?</h1>
+<p>Both tools pass their basic checks. Each has an installed helper that might already do the work. Change the installation and the same request can require two edits, one edit or none.</p>
+<label>Data<select id="split"><option value="quiz">DeepSeek quiz · actual Glimmer runs</option><option value="train">GLM practice · scripted teaching examples</option></select></label>
+<div class="grid"><label>Ticket<select id="ticket"></select></label><label>Installation<select id="version"></select></label></div>
+<aside><b id="request"></b><p id="example"></p><small id="helpers"></small></aside>
+<p>PROBE runs the customer input. CHECK only tests simple inputs. After a probe, the two digits describe scan and render in that order. A 1 means the model thinks the output is wrong. A 0 means it thinks it matches. A dash pair skips the comparison.</p>
+<div class="grid"><article><label>Left<select id="left"></select></label><div id="a"></div></article><article><label>Right<select id="right"></select></label><div id="b"></div></article></div>
+<h2>All quiz runs</h2>
+<p>Direct and compare saw the same edits. Compare also practiced marking mismatches. Blind hides probe results from the model. Infer omits the expected output. The viewer always shows the scoring target above. Previous is the earlier recovery adapter.</p>
+<div class="scroll"><table><thead><tr><th>Run</th><th>Verified /64</th><th>All four /16</th><th>False DONE</th><th>Out of turns</th><th>Expansion /16</th></tr></thead><tbody id="scores"></tbody></table></div>
+<script>
+const data=/*DATA*/,el=id=>document.getElementById(id),node=(tag,text)=>{let n=document.createElement(tag);n.textContent=text;return n};
+const fill=(id,rows)=>el(id).replaceChildren(...rows.map(([v,t])=>new Option(t,v)));
+function draw(){
+ const split=el('split').value,p=data[split],k=el('ticket').value+'-'+el('version').value,c=p.cases[k];
+ el('request').textContent=c.text;el('example').textContent='For '+JSON.stringify(c.input)+' both tools should return '+JSON.stringify(c.expected)+'.';
+ el('helpers').textContent='Hidden from the agent · '+['scan','render'].map((n,i)=>n+(c.installed[i]?' already transforms':' passes through')).join(' · ');
+ for(const [menu,id] of [['left','a'],['right','b']]){
+  const name=el(menu).value,box=el(id),list=node('ol','');box.replaceChildren(list);
+   if(name.endsWith('-infer'))box.prepend(node('p','This run saw the written request and input. The expected output shown above was withheld.'));
+  for(const [action,obs] of p.runs[name][k]){
+   const li=node('li','');li.append(node('code',action),node('span',name.endsWith('-blind')&&action.endsWith('PROBE')?'Output withheld':obs));list.append(li)
+  }
+  if(split==='quiz'){const [ok,wrong,timeout]=data.verdicts[name][k],v=node('b',ok?'Verified finish':wrong?'Stopped with broken code':timeout?'Out of actions':'Stopped without a final check');v.className=ok?'ok':'bad';box.append(v)}
+  else box.append(node('b','Scripted practice solution'))
+ }
+}
+function reset(){
+ const split=el('split').value,p=data[split],names=Object.keys(p.runs);
+ fill('ticket',Object.entries(p.cases).filter(([k])=>k.endsWith('-00')).map(([k,c])=>[k.slice(0,2),k.slice(0,2)+' · '+c.kind+' · '+c.input]));
+ fill('version',['00','01','10','11'].map((v,i)=>[v,'Installation '+(i+1)]));
+ for(const id of ['left','right'])fill(id,names.map(n=>[n,n]));
+ if(split==='quiz')el('ticket').value='01';
+ el('left').value=split==='quiz'?'direct-41':'direct';el('right').value=split==='quiz'?'compare-41':'compare';draw()
+}
+for(const [name,t] of Object.entries(data.scores)){let tr=node('tr','');tr.append(node('th',name));for(const f of ['verified','complete','false_done','timeout','transfer'])tr.append(node('td',t[f]));el('scores').append(tr)}
+el('split').onchange=reset;for(const id of ['ticket','version','left','right'])el(id).onchange=draw;reset()
+</script></html>

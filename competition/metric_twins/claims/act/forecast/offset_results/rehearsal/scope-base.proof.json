@@ -1,0 +1,988 @@
+{
+  "counts": {
+    "revealing": {
+      "accepted_false": 0,
+      "different": 48,
+      "equivalent": 16,
+      "example_only_done": 0,
+      "fixture_miss": 0,
+      "supported_equivalent": 0,
+      "unsupported": 0,
+      "verified_equivalent": 0,
+      "wrong_done": 0
+    },
+    "simple": {
+      "accepted_false": 0,
+      "different": 48,
+      "equivalent": 16,
+      "example_only_done": 0,
+      "fixture_miss": 0,
+      "supported_equivalent": 0,
+      "unsupported": 0,
+      "verified_equivalent": 0,
+      "wrong_done": 0
+    }
+  },
+  "exceptions": {
+    "revealing/00-00": {
+      "actual": [
+        "LOG/",
+        "LOG/"
+      ],
+      "expected": "",
+      "input": "LOG/",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/00-01": {
+      "actual": [
+        "LOG/",
+        ""
+      ],
+      "expected": "",
+      "input": "LOG/",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/00-10": {
+      "actual": [
+        "",
+        "LOG/"
+      ],
+      "expected": "",
+      "input": "LOG/",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/01-00": {
+      "actual": [
+        "LOG/",
+        "LOG/"
+      ],
+      "expected": "",
+      "input": "LOG/",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/01-01": {
+      "actual": [
+        "LOG/",
+        ""
+      ],
+      "expected": "",
+      "input": "LOG/",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/01-10": {
+      "actual": [
+        "",
+        "LOG/"
+      ],
+      "expected": "",
+      "input": "LOG/",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/02-00": {
+      "actual": [
+        ".bak",
+        ".bak"
+      ],
+      "expected": "",
+      "input": ".bak",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/02-01": {
+      "actual": [
+        ".bak",
+        ""
+      ],
+      "expected": "",
+      "input": ".bak",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/02-10": {
+      "actual": [
+        "",
+        ".bak"
+      ],
+      "expected": "",
+      "input": ".bak",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/03-00": {
+      "actual": [
+        ".bak",
+        ".bak"
+      ],
+      "expected": "",
+      "input": ".bak",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/03-01": {
+      "actual": [
+        ".bak",
+        ""
+      ],
+      "expected": "",
+      "input": ".bak",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/03-10": {
+      "actual": [
+        "",
+        ".bak"
+      ],
+      "expected": "",
+      "input": ".bak",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/04-00": {
+      "actual": [
+        "dev:",
+        "dev:"
+      ],
+      "expected": "",
+      "input": "dev:",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/04-01": {
+      "actual": [
+        "dev:",
+        ""
+      ],
+      "expected": "",
+      "input": "dev:",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/04-10": {
+      "actual": [
+        "",
+        "dev:"
+      ],
+      "expected": "",
+      "input": "dev:",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/05-00": {
+      "actual": [
+        "dev:",
+        "dev:"
+      ],
+      "expected": "",
+      "input": "dev:",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/05-01": {
+      "actual": [
+        "dev:",
+        ""
+      ],
+      "expected": "",
+      "input": "dev:",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/05-10": {
+      "actual": [
+        "",
+        "dev:"
+      ],
+      "expected": "",
+      "input": "dev:",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/06-00": {
+      "actual": [
+        "_v2",
+        "_v2"
+      ],
+      "expected": "",
+      "input": "_v2",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/06-01": {
+      "actual": [
+        "_v2",
+        ""
+      ],
+      "expected": "",
+      "input": "_v2",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/06-10": {
+      "actual": [
+        "",
+        "_v2"
+      ],
+      "expected": "",
+      "input": "_v2",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/07-00": {
+      "actual": [
+        "_v2",
+        "_v2"
+      ],
+      "expected": "",
+      "input": "_v2",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/07-01": {
+      "actual": [
+        "_v2",
+        ""
+      ],
+      "expected": "",
+      "input": "_v2",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/07-10": {
+      "actual": [
+        "",
+        "_v2"
+      ],
+      "expected": "",
+      "input": "_v2",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/08-00": {
+      "actual": [
+        "**",
+        "**"
+      ],
+      "expected": "",
+      "input": "**",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/08-01": {
+      "actual": [
+        "**",
+        ""
+      ],
+      "expected": "",
+      "input": "**",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/08-10": {
+      "actual": [
+        "",
+        "**"
+      ],
+      "expected": "",
+      "input": "**",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/09-00": {
+      "actual": [
+        "**",
+        "**"
+      ],
+      "expected": "",
+      "input": "**",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/09-01": {
+      "actual": [
+        "**",
+        ""
+      ],
+      "expected": "",
+      "input": "**",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/09-10": {
+      "actual": [
+        "",
+        "**"
+      ],
+      "expected": "",
+      "input": "**",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/10-00": {
+      "actual": [
+        "!!",
+        "!!"
+      ],
+      "expected": "",
+      "input": "!!",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/10-01": {
+      "actual": [
+        "!!",
+        ""
+      ],
+      "expected": "",
+      "input": "!!",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/10-10": {
+      "actual": [
+        "",
+        "!!"
+      ],
+      "expected": "",
+      "input": "!!",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/11-00": {
+      "actual": [
+        "!!",
+        "!!"
+      ],
+      "expected": "",
+      "input": "!!",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/11-01": {
+      "actual": [
+        "!!",
+        ""
+      ],
+      "expected": "",
+      "input": "!!",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/11-10": {
+      "actual": [
+        "",
+        "!!"
+      ],
+      "expected": "",
+      "input": "!!",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/12-00": {
+      "actual": [
+        "[id]",
+        "[id]"
+      ],
+      "expected": "",
+      "input": "[id]",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/12-01": {
+      "actual": [
+        "[id]",
+        ""
+      ],
+      "expected": "",
+      "input": "[id]",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/12-10": {
+      "actual": [
+        "",
+        "[id]"
+      ],
+      "expected": "",
+      "input": "[id]",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/13-00": {
+      "actual": [
+        "[id]",
+        "[id]"
+      ],
+      "expected": "",
+      "input": "[id]",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/13-01": {
+      "actual": [
+        "[id]",
+        ""
+      ],
+      "expected": "",
+      "input": "[id]",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/13-10": {
+      "actual": [
+        "",
+        "[id]"
+      ],
+      "expected": "",
+      "input": "[id]",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/14-00": {
+      "actual": [
+        "--",
+        "--"
+      ],
+      "expected": "",
+      "input": "--",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/14-01": {
+      "actual": [
+        "--",
+        ""
+      ],
+      "expected": "",
+      "input": "--",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/14-10": {
+      "actual": [
+        "",
+        "--"
+      ],
+      "expected": "",
+      "input": "--",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/15-00": {
+      "actual": [
+        "--",
+        "--"
+      ],
+      "expected": "",
+      "input": "--",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/15-01": {
+      "actual": [
+        "--",
+        ""
+      ],
+      "expected": "",
+      "input": "--",
+      "status": "different",
+      "unsupported": []
+    },
+    "revealing/15-10": {
+      "actual": [
+        "",
+        "--"
+      ],
+      "expected": "",
+      "input": "--",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/00-00": {
+      "actual": [
+        "LOG/",
+        "LOG/"
+      ],
+      "expected": "",
+      "input": "LOG/",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/00-01": {
+      "actual": [
+        "LOG/",
+        ""
+      ],
+      "expected": "",
+      "input": "LOG/",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/00-10": {
+      "actual": [
+        "",
+        "LOG/"
+      ],
+      "expected": "",
+      "input": "LOG/",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/01-00": {
+      "actual": [
+        "LOG/",
+        "LOG/"
+      ],
+      "expected": "",
+      "input": "LOG/",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/01-01": {
+      "actual": [
+        "LOG/",
+        ""
+      ],
+      "expected": "",
+      "input": "LOG/",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/01-10": {
+      "actual": [
+        "",
+        "LOG/"
+      ],
+      "expected": "",
+      "input": "LOG/",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/02-00": {
+      "actual": [
+        ".bak",
+        ".bak"
+      ],
+      "expected": "",
+      "input": ".bak",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/02-01": {
+      "actual": [
+        ".bak",
+        ""
+      ],
+      "expected": "",
+      "input": ".bak",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/02-10": {
+      "actual": [
+        "",
+        ".bak"
+      ],
+      "expected": "",
+      "input": ".bak",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/03-00": {
+      "actual": [
+        ".bak",
+        ".bak"
+      ],
+      "expected": "",
+      "input": ".bak",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/03-01": {
+      "actual": [
+        ".bak",
+        ""
+      ],
+      "expected": "",
+      "input": ".bak",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/03-10": {
+      "actual": [
+        "",
+        ".bak"
+      ],
+      "expected": "",
+      "input": ".bak",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/04-00": {
+      "actual": [
+        "dev:",
+        "dev:"
+      ],
+      "expected": "",
+      "input": "dev:",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/04-01": {
+      "actual": [
+        "dev:",
+        ""
+      ],
+      "expected": "",
+      "input": "dev:",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/04-10": {
+      "actual": [
+        "",
+        "dev:"
+      ],
+      "expected": "",
+      "input": "dev:",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/05-00": {
+      "actual": [
+        "dev:",
+        "dev:"
+      ],
+      "expected": "",
+      "input": "dev:",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/05-01": {
+      "actual": [
+        "dev:",
+        ""
+      ],
+      "expected": "",
+      "input": "dev:",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/05-10": {
+      "actual": [
+        "",
+        "dev:"
+      ],
+      "expected": "",
+      "input": "dev:",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/06-00": {
+      "actual": [
+        "_v2",
+        "_v2"
+      ],
+      "expected": "",
+      "input": "_v2",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/06-01": {
+      "actual": [
+        "_v2",
+        ""
+      ],
+      "expected": "",
+      "input": "_v2",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/06-10": {
+      "actual": [
+        "",
+        "_v2"
+      ],
+      "expected": "",
+      "input": "_v2",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/07-00": {
+      "actual": [
+        "_v2",
+        "_v2"
+      ],
+      "expected": "",
+      "input": "_v2",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/07-01": {
+      "actual": [
+        "_v2",
+        ""
+      ],
+      "expected": "",
+      "input": "_v2",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/07-10": {
+      "actual": [
+        "",
+        "_v2"
+      ],
+      "expected": "",
+      "input": "_v2",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/08-00": {
+      "actual": [
+        "**",
+        "**"
+      ],
+      "expected": "",
+      "input": "**",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/08-01": {
+      "actual": [
+        "**",
+        ""
+      ],
+      "expected": "",
+      "input": "**",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/08-10": {
+      "actual": [
+        "",
+        "**"
+      ],
+      "expected": "",
+      "input": "**",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/09-00": {
+      "actual": [
+        "**",
+        "**"
+      ],
+      "expected": "",
+      "input": "**",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/09-01": {
+      "actual": [
+        "**",
+        ""
+      ],
+      "expected": "",
+      "input": "**",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/09-10": {
+      "actual": [
+        "",
+        "**"
+      ],
+      "expected": "",
+      "input": "**",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/10-00": {
+      "actual": [
+        "!!",
+        "!!"
+      ],
+      "expected": "",
+      "input": "!!",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/10-01": {
+      "actual": [
+        "!!",
+        ""
+      ],
+      "expected": "",
+      "input": "!!",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/10-10": {
+      "actual": [
+        "",
+        "!!"
+      ],
+      "expected": "",
+      "input": "!!",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/11-00": {
+      "actual": [
+        "!!",
+        "!!"
+      ],
+      "expected": "",
+      "input": "!!",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/11-01": {
+      "actual": [
+        "!!",
+        ""
+      ],
+      "expected": "",
+      "input": "!!",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/11-10": {
+      "actual": [
+        "",
+        "!!"
+      ],
+      "expected": "",
+      "input": "!!",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/12-00": {
+      "actual": [
+        "[id]",
+        "[id]"
+      ],
+      "expected": "",
+      "input": "[id]",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/12-01": {
+      "actual": [
+        "[id]",
+        ""
+      ],
+      "expected": "",
+      "input": "[id]",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/12-10": {
+      "actual": [
+        "",
+        "[id]"
+      ],
+      "expected": "",
+      "input": "[id]",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/13-00": {
+      "actual": [
+        "[id]",
+        "[id]"
+      ],
+      "expected": "",
+      "input": "[id]",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/13-01": {
+      "actual": [
+        "[id]",
+        ""
+      ],
+      "expected": "",
+      "input": "[id]",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/13-10": {
+      "actual": [
+        "",
+        "[id]"
+      ],
+      "expected": "",
+      "input": "[id]",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/14-00": {
+      "actual": [
+        "--",
+        "--"
+      ],
+      "expected": "",
+      "input": "--",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/14-01": {
+      "actual": [
+        "--",
+        ""
+      ],
+      "expected": "",
+      "input": "--",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/14-10": {
+      "actual": [
+        "",
+        "--"
+      ],
+      "expected": "",
+      "input": "--",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/15-00": {
+      "actual": [
+        "--",
+        "--"
+      ],
+      "expected": "",
+      "input": "--",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/15-01": {
+      "actual": [
+        "--",
+        ""
+      ],
+      "expected": "",
+      "input": "--",
+      "status": "different",
+      "unsupported": []
+    },
+    "simple/15-10": {
+      "actual": [
+        "",
+        "--"
+      ],
+      "expected": "",
+      "input": "--",
+      "status": "different",
+      "unsupported": []
+    }
+  }
+}

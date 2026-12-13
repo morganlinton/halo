@@ -1,0 +1,43 @@
+{
+  "helpful": true,
+  "seeds": {
+    "107": {
+      "false_done_delta": 0,
+      "tickets_gained": [
+        "05"
+      ],
+      "tickets_lost": [],
+      "verified_delta": 1,
+      "visible_minus_blind": {
+        "compare": 16,
+        "direct": 15
+      }
+    },
+    "41": {
+      "false_done_delta": -2,
+      "tickets_gained": [
+        "01",
+        "15"
+      ],
+      "tickets_lost": [],
+      "verified_delta": 2,
+      "visible_minus_blind": {
+        "compare": 16,
+        "direct": 14
+      }
+    },
+    "73": {
+      "false_done_delta": -8,
+      "tickets_gained": [
+        "14"
+      ],
+      "tickets_lost": [],
+      "verified_delta": 8,
+      "visible_minus_blind": {
+        "compare": 13,
+        "direct": 12
+      }
+    }
+  },
+  "wins": 3
+}

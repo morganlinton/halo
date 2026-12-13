@@ -1,0 +1,543 @@
+{
+  "summary": {
+    "answerable_pair_accuracy": {
+      "correct": 10,
+      "total": 24,
+      "rate": 0.4166666666666667
+    },
+    "answerable_single_accuracy": {
+      "correct": 33,
+      "total": 48,
+      "rate": 0.6875
+    },
+    "clarification_accuracy": {
+      "correct": 0,
+      "total": 0,
+      "rate": null
+    },
+    "false_clarifications": {
+      "correct": 0,
+      "total": 48,
+      "rate": 0.0
+    },
+    "valid_sql_per_answerable": {
+      "correct": 35,
+      "total": 48,
+      "rate": 0.7291666666666666
+    },
+    "valid_sql_per_attempt": {
+      "correct": 35,
+      "total": 48,
+      "rate": 0.7291666666666666
+    },
+    "failures": {
+      "invalid_sql": 13,
+      "wrong_result": 2
+    }
+  },
+  "details": [
+    {
+      "id": "wording-test-000-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-000-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "wording-test-001-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-001-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-002-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-002-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-003-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "wording-test-003-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-004-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-004-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "wording-test-005-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-005-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "wording-test-006-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-006-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-007-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-007-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "wording-test-008-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-008-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "wording-test-009-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-009-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-010-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-010-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-011-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "wording-test-011-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-012-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-012-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-013-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-013-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "wording-test-014-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-014-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-015-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-015-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "wording-test-016-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-016-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "wording-test-017-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-017-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "wording-test-018-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-018-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-019-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "wording-test-019-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "wrong_result",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": [
+        "mixed",
+        "cutoff"
+      ]
+    },
+    {
+      "id": "wording-test-020-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-020-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-021-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-021-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    },
+    {
+      "id": "wording-test-022-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-022-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-023-0",
+      "topic": "spending",
+      "answerable": true,
+      "status": "correct",
+      "kind": "sql",
+      "valid_sql": true,
+      "failed_fixtures": []
+    },
+    {
+      "id": "wording-test-023-1",
+      "topic": "spending",
+      "answerable": true,
+      "status": "invalid_sql",
+      "kind": "sql",
+      "valid_sql": false,
+      "failed_fixtures": [
+        "coincident",
+        "mixed",
+        "cutoff",
+        "no_target"
+      ]
+    }
+  ]
+}

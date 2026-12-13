@@ -1,0 +1,147 @@
+{
+  "additional_inputs": 3600,
+  "additional_passes": 5,
+  "entry_point_input_checks": 522,
+  "errors": {
+    "archive-0-1": {
+      "count": 18,
+      "first": "\tA"
+    },
+    "archive-1-0": {
+      "count": 33,
+      "first": "\tA"
+    },
+    "archive-1-1": {
+      "count": 21,
+      "first": "\tA"
+    },
+    "branch-0-0": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "branch-0-1": {
+      "count": 18,
+      "first": "\tA"
+    },
+    "branch-1-0": {
+      "count": 18,
+      "first": "\tA"
+    },
+    "branch-1-1": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "fixture-0-0": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "fixture-0-1": {
+      "count": 18,
+      "first": "\tA"
+    },
+    "fixture-1-0": {
+      "count": 33,
+      "first": "\tA"
+    },
+    "fixture-1-1": {
+      "count": 21,
+      "first": "\tA"
+    },
+    "indent-0-1": {
+      "count": 65,
+      "first": "\tA"
+    },
+    "indent-1-0": {
+      "count": 82,
+      "first": "\tA"
+    },
+    "module-0-0": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "module-0-1": {
+      "count": 19,
+      "first": "\tA"
+    },
+    "module-1-0": {
+      "count": 18,
+      "first": "\tA"
+    },
+    "module-1-1": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "namespace-0-0": {
+      "count": 48,
+      "first": ":::"
+    },
+    "namespace-0-1": {
+      "count": 48,
+      "first": ":::"
+    },
+    "namespace-1-0": {
+      "count": 50,
+      "first": "\tA"
+    },
+    "namespace-1-1": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "option-0-0": {
+      "count": 32,
+      "first": "--"
+    },
+    "option-0-1": {
+      "count": 32,
+      "first": "--"
+    },
+    "option-1-0": {
+      "count": 34,
+      "first": "\tA"
+    },
+    "option-1-1": {
+      "count": 34,
+      "first": "\tA"
+    },
+    "release-0-0": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "release-0-1": {
+      "count": 18,
+      "first": "\tA"
+    },
+    "release-1-0": {
+      "count": 33,
+      "first": "\tA"
+    },
+    "release-1-1": {
+      "count": 21,
+      "first": "\tA"
+    },
+    "route-0-1": {
+      "count": 48,
+      "first": "///"
+    },
+    "route-1-0": {
+      "count": 48,
+      "first": "///"
+    },
+    "route-1-1": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "separator-0-0": {
+      "count": 2,
+      "first": "\tA"
+    },
+    "separator-0-1": {
+      "count": 48,
+      "first": "A ___"
+    },
+    "separator-1-0": {
+      "count": 50,
+      "first": "\tA"
+    }
+  }
+}

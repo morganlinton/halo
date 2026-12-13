@@ -1,0 +1,46 @@
+model_name_or_path: Qwen/Qwen3-4B-Instruct-2507
+dataset:
+- /tmp/metric-twins/paired.jsonl
+conversation_field: messages
+assistant_message_template: '<|im_start|>assistant
+
+  '
+use_peft: true
+lora_r: 64
+lora_alpha: 128
+lora_target_modules:
+- q_proj
+- k_proj
+- v_proj
+- o_proj
+- gate_proj
+- up_proj
+- down_proj
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+num_train_epochs: 1.0
+gradient_accumulation_steps: 1
+gradient_checkpointing_kwargs:
+  use_reentrant: false
+learning_rate: 0.0001
+lr_scheduler_type: cosine
+warmup_steps: 1
+max_length: 1024
+packing: true
+output_dir: /tmp/metric-twins/model
+eval_strategy: 'no'
+save_total_limit: 3
+save_only_model: true
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 0
+model_revision: cdbee75f17c01a7cc42f958dc650907174af0554
+save_strategy: steps
+push_to_hub: false
+train_on_completions_only: true
+train_on_last_assistant_only: false
+seed: 41
+data_seed: 41
+max_steps: 2
+save_steps: 2

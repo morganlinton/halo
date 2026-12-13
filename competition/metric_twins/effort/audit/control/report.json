@@ -1,0 +1,288 @@
+{
+  "plain": {
+    "shuffled-41": {
+      "pairs": 6,
+      "singles": 14,
+      "runnable": 20,
+      "wrong": 6,
+      "failures": {
+        "wrong_result": 6
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "spend",
+        "depth",
+        "snapshot"
+      ]
+    },
+    "shuffled-42": {
+      "pairs": 4,
+      "singles": 13,
+      "runnable": 20,
+      "wrong": 7,
+      "failures": {
+        "wrong_result": 7
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "depth"
+      ]
+    },
+    "shuffled-43": {
+      "pairs": 6,
+      "singles": 15,
+      "runnable": 20,
+      "wrong": 5,
+      "failures": {
+        "wrong_result": 5
+      },
+      "solved": [
+        "routing",
+        "retry",
+        "review",
+        "spend",
+        "depth",
+        "snapshot"
+      ]
+    }
+  },
+  "worked": {
+    "shuffled-41": {
+      "pairs": 5,
+      "singles": 13,
+      "runnable": 20,
+      "wrong": 7,
+      "failures": {
+        "wrong_result": 7
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "spend",
+        "depth"
+      ]
+    },
+    "shuffled-42": {
+      "pairs": 5,
+      "singles": 14,
+      "runnable": 20,
+      "wrong": 6,
+      "failures": {
+        "wrong_result": 6
+      },
+      "solved": [
+        "retry",
+        "review",
+        "rate",
+        "spend",
+        "depth"
+      ]
+    },
+    "shuffled-43": {
+      "pairs": 9,
+      "singles": 19,
+      "runnable": 20,
+      "wrong": 1,
+      "failures": {
+        "wrong_result": 1
+      },
+      "solved": [
+        "routing",
+        "retry",
+        "review",
+        "alignment",
+        "rate",
+        "spend",
+        "depth",
+        "snapshot",
+        "billing"
+      ]
+    }
+  },
+  "original": {
+    "shuffled-41": {
+      "pairs": 15,
+      "singles": 39,
+      "runnable": 48,
+      "wrong": 9,
+      "failures": {
+        "wrong_result": 9
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-1-retry",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-1-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review"
+      ]
+    },
+    "shuffled-42": {
+      "pairs": 16,
+      "singles": 40,
+      "runnable": 48,
+      "wrong": 8,
+      "failures": {
+        "wrong_result": 8
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-1-retry",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-1-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review"
+      ]
+    },
+    "shuffled-43": {
+      "pairs": 20,
+      "singles": 44,
+      "runnable": 48,
+      "wrong": 4,
+      "failures": {
+        "wrong_result": 4
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-0-rate",
+        "test-campaign-1-retry",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-campaign-2-rate",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-0-rate",
+        "test-attempt_meta-1-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review",
+        "test-attempt_meta-2-rate"
+      ]
+    }
+  },
+  "original-worked": {
+    "shuffled-41": {
+      "pairs": 18,
+      "singles": 40,
+      "runnable": 48,
+      "wrong": 8,
+      "failures": {
+        "wrong_result": 8
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-0-cost",
+        "test-campaign-1-retry",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-campaign-2-cost",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-0-cost",
+        "test-attempt_meta-1-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-review",
+        "test-attempt_meta-2-cost"
+      ]
+    },
+    "shuffled-42": {
+      "pairs": 20,
+      "singles": 44,
+      "runnable": 48,
+      "wrong": 4,
+      "failures": {
+        "wrong_result": 4
+      },
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-0-cost",
+        "test-campaign-1-retry",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-campaign-2-cost",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-0-cost",
+        "test-attempt_meta-1-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review",
+        "test-attempt_meta-2-cost"
+      ]
+    },
+    "shuffled-43": {
+      "pairs": 24,
+      "singles": 48,
+      "runnable": 48,
+      "wrong": 0,
+      "failures": {},
+      "solved": [
+        "test-campaign-0-retry",
+        "test-campaign-0-review",
+        "test-campaign-0-cost",
+        "test-campaign-0-rate",
+        "test-campaign-1-retry",
+        "test-campaign-1-review",
+        "test-campaign-1-cost",
+        "test-campaign-1-rate",
+        "test-campaign-2-retry",
+        "test-campaign-2-review",
+        "test-campaign-2-cost",
+        "test-campaign-2-rate",
+        "test-attempt_meta-0-retry",
+        "test-attempt_meta-0-review",
+        "test-attempt_meta-0-cost",
+        "test-attempt_meta-0-rate",
+        "test-attempt_meta-1-retry",
+        "test-attempt_meta-1-review",
+        "test-attempt_meta-1-cost",
+        "test-attempt_meta-1-rate",
+        "test-attempt_meta-2-retry",
+        "test-attempt_meta-2-review",
+        "test-attempt_meta-2-cost",
+        "test-attempt_meta-2-rate"
+      ]
+    }
+  }
+}

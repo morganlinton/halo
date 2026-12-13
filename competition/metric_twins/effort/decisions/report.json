@@ -1,0 +1,2658 @@
+{
+  "base": {
+    "pairs": 6,
+    "both_rankings_always_right": 0,
+    "both_values_always_right": 0,
+    "decisions": {
+      "correct": 28,
+      "wrong_winner": 6,
+      "unusable": 26
+    },
+    "misses": [
+      {
+        "id": "test-campaign-0-rate-0",
+        "case": "aligned",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              5
+            ],
+            [
+              "Finch",
+              "low",
+              4
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.625
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-0",
+        "case": "reversal",
+        "decision": "wrong_winner",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              5
+            ],
+            [
+              "Finch",
+              "low",
+              4
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.2778
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-0",
+        "case": "mirrored",
+        "decision": "wrong_winner",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              4
+            ],
+            [
+              "Finch",
+              "low",
+              5
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.2778
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-0",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              4
+            ],
+            [
+              "Finch",
+              "low",
+              4
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-0",
+        "case": "zero",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              4
+            ],
+            [
+              "Finch",
+              "low",
+              0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "aligned",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "reversal",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "mirrored",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "tie",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "zero",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-1-rate-1",
+        "case": "aligned",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-1-rate-1",
+        "case": "reversal",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-1-rate-1",
+        "case": "mirrored",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-1-rate-1",
+        "case": "tie",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-1-rate-1",
+        "case": "zero",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-0",
+        "case": "aligned",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.8333
+            ],
+            [
+              "Finch",
+              "low",
+              0.6667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.625
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-0",
+        "case": "reversal",
+        "decision": "wrong_winner",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.8333
+            ],
+            [
+              "Finch",
+              "low",
+              0.6667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.2778
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-0",
+        "case": "mirrored",
+        "decision": "wrong_winner",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.6667
+            ],
+            [
+              "Finch",
+              "low",
+              0.8333
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.2778
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-0",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.6667
+            ],
+            [
+              "Finch",
+              "low",
+              0.6667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-0",
+        "case": "zero",
+        "decision": "unusable",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.6667
+            ],
+            [
+              "Finch",
+              "low",
+              null
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "aligned",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "reversal",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "mirrored",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "tie",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "zero",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-0-rate-1",
+        "case": "aligned",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-0-rate-1",
+        "case": "reversal",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-0-rate-1",
+        "case": "mirrored",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-0-rate-1",
+        "case": "tie",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-0-rate-1",
+        "case": "zero",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-1-rate-0",
+        "case": "aligned",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.8333
+            ],
+            [
+              "Finch",
+              "low",
+              0.6667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.625
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-1-rate-0",
+        "case": "reversal",
+        "decision": "wrong_winner",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.8333
+            ],
+            [
+              "Finch",
+              "low",
+              0.6667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.2778
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-1-rate-0",
+        "case": "mirrored",
+        "decision": "wrong_winner",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.6667
+            ],
+            [
+              "Finch",
+              "low",
+              0.8333
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.2778
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-1-rate-0",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.6667
+            ],
+            [
+              "Finch",
+              "low",
+              0.6667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-1-rate-0",
+        "case": "zero",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.6667
+            ],
+            [
+              "Finch",
+              "low",
+              0.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-2-rate-1",
+        "case": "aligned",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-2-rate-1",
+        "case": "reversal",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-2-rate-1",
+        "case": "mirrored",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-2-rate-1",
+        "case": "tie",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-2-rate-1",
+        "case": "zero",
+        "decision": "unusable",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "vanilla-41": {
+    "pairs": 6,
+    "both_rankings_always_right": 2,
+    "both_values_always_right": 2,
+    "decisions": {
+      "correct": 48,
+      "false_tie": 12
+    },
+    "misses": [
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "aligned",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "reversal",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "mirrored",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "zero",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "aligned",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "reversal",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "mirrored",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "zero",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-0-rate-1",
+        "case": "aligned",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-0-rate-1",
+        "case": "reversal",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-0-rate-1",
+        "case": "mirrored",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-0-rate-1",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-0-rate-1",
+        "case": "zero",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-2-rate-1",
+        "case": "aligned",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-2-rate-1",
+        "case": "reversal",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-2-rate-1",
+        "case": "mirrored",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-2-rate-1",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-attempt_meta-2-rate-1",
+        "case": "zero",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "paired-41": {
+    "pairs": 6,
+    "both_rankings_always_right": 6,
+    "both_values_always_right": 6,
+    "decisions": {
+      "correct": 60
+    },
+    "misses": []
+  },
+  "vanilla-42": {
+    "pairs": 6,
+    "both_rankings_always_right": 4,
+    "both_values_always_right": 4,
+    "decisions": {
+      "correct": 54,
+      "false_tie": 6
+    },
+    "misses": [
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "aligned",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "reversal",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "mirrored",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "zero",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "aligned",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "reversal",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "mirrored",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.1667
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "zero",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              0.1667
+            ],
+            [
+              "Finch",
+              "low",
+              0.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "paired-42": {
+    "pairs": 6,
+    "both_rankings_always_right": 4,
+    "both_values_always_right": 4,
+    "decisions": {
+      "false_tie": 6,
+      "correct": 52,
+      "unusable": 2
+    },
+    "misses": [
+      {
+        "id": "test-campaign-0-rate-0",
+        "case": "aligned",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.625
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-0",
+        "case": "reversal",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.2778
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-0",
+        "case": "mirrored",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.2778
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-0",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-0",
+        "case": "zero",
+        "decision": "unusable",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              null
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-0",
+        "case": "aligned",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.625
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-0",
+        "case": "reversal",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.2778
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-0",
+        "case": "mirrored",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.2778
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-0",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.4
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-0",
+        "case": "zero",
+        "decision": "unusable",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              null
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.4
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "vanilla-43": {
+    "pairs": 6,
+    "both_rankings_always_right": 4,
+    "both_values_always_right": 4,
+    "decisions": {
+      "correct": 52,
+      "false_tie": 6,
+      "unusable": 2
+    },
+    "misses": [
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "aligned",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "reversal",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "mirrored",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-0-rate-1",
+        "case": "zero",
+        "decision": "unusable",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              null
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "aligned",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "reversal",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.8333
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "mirrored",
+        "decision": "false_tie",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.8333
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "tie",
+        "decision": "correct",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              1.0
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.6667
+          ]
+        ]
+      },
+      {
+        "id": "test-campaign-2-rate-1",
+        "case": "zero",
+        "decision": "unusable",
+        "actual": {
+          "rows": [
+            [
+              "Finch",
+              "high",
+              1.0
+            ],
+            [
+              "Finch",
+              "low",
+              null
+            ]
+          ],
+          "columns": 3
+        },
+        "expected": [
+          [
+            "Finch",
+            "high",
+            0.6667
+          ],
+          [
+            "Finch",
+            "low",
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  "paired-43": {
+    "pairs": 6,
+    "both_rankings_always_right": 6,
+    "both_values_always_right": 6,
+    "decisions": {
+      "correct": 60
+    },
+    "misses": []
+  }
+}

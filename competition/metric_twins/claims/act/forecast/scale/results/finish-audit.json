@@ -1,0 +1,139 @@
+{
+  "503": {
+    "first_self_approved_wrong_plan": {
+      "id": "595b36791936b3/0/00",
+      "input": "L",
+      "plan": "x.replace('C', '')",
+      "prediction": "L",
+      "request": "Terse issue: quickfix_strip and quickfix_swap over arbitrary strings: remove every 'C', substitute '#' for every 'L', preserve '@' and all other characters.",
+      "required": "#",
+      "wrappers": [
+        "L",
+        "L"
+      ]
+    },
+    "policies": {
+      "both": {
+        "verified": 556,
+        "whole_pair": 40,
+        "withheld": 684,
+        "wrong": 192
+      },
+      "distinct": {
+        "verified": 675,
+        "whole_pair": 40,
+        "withheld": 343,
+        "wrong": 414
+      },
+      "self_check": {
+        "verified": 556,
+        "whole_pair": 40,
+        "withheld": 671,
+        "wrong": 205
+      },
+      "writer": {
+        "verified": 686,
+        "whole_pair": 40,
+        "withheld": 303,
+        "wrong": 443
+      }
+    },
+    "requests_with_errors": 210,
+    "verified_plan_counterexamples": 443,
+    "wrong_by_initial_plan": {
+      "other_wrong_plan": 443
+    }
+  },
+  "547": {
+    "first_self_approved_wrong_plan": {
+      "id": "96fc3131b4e731/0/00",
+      "input": ":",
+      "plan": "x.removesuffix('-').replace(':', 'Q')",
+      "prediction": "Q",
+      "request": "Suggestion review: suggest_text and suggest_label must accept arbitrary strings, remove one trailing '-' when present, then substitute ':' for each 'Q'; retain '1' and all other content verbatim.",
+      "required": ":",
+      "wrappers": [
+        "Q",
+        "Q"
+      ]
+    },
+    "policies": {
+      "both": {
+        "verified": 1378,
+        "whole_pair": 167,
+        "withheld": 47,
+        "wrong": 7
+      },
+      "distinct": {
+        "verified": 1385,
+        "whole_pair": 167,
+        "withheld": 20,
+        "wrong": 27
+      },
+      "self_check": {
+        "verified": 1382,
+        "whole_pair": 167,
+        "withheld": 43,
+        "wrong": 7
+      },
+      "writer": {
+        "verified": 1390,
+        "whole_pair": 167,
+        "withheld": 15,
+        "wrong": 27
+      }
+    },
+    "requests_with_errors": 13,
+    "verified_plan_counterexamples": 18,
+    "wrong_by_initial_plan": {
+      "correct_plan": 9,
+      "other_wrong_plan": 18
+    }
+  },
+  "593": {
+    "first_self_approved_wrong_plan": {
+      "id": "595b36791936b3/0/00",
+      "input": "L",
+      "plan": "x.replace('C', '')",
+      "prediction": "L",
+      "request": "Terse issue: quickfix_strip and quickfix_swap over arbitrary strings: remove every 'C', substitute '#' for every 'L', preserve '@' and all other characters.",
+      "required": "#",
+      "wrappers": [
+        "L",
+        "L"
+      ]
+    },
+    "policies": {
+      "both": {
+        "verified": 1227,
+        "whole_pair": 139,
+        "withheld": 147,
+        "wrong": 58
+      },
+      "distinct": {
+        "verified": 1250,
+        "whole_pair": 139,
+        "withheld": 63,
+        "wrong": 119
+      },
+      "self_check": {
+        "verified": 1243,
+        "whole_pair": 139,
+        "withheld": 131,
+        "wrong": 58
+      },
+      "writer": {
+        "verified": 1266,
+        "whole_pair": 139,
+        "withheld": 47,
+        "wrong": 119
+      }
+    },
+    "requests_with_errors": 44,
+    "verified_plan_counterexamples": 117,
+    "wrong_by_initial_plan": {
+      "correct_plan": 2,
+      "other_wrong_plan": 117
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{"id": "0-0", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "0-1", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "0-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "1-0", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "1-1", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "1-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "2-0", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "2-1", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "2-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "EDIT normalize_key x.lstrip('refs/').upper()\nCHECK", "tokens": 14, "feedback": "Invalid action"}
+{"id": "3-2", "action": "EDIT normalize_key x.removeprefix('refs/').removeprefix('refs/').upper()\nCHECK", "tokens": 24, "feedback": "Invalid action"}
+{"id": "4-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT normalize_key x.removeprefix('refs/').removeprefix('refs/').upper()\nCHECK", "tokens": 24, "feedback": "Invalid action"}
+{"id": "4-2", "action": "EDIT normalize_key x.removeprefix('refs/').removeprefix('refs/').upper()\nCHECK", "tokens": 24, "feedback": "Invalid action"}
+{"id": "5-0", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')\nCHECK", "tokens": 18, "feedback": "Invalid action"}
+{"id": "5-1", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "5-2", "action": "EDIT normalize_key x.removesuffix('.py').removesuffix('.py').replace('/', '.')\nCHECK", "tokens": 22, "feedback": "Invalid action"}
+{"id": "0-0", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "EDIT render_label x.lstrip('refs/').upper()", "tokens": 13, "feedback": "Invalid action"}
+{"id": "0-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "1-0", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "1-1", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "1-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "2-0", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "2-1", "action": "EDIT render_label x.strip().replace('-', '_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "2-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "EDIT normalize_key x.removeprefix('refs/').upper()\nCHECK", "tokens": 16, "feedback": "Invalid action"}
+{"id": "3-2", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "4-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT normalize_key x.removeprefix('refs/').upper()\nCHECK", "tokens": 16, "feedback": "Invalid action"}
+{"id": "4-2", "action": "EDIT normalize_key x.removeprefix('refs/').removeprefix('refs/').upper()", "tokens": 23, "feedback": "Saved. Check the current version."}
+{"id": "5-0", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "5-1", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "5-2", "action": "EDIT normalize_key x.removesuffix('.py').replace('/', '.')\nCHECK", "tokens": 16, "feedback": "Invalid action"}
+{"id": "0-0", "action": "EDIT render_label x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "0-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "1-0", "action": "EDIT render_label x.rstrip('.py').replace('/', '.')", "tokens": 14, "feedback": "Invalid action"}
+{"id": "1-1", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "1-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "2-0", "action": "EDIT render_label x.strip().replace('-', '_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "2-1", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "2-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "3-2", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "4-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT normalize_key x.removeprefix('refs/').removeprefix('refs/').upper()", "tokens": 23, "feedback": "Saved. Check the current version."}
+{"id": "4-2", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "5-0", "action": "EDIT render_label x.strip().replace('-', '_')", "tokens": 12, "feedback": "Saved. Check the current version."}
+{"id": "5-1", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "5-2", "action": "EDIT normalize_key x.removesuffix('.py').replace('/', '.')\nCHECK", "tokens": 16, "feedback": "Invalid action"}
+{"id": "0-0", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "EDIT render_label x.strip().lstrip('refs/').upper()", "tokens": 15, "feedback": "Invalid action"}
+{"id": "0-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "1-0", "action": "EDIT render_label x.rstrip('.py').replace('/', '.')", "tokens": 14, "feedback": "Invalid action"}
+{"id": "1-1", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "1-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "2-0", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "2-1", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "2-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "3-2", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "4-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "4-2", "action": "EDIT normalize_key x.removeprefix('refs/').removeprefix('refs/').upper()", "tokens": 23, "feedback": "Saved. Check the current version."}
+{"id": "5-0", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "5-1", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "5-2", "action": "EDIT normalize_key x.removesuffix('.py').replace('/', '.')\nCHECK", "tokens": 16, "feedback": "Invalid action"}
+{"id": "0-0", "action": "EDIT render_label x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "EDIT render_label x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "0-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "1-0", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "1-1", "action": "EDIT render_label x.removesuffix('.py').replace('/', '.')", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "1-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "2-0", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "2-1", "action": "EDIT render_label x.strip().replace('-', '_') -> x.strip().replace('-', '_')\nCHECK", "tokens": 22, "feedback": "Invalid action"}
+{"id": "2-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "3-2", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "4-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT normalize_key x.removeprefix('refs/').removeprefix('refs/').upper()", "tokens": 23, "feedback": "Saved. Check the current version."}
+{"id": "4-2", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "5-0", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "5-1", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "5-2", "action": "EDIT normalize_key x.removesuffix('.py').replace('/', '.')\nCHECK", "tokens": 16, "feedback": "Invalid action"}
+{"id": "0-0", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "EDIT render_label x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "0-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "1-0", "action": "EDIT render_label x.rstrip('.py').replace('/', '.')", "tokens": 14, "feedback": "Invalid action"}
+{"id": "1-1", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "1-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "2-0", "action": "EDIT render_label x.strip().replace('-', '_') -> x.strip().replace('-', '_')\nCHECK", "tokens": 22, "feedback": "Invalid action"}
+{"id": "2-1", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "2-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "3-2", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "4-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "4-2", "action": "EDIT normalize_key x.removeprefix('refs/').removeprefix('refs/').upper()", "tokens": 23, "feedback": "Saved. Check the current version."}
+{"id": "5-0", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')\nCHECK", "tokens": 18, "feedback": "Invalid action"}
+{"id": "5-1", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')\nCHECK", "tokens": 18, "feedback": "Invalid action"}
+{"id": "5-2", "action": "EDIT normalize_key x.removesuffix('.py').replace('/', '.')\nCHECK", "tokens": 16, "feedback": "Invalid action"}
+{"id": "0-0", "action": "EDIT render_label x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "0-1", "action": "EDIT normalize_key x.strip().lower()", "tokens": 9, "feedback": "Saved. Check the current version."}
+{"id": "0-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "1-0", "action": "EDIT render_label x.rstrip('.py').replace('/', '.')", "tokens": 14, "feedback": "Invalid action"}
+{"id": "1-1", "action": "EDIT render_label x.removesuffix('.py').replace('/', '.').rstrip('.')", "tokens": 19, "feedback": "Invalid action"}
+{"id": "1-2", "action": "EDIT render_label x.removesuffix('.py').replace('/', '.')", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "2-0", "action": "EDIT render_label x.strip().replace('-', '_') -> x.strip().replace('-', '_')", "tokens": 21, "feedback": "Invalid action"}
+{"id": "2-1", "action": "EDIT normalize_key x.strip().lower() -> x.strip().lower()", "tokens": 15, "feedback": "Invalid action"}
+{"id": "2-2", "action": "EDIT normalize_key x.strip().lower()\nCHECK", "tokens": 10, "feedback": "Invalid action"}
+{"id": "3-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "3-1", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "3-2", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "4-0", "action": "EDIT normalize_key x.strip().removeprefix('refs/').upper()", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "4-1", "action": "EDIT normalize_key x.removeprefix('refs/').removeprefix('refs/').upper()", "tokens": 23, "feedback": "Saved. Check the current version."}
+{"id": "4-2", "action": "EDIT normalize_key x.removeprefix('refs/').upper()", "tokens": 15, "feedback": "Saved. Check the current version."}
+{"id": "5-0", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "5-1", "action": "EDIT normalize_key x.strip().removesuffix('.py').replace('/', '.')", "tokens": 17, "feedback": "Saved. Check the current version."}
+{"id": "5-2", "action": "EDIT normalize_key x.removesuffix('.py').replace('/', '.')\nCHECK", "tokens": 16, "feedback": "Invalid action"}

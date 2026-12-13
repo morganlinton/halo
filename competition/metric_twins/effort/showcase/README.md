@@ -1,5 +1,5 @@
 ---
-title: "What Counts as Done?"
+title: Metric Twins
 emoji: 🧮
 colorFrom: green
 colorTo: blue
@@ -7,7 +7,7 @@ sdk: static
 pinned: false
 ---
 
-# What Counts as Done?
+# Metric Twins
 
 Interactive evidence for the White Circle Halo Competition, Meta post-training track. Team lead: @morganlinton
 

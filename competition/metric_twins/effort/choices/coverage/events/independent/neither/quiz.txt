@@ -1,0 +1,48 @@
+sandbox|started an isolated runtime|destroyed the runtime|sandbox launch observed|teardown observed|automatic teardown policy
+shell|requested a terminal session|obtained a terminal session|terminal request recorded|terminal allocation outcome|terminal support advertised
+token accounting|charged input tokens|charged output tokens|prompt tokens billed flag|completion tokens billed flag|published price per token
+model cascade|consulted a second model|adopted the second model answer|secondary invocation observed|secondary answer selected flag|secondary model was eligible
+reasoning trace|generated a reasoning trace|stored the trace|trace production flag|trace persistence flag|trace logging option
+assistant memory|read persistent memory|wrote persistent memory|memory read observed|memory write observed|persistent memory quota
+patch delivery|attached a diff|applied a diff|diff attachment present|patch application observed|patch suggested by assistant
+test generation|generated a new test|ran the new test|new test creation flag|new test invocation flag|test generation requested by user
+code review bot|examined the latest revision|posted findings on that revision|latest revision inspected flag|findings posted for latest revision flag|review bot subscribed
+command retry|retried after timeout|retried after nonzero exit|timeout triggered retry observed|exit failure triggered retry observed|retry count limit
+tool discovery|listed available tools|loaded a tool description|catalog enumeration observed|tool metadata fetch observed|tool registry configured
+parallel agents|started overlapping workers|combined worker outputs|concurrent worker activity confirmed or denied|worker result aggregation observed|maximum worker count
+local inference|used the local engine|used the remote engine|on device invocation flag|hosted invocation flag|preferred engine setting
+prompt assembly|included repository instructions|included conversation history|project rules present in actual prompt|prior turns present in actual prompt|prompt template supports history
+file context|read an entire file|read a selected excerpt|whole file read observed|partial file read observed|file was indexed
+source control|staged changes|created a commit|staging operation observed|new commit recorded|suggested commit message
+branch synchronization|fetched remote changes|rebased local work|remote fetch occurred|local rebase occurred|remote tracking branch configured
+workspace cleanup|removed temporary files|cleared build caches|temporary file removal flag|build cache purge flag|cleanup job scheduled
+dependency install|downloaded dependencies|installed dependencies|dependency transfer recorded|installation completed flag|dependency list in project manifest
+type migration|added type annotations|removed type annotations|annotation additions present|annotation deletions present|type checking enabled
+test reporting|published results|published coverage data|test outcome report delivered|coverage report delivered|report upload destination
+continuous integration|triggered a pipeline|waited for the pipeline result|pipeline invocation observed|wait for final result observed|pipeline definition present
+failure handling|captured a stack trace|created a follow-up issue|exception trace recorded|follow-up ticket created flag|issue filing suggestion
+code formatting|ran a formatter|saved formatter output|formatter invocation observed|formatted output persisted flag|format on save preference
+model evaluation|used a human judge|used a model judge|human grading occurred|automated model grading occurred|judge assignment recommendation
+test environment|used a container|used a virtual machine|container execution observed|virtual machine execution observed|container image available
+runtime limits|hit the step limit|hit the wall time limit|step ceiling reached flag|elapsed time ceiling reached flag|step allowance
+cost controls|issued a spending warning|stopped execution for cost|budget notification emitted|cost triggered termination flag|warning threshold setting
+agent delegation audit|returned a worker result|verified the worker result|worker output received flag|independent worker output check observed|verification requested
+editor navigation|opened a file|jumped to a symbol|file opening observed|symbol navigation observed|suggested symbol location
+test triage|classified a failure|assigned a repair owner|failure category assigned flag|repair owner assigned flag|suggested owner
+build diagnostics|reported compiler warnings|reported linker warnings|compiler warnings present|linker warnings present|warnings enabled in configuration
+documentation maintenance|edited the README|edited the changelog|README edit recorded|changelog edit recorded|documentation update requested
+agent feedback|received a thumbs up|received a written comment|positive vote observed|text feedback received|feedback form displayed
+tool latency|waited over a second for dispatch|spent over a second executing|dispatch wait exceeded one second|execution duration exceeded one second|predicted execution duration
+context compression|summarized prior turns|removed prior turns|history summary generation observed|history deletion observed|compression threshold
+model selection audit|user selected the model|system overrode the selection|explicit user choice recorded|automatic override occurred|recommended model
+human oversight|asked for approval|received approval|approval request sent flag|approval granted flag|approval required by policy
+artifact export|created a report|shared the report|report generated flag|report distribution occurred|intended report recipients
+release checks|tested an upgrade|tested a downgrade|upgrade test invoked|downgrade test invoked|upgrade test plan
+interactive debugging|set a breakpoint|hit a breakpoint|breakpoint placement observed|breakpoint triggered flag|debugger attached
+editor changes|accepted a suggested rename|undid a suggested rename|rename accepted flag|rename undo observed|rename preview shown
+repository mapping|generated a symbol graph|queried a symbol graph|symbol graph construction observed|graph lookup recorded|graph service available
+agent scheduling|ran in the foreground|ran in the background|foreground execution observed|background execution observed|requested scheduling mode
+evaluation sampling|included short tasks|included long tasks|short tasks present in actual sample|long tasks present in actual sample|target sampling proportions
+response delivery|sent a progress update|sent a final answer|intermediate message emitted|final response emitted|draft response length
+session accounting|recorded model usage|recorded tool usage|model usage entry present|tool usage entry present|usage tracking preference
+repository search|used literal search|used semantic search|exact text search executed|embedding search executed|semantic index ready

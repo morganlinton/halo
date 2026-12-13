@@ -1,15 +1,18 @@
-# What Counts as Done?
+# Metric Twins
+
+The [routing audit](audit/README.md) compares worked prompts, fresh training and the effect of SQL errors on model choice. Its [results](audit/results/README.md) include a transfer loss.
+
 
 Start with the [held-out results](held_out/README.md), [90-second walkthrough](WALKTHROUGH.md) and [fixed comparison plan](FINAL_PROTOCOL.md). For the saved candidate, run `bash competition/metric_twins/effort/score_selected.sh /tmp/mt-reproduce /path/to/checkpoint` in the pinned image. Supply the directory containing the selected adapter files. This scores the original and selected models at all three inference seeds.
 
 
-**How Glimmer measures coding agent success**
+**Teaching AI to measure AI**
 
-How often did an agent pass on the first try? How often did it pass with retries? I ask Glimmer to write one SQL query per question. Each pair covers retries, review acceptance, spending or success rates. Model and effort are grouping columns. The agents and their logs are fictional.
+How often did an agent pass on the first try? How often did it pass with retries? We ask Glimmer to write one SQL query per question. Each pair covers retries, review acceptance, spending or success rates. Model and effort are grouping columns. The agents and their logs are fictional.
 
 ## Development comparison
 
-I compare unmodified Glimmer with two Halo LoRA recipes using seeds 41, 42 and 43. Both recipes teach the same 192 answers. Ordinary training uses separate conversations (64,700 tokens). Paired training puts the two related questions in one conversation (64,604 tokens). Both train on every assistant answer. At inference each question stands alone with identical greedy decoding and a 256-token limit.
+We compare unmodified Glimmer with two Halo LoRA recipes using seeds 41, 42 and 43. Both recipes teach the same 192 answers. Ordinary training uses separate conversations (64,700 tokens). Paired training puts the two related questions in one conversation (64,604 tokens). Both train on every assistant answer. At inference each question stands alone with identical greedy decoding and a 256-token limit.
 
 The primary score counts both answers correct on all four databases, out of 16 development pairs. Report every seed, single answers, valid SQL and errors. Each pair agrees on the simple database and differs on the mixed database. An independent Python calculation checks every reference answer. A runnable wrong query measures an error, without implying a confidence score.
 
@@ -101,3 +104,7 @@ The offline explorer also accepts held-out predictions. Supply the generated qui
 ## Build the interactive evidence preview
 
 Run `python -m competition.metric_twins.effort.show /tmp/metric-twins-preview` from the repository root. Choose a fresh destination. Open `index.html` and toggle between attempts and tickets. Follow the link to inspect every pair, including examples that only looked correct on the easy log. The builder reads the recorded predictions, runs SQLite locally and checks each displayed total against the held-out report. The preview is a supporting exhibit for the participant’s writeup.
+
+## Check the staged files
+
+Run `python -m competition.metric_twins.effort.preflight /tmp/candidate` after staging with `--include-evaluation`. It checks the file inventory, hashes, cards, selected adapter, training inputs, sealed prompts and logical SQLite contents. It reports incomplete publication fields and exits with status 1 while those remain. A private draft should have outstanding fields. The check reads local files only. Verify public access, licensing, branch selection and the submission checklist separately.

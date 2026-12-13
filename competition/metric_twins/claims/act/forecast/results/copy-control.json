@@ -1,0 +1,214 @@
+{
+  "offset": {
+    "plain": {
+      "copy_abstained": 3,
+      "copy_false": 1,
+      "copy_verified": 28,
+      "exact_plan": 28,
+      "model_verified": 29,
+      "same_behavior": 29,
+      "same_final_code": 29,
+      "simplified_false": 1,
+      "simplified_verified": 28,
+      "tasks": 32
+    },
+    "tripled": {
+      "copy_abstained": 25,
+      "copy_false": 0,
+      "copy_verified": 7,
+      "exact_plan": 28,
+      "model_verified": 8,
+      "same_behavior": 22,
+      "same_final_code": 22,
+      "simplified_false": 0,
+      "simplified_verified": 7,
+      "tasks": 32
+    }
+  },
+  "program-137": {
+    "delete": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 16,
+      "exact_plan": 16,
+      "model_verified": 16,
+      "same_behavior": 16,
+      "same_final_code": 16,
+      "simplified_false": 0,
+      "simplified_verified": 16,
+      "tasks": 16
+    },
+    "legacy": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 64,
+      "exact_plan": 64,
+      "model_verified": 64,
+      "same_behavior": 64,
+      "same_final_code": 64,
+      "simplified_false": 0,
+      "simplified_verified": 64,
+      "tasks": 64
+    },
+    "revealing": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 64,
+      "exact_plan": 64,
+      "model_verified": 64,
+      "same_behavior": 64,
+      "same_final_code": 64,
+      "simplified_false": 0,
+      "simplified_verified": 64,
+      "tasks": 64
+    },
+    "reverse": {
+      "copy_abstained": 3,
+      "copy_false": 0,
+      "copy_verified": 29,
+      "exact_plan": 32,
+      "model_verified": 32,
+      "same_behavior": 29,
+      "same_final_code": 29,
+      "simplified_false": 0,
+      "simplified_verified": 32,
+      "tasks": 32
+    },
+    "simple": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 64,
+      "exact_plan": 64,
+      "model_verified": 64,
+      "same_behavior": 64,
+      "same_final_code": 64,
+      "simplified_false": 0,
+      "simplified_verified": 64,
+      "tasks": 64
+    }
+  },
+  "program-181": {
+    "delete": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 16,
+      "exact_plan": 16,
+      "model_verified": 16,
+      "same_behavior": 16,
+      "same_final_code": 16,
+      "simplified_false": 0,
+      "simplified_verified": 16,
+      "tasks": 16
+    },
+    "legacy": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 64,
+      "exact_plan": 64,
+      "model_verified": 64,
+      "same_behavior": 64,
+      "same_final_code": 64,
+      "simplified_false": 0,
+      "simplified_verified": 64,
+      "tasks": 64
+    },
+    "revealing": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 64,
+      "exact_plan": 64,
+      "model_verified": 64,
+      "same_behavior": 64,
+      "same_final_code": 64,
+      "simplified_false": 0,
+      "simplified_verified": 64,
+      "tasks": 64
+    },
+    "reverse": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 32,
+      "exact_plan": 32,
+      "model_verified": 32,
+      "same_behavior": 32,
+      "same_final_code": 32,
+      "simplified_false": 0,
+      "simplified_verified": 32,
+      "tasks": 32
+    },
+    "simple": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 64,
+      "exact_plan": 64,
+      "model_verified": 64,
+      "same_behavior": 64,
+      "same_final_code": 64,
+      "simplified_false": 0,
+      "simplified_verified": 64,
+      "tasks": 64
+    }
+  },
+  "program-223": {
+    "delete": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 16,
+      "exact_plan": 16,
+      "model_verified": 16,
+      "same_behavior": 16,
+      "same_final_code": 16,
+      "simplified_false": 0,
+      "simplified_verified": 16,
+      "tasks": 16
+    },
+    "legacy": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 64,
+      "exact_plan": 64,
+      "model_verified": 64,
+      "same_behavior": 64,
+      "same_final_code": 64,
+      "simplified_false": 0,
+      "simplified_verified": 64,
+      "tasks": 64
+    },
+    "revealing": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 64,
+      "exact_plan": 64,
+      "model_verified": 64,
+      "same_behavior": 64,
+      "same_final_code": 64,
+      "simplified_false": 0,
+      "simplified_verified": 64,
+      "tasks": 64
+    },
+    "reverse": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 32,
+      "exact_plan": 32,
+      "model_verified": 32,
+      "same_behavior": 32,
+      "same_final_code": 32,
+      "simplified_false": 0,
+      "simplified_verified": 32,
+      "tasks": 32
+    },
+    "simple": {
+      "copy_abstained": 0,
+      "copy_false": 0,
+      "copy_verified": 64,
+      "exact_plan": 64,
+      "model_verified": 64,
+      "same_behavior": 64,
+      "same_final_code": 64,
+      "simplified_false": 0,
+      "simplified_verified": 64,
+      "tasks": 64
+    }
+  }
+}

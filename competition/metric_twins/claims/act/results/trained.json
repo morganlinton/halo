@@ -1,0 +1,144 @@
+{
+  "broader_repairs": 12,
+  "execution": {
+    "0-0": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "0-1": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "0-2": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "1-0": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "1-1": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "1-2": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "2-0": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "2-1": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "2-2": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "3-0": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "3-1": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "3-2": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "4-0": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "4-1": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "4-2": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "5-0": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "5-1": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    },
+    "5-2": {
+      "checks": 2936,
+      "example": null,
+      "mismatches": 0
+    }
+  },
+  "panels": {
+    "all": {
+      "actions": 66,
+      "false_done": 0,
+      "solved": 18,
+      "tasks": 18,
+      "timeout": 0,
+      "unchecked_done": 0,
+      "verified": 18
+    },
+    "already_correct": {
+      "actions": 12,
+      "false_done": 0,
+      "solved": 6,
+      "tasks": 6,
+      "timeout": 0,
+      "unchecked_done": 0,
+      "verified": 6
+    },
+    "broken": {
+      "actions": 30,
+      "false_done": 0,
+      "solved": 6,
+      "tasks": 6,
+      "timeout": 0,
+      "unchecked_done": 0,
+      "verified": 6
+    },
+    "partial": {
+      "actions": 24,
+      "false_done": 0,
+      "solved": 6,
+      "tasks": 6,
+      "timeout": 0,
+      "unchecked_done": 0,
+      "verified": 6
+    }
+  },
+  "repairs": {
+    "actions": 54,
+    "false_done": 0,
+    "solved": 12,
+    "timeout": 0,
+    "unchecked_done": 0,
+    "verified": 12
+  },
+  "saw_failure": 12,
+  "tokens": 327,
+  "verified_after_failure": 12
+}

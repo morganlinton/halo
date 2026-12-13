@@ -10,7 +10,7 @@ Reloading the selected weights reproduced every original SQL prediction. Trainin
 
 Two newly wrong answers counted a shared call key instead of the issue. One used a nonexistent effort column. The fourth changed query still returned the right results. The [original training log](../results/training/vanilla-41/trainer_state.json) and [new log](trainer_state.json) agree on the first two logged losses and differ from step three. The rendered training hashes matched. The configs differ only in file locations. We have no established cause for the divergence. Keep the original selected checkpoint and report both runs.
 
-The general check uses the first 32 ARC-Easy validation IDs sorted by SHA-256 of the ID, from [AI2 ARC](https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453). The Allen Institute for AI released this revision under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The saved probe keeps a subset of the IDs and answer labels and prefixes each ID with `arc-`. The source material retains its license. The stripped response must equal the answer label. All three runs reached the ceiling. This small check has limited power to detect broader regressions.
+The general check uses the first 32 ARC-Easy validation IDs sorted by SHA-256 of the ID, from [AI2 ARC](https://huggingface.co/datasets/allenai/ai2_arc/tree/210d026faf9955653af8916fad021475a3f00453). The stripped response must equal the answer label. All three runs reached the ceiling. This small check has limited power to detect broader regressions.
 
 ## Reproduce
 

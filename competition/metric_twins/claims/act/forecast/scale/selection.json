@@ -1,0 +1,16 @@
+{
+  "accepted_pairs": {
+    "dev": 48,
+    "final": 179,
+    "train": 419
+  },
+  "prior_strings": 8671,
+  "proposed_pairs": 776,
+  "rejected": {
+    "identifier": 26,
+    "independent_disagreement": 19,
+    "near_duplicate": 30,
+    "operation_collision": 34,
+    "slots": 21
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "varied": {
+    "tokens": 104250,
+    "longest": 372,
+    "sha256": "4bb06ead44aacbecc78ad031fdbaed9c204817db372b0f8b00df0d768350db02"
+  },
+  "bound": {
+    "tokens": 107172,
+    "longest": 372,
+    "sha256": "d0040ebfdec3983d0b6c6f6f791b54462ba66dd921a80b43bc6028b446b468f7"
+  }
+}

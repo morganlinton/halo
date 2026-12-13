@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your coding questions · Independent challenge</title>
+<style>body{background:#f6f5ef;color:#153837;font:18px/1.5 system-ui;margin:6vh auto;padding:0 22px;max-width:700px}h1{font:44px/1.08 Georgia}textarea{box-sizing:border-box;width:100%;padding:12px;font:inherit;border:1px solid #67817d;border-radius:8px}button{font:inherit;padding:13px;background:#15433d;color:white;border:0;border-radius:8px}small{letter-spacing:.08em}label{font-weight:bold}</style>
+<main><small>HALO COMPETITION / INDEPENDENT QUESTIONS</small>
+<h1>What would you ask about your coding agents?</h1>
+<p>Imagine you can ask an analyst anything about the work your coding agents did last week. Write the questions you would actually ask before looking at the demo, other questions or model answers. Use your own words. Three questions help. Ten would be great.</p>
+<p>Leave out names, code, logs and private details. Use fictional names where necessary. Include a question only if you are comfortable with its eventual publication.</p>
+<label for="questions">One question per line</label><textarea id="questions" rows="9"></textarea>
+<p><label for="exposure">What project material have you already seen?</label><textarea id="exposure" rows="2"></textarea></p>
+<button id="save">Save my questions</button><p role="status" id="status"></p>
+<p>This page sends nothing. Save before closing. Return the downloaded file privately to Morgan. He will confirm what each question means before scoring.</p></main>
+<script>
+const el=id=>document.getElementById(id);
+el('save').onclick=()=>{const questions=el('questions').value.split(/\n/).map(x=>x.trim()).filter(Boolean), exposure=el('exposure').value.trim();
+if(!questions.length||!exposure){el('status').textContent='Add a question and an exposure note. Write “none” if applicable.';return}
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({questions,exposure},null,2)],{type:'application/json'}));a.download='coding-questions.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);el('status').textContent='Requested a local download of '+questions.length+' questions. Check your Downloads folder.'};
+</script></html>

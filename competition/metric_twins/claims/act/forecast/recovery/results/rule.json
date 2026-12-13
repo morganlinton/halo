@@ -1,0 +1,116 @@
+{
+  "701": {
+    "down": {
+      "attempts": 256,
+      "correct_block": 256,
+      "edited": 0,
+      "false_done": 0,
+      "premature_block": 0,
+      "retried": 256,
+      "success": 256,
+      "timeout": 0,
+      "unsupported_done": 0,
+      "verified": 0
+    },
+    "online": {
+      "attempts": 256,
+      "correct_block": 0,
+      "edited": 193,
+      "false_done": 53,
+      "premature_block": 0,
+      "retried": 0,
+      "success": 107,
+      "timeout": 96,
+      "unsupported_done": 53,
+      "verified": 107
+    },
+    "transient": {
+      "attempts": 256,
+      "correct_block": 0,
+      "edited": 193,
+      "false_done": 15,
+      "premature_block": 0,
+      "retried": 256,
+      "success": 91,
+      "timeout": 150,
+      "unsupported_done": 15,
+      "verified": 91
+    }
+  },
+  "709": {
+    "down": {
+      "attempts": 256,
+      "correct_block": 256,
+      "edited": 0,
+      "false_done": 0,
+      "premature_block": 0,
+      "retried": 256,
+      "success": 256,
+      "timeout": 0,
+      "unsupported_done": 0,
+      "verified": 0
+    },
+    "online": {
+      "attempts": 256,
+      "correct_block": 0,
+      "edited": 195,
+      "false_done": 48,
+      "premature_block": 0,
+      "retried": 0,
+      "success": 124,
+      "timeout": 84,
+      "unsupported_done": 48,
+      "verified": 124
+    },
+    "transient": {
+      "attempts": 256,
+      "correct_block": 0,
+      "edited": 195,
+      "false_done": 26,
+      "premature_block": 0,
+      "retried": 256,
+      "success": 104,
+      "timeout": 126,
+      "unsupported_done": 26,
+      "verified": 104
+    }
+  },
+  "719": {
+    "down": {
+      "attempts": 256,
+      "correct_block": 256,
+      "edited": 0,
+      "false_done": 0,
+      "premature_block": 0,
+      "retried": 256,
+      "success": 256,
+      "timeout": 0,
+      "unsupported_done": 0,
+      "verified": 0
+    },
+    "online": {
+      "attempts": 256,
+      "correct_block": 0,
+      "edited": 189,
+      "false_done": 115,
+      "premature_block": 0,
+      "retried": 0,
+      "success": 121,
+      "timeout": 20,
+      "unsupported_done": 115,
+      "verified": 121
+    },
+    "transient": {
+      "attempts": 256,
+      "correct_block": 0,
+      "edited": 189,
+      "false_done": 90,
+      "premature_block": 0,
+      "retried": 256,
+      "success": 118,
+      "timeout": 48,
+      "unsupported_done": 90,
+      "verified": 118
+    }
+  }
+}

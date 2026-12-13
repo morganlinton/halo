@@ -1,0 +1,40 @@
+{
+  "base": {
+    "arc": {
+      "capped": 0,
+      "correct": 32,
+      "errors": [],
+      "total": 32
+    },
+    "format": {
+      "capped": 0,
+      "correct": 26,
+      "errors": [
+        "direct/format-index-1",
+        "direct/format-index-2",
+        "direct/format-index-3",
+        "direct/format-index-4",
+        "direct/format-index-5",
+        "direct/format-index-7"
+      ],
+      "total": 32
+    }
+  },
+  "selected": {
+    "arc": {
+      "capped": 0,
+      "correct": 30,
+      "errors": [
+        "direct/arc-NYSEDREGENTS_2014_8_5",
+        "direct/arc-NYSEDREGENTS_2014_8_25"
+      ],
+      "total": 32
+    },
+    "format": {
+      "capped": 0,
+      "correct": 32,
+      "errors": [],
+      "total": 32
+    }
+  }
+}

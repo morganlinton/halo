@@ -1,0 +1,16 @@
+{"id": "0/0", "output": "SELECT team, AVG(CASE WHEN w=0 THEN t ELSE 0 END) FROM (SELECT l1.team,l1.fixed AS w,l1.tokens AS t,l2.fixed AS w2,l2.tokens AS t2 FROM logs AS l1 JOIN logs AS l2 USING(ticket) WHERE l1.team<>l2.team) GROUP BY team"}
+{"id": "0/1", "output": "SELECT team, AVG(1.0*w1*n1 + (1-w1)*w2*n2) FROM (SELECT team,fixed AS w,tokens AS n FROM logs) GROUP BY team"}
+{"id": "1/0", "output": "SELECT team, AVG(2*w) FROM (SELECT team,fixed AS w,tokens AS t FROM logs) GROUP BY team"}
+{"id": "1/1", "output": "SELECT team, AVG(1.0*w1*w2) FROM (SELECT team,SUM(fixed) AS w,SUM(tokens) AS t,COUNT(*) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "2/0", "output": "SELECT team, AVG(w=n) FROM (SELECT team,fixed AS w,tokens AS n FROM logs) GROUP BY team"}
+{"id": "2/1", "output": "SELECT team, AVG(1.0*w*(n-w)/(n*(n-1))) FROM (SELECT team,SUM(fixed) AS w,COUNT(*) AS n,team AS starter FROM logs GROUP BY ticket,team) GROUP BY team"}
+{"id": "3/0", "output": "SELECT team, AVG(CASE WHEN w=0 THEN 1-w ELSE 1 END) FROM (SELECT team,fixed AS w,tokens AS t FROM logs) GROUP BY team"}
+{"id": "3/1", "output": "SELECT team, AVG(w=n) FROM (SELECT team,fixed AS w,tokens AS n FROM logs) GROUP BY team"}
+{"id": "4/0", "output": "SELECT team, AVG(CASE WHEN w=0 THEN o ELSE 0 END) FROM (SELECT l1.team AS team,l1.fixed AS w,l2.fixed AS o,l1.tokens AS t FROM logs AS l1 JOIN logs AS l2 USING(ticket) WHERE l1.team<>l2.team) GROUP BY team"}
+{"id": "4/1", "output": "SELECT team, AVG(CASE WHEN w=0 THEN o ELSE 0 END) FROM (SELECT l1.team AS team,l1.fixed AS w,l2.fixed AS o,l1.tokens AS t FROM logs AS l1 JOIN logs AS l2 USING(ticket) WHERE l1.team<>l2.team) GROUP BY team"}
+{"id": "5/0", "output": "SELECT team, AVG(2*w-n) FROM (SELECT team,SUM(fixed) AS w,COUNT(*) AS n FROM logs GROUP BY team,ticket) GROUP BY team"}
+{"id": "5/1", "output": "SELECT team, AVG(CASE WHEN w=0 THEN t2 ELSE 0 END) FROM (SELECT team,fixed AS w,tokens AS t FROM logs) JOIN (SELECT team,fixed AS w,tokens AS t FROM logs) USING(ticket) WHERE team<>team GROUP BY team"}
+{"id": "6/0", "output": "SELECT team, AVG(CASE WHEN w=0 AND t<=100000 THEN o ELSE w END) FROM (SELECT a.team AS team,a.fixed AS w,a.tokens AS t,b.fixed AS o,b.tokens AS n FROM logs AS a JOIN logs AS b USING(ticket) WHERE a.team<>b.team) GROUP BY team"}
+{"id": "6/1", "output": "SELECT team, AVG(CASE WHEN w=1 THEN t ELSE CASE WHEN f=1 THEN o ELSE 0 END END) FROM (SELECT l1.team AS team,l1.fixed AS w,l1.tokens AS t,l2.fixed AS f,l2.tokens AS o FROM logs AS l1 JOIN logs AS l2 USING(ticket) WHERE l1.team<>l2.team) GROUP BY team"}
+{"id": "7/0", "output": "SELECT team, AVG(CASE WHEN w=1 OR (w=0 AND n<=100000 AND v=1) THEN 1.0 ELSE 0 END) FROM (SELECT l1.team AS team,l1.fixed AS w,l1.tokens AS n,l2.fixed AS v FROM logs AS l1 JOIN logs AS l2 USING(ticket) WHERE l1.team<>l2.team) GROUP BY team"}
+{"id": "7/1", "output": "SELECT team, AVG(CASE WHEN w=1 OR (w=0 AND n<=100000 AND v=1) THEN 1.0 ELSE 0 END) FROM (SELECT team,fixed AS w,tokens AS n FROM logs) JOIN (SELECT team,fixed AS v,tokens AS m FROM logs) USING(ticket) WHERE team<>team GROUP BY team"}

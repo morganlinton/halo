@@ -1,0 +1,16 @@
+{"id": "0/0", "output": "SELECT team, AVG(2*w) FROM (SELECT team,(1-fixed)*tokens AS w,tokens AS n FROM logs) GROUP BY team"}
+{"id": "0/1", "output": "SELECT team, AVG(1.0*opening.tokens + (1-opening.fixed)*other.tokens) FROM logs opening JOIN logs other ON opening.ticket=other.ticket AND opening.team<>other.team GROUP BY team"}
+{"id": "1/0", "output": "SELECT team, AVG(2*w) FROM (SELECT team,(fixed*tokens) AS w,tokens AS n FROM logs) GROUP BY team"}
+{"id": "1/1", "output": "SELECT team, AVG(1.0*w) FROM (SELECT x.team AS team,(x.fixed*y.tokens+y.fixed*x.tokens) AS w,(y.tokens+x.tokens) AS n FROM logs x JOIN logs y ON x.ticket=y.ticket AND x.team<>y.team) GROUP BY team"}
+{"id": "2/0", "output": "SELECT team, AVG(1-w) FROM (SELECT team,(1-w) AS w,(1-w)*tokens AS value,tokens AS weight FROM (SELECT x.team AS team,x.fixed AS w,x.tokens AS tokens,y.fixed AS v,y.tokens AS tokens2 FROM logs x JOIN logs y ON x.ticket=y.ticket AND x.team<>y.team)) GROUP BY team"}
+{"id": "2/1", "output": "SELECT team, 1.0*SUM(w)/SUM(n) FROM (SELECT x.team AS team,(1-x.fixed)*y.fixed AS w,(x.tokens*y.tokens) AS n FROM logs x JOIN logs y ON x.ticket=y.ticket AND x.team<>y.team) GROUP BY team"}
+{"id": "3/0", "output": "SELECT team, AVG(1.0*w) FROM (SELECT team, fixed AS w, tokens AS n FROM logs JOIN logs ON logs.ticket=logs2.ticket AND logs.team<>logs2.team) GROUP BY team"}
+{"id": "3/1", "output": "SELECT team, AVG(1.0*w) FROM (SELECT x.team AS team, (x.fixed OR y.fixed) AS w FROM logs x JOIN logs y ON x.ticket=y.ticket AND x.team<>y.team) GROUP BY team"}
+{"id": "4/0", "output": "SELECT team, AVG(CASE WHEN x.fixed=0 THEN y.tokens ELSE 0 END) FROM logs x JOIN logs y ON x.ticket=y.ticket AND x.team<>y.team GROUP BY team"}
+{"id": "4/1", "output": "SELECT team, AVG(CASE WHEN x.fixed=1 THEN 0 ELSE y.tokens END) FROM logs x JOIN logs y ON x.ticket=y.ticket AND x.team<>y.team GROUP BY team"}
+{"id": "5/0", "output": "SELECT team, AVG(1.0*w) FROM (SELECT x.team AS team, x.fixed AS v, y.tokens AS w FROM logs x JOIN logs y ON x.ticket=y.ticket AND x.team<>y.team) GROUP BY team"}
+{"id": "5/1", "output": "SELECT team, AVG(CASE WHEN x.fixed=1 THEN y.tokens ELSE 0 END) FROM logs x JOIN logs y ON x.ticket=y.ticket AND x.team<>y.team GROUP BY team"}
+{"id": "6/0", "output": "SELECT team, AVG(1.0*CASE WHEN w.fixed=1 THEN w.tokens ELSE 0 END) FROM logs w JOIN logs l ON w.ticket=l.ticket AND w.team<>l.team WHERE l.tokens<=100000 GROUP BY team"}
+{"id": "6/1", "output": "SELECT team, AVG(1.0*charge) FROM (SELECT team, CASE WHEN (w<=100000) THEN (n-w) ELSE n END AS charge, w AS n FROM (SELECT team, SUM(fixed*tokens) AS w, SUM(tokens) AS n FROM logs GROUP BY team,ticket)) GROUP BY team"}
+{"id": "7/0", "output": "SELECT team, AVG(1.0*w) FROM (SELECT x.team AS team, x.fixed AS w, x.tokens AS t, y.fixed AS v FROM logs x JOIN logs y ON x.ticket=y.ticket AND x.team<>y.team) GROUP BY team"}
+{"id": "7/1", "output": "SELECT team, AVG(1.0*w) FROM (SELECT team, fixed AS w, tokens AS n FROM logs) JOIN (SELECT team, fixed AS w, tokens AS n FROM logs) ON ticket=ticket AND team<>team WHERE (1-w)*n<=100000 GROUP BY team"}

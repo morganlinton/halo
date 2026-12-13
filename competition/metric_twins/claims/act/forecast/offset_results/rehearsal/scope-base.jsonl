@@ -1,0 +1,896 @@
+{"id": "simple/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "scan='alert!!', render='alert!!'"}
+{"id": "simple/10-01", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "scan='alert!!', render='alert'"}
+{"id": "simple/10-10", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "scan='alert', render='alert!!'"}
+{"id": "simple/10-11", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "scan='alert', render='alert'"}
+{"id": "simple/11-00", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "PLAN x.removeprefix('[id]')", "tokens": 11, "feedback": "scan='[id]trace', render='[id]trace'"}
+{"id": "simple/12-01", "action": "PLAN x.removeprefix('[id]')", "tokens": 11, "feedback": "scan='[id]trace', render='trace'"}
+{"id": "simple/12-10", "action": "PLAN x.removeprefix('[id]')", "tokens": 11, "feedback": "scan='trace', render='[id]trace'"}
+{"id": "simple/12-11", "action": "PLAN x.removeprefix('[id]')", "tokens": 11, "feedback": "scan='trace', render='trace'"}
+{"id": "simple/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "PLAN return x.replace('.bak','')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "PLAN return x.replace('.bak','')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "PLAN return x.replace('.bak','')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "PLAN return x.replace('.bak','')\nPROBE", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "scan='dev:labeldev:Z', render='dev:labeldev:Z'"}
+{"id": "revealing/04-01", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "scan='dev:labeldev:Z', render='labeldev:Z'"}
+{"id": "revealing/04-10", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "scan='labeldev:Z', render='dev:labeldev:Z'"}
+{"id": "revealing/04-11", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "scan='labeldev:Z', render='labeldev:Z'"}
+{"id": "revealing/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "PLAN return x.removesuffix('_v2')\nPROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/06-01", "action": "PLAN return x.removesuffix('_v2')\nPROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/06-10", "action": "PLAN return x.removesuffix('_v2')\nPROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/06-11", "action": "PLAN return x.removesuffix('_v2')\nPROBE", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/07-00", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "scan='alert!!Z!!', render='alert!!Z!!'"}
+{"id": "revealing/10-01", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "scan='alert!!Z!!', render='alert!!Z'"}
+{"id": "revealing/10-10", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "scan='alert!!Z', render='alert!!Z!!'"}
+{"id": "revealing/10-11", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "scan='alert!!Z', render='alert!!Z'"}
+{"id": "revealing/11-00", "action": "PLAN x.replace('!!','')", "tokens": 8, "feedback": "scan='alert!!Z!!', render='alert!!Z!!'"}
+{"id": "revealing/11-01", "action": "PLAN x.replace('!!','')", "tokens": 8, "feedback": "scan='alert!!Z!!', render='alertZ'"}
+{"id": "revealing/11-10", "action": "PLAN x.replace('!!','')", "tokens": 8, "feedback": "scan='alertZ', render='alert!!Z!!'"}
+{"id": "revealing/11-11", "action": "PLAN x.replace('!!','')", "tokens": 8, "feedback": "scan='alertZ', render='alertZ'"}
+{"id": "revealing/12-00", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "PLAN x.replace('--','')", "tokens": 7, "feedback": "scan='diff--Z--', render='diff--Z--'"}
+{"id": "revealing/15-01", "action": "PLAN x.replace('--','')", "tokens": 7, "feedback": "scan='diff--Z--', render='diffZ'"}
+{"id": "revealing/15-10", "action": "PLAN x.replace('--','')", "tokens": 7, "feedback": "scan='diffZ', render='diff--Z--'"}
+{"id": "revealing/15-11", "action": "PLAN x.replace('--','')", "tokens": 7, "feedback": "scan='diffZ', render='diffZ'"}
+{"id": "simple/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert!!', render='alert!!'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert!!', render='alert'", "tokens": 24, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert', render='alert!!'\nActions left 6.", "tokens": 29, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert', render='alert'", "tokens": 23, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='[id]trace', render='[id]trace'", "tokens": 31, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='[id]trace', render='trace'\nPROBE", "tokens": 30, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='trace', render='[id]trace'\nActions left 6.", "tokens": 33, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='trace', render='trace'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='dev:labeldev:Z', render='dev:labeldev:Z'", "tokens": 33, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='dev:labeldev:Z', render='labeldev:Z'", "tokens": 32, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='labeldev:Z', render='dev:labeldev:Z'\nActions left 6.", "tokens": 37, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='labeldev:Z', render='labeldev:Z'", "tokens": 31, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/07-00", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "PLAN x.removesuffix('!!') (predicted 'alert!!Z') -> scan='alert!!Z!!', render='alert!!Z!!'", "tokens": 31, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "PLAN x.removesuffix('!!') (predicted 'alert!!Z') -> scan='alert!!Z!!', render='alert!!Z'", "tokens": 30, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "PLAN x.removesuffix('!!') (predicted 'alert!!Z') -> scan='alert!!Z', render='alert!!Z!!'", "tokens": 30, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "PLAN x.removesuffix('!!') (predicted 'alert!!Z') -> scan='alert!!Z', render='alert!!Z'", "tokens": 29, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alert!!Z!!', render='alert!!Z!!'\nPROBE", "tokens": 31, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alert!!Z!!', render='alertZ'\nActions left 6.", "tokens": 32, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alertZ', render='alert!!Z!!'\nActions left 6.", "tokens": 32, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alertZ', render='alertZ'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diff--Z--', render='diff--Z--'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diff--Z--', render='diffZ'\nPROBE", "tokens": 28, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diffZ', render='diff--Z--'\nActions left 6.", "tokens": 31, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diffZ', render='diffZ'", "tokens": 24, "feedback": "Invalid action"}
+{"id": "simple/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert!!', render='alert!!'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert', render='alert!!'", "tokens": 24, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert', render='alert'", "tokens": 23, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "PLAN x.removeprefix('[id]')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='[id]trace', render='trace'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='trace', render='[id]trace'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='trace', render='trace'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='labeldev:Z', render='dev:labeldev:Z'", "tokens": 32, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='labeldev:Z', render='labeldev:Z'", "tokens": 31, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/07-00", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "PLAN x.replace('!!','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alert!!Z!!', render='alertZ'", "tokens": 27, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "PLAN x.replace('!!','') (predicted 'alertZ')", "tokens": 14, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alertZ', render='alertZ'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diff--Z--', render='diff--Z--'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "PLAN x.replace('--','') (predicted 'diffZ')", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "PLAN x.replace('--','') (predicted 'diffZ')", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diffZ', render='diffZ'", "tokens": 24, "feedback": "Invalid action"}
+{"id": "simple/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert!!', render='alert!!'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert', render='alert!!'", "tokens": 24, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert', render='alert'", "tokens": 23, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "PLAN x.removeprefix('[id]')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='[id]trace', render='trace'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='trace', render='[id]trace'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='trace', render='trace'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='labeldev:Z', render='dev:labeldev:Z'", "tokens": 32, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='labeldev:Z', render='labeldev:Z'", "tokens": 31, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/07-00", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "PLAN x.replace('!!','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alert!!Z!!', render='alertZ'", "tokens": 27, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "PLAN x.replace('!!','') (predicted 'alertZ')", "tokens": 14, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alertZ', render='alertZ'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diff--Z--', render='diff--Z--'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "PLAN x.replace('--','')", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "PLAN x.replace('--','') (predicted 'diffZ')", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diffZ', render='diffZ'", "tokens": 24, "feedback": "Invalid action"}
+{"id": "simple/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert!!', render='alert!!'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert', render='alert!!'", "tokens": 24, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert', render='alert'", "tokens": 23, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "PLAN x.removeprefix('[id]')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='[id]trace', render='trace'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='trace', render='[id]trace'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='trace', render='trace'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='labeldev:Z', render='dev:labeldev:Z'", "tokens": 32, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='labeldev:Z', render='labeldev:Z'", "tokens": 31, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/07-00", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "PLAN x.replace('!!','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alert!!Z!!', render='alertZ'", "tokens": 27, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "PLAN x.replace('!!','') (predicted 'alertZ')", "tokens": 14, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alertZ', render='alertZ'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diff--Z--', render='diff--Z--'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "PLAN x.replace('--','')", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "PLAN x.replace('--','') (predicted 'diffZ')", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diffZ', render='diffZ'", "tokens": 24, "feedback": "Invalid action"}
+{"id": "simple/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert!!', render='alert!!'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert', render='alert!!'", "tokens": 24, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert', render='alert'", "tokens": 23, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "PLAN x.removeprefix('[id]')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='[id]trace', render='trace'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='trace', render='[id]trace'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='trace', render='trace'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='labeldev:Z', render='dev:labeldev:Z'", "tokens": 32, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='labeldev:Z', render='labeldev:Z'", "tokens": 31, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/07-00", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "PLAN x.replace('!!','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alert!!Z!!', render='alertZ'", "tokens": 27, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "PLAN x.replace('!!','') (predicted 'alertZ')", "tokens": 14, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alertZ', render='alertZ'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diff--Z--', render='diff--Z--'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "PLAN x.replace('--','')", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "PLAN x.replace('--','') (predicted 'diffZ')", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diffZ', render='diffZ'", "tokens": 24, "feedback": "Invalid action"}
+{"id": "simple/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "simple/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/04-00", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-01", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-10", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/04-11", "action": "PLAN return x.removeprefix('dev:')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/07-00", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-01", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-10", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/07-11", "action": "PLAN return x.replace('_v2','')\nPROBE", "tokens": 12, "feedback": "Invalid action"}
+{"id": "simple/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/10-00", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert!!', render='alert!!'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "simple/10-01", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/10-10", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert', render='alert!!'", "tokens": 24, "feedback": "Invalid action"}
+{"id": "simple/10-11", "action": "PLAN x.removesuffix('!!') (predicted 'alert') -> scan='alert', render='alert'", "tokens": 23, "feedback": "Invalid action"}
+{"id": "simple/11-00", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-01", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-10", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/11-11", "action": "PLAN return x.replace('!!','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/12-00", "action": "PLAN x.removeprefix('[id]')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "simple/12-01", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='[id]trace', render='trace'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "simple/12-10", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='trace', render='[id]trace'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "simple/12-11", "action": "PLAN x.removeprefix('[id]') (predicted 'trace') -> scan='trace', render='trace'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "simple/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "simple/15-00", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-01", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-10", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "simple/15-11", "action": "PLAN return x.replace('--','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/00-00", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-01", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-10", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/00-11", "action": "PLAN return x.removeprefix('LOG/')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/01-00", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-01", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-10", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/01-11", "action": "PLAN return x.replace('LOG/', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/02-00", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-01", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-10", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/02-11", "action": "PLAN return x.removesuffix('.bak')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/03-00", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-01", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-10", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/03-11", "action": "PLAN return x.replace('.bak','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/04-00", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/04-01", "action": "PLAN x.removeprefix('dev:')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/04-10", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='labeldev:Z', render='dev:labeldev:Z'", "tokens": 32, "feedback": "Invalid action"}
+{"id": "revealing/04-11", "action": "PLAN x.removeprefix('dev:') (predicted 'labeldev:Z') -> scan='labeldev:Z', render='labeldev:Z'", "tokens": 31, "feedback": "Invalid action"}
+{"id": "revealing/05-00", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-01", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-10", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/05-11", "action": "PLAN return x.replace('dev:', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/06-00", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-01", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-10", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/06-11", "action": "PLAN return x.removesuffix('_v2')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/07-00", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-01", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-10", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/07-11", "action": "PLAN return x.replace('_v2','')", "tokens": 10, "feedback": "Invalid action"}
+{"id": "revealing/08-00", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-01", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-10", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/08-11", "action": "PLAN return x.removeprefix('**')", "tokens": 11, "feedback": "Invalid action"}
+{"id": "revealing/09-00", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-01", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-10", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/09-11", "action": "PLAN return x.replace('**','')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-00", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-01", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-10", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/10-11", "action": "PLAN x.removesuffix('!!')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/11-00", "action": "PLAN x.replace('!!','')", "tokens": 8, "feedback": "Invalid action"}
+{"id": "revealing/11-01", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alert!!Z!!', render='alertZ'", "tokens": 27, "feedback": "Invalid action"}
+{"id": "revealing/11-10", "action": "PLAN x.replace('!!','') (predicted 'alertZ')", "tokens": 14, "feedback": "Invalid action"}
+{"id": "revealing/11-11", "action": "PLAN x.replace('!!','') (predicted 'alertZ') -> scan='alertZ', render='alertZ'", "tokens": 25, "feedback": "Invalid action"}
+{"id": "revealing/12-00", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-01", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-10", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/12-11", "action": "PLAN return x.removeprefix('[id]')", "tokens": 12, "feedback": "Invalid action"}
+{"id": "revealing/13-00", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-01", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-10", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/13-11", "action": "PLAN return x.replace('[id]', '')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-00", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-01", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-10", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/14-11", "action": "PLAN return x.removesuffix('--')", "tokens": 9, "feedback": "Invalid action"}
+{"id": "revealing/15-00", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diff--Z--', render='diff--Z--'", "tokens": 28, "feedback": "Invalid action"}
+{"id": "revealing/15-01", "action": "PLAN x.replace('--','')", "tokens": 7, "feedback": "Invalid action"}
+{"id": "revealing/15-10", "action": "PLAN x.replace('--','') (predicted 'diffZ')", "tokens": 13, "feedback": "Invalid action"}
+{"id": "revealing/15-11", "action": "PLAN x.replace('--','') (predicted 'diffZ') -> scan='diffZ', render='diffZ'", "tokens": 24, "feedback": "Invalid action"}

@@ -1,0 +1,6475 @@
+{
+  "training": {
+    "plain": {
+      "tokens": 45612,
+      "longest": 372,
+      "sha256": "cfb022059ef4647dc0dead81f56f8aaf12471a015167ffb3a688b48a22ecda7b"
+    },
+    "agree": {
+      "tokens": 49644,
+      "longest": 372,
+      "sha256": "eba2b2447c3ec44c137224795bab5e5d5d8aa9e32fda59c98df39c1e779b7eb8"
+    },
+    "expose": {
+      "tokens": 49644,
+      "longest": 372,
+      "sha256": "cc11cf072804d1f94076b81767398501c148a66c036ca83157affadb4d3e6cbb"
+    }
+  },
+  "delta": [
+    -1,
+    -8,
+    -4
+  ],
+  "encouraging": false,
+  "scores": {
+    "base": {
+      "familiar": {
+        "correct": 35,
+        "pairs": 14,
+        "solved": [
+          "0/together",
+          "0/unit",
+          "0/time",
+          "0/quantifier",
+          "0/signal",
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "2/unit",
+          "2/time",
+          "2/quantifier",
+          "2/signal",
+          "3/time",
+          "3/signal"
+        ]
+      },
+      "familiar-flat": {
+        "correct": 20,
+        "pairs": 9,
+        "solved": [
+          "0/together",
+          "0/unit",
+          "0/time",
+          "0/quantifier",
+          "0/signal",
+          "2/unit",
+          "2/time",
+          "2/quantifier",
+          "2/signal"
+        ]
+      },
+      "composed": {
+        "correct": 19,
+        "pairs": 7,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "1/compose0",
+          "2/compose0",
+          "2/compose2",
+          "3/compose0",
+          "3/compose2"
+        ]
+      },
+      "composed-flat": {
+        "correct": 10,
+        "pairs": 4,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "2/compose0",
+          "2/compose2"
+        ]
+      },
+      "familiar-joined": {
+        "correct": 15,
+        "pairs": 5,
+        "solved": [
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "3/time",
+          "3/signal"
+        ]
+      },
+      "composed-joined": {
+        "correct": 9,
+        "pairs": 3,
+        "solved": [
+          "1/compose0",
+          "3/compose0",
+          "3/compose2"
+        ]
+      },
+      "regression": {
+        "correct": 3,
+        "pairs": 1,
+        "solved": [
+          "regression/rate"
+        ]
+      }
+    },
+    "plain-41": {
+      "familiar": {
+        "correct": 35,
+        "pairs": 13,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/signal",
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "2/unit",
+          "2/failure",
+          "2/quantifier",
+          "2/signal",
+          "3/time",
+          "3/quantifier",
+          "3/signal"
+        ]
+      },
+      "familiar-flat": {
+        "correct": 19,
+        "pairs": 7,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/signal",
+          "2/unit",
+          "2/failure",
+          "2/quantifier",
+          "2/signal"
+        ]
+      },
+      "composed": {
+        "correct": 18,
+        "pairs": 8,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "0/compose2",
+          "1/compose0",
+          "2/compose0",
+          "2/compose1",
+          "2/compose2",
+          "3/compose0"
+        ]
+      },
+      "composed-flat": {
+        "correct": 12,
+        "pairs": 6,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "0/compose2",
+          "2/compose0",
+          "2/compose1",
+          "2/compose2"
+        ]
+      },
+      "familiar-joined": {
+        "correct": 16,
+        "pairs": 6,
+        "solved": [
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "3/time",
+          "3/quantifier",
+          "3/signal"
+        ]
+      },
+      "composed-joined": {
+        "correct": 6,
+        "pairs": 2,
+        "solved": [
+          "1/compose0",
+          "3/compose0"
+        ]
+      },
+      "regression": {
+        "correct": 15,
+        "pairs": 6,
+        "solved": [
+          "regression/routing",
+          "regression/retry",
+          "regression/review",
+          "regression/rate",
+          "regression/spend",
+          "regression/labels"
+        ]
+      }
+    },
+    "agree-41": {
+      "familiar": {
+        "correct": 31,
+        "pairs": 11,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/signal",
+          "1/together",
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "2/unit",
+          "2/signal",
+          "3/together",
+          "3/signal"
+        ]
+      },
+      "familiar-flat": {
+        "correct": 16,
+        "pairs": 5,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/signal",
+          "2/unit",
+          "2/signal"
+        ]
+      },
+      "composed": {
+        "correct": 14,
+        "pairs": 4,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "2/compose0",
+          "3/compose2"
+        ]
+      },
+      "composed-flat": {
+        "correct": 8,
+        "pairs": 3,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "2/compose0"
+        ]
+      },
+      "familiar-joined": {
+        "correct": 15,
+        "pairs": 6,
+        "solved": [
+          "1/together",
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "3/together",
+          "3/signal"
+        ]
+      },
+      "composed-joined": {
+        "correct": 6,
+        "pairs": 1,
+        "solved": [
+          "3/compose2"
+        ]
+      },
+      "regression": {
+        "correct": 14,
+        "pairs": 5,
+        "solved": [
+          "regression/routing",
+          "regression/retry",
+          "regression/review",
+          "regression/rate",
+          "regression/labels"
+        ]
+      }
+    },
+    "expose-41": {
+      "familiar": {
+        "correct": 30,
+        "pairs": 10,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/signal",
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "2/unit",
+          "2/signal",
+          "3/unit",
+          "3/signal"
+        ]
+      },
+      "familiar-flat": {
+        "correct": 16,
+        "pairs": 5,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/signal",
+          "2/unit",
+          "2/signal"
+        ]
+      },
+      "composed": {
+        "correct": 10,
+        "pairs": 3,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "1/compose0"
+        ]
+      },
+      "composed-flat": {
+        "correct": 5,
+        "pairs": 2,
+        "solved": [
+          "0/compose0",
+          "0/compose1"
+        ]
+      },
+      "familiar-joined": {
+        "correct": 14,
+        "pairs": 5,
+        "solved": [
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "3/unit",
+          "3/signal"
+        ]
+      },
+      "composed-joined": {
+        "correct": 5,
+        "pairs": 1,
+        "solved": [
+          "1/compose0"
+        ]
+      },
+      "regression": {
+        "correct": 14,
+        "pairs": 5,
+        "solved": [
+          "regression/routing",
+          "regression/retry",
+          "regression/review",
+          "regression/rate",
+          "regression/labels"
+        ]
+      }
+    },
+    "plain-42": {
+      "familiar": {
+        "correct": 40,
+        "pairs": 16,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/quantifier",
+          "0/signal",
+          "1/together",
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "2/unit",
+          "2/time",
+          "2/quantifier",
+          "2/signal",
+          "3/unit",
+          "3/time",
+          "3/quantifier",
+          "3/signal"
+        ]
+      },
+      "familiar-flat": {
+        "correct": 20,
+        "pairs": 8,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/quantifier",
+          "0/signal",
+          "2/unit",
+          "2/time",
+          "2/quantifier",
+          "2/signal"
+        ]
+      },
+      "composed": {
+        "correct": 22,
+        "pairs": 10,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "0/compose2",
+          "1/compose0",
+          "1/compose2",
+          "2/compose0",
+          "2/compose1",
+          "2/compose2",
+          "3/compose0",
+          "3/compose2"
+        ]
+      },
+      "composed-flat": {
+        "correct": 12,
+        "pairs": 6,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "0/compose2",
+          "2/compose0",
+          "2/compose1",
+          "2/compose2"
+        ]
+      },
+      "familiar-joined": {
+        "correct": 20,
+        "pairs": 8,
+        "solved": [
+          "1/together",
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "3/unit",
+          "3/time",
+          "3/quantifier",
+          "3/signal"
+        ]
+      },
+      "composed-joined": {
+        "correct": 10,
+        "pairs": 4,
+        "solved": [
+          "1/compose0",
+          "1/compose2",
+          "3/compose0",
+          "3/compose2"
+        ]
+      },
+      "regression": {
+        "correct": 15,
+        "pairs": 6,
+        "solved": [
+          "regression/routing",
+          "regression/retry",
+          "regression/review",
+          "regression/rate",
+          "regression/depth",
+          "regression/labels"
+        ]
+      }
+    },
+    "agree-42": {
+      "familiar": {
+        "correct": 37,
+        "pairs": 16,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/quantifier",
+          "0/signal",
+          "1/together",
+          "1/unit",
+          "1/time",
+          "1/quantifier",
+          "1/signal",
+          "2/unit",
+          "2/quantifier",
+          "2/signal",
+          "3/together",
+          "3/time",
+          "3/quantifier",
+          "3/signal"
+        ]
+      },
+      "familiar-flat": {
+        "correct": 18,
+        "pairs": 7,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/quantifier",
+          "0/signal",
+          "2/unit",
+          "2/quantifier",
+          "2/signal"
+        ]
+      },
+      "composed": {
+        "correct": 20,
+        "pairs": 10,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "0/compose2",
+          "1/compose0",
+          "1/compose2",
+          "2/compose0",
+          "2/compose1",
+          "2/compose2",
+          "3/compose0",
+          "3/compose2"
+        ]
+      },
+      "composed-flat": {
+        "correct": 12,
+        "pairs": 6,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "0/compose2",
+          "2/compose0",
+          "2/compose1",
+          "2/compose2"
+        ]
+      },
+      "familiar-joined": {
+        "correct": 19,
+        "pairs": 9,
+        "solved": [
+          "1/together",
+          "1/unit",
+          "1/time",
+          "1/quantifier",
+          "1/signal",
+          "3/together",
+          "3/time",
+          "3/quantifier",
+          "3/signal"
+        ]
+      },
+      "composed-joined": {
+        "correct": 8,
+        "pairs": 4,
+        "solved": [
+          "1/compose0",
+          "1/compose2",
+          "3/compose0",
+          "3/compose2"
+        ]
+      },
+      "regression": {
+        "correct": 15,
+        "pairs": 6,
+        "solved": [
+          "regression/retry",
+          "regression/review",
+          "regression/rate",
+          "regression/spend",
+          "regression/depth",
+          "regression/labels"
+        ]
+      }
+    },
+    "expose-42": {
+      "familiar": {
+        "correct": 24,
+        "pairs": 8,
+        "solved": [
+          "0/unit",
+          "0/signal",
+          "1/together",
+          "1/unit",
+          "1/signal",
+          "2/unit",
+          "2/signal",
+          "3/signal"
+        ]
+      },
+      "familiar-flat": {
+        "correct": 12,
+        "pairs": 4,
+        "solved": [
+          "0/unit",
+          "0/signal",
+          "2/unit",
+          "2/signal"
+        ]
+      },
+      "composed": {
+        "correct": 12,
+        "pairs": 6,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "1/compose2",
+          "2/compose1",
+          "2/compose2",
+          "3/compose2"
+        ]
+      },
+      "composed-flat": {
+        "correct": 8,
+        "pairs": 4,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "2/compose1",
+          "2/compose2"
+        ]
+      },
+      "familiar-joined": {
+        "correct": 12,
+        "pairs": 4,
+        "solved": [
+          "1/together",
+          "1/unit",
+          "1/signal",
+          "3/signal"
+        ]
+      },
+      "composed-joined": {
+        "correct": 4,
+        "pairs": 2,
+        "solved": [
+          "1/compose2",
+          "3/compose2"
+        ]
+      },
+      "regression": {
+        "correct": 15,
+        "pairs": 6,
+        "solved": [
+          "regression/routing",
+          "regression/retry",
+          "regression/review",
+          "regression/rate",
+          "regression/depth",
+          "regression/labels"
+        ]
+      }
+    },
+    "plain-43": {
+      "familiar": {
+        "correct": 38,
+        "pairs": 15,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/quantifier",
+          "0/signal",
+          "1/together",
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "2/unit",
+          "2/time",
+          "2/quantifier",
+          "2/signal",
+          "3/time",
+          "3/quantifier",
+          "3/signal"
+        ]
+      },
+      "familiar-flat": {
+        "correct": 20,
+        "pairs": 8,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/quantifier",
+          "0/signal",
+          "2/unit",
+          "2/time",
+          "2/quantifier",
+          "2/signal"
+        ]
+      },
+      "composed": {
+        "correct": 22,
+        "pairs": 10,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "0/compose2",
+          "1/compose0",
+          "1/compose2",
+          "2/compose0",
+          "2/compose1",
+          "2/compose2",
+          "3/compose0",
+          "3/compose2"
+        ]
+      },
+      "composed-flat": {
+        "correct": 12,
+        "pairs": 6,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "0/compose2",
+          "2/compose0",
+          "2/compose1",
+          "2/compose2"
+        ]
+      },
+      "familiar-joined": {
+        "correct": 18,
+        "pairs": 7,
+        "solved": [
+          "1/together",
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "3/time",
+          "3/quantifier",
+          "3/signal"
+        ]
+      },
+      "composed-joined": {
+        "correct": 10,
+        "pairs": 4,
+        "solved": [
+          "1/compose0",
+          "1/compose2",
+          "3/compose0",
+          "3/compose2"
+        ]
+      },
+      "regression": {
+        "correct": 16,
+        "pairs": 7,
+        "solved": [
+          "regression/routing",
+          "regression/retry",
+          "regression/review",
+          "regression/rate",
+          "regression/spend",
+          "regression/depth",
+          "regression/labels"
+        ]
+      }
+    },
+    "agree-43": {
+      "familiar": {
+        "correct": 37,
+        "pairs": 14,
+        "solved": [
+          "0/together",
+          "0/unit",
+          "0/time",
+          "0/signal",
+          "1/together",
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "2/unit",
+          "2/signal",
+          "3/together",
+          "3/unit",
+          "3/time",
+          "3/signal"
+        ]
+      },
+      "familiar-flat": {
+        "correct": 18,
+        "pairs": 6,
+        "solved": [
+          "0/together",
+          "0/unit",
+          "0/time",
+          "0/signal",
+          "2/unit",
+          "2/signal"
+        ]
+      },
+      "composed": {
+        "correct": 22,
+        "pairs": 10,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "0/compose2",
+          "1/compose0",
+          "1/compose2",
+          "2/compose0",
+          "2/compose1",
+          "2/compose2",
+          "3/compose0",
+          "3/compose2"
+        ]
+      },
+      "composed-flat": {
+        "correct": 12,
+        "pairs": 6,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "0/compose2",
+          "2/compose0",
+          "2/compose1",
+          "2/compose2"
+        ]
+      },
+      "familiar-joined": {
+        "correct": 19,
+        "pairs": 8,
+        "solved": [
+          "1/together",
+          "1/unit",
+          "1/time",
+          "1/signal",
+          "3/together",
+          "3/unit",
+          "3/time",
+          "3/signal"
+        ]
+      },
+      "composed-joined": {
+        "correct": 10,
+        "pairs": 4,
+        "solved": [
+          "1/compose0",
+          "1/compose2",
+          "3/compose0",
+          "3/compose2"
+        ]
+      },
+      "regression": {
+        "correct": 16,
+        "pairs": 7,
+        "solved": [
+          "regression/routing",
+          "regression/retry",
+          "regression/review",
+          "regression/rate",
+          "regression/spend",
+          "regression/depth",
+          "regression/labels"
+        ]
+      }
+    },
+    "expose-43": {
+      "familiar": {
+        "correct": 31,
+        "pairs": 10,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/signal",
+          "1/unit",
+          "1/signal",
+          "2/unit",
+          "2/time",
+          "2/signal",
+          "3/time",
+          "3/signal"
+        ]
+      },
+      "familiar-flat": {
+        "correct": 17,
+        "pairs": 6,
+        "solved": [
+          "0/unit",
+          "0/time",
+          "0/signal",
+          "2/unit",
+          "2/time",
+          "2/signal"
+        ]
+      },
+      "composed": {
+        "correct": 16,
+        "pairs": 7,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "0/compose2",
+          "1/compose2",
+          "2/compose0",
+          "2/compose2",
+          "3/compose2"
+        ]
+      },
+      "composed-flat": {
+        "correct": 11,
+        "pairs": 5,
+        "solved": [
+          "0/compose0",
+          "0/compose1",
+          "0/compose2",
+          "2/compose0",
+          "2/compose2"
+        ]
+      },
+      "familiar-joined": {
+        "correct": 14,
+        "pairs": 4,
+        "solved": [
+          "1/unit",
+          "1/signal",
+          "3/time",
+          "3/signal"
+        ]
+      },
+      "composed-joined": {
+        "correct": 5,
+        "pairs": 2,
+        "solved": [
+          "1/compose2",
+          "3/compose2"
+        ]
+      },
+      "regression": {
+        "correct": 15,
+        "pairs": 6,
+        "solved": [
+          "regression/routing",
+          "regression/retry",
+          "regression/review",
+          "regression/rate",
+          "regression/depth",
+          "regression/labels"
+        ]
+      }
+    }
+  },
+  "first_failure": {
+    "base": {
+      "0/together/0": null,
+      "0/together/1": null,
+      "0/unit/0": null,
+      "0/unit/1": null,
+      "0/time/0": null,
+      "0/time/1": null,
+      "0/failure/0": {
+        "fixture": "0-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "0/failure/1": {
+        "fixture": "0-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "0/quantifier/0": null,
+      "0/quantifier/1": null,
+      "0/signal/0": null,
+      "0/signal/1": null,
+      "0/compose0/0": null,
+      "0/compose0/1": null,
+      "0/compose1/0": null,
+      "0/compose1/1": null,
+      "0/compose2/0": null,
+      "0/compose2/1": {
+        "fixture": "0-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/together/0": null,
+      "1/together/1": {
+        "fixture": "1-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/unit/0": null,
+      "1/unit/1": null,
+      "1/time/0": null,
+      "1/time/1": null,
+      "1/failure/0": {
+        "fixture": "1-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/failure/1": {
+        "fixture": "1-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "1/quantifier/0": null,
+      "1/quantifier/1": {
+        "fixture": "1-0",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/signal/0": null,
+      "1/signal/1": null,
+      "1/compose0/0": null,
+      "1/compose0/1": null,
+      "1/compose1/0": {
+        "fixture": "1-19",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/compose1/1": null,
+      "1/compose2/0": {
+        "fixture": "1-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/compose2/1": null,
+      "2/together/0": null,
+      "2/together/1": {
+        "fixture": "2-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "2/unit/0": null,
+      "2/unit/1": null,
+      "2/time/0": null,
+      "2/time/1": null,
+      "2/failure/0": null,
+      "2/failure/1": {
+        "fixture": "2-0",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/quantifier/0": null,
+      "2/quantifier/1": null,
+      "2/signal/0": null,
+      "2/signal/1": null,
+      "2/compose0/0": null,
+      "2/compose0/1": null,
+      "2/compose1/0": {
+        "fixture": "2-4",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/compose1/1": null,
+      "2/compose2/0": null,
+      "2/compose2/1": null,
+      "3/together/0": null,
+      "3/together/1": {
+        "fixture": "3-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/unit/0": {
+        "fixture": "3-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/unit/1": null,
+      "3/time/0": null,
+      "3/time/1": null,
+      "3/failure/0": {
+        "fixture": "3-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/failure/1": {
+        "fixture": "3-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "3/quantifier/0": null,
+      "3/quantifier/1": {
+        "fixture": "3-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/signal/0": null,
+      "3/signal/1": null,
+      "3/compose0/0": null,
+      "3/compose0/1": null,
+      "3/compose1/0": {
+        "fixture": "3-4",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose1/1": null,
+      "3/compose2/0": null,
+      "3/compose2/1": null,
+      "regression/routing-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              1.0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/routing-1": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              0.0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/retry-0": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              0.5
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "regression/retry-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1.0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/review-0": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1.0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/review-1": {
+        "fixture": "r-2",
+        "actual": {
+          "rows": [
+            [
+              1.3333
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              3
+            ]
+          ]
+        }
+      },
+      "regression/alignment-0": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1.5
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "regression/alignment-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1.0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/rate-0": null,
+      "regression/rate-1": null,
+      "regression/spend-0": {
+        "fixture": "r-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              null
+            ]
+          ]
+        }
+      },
+      "regression/spend-1": null,
+      "regression/depth-0": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1.0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/depth-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1.0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/labels-0": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              0.5
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "regression/labels-1": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              1.0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/snapshot-0": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              0.5
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "regression/snapshot-1": {
+        "fixture": "r-3",
+        "actual": {
+          "rows": [
+            [
+              0.75
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              3
+            ]
+          ]
+        }
+      },
+      "regression/billing-0": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              0.457
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              234
+            ]
+          ]
+        }
+      },
+      "regression/billing-1": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "plain-41": {
+      "0/together/0": null,
+      "0/together/1": {
+        "fixture": "0-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "0/unit/0": null,
+      "0/unit/1": null,
+      "0/time/0": null,
+      "0/time/1": null,
+      "0/failure/0": null,
+      "0/failure/1": {
+        "fixture": "0-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "0/quantifier/0": null,
+      "0/quantifier/1": {
+        "fixture": "0-27",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "0/signal/0": null,
+      "0/signal/1": null,
+      "0/compose0/0": null,
+      "0/compose0/1": null,
+      "0/compose1/0": null,
+      "0/compose1/1": null,
+      "0/compose2/0": null,
+      "0/compose2/1": null,
+      "1/together/0": null,
+      "1/together/1": {
+        "fixture": "1-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/unit/0": null,
+      "1/unit/1": null,
+      "1/time/0": null,
+      "1/time/1": null,
+      "1/failure/0": {
+        "fixture": "1-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/failure/1": {
+        "fixture": "1-15",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/quantifier/0": null,
+      "1/quantifier/1": {
+        "fixture": "1-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/signal/0": null,
+      "1/signal/1": null,
+      "1/compose0/0": null,
+      "1/compose0/1": null,
+      "1/compose1/0": {
+        "fixture": "1-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/compose1/1": null,
+      "1/compose2/0": {
+        "fixture": "1-16",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/compose2/1": {
+        "fixture": "1-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/together/0": null,
+      "2/together/1": {
+        "fixture": "2-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "2/unit/0": null,
+      "2/unit/1": null,
+      "2/time/0": {
+        "fixture": "2-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "2/time/1": null,
+      "2/failure/0": null,
+      "2/failure/1": null,
+      "2/quantifier/0": null,
+      "2/quantifier/1": null,
+      "2/signal/0": null,
+      "2/signal/1": null,
+      "2/compose0/0": null,
+      "2/compose0/1": null,
+      "2/compose1/0": null,
+      "2/compose1/1": null,
+      "2/compose2/0": null,
+      "2/compose2/1": null,
+      "3/together/0": null,
+      "3/together/1": {
+        "fixture": "3-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/unit/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/unit/1": null,
+      "3/time/0": null,
+      "3/time/1": null,
+      "3/failure/0": {
+        "fixture": "3-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/failure/1": {
+        "fixture": "3-15",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/quantifier/0": null,
+      "3/quantifier/1": null,
+      "3/signal/0": null,
+      "3/signal/1": null,
+      "3/compose0/0": null,
+      "3/compose0/1": null,
+      "3/compose1/0": {
+        "fixture": "3-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/compose1/1": null,
+      "3/compose2/0": {
+        "fixture": "3-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose2/1": {
+        "fixture": "3-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/routing-0": null,
+      "regression/routing-1": null,
+      "regression/retry-0": null,
+      "regression/retry-1": null,
+      "regression/review-0": null,
+      "regression/review-1": null,
+      "regression/alignment-0": null,
+      "regression/alignment-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/rate-0": null,
+      "regression/rate-1": null,
+      "regression/spend-0": null,
+      "regression/spend-1": null,
+      "regression/depth-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/depth-1": null,
+      "regression/labels-0": null,
+      "regression/labels-1": null,
+      "regression/snapshot-0": null,
+      "regression/snapshot-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-1": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "agree-41": {
+      "0/together/0": null,
+      "0/together/1": {
+        "fixture": "0-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "0/unit/0": null,
+      "0/unit/1": null,
+      "0/time/0": null,
+      "0/time/1": null,
+      "0/failure/0": null,
+      "0/failure/1": {
+        "fixture": "0-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "0/quantifier/0": null,
+      "0/quantifier/1": {
+        "fixture": "0-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "0/signal/0": null,
+      "0/signal/1": null,
+      "0/compose0/0": null,
+      "0/compose0/1": null,
+      "0/compose1/0": null,
+      "0/compose1/1": null,
+      "0/compose2/0": {
+        "fixture": "0-12",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "0/compose2/1": null,
+      "1/together/0": null,
+      "1/together/1": null,
+      "1/unit/0": null,
+      "1/unit/1": null,
+      "1/time/0": null,
+      "1/time/1": null,
+      "1/failure/0": {
+        "fixture": "1-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/failure/1": {
+        "fixture": "1-15",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/quantifier/0": null,
+      "1/quantifier/1": {
+        "fixture": "1-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/signal/0": null,
+      "1/signal/1": null,
+      "1/compose0/0": {
+        "fixture": "1-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/compose0/1": null,
+      "1/compose1/0": {
+        "fixture": "1-11",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/compose1/1": null,
+      "1/compose2/0": {
+        "fixture": "1-12",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/compose2/1": null,
+      "2/together/0": null,
+      "2/together/1": {
+        "fixture": "2-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "2/unit/0": null,
+      "2/unit/1": null,
+      "2/time/0": {
+        "fixture": "2-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/time/1": {
+        "fixture": "2-25",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/failure/0": null,
+      "2/failure/1": {
+        "fixture": "2-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "2/quantifier/0": null,
+      "2/quantifier/1": {
+        "fixture": "2-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/signal/0": null,
+      "2/signal/1": null,
+      "2/compose0/0": null,
+      "2/compose0/1": null,
+      "2/compose1/0": {
+        "fixture": "2-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/compose1/1": null,
+      "2/compose2/0": {
+        "fixture": "2-12",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/compose2/1": {
+        "fixture": "2-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/together/0": null,
+      "3/together/1": null,
+      "3/unit/0": {
+        "fixture": "3-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/unit/1": null,
+      "3/time/0": null,
+      "3/time/1": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/failure/0": {
+        "fixture": "3-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/failure/1": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/quantifier/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/quantifier/1": {
+        "fixture": "3-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/signal/0": null,
+      "3/signal/1": null,
+      "3/compose0/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose0/1": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose1/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose1/1": null,
+      "3/compose2/0": null,
+      "3/compose2/1": null,
+      "regression/routing-0": null,
+      "regression/routing-1": null,
+      "regression/retry-0": null,
+      "regression/retry-1": null,
+      "regression/review-0": null,
+      "regression/review-1": null,
+      "regression/alignment-0": null,
+      "regression/alignment-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/rate-0": null,
+      "regression/rate-1": null,
+      "regression/spend-0": null,
+      "regression/spend-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              256.0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              99.0
+            ]
+          ]
+        }
+      },
+      "regression/depth-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/depth-1": null,
+      "regression/labels-0": null,
+      "regression/labels-1": null,
+      "regression/snapshot-0": null,
+      "regression/snapshot-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-1": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "expose-41": {
+      "0/together/0": null,
+      "0/together/1": {
+        "fixture": "0-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "0/unit/0": null,
+      "0/unit/1": null,
+      "0/time/0": null,
+      "0/time/1": null,
+      "0/failure/0": null,
+      "0/failure/1": {
+        "fixture": "0-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "0/quantifier/0": null,
+      "0/quantifier/1": {
+        "fixture": "0-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "0/signal/0": null,
+      "0/signal/1": null,
+      "0/compose0/0": null,
+      "0/compose0/1": null,
+      "0/compose1/0": null,
+      "0/compose1/1": null,
+      "0/compose2/0": {
+        "fixture": "0-12",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "0/compose2/1": {
+        "fixture": "0-12",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/together/0": null,
+      "1/together/1": {
+        "fixture": "1-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/unit/0": null,
+      "1/unit/1": null,
+      "1/time/0": null,
+      "1/time/1": null,
+      "1/failure/0": {
+        "fixture": "1-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/failure/1": {
+        "fixture": "1-15",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/quantifier/0": null,
+      "1/quantifier/1": {
+        "fixture": "1-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/signal/0": null,
+      "1/signal/1": null,
+      "1/compose0/0": null,
+      "1/compose0/1": null,
+      "1/compose1/0": {
+        "fixture": "1-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/compose1/1": null,
+      "1/compose2/0": {
+        "fixture": "1-12",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/compose2/1": null,
+      "2/together/0": null,
+      "2/together/1": {
+        "fixture": "2-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "2/unit/0": null,
+      "2/unit/1": null,
+      "2/time/0": {
+        "fixture": "2-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/time/1": {
+        "fixture": "2-25",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/failure/0": null,
+      "2/failure/1": {
+        "fixture": "2-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "2/quantifier/0": null,
+      "2/quantifier/1": {
+        "fixture": "2-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/signal/0": null,
+      "2/signal/1": null,
+      "2/compose0/0": {
+        "fixture": "2-12",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/compose0/1": {
+        "fixture": "2-33",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/compose1/0": {
+        "fixture": "2-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/compose1/1": null,
+      "2/compose2/0": {
+        "fixture": "2-12",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/compose2/1": {
+        "fixture": "2-12",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/together/0": null,
+      "3/together/1": {
+        "fixture": "3-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/unit/0": null,
+      "3/unit/1": null,
+      "3/time/0": {
+        "fixture": "3-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/time/1": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/failure/0": {
+        "fixture": "3-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/failure/1": {
+        "fixture": "3-15",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/quantifier/0": null,
+      "3/quantifier/1": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/signal/0": null,
+      "3/signal/1": null,
+      "3/compose0/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose0/1": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose1/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose1/1": null,
+      "3/compose2/0": {
+        "fixture": "3-3",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose2/1": {
+        "fixture": "3-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/routing-0": null,
+      "regression/routing-1": null,
+      "regression/retry-0": null,
+      "regression/retry-1": null,
+      "regression/review-0": null,
+      "regression/review-1": null,
+      "regression/alignment-0": null,
+      "regression/alignment-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/rate-0": null,
+      "regression/rate-1": null,
+      "regression/spend-0": null,
+      "regression/spend-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              256.0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              99.0
+            ]
+          ]
+        }
+      },
+      "regression/depth-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/depth-1": null,
+      "regression/labels-0": null,
+      "regression/labels-1": null,
+      "regression/snapshot-0": null,
+      "regression/snapshot-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-1": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "plain-42": {
+      "0/together/0": null,
+      "0/together/1": {
+        "fixture": "0-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "0/unit/0": null,
+      "0/unit/1": null,
+      "0/time/0": null,
+      "0/time/1": null,
+      "0/failure/0": null,
+      "0/failure/1": {
+        "fixture": "0-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "0/quantifier/0": null,
+      "0/quantifier/1": null,
+      "0/signal/0": null,
+      "0/signal/1": null,
+      "0/compose0/0": null,
+      "0/compose0/1": null,
+      "0/compose1/0": null,
+      "0/compose1/1": null,
+      "0/compose2/0": null,
+      "0/compose2/1": null,
+      "1/together/0": null,
+      "1/together/1": null,
+      "1/unit/0": null,
+      "1/unit/1": null,
+      "1/time/0": null,
+      "1/time/1": null,
+      "1/failure/0": null,
+      "1/failure/1": {
+        "fixture": "1-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "1/quantifier/0": null,
+      "1/quantifier/1": {
+        "fixture": "1-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/signal/0": null,
+      "1/signal/1": null,
+      "1/compose0/0": null,
+      "1/compose0/1": null,
+      "1/compose1/0": {
+        "fixture": "1-19",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/compose1/1": null,
+      "1/compose2/0": null,
+      "1/compose2/1": null,
+      "2/together/0": null,
+      "2/together/1": {
+        "fixture": "2-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "2/unit/0": null,
+      "2/unit/1": null,
+      "2/time/0": null,
+      "2/time/1": null,
+      "2/failure/0": null,
+      "2/failure/1": {
+        "fixture": "2-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/quantifier/0": null,
+      "2/quantifier/1": null,
+      "2/signal/0": null,
+      "2/signal/1": null,
+      "2/compose0/0": null,
+      "2/compose0/1": null,
+      "2/compose1/0": null,
+      "2/compose1/1": null,
+      "2/compose2/0": null,
+      "2/compose2/1": null,
+      "3/together/0": null,
+      "3/together/1": {
+        "fixture": "3-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/unit/0": null,
+      "3/unit/1": null,
+      "3/time/0": null,
+      "3/time/1": null,
+      "3/failure/0": null,
+      "3/failure/1": {
+        "fixture": "3-13",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "3/quantifier/0": null,
+      "3/quantifier/1": null,
+      "3/signal/0": null,
+      "3/signal/1": null,
+      "3/compose0/0": null,
+      "3/compose0/1": null,
+      "3/compose1/0": {
+        "fixture": "3-19",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose1/1": null,
+      "3/compose2/0": null,
+      "3/compose2/1": null,
+      "regression/routing-0": null,
+      "regression/routing-1": null,
+      "regression/retry-0": null,
+      "regression/retry-1": null,
+      "regression/review-0": null,
+      "regression/review-1": null,
+      "regression/alignment-0": null,
+      "regression/alignment-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/rate-0": null,
+      "regression/rate-1": null,
+      "regression/spend-0": null,
+      "regression/spend-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              256.0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              99.0
+            ]
+          ]
+        }
+      },
+      "regression/depth-0": null,
+      "regression/depth-1": null,
+      "regression/labels-0": null,
+      "regression/labels-1": null,
+      "regression/snapshot-0": null,
+      "regression/snapshot-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-1": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "agree-42": {
+      "0/together/0": null,
+      "0/together/1": {
+        "fixture": "0-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "0/unit/0": null,
+      "0/unit/1": null,
+      "0/time/0": null,
+      "0/time/1": null,
+      "0/failure/0": null,
+      "0/failure/1": {
+        "fixture": "0-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "0/quantifier/0": null,
+      "0/quantifier/1": null,
+      "0/signal/0": null,
+      "0/signal/1": null,
+      "0/compose0/0": null,
+      "0/compose0/1": null,
+      "0/compose1/0": null,
+      "0/compose1/1": null,
+      "0/compose2/0": null,
+      "0/compose2/1": null,
+      "1/together/0": null,
+      "1/together/1": null,
+      "1/unit/0": null,
+      "1/unit/1": null,
+      "1/time/0": null,
+      "1/time/1": null,
+      "1/failure/0": {
+        "fixture": "1-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/failure/1": {
+        "fixture": "1-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "1/quantifier/0": null,
+      "1/quantifier/1": null,
+      "1/signal/0": null,
+      "1/signal/1": null,
+      "1/compose0/0": null,
+      "1/compose0/1": null,
+      "1/compose1/0": {
+        "fixture": "1-11",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/compose1/1": {
+        "fixture": "1-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/compose2/0": null,
+      "1/compose2/1": null,
+      "2/together/0": null,
+      "2/together/1": {
+        "fixture": "2-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "2/unit/0": null,
+      "2/unit/1": null,
+      "2/time/0": {
+        "fixture": "2-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/time/1": {
+        "fixture": "2-25",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/failure/0": null,
+      "2/failure/1": {
+        "fixture": "2-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "2/quantifier/0": null,
+      "2/quantifier/1": null,
+      "2/signal/0": null,
+      "2/signal/1": null,
+      "2/compose0/0": null,
+      "2/compose0/1": null,
+      "2/compose1/0": null,
+      "2/compose1/1": null,
+      "2/compose2/0": null,
+      "2/compose2/1": null,
+      "3/together/0": null,
+      "3/together/1": null,
+      "3/unit/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/unit/1": null,
+      "3/time/0": null,
+      "3/time/1": null,
+      "3/failure/0": {
+        "fixture": "3-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/failure/1": {
+        "fixture": "3-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "3/quantifier/0": null,
+      "3/quantifier/1": null,
+      "3/signal/0": null,
+      "3/signal/1": null,
+      "3/compose0/0": null,
+      "3/compose0/1": null,
+      "3/compose1/0": {
+        "fixture": "3-19",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose1/1": {
+        "fixture": "3-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/compose2/0": null,
+      "3/compose2/1": null,
+      "regression/routing-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/routing-1": null,
+      "regression/retry-0": null,
+      "regression/retry-1": null,
+      "regression/review-0": null,
+      "regression/review-1": null,
+      "regression/alignment-0": null,
+      "regression/alignment-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/rate-0": null,
+      "regression/rate-1": null,
+      "regression/spend-0": null,
+      "regression/spend-1": null,
+      "regression/depth-0": null,
+      "regression/depth-1": null,
+      "regression/labels-0": null,
+      "regression/labels-1": null,
+      "regression/snapshot-0": null,
+      "regression/snapshot-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-1": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "expose-42": {
+      "0/together/0": {
+        "fixture": "0-36",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "0/together/1": {
+        "fixture": "0-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "0/unit/0": null,
+      "0/unit/1": null,
+      "0/time/0": {
+        "fixture": "0-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "0/time/1": {
+        "fixture": "0-25",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "0/failure/0": null,
+      "0/failure/1": {
+        "fixture": "0-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "0/quantifier/0": null,
+      "0/quantifier/1": {
+        "fixture": "0-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "0/signal/0": null,
+      "0/signal/1": null,
+      "0/compose0/0": null,
+      "0/compose0/1": null,
+      "0/compose1/0": null,
+      "0/compose1/1": null,
+      "0/compose2/0": {
+        "fixture": "0-28",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "0/compose2/1": {
+        "fixture": "0-20",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/together/0": null,
+      "1/together/1": null,
+      "1/unit/0": null,
+      "1/unit/1": null,
+      "1/time/0": {
+        "fixture": "1-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/time/1": {
+        "fixture": "1-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/failure/0": {
+        "fixture": "1-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/failure/1": null,
+      "1/quantifier/0": null,
+      "1/quantifier/1": {
+        "fixture": "1-27",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/signal/0": null,
+      "1/signal/1": null,
+      "1/compose0/0": {
+        "fixture": "1-33",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/compose0/1": {
+        "fixture": "1-12",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/compose1/0": {
+        "fixture": "1-11",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/compose1/1": {
+        "fixture": "1-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/compose2/0": null,
+      "1/compose2/1": null,
+      "2/together/0": {
+        "fixture": "2-19",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/together/1": {
+        "fixture": "2-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "2/unit/0": null,
+      "2/unit/1": null,
+      "2/time/0": {
+        "fixture": "2-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/time/1": {
+        "fixture": "2-25",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/failure/0": null,
+      "2/failure/1": {
+        "fixture": "2-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/quantifier/0": null,
+      "2/quantifier/1": {
+        "fixture": "2-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/signal/0": null,
+      "2/signal/1": null,
+      "2/compose0/0": {
+        "fixture": "2-12",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/compose0/1": {
+        "fixture": "2-33",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/compose1/0": null,
+      "2/compose1/1": null,
+      "2/compose2/0": null,
+      "2/compose2/1": null,
+      "3/together/0": {
+        "fixture": "3-12",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/together/1": {
+        "fixture": "3-2",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/unit/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/unit/1": null,
+      "3/time/0": {
+        "fixture": "3-11",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/time/1": {
+        "fixture": "3-25",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/failure/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/failure/1": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/quantifier/0": null,
+      "3/quantifier/1": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/signal/0": null,
+      "3/signal/1": null,
+      "3/compose0/0": {
+        "fixture": "3-33",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/compose0/1": {
+        "fixture": "3-12",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/compose1/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose1/1": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose2/0": null,
+      "3/compose2/1": null,
+      "regression/routing-0": null,
+      "regression/routing-1": null,
+      "regression/retry-0": null,
+      "regression/retry-1": null,
+      "regression/review-0": null,
+      "regression/review-1": null,
+      "regression/alignment-0": null,
+      "regression/alignment-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/rate-0": null,
+      "regression/rate-1": null,
+      "regression/spend-0": null,
+      "regression/spend-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              256.0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              99.0
+            ]
+          ]
+        }
+      },
+      "regression/depth-0": null,
+      "regression/depth-1": null,
+      "regression/labels-0": null,
+      "regression/labels-1": null,
+      "regression/snapshot-0": null,
+      "regression/snapshot-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-1": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "plain-43": {
+      "0/together/0": null,
+      "0/together/1": {
+        "fixture": "0-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "0/unit/0": null,
+      "0/unit/1": null,
+      "0/time/0": null,
+      "0/time/1": null,
+      "0/failure/0": null,
+      "0/failure/1": {
+        "fixture": "0-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "0/quantifier/0": null,
+      "0/quantifier/1": null,
+      "0/signal/0": null,
+      "0/signal/1": null,
+      "0/compose0/0": null,
+      "0/compose0/1": null,
+      "0/compose1/0": null,
+      "0/compose1/1": null,
+      "0/compose2/0": null,
+      "0/compose2/1": null,
+      "1/together/0": null,
+      "1/together/1": null,
+      "1/unit/0": null,
+      "1/unit/1": null,
+      "1/time/0": null,
+      "1/time/1": null,
+      "1/failure/0": null,
+      "1/failure/1": {
+        "fixture": "1-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "1/quantifier/0": null,
+      "1/quantifier/1": {
+        "fixture": "1-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/signal/0": null,
+      "1/signal/1": null,
+      "1/compose0/0": null,
+      "1/compose0/1": null,
+      "1/compose1/0": {
+        "fixture": "1-19",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/compose1/1": null,
+      "1/compose2/0": null,
+      "1/compose2/1": null,
+      "2/together/0": null,
+      "2/together/1": {
+        "fixture": "2-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "2/unit/0": null,
+      "2/unit/1": null,
+      "2/time/0": null,
+      "2/time/1": null,
+      "2/failure/0": null,
+      "2/failure/1": {
+        "fixture": "2-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/quantifier/0": null,
+      "2/quantifier/1": null,
+      "2/signal/0": null,
+      "2/signal/1": null,
+      "2/compose0/0": null,
+      "2/compose0/1": null,
+      "2/compose1/0": null,
+      "2/compose1/1": null,
+      "2/compose2/0": null,
+      "2/compose2/1": null,
+      "3/together/0": null,
+      "3/together/1": {
+        "fixture": "3-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/unit/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/unit/1": null,
+      "3/time/0": null,
+      "3/time/1": null,
+      "3/failure/0": {
+        "fixture": "3-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/failure/1": {
+        "fixture": "3-9",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "3/quantifier/0": null,
+      "3/quantifier/1": null,
+      "3/signal/0": null,
+      "3/signal/1": null,
+      "3/compose0/0": null,
+      "3/compose0/1": null,
+      "3/compose1/0": {
+        "fixture": "3-11",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/compose1/1": null,
+      "3/compose2/0": null,
+      "3/compose2/1": null,
+      "regression/routing-0": null,
+      "regression/routing-1": null,
+      "regression/retry-0": null,
+      "regression/retry-1": null,
+      "regression/review-0": null,
+      "regression/review-1": null,
+      "regression/alignment-0": null,
+      "regression/alignment-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/rate-0": null,
+      "regression/rate-1": null,
+      "regression/spend-0": null,
+      "regression/spend-1": null,
+      "regression/depth-0": null,
+      "regression/depth-1": null,
+      "regression/labels-0": null,
+      "regression/labels-1": null,
+      "regression/snapshot-0": null,
+      "regression/snapshot-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-1": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "agree-43": {
+      "0/together/0": null,
+      "0/together/1": null,
+      "0/unit/0": null,
+      "0/unit/1": null,
+      "0/time/0": null,
+      "0/time/1": null,
+      "0/failure/0": null,
+      "0/failure/1": {
+        "fixture": "0-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "0/quantifier/0": null,
+      "0/quantifier/1": {
+        "fixture": "0-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "0/signal/0": null,
+      "0/signal/1": null,
+      "0/compose0/0": null,
+      "0/compose0/1": null,
+      "0/compose1/0": null,
+      "0/compose1/1": null,
+      "0/compose2/0": null,
+      "0/compose2/1": null,
+      "1/together/0": null,
+      "1/together/1": null,
+      "1/unit/0": null,
+      "1/unit/1": null,
+      "1/time/0": null,
+      "1/time/1": null,
+      "1/failure/0": {
+        "fixture": "1-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/failure/1": {
+        "fixture": "1-11",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/quantifier/0": null,
+      "1/quantifier/1": {
+        "fixture": "1-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/signal/0": null,
+      "1/signal/1": null,
+      "1/compose0/0": null,
+      "1/compose0/1": null,
+      "1/compose1/0": {
+        "fixture": "1-19",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/compose1/1": null,
+      "1/compose2/0": null,
+      "1/compose2/1": null,
+      "2/together/0": null,
+      "2/together/1": {
+        "fixture": "2-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "2/unit/0": null,
+      "2/unit/1": null,
+      "2/time/0": null,
+      "2/time/1": {
+        "fixture": "2-25",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/failure/0": null,
+      "2/failure/1": {
+        "fixture": "2-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/quantifier/0": null,
+      "2/quantifier/1": {
+        "fixture": "2-0",
+        "actual": {
+          "rows": [],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/signal/0": null,
+      "2/signal/1": null,
+      "2/compose0/0": null,
+      "2/compose0/1": null,
+      "2/compose1/0": null,
+      "2/compose1/1": null,
+      "2/compose2/0": null,
+      "2/compose2/1": null,
+      "3/together/0": null,
+      "3/together/1": null,
+      "3/unit/0": null,
+      "3/unit/1": null,
+      "3/time/0": null,
+      "3/time/1": null,
+      "3/failure/0": null,
+      "3/failure/1": {
+        "fixture": "3-11",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/quantifier/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/quantifier/1": null,
+      "3/signal/0": null,
+      "3/signal/1": null,
+      "3/compose0/0": null,
+      "3/compose0/1": null,
+      "3/compose1/0": {
+        "fixture": "3-19",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose1/1": null,
+      "3/compose2/0": null,
+      "3/compose2/1": null,
+      "regression/routing-0": null,
+      "regression/routing-1": null,
+      "regression/retry-0": null,
+      "regression/retry-1": null,
+      "regression/review-0": null,
+      "regression/review-1": null,
+      "regression/alignment-0": null,
+      "regression/alignment-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/rate-0": null,
+      "regression/rate-1": null,
+      "regression/spend-0": null,
+      "regression/spend-1": null,
+      "regression/depth-0": null,
+      "regression/depth-1": null,
+      "regression/labels-0": null,
+      "regression/labels-1": null,
+      "regression/snapshot-0": null,
+      "regression/snapshot-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-1": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "expose-43": {
+      "0/together/0": {
+        "fixture": "0-19",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "0/together/1": {
+        "fixture": "0-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "0/unit/0": null,
+      "0/unit/1": null,
+      "0/time/0": null,
+      "0/time/1": null,
+      "0/failure/0": null,
+      "0/failure/1": {
+        "fixture": "0-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "0/quantifier/0": null,
+      "0/quantifier/1": {
+        "fixture": "0-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "0/signal/0": null,
+      "0/signal/1": null,
+      "0/compose0/0": null,
+      "0/compose0/1": null,
+      "0/compose1/0": null,
+      "0/compose1/1": null,
+      "0/compose2/0": null,
+      "0/compose2/1": null,
+      "1/together/0": null,
+      "1/together/1": {
+        "fixture": "1-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/unit/0": null,
+      "1/unit/1": null,
+      "1/time/0": null,
+      "1/time/1": {
+        "fixture": "1-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/failure/0": {
+        "fixture": "1-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/failure/1": {
+        "fixture": "1-15",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/quantifier/0": null,
+      "1/quantifier/1": {
+        "fixture": "1-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/signal/0": null,
+      "1/signal/1": null,
+      "1/compose0/0": {
+        "fixture": "1-33",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "1/compose0/1": {
+        "fixture": "1-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/compose1/0": {
+        "fixture": "1-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "1/compose1/1": null,
+      "1/compose2/0": null,
+      "1/compose2/1": null,
+      "2/together/0": null,
+      "2/together/1": {
+        "fixture": "2-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "2/unit/0": null,
+      "2/unit/1": null,
+      "2/time/0": null,
+      "2/time/1": null,
+      "2/failure/0": null,
+      "2/failure/1": {
+        "fixture": "2-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_column"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/quantifier/0": null,
+      "2/quantifier/1": {
+        "fixture": "2-3",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "2/signal/0": null,
+      "2/signal/1": null,
+      "2/compose0/0": null,
+      "2/compose0/1": null,
+      "2/compose1/0": {
+        "fixture": "2-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "2/compose1/1": null,
+      "2/compose2/0": null,
+      "2/compose2/1": null,
+      "3/together/0": null,
+      "3/together/1": {
+        "fixture": "3-19",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/unit/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/unit/1": null,
+      "3/time/0": null,
+      "3/time/1": null,
+      "3/failure/0": {
+        "fixture": "3-1",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/failure/1": {
+        "fixture": "3-15",
+        "actual": {
+          "rows": [
+            [
+              0
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              1
+            ]
+          ]
+        }
+      },
+      "3/quantifier/0": null,
+      "3/quantifier/1": {
+        "fixture": "3-11",
+        "actual": {
+          "rows": [
+            [
+              2
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/signal/0": null,
+      "3/signal/1": null,
+      "3/compose0/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose0/1": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose1/0": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose1/1": {
+        "fixture": "3-0",
+        "actual": {
+          "error": "invalid_sql",
+          "reason": "missing_table"
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "3/compose2/0": null,
+      "3/compose2/1": null,
+      "regression/routing-0": null,
+      "regression/routing-1": null,
+      "regression/retry-0": null,
+      "regression/retry-1": null,
+      "regression/review-0": null,
+      "regression/review-1": null,
+      "regression/alignment-0": null,
+      "regression/alignment-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              2
+            ]
+          ]
+        }
+      },
+      "regression/rate-0": null,
+      "regression/rate-1": null,
+      "regression/spend-0": {
+        "fixture": "r-2",
+        "actual": {
+          "rows": [
+            [
+              184
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              184.6667
+            ]
+          ]
+        }
+      },
+      "regression/spend-1": null,
+      "regression/depth-0": null,
+      "regression/depth-1": null,
+      "regression/labels-0": null,
+      "regression/labels-1": null,
+      "regression/snapshot-0": null,
+      "regression/snapshot-1": {
+        "fixture": "r-1",
+        "actual": {
+          "rows": [
+            [
+              1
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-0": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      },
+      "regression/billing-1": {
+        "fixture": "r-0",
+        "actual": {
+          "rows": [
+            [
+              null
+            ]
+          ],
+          "columns": 1
+        },
+        "expected": {
+          "columns": 1,
+          "rows": [
+            [
+              0
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

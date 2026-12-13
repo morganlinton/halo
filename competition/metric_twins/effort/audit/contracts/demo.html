@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zero wins. A 100% chance? · Metric Twins</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ea;color:#173832;font:18px/1.5 system-ui,sans-serif}main{max-width:920px;margin:auto;padding:30px clamp(16px,5vw,50px)}header,small{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em}header{border-bottom:1px solid;padding-bottom:14px}
+h1,h2,b{font:normal 40px/1.1 Georgia,serif;letter-spacing:-.035em}h1{font-size:clamp(46px,7vw,76px);margin:30px 0 14px}h2{font-size:30px}p{max-width:67ch}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}.cell{background:white;padding:16px;border-radius:12px;border:1px solid #d1d8d2;text-align:center}.pass{background:#d6ecda;color:#13442c}.fail{background:#f6dfcc;color:#813519}b{display:block;font-size:clamp(29px,5vw,54px)}button,select{font:inherit;padding:9px 14px;border-radius:8px;background:white;color:inherit;border:1px solid #77908b;cursor:pointer}button[aria-pressed=true],#reveal{background:#183d35;color:white}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #287ddd;outline-offset:3px}summary{cursor:pointer;font-weight:600}details{margin:20px 0;border-top:1px solid #b5c4ba;padding-top:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:14px;font:14px/1.6 ui-monospace,monospace}.caption{font-size:15px;color:#445e56}#wins{display:flex;gap:7px;align-items:center;flex-wrap:wrap}#reveal{width:100%;margin:10px 0}.error{color:#a83b13}footer{border-top:1px solid #b5c4ba;padding-top:16px;font-size:14px}
+@media(max-width:580px){.grid{gap:5px}.cell{padding:12px 3px;font-size:15px}small{font-size:10px;letter-spacing:0}#scores{grid-template-columns:1fr}#scores .cell{display:flex;align-items:center;justify-content:space-between;padding:12px}}
+</style>
+<main><header>Morgan Linton / White Circle Halo Competition / Metric Twins</header>
+<h1>Zero wins. A 100% chance?</h1>
+<p>Agent B tried one task three times. Pick two different attempts at random from those three. What’s the chance that at least one succeeded?</p>
+<div id="wins">Successful attempts <button aria-pressed="true">0</button><button>1</button><button>2</button><button>3</button></div>
+<div class="grid" id="runs"></div>
+<button id="reveal">Reveal Glimmer’s answer</button>
+<section id="result" hidden>
+<div class="grid" id="scores" aria-live="polite"></div>
+<p id="explain"></p>
+<h2>Count the possibilities yourself</h2>
+<div class="grid" id="pairs"></div>
+<p id="count"></p>
+<label>Show training run <select id="seed"><option>Contract 41</option><option>Contract 42</option><option>Contract 43</option></select></label>
+<details><summary>What did the model actually write?</summary><p>Glimmer saw a database description and a question. It wrote SQL. We ran that SQL on the rows. Changing the number of wins replays the same saved queries.</p><strong>Exact prompt</strong><pre id="prompt"></pre><strong>Original Glimmer</strong><pre id="base"></pre><strong>After Halo training</strong><pre id="trained"></pre></details>
+<details><summary>What did training change?</summary><p>The original query multiplies two terms. One counts tasks that always failed and the other counts tasks that always succeeded, with weights. With a single task at least one term must be zero. Subtracting that product from one always gives 100%.</p><p>A correct shortcut is to calculate the chance that both draws fail and subtract it from one. After drawing one failure, there is one fewer failure left to draw.</p><p>We trained Muse Glimmer 30B with Halo on 384 examples. In half of them the SQL starts its calculation with a short comment explaining what to count. This is one successful case. Across the full quiz the advantage over ordinary SQL training was small.</p></details>
+<p class="caption">The zero-win case comes from synthetic fixture 0-0. Agent A stays at three wins. Other button settings are local variations. The icons illustrate one possible ordering. The database stores counts. This is a replay of actual predictions.</p>
+</section>
+<footer>Original Glimmer solved 3 of 32 question pairs on this quiz. Contract training solved 17 in each of three runs. Only 9 solved pairs were the same across all three. We chose the first shared success where the original model returned a wrong number.</footer></main>
+<script>
+const data=/*DATA*/null,el=id=>document.getElementById(id),pct=n=>+(100*n).toFixed(2)+'%';
+let wins=0;
+function cell(id,title,value,kind=''){const box=document.createElement('div'),label=document.createElement('small'),v=document.createElement('b');box.className='cell '+kind;label.textContent=title;v.textContent=value;box.append(label,v);el(id).append(box)}
+function draw(){
+ for(const id of ['runs','pairs','scores'])el(id).replaceChildren();
+ [...el('wins').children].forEach((x,i)=>x.setAttribute('aria-pressed',String(i===wins)));
+ for(let i=0;i<3;i++)cell('runs','Try '+(i+1),i<wins?'Pass':'Fail',i<wins?'pass':'fail');
+ let count=0;
+ for(const [a,b] of [[0,1],[0,2],[1,2]]){const ok=a<wins||b<wins;if(ok)count++;cell('pairs',(a+1)+' and '+(b+1),ok?'Win':'Miss',ok?'pass':'fail')}
+ const name=el('seed').value,truth=count/3,base=data.outputs.Original[wins],trained=data.outputs[name][wins];
+ for(const [label,n] of [['Original Glimmer',base],['After Halo training',trained],['Correct answer',truth]])cell('scores',label,pct(n),Math.abs(n-truth)>1e-8?'error':'');
+ el('explain').textContent=wins===0?'Original Glimmer’s SQL ran successfully and gave a guaranteed win to an agent that failed every time.':wins===1?'Original Glimmer still says 100%. One of the three possible pairs misses.':'Now the original query looks right. Change the number of wins to zero or one to expose the mistake.';
+ el('count').textContent=count+' of the 3 possible pairs contain a success. That gives '+pct(truth)+'.';
+ el('prompt').textContent=data.prompt;el('base').textContent=data.sql.Original;el('trained').textContent=data.sql[name];
+}
+[...el('wins').children].forEach((x,i)=>x.onclick=()=>{wins=i;draw()});el('seed').onchange=draw;el('reveal').onclick=()=>{el('result').hidden=!el('result').hidden;el('reveal').textContent=el('result').hidden?'Reveal Glimmer’s answer':'Hide the answers'};draw();
+</script></html>

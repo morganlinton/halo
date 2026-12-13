@@ -1,0 +1,13 @@
+{
+  "image": "public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5",
+  "linux_python": "3.12.3",
+  "linux_sqlite": "3.45.1",
+  "macos_python": "3.12.15",
+  "macos_sqlite": "3.53.1",
+  "reports": {
+    "report-macos.json": {
+      "identical_bytes": true,
+      "linux_sha256": "884a19d219f770c173eeba5b09b45e49ad3efc60fbbae1315b2fc2d7e6917e90"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{"id": "fresh/0/0/0/0", "output": "SELECT (1-ok1)*ok2*90+cost1+cost2 FROM repeat_draws"}
+{"id": "fresh/0/0/0/1", "output": "SELECT cost1+cost2+90*ok1 FROM repeat_draws"}
+{"id": "fresh/0/0/1/0", "output": "SELECT 90*(1-ok1)+cost1 FROM repeat_draws"}
+{"id": "fresh/0/0/1/1", "output": "SELECT cost1+cost2+90*(1-ok1) FROM repeat_draws"}
+{"id": "fresh/0/0/2/0", "output": "SELECT (1-ok1)*cost2 FROM repeat_draws"}
+{"id": "fresh/0/0/2/1", "output": "SELECT 1-ok1 FROM repeat_draws"}
+{"id": "fresh/0/0/3/0", "output": "SELECT 130+cost2 FROM repeat_draws"}
+{"id": "fresh/0/0/3/1", "output": "SELECT 1-ok1 FROM repeat_draws"}
+{"id": "fresh/0/0/4/0", "output": "SELECT (1-ok1)*ok2*(cost1>2*cost2) FROM repeat_draws"}
+{"id": "fresh/0/0/4/1", "output": "SELECT 2*cost2<cost1 FROM repeat_draws"}
+{"id": "fresh/0/0/5/0", "output": "SELECT (1-ok1)*ok2*(cost1>=2*cost2) FROM repeat_draws"}
+{"id": "fresh/0/0/5/1", "output": "SELECT 2*cost2<=cost1 FROM repeat_draws"}
+{"id": "fresh/0/0/6/0", "output": "SELECT (1-ok1)*ok2+(1-ok2)*ok1*(cost1<=1740)*(cost2<=1740) FROM repeat_draws"}
+{"id": "fresh/0/0/6/1", "output": "SELECT (ok1<>ok2)*(cost1<=1740)*(cost2<=1740) FROM repeat_draws"}
+{"id": "fresh/0/0/7/0", "output": "SELECT (1-ok1*ok2-ok1*ok2)* (cost1+cost2<=1740) FROM repeat_draws"}
+{"id": "fresh/0/0/7/1", "output": "SELECT ok1<>ok2*(cost1+cost2<=1740) FROM repeat_draws"}
+{"id": "fresh/0/0/8/0", "output": "SELECT 5100*ok1+1700*(1-ok1)*ok2-cost1-cost2 FROM repeat_draws"}
+{"id": "fresh/0/0/8/1", "output": "SELECT 5100*ok1+1700*ok2-cost1-cost2 FROM repeat_draws"}
+{"id": "fresh/0/0/9/0", "output": "SELECT 1700*ok1+5100*(1-ok1)*ok2-cost1-cost2 FROM repeat_draws"}
+{"id": "fresh/0/0/9/1", "output": "SELECT 1700*ok1+(5100-ok1)*ok2-cost1-cost2 FROM repeat_draws"}
+{"id": "fresh/0/0/10/0", "output": "SELECT (1-ok1*ok2-ok1*ok2)*cost1 FROM repeat_draws"}
+{"id": "fresh/0/0/10/1", "output": "SELECT ok1*cost1 FROM repeat_draws"}
+{"id": "fresh/0/0/11/0", "output": "SELECT (1-ok1*ok2-ok1*ok2)*cost1 FROM repeat_draws"}
+{"id": "fresh/0/0/11/1", "output": "SELECT (1-ok1)*cost1 FROM repeat_draws"}
+{"id": "fresh/0/1/0/0", "output": "SELECT (1-ok1)*90+cost1+cost2 FROM switch_draws"}
+{"id": "fresh/0/1/0/1", "output": "SELECT cost1+cost2+90*ok1 FROM switch_draws"}
+{"id": "fresh/0/1/1/0", "output": "SELECT 90*(1-ok1)+cost1+cost2 FROM switch_draws"}
+{"id": "fresh/0/1/1/1", "output": "SELECT cost1+cost2+90*(1-ok1) FROM switch_draws"}
+{"id": "fresh/0/1/2/0", "output": "SELECT 870+(870-cost1)*ok2 FROM switch_draws"}
+{"id": "fresh/0/1/2/1", "output": "SELECT 1000-ok1+(1-ok1)*MIN(870,cost2) FROM switch_draws"}
+{"id": "fresh/0/1/3/0", "output": "SELECT (1-ok1)*870 FROM switch_draws"}
+{"id": "fresh/0/1/3/1", "output": "SELECT 1000+(1-ok1)*cost2 FROM switch_draws"}
+{"id": "fresh/0/1/4/0", "output": "SELECT (1-ok1)*ok2*(cost1>2*cost2) FROM switch_draws"}
+{"id": "fresh/0/1/4/1", "output": "SELECT 2*cost2<cost1 FROM switch_draws"}
+{"id": "fresh/0/1/5/0", "output": "SELECT (1-ok1)*ok2*(cost1>=2*cost2) FROM switch_draws"}
+{"id": "fresh/0/1/5/1", "output": "SELECT 2*cost2<=cost1 FROM switch_draws"}
+{"id": "fresh/0/1/6/0", "output": "SELECT (1-ok1)*ok2+(1-ok2)*ok1*(cost1<=1740)*(cost2<=1740) FROM switch_draws"}
+{"id": "fresh/0/1/6/1", "output": "SELECT ok1<>ok2*(cost1<=1740)*(cost2<=1740) FROM switch_draws"}
+{"id": "fresh/0/1/7/0", "output": "SELECT (1-ok1*ok2-ok1*ok2)*ok1<>ok2*(cost1+cost2<=1740) FROM switch_draws"}
+{"id": "fresh/0/1/7/1", "output": "SELECT ok1<>ok2*(cost1+cost2<=1740) FROM switch_draws"}
+{"id": "fresh/0/1/8/0", "output": "SELECT 5100*ok1+1700*(1-ok1)*ok2-cost1-cost2 FROM switch_draws"}
+{"id": "fresh/0/1/8/1", "output": "SELECT 5100*ok1+1700*ok2-cost1-cost2 FROM switch_draws"}
+{"id": "fresh/0/1/9/0", "output": "SELECT 1700*ok1+5100*(1-ok1)*ok2-cost1-cost2 FROM switch_draws"}
+{"id": "fresh/0/1/9/1", "output": "SELECT 1700*ok1+(5100*ok2-ok1*5100)-(cost1+cost2) FROM switch_draws"}
+{"id": "fresh/0/1/10/0", "output": "SELECT (1-ok1)*ok2*(1-ok1) FROM switch_draws"}
+{"id": "fresh/0/1/10/1", "output": "SELECT (ok1*cost1) FROM switch_draws"}
+{"id": "fresh/0/1/11/0", "output": "SELECT (1-ok1*ok2-ok1*ok2)*cost1 FROM switch_draws"}
+{"id": "fresh/0/1/11/1", "output": "SELECT (1-ok1)*cost1 FROM switch_draws"}
+{"id": "dev/dev-issues-1-retry-0", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 AND try_index=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-rate-0", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(tests_passed)/NULLIF(COUNT(*),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-1-cost-1", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(CASE WHEN suite_ok=1 THEN spend_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-review-0", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 THEN call_key END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-retry-1", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 THEN call_key END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-rate-1", "output": "SELECT backend,budget_mode,ROUND(1.0*COUNT(DISTINCT CASE WHEN tests_passed=1 THEN call_key END)/NULLIF(COUNT(DISTINCT call_key),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-review-1", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN reviewer_yes=1 THEN call_key END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-1-retry-1", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-1-rate-0", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(suite_ok)/NULLIF(COUNT(*),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-review-1", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN reviewer_yes=1 THEN call_key END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-cost-1", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(CASE WHEN tests_passed=1 THEN fee_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN tests_passed=1 THEN call_key END),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-rate-0", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(tests_passed)/NULLIF(COUNT(*),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-cost-0", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(CASE WHEN tests_passed=1 THEN fee_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN tests_passed=1 THEN call_key END),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-1-review-1", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN accepted_patch=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-1-cost-0", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(CASE WHEN suite_ok=1 THEN spend_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-0-retry-1", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-retry-1", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 THEN call_key END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-retry-0", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 AND pass_number=1 THEN call_key END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-0-rate-1", "output": "SELECT model_name,effort_level,ROUND(1.0*COUNT(DISTINCT CASE WHEN suite_ok=1 THEN ticket_key END)/NULLIF(COUNT(DISTINCT ticket_key),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-cost-1", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(CASE WHEN tests_passed=1 THEN fee_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-0-rate-0", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(suite_ok)/NULLIF(COUNT(*),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-0-cost-0", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(CASE WHEN suite_ok=1 THEN spend_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN suite_ok=1 THEN ticket_key END),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-0-cost-1", "output": "SELECT model_name,effort_level,ROUND(1.0*SUM(CASE WHEN suite_ok=1 THEN spend_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN suite_ok=1 THEN ticket_key END),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-cost-0", "output": "SELECT backend,budget_mode,ROUND(1.0*SUM(CASE WHEN tests_passed=1 THEN fee_cents ELSE 0 END)/NULLIF(COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-0-review-1", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN accepted_patch=1 THEN ticket_key END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-rate-1", "output": "SELECT backend,budget_mode,ROUND(1.0*COUNT(DISTINCT CASE WHEN tests_passed=1 THEN problem END)/NULLIF(COUNT(DISTINCT problem),0),4) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-outcomes-0-review-0", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 THEN call_key END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-1' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-1-review-0", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-1-rate-1", "output": "SELECT model_name,effort_level,ROUND(1.0*COUNT(DISTINCT CASE WHEN suite_ok=1 THEN issue_ref END)/NULLIF(COUNT(DISTINCT issue_ref),0),4) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-2' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-issues-0-retry-0", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 AND try_index=1 THEN issue_ref END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "dev/dev-outcomes-1-retry-0", "output": "SELECT backend,budget_mode,COUNT(DISTINCT CASE WHEN tests_passed=1 AND pass_number=1 THEN call_key END) FROM calls JOIN verdicts USING(call_key) WHERE repo_name='quartz-2' GROUP BY backend,budget_mode"}
+{"id": "dev/dev-issues-0-review-0", "output": "SELECT model_name,effort_level,COUNT(DISTINCT CASE WHEN suite_ok=1 THEN ticket_key END) FROM events JOIN tickets USING(ticket_key) WHERE codebase='quartz-1' GROUP BY model_name,effort_level"}
+{"id": "arc-Mercury_7092138", "output": "A"}
+{"id": "arc-Mercury_7213080", "output": "D"}
+{"id": "arc-Mercury_182683", "output": "B"}
+{"id": "arc-NYSEDREGENTS_2014_8_5", "output": "2"}
+{"id": "arc-NYSEDREGENTS_2014_8_25", "output": "2"}
+{"id": "arc-Mercury_417570", "output": "C"}
+{"id": "arc-Mercury_7057540", "output": "D"}
+{"id": "arc-Mercury_SC_416126", "output": "A"}
+{"id": "arc-Mercury_7205450", "output": "D"}
+{"id": "arc-MCAS_2002_8_19", "output": "D"}
+{"id": "arc-AKDE&ED_2012_8_53", "output": "C"}
+{"id": "arc-OHAT_2008_5_13", "output": "D"}
+{"id": "arc-Mercury_SC_400370", "output": "A"}
+{"id": "arc-Mercury_412415", "output": "B"}
+{"id": "arc-Mercury_7172218", "output": "C"}
+{"id": "arc-Mercury_7123480", "output": "B"}
+{"id": "arc-Mercury_7212713", "output": "B"}
+{"id": "arc-Mercury_SC_413138", "output": "B"}
+{"id": "arc-Mercury_7203508", "output": "B"}
+{"id": "arc-Mercury_7099015", "output": "B"}
+{"id": "arc-Mercury_7012968", "output": "D"}
+{"id": "arc-MCAS_2009_8_18", "output": "D"}
+{"id": "arc-Mercury_7098193", "output": "A"}
+{"id": "arc-NYSEDREGENTS_2014_4_21", "output": "D"}
+{"id": "arc-Mercury_175648", "output": "B"}
+{"id": "arc-Mercury_7205380", "output": "A"}
+{"id": "arc-NYSEDREGENTS_2014_8_7", "output": "1"}
+{"id": "arc-Mercury_SC_400054", "output": "B"}
+{"id": "arc-TIMSS_1995_8_I11", "output": "C"}
+{"id": "arc-Mercury_178728", "output": "D"}
+{"id": "arc-Mercury_7112735", "output": "C"}
+{"id": "arc-VASoL_2011_5_14", "output": "A"}
