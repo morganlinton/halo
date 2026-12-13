@@ -92,7 +92,7 @@ Run `python -m competition.glimmer_repair.claims.act.forecast.scale.probe_demo` 
 
 ### Running with the upstream checkout
 
-The entry supplies a private adapter and a task evaluator. Upstream Halo has neither. For a side-by-side checkout, export the evaluator from the entry once, then point both checkouts at that same copy. Mount the selected adapter directory at /tmp/selected. Use a fresh output directory for each run.
+The entry supplies a [public adapter](https://huggingface.co/morganlinton/muse-glimmer-30b-code-repair) and a task evaluator. Upstream Halo has neither. For a side-by-side checkout, export the evaluator from the entry once, then point both checkouts at that same copy. Mount the selected adapter directory at /tmp/selected. Use a fresh output directory for each run.
 
 ```sh
 mkdir /tmp/repair-tools

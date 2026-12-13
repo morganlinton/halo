@@ -14,15 +14,15 @@ python -m pytest --import-mode=importlib -q competition/glimmer_repair
 
 Use importlib mode because these tests use relative imports in namespace packages. In the first command, compare `writer`, `review`, `retry`, `at_least_one` and `agreement` with the brief. The last two require one or both extra votes after retry. The command replays saved actions and checks every output against the archive. It does not generate new predictions. For the broader controls run the full replay below.
 
-**The manifest GPU command evaluates the writer alone.** It cannot reproduce the reviewer table by itself. The private checkout includes actions, prompts and generation code. The selected weights are distributed separately and have no public download yet. Stop before provisioning a GPU if the adapter files are unavailable. A new fit is an independent experiment and cannot stand in for the saved adapter.
+**The manifest GPU command evaluates the writer alone.** It cannot reproduce the reviewer table by itself. The public checkout includes actions, prompts and generation code. The [model repository](https://huggingface.co/morganlinton/muse-glimmer-30b-code-repair) contains the selected writer at the root and the two peer adapters under `reviewers/`. The [manifest](../../../../../submission.yaml) pins the release revisions. Stop before provisioning a GPU if the adapter files are unavailable. A new fit is an independent experiment and cannot stand in for the saved adapter.
 
-The paired evaluation uses a saved adapter. Three H200 comparisons reproduced both action traces byte for byte. Independent training has only been checked through step 20 of 234. The original fit cost $4.65022083 on Modal. The available GPU balances cannot cover that fit. Search and teacher credits cannot pay for an H200.
+The paired evaluation uses a saved adapter. Three H200 comparisons reproduced both action traces byte for byte. The original prefix check covered step 20 of 234. A later [full independent fit](https://huggingface.co/datasets/morganlinton/glimmer-code-repair-evaluation/blob/main/Replication.md) failed to recover the selected writer. Two deterministic fits matched each other on one H200 but did not recover the original weights. The original fit cost $4.65022083 on Modal. The balances below describe the original experiment. Search and teacher credits cannot pay for an H200.
 
-### What it costs to close the gap
+### Historical cost estimate before the full refit
 
-A decision requires a new seed-503 fit through step 234 followed by evaluation of **that new adapter**. The [job ledger](../provider_runs.json) records $4.65022083 for the Modal fit and $1.94066491 for its held-out evaluation ($6.59 combined, reusing saved base results). For a fresh paired comparison, the two Hugging Face H200 rehearsals ran 2,165 and 2,057 billed seconds. At the recorded $5/hour, that adds about $2.86–$3.01 to the fit, or **$7.51–$7.66** total before transfer, setup variation or retries. These are historical estimates. Fresh judge tickets and retraining additional voters would cost extra.
+The original plan required a new seed-503 fit through step 234 followed by evaluation of **that new adapter**. The [job ledger](../provider_runs.json) records $4.65022083 for the Modal fit and $1.94066491 for its held-out evaluation ($6.59 combined, reusing saved base results). For a fresh paired comparison, the two Hugging Face H200 rehearsals ran 2,165 and 2,057 billed seconds. At the recorded $5/hour, that adds about $2.86–$3.01 to the fit, or **$7.51–$7.66** total before transfer, setup variation or retries. These are historical estimates. Fresh judge tickets and retraining additional voters would cost extra.
 
-The remaining GPU credits ($0.31 Modal and $0.42 Hugging Face at the last check) are separate. Neither covers even the original fit. A shorter run would leave the final score unknown. The prefix monitor saved no resumable checkpoint. Use the full fit and comparison commands below on one H200. Keep the new training history, weight hash and both action logs. Report whole pairs, verified, wrong and unresolved alongside the original writer's 40/179 and 686/443/303. Different weights can still reproduce performance. To regenerate the voting experiment from scratch also fit seeds 547 and 593 and regenerate guided predictions. Only seed 503 ships as weights.
+The remaining GPU credits ($0.31 Modal and $0.42 Hugging Face) were separate at that time. Neither covered the original fit. A shorter run would leave the final score unknown. The prefix monitor saved no resumable checkpoint. Use the full fit and comparison commands below on one H200. Keep the new training history, weight hash and both action logs. Report whole pairs, verified, wrong and unresolved alongside the original writer's 40/179 and 686/443/303. Different weights can still reproduce performance. To regenerate the voting experiment from scratch also fit seeds 547 and 593 and regenerate guided predictions. Only seed 503 ships as weights.
 
 ## What changed at step three?
 
@@ -48,13 +48,14 @@ Use one H200 and the public image below. Start in the entry checkout. Prestage t
 public.ecr.aws/whitecircle/halo@sha256:aaeab65bf047504335f83964f88e41575e0d7d4b7e3562392b68f297701425c5
 ```
 
-For the saved comparison mount adapter_config.json, adapter_model.safetensors and weights.sha256 at /tmp/selected. The weights remain private. Compare the digest and adapter configuration with the recorded files before loading. The evaluator hashes the weights before loading them. Budget up to the observed 42 minutes plus download and setup time.
+For the saved comparison, the manifest command downloads adapter_config.json, adapter_model.safetensors and weights.sha256 to /tmp/selected. To run the steps individually, start with a fresh /tmp/selected and use the download below. Compare the digest and adapter configuration with the recorded files before loading. The evaluator hashes the weights before loading them. Budget up to the observed 42 minutes plus download and setup time.
 
 ```sh
 set -eu
 d=competition/glimmer_repair/claims/act/forecast/scale
 m=competition.glimmer_repair.claims.act.forecast
 export PYTHONPATH="$PWD" PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+python -c "from huggingface_hub import snapshot_download as s; s('morganlinton/muse-glimmer-30b-code-repair', revision='6e2dd25e94f03e3a054fc144033c02b69287600a', local_dir='/tmp/selected', allow_patterns=['adapter_config.json', 'adapter_model.safetensors', 'weights.sha256'], token=False)"
 cmp "$d/results/plan1-503/weights.sha256" /tmp/selected/weights.sha256
 cmp "$d/results/plan1-503/adapter_config.json" /tmp/selected/adapter_config.json
 bash "$d/compare.sh" /tmp/repair-eval /tmp/selected
@@ -88,7 +89,7 @@ bash "$tools/competition/glimmer_repair/claims/act/forecast/scale/compare.sh" /t
 
 Run any upstream fit from that same directory with those exports so the upstream trainer and templates are used. Training preparation, launch configuration and saved CPU replay passed there. Full upstream GPU execution remains unverified.
 
-For an offline audit from the entry checkout, use the commands below. These read saved actions and require no adapter or network. The full replay includes the exploratory controls. The private audit checks all manifest points against archived study summaries, selected brief figures and the credit arithmetic. It needs the full entry checkout including the earlier studies. It does not contact billing services or repeat historical model inference.
+For an offline audit from the entry checkout, use the commands below. These read saved actions and require no adapter or network. The full replay includes the exploratory controls. The offline audit checks all manifest points against archived study summaries, selected brief figures and the credit arithmetic. It needs the full entry checkout including the earlier studies. It does not contact billing services or repeat historical model inference.
 
 ```sh
 python -m competition.glimmer_repair.claims.act.forecast.replay_studies --all
@@ -97,7 +98,7 @@ python -m competition.glimmer_repair.claims.act.forecast.private_audit
 
 ## Regenerate the reviewer system
 
-The manifest comparison scores one writer. To reproduce the pooled reviewer claim independently, also generate guided original predictions and train all three writers. Each writer takes the other two as voters. Use the same pinned image and base revision. The commands below assume a fresh scratch directory on the GPU host. The three original Modal fits, three held-out writer evaluations and guided original rollout together posted $20.65419937 in the job ledger. Actual rerun costs can vary. To reuse a completed independent fit, supply its matching weights for that seed and skip that fit command. Never overwrite archived evidence.
+The manifest comparison scores one writer. To evaluate the released system, generate guided original predictions and evaluate all three saved writers. Load the root for 503 and reviewers/plan1-547 and reviewers/plan1-593 for the other two. The following commands instead measure an independent retraining experiment, which can produce different results. Each writer takes the other two as voters. Use the same pinned image and base revision. The commands below assume a fresh scratch directory on the GPU host. The three original Modal fits, three held-out writer evaluations and guided original rollout together posted $20.65419937 in the job ledger. Actual rerun costs can vary. To reuse a completed independent fit, supply its matching weights for that seed and skip that fit command. Never overwrite archived evidence.
 
 ```bash
 set -eu
@@ -128,7 +129,7 @@ For a new attempt return to the entry root, reset PYTHONPATH to that root, pre-c
 python -m competition.glimmer_repair.claims.act.forecast.scale.fresh --generate /tmp/weights --out /tmp/new-fresh
 ```
 
-## Rebuild the private release folders
+## Rebuild the local release folders
 
 The entry contains the synthetic inputs, scripted teacher, pinned configuration, evaluator and saved actions. Training regenerates its inputs locally and needs the pinned base weights and Halo image. It never reads the selected adapter. The example paths in selected.yaml are generated by the fit wrapper. Historical worker paths in archived logs are provenance only.
 
@@ -138,9 +139,9 @@ The exact selected weights cannot be reconstructed from logs. The following opti
 python -m competition.glimmer_repair.claims.act.forecast.scale.package /tmp/hub-draft /tmp/selected/adapter_model.safetensors
 ```
 
-The selected, training and evaluation folders map to the three [proposed Hub destinations](../../../../../MORGAN_REVIEW.md). Each contains a draft card and the Apache 2.0 text from the [pinned base license](https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/1297fd7dfeac4598948a5d15886968435c81c2b7/LICENSE). Confirm the Space link and release rights before use. The evaluation card maps dev.json to validation and final.json to test. Training uses only plan/vanilla.jsonl. No published revision exists for these three artifacts yet.
+The three folders correspond to the [selected writer](https://huggingface.co/morganlinton/muse-glimmer-30b-code-repair), [training set](https://huggingface.co/datasets/morganlinton/glimmer-code-repair-training) and [evaluation set](https://huggingface.co/datasets/morganlinton/glimmer-code-repair-evaluation). Each contains a card and the Apache 2.0 text from the [pinned base license](https://huggingface.co/meta-models/Muse-Glimmer-30B/blob/1297fd7dfeac4598948a5d15886968435c81c2b7/LICENSE). The evaluation card maps dev.json to validation and final.json to test. Training uses only plan/vanilla.jsonl. See the manifest for the exact revisions.
 
-### Check the private package snapshot
+### Check the local package snapshot
 
 From the checkout root, after the build above, compare the 13 files with the recorded SHA-256 digests. On macOS substitute `shasum -a 256 -c` for `sha256sum -c`.
 
@@ -150,4 +151,4 @@ checks="$PWD/competition/glimmer_repair/claims/act/forecast/scale/HUB_SHA256SUMS
 git status --short
 ```
 
-These digests describe the private draft. Record new digests if publication changes a card. The adapter file is a separate input. CPU replay uses archived predictions, including the extra voters whose weights are outside this package. Rebuilding the folders cannot verify a new training run.
+These digests cover the local packaging command. The full public release also includes reviewer weights and supplemental evaluation files. The adapter file is a separate input. CPU replay uses archived predictions, including the extra voters whose weights are outside this package. Rebuilding the folders cannot verify a new training run.
